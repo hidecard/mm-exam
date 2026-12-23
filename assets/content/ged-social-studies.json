@@ -1,0 +1,1001 @@
+{
+  "packId": "ged-social-studies",
+  "track": "ged",
+  "subject": "Social Studies",
+  "subjectMm": "လူမှုရေးဘာသာရပ်",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "ss-civics",
+      "title": "Civics and Government",
+      "titleMm": "နိုင်ငံသားရေးနှင့် အစိုးရ"
+    },
+    {
+      "id": "ss-history",
+      "title": "United States History",
+      "titleMm": "အမေရိကန်သမိုင်း"
+    },
+    {
+      "id": "ss-economics",
+      "title": "Economics",
+      "titleMm": "ဘောဂဗေဒ"
+    },
+    {
+      "id": "ss-geography",
+      "title": "Geography and the World",
+      "titleMm": "ပထဝီနှင့် ကမ္ဘာ"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ged-ss-001",
+      "chapterId": "ss-civics",
+      "topic": "local government speech",
+      "difficulty": 1,
+      "type": "passage_set",
+      "passage": "Neighbors, thank you for coming to tonight's town meeting. Our bridge needs repair, and the council cannot decide alone how to pay for it. Some of you favor a small tax increase; others want to delay other projects instead. Both views deserve a hearing. That is why we gather in this hall: in a democracy, public money is spent after public discussion. Speak plainly, listen to one another, and vote with the whole town in mind. The bridge belongs to all of us, so the decision must belong to all of us too.",
+      "prompt": "What democratic principle does the speaker emphasize?",
+      "options": [
+        "Citizens should discuss and decide how public money is spent.",
+        "The council should decide on its own, without public input at town meetings.",
+        "Taxes should never be increased for any reason.",
+        "Only bridge users should attend town meetings."
+      ],
+      "answer": 0,
+      "explanationMm": "မိန့်ခွန်းပြောသူက အများပြည်သူငွေကို အများပြည်သူ ဆွေးနွေးဆုံးဖြတ်သင့်သည်ဟု အလေးပေးသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-002",
+      "chapterId": "ss-civics",
+      "topic": "chart reading",
+      "difficulty": 2,
+      "type": "passage_set",
+      "passage": "A chart shows voter turnout in a city over four elections. In the first election, 42 percent of registered voters cast ballots. In the second, turnout rose to 51 percent. In the third, it reached 58 percent, and in the fourth it climbed to 63 percent. During the same period, the city added early voting days and mailed reminders to every household. Election officials credit these changes with making voting easier, especially for people whose work schedules made election day difficult.",
+      "prompt": "Which conclusion is best supported by the chart data?",
+      "options": [
+        "Turnout fell in each election after early voting and reminders were added.",
+        "Turnout increased steadily across the four elections.",
+        "Most voters cast ballots in the first election.",
+        "Reminders had no effect on any voter."
+      ],
+      "answer": 1,
+      "explanationMm": "42% မှ 63% သို့ ဆက်တိုက်တိုးလာသောကြောင့် ထိုကောက်ချက်မှန်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-003",
+      "chapterId": "ss-geography",
+      "topic": "map description",
+      "difficulty": 2,
+      "type": "passage_set",
+      "passage": "Imagine a map of a river valley. The river flows from north to south, with mountains along its western bank and flat farmland to the east. A port city sits where the river meets the sea in the south. Rail lines run beside the river, connecting farming towns to the port. The largest farming town lies halfway down the valley, where a smaller stream joins the main river. Travelers moving goods from farms to ships would most likely follow the rail line southward toward the port city.",
+      "prompt": "Based on the map description, where is the port city located?",
+      "options": [
+        "In the mountains along the western bank",
+        "Halfway down the valley at the smaller stream",
+        "In the south, where the river meets the sea",
+        "In the north, where the river begins"
+      ],
+      "answer": 2,
+      "explanationMm": "မြေပုံဖော်ပြချက်အရ ဆိပ်ကမ်းမြို့သည် တောင်ဘက် မြစ်နှင့် ပင်လယ်ဆုံရာတွင် ရှိသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-004",
+      "chapterId": "ss-civics",
+      "topic": "separation of powers",
+      "difficulty": 1,
+      "type": "passage_set",
+      "passage": "Friends, our system of government divides power on purpose. The legislature writes the laws, the executive carries them out, and the courts judge whether they follow the constitution. No single branch holds all authority, and each branch can check the others. A president may veto a bill, but the legislature may override that veto. Courts may strike down a law that violates basic rights. This balance is sometimes slow, but slowness is the price of preventing any one person or group from ruling without limits.",
+      "prompt": "Why is power divided among three branches?",
+      "options": [
+        "To make government decisions as fast as possible, with no checks between branches.",
+        "To let the executive write all the laws.",
+        "To remove courts from government entirely.",
+        "To prevent any one branch from holding unlimited authority."
+      ],
+      "answer": 3,
+      "explanationMm": "အာဏာခွဲဝေခြင်းသည် တစ်ဖွဲ့တည်းက အကန့်အသတ်မရှိ အုပ်ချုပ်ခြင်းကို ကာကွယ်ရန် ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-005",
+      "chapterId": "ss-history",
+      "topic": "industrialization",
+      "difficulty": 2,
+      "type": "passage_set",
+      "passage": "In the nineteenth century, many American towns changed as factories opened near rivers and rail lines. Farmers' children left fields for factory jobs that paid wages in cash. Towns grew quickly, and new shops, schools, and churches appeared along busy streets. Factory work also brought long hours and dangerous machines, leading workers to organize and demand safer conditions. The shift from farm to factory did not happen everywhere at once, but over decades it transformed how millions of people earned a living and where they chose to live.",
+      "prompt": "What was one effect of factory growth on workers?",
+      "options": [
+        "Workers began organizing to demand safer conditions.",
+        "All farmers immediately became factory owners.",
+        "Towns stopped growing once factories opened.",
+        "Factory jobs required no changes in daily life or working hours for workers."
+      ],
+      "answer": 0,
+      "explanationMm": "အန္တရာယ်ရှိသော အလုပ်ခွင်ကြောင့် အလုပ်သမားများ စုစည်း တောင်းဆိုလာကြသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-006",
+      "chapterId": "ss-economics",
+      "topic": "supply and demand chart",
+      "difficulty": 2,
+      "type": "passage_set",
+      "passage": "A market chart tracks the price of oranges in one town. In winter, when few oranges were available, the price was high and shoppers bought small quantities. In spring, shipments increased, the price fell, and shoppers bought more. By summer, oranges were plentiful, prices reached their lowest point, and sales were at their highest. The pattern illustrates a basic economic idea: when supply rises while demand stays similar, prices tend to fall, and lower prices encourage people to buy more of a good.",
+      "prompt": "What happened when the supply of oranges increased?",
+      "options": [
+        "Prices rose and shoppers bought less, even as more oranges arrived.",
+        "Prices fell and shoppers bought more.",
+        "Shoppers stopped buying oranges.",
+        "Demand disappeared completely."
+      ],
+      "answer": 1,
+      "explanationMm": "ရောင်းလိုအား တိုးလာသောအခါ ဈေးကျပြီး ဝယ်လိုအား တက်လာသည်မှာ စာရင်းတွင် ပြထားသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-007",
+      "chapterId": "ss-history",
+      "topic": "westward migration",
+      "difficulty": 2,
+      "type": "passage_set",
+      "passage": "During the nineteenth century, many families traveled west across North America seeking farmland and new opportunities. They followed trails, crossed rivers, and endured harsh weather. Railroads later made the journey faster and connected western towns to eastern markets. This expansion brought settlers into lands where Native American nations had lived for generations, often leading to conflict and forced removal. The story of westward migration therefore holds both hope for newcomers and deep loss for the peoples already living there, and honest history must remember both sides.",
+      "prompt": "Which statement best summarizes the passage?",
+      "options": [
+        "Railroads ended all conflict in the West.",
+        "Families traveled west only for adventure.",
+        "Westward migration brought opportunity for settlers and loss for Native peoples.",
+        "Native nations welcomed every new settlement."
+      ],
+      "answer": 2,
+      "explanationMm": "အခြေချသူများအတွက် အခွင့်အလမ်းနှင့် ဒေသခံများအတွက် ဆုံးရှုံးမှု နှစ်ခုလုံးကို ဖော်ပြထားသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-008",
+      "chapterId": "ss-civics",
+      "topic": "civil rights speech",
+      "difficulty": 2,
+      "type": "passage_set",
+      "passage": "We gather today not to ask for special favor, but for equal treatment under the law. Every citizen deserves the right to vote, to learn, and to work without being judged by the color of their skin. Our constitution promises liberty and justice, and a promise must mean the same in every town and for every family. We will march peacefully, speak truthfully, and keep faith with the ideals this country claims as its own. Equality delayed is a debt still owed, and together we intend to see it paid.",
+      "prompt": "What is the speaker's main demand?",
+      "options": [
+        "Special privileges for one group of citizens, beyond the rights of others.",
+        "An end to peaceful marching.",
+        "A new constitution written by one town.",
+        "Equal treatment and rights for every citizen under the law."
+      ],
+      "answer": 3,
+      "explanationMm": "မိန့်ခွန်းပြောသူ၏ အဓိကတောင်းဆိုမှုမှာ ဥပဒေအောက်တွင် တန်းတူညီမျှ ဆက်ဆံခံရရေးဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-009",
+      "chapterId": "ss-geography",
+      "topic": "climate map",
+      "difficulty": 1,
+      "type": "passage_set",
+      "passage": "A climate map divides a large country into regions. The southeast is warm and humid, with heavy summer rain. The central plains have hot summers, cold winters, and moderate rainfall suited to grain farming. The southwest is dry, with deserts and little rain. The northwest coast is cool and wet for much of the year. Farmers choose crops suited to each region: rice grows well where water is plentiful, while drought-resistant plants suit the dry southwest. Climate shapes what people can grow and how they build their homes.",
+      "prompt": "Which region is described as dry with deserts?",
+      "options": [
+        "the southwest",
+        "the southeast",
+        "the central plains",
+        "the northwest coast"
+      ],
+      "answer": 0,
+      "explanationMm": "အနောက်တောင်ပိုင်းကို ခြောက်သွေ့ပြီး သဲကန္တာရရှိသည်ဟု ဖော်ပြထားသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-010",
+      "chapterId": "ss-civics",
+      "topic": "government budget chart",
+      "difficulty": 3,
+      "type": "passage_set",
+      "passage": "A town budget chart shows how local tax money is spent. The largest share, 40 percent, goes to public schools. Roads and bridges receive 20 percent. Police and fire services together receive 25 percent. Parks and libraries share 10 percent, and the remaining 5 percent covers town offices. At the budget meeting, some residents argued that libraries deserved more, while others said road repairs could not wait. The council reminded everyone that raising one share means lowering another unless taxes increase.",
+      "prompt": "According to the chart, what receives the largest share of the budget?",
+      "options": [
+        "roads and bridges",
+        "public schools",
+        "police and fire services",
+        "parks and libraries"
+      ],
+      "answer": 1,
+      "explanationMm": "40% ဖြင့် အများဆုံးရသည်မှာ အများပြည်သူကျောင်းများဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-011",
+      "chapterId": "ss-history",
+      "topic": "Great Depression",
+      "difficulty": 2,
+      "type": "passage_set",
+      "passage": "In the 1930s, a severe economic downturn known as the Great Depression spread across the United States and much of the world. Banks failed, businesses closed, and millions of people lost their jobs. Families stood in bread lines, and many farmers lost their land when crop prices collapsed. The federal government responded with new programs that created jobs, supported banks, and provided relief to the unemployed. Recovery was slow, but the crisis changed expectations: many citizens came to believe government had a responsibility to act during economic emergencies.",
+      "prompt": "How did the federal government respond to the Great Depression?",
+      "options": [
+        "It closed all banks permanently.",
+        "It ended every public works project and offered no relief to the unemployed.",
+        "It created programs for jobs, bank support, and relief.",
+        "It required families to leave the country."
+      ],
+      "answer": 2,
+      "explanationMm": "အစိုးရသည် အလုပ်အကိုင်၊ ဘဏ်အထောက်အပံ့နှင့် ကယ်ဆယ်ရေး အစီအစဉ်များ ဖန်တီးခဲ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-012",
+      "chapterId": "ss-economics",
+      "topic": "trade and ports",
+      "difficulty": 1,
+      "type": "passage_set",
+      "passage": "Port cities grow where ships can load and unload goods easily. A deep harbor, calm water, and roads or rail lines leading inland make a port valuable for trade. Farmers send grain to the port, factories receive raw materials there, and merchants arrange shipments to distant markets. Jobs multiply around the docks: sailors, warehouse workers, truck drivers, and customs officials all depend on the flow of goods. When trade slows, the whole city feels it; when trade grows, neighborhoods far from the water share in the prosperity.",
+      "prompt": "Why do port cities become centers of trade?",
+      "options": [
+        "Ports have no need for workers.",
+        "Goods cannot travel inland from a port.",
+        "Merchants avoid cities with deep harbors.",
+        "Ships, roads, and rail lines connect goods to distant markets there."
+      ],
+      "answer": 3,
+      "explanationMm": "သင်္ဘောများ၊ လမ်းများနှင့် ရထားလမ်းများ ဆုံရာဖြစ်သောကြောင့် ကုန်သွယ်မှုဗဟို ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-013",
+      "chapterId": "ss-civics",
+      "topic": "bill of rights",
+      "difficulty": 2,
+      "type": "passage_set",
+      "passage": "The first ten amendments to the United States Constitution, known as the Bill of Rights, protect basic freedoms. They guarantee freedom of speech, religion, and the press, and the right of people to assemble peacefully. They also protect citizens from unreasonable searches and guarantee a fair trial. These amendments were added because many people feared a strong central government might threaten individual liberty. More than two centuries later, courts still use these amendments to decide cases about what government may and may not do to its citizens.",
+      "prompt": "Why was the Bill of Rights added to the Constitution?",
+      "options": [
+        "To protect individual freedoms from government overreach.",
+        "To give the president unlimited power over individual freedoms and rights.",
+        "To end freedom of the press.",
+        "To remove the right to a fair trial."
+      ],
+      "answer": 0,
+      "explanationMm": "အစိုးရ၏ အာဏာလွန်ကျူးမှုမှ တစ်ဦးချင်းလွတ်လပ်ခွင့်များကို ကာကွယ်ရန် ထည့်သွင်းခဲ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-014",
+      "chapterId": "ss-geography",
+      "topic": "population chart",
+      "difficulty": 3,
+      "type": "passage_set",
+      "passage": "A population chart compares four cities. City A has 2 million residents, City B has 1.2 million, City C has 800,000, and City D has 500,000. Over ten years, City C grew the fastest in percentage terms, adding many new residents drawn by technology jobs. City A remained the largest but grew slowly, as housing costs pushed some families to suburbs. Planners in each city face different challenges: fast-growing cities must build schools and roads quickly, while large slow-growing cities focus on repairing aging systems.",
+      "prompt": "Which city grew fastest in percentage terms?",
+      "options": [
+        "City A",
+        "City C",
+        "City B",
+        "City D"
+      ],
+      "answer": 1,
+      "explanationMm": "ရာခိုင်နှုန်းအရ အမြန်ဆုံးကြီးထွားသည်မှာ City C ဟု ဖော်ပြထားသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-015",
+      "chapterId": "ss-civics",
+      "topic": "federalism",
+      "difficulty": 3,
+      "type": "passage_set",
+      "passage": "In a federal system, power is shared between a national government and state governments. The national government handles matters affecting the whole country, such as national defense, foreign policy, and printing money. States manage schools, local roads, and many public safety services. Some responsibilities, like building highways and protecting public health, are shared. This division lets states respond to local needs while keeping the country united on national questions. Disagreements about where state power ends and national power begins still reach the courts today.",
+      "prompt": "Which responsibility belongs mainly to the national government?",
+      "options": [
+        "running local schools",
+        "repairing neighborhood roads",
+        "national defense",
+        "managing town parks"
+      ],
+      "answer": 2,
+      "explanationMm": "ကာကွယ်ရေးသည် တစ်နိုင်ငံလုံးနှင့် ဆိုင်သောကြောင့် အမျိုးသားအစိုးရ၏ တာဝန်ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-016",
+      "chapterId": "ss-civics",
+      "topic": "branches of government",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "Which branch of the United States government makes federal laws?",
+      "options": [
+        "the executive branch, headed by the president",
+        "the legislative branch (Congress)",
+        "the judicial branch",
+        "the state governors"
+      ],
+      "answer": 1,
+      "explanationMm": "ဥပဒေပြုအဖွဲ့ Congress က ဖက်ဒရယ်ဥပဒေများ ပြုလုပ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-017",
+      "chapterId": "ss-civics",
+      "topic": "president role",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "The President of the United States is head of which branch?",
+      "options": [
+        "the legislative branch",
+        "the judicial branch",
+        "the executive branch",
+        "the electoral college"
+      ],
+      "answer": 2,
+      "explanationMm": "သမ္မတသည် အုပ်ချုပ်ရေးအဖွဲ့၏ အကြီးအကဲဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-018",
+      "chapterId": "ss-civics",
+      "topic": "supreme court",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "What is the main role of the Supreme Court?",
+      "options": [
+        "To write new laws and pass them through both houses of Congress",
+        "To command the army",
+        "To collect taxes",
+        "To interpret the Constitution and decide if laws follow it"
+      ],
+      "answer": 3,
+      "explanationMm": "တရားရုံးချုပ်သည် ဖွဲ့စည်းပုံကို အဓိပ္ပာယ်ဖွင့်ပြီး ဥပဒေများ ကိုက်ညီမှု ဆုံးဖြတ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-019",
+      "chapterId": "ss-civics",
+      "topic": "amendments",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "The First Amendment protects which freedom?",
+      "options": [
+        "freedom of speech",
+        "the right to drive",
+        "freedom from all taxes",
+        "the right to ignore laws"
+      ],
+      "answer": 0,
+      "explanationMm": "ပထမပြင်ဆင်ချက်သည် စကားပြောလွတ်လပ်ခွင့်ကို ကာကွယ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-020",
+      "chapterId": "ss-civics",
+      "topic": "voting amendment",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Which amendment gave women the right to vote in the United States?",
+      "options": [
+        "the First Amendment (freedom of speech)",
+        "the Nineteenth Amendment",
+        "the Tenth Amendment",
+        "the Second Amendment"
+      ],
+      "answer": 1,
+      "explanationMm": "19 ကြိမ်မြောက် ပြင်ဆင်ချက်က အမျိုးသမီးများ မဲပေးခွင့် ပေးခဲ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-021",
+      "chapterId": "ss-civics",
+      "topic": "abolition amendment",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Which amendment ended slavery in the United States?",
+      "options": [
+        "the Fifth Amendment",
+        "the Eighteenth Amendment",
+        "the Thirteenth Amendment",
+        "the Twenty-first Amendment"
+      ],
+      "answer": 2,
+      "explanationMm": "13 ကြိမ်မြောက် ပြင်ဆင်ချက်က ကျွန်စနစ်ကို အဆုံးသတ်ခဲ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-022",
+      "chapterId": "ss-civics",
+      "topic": "checks and balances",
+      "difficulty": 3,
+      "type": "mcq_single",
+      "prompt": "A president vetoes a bill. Congress can respond by:",
+      "options": [
+        "arresting the president",
+        "closing the Supreme Court",
+        "canceling all elections",
+        "overriding the veto with a two-thirds vote in both houses"
+      ],
+      "answer": 3,
+      "explanationMm": "Congress သည် သုံးပုံနှစ်ပုံ မဲဖြင့် veto ကို ပယ်ဖျက်နိုင်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-023",
+      "chapterId": "ss-history",
+      "topic": "declaration of independence",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "The Declaration of Independence announced that the American colonies were:",
+      "options": [
+        "separating from British rule",
+        "joining the British Empire",
+        "ending all trade",
+        "choosing a king"
+      ],
+      "answer": 0,
+      "explanationMm": "ကြေညာစာတမ်းသည် ဗြိတိသျှအုပ်ချုပ်မှုမှ ခွဲထွက်ကြောင်း ကြေညာခဲ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-024",
+      "chapterId": "ss-history",
+      "topic": "constitution",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "The United States Constitution mainly:",
+      "options": [
+        "lists every state law",
+        "sets up the structure and powers of the federal government",
+        "names the first president",
+        "ends the Revolutionary War"
+      ],
+      "answer": 1,
+      "explanationMm": "ဖွဲ့စည်းပုံသည် ဖက်ဒရယ်အစိုးရ၏ ဖွဲ့စည်းပုံနှင့် အာဏာများကို သတ်မှတ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-025",
+      "chapterId": "ss-history",
+      "topic": "civil war",
+      "difficulty": 3,
+      "type": "mcq_single",
+      "prompt": "The American Civil War was fought mainly over:",
+      "options": [
+        "a border with Canada",
+        "control of the Pacific Ocean and its ports",
+        "slavery and the union of the states",
+        "a dispute over railroads only"
+      ],
+      "answer": 2,
+      "explanationMm": "ပြည်တွင်းစစ်သည် ကျွန်စနစ်နှင့် ပြည်ထောင်စု တည်တံ့ရေးအပေါ် အဓိက ဖြစ်ပွားခဲ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-026",
+      "chapterId": "ss-history",
+      "topic": "world war ii",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "During World War II, the United States fought alongside:",
+      "options": [
+        "the Axis powers",
+        "no other countries",
+        "only Canada",
+        "the Allies, including Britain and the Soviet Union"
+      ],
+      "answer": 3,
+      "explanationMm": "အမေရိကန်သည် ဗြိတိန်နှင့် ဆိုဗီယက်အပါအဝင် မဟာမိတ်များဘက်မှ တိုက်ခဲ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-027",
+      "chapterId": "ss-history",
+      "topic": "civil rights movement",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "The civil rights movement of the 1950s and 1960s worked to:",
+      "options": [
+        "end racial segregation and secure equal rights",
+        "expand the voting age to 30",
+        "close public schools",
+        "end freedom of speech"
+      ],
+      "answer": 0,
+      "explanationMm": "လှုပ်ရှားမှုသည် လူမျိုးခွဲခြားမှုကို အဆုံးသတ်ပြီး တန်းတူအခွင့်အရေး ရရှိရန် ကြိုးပမ်းခဲ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-028",
+      "chapterId": "ss-history",
+      "topic": "moon landing",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "In 1969, the United States achieved which milestone?",
+      "options": [
+        "The first airplane flight",
+        "The first human landing on the Moon",
+        "The first transcontinental railroad",
+        "The first telephone call"
+      ],
+      "answer": 1,
+      "explanationMm": "1969 တွင် လူသားများ လပေါ်သို့ ပထမဆုံး ဆင်းသက်ခဲ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-029",
+      "chapterId": "ss-economics",
+      "topic": "supply and demand",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "If demand for a product rises and supply stays the same, price usually:",
+      "options": [
+        "falls to zero",
+        "stays exactly the same forever",
+        "rises",
+        "becomes illegal"
+      ],
+      "answer": 2,
+      "explanationMm": "ဝယ်လိုအား တက်ပြီး ရောင်းလိုအား မပြောင်းလျှင် ဈေးတက်လေ့ရှိသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-030",
+      "chapterId": "ss-economics",
+      "topic": "scarcity",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "In economics, scarcity means:",
+      "options": [
+        "goods are always free",
+        "money has no value",
+        "shops have unlimited stock",
+        "resources are limited compared with people's wants"
+      ],
+      "answer": 3,
+      "explanationMm": "အရင်းအမြစ်များသည် လူတို့၏ လိုအင်များနှင့် နှိုင်းယှဉ်လျှင် အကန့်အသတ်ရှိသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-031",
+      "chapterId": "ss-economics",
+      "topic": "market economy",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "In a market economy, prices are mainly determined by:",
+      "options": [
+        "supply and demand",
+        "a central planner alone",
+        "the weather only",
+        "tradition with no change"
+      ],
+      "answer": 0,
+      "explanationMm": "ဈေးကွက်စီးပွားရေးတွင် ဈေးနှုန်းကို ရောင်းလိုအားနှင့် ဝယ်လိုအားက အဓိက သတ်မှတ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-032",
+      "chapterId": "ss-economics",
+      "topic": "inflation",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Inflation means:",
+      "options": [
+        "a fall in all prices",
+        "a general rise in prices over time",
+        "an increase in population",
+        "a rise in exports only"
+      ],
+      "answer": 1,
+      "explanationMm": "ငွေကြေးဖောင်းပွမှုဆိုသည်မှာ ဈေးနှုန်းများ ယေဘုယျ တက်လာခြင်းဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-033",
+      "chapterId": "ss-economics",
+      "topic": "taxes",
+      "difficulty": 3,
+      "type": "mcq_single",
+      "prompt": "Governments collect taxes mainly to:",
+      "options": [
+        "make money worthless",
+        "stop all trade",
+        "pay for public services such as schools and roads",
+        "fund private shopping"
+      ],
+      "answer": 2,
+      "explanationMm": "အခွန်ငွေကို ကျောင်းများနှင့် လမ်းများကဲ့သို့ အများပြည်သူဝန်ဆောင်မှုများအတွက် သုံးသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-034",
+      "chapterId": "ss-economics",
+      "topic": "unemployment",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "The unemployment rate measures:",
+      "options": [
+        "the number of factories in a country",
+        "the price of goods",
+        "the total population",
+        "the share of people in the labor force who are jobless and seeking work"
+      ],
+      "answer": 3,
+      "explanationMm": "အလုပ်လက်မဲ့နှုန်းသည် အလုပ်ရှာနေသော အလုပ်လက်မဲ့များ၏ အချိုးကို တိုင်းတာသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-035",
+      "chapterId": "ss-geography",
+      "topic": "continents",
+      "difficulty": 3,
+      "type": "mcq_single",
+      "prompt": "Which is the largest ocean on Earth?",
+      "options": [
+        "the Pacific Ocean",
+        "the Atlantic Ocean",
+        "the Indian Ocean",
+        "the Arctic Ocean"
+      ],
+      "answer": 0,
+      "explanationMm": "ပစိဖိတ်သမုဒ္ဒရာသည် အကြီးဆုံးဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-036",
+      "chapterId": "ss-geography",
+      "topic": "rivers",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "The Mississippi River flows generally toward:",
+      "options": [
+        "the Pacific Ocean",
+        "the Gulf of Mexico",
+        "the Arctic Ocean",
+        "the Great Lakes only"
+      ],
+      "answer": 1,
+      "explanationMm": "Mississippi မြစ်သည် မက္ကဆီကိုပင်လယ်ကွေ့သို့ စီးဆင်းသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-037",
+      "chapterId": "ss-geography",
+      "topic": "climate",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Places near the equator generally have:",
+      "options": [
+        "the coldest winters on Earth",
+        "no rainfall at all",
+        "warm climates year-round",
+        "six months of darkness"
+      ],
+      "answer": 2,
+      "explanationMm": "အီကွေတာနီးသော နေရာများသည် တစ်နှစ်ပတ်လုံး ပူနွေးသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-038",
+      "chapterId": "ss-geography",
+      "topic": "map skills",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "On most maps, which direction is usually at the top?",
+      "options": [
+        "south",
+        "east",
+        "west",
+        "north"
+      ],
+      "answer": 3,
+      "explanationMm": "မြေပုံအများစုတွင် မြောက်ဘက်သည် အပေါ်ဘက်တွင် ရှိသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-039",
+      "chapterId": "ss-geography",
+      "topic": "urbanization",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Urbanization refers to:",
+      "options": [
+        "growth in the share of people living in cities",
+        "people leaving cities for farms only",
+        "building dams on rivers",
+        "planting forests"
+      ],
+      "answer": 0,
+      "explanationMm": "မြို့ပြဖြစ်ထွန်းမှုဆိုသည်မှာ မြို့များတွင် နေထိုင်သူအချိုး တိုးလာခြင်းဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-040",
+      "chapterId": "ss-civics",
+      "topic": "democracy",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "In a democracy, government power ultimately comes from:",
+      "options": [
+        "a hereditary king",
+        "the people, through elections",
+        "the military alone",
+        "foreign governments"
+      ],
+      "answer": 1,
+      "explanationMm": "ဒီမိုကရေစီတွင် အာဏာသည် ရွေးကောက်ပွဲများမှတစ်ဆင့် ပြည်သူများထံမှ လာသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-041",
+      "chapterId": "ss-civics",
+      "topic": "capital",
+      "difficulty": 1,
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: The capital of the United States is ___.",
+      "answer": "Washington, D.C.",
+      "acceptedVariants": [
+        "Washington DC",
+        "Washington"
+      ],
+      "explanationMm": "အမေရိကန်၏ မြို့တော်မှာ Washington, D.C. ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-042",
+      "chapterId": "ss-civics",
+      "topic": "congress",
+      "difficulty": 1,
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: Congress is made up of the Senate and the House of ___.",
+      "answer": "Representatives",
+      "acceptedVariants": [
+        "representatives"
+      ],
+      "explanationMm": "Congress တွင် Senate နှင့် House of Representatives ပါဝင်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-043",
+      "chapterId": "ss-economics",
+      "topic": "currency",
+      "difficulty": 1,
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: The currency of the United States is the ___.",
+      "answer": "dollar",
+      "acceptedVariants": [
+        "dollars",
+        "US dollar"
+      ],
+      "explanationMm": "အမေရိကန်၏ ငွေကြေးမှာ ဒေါ်လာဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-044",
+      "chapterId": "ss-geography",
+      "topic": "continent",
+      "difficulty": 1,
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: The United States is located in North ___.",
+      "answer": "America",
+      "acceptedVariants": [
+        "america"
+      ],
+      "explanationMm": "အမေရိကန်သည် မြောက်အမေရိကတိုက်တွင် တည်ရှိသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-045",
+      "chapterId": "ss-history",
+      "topic": "first president",
+      "difficulty": 1,
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: The first President of the United States was George ___.",
+      "answer": "Washington",
+      "acceptedVariants": [
+        "washington"
+      ],
+      "explanationMm": "ပထမဆုံး သမ္မတမှာ George Washington ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-046",
+      "chapterId": "ss-civics",
+      "topic": "bill of rights freedoms",
+      "difficulty": 2,
+      "type": "mcq_multi",
+      "prompt": "Which freedoms are protected by the First Amendment? Select all that apply.",
+      "options": [
+        "freedom of speech",
+        "freedom of religion",
+        "freedom to ignore all laws",
+        "freedom of the press"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanationMm": "စကားပြော၊ ကိုးကွယ်ယုံကြည်မှုနှင့် သတင်းစာလွတ်လပ်ခွင့်များကို ပထမပြင်ဆင်ချက်က ကာကွယ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-047",
+      "chapterId": "ss-economics",
+      "topic": "factors of production",
+      "difficulty": 2,
+      "type": "mcq_multi",
+      "prompt": "Which are resources used to produce goods? Select all that apply.",
+      "options": [
+        "labor",
+        "land",
+        "capital equipment",
+        "scarcity"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanationMm": "လုပ်အား၊ မြေနှင့် အရင်းအနှီးပစ္စည်းများသည် ထုတ်လုပ်မှုအရင်းအမြစ်များဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-048",
+      "chapterId": "ss-geography",
+      "topic": "natural resources",
+      "difficulty": 1,
+      "type": "mcq_multi",
+      "prompt": "Which are renewable resources? Select all that apply.",
+      "options": [
+        "solar energy",
+        "coal",
+        "wind energy",
+        "oil"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanationMm": "နေစွမ်းအင်နှင့် လေစွမ်းအင်သည် ပြန်လည်ပြည့်ဖြိုးနိုင်သော အရင်းအမြစ်များဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-049",
+      "chapterId": "ss-civics",
+      "topic": "voting age",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "True or false: In the United States, citizens can vote in federal elections at age 18.",
+      "answer": true,
+      "explanationMm": "မှန်သည်။ အသက် 18 နှစ်တွင် ဖက်ဒရယ်ရွေးကောက်ပွဲများတွင် မဲပေးနိုင်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-050",
+      "chapterId": "ss-economics",
+      "topic": "supply",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "True or false: When supply increases and demand stays the same, prices tend to rise.",
+      "answer": false,
+      "explanationMm": "မှားသည်။ ရောင်းလိုအား တိုးလျှင် ဈေးကျလေ့ရှိသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-051",
+      "chapterId": "ss-geography",
+      "topic": "hemispheres",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "True or false: The equator divides Earth into Northern and Southern Hemispheres.",
+      "answer": true,
+      "explanationMm": "မှန်သည်။ အီကွေတာသည် ကမ္ဘာကို မြောက်နှင့် တောင် ခြမ်းများ ခွဲခြားသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-052",
+      "chapterId": "ss-civics",
+      "topic": "branches",
+      "difficulty": 1,
+      "type": "matching",
+      "prompt": "Match each branch with its main job.",
+      "pairs": [
+        [
+          "legislative",
+          "makes laws"
+        ],
+        [
+          "executive",
+          "carries out laws"
+        ],
+        [
+          "judicial",
+          "interprets laws"
+        ]
+      ],
+      "explanationMm": "ဥပဒေပြုက ဥပဒေလုပ်၊ အုပ်ချုပ်ရေးက အကောင်အထည်ဖော်၊ တရားရေးက အဓိပ္ပာယ်ဖွင့်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-053",
+      "chapterId": "ss-economics",
+      "topic": "economic terms",
+      "difficulty": 2,
+      "type": "matching",
+      "prompt": "Match each term with its meaning.",
+      "pairs": [
+        [
+          "supply",
+          "amount producers offer for sale"
+        ],
+        [
+          "demand",
+          "amount buyers want to purchase"
+        ],
+        [
+          "inflation",
+          "general rise in prices"
+        ],
+        [
+          "tax",
+          "payment collected by government"
+        ]
+      ],
+      "explanationMm": "supply=ရောင်းလိုအား၊ demand=ဝယ်လိုအား၊ inflation=ဈေးတက်ခြင်း၊ tax=အခွန် ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-ss-054",
+      "chapterId": "ss-history",
+      "topic": "chronology",
+      "difficulty": 2,
+      "type": "ordering",
+      "prompt": "Put these events in chronological order, earliest first.",
+      "options": [
+        "American Civil War",
+        "Declaration of Independence",
+        "First Moon landing",
+        "United States Constitution adopted"
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "explanationMm": "အစဉ်မှာ လွတ်လပ်ရေးကြေညာခြင်း၊ ဖွဲ့စည်းပုံ၊ ပြည်တွင်းစစ်၊ လဆင်းသက်ခြင်း ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    }
+  ],
+  "mocks": [
+    {
+      "id": "ged-ss-mock-1",
+      "title": "GED Social Studies Mock Exam 1 — Exam-Style (own-written)",
+      "durationMinutes": 70,
+      "questionIds": [
+        "ged-ss-001",
+        "ged-ss-002",
+        "ged-ss-003",
+        "ged-ss-004",
+        "ged-ss-005",
+        "ged-ss-006",
+        "ged-ss-007",
+        "ged-ss-008",
+        "ged-ss-009",
+        "ged-ss-010",
+        "ged-ss-016",
+        "ged-ss-017",
+        "ged-ss-018",
+        "ged-ss-019",
+        "ged-ss-020",
+        "ged-ss-021",
+        "ged-ss-022",
+        "ged-ss-023",
+        "ged-ss-024",
+        "ged-ss-025",
+        "ged-ss-026",
+        "ged-ss-027",
+        "ged-ss-041",
+        "ged-ss-042",
+        "ged-ss-052"
+      ]
+    }
+  ]
+}

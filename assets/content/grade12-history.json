@@ -1,0 +1,624 @@
+{
+  "packId": "grade12-history",
+  "track": "grade12",
+  "subject": "History",
+  "subjectMm": "သမိုင်း",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "myanmar-early",
+      "title": "Early Myanmar",
+      "titleMm": "ရှေးမြန်မာသမိုင်း"
+    },
+    {
+      "id": "colonial",
+      "title": "Colonial Period",
+      "titleMm": "ကိုလိုနီခေတ်"
+    },
+    {
+      "id": "independence",
+      "title": "Independence Era",
+      "titleMm": "လွတ်လပ်ရေးခေတ်"
+    },
+    {
+      "id": "world",
+      "title": "World History",
+      "titleMm": "ကမ္ဘာ့သမိုင်း"
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-his-01",
+      "chapterId": "myanmar-early",
+      "topic": "Bagan",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "Bagan is best known in Myanmar history for its many:",
+      "options": [
+        "Railway stations from the colonial era",
+        "Modern factories",
+        "Temples and pagodas",
+        "Skyscrapers"
+      ],
+      "answer": 2,
+      "explanationMm": "ပုဂံသည် ရှေးဟောင်းဘုရားပုထိုးများစွာရှိသော သမိုင်းဝင်မြို့ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-02",
+      "chapterId": "myanmar-early",
+      "topic": "kingdoms",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Before British colonial rule, Myanmar was ruled mainly by:",
+      "options": [
+        "Presidents of a modern republic",
+        "City mayors",
+        "Foreign companies only",
+        "Kings of Burmese kingdoms"
+      ],
+      "answer": 3,
+      "explanationMm": "ကိုလိုနီခေတ်မတိုင်မီ မြန်မာနိုင်ငံကို ဘုရင်များက အုပ်ချုပ်ခဲ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-03",
+      "chapterId": "colonial",
+      "topic": "colonial rule",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "Myanmar (then called Burma) was under British colonial rule before independence in:",
+      "options": [
+        "1800",
+        "1900",
+        "1948",
+        "2000"
+      ],
+      "answer": 2,
+      "explanationMm": "မြန်မာနိုင်ငံသည် ၁၉၄၈ ခုနှစ်တွင် ဗြိတိသျှကိုလိုနီအုပ်ချုပ်မှုမှ လွတ်လပ်ရေးရခဲ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-04",
+      "chapterId": "colonial",
+      "topic": "economy",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Under colonial rule, Myanmar's economy was strongly shaped by exports of:",
+      "options": [
+        "Cars assembled in Yangon factories",
+        "Oil only",
+        "Computers",
+        "Rice and teak"
+      ],
+      "answer": 3,
+      "explanationMm": "ကိုလိုနီခေတ်တွင် ဆန်နှင့် ကျွန်းသစ်တင်ပို့မှုသည် စီးပွားရေးတွင် အရေးပါခဲ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-05",
+      "chapterId": "independence",
+      "topic": "independence leaders",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "General Aung San is remembered in Myanmar mainly as:",
+      "options": [
+        "A British colonial governor sent from London",
+        "A leader of the independence movement",
+        "A foreign king",
+        "An explorer"
+      ],
+      "answer": 1,
+      "explanationMm": "ဗိုလ်ချုပ်အောင်ဆန်းသည် လွတ်လပ်ရေးကြိုးပမ်းမှုခေါင်းဆောင်အဖြစ် အမှတ်ရကြသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-06",
+      "chapterId": "independence",
+      "topic": "Panglong",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "The Panglong Agreement is associated with:",
+      "options": [
+        "Trade rights for European merchants at the ports",
+        "A war with Thailand",
+        "Building railways",
+        "Unity among ethnic groups before independence"
+      ],
+      "answer": 3,
+      "explanationMm": "ပင်လုံသဘောတူညီချက်သည် လွတ်လပ်ရေးမတိုင်မီ တိုင်းရင်းသားစည်းလုံးညီညွတ်မှုနှင့် ဆက်စပ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-07",
+      "chapterId": "world",
+      "topic": "world war",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "The Second World War took place mainly in which years?",
+      "options": [
+        "1914-1918",
+        "1939-1945",
+        "1800-1815",
+        "1960-1970"
+      ],
+      "answer": 1,
+      "explanationMm": "ဒုတိယကမ္ဘာစစ်သည် ၁၉၃၉ မှ ၁၉၄၅ အထိ အဓိကဖြစ်ပွားခဲ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-08",
+      "chapterId": "world",
+      "topic": "United Nations",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "The United Nations was founded after the Second World War mainly to:",
+      "options": [
+        "Sell weapons",
+        "Rule all countries",
+        "Promote peace and cooperation",
+        "Replace all national governments"
+      ],
+      "answer": 2,
+      "explanationMm": "ကုလသမဂ္ဂသည် ငြိမ်းချမ်းရေးနှင့် နိုင်ငံတကာပူးပေါင်းဆောင်ရွက်မှုအတွက် တည်ထောင်ခဲ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-09",
+      "chapterId": "world",
+      "topic": "industrial revolution",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "The Industrial Revolution began in:",
+      "options": [
+        "Britain",
+        "Myanmar",
+        "Egypt",
+        "Japan"
+      ],
+      "answer": 0,
+      "explanationMm": "စက်မှုတော်လှန်ရေးသည် ဗြိတိန်တွင် စတင်ပြီး စက်ရုံထုတ်လုပ်မှု ပြန့်ပွားခဲ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-10",
+      "chapterId": "myanmar-early",
+      "topic": "trade and culture",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Early kingdoms in the region grew partly because of:",
+      "options": [
+        "Air travel",
+        "Oil drilling",
+        "River trade and agriculture",
+        "Internet trade"
+      ],
+      "answer": 2,
+      "explanationMm": "မြစ်ကြောင်းကုန်သွယ်မှုနှင့် စိုက်ပျိုးရေးက ရှေးနိုင်ငံများ တိုးတက်မှုကို ထောက်ပံ့ခဲ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-11",
+      "chapterId": "colonial",
+      "topic": "resistance",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Nationalist movements under colonial rule generally demanded:",
+      "options": [
+        "More colonial taxes for British rule",
+        "Self-rule and independence",
+        "End of all schools",
+        "Foreign kings"
+      ],
+      "answer": 1,
+      "explanationMm": "အမျိုးသားရေးလှုပ်ရှားမှုများသည် ကိုယ်ပိုင်အုပ်ချုပ်ရေးနှင့် လွတ်လပ်ရေးကို တောင်းဆိုခဲ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-12",
+      "chapterId": "world",
+      "topic": "cold war",
+      "difficulty": 3,
+      "type": "mcq_single",
+      "prompt": "The Cold War was mainly a rivalry between:",
+      "options": [
+        "Britain and France over Southeast Asian colonies",
+        "The United States and the Soviet Union",
+        "China and India",
+        "Germany and Italy"
+      ],
+      "answer": 1,
+      "explanationMm": "စစ်အေးတိုက်ပွဲသည် အမေရိကန်နှင့် ဆိုဗီယက်ပြည်ထောင်စုတို့ကြား ပြိုင်ဆိုင်မှုဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-13",
+      "chapterId": "independence",
+      "topic": "independence",
+      "difficulty": 2,
+      "type": "mcq_multi",
+      "prompt": "Which TWO are linked to Myanmar's path to independence?",
+      "options": [
+        "Panglong Agreement",
+        "Independence in 1948",
+        "Start of British rule",
+        "Building of Bagan temples"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanationMm": "ပင်လုံသဘောတူညီချက်နှင့် ၁၉၄၈ လွတ်လပ်ရေးသည် မြန်မာ့လွတ်လပ်ရေးလမ်းကြောင်းနှင့် ဆက်စပ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-14",
+      "chapterId": "world",
+      "topic": "industrialisation",
+      "difficulty": 2,
+      "type": "mcq_multi",
+      "prompt": "Which TWO were effects of industrialisation in many countries?",
+      "options": [
+        "Growth of factory work",
+        "Urbanisation",
+        "End of all farming everywhere",
+        "No change in transport"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanationMm": "စက်မှုထွန်းကားမှုကြောင့် မြို့ပြတိုးတက်ပြီး စက်ရုံအလုပ်များ များလာသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-15",
+      "chapterId": "myanmar-early",
+      "topic": "Bagan",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Bagan was an important early centre of Buddhism in Myanmar.",
+      "answer": true,
+      "explanationMm": "ပုဂံသည် မြန်မာနိုင်ငံတွင် ဗုဒ္ဓဘာသာ ထွန်းကားခဲ့သော အရေးပါသောဗဟိုဌာနဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-16",
+      "chapterId": "colonial",
+      "topic": "colonial rule",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Myanmar gained independence from Britain in 1948.",
+      "answer": true,
+      "explanationMm": "၁၉၄၈ ခုနှစ်တွင် ဗြိတိန်ထံမှ လွတ်လပ်ရေးရခဲ့သည်မှာ သမိုင်းဝင်အချက်ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-17",
+      "chapterId": "world",
+      "topic": "world war",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "The First World War happened after the Second World War.",
+      "answer": false,
+      "explanationMm": "ပထမကမ္ဘာစစ်သည် ဒုတိယကမ္ဘာစစ်မတိုင်မီ ဖြစ်ပွားခဲ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-18",
+      "chapterId": "independence",
+      "topic": "constitution",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "After independence, Myanmar needed a constitution to set out how the state would be governed.",
+      "answer": true,
+      "explanationMm": "လွတ်လပ်ရေးနောက် နိုင်ငံအုပ်ချုပ်ပုံကို သတ်မှတ်ရန် ဖွဲ့စည်းပုံအခြေခံဥပဒေ လိုအပ်ခဲ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-19",
+      "chapterId": "independence",
+      "topic": "independence year",
+      "difficulty": 1,
+      "type": "fill_blank",
+      "prompt": "Myanmar became independent in the year _______.",
+      "answer": "1948",
+      "acceptedVariants": [
+        "၁၉၄၈"
+      ],
+      "explanationMm": "၁၉၄၈ ခုနှစ်သည် မြန်မာ့လွတ်လပ်ရေးရသောနှစ်ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-20",
+      "chapterId": "myanmar-early",
+      "topic": "Bagan",
+      "difficulty": 1,
+      "type": "fill_blank",
+      "prompt": "The ancient city famous for thousands of temples in Myanmar is _______.",
+      "answer": "Bagan",
+      "acceptedVariants": [
+        "bagan",
+        "Pagan"
+      ],
+      "explanationMm": "ပုဂံမြို့သည် ရှေးဟောင်းဘုရားများစွာဖြင့် ကျော်ကြားသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-21",
+      "chapterId": "world",
+      "topic": "United Nations",
+      "difficulty": 2,
+      "type": "fill_blank",
+      "prompt": "The international organisation founded after the Second World War to promote peace is the United _______.",
+      "answer": "Nations",
+      "acceptedVariants": [
+        "nations"
+      ],
+      "explanationMm": "ကုလသမဂ္ဂကို United Nations ဟုခေါ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-22",
+      "chapterId": "colonial",
+      "topic": "colonial power",
+      "difficulty": 1,
+      "type": "fill_blank",
+      "prompt": "Before independence, Myanmar was colonised by _______.",
+      "answer": "Britain",
+      "acceptedVariants": [
+        "British",
+        "Great Britain",
+        "the British"
+      ],
+      "explanationMm": "မြန်မာနိုင်ငံသည် ဗြိတိန်ကိုလိုနီအုပ်ချုပ်မှုအောက်တွင် ရှိခဲ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-23",
+      "chapterId": "independence",
+      "topic": "chronology",
+      "difficulty": 2,
+      "type": "numeric",
+      "prompt": "Myanmar gained independence in 1948. How many years later was the year 2000?",
+      "answer": 52,
+      "tolerance": 0,
+      "explanationMm": "2000 − 1948 = 52 နှစ်ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-24",
+      "chapterId": "myanmar-early",
+      "topic": "periods",
+      "difficulty": 1,
+      "type": "matching",
+      "prompt": "Match each place/term with its description.",
+      "pairs": [
+        [
+          "Bagan",
+          "Ancient temple city"
+        ],
+        [
+          "Panglong",
+          "Agreement linked to unity"
+        ],
+        [
+          "1948",
+          "Independence year"
+        ],
+        [
+          "Aung San",
+          "Independence leader"
+        ]
+      ],
+      "explanationMm": "ပုဂံသည် ဘုရားများမြို့၊ ပင်လုံသည် စည်းလုံးမှုသဘောတူညီချက်၊ ၁၉၄၈ သည် လွတ်လပ်ရေးနှစ်ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-25",
+      "chapterId": "world",
+      "topic": "world events",
+      "difficulty": 2,
+      "type": "matching",
+      "prompt": "Match each event/term with its description.",
+      "pairs": [
+        [
+          "First World War",
+          "1914-1918"
+        ],
+        [
+          "Second World War",
+          "1939-1945"
+        ],
+        [
+          "United Nations",
+          "Founded after WWII"
+        ],
+        [
+          "Cold War",
+          "US-Soviet rivalry"
+        ]
+      ],
+      "explanationMm": "ကမ္ဘာစစ်နှစ်ခုနှင့် ကုလသမဂ္ဂတည်ထောင်မှုတို့ကို ခွဲခြားမှတ်သားရမည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-26",
+      "chapterId": "myanmar-early",
+      "topic": "chronology",
+      "difficulty": 2,
+      "type": "ordering",
+      "prompt": "Put these periods in chronological order.",
+      "options": [
+        "British colonial rule",
+        "Bagan period",
+        "Independence in 1948",
+        "Later Burmese kingdoms"
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "explanationMm": "ပုဂံခေတ်၊ ဘုရင်ခေတ်နှောင်း၊ ကိုလိုနီခေတ်၊ လွတ်လပ်ရေးအစဉ်ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-27",
+      "chapterId": "world",
+      "topic": "chronology",
+      "difficulty": 2,
+      "type": "ordering",
+      "prompt": "Put these world events in chronological order.",
+      "options": [
+        "Second World War",
+        "Industrial Revolution begins",
+        "United Nations founded",
+        "First World War"
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "explanationMm": "စက်မှုတော်လှန်ရေးနောက် ကမ္ဘာစစ်နှစ်ခုနှင့် ကုလသမဂ္ဂ ဖြစ်လာသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-28",
+      "chapterId": "colonial",
+      "topic": "source skills",
+      "difficulty": 3,
+      "type": "passage_set",
+      "prompt": "Based on the passage, what can a historian reasonably infer?",
+      "passage": "Port records show large amounts of rice leaving Myanmar for foreign markets during colonial rule, while many farmers borrowed money each season.",
+      "options": [
+        "The colonial economy was linked to rice exports",
+        "No farming took place",
+        "Farmers never borrowed",
+        "Trade had ended"
+      ],
+      "answer": 0,
+      "explanationMm": "ဆန်တင်ပို့မှုများခြင်းက ကိုလိုနီစီးပွားရေးသည် တင်ပို့ကုန်အပေါ် မှီခိုကြောင်း ပြသသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-29",
+      "chapterId": "world",
+      "topic": "source skills",
+      "difficulty": 3,
+      "type": "passage_set",
+      "prompt": "Based on the passage, which conclusion is best supported?",
+      "passage": "As factories opened in a city, thousands of people moved there from villages seeking wages, and new housing areas grew quickly.",
+      "options": [
+        "Industrialisation encouraged urban migration",
+        "Factories caused workers to return to their villages",
+        "Villages grew faster than cities",
+        "Wages did not matter"
+      ],
+      "answer": 0,
+      "explanationMm": "စက်ရုံအလုပ်ကြောင့် လူများ မြို့သို့ ပြောင်းရွှေ့လာကြောင်း ကောက်ချက်ချနိုင်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-30",
+      "chapterId": "colonial",
+      "topic": "colonial impacts",
+      "difficulty": 2,
+      "type": "written",
+      "prompt": "Explain two effects of British colonial rule on Myanmar's economy or society.",
+      "modelAnswer": "Colonial rule tied Myanmar's economy to exports such as rice and teak, which brought income but also dependence on foreign markets and debt for many farmers. Railways and ports were built largely to move exports. Education and administration also changed, and nationalist opposition grew.",
+      "rubric": [
+        "Export economy: rice/teak",
+        "Farmer debt or dependence",
+        "Transport built for exports",
+        "Social/political change or nationalism"
+      ],
+      "explanationMm": "ကိုလိုနီခေတ်၏ စီးပွားရေးနှင့် လူမှုအကျိုးသက်ရောက်မှုများကို ဥပမာဖြင့် ရှင်းပြရမည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-31",
+      "chapterId": "independence",
+      "topic": "unity",
+      "difficulty": 3,
+      "type": "written",
+      "prompt": "Explain why unity among different ethnic groups was important around the time of independence.",
+      "modelAnswer": "Myanmar is home to many ethnic groups. Unity was important so the new state could be stable, represent different peoples fairly, and avoid conflict after colonial rule. Agreements such as Panglong expressed hopes for cooperation and rights within a union.",
+      "rubric": [
+        "Diversity of ethnic groups",
+        "Stability of new state",
+        "Fair representation/rights",
+        "Panglong or cooperation mentioned"
+      ],
+      "explanationMm": "တိုင်းရင်းသားမျိုးစုံရှိသောနိုင်ငံတွင် စည်းလုံးမှုသည် တည်ငြိမ်ရေးအတွက် အရေးပါသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-32",
+      "chapterId": "world",
+      "topic": "world war impacts",
+      "difficulty": 2,
+      "type": "written",
+      "prompt": "Explain two ways the Second World War changed the world after 1945.",
+      "modelAnswer": "After 1945 the United Nations was created to promote peace. The United States and Soviet Union became superpowers and the Cold War began. Many colonies also moved towards independence as old empires weakened.",
+      "rubric": [
+        "United Nations created",
+        "US/USSR superpowers or Cold War",
+        "Decolonisation",
+        "Other valid change explained"
+      ],
+      "explanationMm": "စစ်ပြီးခေတ်ပြောင်းလဲမှုများကို အကြောင်းရင်းနှင့်အတူ ရှင်းပြရမည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-his-33",
+      "chapterId": "myanmar-early",
+      "topic": "Bagan significance",
+      "difficulty": 2,
+      "type": "written",
+      "prompt": "Explain why Bagan is historically important for Myanmar.",
+      "modelAnswer": "Bagan was an early political and religious centre where many temples and pagodas were built. It shows the spread of Buddhism, skilled architecture and art, and helps historians understand early Myanmar society, trade and kingship.",
+      "rubric": [
+        "Early political centre",
+        "Buddhism",
+        "Architecture/art",
+        "Evidence for historians/society"
+      ],
+      "explanationMm": "ပုဂံသည် နိုင်ငံရေး၊ ဘာသာရေးနှင့် ယဉ်ကျေးမှုသမိုင်းအတွက် အရေးပါသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    }
+  ],
+  "mocks": [
+    {
+      "id": "g12-his-mock-1",
+      "title": "Grade 12 History Mock Exam 1 (own-written) — Exam-Style (own-written)",
+      "durationMinutes": 180,
+      "questionIds": [
+        "g12-his-01",
+        "g12-his-02",
+        "g12-his-03",
+        "g12-his-04",
+        "g12-his-05",
+        "g12-his-06",
+        "g12-his-07",
+        "g12-his-08",
+        "g12-his-09",
+        "g12-his-10",
+        "g12-his-11",
+        "g12-his-12",
+        "g12-his-13",
+        "g12-his-14",
+        "g12-his-15",
+        "g12-his-16",
+        "g12-his-24",
+        "g12-his-26",
+        "g12-his-28",
+        "g12-his-30",
+        "g12-his-31"
+      ]
+    }
+  ]
+}

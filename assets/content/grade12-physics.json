@@ -1,0 +1,620 @@
+{
+  "packId": "grade12-physics",
+  "track": "grade12",
+  "subject": "Physics",
+  "subjectMm": "ရူပဗေဒ",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "mechanics",
+      "title": "Mechanics",
+      "titleMm": "စက်မှုဗေဒ"
+    },
+    {
+      "id": "waves-optics",
+      "title": "Waves and Optics",
+      "titleMm": "လှိုင်းနှင့် အလင်းဗေဒ"
+    },
+    {
+      "id": "electricity-magnetism",
+      "title": "Electricity and Magnetism",
+      "titleMm": "လျှပ်စစ်နှင့် သံလိုက်"
+    },
+    {
+      "id": "modern-physics",
+      "title": "Modern Physics",
+      "titleMm": "ခေတ်သစ်ရူပဗေဒ"
+    },
+    {
+      "id": "thermodynamics",
+      "title": "Thermodynamics",
+      "titleMm": "အပူဗေဒ"
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-phy-001",
+      "chapterId": "mechanics",
+      "topic": "speed",
+      "difficulty": 1,
+      "type": "numeric",
+      "prompt": "A cyclist travels 120 m in 15 s at constant speed. Find the speed in m/s.",
+      "answer": 8.0,
+      "tolerance": 0.001,
+      "explanationMm": "speed=အကွာအဝေး/အချိန်=120/15=8 m/s ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-002",
+      "chapterId": "mechanics",
+      "topic": "Newton second law",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "A net force of 20 N acts on a 4 kg mass. What is its acceleration?",
+      "options": [
+        "5 m/s²",
+        "80 m/s²",
+        "0.2 m/s²",
+        "16 m/s²"
+      ],
+      "answer": 0,
+      "explanationMm": "a=F/m=20/4=5 m/s² ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-003",
+      "chapterId": "mechanics",
+      "topic": "kinetic energy",
+      "difficulty": 2,
+      "type": "numeric",
+      "prompt": "Find the kinetic energy in joules of a 2 kg ball moving at 6 m/s.",
+      "answer": 36.0,
+      "tolerance": 0.001,
+      "explanationMm": "KE=½mv²=½×2×36=36 J ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-004",
+      "chapterId": "mechanics",
+      "topic": "gravity",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "True or false: in free fall near Earth (no air resistance), heavier objects fall faster than lighter ones.",
+      "answer": false,
+      "explanationMm": "လေခုခံမှုမရှိရင် အရာဝတ္ထုအားလုံး g နဲ့ တူညီစွာ ကျလို့ မှားပါတယ်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-005",
+      "chapterId": "mechanics",
+      "topic": "SI unit",
+      "difficulty": 1,
+      "type": "fill_blank",
+      "prompt": "The SI unit of force is the ____.",
+      "answer": "newton",
+      "acceptedVariants": [
+        "Newton",
+        "N"
+      ],
+      "explanationMm": "force ရဲ့ SI unit က newton (N) ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-006",
+      "chapterId": "mechanics",
+      "topic": "momentum",
+      "difficulty": 2,
+      "type": "numeric",
+      "prompt": "A 3 kg trolley moves at 4 m/s. Find its momentum in kg·m/s.",
+      "answer": 12.0,
+      "tolerance": 0.001,
+      "explanationMm": "p=mv=3×4=12 kg·m/s ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-007",
+      "chapterId": "mechanics",
+      "topic": "work done",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "A force of 10 N moves an object 5 m in the direction of the force. Work done is:",
+      "options": [
+        "2 J",
+        "50 J",
+        "15 J",
+        "0.5 J"
+      ],
+      "answer": 1,
+      "explanationMm": "W=Fd=10×5=50 J ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-008",
+      "chapterId": "mechanics",
+      "topic": "energy forms",
+      "difficulty": 1,
+      "type": "mcq_multi",
+      "prompt": "Which are forms of mechanical energy? Select all that apply.",
+      "options": [
+        "kinetic energy",
+        "gravitational potential energy",
+        "sound energy",
+        "elastic potential energy"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanationMm": "kinetic၊ gravitational potential နဲ့ elastic potential က mechanical energy ပါ။ sound က မဟုတ်ပါဘူး။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-009",
+      "chapterId": "mechanics",
+      "topic": "projectile",
+      "difficulty": 3,
+      "type": "written",
+      "prompt": "A ball is thrown horizontally at 10 m/s from a cliff 45 m high. (g=10 m/s²) Find the time to reach the ground and the horizontal distance travelled.",
+      "modelAnswer": "Vertical: 45=½gt²=5t², so t²=9, t=3 s. Horizontal speed stays 10 m/s (no horizontal acceleration), distance=10×3=30 m from cliff base.",
+      "rubric": [
+        "Separates vertical/horizontal motion (1 mark)",
+        "Uses s=½gt² to get t=3 s (1 mark)",
+        "States horizontal velocity constant (1 mark)",
+        "Distance 30 m (1 mark)"
+      ],
+      "explanationMm": "ဒေါင်လိုက်ရွေ့လျားမှုမှာ 45=½(10)t² ကနေ t=3 s ရပါတယ်။ အလျားလိုက် speed မပြောင်းလို့ အကွာအဝေး=10×3=30 m ပါ။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-010",
+      "chapterId": "waves-optics",
+      "topic": "wave speed",
+      "difficulty": 2,
+      "type": "numeric",
+      "prompt": "A wave has frequency 5 Hz and wavelength 2 m. Find its speed in m/s.",
+      "answer": 10.0,
+      "tolerance": 0.001,
+      "explanationMm": "v=fλ=5×2=10 m/s ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-011",
+      "chapterId": "waves-optics",
+      "topic": "reflection",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "A ray hits a plane mirror at 30° to the normal. The angle of reflection is:",
+      "options": [
+        "60°",
+        "90°",
+        "30°",
+        "15°"
+      ],
+      "answer": 2,
+      "explanationMm": "reflection စည်းမျဉ်းအရ ဝင်ထောင့်နဲ့ ပြန်ထောင့် တူလို့ 30° ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-012",
+      "chapterId": "waves-optics",
+      "topic": "sound in vacuum",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "True or false: sound can travel through a vacuum.",
+      "answer": false,
+      "explanationMm": "အသံက medium လိုအပ်လို့ vacuum ထဲ မသွားနိုင်ပါဘူး။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-013",
+      "chapterId": "waves-optics",
+      "topic": "lens power",
+      "difficulty": 3,
+      "type": "numeric",
+      "prompt": "A converging lens has focal length 0.25 m. Find its power in dioptres.",
+      "answer": 4.0,
+      "tolerance": 0.001,
+      "explanationMm": "P=1/f=1/0.25=4 dioptres ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-014",
+      "chapterId": "waves-optics",
+      "topic": "wave type",
+      "difficulty": 2,
+      "type": "fill_blank",
+      "prompt": "Light is a ____ wave, vibrating perpendicular to its direction of travel.",
+      "answer": "transverse",
+      "acceptedVariants": [
+        "Transverse"
+      ],
+      "explanationMm": "အလင်းက တုန်ခါမှု ခရီးသွားဦးတည်ချက်နဲ့ ထောင့်မှန်ကျတဲ့ transverse wave ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-015",
+      "chapterId": "waves-optics",
+      "topic": "refraction",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "When light passes from air into glass, it generally:",
+      "options": [
+        "speeds up and bends away",
+        "keeps same speed",
+        "stops completely",
+        "slows down and bends towards the normal"
+      ],
+      "answer": 3,
+      "explanationMm": "glass ထဲမှာ အလင်း နှေးသွားပြီး normal ဘက် ကွေးဝင်ပါတယ်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-016",
+      "chapterId": "waves-optics",
+      "topic": "echo",
+      "difficulty": 2,
+      "type": "written",
+      "prompt": "A student shouts towards a cliff and hears the echo 2 s later. Speed of sound is 340 m/s. How far is the cliff? Show working.",
+      "modelAnswer": "Sound travels to cliff and back: total distance=340×2=680 m. One-way distance=680/2=340 m.",
+      "rubric": [
+        "Notes sound makes round trip (1 mark)",
+        "Total distance 680 m (1 mark)",
+        "Halves to get 340 m (1 mark)"
+      ],
+      "explanationMm": "အသံက သွားပြန် ခရီးသွားလို့ စုစုပေါင်း 340×2=680 m၊ တစ်လမ်းစာ 340 m ပါ။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-017",
+      "chapterId": "electricity-magnetism",
+      "topic": "Ohm law",
+      "difficulty": 1,
+      "type": "numeric",
+      "prompt": "A 12 V battery is connected across a 4 Ω resistor. Find the current in amperes.",
+      "answer": 3.0,
+      "tolerance": 0.001,
+      "explanationMm": "I=V/R=12/4=3 A ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-018",
+      "chapterId": "electricity-magnetism",
+      "topic": "series resistors",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Resistors of 2 Ω and 3 Ω in series give total resistance:",
+      "options": [
+        "5 Ω",
+        "6 Ω",
+        "1.2 Ω",
+        "1 Ω"
+      ],
+      "answer": 0,
+      "explanationMm": "series မှာ ပေါင်းရလို့ 2+3=5 Ω ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-019",
+      "chapterId": "electricity-magnetism",
+      "topic": "electrical power",
+      "difficulty": 2,
+      "type": "numeric",
+      "prompt": "A lamp draws 2 A from a 12 V supply. Find its power in watts.",
+      "answer": 24.0,
+      "tolerance": 0.001,
+      "explanationMm": "P=VI=12×2=24 W ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-020",
+      "chapterId": "electricity-magnetism",
+      "topic": "parallel circuits",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "True or false: in a parallel circuit, the voltage across each branch is the same.",
+      "answer": true,
+      "explanationMm": "parallel branch တိုင်းမှာ voltage တူညီပါတယ်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-021",
+      "chapterId": "electricity-magnetism",
+      "topic": "charge unit",
+      "difficulty": 1,
+      "type": "fill_blank",
+      "prompt": "Electric charge is measured in ____.",
+      "answer": "coulombs",
+      "acceptedVariants": [
+        "coulomb",
+        "C"
+      ],
+      "explanationMm": "charge ရဲ့ unit က coulombs (C) ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-022",
+      "chapterId": "electricity-magnetism",
+      "topic": "magnetism",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Which material is strongly attracted by a magnet?",
+      "options": [
+        "copper",
+        "iron",
+        "plastic",
+        "aluminium foil"
+      ],
+      "answer": 1,
+      "explanationMm": "iron က ferromagnetic ဖြစ်လို့ သံလိုက်နဲ့ ပြင်းပြင်းထန်ထန် ဆွဲငင်ပါတယ်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-023",
+      "chapterId": "electricity-magnetism",
+      "topic": "conductors",
+      "difficulty": 1,
+      "type": "mcq_multi",
+      "prompt": "Which of these are good electrical conductors? Select all that apply.",
+      "options": [
+        "copper",
+        "silver",
+        "rubber",
+        "glass"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanationMm": "copper နဲ့ silver က conductor ကောင်းတွေပါ။ rubber နဲ့ glass က insulator တွေပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-024",
+      "chapterId": "electricity-magnetism",
+      "topic": "circuit calculation",
+      "difficulty": 3,
+      "type": "written",
+      "prompt": "A 6 Ω and a 3 Ω resistor are connected in parallel across a 12 V supply. Find the total resistance and total current.",
+      "modelAnswer": "1/R=1/6+1/3=1/2, so R=2 Ω. Total current I=V/R=12/2=6 A. (Branch currents 2 A and 4 A.)",
+      "rubric": [
+        "Uses reciprocal formula for parallel (1 mark)",
+        "Total resistance 2 Ω (1 mark)",
+        "Total current 6 A (1 mark)",
+        "Units included (1 mark)"
+      ],
+      "explanationMm": "parallel အတွက် 1/R=1/6+1/3=1/2 ဖြစ်လို့ R=2 Ω၊ I=12/2=6 A ပါ။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-025",
+      "chapterId": "modern-physics",
+      "topic": "atomic particles",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "Which particle has a negative charge?",
+      "options": [
+        "proton",
+        "neutron",
+        "electron",
+        "alpha particle"
+      ],
+      "answer": 2,
+      "explanationMm": "electron က အနှုတ် charge ရှိပါတယ်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-026",
+      "chapterId": "modern-physics",
+      "topic": "half-life",
+      "difficulty": 2,
+      "type": "numeric",
+      "prompt": "A sample has half-life 4 days. Starting with 80 g, how many grams remain after 12 days?",
+      "answer": 10.0,
+      "tolerance": 0.001,
+      "explanationMm": "12 ရက်က half-life 3 ကြိမ်မို့ 80→40→20→10 g ကျန်ပါတယ်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-027",
+      "chapterId": "modern-physics",
+      "topic": "radioactivity",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "True or false: gamma radiation is stopped completely by a sheet of paper.",
+      "answer": false,
+      "explanationMm": "gamma က ထိုးဖောက်အားအမြင့်ဆုံးဖြစ်ပြီး ခဲထူထူ လိုအပ်ပါတယ်။ စာရွက်နဲ့ မရပ်ပါဘူး။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-028",
+      "chapterId": "modern-physics",
+      "topic": "photon",
+      "difficulty": 2,
+      "type": "fill_blank",
+      "prompt": "A quantum (packet) of light energy is called a ____.",
+      "answer": "photon",
+      "acceptedVariants": [
+        "Photon"
+      ],
+      "explanationMm": "အလင်းစွမ်းအင် အထုပ်ကို photon လို့ ခေါ်ပါတယ်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-029",
+      "chapterId": "modern-physics",
+      "topic": "photoelectric",
+      "difficulty": 3,
+      "type": "mcq_single",
+      "prompt": "In the photoelectric effect, increasing light intensity (same frequency) mainly increases:",
+      "options": [
+        "maximum kinetic energy of electrons",
+        "work function",
+        "threshold frequency",
+        "number of electrons emitted per second"
+      ],
+      "answer": 3,
+      "explanationMm": "intensity တိုးရင် photon အရေအတွက်တိုးလို့ electron အရေအတွက် တိုးပါတယ်။ KE က frequency ပေါ် မူတည်ပါတယ်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-030",
+      "chapterId": "modern-physics",
+      "topic": "decay explanation",
+      "difficulty": 3,
+      "type": "written",
+      "prompt": "Explain why radioactive decay is described as random and spontaneous, and what half-life means.",
+      "modelAnswer": "Random: cannot predict which nucleus decays next or when; each nucleus has same probability per unit time. Spontaneous: not affected by temperature, pressure or chemical state. Half-life: time for half the undecayed nuclei (or activity) to decay; constant for a given isotope.",
+      "rubric": [
+        "Random explained as unpredictable individual nucleus (1 mark)",
+        "Spontaneous: unaffected by external conditions (1 mark)",
+        "Half-life defined correctly (1 mark)",
+        "Mentions constant for isotope / activity halves (1 mark)"
+      ],
+      "explanationMm": "decay က ဘယ် nucleus ဘယ်အချိန် ပျက်မလဲ ကြိုမသိနိုင်လို့ random၊ ပြင်ပအခြေအနေနဲ့ မဆိုင်လို့ spontaneous ပါ။ half-life က တစ်ဝက် ပျက်ဖို့ ကြာချိန်ဖြစ်ပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-031",
+      "chapterId": "thermodynamics",
+      "topic": "heating water",
+      "difficulty": 2,
+      "type": "numeric",
+      "prompt": "How much heat in joules heats 2 kg of water by 10 °C? (c = 4200 J/kg°C)",
+      "answer": 84000.0,
+      "tolerance": 1,
+      "explanationMm": "Q=mcΔT=2×4200×10=84,000 J ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-032",
+      "chapterId": "thermodynamics",
+      "topic": "heat transfer",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "Heat from the Sun reaches Earth mainly by:",
+      "options": [
+        "radiation",
+        "conduction",
+        "convection",
+        "evaporation"
+      ],
+      "answer": 0,
+      "explanationMm": "ဟင်းလင်းပြင်ဖြတ်ပြီး radiation နဲ့ပဲ ရောက်နိုင်ပါတယ်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-033",
+      "chapterId": "thermodynamics",
+      "topic": "temperature scales",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "True or false: 0 °C equals 273 K (approximately).",
+      "answer": true,
+      "explanationMm": "Kelvin = Celsius + 273 ခန့်မှန်းဖြစ်လို့ 0°C≈273 K ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-034",
+      "chapterId": "thermodynamics",
+      "topic": "gas law",
+      "difficulty": 3,
+      "type": "numeric",
+      "prompt": "A gas at constant pressure has volume 2 litres at 300 K. Find its volume in litres at 450 K.",
+      "answer": 3.0,
+      "tolerance": 0.001,
+      "explanationMm": "Charles စည်းမျဉ်း: V∝T ဖြစ်လို့ V₂=2×450/300=3 litres ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-035",
+      "chapterId": "thermodynamics",
+      "topic": "expansion",
+      "difficulty": 2,
+      "type": "fill_blank",
+      "prompt": "Most materials ____ when heated. (expand/contract)",
+      "answer": "expand",
+      "acceptedVariants": [
+        "Expand"
+      ],
+      "explanationMm": "အပူပေးရင် အများစု ပစ္စည်းတွေ ပြန့်ကားပါတယ်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-036",
+      "chapterId": "thermodynamics",
+      "topic": "specific heat",
+      "difficulty": 3,
+      "type": "written",
+      "prompt": "A 500 W heater heats 1 kg of water (c=4200 J/kg°C) for 60 s with no losses. Find the temperature rise.",
+      "modelAnswer": "Energy supplied=Pt=500×60=30,000 J. ΔT=Q/(mc)=30,000/(1×4200)≈7.1 °C.",
+      "rubric": [
+        "Energy = power × time = 30,000 J (1 mark)",
+        "Rearranges Q=mcΔT (1 mark)",
+        "ΔT ≈ 7.1 °C (1 mark)",
+        "Notes no-loss assumption (1 mark)"
+      ],
+      "explanationMm": "စွမ်းအင်=500×60=30,000 J၊ ΔT=30,000/4200≈7.1°C ပါ။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-phy-037",
+      "chapterId": "mechanics",
+      "topic": "quantities and units",
+      "difficulty": 1,
+      "type": "matching",
+      "prompt": "Match each quantity with its SI unit.",
+      "pairs": [
+        [
+          "force",
+          "newton"
+        ],
+        [
+          "energy",
+          "joule"
+        ],
+        [
+          "power",
+          "watt"
+        ],
+        [
+          "pressure",
+          "pascal"
+        ]
+      ],
+      "explanationMm": "force ရဲ့ unit က newton၊ energy က joule၊ power က watt၊ pressure က pascal ဖြစ်ပါတယ်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    }
+  ],
+  "mocks": [
+    {
+      "id": "g12-phy-mock-1",
+      "title": "Grade 12 Physics — Exam-Style Mock 1 (own-written)",
+      "durationMinutes": 180,
+      "questionIds": [
+        "g12-phy-001",
+        "g12-phy-002",
+        "g12-phy-003",
+        "g12-phy-004",
+        "g12-phy-005",
+        "g12-phy-006",
+        "g12-phy-007",
+        "g12-phy-008",
+        "g12-phy-010",
+        "g12-phy-011",
+        "g12-phy-012",
+        "g12-phy-013",
+        "g12-phy-014",
+        "g12-phy-015",
+        "g12-phy-017",
+        "g12-phy-018",
+        "g12-phy-019",
+        "g12-phy-009",
+        "g12-phy-016",
+        "g12-phy-024",
+        "g12-phy-030",
+        "g12-phy-036"
+      ]
+    }
+  ]
+}

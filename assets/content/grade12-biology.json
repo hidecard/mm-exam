@@ -1,0 +1,628 @@
+{
+  "packId": "grade12-biology",
+  "track": "grade12",
+  "subject": "Biology",
+  "subjectMm": "ဇီဝဗေဒ",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "cell",
+      "title": "Cells and Enzymes",
+      "titleMm": "ဆဲလ်နှင့် အင်ဇိုင်း"
+    },
+    {
+      "id": "genetics",
+      "title": "Genetics and Inheritance",
+      "titleMm": "မျိုးရိုးဗီဇနှင့် အမွေဆက်ခံမှု"
+    },
+    {
+      "id": "plant",
+      "title": "Plant Biology",
+      "titleMm": "အပင်ဇီဝဗေဒ"
+    },
+    {
+      "id": "human",
+      "title": "Human Biology",
+      "titleMm": "လူသားဇီဝဗေဒ"
+    },
+    {
+      "id": "ecology",
+      "title": "Ecology",
+      "titleMm": "ဂေဟဗေဒ"
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-bio-01",
+      "chapterId": "cell",
+      "topic": "organelles",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "Which organelle is the main site of aerobic respiration in a eukaryotic cell?",
+      "options": [
+        "Mitochondrion",
+        "Ribosome",
+        "Golgi apparatus",
+        "Nucleus"
+      ],
+      "answer": 0,
+      "explanationMm": "Mitochondrion တွင် aerobic respiration အများစုဖြစ်ပြီး ATP ထုတ်ပေးသောကြောင့် စွမ်းအင်ထုတ်လုပ်ရာနေရာဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-02",
+      "chapterId": "cell",
+      "topic": "membrane",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "A plant cell placed in a very dilute solution usually becomes turgid rather than bursting mainly because of its:",
+      "options": [
+        "Cell wall",
+        "Chloroplast",
+        "Vacuole membrane only",
+        "Cytoplasm"
+      ],
+      "answer": 0,
+      "explanationMm": "Cell wall က ရေဝင်မှုကြောင့် ဖောင်းလာသောဆဲလ်ကို ထိန်းထားပြီး ကွဲထွက်ခြင်းမှ ကာကွယ်ပေးသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-03",
+      "chapterId": "cell",
+      "topic": "enzymes",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "An enzyme works fastest at its optimum temperature. At a much higher temperature its rate falls mainly because:",
+      "options": [
+        "Substrate disappears",
+        "The active site changes shape",
+        "More products form",
+        "pH always rises"
+      ],
+      "answer": 1,
+      "explanationMm": "အပူလွန်လျှင် enzyme ၏ ပုံသဏ္ဍာန်ပျက်ပြီး active site သည် substrate နှင့် မကိုက်တော့ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-04",
+      "chapterId": "genetics",
+      "topic": "inheritance",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "In a cross Aa x Aa, where A is dominant, the expected phenotypic ratio in offspring is:",
+      "options": [
+        "1 dominant : 1 recessive",
+        "All dominant",
+        "3 dominant : 1 recessive",
+        "1 dominant : 3 recessive"
+      ],
+      "answer": 2,
+      "explanationMm": "AA နှင့် Aa များက dominant ပုံစံပြပြီး aa သာ recessive ပြသောကြောင့် ၃:၁ ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-05",
+      "chapterId": "genetics",
+      "topic": "DNA",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "Which base pairs with adenine in DNA?",
+      "options": [
+        "Cytosine",
+        "Guanine",
+        "Uracil",
+        "Thymine"
+      ],
+      "answer": 3,
+      "explanationMm": "DNA တွင် adenine သည် thymine နှင့်၊ cytosine သည် guanine နှင့် တွဲသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-06",
+      "chapterId": "plant",
+      "topic": "photosynthesis",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "Which gas is released as a by-product of photosynthesis?",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "answer": 0,
+      "explanationMm": "Photosynthesis တွင် ရေခွဲရာမှ oxygen ထွက်ပြီး glucose ထုတ်လုပ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-07",
+      "chapterId": "human",
+      "topic": "circulation",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Which blood vessel carries oxygenated blood from the lungs to the heart?",
+      "options": [
+        "Pulmonary artery",
+        "Aorta",
+        "Pulmonary vein",
+        "Vena cava"
+      ],
+      "answer": 2,
+      "explanationMm": "Pulmonary vein က အဆုတ်မှ oxygen ပါသောသွေးကို ဘယ်ဘက် atrium သို့ သယ်ဆောင်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-08",
+      "chapterId": "human",
+      "topic": "digestion",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "Where does most absorption of digested food into the blood occur?",
+      "options": [
+        "Stomach",
+        "Large intestine",
+        "Oesophagus",
+        "Small intestine"
+      ],
+      "answer": 3,
+      "explanationMm": "Small intestine ရှိ villi များက မျက်နှာပြင်ဧရိယာကြီးမားသောကြောင့် စုပ်ယူမှုအများဆုံးဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-09",
+      "chapterId": "ecology",
+      "topic": "food chains",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "In a food chain, organisms that make their own food are called:",
+      "options": [
+        "Producers",
+        "Herbivores",
+        "Decomposers",
+        "Predators"
+      ],
+      "answer": 0,
+      "explanationMm": "Producers များသည် photosynthesis ဖြင့် အစားအစာကိုယ်တိုင်ထုတ်လုပ်ပြီး food chain ၏ အခြေခံဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-10",
+      "chapterId": "ecology",
+      "topic": "nutrient cycles",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Bacteria that convert atmospheric nitrogen into compounds plants can use are carrying out:",
+      "options": [
+        "Denitrification",
+        "Nitrogen fixation",
+        "Respiration",
+        "Fermentation"
+      ],
+      "answer": 1,
+      "explanationMm": "Nitrogen fixation သည် လေထဲ nitrogen ကို အပင်အသုံးပြုနိုင်သော nitrogen compound အဖြစ်ပြောင်းခြင်းဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-11",
+      "chapterId": "cell",
+      "topic": "division",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Which process produces genetically identical daughter cells for growth and repair?",
+      "options": [
+        "Meiosis",
+        "Fertilisation",
+        "Mitosis",
+        "Mutation"
+      ],
+      "answer": 2,
+      "explanationMm": "Mitosis သည် chromosome အရေအတွက်တူညီသော ဆဲလ်နှစ်ခုထုတ်ပြီး ကြီးထွားမှုနှင့် ပြုပြင်မှုအတွက် အရေးပါသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-12",
+      "chapterId": "human",
+      "topic": "nervous system",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "The gap across which a nerve impulse passes chemically between neurones is a:",
+      "options": [
+        "Axon",
+        "Dendrite",
+        "Myelin sheath",
+        "Synapse"
+      ],
+      "answer": 3,
+      "explanationMm": "Synapse တွင် neurotransmitter များက အချက်ပြမှုကို နောက်ဆဲလ်သို့ ကူးပြောင်းပေးသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-13",
+      "chapterId": "plant",
+      "topic": "photosynthesis factors",
+      "difficulty": 2,
+      "type": "mcq_multi",
+      "prompt": "Which TWO factors can limit the rate of photosynthesis?",
+      "options": [
+        "Light intensity",
+        "Oxygen concentration",
+        "Carbon dioxide concentration",
+        "Soil colour"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanationMm": "အလင်းနှင့် carbon dioxide နည်းလျှင် photosynthesis နှေးနိုင်ပြီး oxygen သည် ကန့်သတ်ချက်အဓိက မဟုတ်ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-14",
+      "chapterId": "human",
+      "topic": "blood",
+      "difficulty": 2,
+      "type": "mcq_multi",
+      "prompt": "Which TWO are functions of red blood cells / haemoglobin?",
+      "options": [
+        "Carry oxygen",
+        "Make antibodies",
+        "Help carry carbon dioxide",
+        "Clot blood directly"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanationMm": "Haemoglobin က oxygen ကိုသယ်ပြီး carbon dioxide အချို့ကိုလည်း သယ်ဆောင်ရာတွင် ကူညီသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-15",
+      "chapterId": "cell",
+      "topic": "osmosis",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Osmosis is the movement of water across a partially permeable membrane from a dilute solution to a more concentrated solution.",
+      "answer": true,
+      "explanationMm": "Osmosis တွင် ရေသည် water potential မြင့်ရာမှ နိမ့်ရာသို့ ရွေ့သောကြောင့် ဖော်ပြချက်မှန်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-16",
+      "chapterId": "genetics",
+      "topic": "variation",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "All variation in a species is caused only by the environment.",
+      "answer": false,
+      "explanationMm": "မျိုးရိုးဗီဇကွဲပြားမှုနှင့် ပတ်ဝန်းကျင်နှစ်မျိုးစလုံးက variation ကို ဖြစ်စေနိုင်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-17",
+      "chapterId": "ecology",
+      "topic": "decomposers",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Decomposers help recycle nutrients from dead organisms back into the soil.",
+      "answer": true,
+      "explanationMm": "Decomposer များက သေဆုံးသောသက်ရှိများကို ဖြိုခွဲပြီး အာဟာရဓာတ်များ မြေထဲပြန်ရောက်စေသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-18",
+      "chapterId": "human",
+      "topic": "respiration",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Anaerobic respiration in human muscle produces lactic acid.",
+      "answer": true,
+      "explanationMm": "Oxygen မလုံလောက်သောအခါ ကြွက်သားတွင် lactic acid စုပုံပြီး ပင်ပန်းမှုဖြစ်စေနိုင်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-19",
+      "chapterId": "plant",
+      "topic": "transpiration",
+      "difficulty": 1,
+      "type": "fill_blank",
+      "prompt": "The loss of water vapour from leaves, mainly through stomata, is called _______.",
+      "answer": "transpiration",
+      "acceptedVariants": [
+        "Transpiration"
+      ],
+      "explanationMm": "အရွက်မှ ရေငွေ့ထွက်ခြင်းကို transpiration ဟုခေါ်ပြီး ရေစုပ်တက်မှုကို ကူညီသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-20",
+      "chapterId": "genetics",
+      "topic": "chromosomes",
+      "difficulty": 2,
+      "type": "fill_blank",
+      "prompt": "A section of DNA that codes for a particular protein is called a _______.",
+      "answer": "gene",
+      "acceptedVariants": [
+        "Gene"
+      ],
+      "explanationMm": "Gene တစ်ခုသည် protein တစ်ခုထုတ်လုပ်ရန် ညွှန်ကြားချက်ပါသော DNA အပိုင်းဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-21",
+      "chapterId": "human",
+      "topic": "immunity",
+      "difficulty": 2,
+      "type": "fill_blank",
+      "prompt": "Proteins made by white blood cells that bind to specific antigens are called _______.",
+      "answer": "antibodies",
+      "acceptedVariants": [
+        "antibody",
+        "Antibodies"
+      ],
+      "explanationMm": "Antibody များသည် သီးခြား antigen ကိုမှတ်မိပြီး ချိတ်ဆက်ကာ ပိုးမွှားကို ဖျက်ဆီးရာတွင် ကူညီသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-22",
+      "chapterId": "ecology",
+      "topic": "habitats",
+      "difficulty": 1,
+      "type": "fill_blank",
+      "prompt": "The place where an organism normally lives is its _______.",
+      "answer": "habitat",
+      "acceptedVariants": [
+        "Habitat"
+      ],
+      "explanationMm": "Habitat သည် သက်ရှိတစ်မျိုး ပုံမှန်နေထိုင်ပြီး လိုအပ်ချက်များရရှိသောနေရာဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-23",
+      "chapterId": "cell",
+      "topic": "microscopy",
+      "difficulty": 2,
+      "type": "numeric",
+      "prompt": "A cell image is 20 mm long. The actual cell is 0.02 mm long. What is the magnification (x)?",
+      "answer": 1000,
+      "tolerance": 1,
+      "explanationMm": "Magnification = image size / actual size = 20 / 0.02 = 1000 ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-24",
+      "chapterId": "human",
+      "topic": "organ systems",
+      "difficulty": 1,
+      "type": "matching",
+      "prompt": "Match each organ with its main function.",
+      "pairs": [
+        [
+          "Heart",
+          "Pumps blood"
+        ],
+        [
+          "Lung",
+          "Gas exchange"
+        ],
+        [
+          "Kidney",
+          "Filters waste from blood"
+        ],
+        [
+          "Liver",
+          "Produces bile"
+        ]
+      ],
+      "explanationMm": "နှလုံးက သွေးညှစ်၊ အဆုတ်က gas exchange၊ ကျောက်ကပ်က စွန့်ပစ္စည်းစစ်၊ အသည်းက bile ထုတ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-25",
+      "chapterId": "genetics",
+      "topic": "genetic terms",
+      "difficulty": 2,
+      "type": "matching",
+      "prompt": "Match each term with its meaning.",
+      "pairs": [
+        [
+          "Allele",
+          "A version of a gene"
+        ],
+        [
+          "Genotype",
+          "The alleles an organism has"
+        ],
+        [
+          "Phenotype",
+          "Observable characteristics"
+        ],
+        [
+          "Mutation",
+          "A change in DNA"
+        ]
+      ],
+      "explanationMm": "Allele သည် gene ပုံစံ၊ genotype သည် မျိုးရိုးဗီဇပေါင်းစပ်၊ phenotype သည် ပြင်ပလက္ခဏာဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-26",
+      "chapterId": "plant",
+      "topic": "water transport",
+      "difficulty": 2,
+      "type": "ordering",
+      "prompt": "Put the path of water through a plant in correct order.",
+      "options": [
+        "Leaf stomata",
+        "Root hair",
+        "Stem xylem",
+        "Root cortex"
+      ],
+      "answer": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "explanationMm": "ရေသည် အမြစ်မှ xylem ဖြင့် ပင်စည်နှင့်အရွက်သို့ တက်ပြီး stomata မှ ထွက်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-27",
+      "chapterId": "human",
+      "topic": "digestion order",
+      "difficulty": 1,
+      "type": "ordering",
+      "prompt": "Put these parts of the digestive system in the order food passes through them.",
+      "options": [
+        "Large intestine",
+        "Mouth",
+        "Small intestine",
+        "Stomach"
+      ],
+      "answer": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "explanationMm": "အစားအစာသည် ပါးစပ်၊ အစာအိမ်၊ small intestine၊ large intestine အစဉ်လိုက် သွားသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-28",
+      "chapterId": "ecology",
+      "topic": "population",
+      "difficulty": 3,
+      "type": "passage_set",
+      "prompt": "Based on the passage, what most likely caused the fall in insect numbers?",
+      "passage": "A farmer sprayed a field with insecticide. In the following week, counts of grasshoppers fell sharply, while rainfall and temperature stayed similar to the previous week.",
+      "options": [
+        "A change in rainfall",
+        "The insecticide",
+        "Colder weather",
+        "More grass growth"
+      ],
+      "answer": 1,
+      "explanationMm": "ပိုးသတ်ဆေးသုံးပြီးနောက် အင်းဆက်ကျဆင်းသောကြောင့် ဆေးအကျိုးသက်ရောက်မှုဖြစ်နိုင်ခြေအများဆုံးဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-29",
+      "chapterId": "cell",
+      "topic": "enzyme experiment",
+      "difficulty": 3,
+      "type": "passage_set",
+      "prompt": "Based on the passage, which conclusion is best supported?",
+      "passage": "Starch disappeared in 120 seconds at 20°C, 60 seconds at 30°C, and 35 seconds at 40°C in an amylase experiment.",
+      "options": [
+        "Amylase works slower when warmer",
+        "Amylase worked faster as temperature rose in this range",
+        "Temperature had no effect",
+        "Starch was not digested"
+      ],
+      "answer": 1,
+      "explanationMm": "အပူချိန်မြင့်လာသည်နှင့်အမျှ အချိန်တိုလာသောကြောင့် စမ်းသပ်အတိုင်းအတာအတွင်း enzyme ပိုမြန်လာသည်ဟု ကောက်ချက်ချနိုင်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-30",
+      "chapterId": "plant",
+      "topic": "photosynthesis",
+      "difficulty": 2,
+      "type": "written",
+      "prompt": "Explain how a leaf is adapted for photosynthesis. Give at least three adaptations.",
+      "modelAnswer": "A broad, flat leaf gives a large surface area to absorb light. Chloroplasts in palisade cells near the upper surface capture light. Stomata allow carbon dioxide in and oxygen out, and veins bring water and carry away sugars.",
+      "rubric": [
+        "Large surface area / thin leaf mentioned",
+        "Chloroplasts/chlorophyll mentioned",
+        "Stomata and gas exchange mentioned",
+        "Veins for water/sugar transport mentioned"
+      ],
+      "explanationMm": "အရွက်၏ ပုံသဏ္ဍာန်၊ chloroplast၊ stomata နှင့် သွေးကြောများ၏ လုပ်ဆောင်ချက်ကို ဆက်စပ်ရှင်းပြရမည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-31",
+      "chapterId": "genetics",
+      "topic": "inheritance",
+      "difficulty": 3,
+      "type": "written",
+      "prompt": "Two heterozygous parents (Aa x Aa) have children, where 'a' causes a recessive condition. Explain the possible genotypes and the chance a child shows the condition.",
+      "modelAnswer": "Each parent passes A or a. Offspring genotypes are AA, Aa, Aa and aa in a 1:2:1 ratio. Only aa shows the recessive condition, so the chance for each child is 1 in 4 (25%). Carriers Aa do not show it but can pass on a.",
+      "rubric": [
+        "Gametes A and a from each parent",
+        "Genotypes AA, Aa, aa in 1:2:1",
+        "Only aa shows condition",
+        "25% / 1 in 4 chance stated"
+      ],
+      "explanationMm": "မိဘနှစ်ဦးစလုံးမှ allele ရနိုင်ပုံနှင့် aa သာ လက္ခဏာပြကြောင်း ရှင်းပြရမည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-32",
+      "chapterId": "ecology",
+      "topic": "biodiversity",
+      "difficulty": 2,
+      "type": "written",
+      "prompt": "Explain why maintaining biodiversity is important for an ecosystem and for people.",
+      "modelAnswer": "High biodiversity makes food webs more stable because if one species declines, others can fill roles. It also provides pollination, clean water, medicines, food and genetic variety for crops. Losing species can disrupt these services.",
+      "rubric": [
+        "Stability of food webs/ecosystem",
+        "Ecosystem services such as pollination",
+        "Value to people: food/medicine/genetic variety",
+        "Effect of species loss explained"
+      ],
+      "explanationMm": "ဇီဝမျိုးကွဲများခြင်းက စနစ်တည်ငြိမ်မှုနှင့် လူသားအကျိုးကျေးဇူးများကို ထောက်ပံ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-bio-33",
+      "chapterId": "human",
+      "topic": "homeostasis",
+      "difficulty": 3,
+      "type": "written",
+      "prompt": "Explain how the body keeps blood glucose concentration within a narrow range after a meal.",
+      "modelAnswer": "After a meal blood glucose rises. The pancreas detects this and releases insulin. Insulin makes liver and muscle cells take up glucose and store it as glycogen, lowering blood glucose. If glucose falls too low, glucagon promotes glycogen breakdown.",
+      "rubric": [
+        "Rise after meal detected by pancreas",
+        "Insulin released",
+        "Glucose uptake / glycogen storage",
+        "Glucagon role when glucose is low"
+      ],
+      "explanationMm": "Insulin နှင့် glucagon က ဆန့်ကျင်ဘက်လုပ်ဆောင်ပြီး glucose ကို ထိန်းညှိသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    }
+  ],
+  "mocks": [
+    {
+      "id": "g12-bio-mock-1",
+      "title": "Grade 12 Biology Mock Exam 1 (own-written) — Exam-Style (own-written)",
+      "durationMinutes": 180,
+      "questionIds": [
+        "g12-bio-01",
+        "g12-bio-02",
+        "g12-bio-03",
+        "g12-bio-04",
+        "g12-bio-05",
+        "g12-bio-06",
+        "g12-bio-07",
+        "g12-bio-08",
+        "g12-bio-09",
+        "g12-bio-10",
+        "g12-bio-11",
+        "g12-bio-12",
+        "g12-bio-13",
+        "g12-bio-14",
+        "g12-bio-15",
+        "g12-bio-16",
+        "g12-bio-17",
+        "g12-bio-18",
+        "g12-bio-23",
+        "g12-bio-24",
+        "g12-bio-30",
+        "g12-bio-31"
+      ]
+    }
+  ]
+}

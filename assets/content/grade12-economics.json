@@ -1,0 +1,622 @@
+{
+  "packId": "grade12-economics",
+  "track": "grade12",
+  "subject": "Economics",
+  "subjectMm": "စီးပွားရေးပညာ",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "demand-supply",
+      "title": "Demand, Supply and Equilibrium",
+      "titleMm": "ဝယ်လိုအား၊ ရောင်းလိုအားနှင့် ဟန်ချက်ညီမှု"
+    },
+    {
+      "id": "market",
+      "title": "Markets and Elasticity",
+      "titleMm": "ဈေးကွက်နှင့် ကျုံ့ဆန့်နိုင်မှု"
+    },
+    {
+      "id": "money-banking",
+      "title": "Money and Banking",
+      "titleMm": "ငွေကြေးနှင့် ဘဏ်လုပ်ငန်း"
+    },
+    {
+      "id": "trade",
+      "title": "International Trade",
+      "titleMm": "နိုင်ငံတကာကုန်သွယ်မှု"
+    },
+    {
+      "id": "development",
+      "title": "Growth and Development",
+      "titleMm": "စီးပွားရေးတိုးတက်မှုနှင့် ဖွံ့ဖြိုးမှု"
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-eco-01",
+      "chapterId": "demand-supply",
+      "topic": "demand",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "Other things equal, when the price of a good rises, quantity demanded usually:",
+      "options": [
+        "Rises",
+        "Becomes zero always",
+        "Stays exactly the same",
+        "Falls"
+      ],
+      "answer": 3,
+      "explanationMm": "ဈေးတက်လျှင် ဝယ်လိုအားပမာဏ ပုံမှန်အားဖြင့် ကျဆင်းပြီး demand curve တစ်လျှောက် ရွေ့ခြင်းဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-02",
+      "chapterId": "demand-supply",
+      "topic": "supply",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "A rise in the cost of raw materials will usually shift the supply curve:",
+      "options": [
+        "To the right",
+        "Downward only",
+        "To the left",
+        "It never shifts"
+      ],
+      "answer": 2,
+      "explanationMm": "ကုန်ကြမ်းဈေးတက်လျှင် ထုတ်လုပ်မှုကုန်ကျစရိတ်မြင့်ပြီး supply လျော့ကာ ဘယ်ဘက်သို့ ရွေ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-03",
+      "chapterId": "demand-supply",
+      "topic": "equilibrium",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "At a price above equilibrium, there is usually:",
+      "options": [
+        "A shortage",
+        "A surplus",
+        "No trade at all",
+        "Infinite demand"
+      ],
+      "answer": 1,
+      "explanationMm": "ဈေးမြင့်လွန်းလျှင် supply က demand ထက်များပြီး surplus ဖြစ်ကာ ဈေးကျရန် ဖိအားရှိသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-04",
+      "chapterId": "market",
+      "topic": "market structures",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "A market with one seller and no close substitutes is called:",
+      "options": [
+        "Perfect competition",
+        "Oligopoly",
+        "Monopolistic competition",
+        "Monopoly"
+      ],
+      "answer": 3,
+      "explanationMm": "ရောင်းသူတစ်ဦးတည်းရှိပြီး အစားထိုးစရာမရှိလျှင် monopoly ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-05",
+      "chapterId": "market",
+      "topic": "elasticity",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "If demand is price inelastic, a small price rise will cause quantity demanded to:",
+      "options": [
+        "Fall by a smaller percentage",
+        "Fall by a larger percentage",
+        "Rise",
+        "Fall to zero"
+      ],
+      "answer": 0,
+      "explanationMm": "Inelastic demand တွင် ဈေးပြောင်းလဲမှုရာခိုင်နှုန်းထက် ပမာဏပြောင်းလဲမှုရာခိုင်နှုန်း နည်းသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-06",
+      "chapterId": "money-banking",
+      "topic": "money functions",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "Which is a function of money?",
+      "options": [
+        "Preventing all inflation",
+        "Only decoration",
+        "Store of value",
+        "Replacing production"
+      ],
+      "answer": 2,
+      "explanationMm": "ငွေသည် တန်ဖိုးသိမ်းဆည်းခြင်း၊ ဖလှယ်မှုကြားခံနှင့် တန်ဖိုးတိုင်းတာခြင်းအတွက် အသုံးဝင်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-07",
+      "chapterId": "money-banking",
+      "topic": "central bank",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "A central bank raising interest rates is usually trying to:",
+      "options": [
+        "Increase borrowing",
+        "Abolish banks",
+        "Print unlimited money",
+        "Reduce inflation pressure"
+      ],
+      "answer": 3,
+      "explanationMm": "အတိုးနှုန်းမြှင့်လျှင် ချေးငွေနှင့် သုံးစွဲမှုလျော့ပြီး ငွေကြေးဖောင်းပွမှု ဖိအားကို လျှော့နိုင်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-08",
+      "chapterId": "trade",
+      "topic": "comparative advantage",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Comparative advantage means a country can produce a good:",
+      "options": [
+        "With no resources",
+        "At lower opportunity cost than another country",
+        "Only in larger quantity",
+        "Without workers"
+      ],
+      "answer": 1,
+      "explanationMm": "အခွင့်အလမ်းကုန်ကျစရိတ် နှိုင်းယှဉ်နည်းသော ကုန်ပစ္စည်းတွင် comparative advantage ရှိသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-09",
+      "chapterId": "trade",
+      "topic": "tariffs",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "A tariff on imports is:",
+      "options": [
+        "A tax on imported goods",
+        "A ban on all trade",
+        "A subsidy to exporters",
+        "Free trade"
+      ],
+      "answer": 0,
+      "explanationMm": "Tariff သည် သွင်းကုန်ပေါ် ကောက်ခံသောအခွန်ဖြစ်ပြီး သွင်းကုန်ဈေးကို မြင့်စေနိုင်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-10",
+      "chapterId": "development",
+      "topic": "GDP",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "GDP measures:",
+      "options": [
+        "Only exports",
+        "Total value of final goods and services produced in a country in a period",
+        "Government debt only",
+        "Population size"
+      ],
+      "answer": 1,
+      "explanationMm": "GDP သည် ကာလတစ်ခုအတွင်း နိုင်ငံတွင်း ထုတ်လုပ်သော အပြီးသတ်ကုန်နှင့် ဝန်ဆောင်မှု စုစုပေါင်းတန်ဖိုးဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-11",
+      "chapterId": "development",
+      "topic": "unemployment",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Cyclical unemployment rises mainly when:",
+      "options": [
+        "Workers change jobs briefly",
+        "Technology replaces a skill",
+        "Overall demand in the economy falls",
+        "Season ends"
+      ],
+      "answer": 2,
+      "explanationMm": "စီးပွားရေးကျဆင်းချိန်တွင် စုစုပေါင်းဝယ်လိုအားနည်းပြီး cyclical unemployment မြင့်လာသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-12",
+      "chapterId": "market",
+      "topic": "externalities",
+      "difficulty": 3,
+      "type": "mcq_single",
+      "prompt": "Pollution from a factory that harms nearby residents is an example of:",
+      "options": [
+        "Positive externality",
+        "Public good",
+        "Negative externality",
+        "Economies of scale"
+      ],
+      "answer": 2,
+      "explanationMm": "စက်ရုံက မခံစားရဘဲ အခြားသူများ ထိခိုက်ရသောကုန်ကျစရိတ်သည် negative externality ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-13",
+      "chapterId": "demand-supply",
+      "topic": "demand shifters",
+      "difficulty": 2,
+      "type": "mcq_multi",
+      "prompt": "Which TWO can shift the demand curve for rice to the right?",
+      "options": [
+        "Rise in consumer income (normal good)",
+        "Fall in population",
+        "Rise in population",
+        "Higher price of rice itself"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanationMm": "ဝင်ငွေတိုးခြင်းနှင့် လူဦးရေတိုးခြင်းက ဈေးမပြောင်းဘဲ ဝယ်လိုအားကို တိုးစေနိုင်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-14",
+      "chapterId": "money-banking",
+      "topic": "banking",
+      "difficulty": 2,
+      "type": "mcq_multi",
+      "prompt": "Which TWO are typical functions of commercial banks?",
+      "options": [
+        "Accept deposits",
+        "Set national monetary policy alone",
+        "Lend money",
+        "Print banknotes"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanationMm": "Commercial bank များက အပ်ငွေလက်ခံပြီး ချေးငွေထုတ်ပေးကာ ငွေပေးချေမှုများလည်း ဆောင်ရွက်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-15",
+      "chapterId": "demand-supply",
+      "topic": "scarcity",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Scarcity means resources are limited relative to human wants.",
+      "answer": true,
+      "explanationMm": "အရင်းအမြစ်ကန့်သတ်ချက်ရှိပြီး လူတို့လိုအပ်ချက်က ပိုများသောကြောင့် ရွေးချယ်မှုပြုရသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-16",
+      "chapterId": "trade",
+      "topic": "exports",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Exports are goods and services sold to buyers in other countries.",
+      "answer": true,
+      "explanationMm": "ပြည်ပဝယ်သူများသို့ ရောင်းချသော ကုန်နှင့် ဝန်ဆောင်မှုများကို exports ဟုခေါ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-17",
+      "chapterId": "development",
+      "topic": "inflation",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Inflation means the general level of prices is falling.",
+      "answer": false,
+      "explanationMm": "Inflation သည် ဈေးနှုန်းအဆင့်အတန်း ယေဘုယျမြင့်တက်ခြင်းဖြစ်ပြီး ကျဆင်းခြင်းကို deflation ဟုခေါ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-18",
+      "chapterId": "market",
+      "topic": "opportunity cost",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Opportunity cost is the next best alternative given up when a choice is made.",
+      "answer": true,
+      "explanationMm": "ရွေးချယ်မှုတစ်ခုပြုလျှင် စွန့်လွှတ်လိုက်ရသော အကောင်းဆုံးနောက်ရွေးချယ်မှုသည် opportunity cost ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-19",
+      "chapterId": "demand-supply",
+      "topic": "equilibrium price",
+      "difficulty": 1,
+      "type": "fill_blank",
+      "prompt": "The price at which quantity demanded equals quantity supplied is the _______ price.",
+      "answer": "equilibrium",
+      "acceptedVariants": [
+        "Equilibrium"
+      ],
+      "explanationMm": "Demand နှင့် supply ပမာဏတူညီသောဈေးကို equilibrium price ဟုခေါ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-20",
+      "chapterId": "money-banking",
+      "topic": "inflation",
+      "difficulty": 2,
+      "type": "fill_blank",
+      "prompt": "A sustained rise in the general price level is called _______.",
+      "answer": "inflation",
+      "acceptedVariants": [
+        "Inflation"
+      ],
+      "explanationMm": "ဈေးနှုန်းများ ဆက်တိုက်ယေဘုယျမြင့်တက်ခြင်းကို inflation ဟုခေါ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-21",
+      "chapterId": "development",
+      "topic": "fiscal policy",
+      "difficulty": 2,
+      "type": "fill_blank",
+      "prompt": "Government use of taxation and spending to influence the economy is _______ policy.",
+      "answer": "fiscal",
+      "acceptedVariants": [
+        "Fiscal"
+      ],
+      "explanationMm": "အခွန်နှင့် အစိုးရအသုံးစရိတ်ဖြင့် စီးပွားရေးကို ထိန်းညှိခြင်းသည် fiscal policy ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-22",
+      "chapterId": "trade",
+      "topic": "exchange rate",
+      "difficulty": 2,
+      "type": "fill_blank",
+      "prompt": "The price of one currency in terms of another is the _______ rate.",
+      "answer": "exchange",
+      "acceptedVariants": [
+        "Exchange"
+      ],
+      "explanationMm": "ငွေကြေးတစ်မျိုး၏ တန်ဖိုးကို အခြားငွေကြေးဖြင့် ဖော်ပြခြင်းသည် exchange rate ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-23",
+      "chapterId": "demand-supply",
+      "topic": "profit",
+      "difficulty": 2,
+      "type": "numeric",
+      "prompt": "A shop has revenue 1,200,000 kyat and costs 800,000 kyat. What is profit in kyat?",
+      "answer": 400000,
+      "tolerance": 1,
+      "explanationMm": "Profit = revenue − costs = 1,200,000 − 800,000 = 400,000 ကျပ်ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-24",
+      "chapterId": "market",
+      "topic": "percentage change",
+      "difficulty": 2,
+      "type": "numeric",
+      "prompt": "Price rises from 40 to 50 kyat. What is the percentage increase (%)?",
+      "answer": 25,
+      "tolerance": 0.1,
+      "explanationMm": "တိုးလာမှုမှာ 10 ဖြစ်ပြီး 10/40×100 = 25% ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-25",
+      "chapterId": "money-banking",
+      "topic": "interest",
+      "difficulty": 2,
+      "type": "numeric",
+      "prompt": "Simple interest on 500,000 kyat at 10% per year for 1 year is how many kyat?",
+      "answer": 50000,
+      "tolerance": 1,
+      "explanationMm": "အတိုး = 500,000×10/100×1 = 50,000 ကျပ်ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-26",
+      "chapterId": "demand-supply",
+      "topic": "total revenue",
+      "difficulty": 3,
+      "type": "numeric",
+      "prompt": "A seller sells 200 units at 15 kyat each and total cost is 2,000 kyat. What is profit in kyat?",
+      "answer": 1000,
+      "tolerance": 1,
+      "explanationMm": "Revenue = 200×15 = 3,000; profit = 3,000−2,000 = 1,000 ကျပ်ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-27",
+      "chapterId": "development",
+      "topic": "economic terms",
+      "difficulty": 1,
+      "type": "matching",
+      "prompt": "Match each term with its meaning.",
+      "pairs": [
+        [
+          "GDP",
+          "Value of final output"
+        ],
+        [
+          "Inflation",
+          "General price level rising"
+        ],
+        [
+          "Unemployment",
+          "People able to work but without a job"
+        ],
+        [
+          "Export",
+          "Sold to another country"
+        ]
+      ],
+      "explanationMm": "GDP က ထုတ်လုပ်မှုတန်ဖိုး၊ inflation က ဈေးမြင့်တက်မှု၊ unemployment က အလုပ်မရှိမှုဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-28",
+      "chapterId": "demand-supply",
+      "topic": "shifts",
+      "difficulty": 2,
+      "type": "matching",
+      "prompt": "Match each event with its likely effect.",
+      "pairs": [
+        [
+          "Income rises (normal good)",
+          "Demand shifts right"
+        ],
+        [
+          "Raw material cost rises",
+          "Supply shifts left"
+        ],
+        [
+          "Price of good itself rises",
+          "Movement along demand curve"
+        ],
+        [
+          "Better technology",
+          "Supply shifts right"
+        ]
+      ],
+      "explanationMm": "ဝင်ငွေတိုးလျှင် demand တိုး၊ ကုန်ကြမ်းဈေးတက်လျှင် supply လျော့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-29",
+      "chapterId": "money-banking",
+      "topic": "banking process",
+      "difficulty": 2,
+      "type": "ordering",
+      "prompt": "Put these steps for a bank loan in a sensible order.",
+      "options": [
+        "Repay loan with interest",
+        "Apply for loan",
+        "Bank checks ability to repay",
+        "Bank approves and pays out"
+      ],
+      "answer": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "explanationMm": "လျှောက်ထားခြင်း၊ စစ်ဆေးခြင်း၊ အတည်ပြုခြင်းပြီးမှ ငွေထုတ်ပေးပြီး ပြန်ဆပ်ရသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-30",
+      "chapterId": "development",
+      "topic": "growth",
+      "difficulty": 3,
+      "type": "passage_set",
+      "prompt": "Based on the passage, which conclusion is best supported?",
+      "passage": "A country's GDP grew by 2% in a year while its population grew by 4%.",
+      "options": [
+        "GDP per person likely fell",
+        "GDP per person surely doubled",
+        "Population fell",
+        "Prices must have fallen"
+      ],
+      "answer": 0,
+      "explanationMm": "GDP တိုးသော်လည်း လူဦးရေပိုမြန်စွာတိုးသောကြောင့် တစ်ဦးချင်းဝင်ငွေ ကျဆင်းနိုင်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-31",
+      "chapterId": "demand-supply",
+      "topic": "price controls",
+      "difficulty": 3,
+      "type": "written",
+      "prompt": "Explain possible effects of a government maximum price set below equilibrium for an essential good.",
+      "modelAnswer": "A maximum price below equilibrium raises quantity demanded and lowers quantity supplied, creating a shortage. Some consumers benefit from lower prices if they can buy, but queues, rationing or black markets may appear, and producers may cut quality or supply.",
+      "rubric": [
+        "Shortage explained (demand > supply)",
+        "Benefit to some consumers",
+        "Queues/rationing/black market",
+        "Producer response"
+      ],
+      "explanationMm": "ဈေးထိန်းချုပ်မှုအောက်တွင် demand များပြီး supply နည်းသောကြောင့် shortage ဖြစ်နိုင်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-32",
+      "chapterId": "trade",
+      "topic": "trade benefits and costs",
+      "difficulty": 2,
+      "type": "written",
+      "prompt": "Discuss benefits and possible costs of international trade for a developing country.",
+      "modelAnswer": "Trade lets a country specialise where it has comparative advantage, gain export income, access goods it cannot make efficiently and face competition that can lower prices. Costs can include harm to infant industries, dependence on imports, and job losses in declining sectors, so policies and training may be needed.",
+      "rubric": [
+        "Specialisation/comparative advantage",
+        "Export income / access to goods",
+        "Competition and prices",
+        "Costs: infant industry, dependence or jobs"
+      ],
+      "explanationMm": "ကုန်သွယ်မှုအကျိုးနှင့် ထိခိုက်နိုင်သောကဏ္ဍများကို မျှတစွာ ဆွေးနွေးရမည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-33",
+      "chapterId": "development",
+      "topic": "development indicators",
+      "difficulty": 2,
+      "type": "written",
+      "prompt": "Explain why GDP per person alone may not show the full level of development.",
+      "modelAnswer": "GDP per person is an average and hides inequality. It also ignores health, education, environment, unpaid work and quality of life. Indicators such as life expectancy, literacy and access to clean water give a fuller picture.",
+      "rubric": [
+        "Average hides inequality",
+        "Health/education not captured",
+        "Environment/unpaid work ignored",
+        "Other indicators named"
+      ],
+      "explanationMm": "GDP တစ်ခုတည်းဖြင့် ကျန်းမာရေး၊ ပညာရေးနှင့် မညီမျှမှုကို မမြင်နိုင်ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-eco-34",
+      "chapterId": "money-banking",
+      "topic": "monetary policy",
+      "difficulty": 3,
+      "type": "written",
+      "prompt": "Explain how raising interest rates can reduce inflation, and one drawback.",
+      "modelAnswer": "Higher interest rates make borrowing dearer and saving more attractive, so spending and investment fall, reducing demand pressure on prices. A drawback is slower growth and possibly higher unemployment, and borrowers face higher repayments.",
+      "rubric": [
+        "Borrowing cost rises / saving rises",
+        "Spending/investment falls",
+        "Demand pressure on prices falls",
+        "Drawback: growth/jobs/borrowers"
+      ],
+      "explanationMm": "အတိုးနှုန်းမြှင့်ခြင်းက သုံးစွဲမှုလျှော့သော်လည်း စီးပွားရေးနှေးစေနိုင်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    }
+  ],
+  "mocks": [
+    {
+      "id": "g12-eco-mock-1",
+      "title": "Grade 12 Economics Mock Exam 1 (own-written) — Exam-Style (own-written)",
+      "durationMinutes": 180,
+      "questionIds": [
+        "g12-eco-01",
+        "g12-eco-02",
+        "g12-eco-03",
+        "g12-eco-04",
+        "g12-eco-05",
+        "g12-eco-06",
+        "g12-eco-07",
+        "g12-eco-08",
+        "g12-eco-09",
+        "g12-eco-10",
+        "g12-eco-11",
+        "g12-eco-12",
+        "g12-eco-13",
+        "g12-eco-14",
+        "g12-eco-15",
+        "g12-eco-16",
+        "g12-eco-23",
+        "g12-eco-24",
+        "g12-eco-27",
+        "g12-eco-31",
+        "g12-eco-32"
+      ]
+    }
+  ]
+}

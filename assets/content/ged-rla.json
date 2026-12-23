@@ -1,0 +1,1011 @@
+{
+  "packId": "ged-rla",
+  "track": "ged",
+  "subject": "Reasoning Through Language Arts",
+  "subjectMm": "ဘာသာစကားအနုပညာ ကျိုးကြောင်းဆင်ခြင်ခြင်း",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "rla-reading",
+      "title": "Reading for Meaning",
+      "titleMm": "အဓိပ္ပာယ်အတွက် ဖတ်ရှုခြင်း"
+    },
+    {
+      "id": "rla-argument",
+      "title": "Argument and Evidence",
+      "titleMm": "အဆိုနှင့် အထောက်အထား"
+    },
+    {
+      "id": "rla-grammar",
+      "title": "Grammar and Language Editing",
+      "titleMm": "သဒ္ဒါနှင့် ဘာသာစကား တည်းဖြတ်ခြင်း"
+    },
+    {
+      "id": "rla-extended",
+      "title": "Extended Response",
+      "titleMm": "တိုးချဲ့အဖြေ ရေးသားခြင်း"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ged-rla-001",
+      "chapterId": "rla-reading",
+      "topic": "main idea",
+      "difficulty": 1,
+      "type": "passage_set",
+      "passage": "When the town library extended its evening hours, more than students began to arrive. Parents who worked during the day came to read with their children. Older residents used the quiet rooms to write letters and check community notices. Job seekers practiced on the computers, and a small chess club claimed a corner table every Thursday. The librarian noticed that people stayed longer and borrowed more books. She concluded that the later closing time had not simply added hours; it had turned the library into a shared living room for the whole town.",
+      "prompt": "What is the main idea of the passage?",
+      "options": [
+        "Later hours made the library serve the whole community in new ways.",
+        "The chess club was the library's most popular program for evening visitors.",
+        "Parents should read with their children every evening.",
+        "Computers are more useful than books for job seekers."
+      ],
+      "answer": 0,
+      "explanationMm": "အဖြေမှန်သည် စာပိုဒ်တစ်ခုလုံး၏ အဓိကအချက်ဖြစ်သည်။ ကျန်ရွေးချယ်စရာများမှာ အသေးစိတ်အချက်တစ်ခုတည်းသာ ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-002",
+      "chapterId": "rla-reading",
+      "topic": "inference",
+      "difficulty": 2,
+      "type": "passage_set",
+      "passage": "Mina gripped the ferry rail as the boat pulled away from the dock. For years she had watched this river from her kitchen window, imagining the towns hidden beyond the bend. Now her suitcase stood at her feet, packed with two dresses, a notebook, and the map her brother had drawn. She was frightened, but when the ferryman asked if she wanted to turn back, she shook her head and smiled. The shore behind her grew smaller, and for the first time the distance felt like a beginning rather than a loss.",
+      "prompt": "What can the reader infer about Mina?",
+      "options": [
+        "She regrets packing so few clothes.",
+        "She is nervous but determined to start a new chapter.",
+        "She plans to return home the same day after visiting the next town.",
+        "She dislikes traveling by boat."
+      ],
+      "answer": 1,
+      "explanationMm": "Mina ကြောက်နေသော်လည်း ပြန်မလှည့်ဘဲ ပြုံးပြသည်မှာ စိတ်ပိုင်းဖြတ်ထားကြောင်း ပြသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-003",
+      "chapterId": "rla-reading",
+      "topic": "cause and effect",
+      "difficulty": 1,
+      "type": "passage_set",
+      "passage": "Students at Riverdale School planted tomatoes, beans, and herbs in a garden behind the cafeteria. At first, many students refused to taste the vegetables served at lunch. After they watered the plants, pulled weeds, and harvested the first tomatoes themselves, their attitudes changed. The cafeteria reported that salad servings doubled within a month. Teachers also used the garden for science lessons about soil and weather. The project showed that when students help grow food, they become more willing to eat it and to learn how it grows.",
+      "prompt": "Why did salad servings increase?",
+      "options": [
+        "The cafeteria lowered the price of salads.",
+        "Teachers required every student to eat salad.",
+        "Students who helped grow the vegetables became more willing to eat them.",
+        "The garden produced more food than the cafeteria needed for student lunches."
+      ],
+      "answer": 2,
+      "explanationMm": "စာပိုဒ်တွင် ကျောင်းသားများ ကိုယ်တိုင်စိုက်ပျိုးပြီးနောက် စားလိုစိတ် တိုးလာသည်ဟု တိုက်ရိုက်ဖော်ပြထားသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-004",
+      "chapterId": "rla-reading",
+      "topic": "theme",
+      "difficulty": 2,
+      "type": "passage_set",
+      "passage": "Every night for forty years, Elias climbed the lighthouse stairs and lit the lamp, even when no ships were expected. Storms rattled the windows, and fog sometimes swallowed the light only steps from the tower. Still he polished the glass, checked the oil, and wrote the weather in his logbook. When a young assistant asked why he bothered on empty nights, Elias replied, 'A light is not only for the ships we see. It is a promise to the ones we cannot.' He then handed the assistant the logbook and began the climb again.",
+      "prompt": "What theme does the passage develop?",
+      "options": [
+        "Old buildings should be replaced with new technology.",
+        "Storms make travel at sea impossible.",
+        "Young people learn best by asking questions.",
+        "Faithful duty matters even when no one is watching."
+      ],
+      "answer": 3,
+      "explanationMm": "Elias ၏ စကားနှင့် အပြုအမူသည် မမြင်ရသူများအတွက်ပါ တာဝန်ကျေပွန်မှုကို ပြသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-005",
+      "chapterId": "rla-reading",
+      "topic": "supporting detail",
+      "difficulty": 1,
+      "type": "passage_set",
+      "passage": "Recycling an aluminum can saves a surprising amount of energy. Making a new can from raw material requires mining, transporting, and heating ore at very high temperatures. Recycling an old can skips most of those steps. Experts estimate that the energy saved by recycling one can could power a television for several hours. Aluminum also can be recycled again and again without losing quality. For these reasons, many cities ask residents to separate cans from other trash and place them in marked bins for collection each week.",
+      "prompt": "Which detail best supports the claim that recycling aluminum saves energy?",
+      "options": [
+        "Recycling skips mining and high-temperature heating needed for new cans.",
+        "Cities collect bins once a week.",
+        "Aluminum cans are light to carry.",
+        "Residents separate cans from other trash and place them in marked bins weekly."
+      ],
+      "answer": 0,
+      "explanationMm": "သတ္တုတူးခြင်းနှင့် အပူပေးခြင်းအဆင့်များ ကျော်လွန်နိုင်ခြင်းက စွမ်းအင်ချွေတာမှုကို တိုက်ရိုက်ထောက်ခံသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-006",
+      "chapterId": "rla-reading",
+      "topic": "vocabulary in context",
+      "difficulty": 2,
+      "type": "passage_set",
+      "passage": "Grandmother never measured anything when she cooked. A pinch of salt, a handful of rice, a splash of oil — these were her units. When Lila asked for the recipe, Grandmother laughed and said the dish was 'in her hands, not on paper.' Lila began watching closely, writing down each movement and tasting at every step. By winter, her soup tasted almost like Grandmother's. The recipe notebook she created was imperfect, but it preserved something precious: a way of cooking that might otherwise have disappeared with the hands that knew it best.",
+      "prompt": "As used in the passage, what does 'preserved' most nearly mean?",
+      "options": [
+        "cooked slowly",
+        "kept from being lost",
+        "measured carefully",
+        "served to guests"
+      ],
+      "answer": 1,
+      "explanationMm": "မှတ်စုစာအုပ်က ချက်နည်းမပျောက်အောင် ထိန်းသိမ်းထားသောကြောင့် preserved သည် မပျောက်အောင် သိမ်းခြင်းဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-007",
+      "chapterId": "rla-argument",
+      "topic": "evidence",
+      "difficulty": 2,
+      "type": "passage_set",
+      "passage": "City officials argue that adding more buses will reduce traffic downtown. Their strongest evidence comes from a trial last spring, when two new bus routes carried thousands of riders each week and car trips into the center fell noticeably. Critics reply that buses themselves take up road space and that the trial happened during school holidays. Supporters answer that one full bus can replace dozens of cars, so road space per passenger drops sharply. Both sides agree on one point: the city should measure results carefully before making the new routes permanent.",
+      "prompt": "Which evidence best supports the officials' argument?",
+      "options": [
+        "Critics noted the trial occurred during school holidays, when traffic is lighter.",
+        "Both sides want careful measurement.",
+        "During the trial, new routes carried many riders and car trips fell.",
+        "Buses take up road space downtown."
+      ],
+      "answer": 2,
+      "explanationMm": "စမ်းသပ်ကာလတွင် ခရီးသည်များပြီး ကားခရီး လျော့ကျသည်မှာ အဆိုကို ထောက်ခံသော အထောက်အထားဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-008",
+      "chapterId": "rla-reading",
+      "topic": "mood",
+      "difficulty": 2,
+      "type": "passage_set",
+      "passage": "The trail narrowed as Jonah climbed above the tree line. Wind pushed at his jacket, and loose stones clicked under his boots. Below him, the valley lay in shadow, its river a thin silver thread. He had expected to feel triumphant at the ridge, but instead a quiet awe settled over him. The mountains did not care whether he reached the top. They had stood here long before him and would stand long after. Jonah sat down, drank some water, and watched clouds move slowly across the peaks.",
+      "prompt": "What mood does the passage create?",
+      "options": [
+        "anger and frustration",
+        "joyful celebration",
+        "fear of being lost",
+        "quiet awe and humility"
+      ],
+      "answer": 3,
+      "explanationMm": "တောင်များရှေ့တွင် Jonah ၏ ခံစားချက်မှာ တိတ်ဆိတ်သော အံ့ဩမှုနှင့် နှိမ့်ချမှုဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-009",
+      "chapterId": "rla-reading",
+      "topic": "conclusion",
+      "difficulty": 2,
+      "type": "passage_set",
+      "passage": "Researchers asked two groups of students to study the same word list. One group studied for three hours in a single evening. The other group studied for one hour on three separate days. A week later, both groups took the same test. The second group remembered far more words, even though total study time was equal. The researchers concluded that spreading practice over several days helps memory more than one long session, because the brain strengthens connections each time it revisits material after a break.",
+      "prompt": "What conclusion do the researchers draw?",
+      "options": [
+        "Spreading study over days improves memory more than one long session.",
+        "Students should study only word lists.",
+        "Three hours is too long for any student to study in a single evening session.",
+        "Tests should be given one week after studying."
+      ],
+      "answer": 0,
+      "explanationMm": "စုစုပေါင်းအချိန်တူသော်လည်း ရက်ခွဲလေ့လာသောအုပ်စုက ပိုမှတ်မိသောကြောင့် ထိုကောက်ချက်မှန်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-010",
+      "chapterId": "rla-reading",
+      "topic": "conflict",
+      "difficulty": 1,
+      "type": "passage_set",
+      "passage": "Tomas had swept the bakery floor for a year, hoping the owner would teach him to bake. Each morning he watched the older bakers shape loaves, but whenever he asked to try, the owner said, 'Not yet. Watch first.' One dawn, a baker called in sick and the ovens stood cold with customers already lining up outside. The owner looked at Tomas, then at the flour-dusted bench. 'Show me what watching taught you,' she said. Tomas rolled up his sleeves, his hands shaking only a little, and reached for the dough.",
+      "prompt": "What is Tomas's main conflict in the passage?",
+      "options": [
+        "He dislikes sweeping the bakery floor.",
+        "He wants a chance to bake but must wait for the owner's trust.",
+        "Customers are angry about waiting outside while the bakery ovens stay cold.",
+        "The ovens are broken and cannot be heated."
+      ],
+      "answer": 1,
+      "explanationMm": "Tomas ၏ ပြဿနာမှာ မုန့်ဖုတ်ခွင့်ရရန် ပိုင်ရှင်၏ ယုံကြည်မှုကို စောင့်နေရခြင်းဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-011",
+      "chapterId": "rla-argument",
+      "topic": "author's purpose",
+      "difficulty": 1,
+      "type": "passage_set",
+      "passage": "Turn off the tap while you brush your teeth. Fix the dripping faucet in the kitchen. Water your garden early in the morning, before the sun steals moisture from the soil. These small steps may seem minor, but a household that follows them can save thousands of liters each year. Our town's reservoir is lower than it has been in a decade, and every household shares responsibility for what remains. Saving water is not only about bills; it is about making sure there is enough for everyone next summer.",
+      "prompt": "What is the author's main purpose?",
+      "options": [
+        "To explain how reservoirs are built and how towns store water for dry months.",
+        "To describe a morning gardening routine.",
+        "To persuade readers to save water through small daily actions.",
+        "To compare water bills between households."
+      ],
+      "answer": 2,
+      "explanationMm": "အမိန့်ပေးဟန်ဖြင့် ရေးထားပြီး ရေချွေတာရန် တိုက်တွန်းခြင်းက အဓိကရည်ရွယ်ချက်ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-012",
+      "chapterId": "rla-reading",
+      "topic": "tone",
+      "difficulty": 2,
+      "type": "passage_set",
+      "passage": "Dear Ana, I found your scarf in the hallway closet today, the blue one with the frayed edge. It still smells faintly of the soap you used last winter. I meant to mail it to you, but instead I wore it to the market, and for an hour the town felt the way it did when you lived here — ordinary and somehow brighter. Write soon and tell me about your new street, your work, everything. I miss you in the small moments most of all. With love, your sister Mara.",
+      "prompt": "How would you describe the tone of the letter?",
+      "options": [
+        "angry and accusing",
+        "formal and distant",
+        "humorous and careless",
+        "warm and longing"
+      ],
+      "answer": 3,
+      "explanationMm": "ပဝါအကြောင်းနှင့် လွမ်းဆွတ်မှုဖော်ပြချက်များက နွေးထွေးပြီး လွမ်းသောလေသံကို ပြသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-013",
+      "chapterId": "rla-argument",
+      "topic": "claim and support",
+      "difficulty": 2,
+      "type": "passage_set",
+      "passage": "Apprenticeships offer young workers something classrooms alone cannot: practice under real conditions. An apprentice electrician, for example, learns safety rules in a course but also learns how experienced workers solve unexpected problems on a job site. Employers benefit too, because they can train workers in the exact skills their business needs. Critics worry that apprentices earn less at first, which is true, but many finish with a recognized qualification and a job already waiting. For students who learn best by doing, an apprenticeship can be a direct road into skilled work.",
+      "prompt": "Which statement best expresses the author's claim?",
+      "options": [
+        "Apprenticeships are a valuable path into skilled work, especially for hands-on learners.",
+        "Classrooms have no value for young workers.",
+        "Employers should pay apprentices the highest wages.",
+        "Electricians face more danger than other workers."
+      ],
+      "answer": 0,
+      "explanationMm": "စာရေးသူ၏ အဓိကအဆိုမှာ လက်တွေ့လေ့လာသူများအတွက် သင်တန်းသားစနစ် တန်ဖိုးရှိခြင်းဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-014",
+      "chapterId": "rla-reading",
+      "topic": "inference",
+      "difficulty": 2,
+      "type": "passage_set",
+      "passage": "The storm arrived after midnight. Wind tore at the barn roof, and rain hammered the windows of the farmhouse. In the morning, the family found the old apple tree split down the middle, one half leaning over the fence. Father stood looking at it for a long time. Then he fetched his saw. 'We will plant two where this one stood,' he said. By noon, the children were digging holes in the wet earth, and Mother had set the fallen branches aside for firewood. Nothing was wasted, and nothing was only mourned.",
+      "prompt": "What does the family's response to the fallen tree show?",
+      "options": [
+        "They blame the storm for ruining the farm and orchard.",
+        "They turn a loss into useful, hopeful action.",
+        "They plan to move away from the farm.",
+        "They ignore the damage completely."
+      ],
+      "answer": 1,
+      "explanationMm": "အပင်အသစ်စိုက်ခြင်းနှင့် ထင်းအဖြစ်သုံးခြင်းက ဆုံးရှုံးမှုကို အကျိုးရှိစွာ ပြောင်းလဲခြင်းကို ပြသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-015",
+      "chapterId": "rla-argument",
+      "topic": "counterargument",
+      "difficulty": 3,
+      "type": "passage_set",
+      "passage": "Some museum directors fear that free admission days will crowd galleries and reduce income. A recent experiment suggests otherwise. When one city museum opened free on the first Sunday of each month, attendance tripled, yet the gift shop and cafe earned more than on ordinary Sundays. Many visitors were first-timers who later returned as paying members. Crowds were real, but timed tickets kept rooms comfortable. The experiment indicates that free days, managed well, can widen a museum's audience without emptying its budget — and may even strengthen both.",
+      "prompt": "How does the author respond to the directors' fear about income?",
+      "options": [
+        "Free days should be offered every day, even if galleries crowd and income falls.",
+        "Crowds prove that museums are too small.",
+        "Free days raised shop and cafe earnings and brought future members.",
+        "Gift shops matter more than galleries."
+      ],
+      "answer": 2,
+      "explanationMm": "အခမဲ့ရက်တွင် ရောင်းအားတိုးပြီး အဖွဲ့ဝင်အသစ်များ ရလာသည်မှာ ဝင်ငွေစိုးရိမ်မှုကို ပြန်လည်ချေပသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-016",
+      "chapterId": "rla-reading",
+      "topic": "character trait",
+      "difficulty": 1,
+      "type": "passage_set",
+      "passage": "Every morning before school, Priya practiced the violin in the kitchen while her mother made tea. The difficult passage in her recital piece kept tripping her fingers. She slowed it down, played two notes at a time, and marked the hard measures with a pencil. Some mornings she wanted to quit, but she set a timer for twenty minutes and stayed until it rang. On the night of the recital, the passage flowed smoothly. Priya bowed, smiling, knowing the ease the audience heard had been built one stubborn morning at a time.",
+      "prompt": "Which trait best describes Priya?",
+      "options": [
+        "careless",
+        "shy",
+        "impatient",
+        "persistent"
+      ],
+      "answer": 3,
+      "explanationMm": "ခက်ခဲသောအပိုင်းကို နေ့တိုင်း စနစ်တကျ လေ့ကျင့်ခြင်းက ဇွဲရှိမှုကို ပြသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-017",
+      "chapterId": "rla-argument",
+      "topic": "evidence",
+      "difficulty": 3,
+      "type": "passage_set",
+      "passage": "On hot afternoons, streets lined with trees can feel several degrees cooler than bare streets nearby. Shade keeps pavement from storing heat, and leaves release moisture into the air, cooling their surroundings. A study of one city found that neighborhoods with dense tree cover had fewer heat-related hospital visits during a summer heat wave. Planting trees is not a complete answer to rising temperatures, but it is a practical step that also cleans the air and gives birds a home. Cities that plant and protect trees invest in their residents' health.",
+      "prompt": "Which evidence best supports the claim that trees protect health?",
+      "options": [
+        "Neighborhoods with dense tree cover had fewer heat-related hospital visits.",
+        "Birds make homes in city trees.",
+        "Pavement stores heat on sunny days.",
+        "Planting trees is a practical step for cities."
+      ],
+      "answer": 0,
+      "explanationMm": "ဆေးရုံတက်ရမှု လျော့နည်းခြင်းက ကျန်းမာရေးအကျိုးကို တိုက်ရိုက်ပြသော အထောက်အထားဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-018",
+      "chapterId": "rla-reading",
+      "topic": "main idea",
+      "difficulty": 2,
+      "type": "passage_set",
+      "passage": "The little bookstore on Harbor Street survived when larger shops around it closed. Its owner knew customers by name and kept a shelf of recommendations written by local readers. Schoolchildren did homework at the back table, and on rainy evenings the shop hosted poetry readings that drew neighbors in from the wet streets. Prices were not always the lowest, but people returned because the store felt like theirs. In a town changing quickly, the bookstore endured by offering something no warehouse could ship: belonging.",
+      "prompt": "What is the main idea of the passage?",
+      "options": [
+        "Bookstores should host poetry readings every evening.",
+        "The bookstore survived by giving the community a sense of belonging.",
+        "Large shops always close in small towns.",
+        "Low prices are the only reason customers return."
+      ],
+      "answer": 1,
+      "explanationMm": "စာအုပ်ဆိုင်သည် အသိုင်းအဝိုင်း၏ ပိုင်ဆိုင်မှုခံစားချက်ကြောင့် ရှင်သန်သည်မှာ အဓိကအချက်ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-019",
+      "chapterId": "rla-extended",
+      "topic": "school start times",
+      "difficulty": 2,
+      "type": "written",
+      "passage": "Source A: Supporters of later school start times point to research on teenage sleep. Adolescents naturally fall asleep later at night and struggle to wake early, so an 8:00 start can leave many students sleep-deprived. Schools that moved start times later reported better attendance and fewer students falling asleep in class. Source B: Opponents argue that later starts complicate family schedules and after-school activities. Buses must be rescheduled, sports practices end after dark in winter, and students with jobs lose working hours. They say discipline and earlier bedtimes, not schedule changes, are the real solution.",
+      "prompt": "Write an essay analyzing both arguments. Which position is better supported by evidence? Use specific details from both sources to support your answer.",
+      "modelAnswer": "Sample structure: Introduction stating which argument is better supported and why. Body paragraph 1: summarize Source A's evidence (teen sleep patterns, attendance results) and explain why it is strong. Body paragraph 2: fairly present Source B's concerns (buses, sports, jobs), then evaluate whether they outweigh the evidence or can be solved. Conclusion: restate judgment based on quality of evidence, not personal preference alone.",
+      "rubric": [
+        "States a clear position on which argument is better supported",
+        "Uses specific evidence from both sources, not only one",
+        "Explains why the chosen evidence is stronger (reasoning, not just summary)",
+        "Organizes ideas into introduction, body paragraphs, and conclusion",
+        "Uses clear sentences, correct grammar, and appropriate transitions",
+        "Self-check only: this essay is not auto-marked; compare your draft with the model structure and rubric."
+      ],
+      "explanationMm": "ဤသည်မှာ ကိုယ်တိုင်စစ်ဆေးရန် မေးခွန်းဖြစ်သည်။ အလိုအလျောက် အမှတ်မပေးပါ။ မိမိအဖြေကို စံဖွဲ့စည်းပုံနှင့် rubric နှင့် နှိုင်းယှဉ်စစ်ဆေးပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-020",
+      "chapterId": "rla-extended",
+      "topic": "plastic bag bans",
+      "difficulty": 2,
+      "type": "written",
+      "passage": "Source A: Towns that banned single-use plastic bags report cleaner streets and waterways. Shoppers quickly adapted by bringing reusable bags, and stores saved money by ordering fewer disposable bags. Supporters say the ban is a small change with visible results. Source B: Critics argue that bans burden low-income shoppers who forget reusable bags and must pay for alternatives. They also note that paper bags and thicker plastic bags carry their own environmental costs, so the ban may shift the problem rather than solve it.",
+      "prompt": "Write an essay analyzing both arguments. Which position is better supported by evidence? Use specific details from both sources to support your answer.",
+      "modelAnswer": "Sample structure: Introduction with a clear judgment. Body paragraph 1: present the stronger side's evidence (cleaner streets, shopper adaptation, store savings, or the burden and substitution costs) and explain its strength. Body paragraph 2: address the opposing argument fairly and show its limits or strengths. Conclusion: restate which argument the evidence supports more convincingly.",
+      "rubric": [
+        "States a clear position on which argument is better supported",
+        "Uses specific evidence from both sources",
+        "Analyzes the quality of evidence instead of only summarizing",
+        "Acknowledges and responds to the opposing argument",
+        "Organizes ideas clearly with transitions between paragraphs",
+        "Self-check only: this essay is not auto-marked; compare your draft with the model structure and rubric."
+      ],
+      "explanationMm": "ဤသည်မှာ ကိုယ်တိုင်စစ်ဆေးရန် မေးခွန်းဖြစ်သည်။ အလိုအလျောက် အမှတ်မပေးပါ။ မိမိအဖြေကို စံဖွဲ့စည်းပုံနှင့် rubric နှင့် နှိုင်းယှဉ်စစ်ဆေးပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-021",
+      "chapterId": "rla-extended",
+      "topic": "homework",
+      "difficulty": 3,
+      "type": "written",
+      "passage": "Source A: Teachers who assign regular homework say practice outside class helps students remember lessons and builds independent study habits. Short, focused assignments let students discover what they do not understand before a test. Source B: Other educators argue that heavy homework crowds out sleep, family time, and reading for pleasure, especially for younger children. They cite studies finding little academic benefit from large amounts of homework in elementary grades and suggest quality matters far more than quantity.",
+      "prompt": "Write an essay analyzing both arguments. Which position is better supported by evidence? Use specific details from both sources to support your answer.",
+      "modelAnswer": "Sample structure: Introduction judging which argument is better supported. Body paragraph 1: explain one side's evidence (practice and study habits, or sleep and limited benefit for young children) with source details. Body paragraph 2: evaluate the other side, noting where its evidence is strong or weak and for which ages. Conclusion: final judgment tied to the evidence presented.",
+      "rubric": [
+        "States a clear position on which argument is better supported",
+        "Uses specific evidence from both sources",
+        "Distinguishes evidence from opinion in each source",
+        "Organizes ideas into introduction, body paragraphs, and conclusion",
+        "Uses clear sentences and correct conventions",
+        "Self-check only: this essay is not auto-marked; compare your draft with the model structure and rubric."
+      ],
+      "explanationMm": "ဤသည်မှာ ကိုယ်တိုင်စစ်ဆေးရန် မေးခွန်းဖြစ်သည်။ အလိုအလျောက် အမှတ်မပေးပါ။ မိမိအဖြေကို စံဖွဲ့စည်းပုံနှင့် rubric နှင့် နှိုင်းယှဉ်စစ်ဆေးပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-022",
+      "chapterId": "rla-grammar",
+      "topic": "subject-verb agreement",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "The list of supplies are on the desk.",
+        "The list of supplies were on the desk.",
+        "The list of supplies is on the desk.",
+        "The list of supplies be on the desk."
+      ],
+      "answer": 2,
+      "explanationMm": "အဓိကနာမ် list သည် ဧကဝစနဖြစ်သောကြောင့် is သုံးရသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-023",
+      "chapterId": "rla-grammar",
+      "topic": "pronoun case",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "Between you and I, the plan needs work.",
+        "Between you and myself, the plan needs work.",
+        "Between yourself and I, the plan needs work.",
+        "Between you and me, the plan needs work."
+      ],
+      "answer": 3,
+      "explanationMm": "between ၏နောက်တွင် object pronoun me သုံးရသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-024",
+      "chapterId": "rla-grammar",
+      "topic": "comma use",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Choose the sentence with correct punctuation.",
+      "options": [
+        "After the meeting ended, we went home.",
+        "After the meeting ended we, went home.",
+        "After, the meeting ended we went home.",
+        "After the meeting, ended we went home."
+      ],
+      "answer": 0,
+      "explanationMm": "အဖွင့်အပိုင်းနောက်တွင် comma ထားရသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-025",
+      "chapterId": "rla-grammar",
+      "topic": "apostrophe",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "The childrens toys are in the box.",
+        "The children's toys are in the box.",
+        "The childrens' toys are in the box.",
+        "The children's toy's are in the box."
+      ],
+      "answer": 1,
+      "explanationMm": "children သည် ပုံမှန်မဟုတ်သော ဗဟုဝစနဖြစ်ပြီး children's ဟု ရေးရသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-026",
+      "chapterId": "rla-grammar",
+      "topic": "parallel structure",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Choose the sentence with correct parallel structure.",
+      "options": [
+        "She enjoys reading, writing, and to draw.",
+        "She enjoys to read, writing, and drawing.",
+        "She enjoys reading, writing, and drawing.",
+        "She enjoys read, writing, and drawing."
+      ],
+      "answer": 2,
+      "explanationMm": "စာရင်းထဲရှိ ကြိယာပုံစံများ တူညီရမည် — reading, writing, drawing။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-027",
+      "chapterId": "rla-grammar",
+      "topic": "sentence fragment",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Which is a complete sentence?",
+      "options": [
+        "Because the road was icy.",
+        "Drivers slowing down on the icy road.",
+        "The icy road near the bridge.",
+        "Because the road was icy, drivers slowed down."
+      ],
+      "answer": 3,
+      "explanationMm": "အကြောင်းပြအပိုင်းနှင့် အဓိကအပိုင်း နှစ်ခုလုံးပါမှ ပြည့်စုံသောဝါကျဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-028",
+      "chapterId": "rla-grammar",
+      "topic": "run-on sentence",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Choose the correctly punctuated sentence.",
+      "options": [
+        "The rain stopped; the game continued.",
+        "The rain stopped the game continued.",
+        "The rain stopped, the game continued.",
+        "The rain stopped the game, continued."
+      ],
+      "answer": 0,
+      "explanationMm": "လွတ်လပ်သောအပိုင်းနှစ်ခုကို semicolon ဖြင့် ဆက်နိုင်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-029",
+      "chapterId": "rla-grammar",
+      "topic": "modifier placement",
+      "difficulty": 3,
+      "type": "mcq_single",
+      "prompt": "Choose the clearest sentence.",
+      "options": [
+        "Walking to school, a rainbow was seen by the children.",
+        "Walking to school, the children saw a rainbow.",
+        "The children saw a rainbow walking to school.",
+        "A rainbow walking to school was seen by the children."
+      ],
+      "answer": 1,
+      "explanationMm": "walking to school သည် children ကို ဖော်ပြသောကြောင့် ၎င်းတို့နှင့် နီးကပ်စွာ ထားရသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-030",
+      "chapterId": "rla-grammar",
+      "topic": "verb tense",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "Yesterday, she writes a letter to her friend.",
+        "Yesterday, she write a letter to her friend.",
+        "Yesterday, she wrote a letter to her friend.",
+        "Yesterday, she writing a letter to her friend."
+      ],
+      "answer": 2,
+      "explanationMm": "yesterday သည် အတိတ်ကိုပြသောကြောင့် wrote သုံးရသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-031",
+      "chapterId": "rla-grammar",
+      "topic": "capitalization",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "Choose the sentence with correct capitalization.",
+      "options": [
+        "We visited the Museum in april.",
+        "we visited the museum in April.",
+        "We visited the museum in april.",
+        "We visited the museum in April."
+      ],
+      "answer": 3,
+      "explanationMm": "လအမည်များကို စာလုံးအကြီးဖြင့် စရသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-032",
+      "chapterId": "rla-grammar",
+      "topic": "word choice",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Choose the correct word: The medicine had a positive ___ on his health.",
+      "options": [
+        "effect",
+        "affect",
+        "effort",
+        "afford"
+      ],
+      "answer": 0,
+      "explanationMm": "effect သည် နာမ်ဖြစ်ပြီး ရလဒ်ကို ဆိုလိုသည်။ affect သည် ကြိယာဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-033",
+      "chapterId": "rla-grammar",
+      "topic": "word choice",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "There house is bigger than ours.",
+        "Their house is bigger than ours.",
+        "They're house is bigger than ours.",
+        "Their house is bigger then ours."
+      ],
+      "answer": 1,
+      "explanationMm": "ပိုင်ဆိုင်မှုပြရန် their သုံးရပြီး နှိုင်းယှဉ်ရာတွင် than သုံးရသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-034",
+      "chapterId": "rla-reading",
+      "topic": "vocabulary in context",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "'The manager gave a brief summary.' Brief most nearly means:",
+      "options": [
+        "detailed",
+        "angry",
+        "short",
+        "confusing"
+      ],
+      "answer": 2,
+      "explanationMm": "brief summary ဆိုသည်မှာ တိုတောင်းသော အကျဉ်းချုပ်ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-035",
+      "chapterId": "rla-reading",
+      "topic": "vocabulary in context",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "'She was reluctant to speak in public.' Reluctant most nearly means:",
+      "options": [
+        "eager",
+        "prepared",
+        "proud",
+        "unwilling"
+      ],
+      "answer": 3,
+      "explanationMm": "reluctant သည် မလုပ်လိုသော သဘောကို ဆိုလိုသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-036",
+      "chapterId": "rla-argument",
+      "topic": "fact vs opinion",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "Which statement is an opinion?",
+      "options": [
+        "Chocolate ice cream tastes better than vanilla.",
+        "Water freezes at 0 degrees Celsius.",
+        "The library opens at nine in the morning.",
+        "A triangle has three sides."
+      ],
+      "answer": 0,
+      "explanationMm": "အရသာအကြောင်း ပြောခြင်းသည် ကိုယ်ပိုင်အမြင်ဖြစ်သည်။ ကျန်သည်များမှာ စစ်ဆေးနိုင်သော အချက်များဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-037",
+      "chapterId": "rla-argument",
+      "topic": "relevant evidence",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Claim: Regular exercise improves mood. Which evidence is most relevant?",
+      "options": [
+        "Many people own running shoes.",
+        "A study found adults who walked daily reported less stress.",
+        "Gyms are popular in large cities.",
+        "Exercise equipment can be expensive."
+      ],
+      "answer": 1,
+      "explanationMm": "နေ့တိုင်းလမ်းလျှောက်သူများ စိတ်ဖိစီးမှုနည်းသည်မှာ အဆိုနှင့် တိုက်ရိုက်ဆိုင်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-038",
+      "chapterId": "rla-argument",
+      "topic": "logical fallacy",
+      "difficulty": 3,
+      "type": "mcq_single",
+      "prompt": "'Everyone is buying this phone, so it must be the best.' This argument is weak because it:",
+      "options": [
+        "uses too many statistics",
+        "mentions a specific product",
+        "relies on popularity instead of evidence of quality",
+        "is too short to understand"
+      ],
+      "answer": 2,
+      "explanationMm": "လူကြိုက်များခြင်းသည် အရည်အသွေးကောင်းကြောင်း အထောက်အထား မဟုတ်ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-039",
+      "chapterId": "rla-grammar",
+      "topic": "pronoun agreement",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "Each student should bring their notebooks.",
+        "Each students should bring his or her notebook.",
+        "Each student should bring them notebook.",
+        "Each student should bring his or her notebook."
+      ],
+      "answer": 3,
+      "explanationMm": "each student သည် ဧကဝစနဖြစ်သောကြောင့် his or her နှင့် ကိုက်ညီသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-040",
+      "chapterId": "rla-grammar",
+      "topic": "comparative",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "This road is wider than that one.",
+        "This road is more wider than that one.",
+        "This road is widest than that one.",
+        "This road is wide than that one."
+      ],
+      "answer": 0,
+      "explanationMm": "နှိုင်းယှဉ်ပုံစံမှာ wider ဖြစ်ပြီး more ထပ်မထည့်ရပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-041",
+      "chapterId": "rla-reading",
+      "topic": "text structure",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "A passage explains a problem, then describes several solutions. Its structure is:",
+      "options": [
+        "chronological order",
+        "problem and solution",
+        "compare and contrast",
+        "cause and effect only"
+      ],
+      "answer": 1,
+      "explanationMm": "ပြဿနာပြီးနောက် ဖြေရှင်းနည်းများ ဖော်ပြခြင်းမှာ problem-solution ပုံစံဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-042",
+      "chapterId": "rla-grammar",
+      "topic": "verb form",
+      "difficulty": 1,
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: She ___ to school every day. (go)",
+      "answer": "goes",
+      "acceptedVariants": [
+        "go's",
+        "going to"
+      ],
+      "explanationMm": "she နှင့်တွဲလျှင် ကြိယာတွင် -es ထည့်ရသည် — goes။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-043",
+      "chapterId": "rla-grammar",
+      "topic": "past tense",
+      "difficulty": 1,
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: They ___ a movie last night. (watch)",
+      "answer": "watched",
+      "acceptedVariants": [
+        "watching"
+      ],
+      "explanationMm": "last night သည် အတိတ်ဖြစ်သောကြောင့် watched သုံးရသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-044",
+      "chapterId": "rla-grammar",
+      "topic": "preposition",
+      "difficulty": 1,
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: The keys are ___ the table.",
+      "answer": "on",
+      "acceptedVariants": [
+        "upon"
+      ],
+      "explanationMm": "စားပွဲပေါ်တွင်ရှိခြင်းကို on ဖြင့် ဖော်ပြသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-045",
+      "chapterId": "rla-grammar",
+      "topic": "article",
+      "difficulty": 2,
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: He is ___ honest man.",
+      "answer": "an",
+      "acceptedVariants": [
+        "a"
+      ],
+      "explanationMm": "honest သည် သရသံဖြင့် စသောကြောင့် an သုံးရသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-046",
+      "chapterId": "rla-grammar",
+      "topic": "plural",
+      "difficulty": 1,
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: Two ___ were playing in the park. (child)",
+      "answer": "children",
+      "acceptedVariants": [
+        "kids"
+      ],
+      "explanationMm": "child ၏ ဗဟုဝစနမှာ children ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-047",
+      "chapterId": "rla-grammar",
+      "topic": "comparative",
+      "difficulty": 2,
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: Today is ___ than yesterday. (hot)",
+      "answer": "hotter",
+      "acceptedVariants": [
+        "more hot"
+      ],
+      "explanationMm": "တစ်လုံးတည်းသော နာမဝိသေသနတွင် -er ထည့်ပြီး t ကို နှစ်လုံးရေးရသည် — hotter။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-048",
+      "chapterId": "rla-grammar",
+      "topic": "parts of speech",
+      "difficulty": 2,
+      "type": "mcq_multi",
+      "prompt": "Which words are verbs? Select all that apply.",
+      "options": [
+        "run",
+        "quickly",
+        "write",
+        "happy"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanationMm": "run နှင့် write သည် ကြိယာများဖြစ်သည်။ quickly သည် ကြိယာဝိသေသန၊ happy သည် နာမဝိသေသနဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-049",
+      "chapterId": "rla-argument",
+      "topic": "strong evidence",
+      "difficulty": 2,
+      "type": "mcq_multi",
+      "prompt": "Which are examples of strong evidence? Select all that apply.",
+      "options": [
+        "A peer-reviewed study",
+        "A celebrity's opinion",
+        "Official statistics",
+        "A rumor"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanationMm": "သုတေသနနှင့် တရားဝင်စာရင်းအင်းများသည် ခိုင်မာသော အထောက်အထားဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-050",
+      "chapterId": "rla-reading",
+      "topic": "reading skills",
+      "difficulty": 3,
+      "type": "mcq_multi",
+      "prompt": "Which strategies help when reading a difficult passage? Select all that apply.",
+      "options": [
+        "Rereading key sentences",
+        "Skipping every hard word forever",
+        "Summarizing each paragraph",
+        "Guessing without checking the text"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanationMm": "ပြန်ဖတ်ခြင်းနှင့် အကျဉ်းချုပ်ခြင်းသည် နားလည်မှုကို ကူညီသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-051",
+      "chapterId": "rla-grammar",
+      "topic": "sentence types",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "True or false: A complete sentence needs a subject and a verb.",
+      "answer": true,
+      "explanationMm": "မှန်သည်။ ပြည့်စုံသောဝါကျတွင် subject နှင့် verb ပါရမည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-052",
+      "chapterId": "rla-argument",
+      "topic": "opinion",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "True or false: An opinion can be proven true or false with facts alone.",
+      "answer": false,
+      "explanationMm": "မှားသည်။ အမြင်သည် ကိုယ်ပိုင်ခံစားချက်ဖြစ်ပြီး အချက်အလက်ဖြင့်သာ သက်သေမပြနိုင်ပါ။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-053",
+      "chapterId": "rla-reading",
+      "topic": "vocabulary",
+      "difficulty": 1,
+      "type": "matching",
+      "prompt": "Match each word with its meaning.",
+      "pairs": [
+        [
+          "ancient",
+          "very old"
+        ],
+        [
+          "rapid",
+          "fast"
+        ],
+        [
+          "fragile",
+          "easily broken"
+        ],
+        [
+          "generous",
+          "willing to give"
+        ]
+      ],
+      "explanationMm": "ancient=ရှေးဟောင်း၊ rapid=မြန်ဆန်၊ fragile=ကျိုးလွယ်၊ generous=ရက်ရောသော ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "ged-rla-054",
+      "chapterId": "rla-reading",
+      "topic": "paragraph order",
+      "difficulty": 2,
+      "type": "ordering",
+      "prompt": "Put the sentences in the correct order to form a paragraph.",
+      "options": [
+        "Finally, she served the soup to her guests.",
+        "First, she washed and chopped the vegetables.",
+        "Then, she simmered everything in a large pot.",
+        "Next, she added water and spices."
+      ],
+      "answer": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "explanationMm": "First, Next, Then, Finally ဟူသော အစဉ်အတိုင်း စီရမည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    }
+  ],
+  "mocks": [
+    {
+      "id": "ged-rla-mock-1",
+      "title": "GED RLA Mock Exam 1 — Exam-Style (own-written)",
+      "durationMinutes": 150,
+      "questionIds": [
+        "ged-rla-001",
+        "ged-rla-002",
+        "ged-rla-003",
+        "ged-rla-004",
+        "ged-rla-005",
+        "ged-rla-006",
+        "ged-rla-007",
+        "ged-rla-008",
+        "ged-rla-009",
+        "ged-rla-010",
+        "ged-rla-011",
+        "ged-rla-012",
+        "ged-rla-019",
+        "ged-rla-022",
+        "ged-rla-023",
+        "ged-rla-024",
+        "ged-rla-025",
+        "ged-rla-026",
+        "ged-rla-027",
+        "ged-rla-028",
+        "ged-rla-029",
+        "ged-rla-030",
+        "ged-rla-031",
+        "ged-rla-032",
+        "ged-rla-033",
+        "ged-rla-042",
+        "ged-rla-043",
+        "ged-rla-044",
+        "ged-rla-048",
+        "ged-rla-053"
+      ]
+    }
+  ]
+}

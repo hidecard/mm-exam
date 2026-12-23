@@ -1,0 +1,640 @@
+{
+  "packId": "grade12-geography",
+  "track": "grade12",
+  "subject": "Geography",
+  "subjectMm": "ပထဝီဝင်",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "physical",
+      "title": "Physical Geography",
+      "titleMm": "သဘာဝပထဝီဝင်"
+    },
+    {
+      "id": "myanmar",
+      "title": "Geography of Myanmar",
+      "titleMm": "မြန်မာနိုင်ငံ ပထဝီဝင်"
+    },
+    {
+      "id": "climate",
+      "title": "Weather and Climate",
+      "titleMm": "မိုးလေဝသနှင့် ရာသီဥတု"
+    },
+    {
+      "id": "population",
+      "title": "Population and Settlement",
+      "titleMm": "လူဦးရေနှင့် အခြေချနေထိုင်မှု"
+    },
+    {
+      "id": "resources",
+      "title": "Resources and Environment",
+      "titleMm": "အရင်းအမြစ်နှင့် ပတ်ဝန်းကျင်"
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-geo-01",
+      "chapterId": "physical",
+      "topic": "rivers",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "The flat land beside a river that may flood is called a:",
+      "options": [
+        "Floodplain",
+        "Delta",
+        "Cliff",
+        "Watershed between two river basins"
+      ],
+      "answer": 0,
+      "explanationMm": "မြစ်ဘေးရှိ ရေလွှမ်းနိုင်သော မြေပြန့်ကို floodplain ဟုခေါ်ပြီး မြေဆီလွှာ စုပုံနိုင်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-02",
+      "chapterId": "physical",
+      "topic": "tectonics",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Most earthquakes and volcanoes occur:",
+      "options": [
+        "Along plate boundaries",
+        "In the middle of continents only",
+        "Only under oceans",
+        "At the poles"
+      ],
+      "answer": 0,
+      "explanationMm": "Plate များ ထိတွေ့ရွေ့လျားသောနေရာများတွင် ငလျင်နှင့် မီးတောင်များ အများဆုံးဖြစ်တတ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-03",
+      "chapterId": "physical",
+      "topic": "weathering",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Freeze-thaw weathering mainly breaks rock because water in cracks:",
+      "options": [
+        "Evaporates",
+        "Dissolves rock quickly",
+        "Expands when it freezes",
+        "Becomes acidic always"
+      ],
+      "answer": 2,
+      "explanationMm": "အက်ကြောင်းထဲ ရေခဲသောအခါ ထုထည်ကြီးလာပြီး ကျောက်ကို ဖိအားပေးကာ ကွဲစေသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-04",
+      "chapterId": "myanmar",
+      "topic": "rivers",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "Which is Myanmar's longest river, flowing from north to south to the Andaman Sea?",
+      "options": [
+        "Thanlwin through Shan State",
+        "Chindwin",
+        "Ayeyarwady",
+        "Sittaung"
+      ],
+      "answer": 2,
+      "explanationMm": "ဧရာဝတီမြစ်သည် မြန်မာနိုင်ငံ၏ အရှည်ဆုံးမြစ်ဖြစ်ပြီး မြောက်မှတောင်သို့ စီးဆင်းသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-05",
+      "chapterId": "myanmar",
+      "topic": "regions",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "The Ayeyarwady Delta is especially important for growing:",
+      "options": [
+        "Wheat only",
+        "Tea",
+        "Rubber only",
+        "Rice"
+      ],
+      "answer": 3,
+      "explanationMm": "မြစ်ဝကျွန်းပေါ်ဒေသသည် မြေပြန့်နှင့် ရေပေါများသောကြောင့် စပါးစိုက်ပျိုးရန် အရေးပါသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-06",
+      "chapterId": "climate",
+      "topic": "monsoon",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Myanmar's rainy season is mainly linked to:",
+      "options": [
+        "Southwest monsoon winds",
+        "Polar winds",
+        "Trade winds from the east only",
+        "No seasonal winds"
+      ],
+      "answer": 0,
+      "explanationMm": "အနောက်တောင်မုတ်သုံလေသည် ပင်လယ်မှ အစိုဓာတ်သယ်လာပြီး မိုးရာသီကို ဖြစ်စေသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-07",
+      "chapterId": "climate",
+      "topic": "climate graphs",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "A climate graph usually shows monthly:",
+      "options": [
+        "Population and household income by district",
+        "Earthquakes",
+        "Exports and imports",
+        "Temperature and rainfall"
+      ],
+      "answer": 3,
+      "explanationMm": "ရာသီဥတုဂရပ်တွင် လအလိုက် အပူချိန်နှင့် မိုးရေချိန်ကို ပြသလေ့ရှိသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-08",
+      "chapterId": "population",
+      "topic": "migration",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "People moving from villages to a city for jobs is an example of:",
+      "options": [
+        "International migration only",
+        "Seasonal tourism",
+        "Emigration abroad",
+        "Rural-to-urban migration"
+      ],
+      "answer": 3,
+      "explanationMm": "အလုပ်အကိုင်အတွက် ကျေးလက်မှ မြို့သို့ ပြောင်းရွှေ့ခြင်းသည် rural-to-urban migration ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-09",
+      "chapterId": "population",
+      "topic": "density",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "Population density is calculated as:",
+      "options": [
+        "Area divided by population",
+        "Births minus deaths",
+        "Population divided by land area",
+        "Population multiplied by area"
+      ],
+      "answer": 2,
+      "explanationMm": "လူဦးရေသိပ်သည်းဆ = လူဦးရေ / မြေဧရိယာ ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-10",
+      "chapterId": "resources",
+      "topic": "renewable",
+      "difficulty": 1,
+      "type": "mcq_single",
+      "prompt": "Which is a renewable resource when managed well?",
+      "options": [
+        "Coal",
+        "Natural gas from offshore fields",
+        "Solar energy",
+        "Oil"
+      ],
+      "answer": 2,
+      "explanationMm": "နေရောင်ခြည်စွမ်းအင်သည် ကုန်ဆုံးမသွားဘဲ ပြန်လည်အသုံးပြုနိုင်သော အရင်းအမြစ်ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-11",
+      "chapterId": "resources",
+      "topic": "deforestation",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "Deforestation on steep slopes most directly increases risk of:",
+      "options": [
+        "Tsunami",
+        "Soil erosion and landslides",
+        "Volcanoes",
+        "Earthquakes"
+      ],
+      "answer": 1,
+      "explanationMm": "သစ်ပင်အမြစ်များမရှိလျှင် မြေဆီလွှာတိုက်စားမှုနှင့် မြေပြိုမှု ပိုဖြစ်နိုင်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-12",
+      "chapterId": "physical",
+      "topic": "coasts",
+      "difficulty": 2,
+      "type": "mcq_single",
+      "prompt": "A delta forms where a river:",
+      "options": [
+        "Flows uphill",
+        "Drops sediment as it enters the sea",
+        "Freezes",
+        "Disappears underground"
+      ],
+      "answer": 1,
+      "explanationMm": "မြစ်သည် ပင်လယ်သို့ဝင်သောအခါ အနည်အနှစ်များ စုပုံပြီး မြစ်ဝကျွန်းပေါ် ဖြစ်လာသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-13",
+      "chapterId": "climate",
+      "topic": "climate factors",
+      "difficulty": 2,
+      "type": "mcq_multi",
+      "prompt": "Which TWO factors strongly influence a place's climate?",
+      "options": [
+        "Latitude",
+        "Distance from the sea",
+        "Name of the country",
+        "Colour of buildings"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanationMm": "လတ္တီတွဒ်နှင့် ပင်လယ်နှင့်နီးကပ်မှုက အပူချိန်နှင့် မိုးရွာမှုကို သက်ရောက်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-14",
+      "chapterId": "population",
+      "topic": "urbanisation",
+      "difficulty": 2,
+      "type": "mcq_multi",
+      "prompt": "Which TWO are common push factors for leaving a rural area?",
+      "options": [
+        "Lack of jobs",
+        "Better hospitals in the city",
+        "Poor services",
+        "Higher city wages"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanationMm": "အလုပ်ရှားပါးမှုနှင့် ဝန်ဆောင်မှုနည်းပါးမှုက လူများကို ထွက်ခွာရန် တွန်းအားပေးသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-15",
+      "chapterId": "myanmar",
+      "topic": "geography",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Myanmar has a coastline on the Bay of Bengal and the Andaman Sea.",
+      "answer": true,
+      "explanationMm": "မြန်မာနိုင်ငံသည် ဘင်္ဂလားပင်လယ်အော်နှင့် အန္ဒာမန်ပင်လယ်တို့နှင့် ထိစပ်သော ကမ်းရိုးတန်းရှိသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-16",
+      "chapterId": "physical",
+      "topic": "equator",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Places near the Equator generally receive strong sunlight through the year.",
+      "answer": true,
+      "explanationMm": "အီကွေတာအနီးဒေသများသည် နေရောင်ခြည် တိုက်ရိုက်နီးပါး ရရှိသောကြောင့် ပူလေ့ရှိသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-17",
+      "chapterId": "climate",
+      "topic": "weather vs climate",
+      "difficulty": 2,
+      "type": "true_false",
+      "prompt": "Weather and climate mean exactly the same thing.",
+      "answer": false,
+      "explanationMm": "Weather သည် နေ့စဉ်အခြေအနေဖြစ်ပြီး climate သည် နှစ်များစွာ ပျမ်းမျှပုံစံဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-18",
+      "chapterId": "resources",
+      "topic": "water",
+      "difficulty": 1,
+      "type": "true_false",
+      "prompt": "Groundwater can be recharged by rain soaking into the soil.",
+      "answer": true,
+      "explanationMm": "မိုးရေစိမ့်ဝင်မှုက မြေအောက်ရေကို ပြန်လည်ဖြည့်တင်းပေးသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-19",
+      "chapterId": "physical",
+      "topic": "maps",
+      "difficulty": 1,
+      "type": "fill_blank",
+      "prompt": "Lines joining places of equal height on a map are called _______ lines.",
+      "answer": "contour",
+      "acceptedVariants": [
+        "Contour"
+      ],
+      "explanationMm": "အမြင့်တူသောနေရာများကို ဆက်သွယ်သောမျဉ်းများကို contour lines ဟုခေါ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-20",
+      "chapterId": "climate",
+      "topic": "seasons",
+      "difficulty": 1,
+      "type": "fill_blank",
+      "prompt": "The seasonal wind system bringing heavy rain to Myanmar in mid-year is the _______.",
+      "answer": "monsoon",
+      "acceptedVariants": [
+        "Monsoon",
+        "southwest monsoon"
+      ],
+      "explanationMm": "မုတ်သုံလေသည် ရာသီအလိုက် ဦးတည်ချက်ပြောင်းပြီး မိုးများစွာ သယ်လာသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-21",
+      "chapterId": "population",
+      "topic": "birth rate",
+      "difficulty": 2,
+      "type": "fill_blank",
+      "prompt": "The number of births per 1,000 people per year is the _______ rate.",
+      "answer": "birth",
+      "acceptedVariants": [
+        "Birth"
+      ],
+      "explanationMm": "လူ ၁၀၀၀ လျှင် တစ်နှစ်အတွင်း မွေးဖွားမှုအရေအတွက်သည် birth rate ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-22",
+      "chapterId": "myanmar",
+      "topic": "capital",
+      "difficulty": 1,
+      "type": "fill_blank",
+      "prompt": "The capital city of Myanmar is _______.",
+      "answer": "Naypyidaw",
+      "acceptedVariants": [
+        "Nay Pyi Taw",
+        "Naypyidaw"
+      ],
+      "explanationMm": "မြန်မာနိုင်ငံ၏ မြို့တော်သည် နေပြည်တော်ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-23",
+      "chapterId": "population",
+      "topic": "density calculation",
+      "difficulty": 2,
+      "type": "numeric",
+      "prompt": "A district has 60,000 people living on 300 square kilometres. What is population density (people per sq km)?",
+      "answer": 200,
+      "tolerance": 0.1,
+      "explanationMm": "သိပ်သည်းဆ = 60,000 / 300 = 200 ဦး/စတုရန်းကီလိုမီတာ ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-24",
+      "chapterId": "climate",
+      "topic": "rainfall",
+      "difficulty": 2,
+      "type": "numeric",
+      "prompt": "Monthly rainfall values are 100 mm, 150 mm and 200 mm. What is the mean monthly rainfall in mm?",
+      "answer": 150,
+      "tolerance": 0.1,
+      "explanationMm": "ပျမ်းမျှ = (100+150+200)/3 = 150 mm ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-25",
+      "chapterId": "physical",
+      "topic": "landforms",
+      "difficulty": 1,
+      "type": "matching",
+      "prompt": "Match each landform with its description.",
+      "pairs": [
+        [
+          "Delta",
+          "Sediment at a river mouth"
+        ],
+        [
+          "Valley",
+          "Low land between hills"
+        ],
+        [
+          "Plateau",
+          "High flat land"
+        ],
+        [
+          "Bay",
+          "Sea curving into land"
+        ]
+      ],
+      "explanationMm": "Delta သည် မြစ်ဝအနည်စု၊ valley သည် မြစ်ကြား၊ plateau သည် မြင့်သောမြေပြန့်ဖြစ်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-26",
+      "chapterId": "myanmar",
+      "topic": "places",
+      "difficulty": 2,
+      "type": "matching",
+      "prompt": "Match each Myanmar place/feature with a description.",
+      "pairs": [
+        [
+          "Yangon",
+          "Major port city"
+        ],
+        [
+          "Mandalay",
+          "City in central Myanmar"
+        ],
+        [
+          "Shan Plateau",
+          "Highland in the east"
+        ],
+        [
+          "Ayeyarwady Delta",
+          "Low rice-growing region"
+        ]
+      ],
+      "explanationMm": "ရန်ကုန်သည် ဆိပ်ကမ်းမြို့ကြီး၊ မန္တလေးသည် အလယ်ပိုင်းမြို့၊ ရှမ်းကုန်းပြင်မြင့်သည် အရှေ့ပိုင်းတွင်ရှိသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-27",
+      "chapterId": "physical",
+      "topic": "water cycle",
+      "difficulty": 1,
+      "type": "ordering",
+      "prompt": "Put the water cycle stages in a sensible order starting from the sea.",
+      "options": [
+        "Rain falls",
+        "Water evaporates from sea",
+        "River flows to sea",
+        "Clouds form"
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "explanationMm": "ရေငွေ့ပျံ၊ တိမ်ဖြစ်၊ မိုးရွာ၊ မြစ်မှပင်လယ်သို့ ပြန်စီးသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-28",
+      "chapterId": "resources",
+      "topic": "farming",
+      "difficulty": 2,
+      "type": "ordering",
+      "prompt": "Put these rice-growing steps in order.",
+      "options": [
+        "Harvest",
+        "Prepare seedlings",
+        "Transplant into field",
+        "Grow and weed"
+      ],
+      "answer": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "explanationMm": "ပျိုးထောင်၊ စိုက်ပျိုး၊ ကြီးထွားစောင့်ရှောက်၊ ရိတ်သိမ်းရသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-29",
+      "chapterId": "climate",
+      "topic": "climate data",
+      "difficulty": 3,
+      "type": "passage_set",
+      "prompt": "Based on the passage, which description best fits this place?",
+      "passage": "A town is hot all year. Almost all its rain falls from June to September, and the other months are dry.",
+      "options": [
+        "Rain evenly all year",
+        "A distinct wet season and dry season",
+        "Cold winters with snow",
+        "No rain at all"
+      ],
+      "answer": 1,
+      "explanationMm": "မိုးသည် လအနည်းငယ်တွင်သာ စုပုံရွာပြီး ကျန်လများခြောက်သွေ့သောကြောင့် ရာသီခွဲခြားမှုရှင်းသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-30",
+      "chapterId": "population",
+      "topic": "urban growth",
+      "difficulty": 3,
+      "type": "passage_set",
+      "prompt": "Based on the passage, what is a likely challenge for the city?",
+      "passage": "A city's population doubled in 15 years as people arrived for factory jobs, while housing construction grew slowly.",
+      "options": [
+        "A surplus of empty housing in the city centre",
+        "Pressure on housing and services",
+        "Falling demand for water",
+        "No need for transport"
+      ],
+      "answer": 1,
+      "explanationMm": "လူဦးရေမြန်စွာတိုးလျှင် အိမ်ရာ၊ ရေနှင့် သယ်ယူပို့ဆောင်ရေးအပေါ် ဖိအားများလာနိုင်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-31",
+      "chapterId": "myanmar",
+      "topic": "rivers and livelihoods",
+      "difficulty": 2,
+      "type": "written",
+      "prompt": "Explain how the Ayeyarwady River supports livelihoods in Myanmar.",
+      "modelAnswer": "The river provides water for irrigation and rice farming, fish for food and income, and a transport route for goods and people. Its delta's fertile sediment supports farming. Flooding can also damage homes and crops, so management matters.",
+      "rubric": [
+        "Irrigation/farming",
+        "Fishing/food/income",
+        "Transport",
+        "Delta sediment and/or flood risk"
+      ],
+      "explanationMm": "မြစ်ရေသည် စိုက်ပျိုးရေး၊ ငါးဖမ်းနှင့် သယ်ယူပို့ဆောင်ရေးကို ထောက်ပံ့သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-32",
+      "chapterId": "climate",
+      "topic": "monsoon and farming",
+      "difficulty": 2,
+      "type": "written",
+      "prompt": "Explain why the timing of the monsoon matters for farmers.",
+      "modelAnswer": "Farmers plan sowing around expected rains. If the monsoon is late or weak, seedlings may lack water and yields fall. Very heavy rain can flood fields and damage crops. Reliable forecasts and irrigation help reduce risk.",
+      "rubric": [
+        "Sowing planned around rains",
+        "Late/weak monsoon effect",
+        "Heavy rain/flood effect",
+        "Forecasts or irrigation as response"
+      ],
+      "explanationMm": "မုတ်သုံရောက်ချိန်က စိုက်ပျိုးချိန်နှင့် အထွက်နှုန်းကို တိုက်ရိုက်သက်ရောက်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-33",
+      "chapterId": "population",
+      "topic": "urbanisation",
+      "difficulty": 3,
+      "type": "written",
+      "prompt": "Discuss benefits and problems of rapid urbanisation.",
+      "modelAnswer": "Cities offer jobs, education, health care and services, and can raise incomes. Rapid growth can strain housing, water, sanitation, transport and jobs, leading to informal settlements and pollution if planning and investment do not keep pace.",
+      "rubric": [
+        "Jobs/services benefits",
+        "Income/opportunity",
+        "Housing/services strain",
+        "Pollution/informal settlements or planning need"
+      ],
+      "explanationMm": "မြို့ပြတိုးတက်မှုအကျိုးနှင့်အတူ အခြေခံဝန်ဆောင်မှုဖိအားများလည်း ရှိသည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    },
+    {
+      "id": "g12-geo-34",
+      "chapterId": "resources",
+      "topic": "resource management",
+      "difficulty": 2,
+      "type": "written",
+      "prompt": "Explain ways a community can use forest resources sustainably.",
+      "modelAnswer": "Sustainable use includes replanting trees, protecting young trees, harvesting only part of the forest in rotation, preventing illegal logging and fires, and using alternatives for fuel. Local involvement helps rules work and protects soil, water and wildlife.",
+      "rubric": [
+        "Replanting/protection",
+        "Controlled/rotational harvesting",
+        "Prevent illegal logging/fire",
+        "Benefits to soil/water/wildlife or community role"
+      ],
+      "explanationMm": "သစ်တောကို ပြန်စိုက်ခြင်းနှင့် ထိန်းချုပ်ခုတ်ယူခြင်းဖြင့် ရေရှည်သုံးနိုင်သည်။",
+      "lessonUrl": "https://www.atuthin.com/"
+    }
+  ],
+  "mocks": [
+    {
+      "id": "g12-geo-mock-1",
+      "title": "Grade 12 Geography Mock Exam 1 (own-written) — Exam-Style (own-written)",
+      "durationMinutes": 180,
+      "questionIds": [
+        "g12-geo-01",
+        "g12-geo-02",
+        "g12-geo-03",
+        "g12-geo-04",
+        "g12-geo-05",
+        "g12-geo-06",
+        "g12-geo-07",
+        "g12-geo-08",
+        "g12-geo-09",
+        "g12-geo-10",
+        "g12-geo-11",
+        "g12-geo-12",
+        "g12-geo-13",
+        "g12-geo-14",
+        "g12-geo-15",
+        "g12-geo-16",
+        "g12-geo-23",
+        "g12-geo-25",
+        "g12-geo-29",
+        "g12-geo-31",
+        "g12-geo-32"
+      ]
+    }
+  ]
+}

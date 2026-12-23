@@ -1,0 +1,17 @@
+{
+  "packs": [
+    "ged-mathematical-reasoning.json",
+    "ged-rla.json",
+    "ged-science.json",
+    "ged-social-studies.json",
+    "grade12-biology.json",
+    "grade12-chemistry.json",
+    "grade12-economics.json",
+    "grade12-english.json",
+    "grade12-geography.json",
+    "grade12-history.json",
+    "grade12-mathematics.json",
+    "grade12-myanmar.json",
+    "grade12-physics.json"
+  ]
+}
