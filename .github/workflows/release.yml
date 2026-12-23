@@ -1,0 +1,112 @@
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag
+        required: true
+        default: v0.1.0
+
+permissions:
+  contents: write
+
+jobs:
+  build-android:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.35.7
+      - run: flutter config --jdk-dir="$JAVA_HOME"
+      - run: flutter pub get
+      - run: flutter build apk --release
+      - run: cp build/app/outputs/flutter-apk/app-release.apk mm-exam-${{ inputs.tag }}-android.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-android
+          path: mm-exam-${{ inputs.tag }}-android.apk
+
+  build-windows:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.35.7
+      - run: flutter pub get
+      - run: flutter build windows --release
+      - shell: pwsh
+        run: Compress-Archive -Path build/windows/x64/runner/Release/* -DestinationPath mm-exam-${{ inputs.tag }}-windows.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-windows
+          path: mm-exam-${{ inputs.tag }}-windows.zip
+
+  build-macos:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.35.7
+      - run: flutter pub get
+      - name: Repair CocoaPods on runner
+        run: |
+          sudo gem uninstall cocoapods -a -x || true
+          sudo gem install cocoapods --no-document
+          pod --version
+      - run: flutter build macos --release
+      - run: cd build/macos/Build/Products/Release && ditto -c -k --sequesterRsrc --keepParent *.app $GITHUB_WORKSPACE/mm-exam-${{ inputs.tag }}-macos.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-macos
+          path: mm-exam-${{ inputs.tag }}-macos.zip
+
+  publish:
+    needs: [build-android, build-windows, build-macos]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ inputs.tag }}
+          name: Mm Exam ${{ inputs.tag }}
+          files: dist/*
+          body: |
+            ## Mm Exam ${{ inputs.tag }}
+
+            Offline GED + Grade 12 mock exam app with Burmese explanations.
+            No account, no internet needed. Android, Windows, macOS.
+
+            ### What's inside
+            - GED (Mathematical Reasoning, RLA, Science, Social Studies) and
+              Grade 12 (Myanmar, English, Mathematics, Physics, Chemistry,
+              Biology, Economics, Geography, History) tracks
+            - 615 own-written practice questions with Burmese explanations
+            - Timed mock exams with question palette, flag and bookmark
+            - Practice mode with instant checking and AtuThin lesson links
+            - Wrong-question book with spaced repetition (1/3/7/14 days)
+            - Study plan with exam-date countdown and streak
+            - Burmese UI with English toggle, dark mode follows system
+
+            ### Honest notes (V1 starter)
+            - Mocks are exam-style subsets, shorter than real papers
+            - Grade 12 written answers and the GED essay use model-answer +
+              rubric self-check, never auto-marked
+            - Score prediction is an estimate, not a pass guarantee
+            - Licence keys are a placeholder in this build; do not sell yet
+            - Not yet verified on a real phone by the author
+
+            Learn free lessons at https://www.atuthin.com/
