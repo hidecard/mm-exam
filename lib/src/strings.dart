@@ -1,0 +1,90 @@
+/// Burmese (default) / English UI strings.
+class S {
+  final bool mm;
+  const S(this.mm);
+  String t(String mmText, String en) => mm ? mmText : en;
+
+  String get appName => 'Mm Exam';
+  String get home => t('ပင်မ', 'Home');
+  String get wrongBook => t('အမှားစာအုပ်', 'Wrong Book');
+  String get studyPlan => t('လေ့လာမှုအစီအစဉ်', 'Study Plan');
+  String get licence => t('Lifetime ဖွင့်ရန်', 'Lifetime Unlock');
+  String get loading => t('ဖွင့်နေသည်…', 'Loading…');
+  String get mockExam => t('Mock စာမေးပွဲ', 'Mock Exam');
+  String get practice => t('လေ့ကျင့်ရန်', 'Practice');
+  String get start => t('စရန်', 'Start');
+  String get submit => t('အဖြေတင်ရန်', 'Submit');
+  String get check => t('အဖြေစစ်ရန်', 'Check answer');
+  String get next => t('နောက်တစ်ခု', 'Next');
+  String get previous => t('နောက်သို့', 'Previous');
+  String get flag => t('မှတ်ထားရန်', 'Flag');
+  String get explanation => t('ရှင်းလင်းချက်', 'Explanation');
+  String get correct => t('မှန်ပါတယ်', 'Correct');
+  String get incorrect => t('မှားပါတယ်', 'Not correct');
+  String get contentComing => t('မေးခွန်းထုပ် မကြာမီ လာမည်', 'Question pack coming soon');
+  String get questions => t('မေးခွန်း', 'questions');
+  String get minutes => t('မိနစ်', 'min');
+  String get bestScore => t('အကောင်းဆုံးရမှတ်', 'Best score');
+  String get attempts => t('ကြိုးစားမှု', 'attempts');
+  String get estimateNote => t(
+      'ဒါက mock ရမှတ်ကနေ ခန့်မှန်းထားတာပါ — အောင်မယ်လို့ အာမခံချက် မဟုတ်ပါဘူး။',
+      'This is an estimate from your mock score — not a guarantee of passing.');
+  String get writtenSelfMark => t(
+      'Written မေးခွန်းကို app က auto-mark မလုပ်ပါဘူး။ Model answer နဲ့ တိုက်ပြီး rubric အတိုင်း ကိုယ်တိုင် အမှန်ခြစ်ပါ။',
+      'Written answers are not auto-marked. Compare with the model answer and tick the rubric honestly yourself.');
+  String get modelAnswer => t('Model အဖြေ', 'Model answer');
+  String get weakTopics => t('အရင်ပြင်ရမယ့် အားနည်းချက်', 'Weak topics to fix first');
+  String get reviewAnswers => t('အဖြေများ ပြန်ကြည့်ရန်', 'Review answers');
+  String get lessonLink => t('AtuThin သင်ခန်းစာ', 'AtuThin lesson');
+  String get calculator => t('ဂဏန်းတွက်စက်', 'Calculator');
+  String get formulaSheet => t('Formula စာရွက်', 'Formula sheet');
+  String get allChapters => t('အခန်းအားလုံး', 'All chapters');
+  String get dueToday => t('ဒီနေ့ ပြန်လေ့ကျင့်ရမည်', 'Due for review today');
+  String get noWrongYet => t('အမှားစာရင်း မရှိသေးပါ။ Mock ဖြေလိုက်ရင် မှားတာတွေ ဒီမှာ စုပေးပါမယ်။',
+      'No wrong questions yet. Finish a mock and your mistakes will collect here.');
+  String get examDate => t('စာမေးပွဲနေ့', 'Exam date');
+  String get pickExamDate => t('စာမေးပွဲနေ့ ရွေးပါ', 'Pick your exam date');
+  String get daysLeft => t('ရက်ကျန်သေးသည်', 'days left');
+  String get streak => t('ဆက်တိုက်လေ့လာရက်', 'day streak');
+  String get dailyTarget => t('တစ်နေ့ လေ့ကျင့်ရန်', 'Daily target');
+  String get reminderBanner => t('ဒီနေ့ မလေ့ကျင့်ရသေးပါ — မေးခွန်း အနည်းငယ်က စလိုက်ပါ။',
+      'You have not studied today yet — start with a few questions.');
+  String get inAppReminderNote => t(
+      'သတိပေးချက်က app ထဲမှာပဲ ပြတာပါ (notification မဟုတ်ပါ)။',
+      'Reminder is shown in-app only (not a system notification).');
+  String get freeCore => t('Free core (ထာဝရ)', 'Free core (forever)');
+  String get freeCoreDesc => t(
+      'ဘာသာတိုင်း mock ၁ စုံ + practice မေးခွန်း ၁၀ ခု + အမှားစာအုပ် အခြေခံ',
+      '1 mock per subject + 10 practice questions + basic wrong book');
+  String get lifetimeDesc => t('တစ်ခါဝယ် ထာဝရ — လစဉ်ကြေး မရှိ၊ internet မလို',
+      'Pay once, use forever — no subscription, no internet needed');
+  String get enterKey => t('Licence key ထည့်ပါ', 'Enter licence key');
+  String get unlock => t('ဖွင့်ရန်', 'Unlock');
+  String get keyInvalid => t('Key မမှန်ပါ — free core အတိုင်း ဆက်သုံးနိုင်ပါတယ်၊ data မပျောက်ပါ။',
+      'Key not valid — you stay on free core and your data is untouched.');
+  String get keyValid => t('ဖွင့်ပြီးပါပြီ — ကျေးဇူးတင်ပါတယ်။', 'Unlocked — thank you.');
+  String get locked => t('Lifetime ဖွင့်မှ ရပါမယ်', 'Needs Lifetime unlock');
+  String get bookmark => t('မှတ်သားရန်', 'Bookmark');
+  String get note => t('မှတ်စု', 'Note');
+  String get backup => t('Backup (export / import)', 'Backup (export / import)');
+  String get exportCopy => t('Backup ကူးရန်', 'Copy backup');
+  String get importPaste => t('Backup ပြန်ထည့်ရန်', 'Restore backup');
+  String get copied => t('ကူးပြီးပါပြီ', 'Copied');
+  String get restored => t('ပြန်ထည့်ပြီးပါပြီ', 'Restored');
+  String get restoreFailed => t('Backup စာသား မမှန်ပါ', 'Backup text is not valid');
+  String get language => t('English', 'မြန်မာ');
+  String get combination => t('ဘာသာတွဲ', 'Combination');
+  String get palette => t('မေးခွန်းစာရင်း', 'Question palette');
+  String get answered => t('ဖြေပြီး', 'Answered');
+  String get skipped => t('ကျော်', 'Skipped');
+  String get flagged => t('မှတ်ထား', 'Flagged');
+  String get timeUp => t('အချိန်ပြည့်ပါပြီ — အဖြေ အလိုအလျောက် တင်လိုက်ပါပြီ။',
+      'Time is up — your answers were submitted automatically.');
+  String get confirmSubmit => t('အဖြေ တင်မှာ သေချာလား။', 'Submit your answers?');
+  String get cancel => t('မလုပ်တော့ပါ', 'Cancel');
+  String get passLine => t('အောင်မှတ်', 'Pass line');
+  String get totalEstimate => t('စုစုပေါင်း ခန့်မှန်း', 'Estimated total');
+  String get scratchNote => t('မှတ်စုကြမ်း', 'Scratch note');
+  String get yourAnswer => t('သင့်အဖြေ', 'Your answer');
+  String get correctAnswer => t('အဖြေမှန်', 'Correct answer');
+}
