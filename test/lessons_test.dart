@@ -218,6 +218,9 @@ void main() {
         testPacks: [samplePack()],
         testLessonPacks: [lp],
       )..track = 'ged';
+      tester.view.physicalSize = const Size(800, 1600);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
       await tester.pumpWidget(
         MaterialApp(
           theme: ThemeData(brightness: brightness),
@@ -234,7 +237,7 @@ void main() {
       await pumpLessons(tester);
       expect(find.text('ကိန်းဂဏန်း'), findsOneWidget);
       expect(find.text('သင်ခန်းစာ 1 ကိန်းပြည့်'), findsOneWidget);
-      expect(find.byIcon(Icons.lock_outline), findsWidgets);
+      expect(find.byIcon(Icons.lock_rounded), findsWidgets);
       await tester.enterText(find.byType(TextField), 'သင်ခန်းစာ 3');
       await tester.pumpAndSettle();
       expect(find.text('သင်ခန်းစာ 3 ကိန်းပြည့်'), findsOneWidget);
