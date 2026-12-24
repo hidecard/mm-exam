@@ -6,7 +6,7 @@ on:
       tag:
         description: Release tag
         required: true
-        default: v1.2.0
+        default: v1.2.1
 
 permissions:
   contents: write
@@ -90,14 +90,15 @@ jobs:
             Offline GED + Grade 12 mock exam app with Burmese explanations.
             No account, no internet needed. Android, Windows, macOS.
 
-            ### What's new in v1.2.0
+            ### What's new in v1.2.1
+            - New app icon and label, redesigned home/lessons (design v2)
+            - Lessons loader fix, light/dark theme toggle
             - 136 in-app lessons (Burmese step-by-step, every chapter)
-            - Questions expanded to 2,175 own-written, 52 mock sets
+            - 2,175 own-written questions, 52 mock sets
             - 1 device 1 key: device-bound Ed25519 licence keys
               (Device code shown on the Lifetime screen)
             - Pro: weak-topic drill, custom mock builder, score trend,
               readiness estimate, bookmark review, progress report
-            - Backup export/import removed; data stays on device
 
             ### Core
             - GED + Grade 12 tracks, timed mocks with palette/flag/bookmark
