@@ -63,8 +63,8 @@ class S {
   );
   String get freeCore => t('Free core (ထာဝရ)', 'Free core (forever)');
   String get freeCoreDesc => t(
-    'ဘာသာတိုင်း mock ၁ စုံ + practice မေးခွန်း ၁၀ ခု + အမှားစာအုပ် အခြေခံ',
-    '1 mock per subject + 10 practice questions + basic wrong book',
+    'ဘာသာတိုင်း mock ၁ စုံ + practice ၁၀ ခု + သင်ခန်းစာ ပထမ ၃ ခု + အမှားစာအုပ် အခြေခံ',
+    '1 mock + 10 practice + first 3 lessons per subject + basic wrong book',
   );
   String get lifetimeDesc => t(
     'တစ်ခါဝယ် ထာဝရ — လစဉ်ကြေး မရှိ၊ internet မလို',
@@ -76,19 +76,49 @@ class S {
     'Key မမှန်ပါ — free core အတိုင်း ဆက်သုံးနိုင်ပါတယ်၊ data မပျောက်ပါ။',
     'Key not valid — you stay on free core and your data is untouched.',
   );
+  String get keyWrongDevice => t(
+    'ဒီ key က အခြား device အတွက် ထုတ်ထားတာပါ — 1 device 1 key ဖြစ်လို့ ဒီ Device code နဲ့ key အသစ် တောင်းပါ။',
+    'This key was issued for another device — 1 device, 1 key. Ask for a new key for this Device code.',
+  );
+  String get deviceCode => t('Device code (ဒီ device အတွက်)', 'Device code');
+  String get deviceCodeDesc => t(
+    'Lifetime ဝယ်ရင် ဒီ code ကို ရောင်းသူကို ပို့ပါ။ Key က ဒီ device မှာပဲ အလုပ်လုပ်ပါမယ်။ App ပြန် install လုပ်ရင် code အသစ် ဖြစ်ပြီး key အသစ် လိုပါမယ်။',
+    'Send this code to the seller when buying Lifetime. Your key works only on this device. Reinstalling creates a new code and needs a new key.',
+  );
   String get keyValid =>
       t('ဖွင့်ပြီးပါပြီ — ကျေးဇူးတင်ပါတယ်။', 'Unlocked — thank you.');
   String get locked => t('Lifetime ဖွင့်မှ ရပါမယ်', 'Needs Lifetime unlock');
   String get bookmark => t('မှတ်သားရန်', 'Bookmark');
   String get note => t('မှတ်စု', 'Note');
-  String get backup =>
-      t('Backup (export / import)', 'Backup (export / import)');
-  String get exportCopy => t('Backup ကူးရန်', 'Copy backup');
-  String get importPaste => t('Backup ပြန်ထည့်ရန်', 'Restore backup');
   String get copied => t('ကူးပြီးပါပြီ', 'Copied');
-  String get restored => t('ပြန်ထည့်ပြီးပါပြီ', 'Restored');
-  String get restoreFailed =>
-      t('Backup စာသား မမှန်ပါ', 'Backup text is not valid');
+
+  // --- Lessons ---
+  String get lessons => t('သင်ခန်းစာများ', 'Lessons');
+  String get lessonsDesc => t(
+    'အဆင့်ဆင့် မြန်မာလို ရှင်းပြထားသော သင်ခန်းစာများ',
+    'Step-by-step lessons explained in Burmese',
+  );
+  String get lessonsComing => t(
+    'ဒီဘာသာအတွက် သင်ခန်းစာများ မကြာမီ လာမည်။ အခုတော့ AtuThin မှာ အခမဲ့ လေ့လာနိုင်ပါတယ်။',
+    'Lessons for this subject are coming soon. Study free on AtuThin meanwhile.',
+  );
+  String get searchLessons => t('သင်ခန်းစာ ရှာရန်', 'Search lessons');
+  String get noLessonResults =>
+      t('ရှာတွေ့သော သင်ခန်းစာ မရှိပါ။', 'No lessons match your search.');
+  String get keyPoints => t('အဓိကအချက်များ', 'Key points');
+  String get example => t('ဥပမာ', 'Example');
+  String get miniCheck => t('ကိုယ့်ကိုယ်ကို စစ်ရန်', 'Mini check');
+  String get markComplete => t('ပြီးပြီဟု မှတ်ရန်', 'Mark as completed');
+  String get completed => t('ပြီးပြီ', 'Completed');
+  String get lessonFree => t('အခမဲ့', 'Free');
+  String get nextLesson => t('နောက်သင်ခန်းစာ', 'Next lesson');
+  String get prevLesson => t('ယခင်သင်ခန်းစာ', 'Previous lesson');
+  String lessonsProgress(int done, int total) =>
+      t('$done / $total ပြီးပြီ', '$done / $total completed');
+  String get freeLessonsNote => t(
+    'ဘာသာတိုင်း ပထမ သင်ခန်းစာ ၃ ခု အခမဲ့ပါ။ ကျန်တာက Lifetime ဖွင့်မှ ရပါမယ်။',
+    'First 3 lessons of every subject are free. The rest need Lifetime.',
+  );
   String get language => t('English', 'မြန်မာ');
   String get combination => t('ဘာသာတွဲ', 'Combination');
   String get palette => t('မေးခွန်းစာရင်း', 'Question palette');

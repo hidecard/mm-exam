@@ -7,11 +7,13 @@ library;
 
 import 'dart:convert';
 import 'dart:io' show File;
+import 'dart:math' show Random;
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:path_provider/path_provider.dart';
 
+import 'lessons.dart';
 import 'logic.dart';
 import 'pro.dart';
 import 'models.dart';
@@ -51,6 +53,8 @@ class AppState extends ChangeNotifier {
   bool loaded = false;
   String? loadError;
   List<ContentPack> packs = [];
+  List<LessonPack> lessonPacks = [];
+  final Map<String, LessonPack> _embeddedLessons = {};
 
   // Settings
   bool langMm = true;
@@ -65,13 +69,33 @@ class AppState extends ChangeNotifier {
   Map<String, String> notes = {};
   Set<String> activityDays = {};
   Map<String, QuestionStat> questionStats = {}; // packId/questionId
+  Set<String> lessonProgress = {}; // packId/lessonId completed
   LicenceScope licence = LicenceScope.none;
   String? licenceKey;
 
+  /// Stable per-install Device code (persisted random ID). Licence keys
+  /// are bound to it (1 device = 1 key). Reinstalling generates a new
+  /// code and keys must be re-issued; no hardware fingerprinting.
+  String deviceCode = '';
+
   final bool _testMode;
-  AppState() : _testMode = false;
-  AppState.test({List<ContentPack> testPacks = const []}) : _testMode = true {
+  AppState() : _testMode = false {
+    deviceCode = _newDeviceCode();
+  }
+
+  static String _newDeviceCode() {
+    final random = Random.secure();
+    return formatDeviceCode(List<int>.generate(10, (_) => random.nextInt(256)));
+  }
+
+  AppState.test({
+    List<ContentPack> testPacks = const [],
+    List<LessonPack> testLessonPacks = const [],
+    String testDeviceCode = 'K7XF-H5CO-KCUW-UIQP',
+  }) : _testMode = true {
+    deviceCode = testDeviceCode;
     packs = testPacks;
+    lessonPacks = testLessonPacks;
     loaded = true;
   }
 
@@ -83,6 +107,26 @@ class AppState extends ChangeNotifier {
       if (p.subject == subjectId) return p;
     }
     return null;
+  }
+
+  LessonPack? lessonPackForSubject(String subjectId) {
+    for (final lp in lessonPacks) {
+      if (lp.subjectId == subjectId) return lp;
+    }
+    return null;
+  }
+
+  bool isLessonDone(LessonPack pack, Lesson lesson) =>
+      lessonProgress.contains('${pack.packId}/${lesson.id}');
+
+  int lessonsDone(LessonPack pack) =>
+      pack.lessons.where((l) => isLessonDone(pack, l)).length;
+
+  void setLessonDone(LessonPack pack, Lesson lesson, bool done) {
+    final key = '${pack.packId}/${lesson.id}';
+    done ? lessonProgress.add(key) : lessonProgress.remove(key);
+    if (done) markStudiedToday();
+    save();
   }
 
   List<SubjectInfo> get currentSubjects => track == 'ged'
@@ -112,6 +156,7 @@ class AppState extends ChangeNotifier {
   Future<void> load() async {
     try {
       await _loadContent();
+      await _loadLessons();
       if (!_testMode) await _loadStateFile();
     } catch (e) {
       loadError = e.toString();
@@ -150,14 +195,60 @@ class AppState extends ChangeNotifier {
     for (final f in files) {
       try {
         final raw = await rootBundle.loadString('assets/content/$f');
-        loadedPacks.add(
-          ContentPack.fromJson(jsonDecode(raw) as Map<String, dynamic>),
+        final decoded = jsonDecode(raw) as Map<String, dynamic>;
+        final pack = ContentPack.fromJson(decoded);
+        loadedPacks.add(pack);
+        // Lessons may also be embedded in the pack under "lessons".
+        final embedded = LessonPack.tryParse(
+          decoded,
+          fallbackPackId: pack.packId,
+          fallbackTrack: pack.track,
+          fallbackSubjectId: pack.subject,
         );
+        if (embedded != null) _embeddedLessons[embedded.subjectId] = embedded;
       } catch (_) {
         // Skip a broken pack rather than failing the whole app.
       }
     }
     packs = loadedPacks;
+  }
+
+  /// Loads in-app lessons from assets/lessons/ (see lessons.dart schema).
+  /// Missing files are fine — subjects without lessons show an empty state.
+  Future<void> _loadLessons() async {
+    final found = <String, LessonPack>{..._embeddedLessons};
+    var files = packs.map((p) => '${p.packId}.json').toList();
+    try {
+      final indexRaw = await rootBundle.loadString('assets/lessons/index.json');
+      final index = jsonDecode(indexRaw) as Map<String, dynamic>;
+      // Accept {"lessons": ["x.json"]} and
+      // {"packs": [{"file": "x.json", ...}]} index shapes.
+      final listed = <String>[
+        for (final e in ((index['lessons'] as List?) ?? const [])) e.toString(),
+        for (final e in ((index['packs'] as List?) ?? const []))
+          if (e is Map && e['file'] != null) e['file'].toString(),
+      ];
+      if (listed.isNotEmpty) files = listed;
+    } catch (_) {
+      // No lessons index yet; per-pack filenames are tried below.
+    }
+    for (final f in files) {
+      try {
+        final raw = await rootBundle.loadString('assets/lessons/$f');
+        final packId = f.replaceAll('.json', '');
+        final owner = packs.where((p) => p.packId == packId).firstOrNull;
+        final lp = LessonPack.tryParse(
+          jsonDecode(raw),
+          fallbackPackId: packId,
+          fallbackTrack: owner?.track,
+          fallbackSubjectId: owner?.subject,
+        );
+        if (lp != null) found[lp.subjectId] = lp;
+      } catch (_) {
+        // No lesson file for this pack yet.
+      }
+    }
+    lessonPacks = found.values.toList();
   }
 
   Future<File?> _stateFile() async {
@@ -173,7 +264,7 @@ class AppState extends ChangeNotifier {
   Future<void> _loadStateFile() async {
     final f = await _stateFile();
     if (f == null || !await f.exists()) return;
-    applyBackupJson(await f.readAsString(), notify: false);
+    decodeStateJson(await f.readAsString(), notify: false);
   }
 
   Future<void> save() async {
@@ -182,14 +273,14 @@ class AppState extends ChangeNotifier {
     final f = await _stateFile();
     if (f == null) return;
     try {
-      await f.writeAsString(exportBackupJson());
+      await f.writeAsString(encodeStateJson());
     } catch (_) {
       // Persistence failure must never crash the exam UI.
     }
   }
 
-  // --- backup --------------------------------------------------------------
-  String exportBackupJson() => jsonEncode({
+  // --- local persistence (device only) ------------------------------------
+  String encodeStateJson() => jsonEncode({
     'app': 'mm-exam',
     'version': 1,
     'langMm': langMm,
@@ -202,10 +293,12 @@ class AppState extends ChangeNotifier {
     'notes': notes,
     'activityDays': activityDays.toList(),
     'questionStats': questionStats.map((k, v) => MapEntry(k, v.toJson())),
+    'lessonProgress': lessonProgress.toList(),
     'licenceKey': licenceKey,
+    'deviceCode': deviceCode,
   });
 
-  bool applyBackupJson(String raw, {bool notify = true}) {
+  bool decodeStateJson(String raw, {bool notify = true}) {
     try {
       final j = jsonDecode(raw) as Map<String, dynamic>;
       if (j['app'] != 'mm-exam') return false;
@@ -238,10 +331,18 @@ class AppState extends ChangeNotifier {
           QuestionStat.fromJson(Map<String, dynamic>.from(v as Map)),
         ),
       );
+      lessonProgress = ((j['lessonProgress'] as List?) ?? const [])
+          .map((e) => e.toString())
+          .toSet();
+      final savedDevice = j['deviceCode'] as String?;
+      if (savedDevice != null && isValidDeviceCode(savedDevice)) {
+        deviceCode = savedDevice;
+      }
       licenceKey = j['licenceKey'] as String?;
       licence = licenceKey == null
           ? LicenceScope.none
-          : verifyLicenceKey(licenceKey!);
+          : verifyLicenceKey(licenceKey!, deviceCode: deviceCode);
+      if (licence == LicenceScope.none) licenceKey = null;
       if (notify) notifyListeners();
       return true;
     } catch (_) {
@@ -317,13 +418,15 @@ class AppState extends ChangeNotifier {
     save();
   }
 
-  bool applyLicenceKey(String key) {
-    final scope = verifyLicenceKey(key);
-    if (scope == LicenceScope.none) return false; // free core, data untouched
-    licence = scope;
-    licenceKey = key.trim().toUpperCase();
+  /// Applies a device-bound licence key. Invalid / wrong-device keys
+  /// leave the user on free core with data untouched.
+  LicenceCheck applyLicenceKey(String key) {
+    final check = checkLicenceKey(key, deviceCode: deviceCode);
+    if (!check.ok) return check;
+    licence = check.scope;
+    licenceKey = key.trim().toUpperCase().replaceAll(RegExp(r'\s+'), '');
     save();
-    return true;
+    return check;
   }
 
   void toggleBookmark(String key) {

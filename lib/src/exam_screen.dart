@@ -62,6 +62,7 @@ class _MockExamScreenState extends State<MockExamScreen> {
         .toList();
     if (_questions.isEmpty) _questions.addAll(widget.pack.questions);
     _secondsLeft = widget.mock.durationMinutes * 60;
+    if (_questions.isEmpty) return; // empty-state screen, no timer
     _timer = Timer.periodic(const Duration(seconds: 1), (_) {
       if (!mounted || _submitted) return;
       setState(() => _secondsLeft--);
@@ -207,137 +208,176 @@ class _MockExamScreenState extends State<MockExamScreen> {
   @override
   Widget build(BuildContext context) {
     final s = widget.state.s;
+    if (_questions.isEmpty) {
+      return Scaffold(
+        appBar: AppBar(title: Text(widget.mock.title)),
+        body: Center(child: Text(s.contentComing)),
+      );
+    }
     final q = _questions[_index];
     final showCalc = gedCalculatorSubjects.contains(widget.pack.subject);
-    return Scaffold(
-      appBar: AppBar(
-        title: Text(widget.mock.title, overflow: TextOverflow.ellipsis),
-        actions: [
-          Chip(
-            avatar: const Icon(Icons.timer, size: 18),
-            label: Text(_fmtTime(_secondsLeft < 0 ? 0 : _secondsLeft)),
-            backgroundColor: _secondsLeft < 300
-                ? Colors.red.withValues(alpha: 0.2)
-                : null,
-          ),
-          if (showCalc)
-            IconButton(
-              icon: const Icon(Icons.calculate),
-              tooltip: s.calculator,
-              onPressed: () => showCalculator(context, s),
+    return PopScope(
+      canPop: _submitted,
+      onPopInvokedWithResult: (didPop, _) async {
+        if (didPop) return;
+        final leave = await showDialog<bool>(
+          context: context,
+          builder: (_) => AlertDialog(
+            title: Text(s.t('Mock ကနေ ထွက်မလား။', 'Leave this mock?')),
+            content: Text(
+              s.t(
+                'ဖြေထားတာတွေ မှတ်တမ်း မဝင်ပါ။',
+                'Your answers will not be recorded.',
+              ),
             ),
-          if (showCalc)
-            IconButton(
-              icon: const Icon(Icons.functions),
-              tooltip: s.formulaSheet,
-              onPressed: () => showFormulaSheet(context, s),
-            ),
-          IconButton(
-            icon: const Icon(Icons.grid_view),
-            tooltip: s.palette,
-            onPressed: _showPalette,
-          ),
-        ],
-      ),
-      body: _page(
-        context,
-        ListView(
-          padding: const EdgeInsets.all(16),
-          children: [
-            LinearProgressIndicator(value: (_index + 1) / _questions.length),
-            const SizedBox(height: 8),
-            Row(
-              children: [
-                Text('${_index + 1} / ${_questions.length} · ${q.topic}'),
-                const Spacer(),
-                IconButton(
-                  icon: Icon(
-                    _flagged.contains(q.id) ? Icons.flag : Icons.outlined_flag,
-                    color: _flagged.contains(q.id) ? Colors.orange : null,
-                  ),
-                  tooltip: s.flag,
-                  onPressed: () => setState(
-                    () => _flagged.contains(q.id)
-                        ? _flagged.remove(q.id)
-                        : _flagged.add(q.id),
-                  ),
-                ),
-                IconButton(
-                  icon: Icon(
-                    widget.state.bookmarks.contains(
-                          '${widget.pack.packId}/${q.id}',
-                        )
-                        ? Icons.bookmark
-                        : Icons.bookmark_border,
-                  ),
-                  tooltip: s.bookmark,
-                  onPressed: () => setState(
-                    () => widget.state.toggleBookmark(
-                      '${widget.pack.packId}/${q.id}',
-                    ),
-                  ),
-                ),
-              ],
-            ),
-            const SizedBox(height: 8),
-            QuestionView(
-              question: q,
-              value: _answers[q.id],
-              s: s,
-              showWrittenRubric: q.isWritten,
-              onChanged: (v) => setState(() => _answers[q.id] = v),
-            ),
-            const SizedBox(height: 16),
-            ExpansionTile(
-              leading: const Icon(Icons.edit_note),
-              title: Text(s.scratchNote),
-              children: [
-                TextFormField(
-                  initialValue: _scratch,
-                  minLines: 2,
-                  maxLines: 5,
-                  decoration: const InputDecoration(
-                    border: OutlineInputBorder(),
-                  ),
-                  onChanged: (v) => _scratch = v,
-                ),
-              ],
-            ),
-            const SizedBox(height: 16),
-            Row(
-              children: [
-                OutlinedButton.icon(
-                  onPressed: _index > 0 ? () => setState(() => _index--) : null,
-                  icon: const Icon(Icons.arrow_back),
-                  label: Text(s.previous),
-                ),
-                const Spacer(),
-                if (_index < _questions.length - 1)
-                  FilledButton.icon(
-                    onPressed: () => setState(() => _index++),
-                    icon: const Icon(Icons.arrow_forward),
-                    label: Text(s.next),
-                  )
-                else
-                  FilledButton.icon(
-                    onPressed: _confirmSubmit,
-                    icon: const Icon(Icons.check_circle),
-                    label: Text(s.submit),
-                  ),
-              ],
-            ),
-            if (_index < _questions.length - 1) ...[
-              const SizedBox(height: 12),
-              Align(
-                alignment: Alignment.centerRight,
-                child: TextButton.icon(
-                  onPressed: _confirmSubmit,
-                  icon: const Icon(Icons.check_circle_outline),
-                  label: Text(s.submit),
-                ),
+            actions: [
+              TextButton(
+                onPressed: () => Navigator.pop(context, false),
+                child: Text(s.cancel),
+              ),
+              FilledButton(
+                onPressed: () => Navigator.pop(context, true),
+                child: Text(s.t('ထွက်ရန်', 'Leave')),
               ),
             ],
+          ),
+        );
+        if (leave == true && context.mounted) Navigator.pop(context);
+      },
+      child: Scaffold(
+        appBar: AppBar(
+          title: Text(widget.mock.title, overflow: TextOverflow.ellipsis),
+          actions: [
+            Chip(
+              avatar: const Icon(Icons.timer, size: 18),
+              label: Text(_fmtTime(_secondsLeft < 0 ? 0 : _secondsLeft)),
+              backgroundColor: _secondsLeft < 300
+                  ? Colors.red.withValues(alpha: 0.2)
+                  : null,
+            ),
+            if (showCalc)
+              IconButton(
+                icon: const Icon(Icons.calculate),
+                tooltip: s.calculator,
+                onPressed: () => showCalculator(context, s),
+              ),
+            if (showCalc)
+              IconButton(
+                icon: const Icon(Icons.functions),
+                tooltip: s.formulaSheet,
+                onPressed: () => showFormulaSheet(context, s),
+              ),
+            IconButton(
+              icon: const Icon(Icons.grid_view),
+              tooltip: s.palette,
+              onPressed: _showPalette,
+            ),
           ],
+        ),
+        body: _page(
+          context,
+          ListView(
+            padding: const EdgeInsets.all(16),
+            children: [
+              LinearProgressIndicator(value: (_index + 1) / _questions.length),
+              const SizedBox(height: 8),
+              Row(
+                children: [
+                  Text('${_index + 1} / ${_questions.length} · ${q.topic}'),
+                  const Spacer(),
+                  IconButton(
+                    icon: Icon(
+                      _flagged.contains(q.id)
+                          ? Icons.flag
+                          : Icons.outlined_flag,
+                      color: _flagged.contains(q.id) ? Colors.orange : null,
+                    ),
+                    tooltip: s.flag,
+                    onPressed: () => setState(
+                      () => _flagged.contains(q.id)
+                          ? _flagged.remove(q.id)
+                          : _flagged.add(q.id),
+                    ),
+                  ),
+                  IconButton(
+                    icon: Icon(
+                      widget.state.bookmarks.contains(
+                            '${widget.pack.packId}/${q.id}',
+                          )
+                          ? Icons.bookmark
+                          : Icons.bookmark_border,
+                    ),
+                    tooltip: s.bookmark,
+                    onPressed: () => setState(
+                      () => widget.state.toggleBookmark(
+                        '${widget.pack.packId}/${q.id}',
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 8),
+              QuestionView(
+                question: q,
+                value: _answers[q.id],
+                s: s,
+                showWrittenRubric: q.isWritten,
+                onChanged: (v) => setState(() => _answers[q.id] = v),
+              ),
+              const SizedBox(height: 16),
+              ExpansionTile(
+                leading: const Icon(Icons.edit_note),
+                title: Text(s.scratchNote),
+                children: [
+                  TextFormField(
+                    initialValue: _scratch,
+                    minLines: 2,
+                    maxLines: 5,
+                    decoration: const InputDecoration(
+                      border: OutlineInputBorder(),
+                    ),
+                    onChanged: (v) => _scratch = v,
+                  ),
+                ],
+              ),
+              const SizedBox(height: 16),
+              Row(
+                children: [
+                  OutlinedButton.icon(
+                    onPressed: _index > 0
+                        ? () => setState(() => _index--)
+                        : null,
+                    icon: const Icon(Icons.arrow_back),
+                    label: Text(s.previous),
+                  ),
+                  const Spacer(),
+                  if (_index < _questions.length - 1)
+                    FilledButton.icon(
+                      onPressed: () => setState(() => _index++),
+                      icon: const Icon(Icons.arrow_forward),
+                      label: Text(s.next),
+                    )
+                  else
+                    FilledButton.icon(
+                      onPressed: _confirmSubmit,
+                      icon: const Icon(Icons.check_circle),
+                      label: Text(s.submit),
+                    ),
+                ],
+              ),
+              if (_index < _questions.length - 1) ...[
+                const SizedBox(height: 12),
+                Align(
+                  alignment: Alignment.centerRight,
+                  child: TextButton.icon(
+                    onPressed: _confirmSubmit,
+                    icon: const Icon(Icons.check_circle_outline),
+                    label: Text(s.submit),
+                  ),
+                ),
+              ],
+            ],
+          ),
         ),
       ),
     );
@@ -433,10 +473,14 @@ class _PracticeScreenState extends State<PracticeScreen> {
                                 : Colors.red,
                           ),
                           const SizedBox(width: 8),
-                          Text(
-                            _q.isWritten
-                                ? s.writtenSelfMark
-                                : (fraction >= 0.999 ? s.correct : s.incorrect),
+                          Expanded(
+                            child: Text(
+                              _q.isWritten
+                                  ? s.writtenSelfMark
+                                  : (fraction >= 0.999
+                                        ? s.correct
+                                        : s.incorrect),
+                            ),
                           ),
                         ],
                       ),
@@ -627,7 +671,7 @@ class ResultsScreen extends StatelessWidget {
               _reviewTile(context, i, questions[i]),
             const SizedBox(height: 24),
             FilledButton.icon(
-              onPressed: () => Navigator.pop(context),
+              onPressed: () => Navigator.popUntil(context, (r) => r.isFirst),
               icon: const Icon(Icons.home),
               label: Text(s.home),
             ),

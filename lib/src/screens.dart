@@ -1,10 +1,11 @@
-/// Home, subject, wrong-book, study-plan, licence screens + backup dialog.
+/// Home, subject, wrong-book, study-plan, licence screens.
 library;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show Clipboard, ClipboardData;
 
 import 'exam_screen.dart';
+import 'lessons_screens.dart';
 import 'logic.dart';
 import 'models.dart';
 import 'pro.dart';
@@ -122,6 +123,8 @@ class HomeScreen extends StatelessWidget {
               ),
             ),
           ),
+          const SizedBox(height: 12),
+          LessonsEntryCard(state: state),
           const SizedBox(height: 12),
           LayoutBuilder(
             builder: (context, constraints) {
@@ -241,6 +244,8 @@ class _SubjectScreenState extends State<SubjectScreen> {
         ListView(
           padding: const EdgeInsets.all(16),
           children: [
+            LessonsEntryCard(state: state, subject: widget.subject),
+            const SizedBox(height: 20),
             Text(s.mockExam, style: Theme.of(context).textTheme.titleMedium),
             const SizedBox(height: 8),
             for (var i = 0; i < mocks.length; i++)
@@ -687,6 +692,37 @@ class _LicenceScreenState extends State<LicenceScreen> {
               ),
             ),
             const SizedBox(height: 8),
+            Card(
+              child: ListTile(
+                leading: const Icon(Icons.phone_android_outlined),
+                title: Text(s.deviceCode),
+                subtitle: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    SelectableText(
+                      state.deviceCode,
+                      style: theme.textTheme.titleMedium,
+                    ),
+                    Text(s.deviceCodeDesc),
+                  ],
+                ),
+                trailing: IconButton(
+                  icon: const Icon(Icons.copy),
+                  tooltip: s.deviceCode,
+                  onPressed: () async {
+                    await Clipboard.setData(
+                      ClipboardData(text: state.deviceCode),
+                    );
+                    if (context.mounted) {
+                      ScaffoldMessenger.of(
+                        context,
+                      ).showSnackBar(SnackBar(content: Text(s.copied)));
+                    }
+                  },
+                ),
+              ),
+            ),
+            const SizedBox(height: 8),
             _priceCard(
               context,
               'GED Lifetime',
@@ -724,7 +760,7 @@ class _LicenceScreenState extends State<LicenceScreen> {
               controller: _controller,
               decoration: InputDecoration(
                 labelText: s.enterKey,
-                hintText: 'MMEXAM-ALL-XXXXXXXX-XXXX-…',
+                hintText: 'MMEXAM-ALL-XXXXXXXX-XXXXXXXX-XXXX-…',
                 border: const OutlineInputBorder(),
                 prefixIcon: const Icon(Icons.key),
               ),
@@ -732,10 +768,14 @@ class _LicenceScreenState extends State<LicenceScreen> {
             const SizedBox(height: 12),
             FilledButton.icon(
               onPressed: () {
-                final ok = state.applyLicenceKey(_controller.text);
+                final check = state.applyLicenceKey(_controller.text);
                 setState(() {
-                  _messageOk = ok;
-                  _message = ok ? s.keyValid : s.keyInvalid;
+                  _messageOk = check.ok;
+                  _message = check.ok
+                      ? s.keyValid
+                      : check.verdict == LicenceVerdict.wrongDevice
+                      ? s.keyWrongDevice
+                      : s.keyInvalid;
                 });
               },
               icon: const Icon(Icons.lock_open),
@@ -778,68 +818,4 @@ class _LicenceScreenState extends State<LicenceScreen> {
       ),
     );
   }
-}
-
-// ---------------------------------------------------------------------------
-// Backup dialog (copy / paste JSON — no file plugin needed)
-// ---------------------------------------------------------------------------
-
-Future<void> showBackupDialog(BuildContext context, AppState state) async {
-  final s = state.s;
-  final controller = TextEditingController();
-  await showDialog<void>(
-    context: context,
-    builder: (ctx) => AlertDialog(
-      title: Text(s.backup),
-      content: SizedBox(
-        width: 480,
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            FilledButton.icon(
-              onPressed: () async {
-                await Clipboard.setData(
-                  ClipboardData(text: state.exportBackupJson()),
-                );
-                if (ctx.mounted) {
-                  ScaffoldMessenger.of(
-                    ctx,
-                  ).showSnackBar(SnackBar(content: Text(s.copied)));
-                }
-              },
-              icon: const Icon(Icons.copy),
-              label: Text(s.exportCopy),
-            ),
-            const SizedBox(height: 16),
-            TextField(
-              controller: controller,
-              minLines: 3,
-              maxLines: 6,
-              decoration: InputDecoration(
-                labelText: s.importPaste,
-                border: const OutlineInputBorder(),
-              ),
-            ),
-            const SizedBox(height: 12),
-            OutlinedButton.icon(
-              onPressed: () {
-                final ok = state.applyBackupJson(controller.text);
-                if (ok) state.save();
-                ScaffoldMessenger.of(ctx).showSnackBar(
-                  SnackBar(content: Text(ok ? s.restored : s.restoreFailed)),
-                );
-                if (ok) Navigator.pop(ctx);
-              },
-              icon: const Icon(Icons.restore),
-              label: Text(s.importPaste),
-            ),
-          ],
-        ),
-      ),
-      actions: [
-        TextButton(onPressed: () => Navigator.pop(ctx), child: Text(s.cancel)),
-      ],
-    ),
-  );
 }
