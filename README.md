@@ -13,10 +13,10 @@
 - **Results** — GED 100–200 scale estimate with the 145 pass line; Grade 12 marks /100 per subject and /600 total estimate; per-topic accuracy, weakest topics first, AtuThin lesson links, full answer review. Scores are labelled estimates, never guarantees.
 - **Wrong-question book** — mistakes collect automatically and return on a 1 → 3 → 7 → 14 day spaced-repetition schedule. Bookmarks and per-question notes included.
 - **Study plan** — pick your exam date, get a daily target and 7-day plan, streak tracking (in-app reminder only, no notifications).
-- **In-app lessons** — step-by-step Burmese lessons per subject/chapter with examples, key points, mini check questions, search and completion progress (first 3 lessons per subject free, rest Lifetime). AtuThin course links included.
+- **In-app lessons** — step-by-step Burmese lessons per subject/chapter with examples, key points, mini check questions, search and completion progress (first 50 lessons per subject free, rest Lifetime). AtuThin course links included.
 - **Offline first** — no account, no API, no internet. Progress is stored locally on the device only. UI-first startup: the app shows its screen immediately and loads data behind it.
 - **Burmese UI by default** with English toggle; dark mode follows the system.
-- **Free core forever** (1 mock + 10 practice questions + first 3 lessons per subject) with optional **Lifetime unlock**: 29,000 MMK per track, 49,000 MMK for both — pay once, no subscription.
+- **Free core forever** (1 mock + 10 practice questions + first 50 lessons per subject) with optional **Lifetime unlock**: 29,000 MMK per track, 49,000 MMK for both — pay once, no subscription.
 - **Pro (Lifetime)** — all questions/mocks plus weak-topic drill (auto-built from your weakest topics), custom mock builder (chapters / count / time), mock history with score-trend chart, per-subject readiness estimate, bookmark review, and a copyable progress report for a teacher/parent.
 - **Licence keys are Ed25519-signed and device-bound (1 device = 1 key)**, verified fully offline. The app shows a Device code on the Lifetime screen; the buyer sends it to the author, who issues a key that works only on that device (reinstall = new Device code = new key). See [docs/LICENCE.md](docs/LICENCE.md).
 
