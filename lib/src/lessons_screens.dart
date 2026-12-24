@@ -122,6 +122,7 @@ class LessonsHomeScreen extends StatelessWidget {
     final done = lp == null ? 0 : state.lessonsDone(lp);
     final total = lp?.lessons.length ?? 0;
     return Card(
+      margin: EdgeInsets.zero, // grid spacing provides the gap
       clipBehavior: Clip.antiAlias,
       child: InkWell(
         onTap: () => Navigator.push(

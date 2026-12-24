@@ -447,6 +447,8 @@ class HomeScreen extends StatelessWidget {
     final total = lp?.lessons.length ?? 0;
     final progress = total == 0 ? 0.0 : done / total;
     return Card(
+      // Grid cell already provides spacing; theme card margin would overflow.
+      margin: EdgeInsets.zero,
       clipBehavior: Clip.antiAlias,
       child: InkWell(
         onTap: pack == null
@@ -632,7 +634,7 @@ class _SubjectScreenState extends State<SubjectScreen> {
             LessonsEntryCard(state: state, subject: widget.subject),
             const SizedBox(height: 20),
             SectionHeader(title: s.mockExam),
-            const SizedBox(height: 8),
+            const SizedBox(height: 12),
             for (var i = 0; i < mocks.length; i++)
               Card(
                 child: ListTile(
@@ -1130,7 +1132,48 @@ class _LicenceScreenState extends State<LicenceScreen> {
               '49,000 MMK',
               state.licence == LicenceScope.all,
             ),
-            const SizedBox(height: 8),
+            Card(
+              color: theme.colorScheme.primaryContainer,
+              child: Padding(
+                padding: const EdgeInsets.all(16),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        const Icon(Icons.send_rounded, size: 28),
+                        const SizedBox(width: 12),
+                        Expanded(
+                          child: Text(
+                            s.buyProContact,
+                            style: theme.textTheme.titleMedium,
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 10),
+                    Text(s.buyProSteps, style: theme.textTheme.bodyMedium),
+                    const SizedBox(height: 6),
+                    const SelectableText('https://t.me/hidecard1'),
+                    const SizedBox(height: 12),
+                    FilledButton.icon(
+                      onPressed: () async {
+                        await Clipboard.setData(
+                          const ClipboardData(text: 'https://t.me/hidecard1'),
+                        );
+                        if (context.mounted) {
+                          ScaffoldMessenger.of(
+                            context,
+                          ).showSnackBar(SnackBar(content: Text(s.copied)));
+                        }
+                      },
+                      icon: const Icon(Icons.copy),
+                      label: Text(s.copyTelegram),
+                    ),
+                  ],
+                ),
+              ),
+            ),
             Text(s.lifetimeDesc, style: theme.textTheme.bodyMedium),
             const SizedBox(height: 8),
             Text(
