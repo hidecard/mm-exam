@@ -137,6 +137,38 @@ void main() {
     );
   });
 
+  testWidgets('combination sheet shows subjects, selects, golden dark', (
+    tester,
+  ) async {
+    await loadRealFonts();
+    tester.view.physicalSize = const Size(400, 850);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    final state = await loadedState(tester);
+    state.themeMode = 'dark';
+    state.track = 'grade12';
+    await tester.pumpWidget(MmExamApp(state: state));
+    await tester.pumpAndSettle();
+    await tester.scrollUntilVisible(
+      find.text('STEAMS 1'),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
+    await tester.tap(find.text('STEAMS 1'));
+    await tester.pumpAndSettle();
+    expect(find.text('STEAMS 2'), findsOneWidget);
+    expect(find.text('STAMS 1'), findsOneWidget);
+    expect(find.text('STAMS 2'), findsOneWidget);
+    expect(find.textContaining('·'), findsWidgets);
+    await expectLater(
+      find.byType(MaterialApp),
+      matchesGoldenFile('goldens/combination-sheet-phone-dark.png'),
+    );
+    await tester.tap(find.text('STAMS 1'));
+    await tester.pumpAndSettle();
+    expect(state.combination, 'STAMS 1');
+  });
+
   testWidgets('golden home phone light', (tester) async {
     await golden(
       tester,
@@ -163,12 +195,22 @@ void main() {
     );
   });
   testWidgets('golden lessons path phone light', (tester) async {
-    await golden(tester, name: 'path-phone-light', mode: 'light',
-        size: const Size(400, 850), screen: 'path');
+    await golden(
+      tester,
+      name: 'path-phone-light',
+      mode: 'light',
+      size: const Size(400, 850),
+      screen: 'path',
+    );
   });
   testWidgets('golden subject phone dark', (tester) async {
-    await golden(tester, name: 'subject-phone-dark', mode: 'dark',
-        size: const Size(400, 850), screen: 'subject');
+    await golden(
+      tester,
+      name: 'subject-phone-dark',
+      mode: 'dark',
+      size: const Size(400, 850),
+      screen: 'subject',
+    );
   });
   testWidgets('golden home desktop light', (tester) async {
     await golden(

@@ -10,13 +10,13 @@ import 'package:mm_exam/src/licence.dart';
 import 'package:mm_exam/src/models.dart';
 import 'package:mm_exam/src/store.dart';
 
-Map<String, dynamic> sampleLessonFile() => {
+Map<String, dynamic> sampleLessonFile({int count = 5}) => {
   'packId': 'ged-mathematical-reasoning',
   'track': 'ged',
   'subjectId': 'ged-math',
   'version': 1,
   'lessons': [
-    for (var i = 1; i <= 5; i++)
+    for (var i = 1; i <= count; i++)
       {
         'id': 'ged-math-lesson-0$i',
         'chapterId': i <= 3 ? 'math-number' : 'math-ratio',
@@ -137,7 +137,7 @@ void main() {
   });
 
   group('lesson gating + search + progress', () {
-    test('first 3 free, rest need track licence; free flag overrides', () {
+    test('first 50 free, rest need track licence; free flag overrides', () {
       final lp = LessonPack.tryParse(sampleLessonFile())!;
       for (var i = 0; i < lp.lessons.length; i++) {
         expect(
@@ -150,6 +150,16 @@ void main() {
           isTrue,
         );
       }
+      expect(freeLessonLimit, 50);
+      const plain = Lesson(id: 'y', title: 'y');
+      expect(
+        lessonUnlocked(lesson: plain, index: 49, trackUnlocked: false),
+        isTrue,
+      );
+      expect(
+        lessonUnlocked(lesson: plain, index: 50, trackUnlocked: false),
+        isFalse,
+      );
       const flagged = Lesson(id: 'x', title: 'x', free: true);
       expect(
         lessonUnlocked(lesson: flagged, index: 99, trackUnlocked: false),
@@ -209,11 +219,12 @@ void main() {
       WidgetTester tester, {
       Brightness brightness = Brightness.light,
       Size size = const Size(400, 800),
+      int count = 5,
     }) async {
       tester.view.physicalSize = size;
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.reset);
-      final lp = LessonPack.tryParse(sampleLessonFile())!;
+      final lp = LessonPack.tryParse(sampleLessonFile(count: count))!;
       final state = AppState.test(
         testPacks: [samplePack()],
         testLessonPacks: [lp],
@@ -237,7 +248,7 @@ void main() {
       await pumpLessons(tester);
       expect(find.text('ကိန်းဂဏန်း'), findsOneWidget);
       expect(find.text('သင်ခန်းစာ 1 ကိန်းပြည့်'), findsOneWidget);
-      expect(find.byIcon(Icons.lock_rounded), findsWidgets);
+      expect(find.byIcon(Icons.lock_rounded), findsNothing); // first 50 free
       await tester.enterText(find.byType(TextField), 'သင်ခန်းစာ 3');
       await tester.pumpAndSettle();
       expect(find.text('သင်ခန်းစာ 3 ကိန်းပြည့်'), findsOneWidget);
@@ -281,13 +292,10 @@ void main() {
     testWidgets('locked lesson goes to licence with device code', (
       tester,
     ) async {
-      await pumpLessons(tester, brightness: Brightness.dark);
-      await tester.scrollUntilVisible(
-        find.text('သင်ခန်းစာ 5 ကိန်းပြည့်').first,
-        200,
-        scrollable: find.byType(Scrollable).last,
-      );
-      await tester.tap(find.text('သင်ခန်းစာ 5 ကိန်းပြည့်'));
+      await pumpLessons(tester, brightness: Brightness.dark, count: 55);
+      await tester.enterText(find.byType(TextField), 'သင်ခန်းစာ 51');
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('သင်ခန်းစာ 51 ကိန်းပြည့်'));
       await tester.pumpAndSettle();
       expect(find.textContaining('Device code'), findsWidgets);
       expect(find.text('K7XF-H5CO-KCUW-UIQP'), findsOneWidget);
