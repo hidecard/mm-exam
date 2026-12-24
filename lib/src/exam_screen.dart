@@ -9,6 +9,7 @@ import 'package:flutter/services.dart' show Clipboard, ClipboardData;
 import 'calculator.dart';
 import 'logic.dart';
 import 'models.dart';
+import 'pro.dart';
 import 'question_view.dart';
 import 'store.dart';
 
@@ -343,26 +344,38 @@ class _MockExamScreenState extends State<MockExamScreen> {
               const SizedBox(height: 16),
               Row(
                 children: [
-                  OutlinedButton.icon(
-                    onPressed: _index > 0
-                        ? () => setState(() => _index--)
-                        : null,
-                    icon: const Icon(Icons.arrow_back),
-                    label: Text(s.previous),
-                  ),
-                  const Spacer(),
-                  if (_index < _questions.length - 1)
-                    FilledButton.icon(
-                      onPressed: () => setState(() => _index++),
-                      icon: const Icon(Icons.arrow_forward),
-                      label: Text(s.next),
-                    )
-                  else
-                    FilledButton.icon(
-                      onPressed: _confirmSubmit,
-                      icon: const Icon(Icons.check_circle),
-                      label: Text(s.submit),
+                  Flexible(
+                    child: OutlinedButton.icon(
+                      onPressed: _index > 0
+                          ? () => setState(() => _index--)
+                          : null,
+                      icon: const Icon(Icons.arrow_back),
+                      label: Text(s.previous, overflow: TextOverflow.ellipsis),
                     ),
+                  ),
+                  const SizedBox(width: 12),
+                  Flexible(
+                    child: Align(
+                      alignment: Alignment.centerRight,
+                      child: _index < _questions.length - 1
+                          ? FilledButton.icon(
+                              onPressed: () => setState(() => _index++),
+                              icon: const Icon(Icons.arrow_forward),
+                              label: Text(
+                                s.next,
+                                overflow: TextOverflow.ellipsis,
+                              ),
+                            )
+                          : FilledButton.icon(
+                              onPressed: _confirmSubmit,
+                              icon: const Icon(Icons.check_circle),
+                              label: Text(
+                                s.submit,
+                                overflow: TextOverflow.ellipsis,
+                              ),
+                            ),
+                    ),
+                  ),
                 ],
               ),
               if (_index < _questions.length - 1) ...[
@@ -654,15 +667,7 @@ class ResultsScreen extends StatelessWidget {
             Text(s.weakTopics, style: theme.textTheme.titleMedium),
             const SizedBox(height: 8),
             if (weak.isEmpty) Text(s.correct),
-            for (final w in weak)
-              Card(
-                child: ListTile(
-                  leading: const Icon(Icons.trending_down, color: Colors.red),
-                  title: Text(w.key),
-                  subtitle: LinearProgressIndicator(value: w.value),
-                  trailing: Text('${(w.value * 100).round()}%'),
-                ),
-              ),
+            for (final w in weak) _weakTopicCard(context, w),
             _lessonLink(context, subjectLessonUrl(pack.subject)),
             const SizedBox(height: 16),
             Text(s.reviewAnswers, style: theme.textTheme.titleMedium),
@@ -677,6 +682,85 @@ class ResultsScreen extends StatelessWidget {
             ),
           ],
         ),
+      ),
+    );
+  }
+
+  /// Tappable weak-topic card: opens a practice drill for that topic
+  /// (exact topic first, then same chapter). Remediation straight from
+  /// results is free for everyone; the systematic weak-topic drill in the
+  /// Pro hub / subject screen stays Lifetime-gated.
+  Widget _weakTopicCard(BuildContext context, MapEntry<String, double> w) {
+    final s = state.s;
+    final chapter = chapterForTopic(pack, w.key);
+    final chapterLabel = chapter == null
+        ? null
+        : (state.langMm ? chapter.titleMm : chapter.title);
+    final barColor = w.value < 0.4
+        ? Colors.red
+        : w.value < 0.7
+        ? Colors.orange
+        : Colors.green;
+    return Card(
+      child: ListTile(
+        key: ValueKey('weak-topic-${w.key}'),
+        leading: const Icon(Icons.trending_down, color: Colors.red),
+        title: Text(w.key),
+        subtitle: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            if (chapterLabel != null && chapterLabel.isNotEmpty)
+              Text(chapterLabel),
+            const SizedBox(height: 6),
+            // Min fill so 0% still shows a visible red bar.
+            LinearProgressIndicator(
+              value: w.value < 0.04 ? 0.04 : w.value,
+              minHeight: 8,
+              borderRadius: BorderRadius.circular(4),
+              color: barColor,
+              backgroundColor: barColor.withValues(alpha: 0.18),
+            ),
+            const SizedBox(height: 6),
+            Text(
+              s.weakTopicTapHint,
+              style: TextStyle(
+                color: Theme.of(context).colorScheme.primary,
+                fontWeight: FontWeight.w600,
+              ),
+            ),
+          ],
+        ),
+        trailing: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Text(
+              '${(w.value * 100).round()}%',
+              style: TextStyle(color: barColor, fontWeight: FontWeight.bold),
+            ),
+            const Icon(Icons.chevron_right),
+          ],
+        ),
+        onTap: pack.questions.isEmpty
+            ? null
+            : () {
+                final now = DateTime.now();
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (_) => PracticeScreen(
+                      state: state,
+                      pack: pack,
+                      questions: topicDrillQuestions(
+                        pack,
+                        w.key,
+                        state.questionStats,
+                        seed: now.year * 10000 + now.month * 100 + now.day,
+                      ),
+                      title: '${s.weakDrill} · ${w.key}',
+                    ),
+                  ),
+                );
+              },
       ),
     );
   }

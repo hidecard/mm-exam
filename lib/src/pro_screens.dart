@@ -216,6 +216,9 @@ class ProHubScreen extends StatelessWidget {
       child: ListTile(
         leading: const Icon(Icons.speed),
         title: Text(subject.name(state.langMm)),
+        onTap: state.packForSubject(subject.id) == null
+            ? null
+            : () => _startDrill(context, subject),
         subtitle: readiness == null
             ? Text(s.noAttemptsYet)
             : Column(
@@ -226,12 +229,20 @@ class ProHubScreen extends StatelessWidget {
                     ' · ${readiness.attempts} ${s.attempts}',
                   ),
                   const SizedBox(height: 4),
-                  LinearProgressIndicator(value: readiness.fraction),
+                  LinearProgressIndicator(
+                    value: readiness.fraction < 0.04
+                        ? 0.04
+                        : readiness.fraction,
+                    minHeight: 8,
+                    borderRadius: BorderRadius.circular(4),
+                  ),
                 ],
               ),
-        trailing: readiness == null
-            ? null
-            : Icon(
+        trailing: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            if (readiness != null)
+              Icon(
                 readiness.trend > 0.02
                     ? Icons.trending_up
                     : readiness.trend < -0.02
@@ -243,6 +254,9 @@ class ProHubScreen extends StatelessWidget {
                     ? Colors.red
                     : null,
               ),
+            const Icon(Icons.chevron_right),
+          ],
+        ),
       ),
     );
   }

@@ -94,6 +94,56 @@ List<Question> weakTopicDrill(
   return sorted.take(math.min(count, sorted.length)).toList();
 }
 
+/// Drill set for ONE weak topic (tapped on the results screen).
+/// Exact-topic questions first (wrong ones before unseen), then other
+/// questions from the same chapter(s) — most topics have only 1–2 questions
+/// in the pack, so chapter fill is what makes the drill useful — then the
+/// rest of the pack by personal accuracy. Never empty if the pack has
+/// questions, so the tap always lands on a real practice session.
+List<Question> topicDrillQuestions(
+  ContentPack pack,
+  String topic,
+  Map<String, QuestionStat> stats, {
+  int count = 15,
+  int seed = 0,
+}) {
+  if (pack.questions.isEmpty) return const [];
+  final random = math.Random(seed);
+  final chapterIds = pack.questions
+      .where((q) => (q.topic.isEmpty ? q.chapterId : q.topic) == topic)
+      .map((q) => q.chapterId)
+      .toSet();
+
+  double questionScore(Question q) {
+    final stat = stats['${pack.packId}/${q.id}'];
+    final accuracy = (stat == null || stat.seen == 0) ? 0.5 : stat.accuracy;
+    final tier = (q.topic.isEmpty ? q.chapterId : q.topic) == topic
+        ? 0
+        : chapterIds.contains(q.chapterId)
+        ? 1
+        : 2;
+    return tier * 10 + accuracy + random.nextDouble() * 0.01;
+  }
+
+  final sorted = List<Question>.of(pack.questions)
+    ..sort((a, b) => questionScore(a).compareTo(questionScore(b)));
+  return sorted.take(math.min(count, sorted.length)).toList();
+}
+
+/// Burmese chapter label for a topic, for UI where the topic itself is an
+/// English content label. Null when the topic is not in the pack.
+Chapter? chapterForTopic(ContentPack pack, String topic) {
+  for (final q in pack.questions) {
+    if ((q.topic.isEmpty ? q.chapterId : q.topic) == topic) {
+      for (final ch in pack.chapters) {
+        if (ch.id == q.chapterId) return ch;
+      }
+      return null;
+    }
+  }
+  return null;
+}
+
 /// Custom mock builder: sample [count] questions from chosen chapters
 /// (empty [chapterIds] = whole pack), deterministic for [seed].
 List<Question> customMockQuestions(

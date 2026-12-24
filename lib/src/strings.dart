@@ -11,6 +11,22 @@ class S {
   String get licence => t('Lifetime ဖွင့်ရန်', 'Lifetime Unlock');
   String get loading => t('ဖွင့်နေသည်…', 'Loading…');
   String get mockExam => t('Mock စာမေးပွဲ', 'Mock Exam');
+  String get oldQuestions =>
+      t('မေးခွန်းဟောင်း ပုံစံ', 'Old Question Style');
+  String get oldQuestionsDesc => t(
+    'နှစ်အလိုက် (2025/2024/2023/Pilot) စာမေးပွဲ ပုံစံတူ လေ့ကျင့်ခန်း ၂၅ ခု',
+    'Year sets (2025/2024/2023/Pilot), 25 questions in that year\'s paper style',
+  );
+  String get oldQuestionsHonestNote => t(
+    'အစစ် မေးခွန်းဟောင်း မဟုတ်ပါ — နှစ်အလိုက် ပုံစံတူ ကိုယ်ပိုင်ရေးထားသော လေ့ကျင့်ခန်းများ ဖြစ်ပါတယ်။',
+    'Not the real past papers — own-written practice matching each year\'s paper style.',
+  );
+  String get oldQuestionsStructure =>
+      t('စာမေးပွဲ ပုံစံ', 'Paper structure');
+  String get oldQuestionsSourceNote => t(
+    'အစစ် မေးခွန်းဟောင်းများကို Scribd / Facebook တွင် exam guide တင်ထားသူများထံ တွေ့နိုင်ပါတယ် — မူပိုင်ခွင့်ကြောင့် app ထဲ ကူးမထည့်ထားပါ။',
+    'Real past papers circulate as exam-guide uploads on Scribd / Facebook — not copied into the app for copyright reasons.',
+  );
   String get practice => t('လေ့ကျင့်ရန်', 'Practice');
   String get start => t('စရန်', 'Start');
   String get submit => t('အဖြေတင်ရန်', 'Submit');
@@ -38,6 +54,8 @@ class S {
   String get modelAnswer => t('Model အဖြေ', 'Model answer');
   String get weakTopics =>
       t('အရင်ပြင်ရမယ့် အားနည်းချက်', 'Weak topics to fix first');
+  String get weakTopicTapHint =>
+      t('နှိပ်ပြီး ဒီ topic ကို လေ့ကျင့်ရန်', 'Tap to drill this topic');
   String get reviewAnswers => t('အဖြေများ ပြန်ကြည့်ရန်', 'Review answers');
   String get lessonLink => t('AtuThin သင်ခန်းစာ', 'AtuThin lesson');
   String get calculator => t('ဂဏန်းတွက်စက်', 'Calculator');
