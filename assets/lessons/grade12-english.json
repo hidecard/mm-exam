@@ -40,7 +40,8 @@
     ],
     "answer": 0,
     "explanationMm": "အဆင့် ၁ — would ပါသောကြောင့် ဒုတိယအခြေအနေဖြစ်သည်။ အဆင့် ၂ — If နောက်တွင် past simple had သုံးရသည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-english-lesson-02",
@@ -80,7 +81,8 @@
     ],
     "answer": 1,
     "explanationMm": "အဆင့် ၁ — ခန်းမသည် ဖွင့်လှစ်ခံရသောအရာဖြစ်သည်။ အဆင့် ၂ — အနာဂတ်ကံဝါကျအတွက် will be opened သုံးရသည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-english-lesson-03",
@@ -120,7 +122,8 @@
     ],
     "answer": 2,
     "explanationMm": "အဆင့် ၁ — rapid ၏ အဓိပ္ပာယ်မှာ မြန်ဆန်သောဖြစ်သည်။ အဆင့် ၂ — fast နှင့် အဓိပ္ပာယ်တူသည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-english-lesson-04",
@@ -160,7 +163,8 @@
     ],
     "answer": 3,
     "explanationMm": "အဆင့် ၁ — a quick နောက်တွင် နာမ် လိုအပ်သည်။ အဆင့် ၂ — decision သည် နာမ်ပုံစံဖြစ်သည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-english-lesson-05",
@@ -200,7 +204,8 @@
     ],
     "answer": 0,
     "explanationMm": "အဆင့် ၁ — တစ်ပိုဒ်လုံးကို ခြုံငုံသောအဖြေကို ရှာပါ။ အဆင့် ၂ — သစ်ပင်စိုက်ခြင်းနှင့် ပြုစုခြင်းနှစ်ခုလုံး ပါသောအဖြေ မှန်သည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-english-lesson-06",
@@ -240,7 +245,8 @@
     ],
     "answer": 1,
     "explanationMm": "အဆင့် ၁ — ပြုံးခြင်းနှင့် ပြေးပြောခြင်းကို ကြည့်ပါ။ အဆင့် ၂ — ဝမ်းသာစိတ်လှုပ်ရှားကြောင်း ကောက်ချက်ချနိုင်သည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-english-lesson-07",
@@ -280,7 +286,8 @@
     ],
     "answer": 2,
     "explanationMm": "အဆင့် ၁ — interested နှင့် တွဲသောပုံသေတွဲဖက်မှုကို စဉ်းစားပါ။ အဆင့် ၂ — interested in ဟု သုံးရသည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-english-lesson-08",
@@ -320,7 +327,8 @@
     ],
     "answer": 3,
     "explanationMm": "အဆင့် ၁ — မိုးရွာသော်လည်း ပွဲဆက်ကစားခြင်းသည် ဆန့်ကျင်ဘက်ဖြစ်သည်။ အဆင့် ၂ — Nevertheless သုံးရသည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-english-lesson-09",
@@ -360,7 +368,8 @@
     ],
     "answer": 0,
     "explanationMm": "အဆင့် ၁ — အဓိကအချက်ကို ခြုံငုံသောဝါကျကို ရှာပါ။ အဆင့် ၂ — ရေချွေတာခြင်း၏ အရေးကြီးမှုကို ဖော်ပြသောဝါကျ မှန်သည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-english-lesson-10",
@@ -400,7 +409,8 @@
     ],
     "answer": 1,
     "explanationMm": "အဆင့် ၁ — တရားဝင်စာအတွက် ယဉ်ကျေးသောနိဂုံးကို ရွေးပါ။ အဆင့် ၂ — Yours faithfully သည် သင့်တော်သည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-english-lesson-11",
@@ -440,7 +450,8 @@
     ],
     "answer": 2,
     "explanationMm": "အဆင့် ၁ — ပင်ပန်းသော်လည်း ပြီးအောင်လုပ်ခြင်းသည် ဆန့်ကျင်ဘက်ဖြစ်သည်။ အဆင့် ၂ — Nevertheless သုံးရသည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-english-lesson-12",
@@ -480,6 +491,3175 @@
     ],
     "answer": 3,
     "explanationMm": "အဆင့် ၁ — မေးခွန်းဝါကျဖြစ်ကြောင်း သတိပြုပါ။ အဆင့် ၂ — အဆုံးတွင် question mark ထည့်ရသည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "grade12-english-lesson-13",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Present Simple နှင့် Present Continuous",
+   "titleEn": "Present Simple vs Present Continuous",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အခြေခံစည်းမျဉ်း",
+     "bodyMm": "Present Simple ကို အလေ့အထ၊ အမှန်တရားနှင့် အချိန်ဇယားအတွက် သုံးပြီး ပုံစံမှာ verb အရင်း (he/she/it ဆိုလျှင် -s/-es) ဖြစ်သည်။ Present Continuous ကို ယခုဖြစ်နေဆဲ သို့မဟုတ် ယာယီအခြေအနေအတွက် သုံးပြီး am/is/are + verb-ing ပုံစံ ဖြစ်သည်။ always, usually, every day တို့က Simple ကို ညွှန်ပြီး now, at the moment, today တို့က Continuous ကို ညွှန်သည်။",
+     "exampleMm": "She teaches English every day. (နေ့တိုင်း သင်သည် — အလေ့အထ) / She is teaching a new class today. (ဒီနေ့ သင်နေဆဲ — ယာယီ)"
+    },
+    {
+     "headingMm": "သတိထားရမည့် verb များ",
+     "bodyMm": "know, believe, love, want, belong စသည့် အခြေအနေပြ verb များကို Continuous ပုံစံဖြင့် မသုံးရပါ။ ၎င်းတို့သည် လုပ်ဆောင်ချက်မဟုတ်ဘဲ အခြေအနေဖြစ်သောကြောင့် Simple ဖြင့်သာ ရေးရသည်။ စာမေးပွဲတွင် 'I am knowing' ကဲ့သို့ အမှားကို ရွေးချယ်စရာအဖြစ် မကြာခဏ ထည့်တတ်သည်။",
+     "exampleMm": "I know the answer. (မှန်) / I am knowing the answer. (မှား)"
+    }
+   ],
+   "keyPointsMm": [
+    "အလေ့အထနှင့် အမှန်တရားအတွက် Present Simple သုံးပါ။",
+    "ယခုဖြစ်နေဆဲ/ယာယီအတွက် am/is/are + verb-ing သုံးပါ။",
+    "know, want, love စသည့် state verb များကို Continuous မသုံးပါနှင့်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Look! The children ___ in the garden now.",
+    "options": [
+     "play",
+     "are playing",
+     "plays",
+     "played"
+    ],
+    "answer": 1,
+    "explanationMm": "Look! နှင့် now က ယခုဖြစ်နေဆဲကို ညွှန်သောကြောင့် Present Continuous 'are playing' သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-14",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Past Simple နှင့် Past Continuous",
+   "titleEn": "Past Simple vs Past Continuous",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အချိန်မျဉ်းပေါ်က ကွာခြားချက်",
+     "bodyMm": "Past Simple သည် အတိတ်တွင် ပြီးဆုံးသွားသော လုပ်ဆောင်ချက်ကို ဖော်ပြပြီး verb ၏ past ပုံစံကို သုံးသည်။ Past Continuous သည် အတိတ်အချိန်တစ်ခုတွင် ဖြစ်နေဆဲ နောက်ခံလုပ်ဆောင်ချက်ကို ဖော်ပြပြီး was/were + verb-ing ပုံစံ ဖြစ်သည်။ when/while ပါသော ဝါကျများတွင် ရှည်သောလုပ်ဆောင်ချက်ကို Continuous၊ ကြားဖြတ်ဝင်လာသောအရာကို Simple ဖြင့် ရေးလေ့ရှိသည်။",
+     "exampleMm": "While I was cooking, the phone rang. (ချက်နေဆဲတွင် ဖုန်းမြည်လာသည်)"
+    },
+    {
+     "headingMm": "အစဉ်လိုက် ဖြစ်ရပ်များ",
+     "bodyMm": "ဖြစ်ရပ်များ တစ်ခုပြီးတစ်ခု အစဉ်လိုက်ဖြစ်လျှင် အားလုံးကို Past Simple ဖြင့်သာ ရေးသည်။ yesterday, last night, ago စသည့် အချိန်စကားလုံးများက Past Simple ကို ညွှန်သည်။ အချိန်အတိအကျ ဖော်ပြထားလျှင် Present Perfect မသုံးရသည်ကိုလည်း မှတ်ထားပါ။",
+     "exampleMm": "He opened the door, walked in and sat down. (ဖွင့်၊ ဝင်၊ ထိုင် — အစဉ်လိုက်)"
+    }
+   ],
+   "keyPointsMm": [
+    "ပြီးဆုံးသော အတိတ်ဖြစ်ရပ်အတွက် Past Simple သုံးပါ။",
+    "အတိတ်တွင် ဖြစ်နေဆဲ နောက်ခံအတွက် was/were + verb-ing သုံးပါ။",
+    "while နောက်တွင် Continuous၊ when နောက်တွင် Simple လာလေ့ရှိသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "While we ___ home, it started to rain.",
+    "options": [
+     "have walked",
+     "walk",
+     "were walking",
+     "walks"
+    ],
+    "answer": 2,
+    "explanationMm": "while နောက်က ရှည်သောနောက်ခံလုပ်ဆောင်ချက်ဖြစ်သောကြောင့် Past Continuous 'were walking' သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-15",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Present Perfect အသုံးများ",
+   "titleEn": "Uses of the Present Perfect",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ပုံစံနှင့် အဓိပ္ပာယ်",
+     "bodyMm": "Present Perfect ပုံစံမှာ have/has + past participle ဖြစ်သည်။ အတိတ်တွင်ဖြစ်ပြီး ယခုနှင့် ဆက်စပ်မှုရှိသော အတွေ့အကြုံ၊ ရလဒ်နှင့် မပြီးသေးသောကာလကို ဖော်ပြရာတွင် သုံးသည်။ အချိန်အတိအကျ (yesterday, in 2020) ဖော်ပြလျှင် Past Simple သုံးရပြီး Present Perfect မသုံးရပါ။",
+     "exampleMm": "I have visited Bagan twice. (အတွေ့အကြုံ) / I visited Bagan last year. (အချိန်အတိအကျ)"
+    },
+    {
+     "headingMm": "အချက်ပြစကားလုံးများ",
+     "bodyMm": "already, just, yet, ever, never, since, for တို့သည် Present Perfect ၏ အချက်ပြစကားလုံးများဖြစ်သည်။ since နောက်တွင် စတင်ချိန် (since 2021)၊ for နောက်တွင် ကြာချိန် (for three years) လိုက်သည်။ yet ကို မေးခွန်းနှင့် အငြင်းဝါကျအဆုံးတွင် သုံးသည်။",
+     "exampleMm": "She has lived here since 2021. / She has lived here for four years. / Have you finished yet?"
+    }
+   ],
+   "keyPointsMm": [
+    "have/has + past participle ပုံစံကို သုံးပါ။",
+    "အချိန်အတိအကျပါလျှင် Past Simple ပြောင်းသုံးပါ။",
+    "since + စတင်ချိန်၊ for + ကြာချိန် ခွဲခြားပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "He ___ his homework already.",
+    "options": [
+     "finish",
+     "finishing",
+     "finishes",
+     "has finished"
+    ],
+    "answer": 3,
+    "explanationMm": "already သည် Present Perfect အချက်ပြစကားလုံးဖြစ်ပြီး he နှင့် has + past participle 'has finished' သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-16",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Past Perfect နှင့် အဖြစ်အပျက် အစီအစဉ်",
+   "titleEn": "Past Perfect and Sequence of Events",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အတိတ်နှစ်ခု နှိုင်းယှဉ်ခြင်း",
+     "bodyMm": "Past Perfect ပုံစံမှာ had + past participle ဖြစ်သည်။ အတိတ်ဖြစ်ရပ်နှစ်ခုအနက် စောဖြစ်ခဲ့သောအရာကို Past Perfect ဖြင့်၊ နောက်မှဖြစ်သောအရာကို Past Simple ဖြင့် ဖော်ပြသည်။ before, after, by the time, when တို့ပါသော ဝါကျများတွင် အသုံးများသည်။",
+     "exampleMm": "The train had left before we reached the station. (ရထားထွက်သွားခြင်းက စောသည်)"
+    },
+    {
+     "headingMm": "မလိုအပ်သောနေရာတွင် မသုံးပါနှင့်",
+     "bodyMm": "ဖြစ်ရပ်တစ်ခုတည်းသာရှိလျှင် သို့မဟုတ် အစီအစဉ် ရှင်းနေလျှင် Past Perfect မလိုပါ။ after ပါသောဝါကျတွင် အစီအစဉ်ရှင်းသောကြောင့် Past Simple နှစ်ခုစလုံး သုံးနိုင်သည်။ စာမေးပွဲတွင် had ကို အလွန်အကျွံ သုံးထားသော ရွေးချယ်စရာကို သတိထားပါ။",
+     "exampleMm": "After she finished her work, she went home. (နှစ်ခုစလုံး Past Simple ရသည်)"
+    }
+   ],
+   "keyPointsMm": [
+    "စောဖြစ်ခဲ့သော အတိတ်အတွက် had + past participle သုံးပါ။",
+    "နောက်မှဖြစ်သော အတိတ်အတွက် Past Simple သုံးပါ။",
+    "ဖြစ်ရပ်တစ်ခုတည်းအတွက် Past Perfect မသုံးပါနှင့်။"
+   ],
+   "checkQuestion": {
+    "prompt": "When I arrived, the film ___ already.",
+    "options": [
+     "had started",
+     "start",
+     "is starting",
+     "starts"
+    ],
+    "answer": 0,
+    "explanationMm": "ရုပ်ရှင်စခြင်းသည် ကျွန်တော်ရောက်ခြင်းထက် စောသောကြောင့် Past Perfect 'had started' သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-17",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "အနာဂတ်ပုံစံများ: will, going to, Present Continuous",
+   "titleEn": "Future Forms: will, going to, Present Continuous",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ဆုံးဖြတ်ချက်နှင့် အစီအစဉ်",
+     "bodyMm": "will ကို ပြောနေစဉ် ချက်ချင်းဆုံးဖြတ်ချက်၊ ကတိနှင့် ခန့်မှန်းချက်အတွက် သုံးသည်။ going to ကို ကြိုတင်စီစဉ်ထားသော အစီအစဉ်နှင့် သက်သေအထောက်အထားပေါ် အခြေခံသော ခန့်မှန်းချက်အတွက် သုံးသည်။ Present Continuous ကို အချိန်သတ်မှတ်ပြီးသော အစီအစဉ် (appointment) အတွက် သုံးသည်။",
+     "exampleMm": "I will help you. (ချက်ချင်းဆုံး) / We are going to build a library. (အစီအစဉ်) / I am meeting the headmaster at 3 pm. (ချိန်းပြီး)"
+    },
+    {
+     "headingMm": "အချိန်ဇယားအတွက် Present Simple",
+     "bodyMm": "ရထား၊ လေယာဉ်၊ စာမေးပွဲအချိန်ဇယားကဲ့သို့ သတ်မှတ်ပြီးသား အချိန်ဇယားအတွက် Present Simple သုံးသည်။ အနာဂတ်အချိန်စကားလုံး (tomorrow, next week) ပါသော်လည်း verb က Simple ဖြစ်သည်။",
+     "exampleMm": "The exam starts at 9 am tomorrow. (အချိန်ဇယား)"
+    }
+   ],
+   "keyPointsMm": [
+    "ချက်ချင်းဆုံးဖြတ်ချက်/ကတိအတွက် will သုံးပါ။",
+    "ကြိုစီစဉ်ထားသောအစီအစဉ်အတွက် going to သုံးပါ။",
+    "ချိန်းဆိုပြီးသားအတွက် Present Continuous၊ အချိန်ဇယားအတွက် Present Simple သုံးပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Watch out! You ___ that glass.",
+    "options": [
+     "will drop",
+     "are going to drop",
+     "drop",
+     "dropped"
+    ],
+    "answer": 1,
+    "explanationMm": "ဖန်ခွက်လဲတော့မည်ဟု သက်သေမြင်ရသော ခန့်မှန်းချက်ဖြစ်သောကြောင့် 'are going to drop' အသင့်တော်ဆုံးဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-18",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Modal Verb များ: ခွင့်ပြုချက်နှင့် တာဝန်",
+   "titleEn": "Modals of Permission and Obligation",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "can, could, may",
+     "bodyMm": "can ကို စွမ်းရည်နှင့် ခွင့်ပြုချက်အတွက်၊ could ကို ပို၍ ယဉ်ကျေးသော တောင်းဆိုမှုအတွက်၊ may ကို တရားဝင် ခွင့်ပြုချက်အတွက် သုံးသည်။ Modal နောက်တွင် verb အရင်းကို to မပါဘဲ တိုက်ရိုက်လိုက်ရသည်။ အတိတ်စွမ်းရည်အတွက် could၊ သီးခြားဖြစ်ရပ်တစ်ခုတွင် အောင်မြင်ခဲ့လျှင် was/were able to သုံးသည်။",
+     "exampleMm": "May I come in? (တရားဝင်) / Could you open the window? (ယဉ်ကျေး) / He was able to escape. (သီးခြားဖြစ်ရပ်)"
+    },
+    {
+     "headingMm": "must, have to, should",
+     "bodyMm": "must သည် ပြောသူကိုယ်တိုင် သတ်မှတ်သော တာဝန်ဖြစ်ပြီး have to သည် ပြင်ပစည်းမျဉ်းကြောင့် ဖြစ်သောတာဝန် ဖြစ်သည်။ mustn't သည် တားမြစ်ချက်ဖြစ်ပြီး don't have to သည် မလိုအပ်ခြင်းကို ဆိုလိုသည် — ဤနှစ်ခု မရောပါနှင့်။ should သည် အကြံပေးချက်ဖြစ်သည်။",
+     "exampleMm": "You mustn't smoke here. (တားမြစ်) / You don't have to come early. (မလိုအပ်)"
+    }
+   ],
+   "keyPointsMm": [
+    "Modal နောက်တွင် verb အရင်း (to မပါ) လိုက်ပါ။",
+    "mustn't = တားမြစ်၊ don't have to = မလိုအပ် ခွဲခြားပါ။",
+    "ယဉ်ကျေးသောတောင်းဆိုမှုအတွက် could/may သုံးပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Students ___ use phones during the exam. It is forbidden.",
+    "options": [
+     "shouldn't have",
+     "don't have to",
+     "mustn't",
+     "needn't"
+    ],
+    "answer": 2,
+    "explanationMm": "တားမြစ်ချက်ဖြစ်သောကြောင့် mustn't သုံးရပြီး don't have to သည် မလိုအပ်ခြင်းသာဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-19",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Modal Verb များ: ခန့်မှန်းချက်နှင့် ဖြစ်နိုင်ခြေ",
+   "titleEn": "Modals of Deduction and Possibility",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ယခုအခြေအနေကို ခန့်မှန်းခြင်း",
+     "bodyMm": "must သည် သေချာသလောက်ရှိသော ကောက်ချက်အတွက်၊ can't သည် မဖြစ်နိုင်ဟု သေချာသောအခါ၊ might/may/could သည် ဖြစ်နိုင်ခြေရှိရုံအတွက် သုံးသည်။ ဤနေရာတွင် must ၏ အဓိပ္ပာယ်မှာ 'ဖြစ်ရမည်' ဟု ခန့်မှန်းခြင်းဖြစ်ပြီး တာဝန်မဟုတ်ပါ။",
+     "exampleMm": "He must be tired after the long journey. (ပင်ပန်းနေမှာ သေချာသလောက်) / She might come later. (ဖြစ်နိုင်)"
+    },
+    {
+     "headingMm": "အတိတ်ကို ခန့်မှန်းခြင်း",
+     "bodyMm": "အတိတ်ဖြစ်ရပ်ကို ခန့်မှန်းရာတွင် modal + have + past participle ပုံစံ သုံးသည်။ must have = ဖြစ်ခဲ့မှာသေချာ၊ can't have = မဖြစ်နိုင်ခဲ့၊ might have = ဖြစ်ခဲ့ဖြစ်နိုင် ဖြစ်သည်။ should have သည် လုပ်သင့်ခဲ့သော်လည်း မလုပ်ခဲ့ခြင်းကို ဆိုလိုသည်။",
+     "exampleMm": "You should have studied harder. (လုပ်သင့်ခဲ့သော်လည်း မလုပ်) / He must have left already. (ထွက်သွားမှာ သေချာ)"
+    }
+   ],
+   "keyPointsMm": [
+    "သေချာသောကောက်ချက်အတွက် must၊ မဖြစ်နိုင်အတွက် can't သုံးပါ။",
+    "ဖြစ်နိုင်ခြေအတွက် might/may/could သုံးပါ။",
+    "အတိတ်ခန့်မှန်းချက်အတွက် modal + have + past participle သုံးပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "The ground is wet. It ___ last night.",
+    "options": [
+     "rains",
+     "is rain",
+     "must rain",
+     "must have rained"
+    ],
+    "answer": 3,
+    "explanationMm": "မြေစိုနေခြင်းက အတိတ်တွင် မိုးရွာခဲ့မှာသေချာကြောင်း ပြသောကြောင့် 'must have rained' သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-20",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Conditional 0 နှင့် 1",
+   "titleEn": "Zero and First Conditionals",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Zero Conditional",
+     "bodyMm": "Zero Conditional သည် အမြဲမှန်သော အမှန်တရားနှင့် သိပ္ပံနည်းကျ အကြောင်းအကျိုးအတွက် သုံးပြီး နှစ်ဖက်စလုံး Present Simple ဖြစ်သည်။ If အစား when ကိုလည်း သုံးနိုင်သည်။ ပုံစံမှာ If + Present Simple, Present Simple ဖြစ်သည်။",
+     "exampleMm": "If you heat ice, it melts. (အမြဲမှန်)"
+    },
+    {
+     "headingMm": "First Conditional",
+     "bodyMm": "First Conditional သည် အနာဂတ်တွင် ဖြစ်နိုင်ခြေရှိသော အခြေအနေအတွက် သုံးပြီး If + Present Simple, will + verb အရင်း ပုံစံ ဖြစ်သည်။ If ပါသောအပိုင်းတွင် will မသုံးရသည်မှာ အရေးကြီးဆုံးစည်းမျဉ်းဖြစ်သည်။ unless သည် if...not နှင့် အဓိပ္ပာယ်တူသည်။",
+     "exampleMm": "If it rains tomorrow, we will stay at home. / Unless you hurry, you will miss the bus."
+    }
+   ],
+   "keyPointsMm": [
+    "အမြဲမှန်သောအရာအတွက် Zero Conditional သုံးပါ။",
+    "ဖြစ်နိုင်ခြေရှိသော အနာဂတ်အတွက် First Conditional သုံးပါ။",
+    "If အပိုင်းတွင် will မသုံးပါနှင့်။"
+   ],
+   "checkQuestion": {
+    "prompt": "If you study hard, you ___ the exam.",
+    "options": [
+     "will pass",
+     "passed",
+     "would pass",
+     "pass"
+    ],
+    "answer": 0,
+    "explanationMm": "အနာဂတ်ဖြစ်နိုင်ခြေဖြစ်သောကြောင့် First Conditional ပုံစံ 'will pass' သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-21",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Conditional 2 နှင့် 3",
+   "titleEn": "Second and Third Conditionals",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Second Conditional",
+     "bodyMm": "Second Conditional သည် ယခုအခြေအနေနှင့် ဆန့်ကျင်သော စိတ်ကူးယဉ် သို့မဟုတ် ဖြစ်နိုင်ခြေနည်းသော အခြေအနေအတွက် သုံးသည်။ ပုံစံမှာ If + Past Simple, would + verb အရင်း ဖြစ်သည်။ be verb ဖြစ်လျှင် လူတိုင်းအတွက် were သုံးသည်မှာ တရားဝင်ပုံစံဖြစ်သည်။",
+     "exampleMm": "If I were rich, I would travel around the world. (ယခုမချမ်းသာ — စိတ်ကူး)"
+    },
+    {
+     "headingMm": "Third Conditional",
+     "bodyMm": "Third Conditional သည် အတိတ်တွင် မဖြစ်ခဲ့သောအရာကို ပြန်လည်စိတ်ကူးခြင်းအတွက် သုံးပြီး နောင်တဖော်ပြရာတွင် အသုံးများသည်။ ပုံစံမှာ If + Past Perfect, would have + past participle ဖြစ်သည်။",
+     "exampleMm": "If she had left earlier, she would not have missed the train. (စောမထွက်ခဲ့သောကြောင့် လွတ်သွား)"
+    }
+   ],
+   "keyPointsMm": [
+    "စိတ်ကူးယဉ်ယခုအတွက် If + Past Simple, would + verb သုံးပါ။",
+    "အတိတ်နောင်တအတွက် If + Past Perfect, would have + participle သုံးပါ။",
+    "If I were ပုံစံကို မှတ်ထားပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "If I ___ you, I would apologise.",
+    "options": [
+     "am",
+     "were",
+     "will be",
+     "have been"
+    ],
+    "answer": 1,
+    "explanationMm": "Second Conditional တွင် be verb အတွက် were သုံးသောကြောင့် 'If I were you' မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-22",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Mixed Conditional နှင့် အခြား If ပုံစံများ",
+   "titleEn": "Mixed Conditionals and Other If Forms",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Mixed Conditional",
+     "bodyMm": "Mixed Conditional သည် အတိတ်အခြေအနေက ယခုရလဒ်ကို ထိခိုက်သောအခါ သုံးပြီး If + Past Perfect, would + verb အရင်း ပုံစံ ဖြစ်သည်။ ပြောင်းပြန်အနေဖြင့် ယခုအခြေအနေက အတိတ်ရလဒ်ကို ထိခိုက်လျှင် If + Past Simple, would have + participle သုံးသည်။ အချိန်နှစ်ခု ကွာခြားနေသည်ကို သတိပြုပါ။",
+     "exampleMm": "If you had saved money, you would be rich now. (အတိတ်အခြေအနေ → ယခုရလဒ်)"
+    },
+    {
+     "headingMm": "provided that, as long as, in case",
+     "bodyMm": "provided that နှင့် as long as တို့သည် 'လျှင်' ဟု အခြေအနေသတ်မှတ်ရာတွင် သုံးပြီး First Conditional ကဲ့သို့ Present Simple လိုက်သည်။ in case သည် ကြိုတင်ကာကွယ်မှုအတွက် သုံးပြီး 'ဖြစ်လာလျှင် အဆင်သင့်ဖြစ်အောင်' ဟု ဆိုလိုသည်။",
+     "exampleMm": "You can borrow my book as long as you return it. / Take an umbrella in case it rains."
+    }
+   ],
+   "keyPointsMm": [
+    "အတိတ်အခြေအနေ + ယခုရလဒ်အတွက် Mixed Conditional သုံးပါ။",
+    "as long as/provided that နောက်တွင် Present Simple လိုက်ပါ။",
+    "in case သည် ကြိုတင်ကာကွယ်မှုကို ဖော်ပြသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "If he had taken the job, he ___ in Yangon now.",
+    "options": [
+     "lived",
+     "will live",
+     "would live",
+     "lives"
+    ],
+    "answer": 2,
+    "explanationMm": "အတိတ်အခြေအနေ (had taken) နှင့် ယခုရလဒ် (now) ဖြစ်သောကြောင့် Mixed Conditional 'would live' သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-23",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Passive Voice: ကာလအားလုံး",
+   "titleEn": "Passive Voice in All Tenses",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အခြေခံပုံစံ",
+     "bodyMm": "Passive Voice ၏ အခြေခံပုံစံမှာ be verb ၏ သင့်တော်သောပုံစံ + past participle ဖြစ်သည်။ ကာလပြောင်းလျှင် be verb သာ ပြောင်းပြီး participle မပြောင်းပါ။ Present: is made၊ Past: was made၊ Future: will be made၊ Perfect: has been made၊ Continuous: is being made ဖြစ်သည်။",
+     "exampleMm": "Rice is grown in Myanmar. / The bridge was built in 1990. / The room is being cleaned now."
+    },
+    {
+     "headingMm": "Modal နှင့် Passive",
+     "bodyMm": "Modal ပါသော Passive တွင် modal + be + past participle ပုံစံ သုံးသည်။ လုပ်ဆောင်သူကို ဖော်ပြရန် by + လူ ကို သုံးသော်လည်း မသိသော/အရေးမကြီးသောအခါ ချန်ထားသည်။",
+     "exampleMm": "This work must be finished today. (လုပ်ဆောင်သူ မဖော်ပြ)"
+    }
+   ],
+   "keyPointsMm": [
+    "be + past participle ပုံစံကို ကာလအလိုက် be ပြောင်းသုံးပါ။",
+    "Modal Passive: modal + be + participle ဖြစ်သည်။",
+    "အရေးမကြီးသော လုပ်ဆောင်သူကို by ဖြင့် မဖော်ပြပါနှင့်။"
+   ],
+   "checkQuestion": {
+    "prompt": "The new school ___ next year.",
+    "options": [
+     "builds",
+     "is build",
+     "will build",
+     "will be built"
+    ],
+    "answer": 3,
+    "explanationMm": "ကျောင်းသည် ဆောက်ခံရသောအရာဖြစ်ပြီး အနာဂတ်ဖြစ်သောကြောင့် 'will be built' သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-24",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Passive Voice: အထူးပုံစံများ",
+   "titleEn": "Special Passive Forms",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ကံနှစ်ခုပါသော verb များ",
+     "bodyMm": "give, send, teach, show စသည့် verb များတွင် ကံနှစ်ခုရှိပြီး လူကို subject အဖြစ် ထားသော Passive ကို ပိုသုံးသည်။ Active: They gave him a prize. Passive: He was given a prize. ဖြစ်သည်။",
+     "exampleMm": "She was taught English by her mother. (လူကို subject ထား)"
+    },
+    {
+     "headingMm": "It is said that / He is said to",
+     "bodyMm": "အများပြောဆိုချက်ကို ဖော်ပြရာတွင် It is said/believed/thought that... ပုံစံနှင့် Subject + is said to + verb ပုံစံ နှစ်မျိုး သုံးနိုင်သည်။ အတိတ်ဖြစ်ရပ်ဖြစ်လျှင် is said to have + participle သုံးသည်။",
+     "exampleMm": "It is believed that he is honest. = He is believed to be honest."
+    }
+   ],
+   "keyPointsMm": [
+    "လူကံကို subject ထားသော Passive ကို ဦးစားပေးပါ။",
+    "It is said that... နှင့် He is said to... ပုံစံနှစ်မျိုး မှတ်ပါ။",
+    "အတိတ်အတွက် is said to have + participle သုံးပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "He ___ a scholarship last year.",
+    "options": [
+     "was given",
+     "gives",
+     "give",
+     "gave"
+    ],
+    "answer": 0,
+    "explanationMm": "သူက ပညာသင်ဆု ရခံရသူဖြစ်သောကြောင့် Passive 'was given' သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-25",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Reported Speech: ပြောဆိုချက်များ",
+   "titleEn": "Reported Speech: Statements",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ကာလနောက်ဆုတ်ခြင်း",
+     "bodyMm": "Reporting verb က အတိတ်ဖြစ်လျှင် reported ဝါကျအတွင်း ကာလကို တစ်ဆင့် နောက်ဆုတ်ရသည်။ Present Simple → Past Simple၊ Present Perfect → Past Perfect၊ will → would၊ can → could ဖြစ်သည်။ Reporting verb က ယခုကာလဖြစ်လျှင် ကာလမပြောင်းပါ။",
+     "exampleMm": "“I am busy,” she said. → She said (that) she was busy."
+    },
+    {
+     "headingMm": "နာမ်စားနှင့် အချိန်စကားလုံး ပြောင်းခြင်း",
+     "bodyMm": "နာမ်စားများကို ပြောသူနေရာမှ ပြောင်းရပြီး today → that day၊ yesterday → the day before၊ tomorrow → the next day၊ here → there၊ this → that ဟု ပြောင်းရသည်။ say နောက်တွင် လူမလိုက်ဘဲ tell နောက်တွင် လူ တိုက်ရိုက်လိုက်သည်ကို သတိပြုပါ။",
+     "exampleMm": "He told me that he would come the next day. (tell + လူ)"
+    }
+   ],
+   "keyPointsMm": [
+    "Reporting verb အတိတ်ဖြစ်လျှင် ကာလနောက်ဆုတ်ပါ။",
+    "အချိန်နှင့် နေရာစကားလုံးများကို ပြောင်းပါ။",
+    "say (that)...၊ tell + လူ + (that)... ခွဲခြားပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "She said, “I will help you tomorrow.” → She said that she ___ me the next day.",
+    "options": [
+     "will help",
+     "would help",
+     "helps",
+     "help"
+    ],
+    "answer": 1,
+    "explanationMm": "will သည် Reported Speech တွင် would ဖြစ်သွားသောကြောင့် 'would help' မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-26",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Reported Speech: မေးခွန်းနှင့် အမိန့်",
+   "titleEn": "Reported Questions and Commands",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "မေးခွန်းများ",
+     "bodyMm": "Yes/No မေးခွန်းကို if/whether ဖြင့် ဆက်ပြီး wh- မေးခွန်းကို wh- စကားလုံးဖြင့်ပင် ဆက်သည်။ Reported မေးခွန်းအတွင်း ဝါကျအစီအစဉ် (subject + verb) ဖြစ်သွားပြီး မေးခွန်းသင်္ကေတ မပါတော့ပါ။ ask, wonder, want to know စသည့် reporting verb များ သုံးသည်။",
+     "exampleMm": "“Where do you live?” → He asked where I lived. (အစီအစဉ် ပြောင်းသွား)"
+    },
+    {
+     "headingMm": "အမိန့်နှင့် တောင်းဆိုမှုများ",
+     "bodyMm": "အမိန့်/တောင်းဆိုမှုအတွက် tell/ask/order + လူ + to + verb ပုံစံ သုံးပြီး အငြင်းဖြစ်လျှင် not to သုံးသည်။ အကြံပေးချက်အတွက် advise/suggest သုံးနိုင်ပြီး suggest နောက်တွင် verb-ing လိုက်သည်။",
+     "exampleMm": "“Don’t be late,” he said. → He told me not to be late."
+    }
+   ],
+   "keyPointsMm": [
+    "Yes/No မေးခွန်းအတွက် if/whether သုံးပါ။",
+    "Reported မေးခွန်းတွင် subject + verb အစီအစဉ် သုံးပါ။",
+    "အမိန့်အတွက် tell/ask + လူ + (not) to + verb သုံးပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "“Are you ready?” she asked. → She asked ___ I was ready.",
+    "options": [
+     "to",
+     "that",
+     "if",
+     "what"
+    ],
+    "answer": 2,
+    "explanationMm": "Yes/No မေးခွန်းကို Reported လုပ်ရာတွင် if ဖြင့် ဆက်ရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-27",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Relative Clause များ",
+   "titleEn": "Relative Clauses",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "who, which, that, whose, where",
+     "bodyMm": "လူအတွက် who/that၊ အရာဝတ္ထုအတွက် which/that၊ ပိုင်ဆိုင်မှုအတွက် whose၊ နေရာအတွက် where၊ အချိန်အတွက် when သုံးသည်။ Relative pronoun က ကံဖြစ်လျှင် ချန်ထားနိုင်သော်လည်း subject ဖြစ်လျှင် ချန်၍မရပါ။",
+     "exampleMm": "The man who lives next door is a doctor. / The book (that) I bought is interesting. (ကံဖြစ်၍ ချန်နိုင်)"
+    },
+    {
+     "headingMm": "Defining နှင့် Non-defining",
+     "bodyMm": "Defining clause သည် မည်သည့်အရာကို ဆိုလိုသည်ကို သတ်မှတ်ပေးပြီး ကော်မာ မပါပါ။ Non-defining clause သည် အပိုသတင်းအချက်ဖြစ်ပြီး ကော်မာနှစ်ခုကြားတွင် ထားကာ that မသုံးရပါ။ အမည်အတိအကျ နောက်တွင် Non-defining သာ သုံးသည်။",
+     "exampleMm": "My brother, who lives in Mandalay, is a teacher. (အပိုအချက် — ကော်မာပါ)"
+    }
+   ],
+   "keyPointsMm": [
+    "လူ who၊ အရာ which၊ ပိုင်ဆိုင်မှု whose၊ နေရာ where သုံးပါ။",
+    "Non-defining clause တွင် ကော်မာထည့်ပြီး that မသုံးပါနှင့်။",
+    "ကံဖြစ်သော relative pronoun ကို ချန်နိုင်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "The woman ___ bag was stolen called the police.",
+    "options": [
+     "which",
+     "whom",
+     "who",
+     "whose"
+    ],
+    "answer": 3,
+    "explanationMm": "အိတ်သည် အမျိုးသမီး၏ ပိုင်ဆိုင်မှုဖြစ်သောကြောင့် whose သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-28",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Article များ: a, an, the",
+   "titleEn": "Articles: a, an, the",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "a/an နှင့် the",
+     "bodyMm": "ပထမအကြိမ် ဖော်ပြသော တစ်ခုတည်းသော countable noun အတွက် a/an သုံးပြီး နောက်တစ်ကြိမ် ပြန်ဖော်ပြလျှင် သို့မဟုတ် အတိအကျသိသောအရာအတွက် the သုံးသည်။ သရအသံဖြင့် စလျှင် an သုံးပြီး စာလုံးမဟုတ် အသံကို ကြည့်ရသည်။",
+     "exampleMm": "I saw a dog. The dog was brown. / an hour (h အသံမထွက်) / a university (yu အသံ)"
+    },
+    {
+     "headingMm": "Article မသုံးသောနေရာများ",
+     "bodyMm": "ယေဘုယျအဓိပ္ပာယ်ဖြင့် သုံးသော plural နှင့် uncountable noun များရှေ့တွင် article မထည့်ပါ။ ဘာသာစကား၊ အားကစား၊ အစားအစာအမည်များရှေ့တွင်လည်း မထည့်ပါ။ တစ်ခုတည်းသာရှိသော အရာများ (the sun, the moon) ရှေ့တွင် the သုံးသည်။",
+     "exampleMm": "Dogs are loyal. (ယေဘုယျ) / She speaks English. / The sun rises in the east."
+    }
+   ],
+   "keyPointsMm": [
+    "ပထမအကြိမ် a/an၊ အတိအကျ the သုံးပါ။",
+    "သရအသံဖြင့် စလျှင် an သုံးပါ။",
+    "ယေဘုယျ plural/uncountable ရှေ့တွင် article မထည့်ပါနှင့်။"
+   ],
+   "checkQuestion": {
+    "prompt": "He is ___ honest man.",
+    "options": [
+     "an",
+     "the",
+     "no article",
+     "a"
+    ],
+    "answer": 0,
+    "explanationMm": "honest တွင် h အသံမထွက်ဘဲ သရအသံဖြင့် စသောကြောင့် an သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-29",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Preposition များ: အချိန်နှင့် နေရာ",
+   "titleEn": "Prepositions of Time and Place",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အချိန်: at, on, in",
+     "bodyMm": "အချိန်အတိအကျအတွက် at (at 7 o'clock)၊ ရက်နှင့် နေ့အတွက် on (on Monday, on 4 January)၊ လ၊ နှစ်၊ ရာသီအတွက် in (in June, in 2025) သုံးသည်။ at night, at the weekend ကဲ့သို့ အထူးအသုံးများကို မှတ်ထားပါ။",
+     "exampleMm": "The class starts at 9 am on Monday in June."
+    },
+    {
+     "headingMm": "နေရာ: at, on, in",
+     "bodyMm": "နေရာအမှတ်တစ်ခုအတွက် at (at school, at the station)၊ မျက်နှာပြင်ပေါ်တွင် on (on the table, on the wall)၊ အတွင်းပိုင်းတွင် in (in the room, in Yangon) သုံးသည်။ arrive at + နေရာငယ်၊ arrive in + မြို့/နိုင်ငံ ဟု ခွဲခြားပါ။",
+     "exampleMm": "She arrived in Mandalay at noon. / The picture is on the wall."
+    }
+   ],
+   "keyPointsMm": [
+    "at + အချိန်၊ on + ရက်၊ in + လ/နှစ် မှတ်ပါ။",
+    "at = အမှတ်၊ on = မျက်နှာပြင်၊ in = အတွင်း ဖြစ်သည်။",
+    "arrive at/in ခွဲခြားသုံးပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "The meeting will be held ___ Friday ___ 10 am.",
+    "options": [
+     "in / on",
+     "on / at",
+     "at / in",
+     "on / in"
+    ],
+    "answer": 1,
+    "explanationMm": "ရက်အတွက် on Friday၊ အချိန်အတိအကျအတွက် at 10 am သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-30",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Gerund နှင့် Infinitive",
+   "titleEn": "Gerunds and Infinitives",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Gerund လိုက်သော verb များ",
+     "bodyMm": "enjoy, finish, avoid, mind, suggest, practise စသည့် verb များနောက်တွင် verb-ing လိုက်သည်။ Preposition နောက်တွင်လည်း အမြဲ verb-ing လိုက်သည်။ Subject အဖြစ်လည်း verb-ing သုံးနိုင်သည်။",
+     "exampleMm": "She enjoys reading. / Thank you for helping me. / Swimming is good exercise."
+    },
+    {
+     "headingMm": "Infinitive လိုက်သော verb များ",
+     "bodyMm": "want, decide, hope, plan, agree, promise စသည့် verb များနောက်တွင် to + verb လိုက်သည်။ stop, remember, try စသည့် verb အချို့တွင် ပုံစံနှစ်မျိုး အဓိပ္ပာယ်ကွာသည် — stop smoking (ရပ်လိုက်) နှင့် stop to smoke (သောက်ရန် ရပ်) ဖြစ်သည်။",
+     "exampleMm": "We decided to leave early. / He stopped smoking. (ဆေးလိပ်ဖြတ်)"
+    }
+   ],
+   "keyPointsMm": [
+    "enjoy/avoid/finish နောက်တွင် verb-ing လိုက်ပါ။",
+    "want/decide/hope နောက်တွင် to + verb လိုက်ပါ။",
+    "Preposition နောက်တွင် အမြဲ verb-ing သုံးပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "She suggested ___ to the museum.",
+    "options": [
+     "went",
+     "to go",
+     "going",
+     "go"
+    ],
+    "answer": 2,
+    "explanationMm": "suggest နောက်တွင် verb-ing လိုက်သောကြောင့် 'going' မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-31",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "နှိုင်းယှဉ်ပုံစံများ",
+   "titleEn": "Comparatives and Superlatives",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Comparative နှင့် Superlative ပုံစံ",
+     "bodyMm": "စကားလုံးတိုများတွင် -er/-est ထည့်ပြီး ရှည်များတွင် more/most သုံးသည်။ နှစ်ခုနှိုင်းယှဉ်ရာတွင် than လိုက်ပြီး အုပ်စုတစ်ခုလုံးတွင် အထူးဆုံးဖြစ်လျှင် the + superlative သုံးသည်။ good-better-best, bad-worse-worst စသည့် မမှန်သောပုံစံများကို မှတ်ပါ။",
+     "exampleMm": "This road is wider than that one. / She is the tallest student in the class."
+    },
+    {
+     "headingMm": "အထူးပုံစံများ",
+     "bodyMm": "as...as သည် တူညီမှုကို၊ not as...as သည် လျော့နည်းမှုကို ဖော်ပြသည်။ the + comparative, the + comparative ပုံစံသည် 'လေ...လေ' အဓိပ္ပာယ် ဖြစ်သည်။ much/far ဖြင့် ကွာခြားချက်ကို အားဖြည့်နိုင်သည်။",
+     "exampleMm": "The more you practise, the better you become. / He is much taller than me."
+    }
+   ],
+   "keyPointsMm": [
+    "နှစ်ခုနှိုင်းလျှင် comparative + than သုံးပါ။",
+    "အထူးဆုံးဖြစ်လျှင် the + superlative သုံးပါ။",
+    "good-better-best စသည့် မမှန်ပုံစံများ မှတ်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "This exercise is ___ than the last one.",
+    "options": [
+     "easiest",
+     "easy",
+     "more easier",
+     "easier"
+    ],
+    "answer": 3,
+    "explanationMm": "easy သည် စကားလုံးတိုဖြစ်ပြီး than ပါသောကြောင့် 'easier' သုံးရသည်။ more easier မှားသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-32",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Quantifier များ",
+   "titleEn": "Quantifiers",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "much, many, a lot of",
+     "bodyMm": "Countable plural နှင့် many၊ uncountable နှင့် much သုံးပြီး a lot of ကို နှစ်မျိုးစလုံးနှင့် သုံးနိုင်သည်။ မေးခွန်းနှင့် အငြင်းတွင် much/many အသုံးများပြီး အပြုဝါကျတွင် a lot of ပိုသုံးသည်။",
+     "exampleMm": "How many students are there? / There isn't much water left. / We have a lot of time."
+    },
+    {
+     "headingMm": "some, any, few, little",
+     "bodyMm": "အပြုဝါကျတွင် some၊ မေးခွန်း/အငြင်းတွင် any သုံးသော်လည်း ကမ်းလှမ်းမှုမေးခွန်းတွင် some သုံးသည်။ a few/a little သည် 'အနည်းငယ်ရှိ' ဟု အပြုသဘော၊ few/little သည် '�နီးပါးမရှိ' ဟု အငြင်းသဘော ဖြစ်သည်။",
+     "exampleMm": "Would you like some tea? (ကမ်းလှမ်း) / Few people came. (နီးပါးမလာ)"
+    }
+   ],
+   "keyPointsMm": [
+    "countable နှင့် many၊ uncountable နှင့် much သုံးပါ။",
+    "ကမ်းလှမ်းမှုတွင် some သုံးပါ။",
+    "a few/a little နှင့် few/little အဓိပ္ပာယ် ခွဲခြားပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "There is ___ milk in the fridge, so we need to buy more.",
+    "options": [
+     "little",
+     "many",
+     "a few",
+     "a little"
+    ],
+    "answer": 0,
+    "explanationMm": "ထပ်ဝယ်ရန်လိုသည်ဟု ဆိုသောကြောင့် 'နီးပါးမရှိ' အဓိပ္ပာယ် little သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-33",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Subject-Verb သဘောတူညီမှု",
+   "titleEn": "Subject-Verb Agreement",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အခြေခံစည်းမျဉ်း",
+     "bodyMm": "Subject တစ်ခုတည်းဖြစ်လျှင် verb တစ်ခုတည်း၊ အများဖြစ်လျှင် verb အများ သုံးရသည်။ Subject နှင့် verb ကြားတွင် of ပါသော စကားစုရှိလျှင် အဓိက subject ကိုသာ ကြည့်ရသည်။ Each, every, everyone, somebody တို့သည် တစ်ခုတည်းအဖြစ် သတ်မှတ်သည်။",
+     "exampleMm": "The quality of these products is good. (quality က subject) / Everyone is present."
+    },
+    {
+     "headingMm": "ခက်ခဲသောအခြေအနေများ",
+     "bodyMm": "either...or, neither...nor တွင် verb သည် အနီးဆုံး subject နှင့် သဘောတူရသည်။ News, mathematics စသည့် -s ဖြင့်ဆုံးသော်လည်း တစ်ခုတည်းအဖြစ် သုံးသော noun များ ရှိသည်။ အချိန်/ငွေ ပမာဏကို တစ်ခုတည်းအဖြစ် သတ်မှတ်သည်။",
+     "exampleMm": "Neither the teacher nor the students were late. / Ten thousand kyats is enough."
+    }
+   ],
+   "keyPointsMm": [
+    "ကြားစကားစုကို ကျော်ပြီး အဓိက subject ကို ကြည့်ပါ။",
+    "each/everyone တို့သည် တစ်ခုတည်းဖြစ်သည်။",
+    "neither...nor တွင် အနီးဆုံး subject နှင့် သဘောတူပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Each of the students ___ a textbook.",
+    "options": [
+     "have",
+     "has",
+     "are having",
+     "were"
+    ],
+    "answer": 1,
+    "explanationMm": "Each သည် တစ်ခုတည်းအဖြစ် သတ်မှတ်သောကြောင့် has သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-34",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Question Tag များ",
+   "titleEn": "Question Tags",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အခြေခံပုံစံ",
+     "bodyMm": "အပြုဝါကျနောက်တွင် အငြင်း tag၊ အငြင်းဝါကျနောက်တွင် အပြု tag ထည့်သည်။ Tag တွင် ဝါကျ၏ auxiliary verb နှင့် subject နာမ်စားကို ပြန်သုံးသည်။ Auxiliary မရှိလျှင် do/does/did သုံးသည်။",
+     "exampleMm": "She is a teacher, isn't she? / They didn't come, did they? / He plays well, doesn't he?"
+    },
+    {
+     "headingMm": "အထူးအခြေအနေများ",
+     "bodyMm": "I am ၏ tag မှာ aren't I ဖြစ်သည်။ Let's ပါလျှင် shall we၊ အမိန့်ဝါကျဖြစ်လျှင် will you သုံးသည်။ Nobody/everyone ပါလျှင် tag တွင် they သုံးပြီး nobody ပါသောဝါကျကို အငြင်းအဖြစ် သတ်မှတ်သည်။",
+     "exampleMm": "I am late, aren't I? / Let's go, shall we? / Nobody called, did they?"
+    }
+   ],
+   "keyPointsMm": [
+    "အပြု → အငြင်း tag၊ အငြင်း → အပြု tag ထည့်ပါ။",
+    "I am → aren't I ဟု မှတ်ပါ။",
+    "Let's → shall we သုံးပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "You have finished your work, ___?",
+    "options": [
+     "don't you",
+     "have you",
+     "haven't you",
+     "did you"
+    ],
+    "answer": 2,
+    "explanationMm": "အပြုဝါကျဖြစ်ပြီး auxiliary မှာ have ဖြစ်သောကြောင့် haven't you သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-35",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Wish နှင့် If only",
+   "titleEn": "Wish and If Only",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ယခုအခြေအနေအတွက် ဆန္ဒ",
+     "bodyMm": "ယခုအခြေအနေနှင့် ဆန့်ကျင်သော ဆန္ဒအတွက် wish + Past Simple သုံးသည်။ be verb ဖြစ်လျှင် were သုံးသည်မှာ တရားဝင်ပုံစံဖြစ်သည်။ If only သည် wish ထက် ပို၍ ပြင်းထန်သော ဆန္ဒဖော်ပြချက် ဖြစ်သည်။",
+     "exampleMm": "I wish I knew the answer. (မသိသောကြောင့် သိချင်) / If only I were taller!"
+    },
+    {
+     "headingMm": "အတိတ်နှင့် အနာဂတ်အတွက် ဆန္ဒ",
+     "bodyMm": "အတိတ်နောင်တအတွက် wish + Past Perfect သုံးသည်။ သူတစ်ပါး၏ အပြုအမူ ပြောင်းစေချင်လျှင် wish + would သုံးသော်လည်း ကိုယ့်အကြောင်းအတွက် would မသုံးရပါ။",
+     "exampleMm": "She wishes she had studied medicine. / I wish you would listen to me."
+    }
+   ],
+   "keyPointsMm": [
+    "ယခုဆန္ဒအတွက် wish + Past Simple သုံးပါ။",
+    "အတိတ်နောင်တအတွက် wish + Past Perfect သုံးပါ။",
+    "သူတစ်ပါးပြောင်းစေချင်လျှင် wish + would သုံးပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "I wish I ___ more time to finish this.",
+    "options": [
+     "will have",
+     "am having",
+     "have",
+     "had"
+    ],
+    "answer": 3,
+    "explanationMm": "ယခုအခြေအနေနှင့် ဆန့်ကျင်သောဆန္ဒဖြစ်သောကြောင့် Past Simple 'had' သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-36",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Causative ပုံစံ: have/get something done",
+   "titleEn": "Causative: have/get something done",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အဓိပ္ပာယ်နှင့် ပုံစံ",
+     "bodyMm": "ကိုယ်တိုင်မလုပ်ဘဲ သူတစ်ပါးကို လုပ်ခိုင်းသောအခါ have/get + အရာ + past participle ပုံစံ သုံးသည်။ ဆံပင်ညှပ်၊ ကားပြင်၊ အိမ်ဆေးသုတ်စသည့် ဝန်ဆောင်မှုများအတွက် အသုံးများသည်။ ကာလပြောင်းလျှင် have/get သာ ပြောင်းသည်။",
+     "exampleMm": "I had my hair cut yesterday. (သူများညှပ်ပေး) / We are having our house painted."
+    },
+    {
+     "headingMm": "have someone do / get someone to do",
+     "bodyMm": "လုပ်ဆောင်သူကို ဖော်ပြလျှင် have + လူ + verb အရင်း သို့မဟုတ် get + လူ + to + verb ပုံစံ သုံးသည်။ make + လူ + verb အရင်းသည် အတင်းအကျပ် လုပ်ခိုင်းခြင်းကို ဆိုလိုသည်။",
+     "exampleMm": "The teacher had us repeat the sentence. / She got him to help her."
+    }
+   ],
+   "keyPointsMm": [
+    "ဝန်ဆောင်မှုအတွက် have/get + အရာ + participle သုံးပါ။",
+    "have + လူ + verb အရင်း၊ get + လူ + to + verb ဖြစ်သည်။",
+    "make သည် အတင်းလုပ်ခိုင်းခြင်းဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "We need to ___ our car repaired before the trip.",
+    "options": [
+     "have",
+     "make",
+     "do",
+     "let"
+    ],
+    "answer": 0,
+    "explanationMm": "ကားကို သူများပြင်ခိုင်းသောပုံစံဖြစ်သောကြောင့် have ... repaired သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-37",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Inversion အခြေခံ",
+   "titleEn": "Basic Inversion",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Negative adverb ဖြင့် စသောဝါကျ",
+     "bodyMm": "Never, rarely, seldom, hardly, not only စသည့် အငြင်းသဘော စကားလုံးဖြင့် ဝါကျစလျှင် auxiliary နှင့် subject နေရာလဲရသည်။ Auxiliary မရှိလျှင် do/does/did ထည့်ရသည်။ ဤပုံစံသည် တရားဝင်အရေးအသားတွင် အသုံးများသည်။",
+     "exampleMm": "Never have I seen such a beautiful place. / Rarely does he make mistakes."
+    },
+    {
+     "headingMm": "Hardly...when, No sooner...than",
+     "bodyMm": "Hardly/Scarcely + Past Perfect + when + Past Simple ပုံစံနှင့် No sooner + Past Perfect + than + Past Simple ပုံစံတို့သည် ဖြစ်ရပ်နှစ်ခု ဆက်တိုက်ဖြစ်ခြင်းကို ဖော်ပြသည်။ So/Such...that တွင်လည်း inversion ဖြစ်နိုင်သည်။",
+     "exampleMm": "Hardly had I sat down when the phone rang. / No sooner had he left than it rained."
+    }
+   ],
+   "keyPointsMm": [
+    "Never/rarely ဖြင့် စလျှင် auxiliary ကို subject ရှေ့ ထားပါ။",
+    "Hardly...when၊ No sooner...than အတွဲများ မှတ်ပါ။",
+    "Auxiliary မရှိလျှင် do/does/did ထည့်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Never ___ such a difficult question.",
+    "options": [
+     "I have seen",
+     "have I seen",
+     "I saw",
+     "did I saw"
+    ],
+    "answer": 1,
+    "explanationMm": "Never ဖြင့် စသောကြောင့် inversion ဖြစ်ပြီး 'have I seen' သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-38",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Adverb အမျိုးအစားနှင့် နေရာ",
+   "titleEn": "Adverbs and Their Position",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Adverb နေရာချခြင်း",
+     "bodyMm": "Frequency adverb (always, usually, often) ကို အဓိက verb ရှေ့တွင်၊ be verb နောက်တွင် ထားသည်။ Manner adverb (quickly, carefully) ကို verb သို့မဟုတ် ကံနောက်တွင် ထားပြီး verb နှင့် ကံကြားတွင် မထားရပါ။",
+     "exampleMm": "She always arrives early. / He is always late. / She speaks English fluently."
+    },
+    {
+     "headingMm": "Adjective နှင့် Adverb ခွဲခြားခြင်း",
+     "bodyMm": "Adjective သည် noun ကို ဖော်ပြပြီး adverb သည် verb ကို ဖော်ပြသည်။ Good သည် adjective၊ well သည် adverb ဖြစ်သည်။ Fast, hard, late တို့သည် ပုံစံနှစ်မျိုးစလုံး တူညီသည်။",
+     "exampleMm": "He is a good singer. / He sings well. / She works hard. (hardly မဟုတ် — hardly = almost not)"
+    }
+   ],
+   "keyPointsMm": [
+    "always ကို verb ရှေ့/be နောက်တွင် ထားပါ။",
+    "good = adjective၊ well = adverb ခွဲခြားပါ။",
+    "hard နှင့် hardly အဓိပ္ပာယ် မရောပါနှင့်။"
+   ],
+   "checkQuestion": {
+    "prompt": "She speaks English very ___.",
+    "options": [
+     "goods",
+     "good",
+     "well",
+     "better good"
+    ],
+    "answer": 2,
+    "explanationMm": "speaks ဆိုသော verb ကို ဖော်ပြသောကြောင့် adverb 'well' သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-39",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Linking Word များ: ဆန့်ကျင်နှင့် အကြောင်းပြ",
+   "titleEn": "Linking Words: Contrast and Reason",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ဆန့်ကျင်ဖော်ပြချက်",
+     "bodyMm": "Although/though/even though နောက်တွင် ဝါကျတစ်ခု (subject + verb) လိုက်ပြီး despite/in spite of နောက်တွင် noun သို့မဟုတ် verb-ing လိုက်သည်။ However ကို ဝါကျအသစ်အစတွင် သုံးပြီး ကော်မာ ထည့်ရသည်။",
+     "exampleMm": "Although it rained, we went out. / Despite the rain, we went out. / It rained. However, we went out."
+    },
+    {
+     "headingMm": "အကြောင်းနှင့် ရလဒ်",
+     "bodyMm": "Because/since/as နောက်တွင် အကြောင်းဝါကျ လိုက်ပြီး because of နောက်တွင် noun လိုက်သည်။ So/therefore သည် ရလဒ်ကို ဖော်ပြပြီး so that သည် ရည်ရွယ်ချက်ကို ဖော်ပြသည်။",
+     "exampleMm": "Because of the traffic, we were late. / He studied hard so that he could pass."
+    }
+   ],
+   "keyPointsMm": [
+    "although + ဝါကျ၊ despite + noun/-ing ခွဲခြားပါ။",
+    "because + ဝါကျ၊ because of + noun ဖြစ်သည်။",
+    "so that သည် ရည်ရွယ်ချက်ကို ဖော်ပြသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "___ the heavy rain, the match continued.",
+    "options": [
+     "Because",
+     "So",
+     "Although",
+     "Despite"
+    ],
+    "answer": 3,
+    "explanationMm": "the heavy rain သည် noun စကားစုဖြစ်သောကြောင့် Despite သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-40",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "Reported Speech နှင့် Passive ပေါင်းစပ်လေ့ကျင့်ခန်း",
+   "titleEn": "Mixed Grammar Review: Reporting and Passive",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "စာမေးပွဲပုံစံ ပေါင်းစပ်မေးခွန်း",
+     "bodyMm": "စာမေးပွဲတွင် Passive နှင့် Reported Speech ကို ပေါင်းစပ်မေးတတ်သည်။ ဥပမာ 'People say he is rich' ကို 'He is said to be rich' သို့မဟုတ် 'It is said that he is rich' ဟု ပြောင်းနိုင်သည်။ အဆင့်ဆင့် စဉ်းစားပါ — အရင် အဓိပ္ပာယ်၊ ပြီးမှ ပုံစံ ဖြစ်သည်။",
+     "exampleMm": "They believe she left early. → She is believed to have left early."
+    },
+    {
+     "headingMm": "အမှားအများဆုံး နေရာများ",
+     "bodyMm": "ကျောင်းသားများ အမှားအများဆုံးမှာ Passive တွင် be မေ့ခြင်း၊ Reported တွင် ကာလမဆုတ်ခြင်း၊ မေးခွန်းအစီအစဉ် မပြောင်းခြင်းတို့ ဖြစ်သည်။ ဖြေပြီးတိုင်း subject-verb သဘောတူညီမှုကို ပြန်စစ်ပါ။",
+     "exampleMm": "The report was written yesterday. (was မေ့လျှင် မှား)"
+    }
+   ],
+   "keyPointsMm": [
+    "အရင် အဓိပ္ပာယ်၊ ပြီးမှ ပုံစံ စဉ်းစားပါ။",
+    "Passive တွင် be + participle ပြည့်စုံပါစေ။",
+    "ဖြေပြီးတိုင်း subject-verb ပြန်စစ်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "It is known that he ___ the prize.",
+    "options": [
+     "won",
+     "winning",
+     "wins yesterday",
+     "win"
+    ],
+    "answer": 0,
+    "explanationMm": "အတိတ်ဖြစ်ရပ်ဖြစ်သောကြောင့် Past Simple 'won' သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-41",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-vocab",
+   "titleMm": "Collocation: make နှင့် do",
+   "titleEn": "Collocations with make and do",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "make သုံးသောအတွဲများ",
+     "bodyMm": "Make ကို ဖန်တီးခြင်း/ဖြစ်ပေါ်စေခြင်းနှင့် ဆိုင်သော စကားလုံးများနှင့် တွဲသုံးသည် — make a decision, make progress, make a mistake, make money, make an effort ဖြစ်သည်။ ဤအတွဲများကို တစ်လုံးချင်း ဘာသာပြန်၍ မရဘဲ အတွဲလိုက် မှတ်ရသည်။",
+     "exampleMm": "She made a decision to study abroad. (ဆုံးဖြတ်ချက် ချ)"
+    },
+    {
+     "headingMm": "do သုံးသောအတွဲများ",
+     "bodyMm": "Do ကို လုပ်ဆောင်ချက်နှင့် တာဝန်များနှင့် တွဲသုံးသည် — do homework, do research, do business, do your best, do damage ဖြစ်သည်။ စာမေးပွဲ cloze တွင် make/do ရွေးချယ်မှုကို မကြာခဏ မေးသည်။",
+     "exampleMm": "He did his best in the competition. (အကောင်းဆုံး ကြိုးစား)"
+    }
+   ],
+   "keyPointsMm": [
+    "make a decision/progress/mistake အတွဲများ မှတ်ပါ။",
+    "do homework/research/your best အတွဲများ မှတ်ပါ။",
+    "Collocation ကို အတွဲလိုက် မှတ်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Students must ___ progress in their studies.",
+    "options": [
+     "do",
+     "make",
+     "take",
+     "have"
+    ],
+    "answer": 1,
+    "explanationMm": "progress နှင့် make တွဲသုံးသောကြောင့် 'make progress' မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-42",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-vocab",
+   "titleMm": "Collocation: take, have, give",
+   "titleEn": "Collocations with take, have and give",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "take နှင့် have အတွဲများ",
+     "bodyMm": "Take နှင့် take a break, take part in, take care of, take advantage of တွဲသုံးသည်။ Have နှင့် have a rest, have difficulty, have an effect on တွဲသုံးသည်။",
+     "exampleMm": "All students took part in the sports day. (ပါဝင်ခဲ့)"
+    },
+    {
+     "headingMm": "give အတွဲများ",
+     "bodyMm": "Give နှင့် give advice, give a speech, give up (လက်လျှော့), give permission တွဲသုံးသည်။ Give up သည် phrasal verb လည်းဖြစ်သည်။",
+     "exampleMm": "The headmaster gave a speech at the ceremony. (မိန့်ခွန်းပြော)"
+    }
+   ],
+   "keyPointsMm": [
+    "take part in / take care of မှတ်ပါ။",
+    "have difficulty / have an effect on မှတ်ပါ။",
+    "give advice / give a speech မှတ်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "She ___ care of her younger brother.",
+    "options": [
+     "gives",
+     "makes",
+     "takes",
+     "does"
+    ],
+    "answer": 2,
+    "explanationMm": "care of နှင့် take တွဲသုံးသောကြောင့် 'takes care of' မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-43",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-vocab",
+   "titleMm": "Phrasal Verb များ (၁): နေ့စဉ်အသုံး",
+   "titleEn": "Phrasal Verbs 1: Everyday Use",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အဓိပ္ပာယ် ပြောင်းသွားသော အတွဲများ",
+     "bodyMm": "Phrasal verb သည် verb + particle ပေါင်းစပ်ထားပြီး အဓိပ္ပာယ်မှာ တစ်လုံးချင်းနှင့် မတူပါ။ ဥပမာ look after (စောင့်ရှောက်), look for (ရှာ), look forward to (မျှော်လင့်), put off (ရွှေ့ဆိုင်း), put up with (သည်းခံ) ဖြစ်သည်။",
+     "exampleMm": "We are looking forward to the school trip. (မျှော်လင့်နေ)"
+    },
+    {
+     "headingMm": "ကံနေရာ စည်းမျဉ်း",
+     "bodyMm": "ကံသည် နာမ်စားဖြစ်လျှင် verb နှင့် particle ကြားတွင် ထားရသည် — turn it off ဟု ရေးပြီး turn off it မရေးရပါ။ ကံသည် noun ဖြစ်လျှင် နှစ်နေရာစလုံး ရသည်။",
+     "exampleMm": "Please turn it off. (နာမ်စား ကြားတွင်) / Turn off the light. = Turn the light off."
+    }
+   ],
+   "keyPointsMm": [
+    "look after/for/forward to ခွဲခြားမှတ်ပါ။",
+    "နာမ်စားကံကို verb နှင့် particle ကြား ထားပါ။",
+    "put off = ရွှေ့ဆိုင်း၊ put up with = သည်းခံ ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "The meeting was ___ until next week.",
+    "options": [
+     "put up",
+     "put on",
+     "put in",
+     "put off"
+    ],
+    "answer": 3,
+    "explanationMm": "ရွှေ့ဆိုင်းခြင်းကို put off ဟု သုံးသောကြောင့် မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-44",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-vocab",
+   "titleMm": "Phrasal Verb များ (၂): ပညာရေးနှင့် အလုပ်",
+   "titleEn": "Phrasal Verbs 2: Study and Work",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "လေ့လာမှုနှင့် ဆိုင်သောအတွဲများ",
+     "bodyMm": "Catch up with (မီအောင်လိုက်), keep up with (မီအောင်ထိန်း), go over (ပြန်လှန်), hand in (တင်သွင်း), find out (သိရှိ) တို့သည် ပညာရေးအကြောင်းအရာများတွင် အသုံးများသည်။",
+     "exampleMm": "Please hand in your essays on Friday. (တင်သွင်းပါ)"
+    },
+    {
+     "headingMm": "အလုပ်နှင့် ဆိုင်သောအတွဲများ",
+     "bodyMm": "Carry out (ဆောင်ရွက်), set up (တည်ထောင်), come up with (အကြံရ), deal with (ကိုင်တွယ်) တို့သည် တရားဝင်စာများတွင် အသုံးများသည်။",
+     "exampleMm": "Scientists carried out an experiment. (စမ်းသပ်မှု ဆောင်ရွက်)"
+    }
+   ],
+   "keyPointsMm": [
+    "hand in = တင်သွင်း၊ go over = ပြန်လှန် မှတ်ပါ။",
+    "carry out = ဆောင်ရွက်၊ set up = တည်ထောင် ဖြစ်သည်။",
+    "come up with = အကြံရခြင်း ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "She ___ a brilliant idea for the project.",
+    "options": [
+     "came up with",
+     "came down",
+     "came in",
+     "came off"
+    ],
+    "answer": 0,
+    "explanationMm": "အကြံရခြင်းကို come up with ဟု သုံးသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-45",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-vocab",
+   "titleMm": "Prefix များ: ဆန့်ကျင်နှင့် ထပ်ခါ",
+   "titleEn": "Prefixes: Negative and Repetition",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အငြင်း prefix များ",
+     "bodyMm": "un- (unhappy, unfair), in- (incorrect, invisible), im- (impossible, impolite), dis- (disagree, disappear), ir- (irregular), il- (illegal) တို့သည် ဆန့်ကျင်အဓိပ္ပာယ် ပေးသည်။ မည်သည့် prefix သုံးရမည်ကို စကားလုံးအလိုက် မှတ်ရသည်။",
+     "exampleMm": "It is impossible to finish in one day. (မဖြစ်နိုင်)"
+    },
+    {
+     "headingMm": "အခြား prefix များ",
+     "bodyMm": "re- သည် ထပ်ခါပြုခြင်း (rewrite, reuse), pre- သည် ကြိုတင် (preview, prepare မဟုတ်), over- သည် လွန်ကဲခြင်း (overwork), under- သည် လျော့နည်းခြင်း (understand မဟုတ်) ကို ဆိုလိုသည်။ Mis- သည် မှားယွင်းစွာ (misunderstand) ကို ဆိုလိုသည်။",
+     "exampleMm": "Please rewrite the paragraph. (ပြန်ရေး) / Don't overwork yourself. (အလွန်အကျွံ မလုပ်)"
+    }
+   ],
+   "keyPointsMm": [
+    "un-/in-/im-/dis- တို့ ဆန့်ကျင်အဓိပ္ပာယ် ပေးသည်။",
+    "re- = ထပ်ခါ၊ mis- = မှားယွင်းစွာ ဖြစ်သည်။",
+    "impossible, illegal ကဲ့သို့ အတွဲလိုက် မှတ်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "His answer was ___; the teacher asked him to try again.",
+    "options": [
+     "correct",
+     "incorrect",
+     "recorrect",
+     "miscorrect"
+    ],
+    "answer": 1,
+    "explanationMm": "မှားသောအဖြေအတွက် in- prefix ဖြင့် incorrect သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-46",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-vocab",
+   "titleMm": "Suffix များ: noun နှင့် adjective ဖွဲ့ခြင်း",
+   "titleEn": "Suffixes: Forming Nouns and Adjectives",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Noun ဖွဲ့ suffix များ",
+     "bodyMm": "-tion/-sion (education, decision), -ness (kindness, happiness), -ment (development, government), -ity (activity, ability), -er/-or (teacher, actor) တို့ဖြင့် noun ဖွဲ့သည်။ စာလုံးပေါင်း ပြောင်းလဲမှုများကို သတိပြုပါ — happy → happiness ဖြစ်သည်။",
+     "exampleMm": "Education is important for development. (noun နှစ်လုံး)"
+    },
+    {
+     "headingMm": "Adjective ဖွဲ့ suffix များ",
+     "bodyMm": "-ful (useful, careful), -less (useless, careless), -able (comfortable, readable), -ive (active, creative), -ous (famous, dangerous) တို့ဖြင့် adjective ဖွဲ့သည်။ -ful နှင့် -less သည် ဆန့်ကျင်ဘက် အတွဲဖြစ်သည်။",
+     "exampleMm": "This book is useful. (အသုံးဝင်) / That plan is useless. (အသုံးမဝင်)"
+    }
+   ],
+   "keyPointsMm": [
+    "-tion/-ness/-ment ဖြင့် noun ဖွဲ့ပါ။",
+    "-ful/-less ဆန့်ကျင်အတွဲ မှတ်ပါ။",
+    "happy → happiness စာလုံးပေါင်း ပြောင်းသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Her ___ helped many poor families. (kind)",
+    "options": [
+     "kinder",
+     "kindly",
+     "kindness",
+     "kindful"
+    ],
+    "answer": 2,
+    "explanationMm": "Her နောက်တွင် noun လိုအပ်ပြီး kind ၏ noun ပုံစံမှာ kindness ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-47",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-vocab",
+   "titleMm": "Word Form လေ့ကျင့်ခန်း: ဝါကျအတွင်း ရွေးချယ်ခြင်း",
+   "titleEn": "Word Forms in Sentences",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "နေရာအလိုက် ပုံစံရွေးခြင်း",
+     "bodyMm": "ကွက်လပ်၏ ရှေ့နောက်ကို ကြည့်၍ လိုအပ်သော word class ကို ဆုံးဖြတ်ပါ — article/preposition နောက်တွင် noun၊ be verb နောက်တွင် adjective သို့မဟုတ် noun၊ verb ကို ဖော်ပြလျှင် adverb လိုအပ်သည်။ ပြီးမှ စကားလုံး၏ သင့်တော်သောပုံစံကို ရေးပါ။",
+     "exampleMm": "She sings beautifully. (verb ကို ဖော်ပြ၍ adverb) / Her beauty is famous. (noun)"
+    },
+    {
+     "headingMm": "အဆင့်ဆင့် ဖြေဆိုနည်း",
+     "bodyMm": "ပထမ ကွက်လပ်နေရာတွင် မည်သည့် word class လိုသည်ကို ဆုံးဖြတ်ပါ။ ဒုတိယ ပေးထားသောစကားလုံးကို ထိုပုံစံသို့ ပြောင်းပါ။ တတိယ အငြင်းအဓိပ္ပာယ် လိုမလို စစ်ဆေးပါ။",
+     "exampleMm": "The decision was made quickly. (decide → decision, quick → quickly)"
+    }
+   ],
+   "keyPointsMm": [
+    "ကွက်လပ်ရှေ့နောက်ကြည့်၍ word class ဆုံးဖြတ်ပါ။",
+    "ပုံစံပြောင်းပြီးမှ အငြင်းလိုမလို စစ်ပါ။",
+    "verb ဖော်ပြလျှင် adverb သုံးပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "He answered the question ___. (careful)",
+    "options": [
+     "care",
+     "carefulness",
+     "careful",
+     "carefully"
+    ],
+    "answer": 3,
+    "explanationMm": "answered ဆိုသော verb ကို ဖော်ပြသောကြောင့် adverb 'carefully' သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-48",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-vocab",
+   "titleMm": "အဓိပ္ပာယ်တူ စကားလုံးကို အကြောင်းအရာအတွင်း ရွေးခြင်း",
+   "titleEn": "Synonyms in Context",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အကြောင်းအရာက ဆုံးဖြတ်သည်",
+     "bodyMm": "စကားလုံးတစ်လုံးတွင် အဓိပ္ပာယ်များစွာ ရှိနိုင်ပြီး ဝါကျအကြောင်းအရာကသာ မှန်သောအဓိပ္ပာယ်ကို ဆုံးဖြတ်သည်။ ဥပမာ bright သည် 'တောက်ပ' သို့မဟုတ် 'ဉာဏ်ကောင်း' ဖြစ်နိုင်ပြီး fair သည် 'တရားမျှတ' သို့မဟုတ် 'အသားဖြူ' ဖြစ်နိုင်သည်။",
+     "exampleMm": "She is a bright student. (ဉာဏ်ကောင်း) / The sun is bright today. (တောက်ပ)"
+    },
+    {
+     "headingMm": "ရွေးချယ်စရာ ဖယ်ရှားနည်း",
+     "bodyMm": "ရွေးချယ်စရာတစ်ခုချင်းကို ဝါကျအတွင်း အစားထိုးကြည့်ပြီး အဓိပ္ပာယ် ကိုက်ညီမညီ စစ်ပါ။ Collocation ကိုက်ညီမှုကိုလည်း ကြည့်ပါ — strong tea ဟု သုံးပြီး powerful tea မသုံးပါ။",
+     "exampleMm": "He made a strong argument. (strong နှင့် argument တွဲ)"
+    }
+   ],
+   "keyPointsMm": [
+    "အကြောင်းအရာအရ အဓိပ္ပာယ် ရွေးပါ။",
+    "ရွေးချယ်စရာကို အစားထိုး၍ စမ်းကြည့်ပါ။",
+    "Collocation ကိုက်ညီမှုကို စစ်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "The judge gave a ___ decision; both sides accepted it.",
+    "options": [
+     "fair",
+     "bright",
+     "heavy",
+     "sharp"
+    ],
+    "answer": 0,
+    "explanationMm": "နှစ်ဖက်စလုံး လက်ခံသည်ဟု ဆိုသောကြောင့် တရားမျှတသော fair မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-49",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-vocab",
+   "titleMm": "တရားဝင် စကားလုံးများ: ပညာရေးအကြောင်းအရာ",
+   "titleEn": "Academic Vocabulary: Education",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ပညာရေးဆိုင်ရာ စကားလုံးများ",
+     "bodyMm": "Curriculum (သင်ရိုး), assessment (အကဲဖြတ်), scholarship (ပညာသင်ဆု), discipline (စည်းကမ်း/ဘာသာရပ်), literacy (စာတတ်မြောက်မှု) တို့သည် ပညာရေးဆောင်းပါးများတွင် အသုံးများသည်။ ဤစကားလုံးများကို အဓိပ္ပာယ်နှင့်တကွ ဝါကျအတွင်း မှတ်ပါ။",
+     "exampleMm": "The new curriculum includes computer studies. (သင်ရိုးအသစ်)"
+    },
+    {
+     "headingMm": "လုပ်ဆောင်ချက်ပြ စကားလုံးများ",
+     "bodyMm": "Achieve (အောင်မြင်), improve (တိုးတက်), encourage (အားပေး), require (လိုအပ်), participate (ပါဝင်) တို့သည် essay များတွင် အသုံးများသော verb များဖြစ်သည်။ Participate နောက်တွင် in လိုက်သည်ကို မှတ်ပါ။",
+     "exampleMm": "Regular practice helps students achieve better results."
+    }
+   ],
+   "keyPointsMm": [
+    "curriculum/assessment/scholarship မှတ်ပါ။",
+    "participate in အတွဲ မှတ်ပါ။",
+    "စကားလုံးကို ဝါကျအတွင်း မှတ်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "She won a ___ to study at university.",
+    "options": [
+     "curriculum",
+     "scholarship",
+     "discipline",
+     "literacy"
+    ],
+    "answer": 1,
+    "explanationMm": "တက္ကသိုလ်တက်ရန် ရသောဆုမှာ scholarship (ပညာသင်ဆု) ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-50",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-vocab",
+   "titleMm": "တရားဝင် စကားလုံးများ: ပတ်ဝန်းကျင်နှင့် လူမှုရေး",
+   "titleEn": "Academic Vocabulary: Environment and Society",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ပတ်ဝန်းကျင်ဆိုင်ရာ စကားလုံးများ",
+     "bodyMm": "Pollution (ညစ်ညမ်းမှု), conservation (ထိန်းသိမ်းမှု), resource (အရင်းအမြစ်), climate (ရာသီဥတု), waste (အမှိုက်/ဖြုန်း) တို့သည် ပတ်ဝန်းကျင်ဆောင်းပါးများ၏ အဓိကစကားလုံးများ ဖြစ်သည်။",
+     "exampleMm": "Air pollution is a serious problem in big cities."
+    },
+    {
+     "headingMm": "လူမှုရေးဆိုင်ရာ စကားလုံးများ",
+     "bodyMm": "Community (အသိုင်းအဝိုင်း), poverty (ဆင်းရဲမှု), employment (အလုပ်အကိုင်), population (လူဦးရေ), tradition (ဓလေ့) တို့သည် လူမှုရေးအကြောင်းအရာများတွင် အသုံးများသည်။",
+     "exampleMm": "Employment opportunities are growing in the town."
+    }
+   ],
+   "keyPointsMm": [
+    "pollution/conservation/resource မှတ်ပါ။",
+    "poverty/employment/population မှတ်ပါ။",
+    "အကြောင်းအရာအလိုက် အုပ်စုဖွဲ့ မှတ်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Planting trees helps the ___ of forests.",
+    "options": [
+     "waste",
+     "pollution",
+     "conservation",
+     "poverty"
+    ],
+    "answer": 2,
+    "explanationMm": "သစ်ပင်စိုက်ခြင်းသည် သစ်တောထိန်းသိမ်းမှု conservation ကို ကူညီသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-51",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-vocab",
+   "titleMm": "Idiom များ: ခန္ဓာကိုယ်နှင့် ဆိုင်သော",
+   "titleEn": "Idioms with Body Parts",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အသုံးများသော idiom များ",
+     "bodyMm": "Learn by heart (အလွတ်ကျက်), keep an eye on (စောင့်ကြည့်), lend a hand (ကူညီ), break the ice (စကားစပြော) တို့သည် စာမေးပွဲတွင် မေးတတ်သော idiom များဖြစ်သည်။ Idiom ကို စကားလုံးအလိုက် ဘာသာမပြန်ရပါ။",
+     "exampleMm": "We must learn this poem by heart. (အလွတ်ကျက်ရ)"
+    },
+    {
+     "headingMm": "အကြောင်းအရာမှ ခန့်မှန်းခြင်း",
+     "bodyMm": "မသိသော idiom တွေ့လျှင် ဝါကျ၏ ယေဘုယျအဓိပ္ပာယ်မှ ခန့်မှန်းပါ။ အပြုသဘောလား အငြင်းသဘောလား အရင်ဆုံးဖြတ်လျှင် ရွေးချယ်စရာ ထက်ဝက်ကို ဖယ်နိုင်သည်။",
+     "exampleMm": "He lent me a hand with the heavy boxes. (ကူညီခဲ့)"
+    }
+   ],
+   "keyPointsMm": [
+    "learn by heart / lend a hand မှတ်ပါ။",
+    "Idiom ကို စကားလုံးအလိုက် မပြန်ပါနှင့်။",
+    "အကြောင်းအရာမှ အဓိပ္ပာယ် ခန့်မှန်းပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Please keep an eye on my bag while I buy tickets.",
+    "options": [
+     "close your eye",
+     "carry it",
+     "look at it angrily",
+     "watch and guard it"
+    ],
+    "answer": 3,
+    "explanationMm": "keep an eye on သည် စောင့်ကြည့်ထိန်းသိမ်းခြင်းကို ဆိုလိုသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-52",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-vocab",
+   "titleMm": "ရောထွေးတတ်သော စကားလုံးအတွဲများ",
+   "titleEn": "Confusing Word Pairs",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "affect/effect, advice/advise",
+     "bodyMm": "Affect သည် verb (ထိခိုက်)၊ effect သည် noun (အကျိုးသက်ရောက်မှု) ဖြစ်သည်။ Advice သည် noun (အကြံ)၊ advise သည် verb (အကြံပေး) ဖြစ်သည်။ စာလုံးပေါင်း အနည်းငယ်ကွာသော်လည်း word class ကွာသည်။",
+     "exampleMm": "Pollution affects health. / Pollution has a bad effect on health."
+    },
+    {
+     "headingMm": "borrow/lend, bring/take",
+     "bodyMm": "Borrow သည် ယူငှားခြင်း၊ lend သည် ပေးငှားခြင်း ဖြစ်သည်။ Bring သည် ပြောသူဆီသို့ ယူလာခြင်း၊ take သည် အခြားနေရာသို့ ယူသွားခြင်း ဖြစ်သည်။ ဦးတည်ချက်ကို ကြည့်၍ ရွေးပါ။",
+     "exampleMm": "Can I borrow your pen? (ယူငှား) / Please take this book to the library. (ယူသွား)"
+    }
+   ],
+   "keyPointsMm": [
+    "affect = verb၊ effect = noun ခွဲခြားပါ။",
+    "advice = noun၊ advise = verb ဖြစ်သည်။",
+    "borrow/lend ဦးတည်ချက် ကြည့်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "The new law will ___ small businesses.",
+    "options": [
+     "affect",
+     "advice",
+     "advise",
+     "effect"
+    ],
+    "answer": 0,
+    "explanationMm": "will နောက်တွင် verb လိုအပ်ပြီး ထိခိုက်ခြင်းအဓိပ္ပာယ်အတွက် affect သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-53",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-vocab",
+   "titleMm": "အရေအတွက်နှင့် ပမာဏပြ စကားလုံးများ",
+   "titleEn": "Words for Amount and Number",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "တိုးတက်မှုနှင့် ကျဆင်းမှု",
+     "bodyMm": "Increase/rise/grow သည် တိုးတက်ခြင်း၊ decrease/fall/drop/decline သည် ကျဆင်းခြင်း ဖြစ်သည်။ Rise နှင့် raise ကွာခြားသည် — rise သည် ကိုယ်တိုင်တက်၊ raise သည် တစ်ခုခုကို မြှင့်ခြင်း ဖြစ်သည်။",
+     "exampleMm": "Prices rose last month. / The shop raised its prices."
+    },
+    {
+     "headingMm": "ပမာဏဖော်ပြချက်",
+     "bodyMm": "A number of + plural noun သည် 'များစွာ' ဖြစ်ပြီး the number of + plural သည် 'အရေအတွက်' ဟု တစ်ခုတည်းအဖြစ် သတ်မှတ်သည်။ Amount ကို uncountable နှင့်၊ number ကို countable နှင့် သုံးသည်။",
+     "exampleMm": "A number of students were absent. / The number of students is increasing."
+    }
+   ],
+   "keyPointsMm": [
+    "rise (ကိုယ်တိုင်) နှင့် raise (မြှင့်) ခွဲခြားပါ။",
+    "a number of = များစွာ၊ the number of = အရေအတွက် ဖြစ်သည်။",
+    "amount + uncountable၊ number + countable သုံးပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "The number of visitors ___ every year.",
+    "options": [
+     "increase",
+     "increases",
+     "are increasing many",
+     "were"
+    ],
+    "answer": 1,
+    "explanationMm": "The number of သည် တစ်ခုတည်းအဖြစ် သတ်မှတ်သောကြောင့် increases သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-54",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-vocab",
+   "titleMm": "စကားလုံး အဓိပ္ပာယ်ကို အရိပ်အမြွက်မှ ခန့်မှန်းခြင်း",
+   "titleEn": "Guessing Meaning from Context Clues",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အရိပ်အမြွက် အမျိုးအစားများ",
+     "bodyMm": "ဝါကျအတွင်း အဓိပ္ပာယ်ရှင်းပြချက် (which means...), ဥပမာ (such as...), ဆန့်ကျင်ဘက် (but, however) တို့သည် စကားလုံးအဓိပ္ပာယ် ခန့်မှန်းရန် အရိပ်အမြွက်များ ဖြစ်သည်။ စကားလုံးအစိတ်အပိုင်း (prefix/suffix) ကလည်း ကူညီသည်။",
+     "exampleMm": "He is diligent, which means he works hard every day. (ရှင်းပြချက်ပါ)"
+    },
+    {
+     "headingMm": "လေ့ကျင့်နည်း",
+     "bodyMm": "မသိသောစကားလုံးကို ကွက်လပ်အဖြစ် ထားပြီး ဝါကျတစ်ခုလုံး၏ အဓိပ္ပာယ်ကို အရင်ဖတ်ပါ။ ထို့နောက် ရွေးချယ်စရာများကို အစားထိုး၍ အကိုက်ညီဆုံးကို ရွေးပါ။",
+     "exampleMm": "Unlike his lazy brother, he is industrious. (ဆန့်ကျင်ဘက်မှ ခန့်မှန်း — ကြိုးစားသော)"
+    }
+   ],
+   "keyPointsMm": [
+    "which means/such as/but အရိပ်အမြွက်များ ရှာပါ။",
+    "စကားလုံးကို ကွက်လပ်ထား၍ ဝါကျဖတ်ပါ။",
+    "Prefix/suffix ကိုလည်း ကြည့်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "The ancient temple, built centuries ago, attracts many visitors. 'Ancient' means ___.",
+    "options": [
+     "famous",
+     "new",
+     "very old",
+     "small"
+    ],
+    "answer": 2,
+    "explanationMm": "centuries ago (ရာစုနှစ်များစွာ အရင်) ဆိုသော အရိပ်အမြွက်အရ ancient သည် အလွန်ဟောင်းသော ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-55",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-vocab",
+   "titleMm": "Formal နှင့် Informal စကားလုံး ရွေးချယ်ခြင်း",
+   "titleEn": "Formal and Informal Vocabulary",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အရေးအသားအဆင့်",
+     "bodyMm": "စာမေးပွဲ essay နှင့် တရားဝင်စာများတွင် formal စကားလုံးများ သုံးရသည် — get အစား obtain/receive၊ a lot of အစား many/much၊ kids အစား children၊ buy အစား purchase သုံးသည်။ Contraction (don't, can't) များကို တရားဝင်အရေးတွင် ရှောင်ပါ။",
+     "exampleMm": "Many children purchase books online. (formal)"
+    },
+    {
+     "headingMm": "Phrasal verb နှင့် formal verb",
+     "bodyMm": "Phrasal verb အများစုသည် informal ဖြစ်ပြီး formal အရေးတွင် တစ်လုံးတည်း verb သုံးသည် — put off အစား postpone၊ find out အစား discover၊ look into အစား investigate သုံးသည်။",
+     "exampleMm": "The meeting was postponed. (formal)"
+    }
+   ],
+   "keyPointsMm": [
+    "Essay တွင် formal စကားလုံး ရွေးပါ။",
+    "Contraction များ ရှောင်ပါ။",
+    "put off → postpone ကဲ့သို့ ပြောင်းသုံးပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which is most formal? The event was ___.",
+    "options": [
+     "called off soon",
+     "pushed back",
+     "put off",
+     "postponed"
+    ],
+    "answer": 3,
+    "explanationMm": "postponed သည် formal တစ်လုံးတည်း verb ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-56",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-vocab",
+   "titleMm": "စကားလုံး မှတ်သားနည်း: အုပ်စုဖွဲ့နှင့် ပြန်လှန်ခြင်း",
+   "titleEn": "Vocabulary Learning Strategies",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အုပ်စုဖွဲ့ မှတ်သားခြင်း",
+     "bodyMm": "စကားလုံးများကို အကြောင်းအရာအလိုက် (ပညာရေး၊ ပတ်ဝန်းကျင်၊ ကျန်းမာရေး) အုပ်စုဖွဲ့ မှတ်လျှင် ပြန်လည်သတိရရန် လွယ်ကူသည်။ စကားလုံးတစ်လုံးစီကို collocation တစ်ခုနှင့် ဝါကျတစ်ခုဖြင့် မှတ်ပါ။",
+     "exampleMm": "environment: pollution, conservation, resource — Air pollution harms health."
+    },
+    {
+     "headingMm": "ပြန်လှန်အချိန်ဇယား",
+     "bodyMm": "ယနေ့သင်သောစကားလုံးကို မနက်ဖြန်၊ သုံးရက်အကြာနှင့် တစ်ပတ်အကြာတွင် ပြန်လှန်လျှင် ရေရှည်မှတ်မိသည်။ ကိုယ်တိုင် ဝါကျဖွဲ့၍ အသုံးချခြင်းသည် အထိရောက်ဆုံးဖြစ်သည်။",
+     "exampleMm": "Write your own sentence with each new word. (ကိုယ်ပိုင်ဝါကျ ဖွဲ့ပါ)"
+    }
+   ],
+   "keyPointsMm": [
+    "အကြောင်းအရာအလိုက် အုပ်စုဖွဲ့ မှတ်ပါ။",
+    "Collocation နှင့် ဝါကျဖြင့် မှတ်ပါ။",
+    "အချိန်ခြား၍ ပြန်လှန်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which method helps you remember a word best?",
+    "options": [
+     "Using it in your own sentence and reviewing it later",
+     "Only reading its translation",
+     "Skipping it",
+     "Copying it once"
+    ],
+    "answer": 0,
+    "explanationMm": "ကိုယ်ပိုင်ဝါကျတွင် သုံး၍ နောက်မှ ပြန်လှန်ခြင်းသည် ရေရှည်မှတ်မိစေသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-57",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-reading",
+   "titleMm": "Skimming နှင့် Scanning နည်းလမ်း",
+   "titleEn": "Skimming and Scanning",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Skimming: ယေဘုယျဖတ်ခြင်း",
+     "bodyMm": "Skimming သည် စာပိုဒ်တစ်ခုလုံး၏ အဓိကအကြောင်းအရာကို အမြန်သိရန် ခေါင်းစဉ်၊ စာပိုဒ်အစဝါကျများနှင့် နိဂုံးကို ဖတ်ခြင်းဖြစ်သည်။ မေးခွန်းမဖတ်မီ စာပိုဒ်ကို အရင် skim လုပ်လျှင် အချိန်သက်သာသည်။ စကားလုံးတိုင်းကို မဖတ်ပါနှင့်။",
+     "exampleMm": "Read the title and first sentence of each paragraph first. (ခေါင်းစဉ်နှင့် အစဝါကျများ အရင်ဖတ်ပါ)"
+    },
+    {
+     "headingMm": "Scanning: သီးခြားအချက် ရှာခြင်း",
+     "bodyMm": "Scanning သည် ရက်စွဲ၊ အမည်၊ ဂဏန်းကဲ့သို့ သီးခြားအချက်ကို ရှာရန် မျက်လုံးကို အမြန်ရွှေ့ဖတ်ခြင်းဖြစ်သည်။ မေးခွန်းထဲက key word ကို မှတ်ပြီး စာပိုဒ်ထဲတွင် ထိုစကားလုံး သို့မဟုတ် အဓိပ္ပာယ်တူကို ရှာပါ။",
+     "exampleMm": "To find a date, scan for numbers. (ရက်စွဲရှာလျှင် ဂဏန်းများကို ရှာပါ)"
+    }
+   ],
+   "keyPointsMm": [
+    "Skimming ဖြင့် အဓိကအကြောင်း အရင်ယူပါ။",
+    "Scanning ဖြင့် သီးခြားအချက် ရှာပါ။",
+    "Key word ကို မှတ်၍ ရှာပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "You need the year a school was founded. The best method is ___.",
+    "options": [
+     "reading every word slowly",
+     "scanning for numbers",
+     "memorising the passage",
+     "reading the last line only"
+    ],
+    "answer": 1,
+    "explanationMm": "နှစ်ဂဏန်းကို ရှာရသောကြောင့် scanning နည်းလမ်း အသင့်တော်ဆုံးဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-58",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-reading",
+   "titleMm": "အဓိကအချက် ရှာဖွေခြင်း လေ့ကျင့်ခန်း",
+   "titleEn": "Finding the Main Idea: Practice",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အဓိကအချက်၏ လက္ခဏာ",
+     "bodyMm": "အဓိကအချက်သည် စာပိုဒ်တစ်ခုလုံးကို လွှမ်းခြုံပြီး အသေးစိတ်အချက်တစ်ခုတည်းမဟုတ်ပါ။ ရွေးချယ်စရာများထဲတွင် အလွန်ကျဉ်းသော (အသေးစိတ်တစ်ခု) နှင့် အလွန်ကျယ်သော (စာပိုဒ်ထက် ပိုကျယ်) ရွေးချယ်စရာများကို ဖယ်ပါ။",
+     "exampleMm": "Passage about benefits of reading → Main idea: Reading has many benefits. (အသေးစိတ်တစ်ခုတည်း မဟုတ်)"
+    },
+    {
+     "headingMm": "Topic sentence ရှာခြင်း",
+     "bodyMm": "Topic sentence သည် စာပိုဒ်အစတွင် အများဆုံးရှိသော်လည်း အလယ် သို့မဟုတ် အဆုံးတွင်လည်း ရှိနိုင်သည်။ ထပ်ခါတလဲလဲ ပေါ်သော key word များက အကြောင်းအရာကို ညွှန်ပြသည်။",
+     "exampleMm": "Repeated words: trees, forest, plant → topic is forests. (ထပ်ပေါ်သောစကားလုံးများ)"
+    }
+   ],
+   "keyPointsMm": [
+    "အဓိကအချက်သည် စာပိုဒ်တစ်ခုလုံးကို လွှမ်းခြုံရမည်။",
+    "အလွန်ကျဉ်း/ကျယ်သော ရွေးချယ်စရာများ ဖယ်ပါ။",
+    "ထပ်ပေါ်သော key word များ ကြည့်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "A paragraph describes how bees make honey, guard the hive and feed the young. The main idea is ___.",
+    "options": [
+     "Hives are made of wood",
+     "Bees are dangerous",
+     "Bees have different jobs in the hive",
+     "Honey is sweet"
+    ],
+    "answer": 2,
+    "explanationMm": "စာပိုဒ်သည် ပျားများ၏ အလုပ်အမျိုးမျိုးကို ဖော်ပြသောကြောင့် ဒုတိယရွေးချယ်စရာ မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-59",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-reading",
+   "titleMm": "အသေးစိတ်အချက် မေးခွန်းများ ဖြေဆိုခြင်း",
+   "titleEn": "Detail Questions",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အချက်အလက် ပြန်ရှာခြင်း",
+     "bodyMm": "According to the passage ဟု မေးလျှင် အဖြေသည် စာပိုဒ်ထဲတွင် တိုက်ရိုက်ပါရှိသည်။ မေးခွန်းထဲက key word ကို စာပိုဒ်ထဲတွင် ရှာပြီး ထိုဝါကျကို သေချာဖတ်ပါ။ ကိုယ့်အသိဖြင့် မဖြေဘဲ စာပိုဒ်အရသာ ဖြေပါ။",
+     "exampleMm": "According to the passage, where did she study? (စာပိုဒ်ထဲက အချက်ကို ရှာပါ)"
+    },
+    {
+     "headingMm": "လှည့်ဖြားသော ရွေးချယ်စရာများ",
+     "bodyMm": "ရွေးချယ်စရာများထဲတွင် စာပိုဒ်ထဲက စကားလုံးများ ပါသော်လည်း အဓိပ္ပာယ်လွဲသော ရွေးချယ်စရာများ ပါတတ်သည်။ စကားလုံးတူရုံဖြင့် မရွေးဘဲ ဝါကျတစ်ခုလုံး၏ အဓိပ္ပာယ်ကို စစ်ပါ။ NOT/EXCEPT မေးခွန်းများတွင် အထူးသတိထားပါ။",
+     "exampleMm": "Which is NOT true? (မမှန်သောအရာကို ရှာရသည်)"
+    }
+   ],
+   "keyPointsMm": [
+    "Key word ရှာ၍ ထိုဝါကျကို ဖတ်ပါ။",
+    "စာပိုဒ်အရသာ ဖြေပါ၊ ကိုယ့်အသိဖြင့် မဖြေပါနှင့်။",
+    "NOT/EXCEPT မေးခွန်းကို သတိထားပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Passage: “Mya walks to school because the bus is often late.” Why does Mya walk?",
+    "options": [
+     "Her school is far",
+     "She has no bicycle",
+     "She likes exercise",
+     "The bus is often late"
+    ],
+    "answer": 3,
+    "explanationMm": "စာပိုဒ်တွင် ဘတ်စ်ကား နောက်ကျတတ်သောကြောင့်ဟု တိုက်ရိုက်ဖော်ပြထားသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-60",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-reading",
+   "titleMm": "Inference မေးခွန်း လေ့ကျင့်ခန်း",
+   "titleEn": "Inference Questions: Practice",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "သက်သေပေါ် အခြေခံသော ကောက်ချက်",
+     "bodyMm": "Inference သည် စာပိုဒ်ထဲက သက်သေများမှ ကောက်ချက်ချခြင်းဖြစ်ပြီး စိတ်ကူးယဉ်ခြင်း မဟုတ်ပါ။ အဖြေတိုင်းအတွက် စာပိုဒ်ထဲတွင် ထောက်ခံသော သက်သေ ရှိရမည်။ It can be inferred that ဟု မေးလျှင် တိုက်ရိုက်မပါသော်လည်း သက်သေအရ မှန်သောအရာကို ရွေးပါ။",
+     "exampleMm": "He grabbed an umbrella and a raincoat. → It was probably raining. (သက်သေမှ ကောက်ချက်)"
+    },
+    {
+     "headingMm": "အလွန်အကျွံ ကောက်ချက်များ ဖယ်ခြင်း",
+     "bodyMm": "Always, never, all, only စသည့် ပြင်းထန်သောစကားလုံးပါသော ရွေးချယ်စရာများသည် များသောအားဖြင့် မှားသည်။ စာပိုဒ်က ထောက်ခံသည်ထက် ပိုပြောသော ရွေးချယ်စရာကို ဖယ်ပါ။",
+     "exampleMm": "Avoid options with always/never unless the passage says so. (ပြင်းထန်သောစကားလုံး သတိထား)"
+    }
+   ],
+   "keyPointsMm": [
+    "ကောက်ချက်တိုင်းအတွက် သက်သေ ရှိရမည်။",
+    "ပြင်းထန်သောစကားလုံးပါသော ရွေးချယ်စရာ သတိထားပါ။",
+    "စာပိုဒ်ထက် ပိုပြောသောအရာ ဖယ်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "“The shop was empty and the owner kept looking at the clock.” It can be inferred that ___.",
+    "options": [
+     "business was slow that day",
+     "the clock was broken",
+     "the owner was happy",
+     "the shop was busy"
+    ],
+    "answer": 0,
+    "explanationMm": "ဆိုင်လူမရှိခြင်းနှင့် နာရီကြည့်နေခြင်းက အရောင်းနှေးကြောင်း ညွှန်ပြသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-61",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-reading",
+   "titleMm": "စာရေးသူ၏ ရည်ရွယ်ချက်နှင့် လေသံ",
+   "titleEn": "Author's Purpose and Tone",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ရည်ရွယ်ချက် သုံးမျိုး",
+     "bodyMm": "စာရေးသူ၏ ရည်ရွယ်ချက်မှာ သတင်းပေးခြင်း (inform), ဆွဲဆောင်ခြင်း (persuade), ဖျော်ဖြေခြင်း (entertain) တို့အနက် တစ်ခုဖြစ်သည်။ အချက်အလက်များပြားလျှင် inform၊ should/must များပြီး အမြင်ပါလျှင် persuade၊ ဇာတ်လမ်းဖြစ်လျှင် entertain ဖြစ်သည်။",
+     "exampleMm": "An advertisement tries to persuade. (ကြော်ငြာသည် ဆွဲဆောင်ရန်)"
+    },
+    {
+     "headingMm": "လေသံ ခွဲခြားခြင်း",
+     "bodyMm": "Tone သည် စာရေးသူ၏ သဘောထားဖြစ်ပြီး positive, negative, neutral, humorous, critical စသည်ဖြင့် ဖော်ပြသည်။ ရွေးချယ်ထားသော စကားလုံးများ (wonderful, terrible, unfortunately) က လေသံကို ညွှန်ပြသည်။",
+     "exampleMm": "“Sadly, the old library closed.” → tone is regretful. (ဝမ်းနည်းသောလေသံ)"
+    }
+   ],
+   "keyPointsMm": [
+    "inform/persuade/entertain ခွဲခြားပါ။",
+    "စကားလုံးရွေးချယ်မှုမှ tone ကို ဖတ်ပါ။",
+    "should/must များလျှင် persuade ဖြစ်နိုင်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A text full of facts about how volcanoes form mainly aims to ___.",
+    "options": [
+     "persuade",
+     "inform",
+     "entertain",
+     "advertise"
+    ],
+    "answer": 1,
+    "explanationMm": "အချက်အလက်များသာ ပေးသောကြောင့် inform ရည်ရွယ်ချက် ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-62",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-reading",
+   "titleMm": "Pronoun ရည်ညွှန်းချက် ရှာခြင်း",
+   "titleEn": "Pronoun Reference",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "it/they/this ရည်ညွှန်းသောအရာ",
+     "bodyMm": "It, they, this, these စသည့် pronoun များသည် ရှေ့ဝါကျထဲက noun ကို ရည်ညွှန်းသည်။ မေးခွန်းမေးလျှင် ရှေ့ဝါကျကို ပြန်ဖတ်ပြီး အစားထိုး၍ အဓိပ္ပာယ်ကိုက်ညီသော noun ကို ရွေးပါ။ တစ်ခုတည်း/အများ သဘောတူညီမှုကိုလည်း စစ်ပါ။",
+     "exampleMm": "The farmers planted trees. They grow quickly. (They = trees)"
+    },
+    {
+     "headingMm": "အစားထိုး စမ်းသပ်နည်း",
+     "bodyMm": "ရွေးချယ်စရာတစ်ခုချင်းကို pronoun နေရာတွင် အစားထိုးဖတ်ကြည့်ပါ။ အဓိပ္ပာယ် အကိုက်ညီဆုံးနှင့် grammar ကိုက်ညီသောအရာသည် အဖြေဖြစ်သည်။",
+     "exampleMm": "Replace the pronoun with each option and read again. (အစားထိုး၍ ပြန်ဖတ်ပါ)"
+    }
+   ],
+   "keyPointsMm": [
+    "ရှေ့ဝါကျကို ပြန်ဖတ်ပါ။",
+    "အစားထိုး၍ အဓိပ္ပာယ် စမ်းပါ။",
+    "တစ်ခုတည်း/အများ ကိုက်ညီမှု စစ်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "“Students brought their books. They were heavy.” They refers to ___.",
+    "options": [
+     "teachers",
+     "students",
+     "books",
+     "schools"
+    ],
+    "answer": 2,
+    "explanationMm": "လေးသည်ဟု ဆိုသောကြောင့် They သည် books ကို ရည်ညွှန်းသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-63",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-reading",
+   "titleMm": "စာပိုဒ် ဖွဲ့စည်းပုံနှင့် အစီအစဉ်",
+   "titleEn": "Text Organisation and Sequence",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အစီအစဉ် အချက်ပြစကားလုံးများ",
+     "bodyMm": "First, then, next, finally တို့သည် အချိန်အစီအစဉ်ကို၊ however သည် ဆန့်ကျင်မှုကို၊ for example သည် ဥပမာကို၊ as a result သည် ရလဒ်ကို ညွှန်ပြသည်။ ဤစကားလုံးများကို ကြည့်၍ စာပိုဒ်ဖွဲ့စည်းပုံကို နားလည်နိုင်သည်။",
+     "exampleMm": "First, wash the rice. Then, add water. Finally, cook it."
+    },
+    {
+     "headingMm": "ဝါကျ အစီအစဉ် ပြန်စီခြင်း",
+     "bodyMm": "ဝါကျများ ပြန်စီရသော မေးခွန်းတွင် pronoun ရည်ညွှန်းချက်၊ linking word နှင့် အချိန်အစီအစဉ်ကို အသုံးပြုပါ။ အစဝါကျသည် ယေဘုယျအကြောင်းအရာကို မိတ်ဆက်ပေးလေ့ရှိသည်။",
+     "exampleMm": "A sentence with 'this problem' follows the sentence introducing the problem. (this ပါလျှင် နောက်မှ လာ)"
+    }
+   ],
+   "keyPointsMm": [
+    "Linking word များမှ ဖွဲ့စည်းပုံ ဖတ်ပါ။",
+    "Pronoun ရည်ညွှန်းချက်ဖြင့် အစီအစဉ် စစ်ပါ။",
+    "အစဝါကျသည် မိတ်ဆက်ဝါကျ ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which word shows a result?",
+    "options": [
+     "first",
+     "however",
+     "for example",
+     "as a result"
+    ],
+    "answer": 3,
+    "explanationMm": "as a result သည် ရလဒ်ကို ညွှန်ပြသော linking phrase ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-64",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-reading",
+   "titleMm": "အကြောင်းနှင့် အကျိုး ဆက်နွယ်မှု",
+   "titleEn": "Cause and Effect in Reading",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အကြောင်းရှာခြင်း",
+     "bodyMm": "Why မေးခွန်းများသည် အကြောင်းကို မေးပြီး because, since, due to, as a result of စသည့် စကားလုံးများအနီးတွင် အဖြေရှိသည်။ အကျိုးကို အရင်ရှာပြီးမှ ၎င်းဖြစ်ပေါ်စေသော အကြောင်းကို ရှာပါ။",
+     "exampleMm": "The match was cancelled due to heavy rain. (အကြောင်း = မိုးကြီး)"
+    },
+    {
+     "headingMm": "အကျိုးရှာခြင်း",
+     "bodyMm": "What happened as a result မေးခွန်းများသည် အကျိုးကို မေးပြီး so, therefore, consequently နောက်တွင် အဖြေရှိသည်။ အကြောင်းနှင့် အကျိုး မရောအောင် ဦးတည်ချက်ကို စစ်ပါ။",
+     "exampleMm": "He practised daily; therefore, he improved quickly. (အကျိုး = တိုးတက်)"
+    }
+   ],
+   "keyPointsMm": [
+    "because/due to အနီးတွင် အကြောင်း ရှာပါ။",
+    "therefore/so နောက်တွင် အကျိုး ရှာပါ။",
+    "အကြောင်း-အကျိုး ဦးတည်ချက် မရောပါနှင့်။"
+   ],
+   "checkQuestion": {
+    "prompt": "“Because the road was flooded, buses stopped running.” The cause is ___.",
+    "options": [
+     "the road was flooded",
+     "people walked",
+     "rain stopped",
+     "buses stopped"
+    ],
+    "answer": 0,
+    "explanationMm": "Because နောက်တွင် အကြောင်းဖြစ်သော လမ်းရေလွှမ်းခြင်းကို ဖော်ပြထားသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-65",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-reading",
+   "titleMm": "နှိုင်းယှဉ်ချက်များ ဖတ်ရှုခြင်း",
+   "titleEn": "Reading Comparisons",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "နှိုင်းယှဉ်စကားလုံးများ",
+     "bodyMm": "Similarly, likewise သည် တူညီမှုကို၊ in contrast, on the other hand, whereas သည် ကွာခြားမှုကို ညွှန်ပြသည်။ နှိုင်းယှဉ်စာပိုဒ်တွင် အရာနှစ်ခု၏ တူညီ�/ကွာခြားချက်များကို ဇယားကဲ့သို့ စိတ်ထဲတွင် စီထားပါ။",
+     "exampleMm": "City life is busy; in contrast, village life is quiet. (ဆန့်ကျင်)"
+    },
+    {
+     "headingMm": "မေးခွန်းဖြေနည်း",
+     "bodyMm": "နှိုင်းယှဉ်မေးခွန်းတွင် အရာနှစ်ခုစလုံးအကြောင်း ဖော်ပြထားချက်ကို စစ်ပါ။ တစ်ခုတည်းအကြောင်းသာ မှန်သော ရွေးချယ်စရာသည် အဖြေမဖြစ်နိုင်ပါ။",
+     "exampleMm": "Check both sides of the comparison. (နှစ်ဖက်စလုံး စစ်ပါ)"
+    }
+   ],
+   "keyPointsMm": [
+    "similarly = တူ၊ in contrast = ကွာ ဖြစ်သည်။",
+    "နှစ်ဖက်စလုံး စစ်ပြီးမှ ရွေးပါ။",
+    "whereas သည် ကွာခြားမှုကို ညွှန်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "“Unlike his brother, who loves sports, Aung prefers reading.” This shows ___.",
+    "options": [
+     "similarity",
+     "difference",
+     "cause",
+     "sequence"
+    ],
+    "answer": 1,
+    "explanationMm": "Unlike သည် ကွာခြားမှုကို ဖော်ပြသောကြောင့် difference မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-66",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-reading",
+   "titleMm": "ဇာတ်လမ်းဖတ်ခြင်း: ဇာတ်ကောင်နှင့် အဖြစ်အပျက်",
+   "titleEn": "Reading Stories: Character and Plot",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ဇာတ်ကောင် စရိုက်",
+     "bodyMm": "ဇာတ်ကောင်၏ စရိုက်ကို သူ၏ လုပ်ဆောင်ချက်၊ စကားနှင့် အခြားသူများ၏ တုံ့ပြန်မှုမှ ကောက်ချက်ချရသည်။ တိုက်ရိုက်ဖော်ပြချက် မရှိလျှင် သက်သေရှာပါ — ဥပမာ အခြားသူကို ကူညီခြင်းက ကြင်နာမှုကို ပြသည်။",
+     "exampleMm": "She shared her lunch with a hungry classmate. → She is kind. (လုပ်ဆောင်ချက်မှ စရိုက်)"
+    },
+    {
+     "headingMm": "ဇာတ်လမ်း အစီအစဉ်",
+     "bodyMm": "ဇာတ်လမ်းတွင် အစ (မိတ်ဆက်), အလယ် (ပြဿနာ/ဖြစ်ရပ်), အဆုံး (ဖြေရှင်းချက်) ဟု ဖွဲ့စည်းထားသည်။ မေးခွန်းများသည် ပြဿနာနှင့် ဖြေရှင်းချက်ကို မကြာခဏ မေးသည်။",
+     "exampleMm": "Problem → events → solution. (ပြဿနာ → ဖြစ်ရပ် → ဖြေရှင်း)"
+    }
+   ],
+   "keyPointsMm": [
+    "လုပ်ဆောင်ချက်မှ စရိုက် ကောက်ချက်ချပါ။",
+    "ပြဿနာနှင့် ဖြေရှင်းချက်ကို မှတ်ပါ။",
+    "သက်သေမရှိဘဲ မကောက်ချက်ချပါနှင့်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A boy returns a lost wallet to its owner. He is probably ___.",
+    "options": [
+     "careless",
+     "dishonest",
+     "honest",
+     "lazy"
+    ],
+    "answer": 2,
+    "explanationMm": "ပိုက်ဆံအိတ် ပြန်ပေးခြင်းက ရိုးသားမှုကို ပြသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-67",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-reading",
+   "titleMm": "သတင်းဆောင်းပါး ဖတ်ခြင်း",
+   "titleEn": "Reading News Articles",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ခေါင်းစဉ်နှင့် ပထမစာပိုဒ်",
+     "bodyMm": "သတင်းဆောင်းပါး၏ ပထမစာပိုဒ်တွင် who, what, when, where, why ဟူသော အဓိကအချက်များ ပါဝင်လေ့ရှိသည်။ ခေါင်းစဉ်သည် ဆောင်းပါးတစ်ခုလုံးကို အကျဉ်းချုပ်ထားသည်။",
+     "exampleMm": "The first paragraph answers who, what, when and where. (အဓိကအချက်များ)"
+    },
+    {
+     "headingMm": "အချက်အလက်နှင့် အမြင် ခွဲခြားခြင်း",
+     "bodyMm": "Fact သည် စစ်ဆေးနိုင်သော အချက်အလက်ဖြစ်ပြီး opinion သည် ထင်မြင်ချက်ဖြစ်သည်။ I think, probably, beautiful စသည့် စကားလုံးများက opinion ကို ညွှန်ပြသည်။",
+     "exampleMm": "“The bridge is 500 metres long.” (fact) / “It is the most beautiful bridge.” (opinion)"
+    }
+   ],
+   "keyPointsMm": [
+    "ပထမစာပိုဒ်တွင် အဓိကအချက်များ ရှာပါ။",
+    "Fact နှင့် opinion ခွဲခြားပါ။",
+    "ခေါင်းစဉ်မှ အကြောင်းအရာ ခန့်မှန်းပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which sentence is an opinion?",
+    "options": [
+     "It has three buildings.",
+     "The school has 800 students.",
+     "It opened in 1995.",
+     "It is the best school in town."
+    ],
+    "answer": 3,
+    "explanationMm": "အကောင်းဆုံးဟူသော ဖော်ပြချက်သည် ထင်မြင်ချက်ဖြစ်ပြီး စစ်ဆေး၍မရပါ။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-68",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-reading",
+   "titleMm": "ကြော်ငြာနှင့် အသိပေးစာ ဖတ်ခြင်း",
+   "titleEn": "Reading Advertisements and Notices",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အဓိကအချက် အမြန်ရှာခြင်း",
+     "bodyMm": "ကြော်ငြာနှင့် အသိပေးစာများတွင် ရက်၊ အချိန်၊ နေရာ၊ ဈေးနှုန်းနှင့် ဆက်သွယ်ရန်အချက်များကို အရင်ရှာပါ။ စာလုံးကြီးနှင့် ထူထဲသောစာလုံးများက အရေးကြီးအချက်များကို ညွှန်ပြသည်။",
+     "exampleMm": "Course starts: 5 January. Fee: 30,000 kyats. (ရက်နှင့် ဈေးနှုန်း)"
+    },
+    {
+     "headingMm": "ရည်ရွယ်သောပရိသတ်",
+     "bodyMm": "ကြော်ငြာသည် မည်သူ့အတွက် ရည်ရွယ်သည်ကို စဉ်းစားပါ — ကျောင်းသား၊ မိဘ သို့မဟုတ် အလုပ်ရှာသူလား။ ဤအချက်က မေးခွန်းအဖြေကို ဆုံးဖြတ်ပေးတတ်သည်။",
+     "exampleMm": "“Free classes for Grade 12 students” → audience: Grade 12 students."
+    }
+   ],
+   "keyPointsMm": [
+    "ရက်/အချိန်/နေရာ/ဈေးနှုန်း အရင်ရှာပါ။",
+    "ရည်ရွယ်သောပရိသတ်ကို စဉ်းစားပါ။",
+    "စာလုံးကြီးများက အရေးကြီးအချက်ကို ညွှန်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Notice: “Library closed on Sundays.” This means ___.",
+    "options": [
+     "not open on Sundays",
+     "open only on Sundays",
+     "closed forever",
+     "open every day"
+    ],
+    "answer": 0,
+    "explanationMm": "တနင်္ဂနွေနေ့များတွင် ပိတ်သည်ဟု ဆိုလိုသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-69",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-reading",
+   "titleMm": "ဇယားနှင့် ပုံပြဇယား ဖတ်ခြင်း",
+   "titleEn": "Reading Tables and Charts",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ဇယားဖတ်နည်း",
+     "bodyMm": "ဇယားဖတ်ရာတွင် ခေါင်းစဉ်၊ ကော်လံနှင့် အတန်းခေါင်းစဉ်များကို အရင်ဖတ်ပါ။ ဂဏန်းများကို နှိုင်းယှဉ်ရာတွင် အများဆုံး/အနည်းဆုံးကို မှတ်သားပါ။ ယူနစ် (%, kyats, students) ကို သတိပြုပါ။",
+     "exampleMm": "Read the title, rows and columns first. (ခေါင်းစဉ်များ အရင်ဖတ်)"
+    },
+    {
+     "headingMm": "ပုံပြဇယား အဓိပ္ပာယ်ဖွင့်ခြင်း",
+     "bodyMm": "Bar chart တွင် အမြင့်ဆုံးဘားသည် အများဆုံးတန်ဖိုး ဖြစ်သည်။ Line graph တွင် မျဉ်းတက်ခြင်းသည် တိုးတက်မှု၊ ကျခြင်းသည် ကျဆင်းမှုကို ပြသည်။",
+     "exampleMm": "The line rises steadily. → The number increases steadily. (တိုးတက်နေ)"
+    }
+   ],
+   "keyPointsMm": [
+    "ခေါင်းစဉ်နှင့် ယူနစ်ကို အရင်ဖတ်ပါ။",
+    "အများဆုံး/အနည်းဆုံး မှတ်သားပါ။",
+    "မျဉ်းတက် = တိုး၊ မျဉ်းကျ = ကျဆင်း ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "In a bar chart, the tallest bar shows ___.",
+    "options": [
+     "the smallest value",
+     "the largest value",
+     "the average",
+     "the total"
+    ],
+    "answer": 1,
+    "explanationMm": "အမြင့်ဆုံးဘားသည် အများဆုံးတန်ဖိုးကို ပြသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-70",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-reading",
+   "titleMm": "ဖတ်ရှုမှု အချိန်စီမံခန့်ခွဲခြင်း",
+   "titleEn": "Time Management in Reading Tests",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အစီအစဉ်ချ ဖြေဆိုခြင်း",
+     "bodyMm": "စာပိုဒ်ကို skim လုပ်ပြီး မေးခွန်းများကို ဖတ်ပါ၊ ထို့နောက် အဖြေရှာရန် ပြန်ဖတ်ပါ။ ခက်သောမေးခွန်းတွင် အချိန်အကြာကြီး မကုန်စေဘဲ မှတ်သားပြီး နောက်မှ ပြန်လာပါ။",
+     "exampleMm": "Skim → read questions → scan for answers. (အဆင့်သုံးဆင့်)"
+    },
+    {
+     "headingMm": "ရွေးချယ်စရာ ဖယ်ရှားခြင်း",
+     "bodyMm": "သေချာမှားသော ရွေးချယ်စရာများကို အရင်ဖယ်ပါ။ ရွေးချယ်စရာနှစ်ခု ကျန်လျှင် စာပိုဒ်ထဲက သက်သေနှင့် ပိုကိုက်ညီသောအရာကို ရွေးပါ။ အဖြေမရေးဘဲ မထားပါနှင့်။",
+     "exampleMm": "Cross out wrong options first. (မှားသောအရာများ အရင်ဖယ်)"
+    }
+   ],
+   "keyPointsMm": [
+    "Skim → မေးခွန်းဖတ် → scan အစီအစဉ် သုံးပါ။",
+    "ခက်သောမေးခွန်းကို ကျော်ပြီး နောက်မှပြန်လာပါ။",
+    "အဖြေတိုင်းကို ဖြည့်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "If a question is too difficult, you should ___.",
+    "options": [
+     "copy another student",
+     "spend ten minutes on it",
+     "skip it and return later",
+     "leave the whole test"
+    ],
+    "answer": 2,
+    "explanationMm": "အချိန်စီမံခန့်ခွဲမှုအရ ကျော်ပြီး နောက်မှ ပြန်လာသင့်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-71",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-cloze",
+   "titleMm": "Cloze: Verb ပုံစံ ရွေးချယ်ခြင်း",
+   "titleEn": "Cloze: Choosing Verb Forms",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ကာလ အချက်ပြချက်များ",
+     "bodyMm": "ကွက်လပ်ပါသော ဝါကျ၏ အချိန်စကားလုံးများကို ကြည့်ပါ — yesterday ဆိုလျှင် Past၊ since/for ဆိုလျှင် Perfect၊ tomorrow ဆိုလျှင် Future ဖြစ်သည်။ ဝါကျတစ်ခုလုံး၏ ကာလကိုက်ညီမှုကိုလည်း စစ်ပါ။",
+     "exampleMm": "She ___ here since 2020. → has lived (since က Perfect ညွှန်)"
+    },
+    {
+     "headingMm": "Subject-verb ကိုက်ညီမှု",
+     "bodyMm": "Subject တစ်ခုတည်း/အများ ဖြစ်မှုကို စစ်ပြီး verb ပုံစံ ရွေးပါ။ ကွက်လပ်ရှေ့က subject ကို ရှာပါ — ကြားစကားစုများကြောင့် လွဲတတ်သည်။",
+     "exampleMm": "The list of names ___ on the table. → is (list က subject)"
+    }
+   ],
+   "keyPointsMm": [
+    "အချိန်စကားလုံးမှ ကာလ ဆုံးဖြတ်ပါ။",
+    "Subject ကို ရှာ၍ verb ကိုက်ညီပါစေ။",
+    "စာပိုဒ်တစ်ခုလုံး ကာလကိုက်ညီမှု စစ်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "They ___ in this town for ten years.",
+    "options": [
+     "lives",
+     "living",
+     "live yesterday",
+     "have lived"
+    ],
+    "answer": 3,
+    "explanationMm": "for ten years သည် Perfect ကာလကို ညွှန်သောကြောင့် have lived မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-72",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-cloze",
+   "titleMm": "Cloze: Preposition ရွေးချယ်ခြင်း",
+   "titleEn": "Cloze: Choosing Prepositions",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Verb + preposition အတွဲများ",
+     "bodyMm": "Depend on, belong to, consist of, succeed in, apologise for စသည့် verb-preposition အတွဲများကို မှတ်ထားပါ။ Cloze တွင် ဤအတွဲများကို မကြာခဏ မေးသည်။",
+     "exampleMm": "Success depends on hard work. (depend on)"
+    },
+    {
+     "headingMm": "Adjective + preposition အတွဲများ",
+     "bodyMm": "Good at, interested in, afraid of, different from, responsible for စသည့် adjective-preposition အတွဲများလည်း အသုံးများသည်။ အတွဲလိုက် မှတ်သားပါ။",
+     "exampleMm": "She is good at mathematics. (good at)"
+    }
+   ],
+   "keyPointsMm": [
+    "depend on / belong to အတွဲများ မှတ်ပါ။",
+    "good at / interested in အတွဲများ မှတ်ပါ။",
+    "အတွဲလိုက် မှတ်သားပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "This book belongs ___ the library.",
+    "options": [
+     "to",
+     "with",
+     "at",
+     "for"
+    ],
+    "answer": 0,
+    "explanationMm": "belong နောက်တွင် to လိုက်သောကြောင့် belongs to မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-73",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-cloze",
+   "titleMm": "Cloze: Article နှင့် Quantifier",
+   "titleEn": "Cloze: Articles and Quantifiers",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Article ဆုံးဖြတ်ချက်",
+     "bodyMm": "ကွက်လပ်နောက်က noun ကို ကြည့်ပါ — ပထမအကြိမ်ဖော်ပြသော countable တစ်ခုတည်းဖြစ်လျှင် a/an၊ အတိအကျဖြစ်လျှင် the၊ ယေဘုယျဖြစ်လျှင် article မပါ ဖြစ်သည်။ Superlative ရှေ့တွင် the အမြဲပါရသည်။",
+     "exampleMm": "He is ___ best student. → the best (superlative)"
+    },
+    {
+     "headingMm": "Quantifier ဆုံးဖြတ်ချက်",
+     "bodyMm": "Noun သည် countable လား uncountable လား စစ်ပါ။ Countable plural နှင့် many/few၊ uncountable နှင့် much/little သုံးသည်။",
+     "exampleMm": "There is ___ water left. → little (uncountable)"
+    }
+   ],
+   "keyPointsMm": [
+    "Superlative ရှေ့တွင် the ထည့်ပါ။",
+    "Countable/uncountable စစ်၍ quantifier ရွေးပါ။",
+    "ယေဘုယျ noun ရှေ့တွင် article မထည့်ပါနှင့်။"
+   ],
+   "checkQuestion": {
+    "prompt": "She is ___ tallest girl in the class.",
+    "options": [
+     "an",
+     "the",
+     "no article",
+     "a"
+    ],
+    "answer": 1,
+    "explanationMm": "Superlative tallest ရှေ့တွင် the သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-74",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-cloze",
+   "titleMm": "Cloze: Linking Word ရွေးချယ်ခြင်း",
+   "titleEn": "Cloze: Choosing Linking Words",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ဆက်နွယ်မှု ဆုံးဖြတ်ခြင်း",
+     "bodyMm": "ကွက်လပ်ရှေ့နောက် ဝါကျနှစ်ခု၏ ဆက်နွယ်မှုကို စဉ်းစားပါ — ဆန့်ကျင်လျှင် however/although၊ အကြောင်းဖြစ်လျှင် because၊ ရလဒ်ဖြစ်လျှင် therefore၊ ထပ်ဖြည့်လျှင် moreover/furthermore သုံးသည်။",
+     "exampleMm": "It was raining; ___, we went out. → however (ဆန့်ကျင်)"
+    },
+    {
+     "headingMm": "ပုံစံကိုက်ညီမှု စစ်ခြင်း",
+     "bodyMm": "Although နောက်တွင် ဝါကျလိုပြီး despite နောက်တွင် noun/-ing လိုသည်။ အဓိပ္ပာယ်ကိုက်ရုံမက grammar ပုံစံပါ ကိုက်ညီရမည်။",
+     "exampleMm": "___ the rain, we went out. → Despite (noun လိုက်)"
+    }
+   ],
+   "keyPointsMm": [
+    "ဝါကျနှစ်ခု ဆက်နွယ်မှုကို အရင်ဆုံးဖြတ်ပါ။",
+    "although + ဝါကျ၊ despite + noun ခွဲခြားပါ။",
+    "အဓိပ္ပာယ်နှင့် ပုံစံ နှစ်ခုစလုံး စစ်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "He studied hard; ___, he passed the exam.",
+    "options": [
+     "despite",
+     "however",
+     "therefore",
+     "although"
+    ],
+    "answer": 2,
+    "explanationMm": "ကြိုးစားခြင်းနှင့် အောင်ခြင်းသည် အကြောင်း-ရလဒ် ဆက်နွယ်မှုဖြစ်သောကြောင့် therefore မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-75",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-cloze",
+   "titleMm": "Cloze: Collocation ရွေးချယ်ခြင်း",
+   "titleEn": "Cloze: Collocations",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အတွဲကိုက်ညီမှု",
+     "bodyMm": "Cloze တွင် စကားလုံးတစ်လုံးတည်း၏ အဓိပ္ပာယ်ထက် အတွဲကိုက်ညီမှုက အရေးကြီးသည် — make a decision, take a photo, heavy rain, strong coffee စသည်တို့ ဖြစ်သည်။ ရွေးချယ်စရာများကို ကွက်လပ်ပတ်ဝန်းကျင် စကားလုံးများနှင့် တွဲကြည့်ပါ။",
+     "exampleMm": "___ rain fell all night. → Heavy rain (heavy နှင့် rain တွဲ)"
+    },
+    {
+     "headingMm": "Adjective-noun အတွဲများ",
+     "bodyMm": "Heavy traffic, strong wind, deep sleep, high price စသည့် adjective-noun အတွဲများကို မှတ်ပါ။ ဘာသာပြန်အရ မှန်ပုံရသော်လည်း အတွဲမကိုက်လျှင် မှားသည်။",
+     "exampleMm": "There was heavy traffic this morning. (ယာဉ်ကြောပိတ်)"
+    }
+   ],
+   "keyPointsMm": [
+    "အတွဲကိုက်ညီမှုကို စစ်ပါ။",
+    "heavy rain/traffic အတွဲများ မှတ်ပါ။",
+    "ရွေးချယ်စရာကို ပတ်ဝန်းကျင်နှင့် တွဲကြည့်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "We were late because of the ___ traffic.",
+    "options": [
+     "big",
+     "deep",
+     "strong",
+     "heavy"
+    ],
+    "answer": 3,
+    "explanationMm": "traffic နှင့် heavy တွဲသုံးသောကြောင့် heavy traffic မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-76",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-cloze",
+   "titleMm": "Cloze: အဓိပ္ပာယ်အရ စကားလုံးရွေးခြင်း",
+   "titleEn": "Cloze: Meaning-Based Choices",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "စာပိုဒ်တစ်ခုလုံး ဖတ်ခြင်း",
+     "bodyMm": "ကွက်လပ်မဖြည့်မီ စာပိုဒ်တစ်ခုလုံးကို တစ်ကြိမ် ဖတ်ပြီး အကြောင်းအရာနှင့် လေသံကို နားလည်ပါ။ ထို့နောက် ကွက်လပ်တစ်ခုချင်းကို အကြောင်းအရာနှင့် ကိုက်ညီအောင် ဖြည့်ပါ။",
+     "exampleMm": "Read the whole passage first. (တစ်ခုလုံး အရင်ဖတ်)"
+    },
+    {
+     "headingMm": "အပြုအငြင်း လေသံ စစ်ခြင်း",
+     "bodyMm": "ဝါကျ၏ လေသံသည် အပြုလား အငြင်းလား စစ်ပါ။ Unfortunately, sadly စသည့် စကားလုံးများက အငြင်းရလဒ်ကို ညွှန်ပြသည်။",
+     "exampleMm": "Unfortunately, he ___ the exam. → failed (အငြင်းလေသံ)"
+    }
+   ],
+   "keyPointsMm": [
+    "စာပိုဒ်တစ်ခုလုံး အရင်ဖတ်ပါ။",
+    "အပြု/အငြင်း လေသံ စစ်ပါ။",
+    "အကြောင်းအရာနှင့် ကိုက်ညီအောင် ဖြည့်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "The medicine worked well and the patient ___ quickly.",
+    "options": [
+     "recovered",
+     "worsened",
+     "disappeared",
+     "complained"
+    ],
+    "answer": 0,
+    "explanationMm": "ဆေးကောင်းစွာ အလုပ်လုပ်သောကြောင့် လူနာ recovered (ပြန်ကောင်း) ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-77",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-cloze",
+   "titleMm": "Cloze: Pronoun နှင့် Reference",
+   "titleEn": "Cloze: Pronouns and Reference",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Pronoun ပုံစံရွေးခြင်း",
+     "bodyMm": "ကွက်လပ်နေရာအရ subject pronoun (he/she/they), object pronoun (him/her/them), possessive (his/her/their) ခွဲခြားရွေးပါ။ Verb ရှေ့တွင် subject၊ verb/preposition နောက်တွင် object၊ noun ရှေ့တွင် possessive သုံးသည်။",
+     "exampleMm": "___ book is on the table. → Her (noun ရှေ့ possessive)"
+    },
+    {
+     "headingMm": "Reflexive pronoun",
+     "bodyMm": "Subject နှင့် ကံ တူညီသောအခါ myself, yourself, himself စသည့် reflexive pronoun သုံးသည်။ By oneself သည် တစ်ယောက်တည်း ဟု ဆိုလိုသည်။",
+     "exampleMm": "He taught himself English. (ကိုယ်တိုင်သင်)"
+    }
+   ],
+   "keyPointsMm": [
+    "နေရာအရ pronoun ပုံစံ ရွေးပါ။",
+    "Subject = ကံ ဖြစ်လျှင် reflexive သုံးပါ။",
+    "Noun ရှေ့တွင် possessive ထားပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "The students did the work by ___.",
+    "options": [
+     "them",
+     "themselves",
+     "their",
+     "they"
+    ],
+    "answer": 1,
+    "explanationMm": "by oneself ပုံစံဖြစ်ပြီး students အများဖြစ်သောကြောင့် themselves မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-78",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-cloze",
+   "titleMm": "Cloze: Phrasal Verb ရွေးချယ်ခြင်း",
+   "titleEn": "Cloze: Phrasal Verbs",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Particle က အဓိပ္ပာယ် ပြောင်းသည်",
+     "bodyMm": "Look up (ရှာဖွေ), look after (စောင့်ရှောက်), look into (စစ်ဆေး), look forward to (မျှော်လင့်) ကဲ့သို့ particle ပြောင်းလျှင် အဓိပ္ပာယ် လုံးဝပြောင်းသွားသည်။ ဝါကျအကြောင်းအရာမှ အဓိပ္ပာယ်ကို ဆုံးဖြတ်ပါ။",
+     "exampleMm": "Please look up the word in the dictionary. (အဘိဓာန်တွင် ရှာ)"
+    },
+    {
+     "headingMm": "အသုံးများသော အတွဲများ",
+     "bodyMm": "Give up, carry on, come across, run out of, get along with တို့သည် cloze တွင် အသုံးများသည်။ အတွဲတစ်ခုစီကို ဥပမာဝါကျဖြင့် မှတ်ပါ။",
+     "exampleMm": "We ran out of rice. (ဆန်ကုန်သွား)"
+    }
+   ],
+   "keyPointsMm": [
+    "Particle အလိုက် အဓိပ္ပာယ် ခွဲခြားပါ။",
+    "အကြောင်းအရာမှ ဆုံးဖြတ်ပါ။",
+    "ဥပမာဝါကျဖြင့် မှတ်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "I ___ an old friend at the market yesterday.",
+    "options": [
+     "came down",
+     "came in",
+     "came across",
+     "came up"
+    ],
+    "answer": 2,
+    "explanationMm": "မမျှော်လင့်ဘဲ တွေ့ခြင်းကို come across ဟု သုံးသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-79",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-cloze",
+   "titleMm": "Cloze: Word Form ပြောင်းလဲခြင်း",
+   "titleEn": "Cloze: Word Formation in Cloze",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အဆင့်ဆင့် ဆုံးဖြတ်ခြင်း",
+     "bodyMm": "ပေးထားသောစကားလုံးကို ကွက်လပ်နေရာနှင့် ကိုက်ညီသော ပုံစံသို့ ပြောင်းရသော cloze တွင် ပထမ word class၊ ဒုတိယ အငြင်းလိုမလို၊ တတိယ စာလုံးပေါင်း စစ်ပါ။",
+     "exampleMm": "The ___ of the bridge took two years. (construct) → construction"
+    },
+    {
+     "headingMm": "စာလုံးပေါင်း သတိထားရန်",
+     "bodyMm": "Happy → happiness, decide → decision, strong → strength ကဲ့သို့ စာလုံးပေါင်း ပြောင်းလဲမှုများကို မှတ်ပါ။ အဆုံးသတ် -y ကို -i ပြောင်းရသော အခြေအနေများကို သတိပြုပါ။",
+     "exampleMm": "beauty → beautiful (y → i)"
+    }
+   ],
+   "keyPointsMm": [
+    "Word class → အငြင်း → စာလုံးပေါင်း အစီအစဉ် စစ်ပါ။",
+    "decide → decision မှတ်ပါ။",
+    "-y → -i ပြောင်းလဲမှု သတိထားပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "His ___ surprised everyone. (decide)",
+    "options": [
+     "decisive",
+     "decidedly",
+     "decide",
+     "decision"
+    ],
+    "answer": 3,
+    "explanationMm": "His နောက်တွင် noun လိုအပ်ပြီး decide ၏ noun ပုံစံမှာ decision ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-80",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-cloze",
+   "titleMm": "Cloze စာမေးပွဲနည်းဗျူဟာ",
+   "titleEn": "Cloze Test Strategy",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ဖြေဆိုအစီအစဉ်",
+     "bodyMm": "ပထမ စာပိုဒ်တစ်ခုလုံး ဖတ်ပါ။ ဒုတိယ လွယ်သောကွက်လပ်များကို အရင်ဖြည့်ပါ။ တတိယ ခက်သောကွက်လပ်များအတွက် ရွေးချယ်စရာဖယ်ရှားနည်းသုံးပါ။ နောက်ဆုံး ဖြည့်ပြီးသောစာပိုဒ်ကို ပြန်ဖတ်၍ အဓိပ္ပာယ်စီးဆင်းမှု စစ်ပါ။",
+     "exampleMm": "Easy blanks first, then difficult ones. (လွယ်တာ အရင်)"
+    },
+    {
+     "headingMm": "ပြန်စစ်ခြင်း",
+     "bodyMm": "ဖြည့်ပြီးတိုင်း grammar ကိုက်ညီမှု (ကာလ၊ subject-verb၊ collocation) နှင့် အဓိပ္ပာယ်ကိုက်ညီမှုကို စစ်ပါ။ တစ်ခုခု မကိုက်လျှင် အဖြေ မှားနိုင်သည်။",
+     "exampleMm": "Check grammar and meaning together. (နှစ်ခုစလုံး စစ်)"
+    }
+   ],
+   "keyPointsMm": [
+    "တစ်ခုလုံးဖတ် → လွယ်တာဖြည့် → ခက်တာစဉ်းစား အစီအစဉ် သုံးပါ။",
+    "ပြန်ဖတ်၍ စီးဆင်းမှု စစ်ပါ။",
+    "Grammar နှင့် အဓိပ္ပာယ် နှစ်ခုစလုံး ကိုက်ညီပါစေ။"
+   ],
+   "checkQuestion": {
+    "prompt": "The best first step in a cloze test is to ___.",
+    "options": [
+     "read the whole passage",
+     "guess all answers",
+     "read only the options",
+     "fill the first blank immediately"
+    ],
+    "answer": 0,
+    "explanationMm": "စာပိုဒ်တစ်ခုလုံး ဖတ်ခြင်းဖြင့် အကြောင်းအရာကို နားလည်ပြီးမှ ဖြည့်သင့်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-81",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-writing",
+   "titleMm": "Essay ဖွဲ့စည်းပုံ: နိဒါန်း၊ ကိုယ်ထည်၊ နိဂုံး",
+   "titleEn": "Essay Structure",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "သုံးပိုင်း ဖွဲ့စည်းပုံ",
+     "bodyMm": "Essay တွင် နိဒါန်း (အကြောင်းအရာမိတ်ဆက်နှင့် thesis statement), ကိုယ်ထည် (အချက်တစ်ခုစီအတွက် စာပိုဒ်တစ်ပိုဒ်), နိဂုံး (အကျဉ်းချုပ်နှင့် နောက်ဆုံးအမြင်) ဟူ၍ သုံးပိုင်း ပါဝင်သည်။ စာပိုဒ်တိုင်းတွင် topic sentence တစ်ခု ရှိရမည်။",
+     "exampleMm": "Introduction → Body paragraphs → Conclusion. (သုံးပိုင်း)"
+    },
+    {
+     "headingMm": "Thesis statement",
+     "bodyMm": "Thesis statement သည် essay တစ်ခုလုံး၏ အဓိကအမြင်ကို တစ်ဝါကျတည်းဖြင့် ဖော်ပြပြီး နိဒါန်း၏ နောက်ဆုံးဝါကျတွင် ထားလေ့ရှိသည်။ ကိုယ်ထည်အချက်များသည် thesis ကို ထောက်ခံရမည်။",
+     "exampleMm": "This essay argues that reading daily improves language skills. (thesis)"
+    }
+   ],
+   "keyPointsMm": [
+    "နိဒါန်း-ကိုယ်ထည်-နိဂုံး သုံးပိုင်း ရေးပါ။",
+    "Thesis statement ကို နိဒါန်းအဆုံးတွင် ထားပါ။",
+    "စာပိုဒ်တိုင်းတွင် topic sentence ထည့်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "A thesis statement is usually found ___.",
+    "options": [
+     "in the conclusion",
+     "at the end of the introduction",
+     "in every paragraph",
+     "in the title only"
+    ],
+    "answer": 1,
+    "explanationMm": "Thesis statement ကို နိဒါန်း၏ နောက်ဆုံးတွင် ထားလေ့ရှိသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-82",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-writing",
+   "titleMm": "အမြင်ဖော်ပြ Essay (Opinion Essay)",
+   "titleEn": "Opinion Essay",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အမြင်ကို ရှင်းလင်းစွာ ဖော်ပြခြင်း",
+     "bodyMm": "Opinion essay တွင် ကိုယ့်အမြင်ကို နိဒါန်းတွင် ရှင်းလင်းစွာ ဖော်ပြပြီး အကြောင်းပြချက်နှစ်ခု သို့မဟုတ် သုံးခုဖြင့် ထောက်ခံရသည်။ In my opinion, I believe that စသည့် စကားစုများ သုံးနိုင်သော်လည်း အလွန်အကျွံ မသုံးပါနှင့်။",
+     "exampleMm": "In my opinion, students should read every day. (အမြင် ရှင်းလင်း)"
+    },
+    {
+     "headingMm": "ဆန့်ကျင်အမြင် ကိုင်တွယ်ခြင်း",
+     "bodyMm": "ဆန့်ကျင်အမြင်ကို ဖော်ပြပြီး ပြန်လည်ချေပခြင်းက essay ကို ပိုခိုင်မာစေသည်။ Although some people think... စသည့် ပုံစံဖြင့် စတင်နိုင်သည်။ နိဂုံးတွင် ကိုယ့်အမြင်ကို အခြားစကားလုံးဖြင့် ပြန်ဖော်ပြပါ။",
+     "exampleMm": "Although some people disagree, I still believe... (ဆန့်ကျင်အမြင် ချေပ)"
+    }
+   ],
+   "keyPointsMm": [
+    "အမြင်ကို နိဒါန်းတွင် ရှင်းလင်းစွာ ဖော်ပြပါ။",
+    "အကြောင်းပြချက် ၂-၃ ခုဖြင့် ထောက်ခံပါ။",
+    "နိဂုံးတွင် အမြင်ကို ပြန်ဖော်ပြပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "In an opinion essay, each body paragraph should contain ___.",
+    "options": [
+     "a question",
+     "a new opinion",
+     "one main reason with support",
+     "only examples"
+    ],
+    "answer": 2,
+    "explanationMm": "ကိုယ်ထည်စာပိုဒ်တိုင်းတွင် အကြောင်းပြချက်တစ်ခုနှင့် ထောက်ခံချက် ပါရမည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-83",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-writing",
+   "titleMm": "အကျိုးအပြစ် Essay (Advantages/Disadvantages)",
+   "titleEn": "Advantages and Disadvantages Essay",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ဟန်ချက်ညီ ရေးသားခြင်း",
+     "bodyMm": "ဤ essay အမျိုးအစားတွင် အကျိုးများကို စာပိုဒ်တစ်ခုတွင်၊ အပြစ်များကို နောက်စာပိုဒ်တစ်ခုတွင် ရေးပြီး နိဂုံးတွင် ကိုယ့်အမြင် သို့မဟုတ် ဟန်ချက်ညီသော အကျဉ်းချုပ် ပေးသည်။ On the one hand / On the other hand အတွဲကို သုံးနိုင်သည်။",
+     "exampleMm": "On the one hand, online learning is convenient. On the other hand, it needs self-discipline."
+    },
+    {
+     "headingMm": "အချက်များ ချိတ်ဆက်ခြင်း",
+     "bodyMm": "Firstly, Secondly, Furthermore တို့ဖြင့် အချက်များကို အစီအစဉ်ချ ချိတ်ဆက်ပါ။ အချက်တိုင်းအတွက် ဥပမာ သို့မဟုတ် ရှင်းပြချက် ထည့်ပါ။",
+     "exampleMm": "Firstly, it saves time. Furthermore, it is cheaper. (ချိတ်ဆက်)"
+    }
+   ],
+   "keyPointsMm": [
+    "အကျိုး/အပြစ် သီးခြားစာပိုဒ် ခွဲရေးပါ။",
+    "On the one hand/other hand သုံးပါ။",
+    "အချက်တိုင်းအတွက် ဥပမာ ထည့်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which phrase introduces a disadvantage after advantages?",
+    "options": [
+     "For example",
+     "In addition",
+     "Furthermore",
+     "On the other hand"
+    ],
+    "answer": 3,
+    "explanationMm": "On the other hand သည် ဆန့်ကျင်ဘက်အချက်ကို မိတ်ဆက်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-84",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-writing",
+   "titleMm": "ပြဿနာနှင့် ဖြေရှင်းချက် Essay",
+   "titleEn": "Problem-Solution Essay",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ဖွဲ့စည်းပုံ",
+     "bodyMm": "နိဒါန်းတွင် ပြဿနာကို မိတ်ဆက်၊ ကိုယ်ထည်ပထမစာပိုဒ်တွင် ပြဿနာ၏ အကြောင်းရင်းများ၊ ဒုတိယစာပိုဒ်တွင် ဖြေရှင်းချက်များ ရေးပြီး နိဂုံးတွင် အကျဉ်းချုပ်သည်။ ဖြေရှင်းချက်များအတွက် should, need to, it is important to စသည့် ပုံစံများ သုံးသည်။",
+     "exampleMm": "One solution is to plant more trees. (ဖြေရှင်းချက်)"
+    },
+    {
+     "headingMm": "အကြောင်းရင်း ဖော်ပြခြင်း",
+     "bodyMm": "အကြောင်းရင်းများအတွက် This is because..., One cause is... စသည့် စကားစုများ သုံးပါ။ ဖြေရှင်းချက်သည် အကြောင်းရင်းနှင့် ကိုက်ညီရမည်။",
+     "exampleMm": "One cause of pollution is factory waste. (အကြောင်းရင်း)"
+    }
+   ],
+   "keyPointsMm": [
+    "ပြဿနာ → အကြောင်းရင်း → ဖြေရှင်းချက် အစီအစဉ် ရေးပါ။",
+    "ဖြေရှင်းချက်အတွက် should သုံးပါ။",
+    "ဖြေရှင်းချက်နှင့် အကြောင်းရင်း ကိုက်ညီပါစေ။"
+   ],
+   "checkQuestion": {
+    "prompt": "In a problem-solution essay, solutions should ___.",
+    "options": [
+     "match the causes discussed",
+     "appear in the title",
+     "be questions",
+     "be unrelated to causes"
+    ],
+    "answer": 0,
+    "explanationMm": "ဖြေရှင်းချက်များသည် ဆွေးနွေးထားသော အကြောင်းရင်းများနှင့် ကိုက်ညီရမည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-85",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-writing",
+   "titleMm": "ဇာတ်ကြောင်းပြော Essay (Narrative Essay)",
+   "titleEn": "Narrative Essay",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ဇာတ်လမ်း အစီအစဉ်",
+     "bodyMm": "Narrative essay သည် ဖြစ်ရပ်တစ်ခုကို အချိန်အစီအစဉ်အတိုင်း ပြောပြပြီး Past Simple နှင့် Past Continuous ကို အဓိက သုံးသည်။ နောက်ခံအတွက် Continuous၊ အဓိကဖြစ်ရပ်အတွက် Simple သုံးပါ။",
+     "exampleMm": "While we were travelling, the bus suddenly stopped. (နောက်ခံ + ဖြစ်ရပ်)"
+    },
+    {
+     "headingMm": "စိတ်ဝင်စားဖွယ် ရေးသားခြင်း",
+     "bodyMm": "တိုက်ရိုက်စကား (direct speech)၊ ခံစားချက်ဖော်ပြချက်နှင့် အသေးစိတ်ဖော်ပြချက်များက ဇာတ်လမ်းကို စိတ်ဝင်စားဖွယ် ဖြစ်စေသည်။ Suddenly, fortunately, unfortunately စသည့် adverb များ သုံးပါ။",
+     "exampleMm": "Suddenly, we heard a loud noise. (ရုတ်တရက်)"
+    }
+   ],
+   "keyPointsMm": [
+    "အချိန်အစီအစဉ်အတိုင်း ရေးပါ။",
+    "နောက်ခံ Continuous၊ ဖြစ်ရပ် Simple သုံးပါ။",
+    "ခံစားချက်နှင့် အသေးစိတ် ထည့်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "A narrative essay mainly uses ___.",
+    "options": [
+     "present simple only",
+     "past tenses",
+     "future forms only",
+     "imperatives"
+    ],
+    "answer": 1,
+    "explanationMm": "ဖြစ်ခဲ့သော ဇာတ်လမ်းဖြစ်သောကြောင့် အတိတ်ကာလများ အဓိက သုံးသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-86",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-writing",
+   "titleMm": "ဖော်ပြချက် Essay (Descriptive Essay)",
+   "titleEn": "Descriptive Essay",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အာရုံငါးပါးဖြင့် ဖော်ပြခြင်း",
+     "bodyMm": "Descriptive essay တွင် မြင်ကွင်း၊ အသံ၊ အနံ့၊ အရသာ၊ အထိအတွေ့ စသည့် အာရုံများဖြင့် ဖော်ပြလျှင် စာဖတ်သူ စိတ်ကူးရလွယ်သည်။ Adjective များနှင့် နှိုင်းယှဉ်ချက်များ (like, as...as) သုံးပါ။",
+     "exampleMm": "The market was noisy and full of colourful stalls. (မြင်ကွင်းနှင့် အသံ)"
+    },
+    {
+     "headingMm": "နေရာအစီအစဉ်",
+     "bodyMm": "နေရာတစ်ခုကို ဖော်ပြရာတွင် အပြင်မှ အတွင်းသို့ သို့မဟုတ် ဘယ်မှ ညာသို့ အစီအစဉ်ဖြင့် ရေးလျှင် ရှင်းလင်းသည်။ On the left, in the centre, at the back စသည့် စကားစုများ သုံးပါ။",
+     "exampleMm": "In the centre of the room stood a large table. (နေရာအစီအစဉ်)"
+    }
+   ],
+   "keyPointsMm": [
+    "အာရုံငါးပါးဖြင့် ဖော်ပြပါ။",
+    "နေရာအစီအစဉ် ရှင်းလင်းပါစေ။",
+    "Adjective နှင့် နှိုင်းယှဉ်ချက် သုံးပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which sentence is most descriptive?",
+    "options": [
+     "I like gardens.",
+     "The garden is nice.",
+     "Sweet-smelling flowers filled the quiet garden.",
+     "There is a garden."
+    ],
+    "answer": 2,
+    "explanationMm": "အနံ့နှင့် အသံအသေးစိတ် ပါသောကြောင့် ဒုတိယဝါကျ အဖော်ပြဆုံး ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-87",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-writing",
+   "titleMm": "တရားဝင်စာ: လျှောက်လွှာစာ",
+   "titleEn": "Formal Letter: Application",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "စာပုံစံ",
+     "bodyMm": "တရားဝင်စာတွင် လိပ်စာ၊ ရက်စွဲ၊ Dear Sir/Madam ဟူသော နှုတ်ဆက်ချက်၊ အကြောင်းအရာစာပိုဒ်များ၊ Yours faithfully ဟူသော နိဂုံးနှင့် လက်မှတ် ပါဝင်သည်။ Dear Sir/Madam ဖြင့် စလျှင် Yours faithfully၊ အမည်ဖြင့် စလျှင် Yours sincerely သုံးသည်။",
+     "exampleMm": "Dear Sir/Madam, ... Yours faithfully, (အတွဲ မှတ်ပါ)"
+    },
+    {
+     "headingMm": "ယဉ်ကျေးသော တောင်းဆိုမှု",
+     "bodyMm": "I would like to apply for..., I would be grateful if... စသည့် ယဉ်ကျေးသော စကားစုများ သုံးပါ။ Contraction များ မသုံးပါနှင့်။",
+     "exampleMm": "I would like to apply for the scholarship. (ယဉ်ကျေး)"
+    }
+   ],
+   "keyPointsMm": [
+    "Dear Sir/Madam → Yours faithfully အတွဲ မှတ်ပါ။",
+    "ယဉ်ကျေးသော စကားစုများ သုံးပါ။",
+    "Contraction မသုံးပါနှင့်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A letter beginning 'Dear Sir' should end with ___.",
+    "options": [
+     "Best wishes",
+     "See you soon",
+     "Yours sincerely",
+     "Yours faithfully"
+    ],
+    "answer": 3,
+    "explanationMm": "အမည်မသိသော နှုတ်ဆက်ချက်အတွက် Yours faithfully သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-88",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-writing",
+   "titleMm": "တရားဝင်စာ: တိုင်ကြားစာနှင့် စုံစမ်းစာ",
+   "titleEn": "Formal Letters: Complaint and Enquiry",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "တိုင်ကြားစာ",
+     "bodyMm": "တိုင်ကြားစာတွင် ပြဿနာကို ယဉ်ကျေးစွာ ရှင်းပြပြီး မျှော်လင့်သော ဖြေရှင်းချက်ကို ဖော်ပြသည်။ I am writing to complain about... ဖြင့် စတင်ပြီး ဒေါသထွက်သော စကားလုံးများ ရှောင်ပါ။",
+     "exampleMm": "I am writing to complain about the damaged product. (ယဉ်ကျေးစွာ တိုင်ကြား)"
+    },
+    {
+     "headingMm": "စုံစမ်းစာ",
+     "bodyMm": "စုံစမ်းစာတွင် I would like to know..., Could you please tell me...? စသည့် ပုံစံများဖြင့် သတင်းအချက် တောင်းဆိုသည်။ မေးခွန်းများကို ရှင်းလင်းစွာ စာရင်းချ ရေးပါ။",
+     "exampleMm": "Could you please tell me the course fees? (စုံစမ်း)"
+    }
+   ],
+   "keyPointsMm": [
+    "တိုင်ကြားစာတွင် ယဉ်ကျေးစွာ ရေးပါ။",
+    "ဖြေရှင်းချက် မျှော်လင့်ချက်ကို ဖော်ပြပါ။",
+    "စုံစမ်းစာတွင် မေးခွန်းများ ရှင်းလင်းပါစေ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which opening suits a complaint letter?",
+    "options": [
+     "I am writing to complain about...",
+     "Guess what happened!",
+     "Hi there,",
+     "Thanks for your party."
+    ],
+    "answer": 0,
+    "explanationMm": "တိုင်ကြားစာကို I am writing to complain about... ဖြင့် စတင်သင့်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-89",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-writing",
+   "titleMm": "အကျဉ်းချုပ် ရေးသားနည်း အဆင့်ဆင့်",
+   "titleEn": "Summary Writing Steps",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အဆင့်များ",
+     "bodyMm": "ပထမ စာပိုဒ်ကို ဖတ်၍ အဓိကအချက်များကို မှတ်သားပါ။ ဒုတိယ ဥပမာနှင့် အသေးစိတ်များကို ဖယ်ပါ။ တတိယ ကိုယ့်စကားလုံးဖြင့် ပြန်ရေးပါ။ နောက်ဆုံး စကားလုံးအရေအတွက်နှင့် အဓိပ္ပာယ် မပြောင်းကြောင်း စစ်ပါ။",
+     "exampleMm": "Main points only, in your own words. (အဓိကအချက်သာ၊ ကိုယ့်စကားဖြင့်)"
+    },
+    {
+     "headingMm": "ကိုယ့်စကားဖြင့် ပြန်ရေးခြင်း",
+     "bodyMm": "မူရင်းစကားလုံးများကို ကူးမရေးဘဲ အဓိပ္ပာယ်တူ စကားလုံးများနှင့် ဝါကျဖွဲ့စည်းပုံ ပြောင်းလဲ၍ ရေးပါ။ ကိုယ့်အမြင် မထည့်ပါနှင့်။",
+     "exampleMm": "Original: 'He was very happy.' → Summary: 'He felt delighted.' (စကားလုံး ပြောင်း)"
+    }
+   ],
+   "keyPointsMm": [
+    "အဓိကအချက်သာ ယူပါ။",
+    "ကိုယ့်စကားလုံးဖြင့် ပြန်ရေးပါ။",
+    "ကိုယ့်အမြင် မထည့်ပါနှင့်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A good summary should ___.",
+    "options": [
+     "copy whole sentences",
+     "include main points in your own words",
+     "add your opinion",
+     "be longer than the original"
+    ],
+    "answer": 1,
+    "explanationMm": "အကျဉ်းချုပ်သည် အဓိကအချက်များကို ကိုယ့်စကားဖြင့် ရေးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-90",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-writing",
+   "titleMm": "စာပိုဒ် ချိတ်ဆက်မှု (Cohesion)",
+   "titleEn": "Paragraph Cohesion",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ချိတ်ဆက်နည်းများ",
+     "bodyMm": "Linking word များ (however, therefore, moreover), pronoun ရည်ညွှန်းချက် (it, they, this), အဓိပ္ပာယ်တူ စကားလုံးများ သုံး၍ စာပိုဒ်ကို ချိတ်ဆက်ပါ။ စကားလုံးတစ်လုံးတည်းကို ထပ်ခါတလဲလဲ မသုံးပါနှင့်။",
+     "exampleMm": "Reading improves vocabulary. It also develops thinking skills. (It ဖြင့် ချိတ်)"
+    },
+    {
+     "headingMm": "Linking word အလွန်အကျွံ မသုံးပါနှင့်",
+     "bodyMm": "ဝါကျတိုင်းကို linking word ဖြင့် စလျှင် စာသည် သဘာဝမကျတော့ပါ။ လိုအပ်သောနေရာတွင်သာ သုံးပြီး အမျိုးမျိုး ပြောင်းသုံးပါ။",
+     "exampleMm": "Use linking words where they help, not in every sentence. (လိုအပ်မှ သုံး)"
+    }
+   ],
+   "keyPointsMm": [
+    "Linking word နှင့် pronoun ဖြင့် ချိတ်ဆက်ပါ။",
+    "စကားလုံး ထပ်မသုံးပါနှင့်။",
+    "Linking word အလွန်အကျွံ မသုံးပါနှင့်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which word best links addition? Reading is useful. ___, it is enjoyable.",
+    "options": [
+     "Although",
+     "However",
+     "Moreover",
+     "Therefore"
+    ],
+    "answer": 2,
+    "explanationMm": "Moreover သည် ထပ်ဖြည့်အချက်ကို မိတ်ဆက်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-91",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-writing",
+   "titleMm": "Essay အတွက် အကြံထုတ်ခြင်းနှင့် အစီအစဉ်ချခြင်း",
+   "titleEn": "Planning an Essay",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အကြံထုတ်ခြင်း",
+     "bodyMm": "မရေးမီ ၅ မိနစ်ခန့် အကြံထုတ်ပြီး အချက်များကို အစီအစဉ်ချပါ။ မေးခွန်းကို သေချာဖတ်၍ အဓိကစကားလုံးများကို မျဉ်းသားပါ — မေးခွန်းနှင့် မကိုက်သော essay သည် အမှတ်နည်းသည်။",
+     "exampleMm": "Underline key words in the question. (အဓိကစကားလုံး မျဉ်းသား)"
+    },
+    {
+     "headingMm": "အချိန်ခွဲဝေခြင်း",
+     "bodyMm": "အစီအစဉ်ချရန် အချိန်အနည်းငယ်၊ ရေးရန် အများဆုံး၊ ပြန်စစ်ရန် နောက်ဆုံးမိနစ်အနည်းငယ် ခွဲထားပါ။ ပြန်စစ်ရာတွင် subject-verb၊ ကာလနှင့် စာလုံးပေါင်းကို စစ်ပါ။",
+     "exampleMm": "Plan, write, then check. (အစီအစဉ်၊ ရေး၊ စစ်)"
+    }
+   ],
+   "keyPointsMm": [
+    "မရေးမီ အစီအစဉ်ချပါ။",
+    "မေးခွန်းအဓိကစကားလုံး မျဉ်းသားပါ။",
+    "ပြန်စစ်ရန် အချိန် ချန်ထားပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Before writing an essay, you should first ___.",
+    "options": [
+     "count the words",
+     "copy a model essay",
+     "write the conclusion",
+     "plan your ideas"
+    ],
+    "answer": 3,
+    "explanationMm": "အကြံများကို အစီအစဉ်ချခြင်းသည် ပထမအဆင့် ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-92",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-writing",
+   "titleMm": "အရေးအသား ပြန်လည်စစ်ဆေးခြင်း",
+   "titleEn": "Editing Your Writing",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "စစ်ဆေးစာရင်း",
+     "bodyMm": "ရေးပြီးလျှင် အချက်လေးချက်ကို စစ်ပါ — အကြောင်းအရာ မေးခွန်းနှင့် ကိုက်ညီမှု၊ စာပိုဒ်ဖွဲ့စည်းပုံ၊ grammar (ကာလ၊ subject-verb၊ article)၊ စာလုံးပေါင်းနှင့် သတ်ပုံ ဖြစ်သည်။ တစ်ချက်ချင်း သီးခြားစစ်လျှင် ပိုတွေ့လွယ်သည်။",
+     "exampleMm": "Check content, organisation, grammar, spelling. (လေးချက် စစ်)"
+    },
+    {
+     "headingMm": "အမှားအများဆုံး နေရာများ",
+     "bodyMm": "ကျောင်းသားများ အမှားအများဆုံးမှာ he/she နောက်တွင် -s မေ့ခြင်း၊ အတိတ်ကာလ ရောထွေးခြင်း၊ a/the မှားခြင်းတို့ ဖြစ်သည်။ ကိုယ့်အမှားပုံစံကို မှတ်သားပြီး အထူးစစ်ပါ။",
+     "exampleMm": "He go → He goes. (s မေ့တတ်သော အမှား)"
+    }
+   ],
+   "keyPointsMm": [
+    "အကြောင်းအရာ/ဖွဲ့စည်း/grammar/စာလုံးပေါင်း စစ်ပါ။",
+    "တစ်ချက်ချင်း သီးခြားစစ်ပါ။",
+    "ကိုယ့်အမှားပုံစံကို အထူးစစ်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which sentence is correct?",
+    "options": [
+     "He goes to school daily.",
+     "He going to school daily.",
+     "He gone to school daily.",
+     "He go to school daily."
+    ],
+    "answer": 0,
+    "explanationMm": "He နောက်တွင် verb ကို -es ထည့်ရသောကြောင့် goes မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-93",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-sentence",
+   "titleMm": "ဝါကျပြောင်းလဲခြင်း: Active မှ Passive သို့",
+   "titleEn": "Sentence Transformation: Active to Passive",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ပြောင်းလဲနည်း အဆင့်ဆင့်",
+     "bodyMm": "ပထမ Active ဝါကျ၏ ကံကို ရှာပြီး Passive subject အဖြစ် ထားပါ။ ဒုတိယ ကာလအလိုက် be verb ထည့်ပါ။ တတိယ အဓိက verb ကို past participle ပြောင်းပါ။ လုပ်ဆောင်သူ အရေးကြီးလျှင် by ဖြင့် ထည့်ပါ။",
+     "exampleMm": "They built the bridge in 2000. → The bridge was built in 2000."
+    },
+    {
+     "headingMm": "ကာလ ထိန်းသိမ်းခြင်း",
+     "bodyMm": "Passive ပြောင်းရာတွင် ကာလ မပြောင်းရပါ — Present Simple သည် is/are + participle၊ Past Simple သည် was/were + participle ဖြစ်သည်။",
+     "exampleMm": "She writes letters. → Letters are written by her. (ကာလ မပြောင်း)"
+    }
+   ],
+   "keyPointsMm": [
+    "ကံကို subject အဖြစ် ထားပါ။",
+    "ကာလအလိုက် be + participle သုံးပါ။",
+    "ကာလ မပြောင်းပါနှင့်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Active: “Someone stole my bicycle.” Passive: “My bicycle ___.”",
+    "options": [
+     "stole",
+     "was stolen",
+     "is steal",
+     "steals"
+    ],
+    "answer": 1,
+    "explanationMm": "အတိတ်ကာလဖြစ်ပြီး ကံကို subject ထားသောကြောင့် was stolen မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-94",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-sentence",
+   "titleMm": "ဝါကျပြောင်းလဲခြင်း: တိုက်ရိုက်မှ သွယ်ဝိုက်သို့",
+   "titleEn": "Transformation: Direct to Indirect Speech",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အဆင့်ဆင့် ပြောင်းလဲခြင်း",
+     "bodyMm": "Reporting verb ရွေး၊ ကာလနောက်ဆုတ်၊ နာမ်စားပြောင်း၊ အချိန်စကားလုံးပြောင်း ဟူသော အဆင့်လေးဆင့်ကို အစီအစဉ်အတိုင်း လုပ်ပါ။ မေးခွန်းဖြစ်လျှင် အစီအစဉ်ပြောင်းပြီး if/wh- သုံးပါ။",
+     "exampleMm": "“I am tired,” he said. → He said that he was tired."
+    },
+    {
+     "headingMm": "အဓိပ္ပာယ် မပြောင်းစေရန်",
+     "bodyMm": "ပြောင်းလဲပြီးသော ဝါကျ၏ အဓိပ္ပာယ်သည် မူရင်းနှင့် တူညီရမည်။ အငြင်း/အပြု မလွဲစေရန် သတိထားပါ။",
+     "exampleMm": "Check the meaning stays the same. (အဓိပ္ပာယ် တူညီပါစေ)"
+    }
+   ],
+   "keyPointsMm": [
+    "အဆင့်လေးဆင့် အစီအစဉ်အတိုင်း လုပ်ပါ။",
+    "အဓိပ္ပာယ် မပြောင်းစေပါနှင့်။",
+    "မေးခွန်းအစီအစဉ် ပြောင်းပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "“I have lost my key,” she said. → She said that she ___ her key.",
+    "options": [
+     "loses",
+     "has lost",
+     "had lost",
+     "lose"
+    ],
+    "answer": 2,
+    "explanationMm": "Present Perfect သည် Reported တွင် Past Perfect ဖြစ်သွားသောကြောင့် had lost မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-95",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-sentence",
+   "titleMm": "ဝါကျချိတ်ဆက်ခြင်း: Relative Clause ဖြင့်",
+   "titleEn": "Joining Sentences with Relative Clauses",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ထပ်နေသော noun ကို အစားထိုးခြင်း",
+     "bodyMm": "ဝါကျနှစ်ခုတွင် noun တစ်ခု ထပ်နေလျှင် ဒုတိယဝါကျကို who/which/that ဖြင့် စသော relative clause အဖြစ် ပြောင်းပြီး ပထမဝါကျထဲ ထည့်ပါ။ လူဖြစ်လျှင် who၊ အရာဖြစ်လျှင် which သုံးပါ။",
+     "exampleMm": "I met a man. He speaks five languages. → I met a man who speaks five languages."
+    },
+    {
+     "headingMm": "ကော်မာ ဆုံးဖြတ်ချက်",
+     "bodyMm": "အပိုသတင်းအချက်ဖြစ်လျှင် ကော်မာထည့်ပြီး သတ်မှတ်ပေးသော အချက်ဖြစ်လျှင် ကော်မာ မထည့်ပါ။ အမည်အတိအကျ နောက်တွင် ကော်မာ ထည့်ရသည်။",
+     "exampleMm": "Yangon, which is the largest city, is busy. (အပိုအချက်)"
+    }
+   ],
+   "keyPointsMm": [
+    "ထပ်နေသော noun ကို relative pronoun ဖြင့် အစားထိုးပါ။",
+    "လူ who၊ အရာ which သုံးပါ။",
+    "အပိုအချက်ဖြစ်လျှင် ကော်မာ ထည့်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Join: “This is the book. I bought it yesterday.”",
+    "options": [
+     "This is the book where I bought yesterday.",
+     "This is the book whose I bought yesterday.",
+     "This is the book who I bought yesterday.",
+     "This is the book which I bought yesterday."
+    ],
+    "answer": 3,
+    "explanationMm": "Book သည် အရာဝတ္ထုဖြစ်သောကြောင့် which သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-96",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-sentence",
+   "titleMm": "ဝါကျချိတ်ဆက်ခြင်း: Participle Clause ဖြင့်",
+   "titleEn": "Joining with Participle Clauses",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Verb-ing ဖြင့် ချိတ်ဆက်ခြင်း",
+     "bodyMm": "Subject တူညီသော ဝါကျနှစ်ခုကို verb-ing clause ဖြင့် ချိတ်နိုင်သည် — အကြောင်း သို့မဟုတ် တစ်ပြိုင်နက်ဖြစ်ခြင်းကို ဖော်ပြသည်။",
+     "exampleMm": "Feeling tired, she went to bed early. (ပင်ပန်း၍ အိပ်ရာဝင်)"
+    },
+    {
+     "headingMm": "Past participle ဖြင့် ချိတ်ဆက်ခြင်း",
+     "bodyMm": "Passive အဓိပ္ပာယ်ဖြစ်လျှင် past participle ဖြင့် စသည်။ Subject တူညီမှုကို စစ်ပါ — clause ၏ subject သည် အဓိကဝါကျ subject နှင့် တူရမည်။",
+     "exampleMm": "Built in 1990, the school is still strong. (၁၉၉၀ တွင် ဆောက်ခဲ့)"
+    }
+   ],
+   "keyPointsMm": [
+    "Subject တူညီမှ participle clause သုံးပါ။",
+    "Active အဓိပ္ပာယ်အတွက် verb-ing သုံးပါ။",
+    "Passive အဓိပ္ပာယ်အတွက် past participle သုံးပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "___ the news, he smiled happily.",
+    "options": [
+     "Hearing",
+     "Heard by",
+     "To hear yesterday",
+     "Hear"
+    ],
+    "answer": 0,
+    "explanationMm": "သူသည် သတင်းကို ကြားသောသူဖြစ်သောကြောင့် verb-ing 'Hearing' မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-97",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-sentence",
+   "titleMm": "ဝါကျအမျိုးအစားများ: Simple, Compound, Complex",
+   "titleEn": "Sentence Types",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "သုံးမျိုး ခွဲခြားခြင်း",
+     "bodyMm": "Simple sentence တွင် clause တစ်ခု၊ compound တွင် and/but/or ဖြင့် ဆက်ထားသော လွတ်လပ် clause နှစ်ခု၊ complex တွင် အဓိက clause နှင့် မှီခို clause (because, although, when စသည်ဖြင့် စသော) ပါဝင်သည်။",
+     "exampleMm": "She studied hard because she wanted to pass. (complex)"
+    },
+    {
+     "headingMm": "စာမေးပွဲတွင် အသုံးချခြင်း",
+     "bodyMm": "Essay တွင် ဝါကျအမျိုးအစားများ ရောနှောသုံးလျှင် အရေးအသား ပိုကောင်းသည်။ Simple ချည်းသာ သုံးလျှင် ကလေးဆန်ပြီး complex ချည်းသာ သုံးလျှင် ဖတ်ရခက်သည်။",
+     "exampleMm": "Mix sentence types in your essay. (ရောနှောသုံးပါ)"
+    }
+   ],
+   "keyPointsMm": [
+    "Simple = clause တစ်ခု ဖြစ်သည်။",
+    "Compound = and/but/or ဖြင့် ဆက် ဖြစ်သည်။",
+    "Complex = အဓိက + မှီခို clause ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "“Although it was late, we continued working.” This is a ___ sentence.",
+    "options": [
+     "compound",
+     "complex",
+     "question",
+     "simple"
+    ],
+    "answer": 1,
+    "explanationMm": "Although ဖြင့် စသော မှီခို clause ပါသောကြောင့် complex sentence ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-98",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-sentence",
+   "titleMm": "သတ်ပုံ: ကော်မာနှင့် Apostrophe",
+   "titleEn": "Punctuation: Commas and Apostrophes",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ကော်မာ အသုံးများ",
+     "bodyMm": "စာရင်းတွင် အရာများကို ခွဲရန်၊ အစစကားစုနောက်တွင်၊ အပိုသတင်းအချက် clause ပတ်လည်တွင် ကော်မာ သုံးသည်။ Subject နှင့် verb ကြားတွင် ကော်မာ မထည့်ရပါ။",
+     "exampleMm": "We bought rice, oil and vegetables. (စာရင်း) / After lunch, we rested. (အစစကားစု)"
+    },
+    {
+     "headingMm": "Apostrophe အသုံးများ",
+     "bodyMm": "Apostrophe ကို ပိုင်ဆိုင်မှု (the student's book) နှင့် အတိုကောက် (don't, it's = it is) အတွက် သုံးသည်။ Its သည် ပိုင်ဆိုင်မှုဖြစ်ပြီး apostrophe မပါပါ — it's နှင့် မရောပါနှင့်။",
+     "exampleMm": "The dog wagged its tail. (its = ပိုင်ဆိုင်မှု) / It's raining. (it is)"
+    }
+   ],
+   "keyPointsMm": [
+    "စာရင်းနှင့် အစစကားစုနောက်တွင် ကော်မာ သုံးပါ။",
+    "its နှင့် it's ခွဲခြားပါ။",
+    "Subject-verb ကြား ကော်မာ မထည့်ပါနှင့်။"
+   ],
+   "checkQuestion": {
+    "prompt": "The cat cleaned ___ paws.",
+    "options": [
+     "it",
+     "it's",
+     "its",
+     "its'"
+    ],
+    "answer": 2,
+    "explanationMm": "ပိုင်ဆိုင်မှုဖြစ်ပြီး apostrophe မလိုသောကြောင့် its မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-99",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-sentence",
+   "titleMm": "ဝါကျပြောင်းလဲခြင်း: Too/Enough နှင့် So/Such",
+   "titleEn": "Transformation: too/enough and so/such",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Too နှင့် enough",
+     "bodyMm": "Too + adjective + to + verb သည် 'လွန်းသောကြောင့် မလုပ်နိုင်' ဟု ဆိုလိုပြီး adjective + enough + to + verb သည် 'လုံလောက်သောကြောင့် လုပ်နိုင်' ဟု ဆိုလိုသည်။ Enough သည် adjective နောက်တွင် လာပြီး noun ရှေ့တွင် လာသည်။",
+     "exampleMm": "He is too young to drive. / He is old enough to drive. / We have enough time."
+    },
+    {
+     "headingMm": "So နှင့် such",
+     "bodyMm": "So + adjective + that နှင့် such + (a/an) + adjective + noun + that ပုံစံနှစ်မျိုး ရှိသည်။ Noun ပါလျှင် such၊ adjective သာပါလျှင် so သုံးပါ။",
+     "exampleMm": "It was so hot that we stayed inside. / It was such a hot day that we stayed inside."
+    }
+   ],
+   "keyPointsMm": [
+    "too...to = မလုပ်နိုင်၊ enough...to = လုပ်နိုင် ဖြစ်သည်။",
+    "Enough သည် adjective နောက်တွင် လာသည်။",
+    "Noun ပါလျှင် such၊ မပါလျှင် so သုံးပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "The box is ___ heavy for me to lift.",
+    "options": [
+     "so",
+     "such",
+     "enough",
+     "too"
+    ],
+    "answer": 3,
+    "explanationMm": "မနိုင်သောအဓိပ္ပာယ်ဖြစ်သောကြောင့် too heavy to lift မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-100",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-sentence",
+   "titleMm": "ဝါကျပြောင်းလဲခြင်း: Unless, Despite, Although",
+   "titleEn": "Transformation: Unless, Despite, Although",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Unless = if...not",
+     "bodyMm": "Unless ပါသောဝါကျသို့ ပြောင်းရာတွင် အငြင်းကို ဖယ်ရသည် — If you don't hurry, you will be late → Unless you hurry, you will be late ဖြစ်သည်။ အငြင်းနှစ်ခု မဖြစ်စေရန် သတိထားပါ။",
+     "exampleMm": "Unless you study, you will fail. (= If you don't study...)"
+    },
+    {
+     "headingMm": "Although မှ Despite သို့",
+     "bodyMm": "Although + ဝါကျ ကို Despite + noun/verb-ing သို့ ပြောင်းနိုင်သည်။ Although it rained → Despite the rain / Despite raining ဖြစ်သည်။ Subject တူညီမှုကို စစ်ပါ။",
+     "exampleMm": "Although he was tired, he continued. → Despite being tired, he continued."
+    }
+   ],
+   "keyPointsMm": [
+    "Unless ပြောင်းရာတွင် အငြင်း ဖယ်ပါ။",
+    "Although + ဝါကျ → Despite + noun/-ing ပြောင်းပါ။",
+    "အဓိပ္ပာယ် မပြောင်းစေပါနှင့်။"
+   ],
+   "checkQuestion": {
+    "prompt": "“If you don't practise, you won't improve.” = “___ you practise, you won't improve.”",
+    "options": [
+     "Unless",
+     "Despite",
+     "Because",
+     "Although"
+    ],
+    "answer": 0,
+    "explanationMm": "If...not နှင့် အဓိပ္ပာယ်တူသော Unless သုံးရသည်။"
    }
   }
  ]
