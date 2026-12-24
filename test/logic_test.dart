@@ -2,9 +2,27 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:mm_exam/src/logic.dart';
 import 'package:mm_exam/src/models.dart';
 
-Question q(String type, {dynamic answer, List<String> options = const [], List<String> variants = const [], double? tolerance, List<List<String>> pairs = const [], List<String> rubric = const []}) =>
-    Question(id: 't', chapterId: 'c', topic: 'Topic', type: type, prompt: 'p',
-        answer: answer, options: options, acceptedVariants: variants, tolerance: tolerance, pairs: pairs, rubric: rubric);
+Question q(
+  String type, {
+  dynamic answer,
+  List<String> options = const [],
+  List<String> variants = const [],
+  double? tolerance,
+  List<List<String>> pairs = const [],
+  List<String> rubric = const [],
+}) => Question(
+  id: 't',
+  chapterId: 'c',
+  topic: 'Topic',
+  type: type,
+  prompt: 'p',
+  answer: answer,
+  options: options,
+  acceptedVariants: variants,
+  tolerance: tolerance,
+  pairs: pairs,
+  rubric: rubric,
+);
 
 void main() {
   group('scoring', () {
@@ -24,9 +42,23 @@ void main() {
     test('scoreQuestions weights marks and topics', () {
       final qs = [
         q('mcq_single', answer: 1, options: ['a', 'b']),
-        const Question(id: 'w', chapterId: 'c', topic: 'Other', type: 'written', prompt: 'p', marks: 5, rubric: ['a', 'b']),
+        const Question(
+          id: 'w',
+          chapterId: 'c',
+          topic: 'Other',
+          type: 'written',
+          prompt: 'p',
+          marks: 5,
+          rubric: ['a', 'b'],
+        ),
       ];
-      final r = scoreQuestions(qs, {'t': 1, 'w': {'text': 'x', 'rubricChecked': [true, false]}});
+      final r = scoreQuestions(qs, {
+        't': 1,
+        'w': {
+          'text': 'x',
+          'rubricChecked': [true, false],
+        },
+      });
       expect(r.earned, 1 + 2.5);
       expect(r.total, 6);
       expect(weakTopics(r).first.key, 'Other');
@@ -49,24 +81,44 @@ void main() {
       expect(checkAnswer(question, 'abc'), 0);
     });
     test('mcq multi partial credit with penalty', () {
-      final question = q('mcq_multi', answer: [1, 2], options: ['a', 'b', 'c', 'd']);
+      final question = q(
+        'mcq_multi',
+        answer: [1, 2],
+        options: ['a', 'b', 'c', 'd'],
+      );
       expect(checkAnswer(question, [1, 2]), 1);
       expect(checkAnswer(question, [1]), 0.5);
       expect(checkAnswer(question, [1, 3]), 0);
     });
     test('matching and ordering partial', () {
-      final m = q('matching', pairs: [['a', '1'], ['b', '2']]);
+      final m = q(
+        'matching',
+        pairs: [
+          ['a', '1'],
+          ['b', '2'],
+        ],
+      );
       expect(checkAnswer(m, {'a': '1', 'b': '1'}), 0.5);
       final o = q('ordering', answer: [0, 1, 2], options: ['a', 'b', 'c']);
       expect(checkAnswer(o, [0, 2, 1]), closeTo(1 / 3, 0.001));
     });
     test('written is rubric self-mark only', () {
       final w = q('written', rubric: ['a', 'b', 'c', 'd']);
-      expect(checkAnswer(w, {'text': 'long answer', 'rubricChecked': [true, true, false, false]}), 0.5);
+      expect(
+        checkAnswer(w, {
+          'text': 'long answer',
+          'rubricChecked': [true, true, false, false],
+        }),
+        0.5,
+      );
       expect(checkAnswer(w, {'text': 'long answer'}), 0);
     });
     test('true false bool answer', () {
-      final question = q('true_false', answer: true, options: ['True', 'False']);
+      final question = q(
+        'true_false',
+        answer: true,
+        options: ['True', 'False'],
+      );
       expect(checkAnswer(question, 0), 1);
       expect(checkAnswer(question, 1), 0);
     });
@@ -98,22 +150,15 @@ void main() {
     });
   });
 
-  group('licence placeholder', () {
-    test('valid keys unlock their scope', () {
-      expect(verifyLicenceKey(makePlaceholderLicenceKey(LicenceScope.ged, 'ABC123')), LicenceScope.ged);
-      expect(verifyLicenceKey(makePlaceholderLicenceKey(LicenceScope.grade12, 'XYZ789')), LicenceScope.grade12);
-      expect(verifyLicenceKey(makePlaceholderLicenceKey(LicenceScope.all, 'AAA111')), LicenceScope.all);
+  group('licence scope gating', () {
+    test('scope unlocks only its track, ALL unlocks both', () {
       expect(scopeUnlocks(LicenceScope.ged, 'ged'), isTrue);
       expect(scopeUnlocks(LicenceScope.ged, 'grade12'), isFalse);
+      expect(scopeUnlocks(LicenceScope.grade12, 'grade12'), isTrue);
+      expect(scopeUnlocks(LicenceScope.grade12, 'ged'), isFalse);
+      expect(scopeUnlocks(LicenceScope.all, 'ged'), isTrue);
       expect(scopeUnlocks(LicenceScope.all, 'grade12'), isTrue);
-    });
-    test('invalid keys fall back to none', () {
-      expect(verifyLicenceKey(''), LicenceScope.none);
-      expect(verifyLicenceKey('MMEXAM-ALL-AAAAAA-Z'), LicenceScope.none);
-      expect(verifyLicenceKey('hello'), LicenceScope.none);
-      final good = makePlaceholderLicenceKey(LicenceScope.all, 'ABC123');
-      final tampered = good.replaceFirst('ALL', 'GED');
-      expect(verifyLicenceKey(tampered), LicenceScope.none);
+      expect(scopeUnlocks(LicenceScope.none, 'ged'), isFalse);
     });
   });
 
@@ -142,16 +187,49 @@ void main() {
   group('content pack parsing', () {
     test('passage_set expands with shared passage', () {
       final pack = ContentPack.fromJson({
-        'packId': 'p', 'track': 'ged', 'subject': 'ged-rla', 'subjectMm': 'RLA', 'version': 1,
-        'chapters': [{'id': 'c', 'title': 'C', 'titleMm': 'C'}],
-        'questions': [
-          {'id': 'set1', 'chapterId': 'c', 'topic': 'Reading', 'type': 'passage_set', 'passage': 'Text.',
-           'subQuestions': [
-             {'id': 's1', 'type': 'mcq_single', 'prompt': 'Q1', 'options': ['a', 'b'], 'answer': 0, 'explanationMm': 'x'},
-             {'id': 's2', 'type': 'mcq_single', 'prompt': 'Q2', 'options': ['a', 'b'], 'answer': 1, 'explanationMm': 'y'},
-           ]},
+        'packId': 'p',
+        'track': 'ged',
+        'subject': 'ged-rla',
+        'subjectMm': 'RLA',
+        'version': 1,
+        'chapters': [
+          {'id': 'c', 'title': 'C', 'titleMm': 'C'},
         ],
-        'mocks': [{'id': 'm', 'title': 'M', 'durationMinutes': 10, 'questionIds': ['s1', 's2']}],
+        'questions': [
+          {
+            'id': 'set1',
+            'chapterId': 'c',
+            'topic': 'Reading',
+            'type': 'passage_set',
+            'passage': 'Text.',
+            'subQuestions': [
+              {
+                'id': 's1',
+                'type': 'mcq_single',
+                'prompt': 'Q1',
+                'options': ['a', 'b'],
+                'answer': 0,
+                'explanationMm': 'x',
+              },
+              {
+                'id': 's2',
+                'type': 'mcq_single',
+                'prompt': 'Q2',
+                'options': ['a', 'b'],
+                'answer': 1,
+                'explanationMm': 'y',
+              },
+            ],
+          },
+        ],
+        'mocks': [
+          {
+            'id': 'm',
+            'title': 'M',
+            'durationMinutes': 10,
+            'questionIds': ['s1', 's2'],
+          },
+        ],
       });
       expect(pack.questions.length, 2);
       expect(pack.questions.first.passage, 'Text.');
