@@ -41,7 +41,8 @@
     ],
     "answer": 0,
     "explanationMm": "ပထမ ရေစီးနှေးသွားသောအခါ သယ်ဆောင်နိုင်စွမ်း ကျဆင်းသည်။ ထို့ကြောင့် မြစ်ဝတွင် အနည်အများဆုံး ချထားသည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "g12-geo-lesson-02",
@@ -82,7 +83,8 @@
     ],
     "answer": 1,
     "explanationMm": "ပထမ 1 cm သည် 100,000 cm = 1 km ဖြစ်သည်။ ထို့ကြောင့် 3 cm သည် 3 km ဖြစ်သည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "g12-geo-lesson-03",
@@ -123,7 +125,8 @@
     ],
     "answer": 2,
     "explanationMm": "ပထမ ချင်းတွင်းမြစ်သည် မြန်မာနိုင်ငံ အနောက်မြောက်ပိုင်းမှ စီးဆင်းလာသည်။ ၎င်းသည် ဧရာဝတီမြစ်ထဲသို့ စီးဝင်သောကြောင့် လက်တက်ကြီး ဖြစ်သည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "g12-geo-lesson-04",
@@ -164,7 +167,8 @@
     ],
     "answer": 3,
     "explanationMm": "ပထမ မုတ်သုံလေသည် အနောက်ဘက်တောင်တန်းများကို ကျော်ရသည်။ လေဆင်းလာသောအခါ ခြောက်သွေ့လာသောကြောင့် အလယ်ပိုင်းတွင် မိုးနည်းသည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "g12-geo-lesson-05",
@@ -205,7 +209,8 @@
     ],
     "answer": 0,
     "explanationMm": "ပထမ အနောက်တောင်မုတ်သုံသည် ပင်လယ်မှ စိုစွတ်သောလေကို ယူလာသည်။ ထို့ကြောင့် နှစ်လယ်ပိုင်းတွင် မိုးအများဆုံး ရွာသည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "g12-geo-lesson-06",
@@ -246,7 +251,8 @@
     ],
     "answer": 1,
     "explanationMm": "ပထမ 1,000 မီတာတွင် အပူချိန် 6.5°C ကျဆင်းသည်။ 28 − 6.5 = 21.5°C ဖြစ်သည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "g12-geo-lesson-07",
@@ -287,7 +293,8 @@
     ],
     "answer": 2,
     "explanationMm": "ပထမ သိပ်သည်းဆ = 90,000 ÷ 450 ဖြစ်သည်။ အဖြေမှာ 200 ဦး/စတုရန်းကီလိုမီတာ ဖြစ်သည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "g12-geo-lesson-08",
@@ -328,7 +335,8 @@
     ],
     "answer": 3,
     "explanationMm": "ပထမ ဆွဲအားသည် လူများကို နေရာသစ်သို့ ဆွဲဆောင်သောအကြောင်းရင်း ဖြစ်သည်။ ဆေးရုံကောင်းနှင့် အလုပ်အကိုင်များသည် မြို့ပြဆွဲအားများ ဖြစ်သည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "g12-geo-lesson-09",
@@ -369,7 +377,8 @@
     ],
     "answer": 0,
     "explanationMm": "ပထမ ဒီရေတောအမြစ်များသည် လှိုင်းအားကို လျော့နည်းစေသည်။ ငါးငယ်များလည်း ထိုနေရာတွင် ခိုလှုံကြီးထွားနိုင်သည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "g12-geo-lesson-10",
@@ -410,6 +419,3247 @@
     ],
     "answer": 1,
     "explanationMm": "ပထမ ပိုက်ကွက်ကြီးလျှင် ငါးငယ်များ လွတ်မြောက်နိုင်သည်။ ၎င်းတို့ ကြီးထွားပြီး သားပေါက်နိုင်သောကြောင့် ငါးအရေအတွက် တည်တံ့သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "g12-geo-lesson-11",
+   "subjectId": "grade12-geography",
+   "chapterId": "physical",
+   "titleMm": "ကမ္ဘာမြေအတွင်းပိုင်း အလွှာများ",
+   "titleEn": "Earth's Interior Layers",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အလွှာလေးလွှာ",
+     "bodyMm": "ကမ္ဘာမြေကို အပြင်ခွံ crust၊ mantle၊ outer core နှင့် inner core ဟူ၍ ခွဲခြားနိုင်သည်။ Crust သည် အပါးဆုံးဖြစ်ပြီး mantle သည် ပူပြင်းသော ကျောက်များဖြင့် အဓိက ဖွဲ့စည်းထားသည်။ Outer core သည် အရည်သတ္တုဖြစ်ပြီး inner core သည် ဖိအားအလွန်များသောကြောင့် အစိုင်အခဲအဖြစ် ရှိနေသည်။",
+     "exampleMm": "ဥပမာ — ငလျင်လှိုင်းများ၏ အမြန်နှုန်း ပြောင်းလဲမှုမှ အတွင်းအလွှာများကို သိရှိနိုင်သည်။"
+    },
+    {
+     "headingMm": "အရေးပါမှု",
+     "bodyMm": "Mantle အတွင်း ဖြည်းဖြည်းရွေ့လျားမှုသည် crust အပိုင်းများကို ရွေ့စေသည်။ ထို့ကြောင့် တောင်တန်းဖြစ်ခြင်း၊ ငလျင်နှင့် မီးတောင်လှုပ်ရှားမှုများ ဖြစ်ပေါ်သည်။",
+     "exampleMm": "ဥပမာ — ဟိမဝန္တာတောင်တန်းသည် crust အပိုင်းနှစ်ခု တိုက်မိရာမှ မြင့်တက်လာသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Crust သည် အပါးဆုံးအလွှာဖြစ်သည်",
+    "Outer core သည် အရည်ဖြစ်သည်",
+    "Mantle ရွေ့လျားမှုက မြေမျက်နှာပြင်ကို ပြောင်းစေသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Which layer of Earth is liquid metal?",
+    "options": [
+     "Outer core",
+     "Mantle",
+     "Crust",
+     "Inner core"
+    ],
+    "answer": 0,
+    "explanationMm": "Outer core သည် အရည်သတ္တုဖြစ်သည်။ Inner core မှာမူ ဖိအားများလွန်းသောကြောင့် အစိုင်အခဲဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-12",
+   "subjectId": "grade12-geography",
+   "chapterId": "physical",
+   "titleMm": "ကျောက်ချပ်များ ရွေ့လျားခြင်း",
+   "titleEn": "Plate Tectonics",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ကျောက်ချပ်နယ်နိမိတ်များ",
+     "bodyMm": "ကမ္ဘာ့ crust သည် lithospheric plate အပိုင်းကြီးများအဖြစ် ကွဲအက်နေပြီး တစ်နှစ်လျှင် စင်တီမီတာအနည်းငယ် ရွေ့လျားသည်။ Plate နှစ်ခု ခွာထွက်သောနေရာတွင် အသစ်မြေခွံ ဖြစ်ပေါ်ပြီး တိုက်မိသောနေရာတွင် တစ်ခု အောက်သို့ ဝင်သွားနိုင်သည်။ ဘေးချင်းယှဉ် လျှောရွေ့သောနေရာတွင် ငလျင်များ အဖြစ်များသည်။",
+     "exampleMm": "ဥပမာ — မြန်မာနိုင်ငံဖြတ် Sagaing Fault သည် ဘေးချင်းယှဉ် လျှောရွေ့သော နယ်နိမိတ်တစ်ခုဖြစ်သည်။"
+    },
+    {
+     "headingMm": "သက်သေများ",
+     "bodyMm": "တိုက်ကြီးများ၏ ပုံသဏ္ဍာန် ကိုက်ညီမှုနှင့် ကျောက်ဖြစ်ရုပ်ကြွင်း တူညီမှုများသည် plate ရွေ့လျားမှုကို ထောက်ခံသည်။ ပင်လယ်ကြမ်းပြင် ကျောက်များ၏ အသက်အရွယ်ပုံစံသည်လည်း အလယ်ခေါင်မှ ခွာထွက်မှုကို ပြသည်။",
+     "exampleMm": "ဥပမာ — အာဖရိကနှင့် တောင်အမေရိက ကမ်းရိုးတန်းပုံစံများ ကိုက်ညီနေသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Plate များ အမြဲရွေ့နေသည်",
+    "ခွာထွက်ရာတွင် မြေခွံအသစ် ဖြစ်သည်",
+    "တိုက်မိရာတွင် တောင်နှင့် ငလျင် ဖြစ်နိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "What happens where two plates move apart under an ocean?",
+    "options": [
+     "A fold mountain always forms",
+     "New crust forms",
+     "Earthquakes stop",
+     "The ocean disappears"
+    ],
+    "answer": 1,
+    "explanationMm": "Plate နှစ်ခု ခွာထွက်သောအခါ mantle မှ ပစ္စည်းတက်လာပြီး အေးခဲကာ မြေခွံအသစ် ဖြစ်ပေါ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-13",
+   "subjectId": "grade12-geography",
+   "chapterId": "physical",
+   "titleMm": "ငလျင်များ ဖြစ်ပေါ်ပုံနှင့် အန္တရာယ်",
+   "titleEn": "Earthquakes and Hazard",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "စွမ်းအင် ထုတ်လွှတ်ခြင်း",
+     "bodyMm": "Fault တစ်လျှောက် ကျောက်များ ဖိအားစုပုံလာပြီး ရုတ်တရက် လျှောကျသောအခါ ငလျင်လှိုင်းများ ပျံ့နှံ့သည်။ မြေအောက်တွင် စတင်သောနေရာကို focus ဟုခေါ်ပြီး ၎င်းအထက် မြေမျက်နှာပြင်နေရာကို epicentre ဟုခေါ်သည်။ Magnitude သည် ထုတ်လွှတ်သော စွမ်းအင်ပမာဏကို တိုင်းတာသည်။",
+     "exampleMm": "ဥပမာ — Sagaing Fault အနီးမြို့များသည် ငလျင်အန္တရာယ် ပိုမိုရင်ဆိုင်ရသည်။"
+    },
+    {
+     "headingMm": "အန္တရာယ် လျှော့ချခြင်း",
+     "bodyMm": "ငလျင်ဒဏ်ခံ အဆောက်အအုံ၊ မြေအသုံးချမှု စီမံခြင်းနှင့် လေ့ကျင့်ခန်းများသည် သေဆုံးမှုကို လျှော့ချနိုင်သည်။ မြေပျော့သောနေရာတွင် လှုပ်ခါမှု ပိုပြင်းနိုင်ပြီး မြေအရည်ပျော်မှု liquefaction ဖြစ်နိုင်သည်။",
+     "exampleMm": "ဥပမာ — မြစ်ဝမြေပျော့ပေါ် အဆောက်အအုံများသည် အထူးသတိထားရသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Focus သည် မြေအောက်စတင်နေရာဖြစ်သည်",
+    "Magnitude က စွမ်းအင်ကို တိုင်းသည်",
+    "အဆောက်အအုံအရည်အသွေးက အန္တရာယ်ကို ပြောင်းစေသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "What is the epicentre of an earthquake?",
+    "options": [
+     "The deepest point in the ocean",
+     "The fault that never moves",
+     "The surface point above the focus",
+     "The place where magnitude is zero"
+    ],
+    "answer": 2,
+    "explanationMm": "Epicentre သည် မြေအောက် focus ၏ တည့်တည့်အထက် မြေမျက်နှာပြင်နေရာ ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-14",
+   "subjectId": "grade12-geography",
+   "chapterId": "physical",
+   "titleMm": "မီးတောင်များ၏ အကျိုးနှင့် အန္တရာယ်",
+   "titleEn": "Volcanoes: Benefits and Risks",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ပေါက်ကွဲပုံ",
+     "bodyMm": "Magma သည် မြေမျက်နှာပြင်သို့ ရောက်သောအခါ lava ဟုခေါ်ပြီး ပြာ၊ ဓာတ်ငွေ့နှင့် ကျောက်စများ ထွက်လာနိုင်သည်။ ဓာတ်ငွေ့များသော� magma သည် ပြင်းထန်စွာ ပေါက်ကွဲနိုင်ပြီး lava စီးဆင်းမှု၊ ပြာမိုးနှင့် lahar ဟုခေါ်သော ရွှံ့စီးမှုများ ဖြစ်စေသည်။",
+     "exampleMm": "ဥပမာ — အင်ဒိုနီးရှားရှိ မီးတောင်များသည် ပြာကြောင့် လေကြောင်းခရီးကို ထိခိုက်စေဖူးသည်။"
+    },
+    {
+     "headingMm": "လူများ နေထိုင်ရခြင်း",
+     "bodyMm": "မီးတောင်မြေဆီလွှာသည် သတ္တုဓာတ်ကြွယ်ဝပြီး စိုက်ပျိုးရန် ကောင်းသည်။ မြေအပူစွမ်းအင်၊ ခရီးသွားလုပ်ငန်းနှင့် သတ္တုတူးဖော်မှုတို့ကလည်း လူများကို ဆွဲဆောင်သည်။",
+     "exampleMm": "ဥပမာ — အိုက်စလန်တွင် geothermal စွမ်းအင်ကို လျှပ်စစ်ထုတ်ရန် သုံးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Magma မြေပေါ်ရောက်လျှင် lava ဖြစ်သည်",
+    "ပြာနှင့် lahar သည် အန္တရာယ်ကြီးသည်",
+    "မီးတောင်မြေသည် စိုက်ပျိုးရန် ကောင်းနိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Why do farmers often live near volcanoes despite the risk?",
+    "options": [
+     "Volcanoes remove earthquakes",
+     "Lava improves every road",
+     "Ash stops all rain",
+     "Volcanic soil can be very fertile"
+    ],
+    "answer": 3,
+    "explanationMm": "မီးတောင်မှ ထွက်သော ပစ္စည်းများ ဆွေးမြေ့သောအခါ သတ္တုဓာတ်ကြွယ်ဝသော မြေဆီလွှာ ဖြစ်လာသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-15",
+   "subjectId": "grade12-geography",
+   "chapterId": "physical",
+   "titleMm": "ကျောက်များ ဆွေးမြေ့ခြင်း Weathering",
+   "titleEn": "Weathering of Rocks",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အမျိုးအစားများ",
+     "bodyMm": "Physical weathering တွင် အပူအအေးပြောင်းလဲမှုနှင့် ရေခဲခြင်းတို့ကြောင့် ကျောက် ကွဲအက်သည်။ Chemical weathering တွင် ရေနှင့် အက်ဆစ်များက ကျောက်သတ္တုများကို ပြောင်းလဲစေပြီး biological weathering တွင် အပင်အမြစ်နှင့် သက်ရှိများ ပါဝင်သည်။",
+     "exampleMm": "ဥပမာ — ထုံးကျောက်ဒေသတွင် အက်ဆစ်မိုးရေက ကျောက်ကို ပျော်ဝင်စေသည်။"
+    },
+    {
+     "headingMm": "အရှိန်ကို ထိခိုက်သောအချက်များ",
+     "bodyMm": "ပူနွေးစိုစွတ်သော ရာသီဥတုတွင် chemical weathering မြန်သည်။ ကျောက်အမျိုးအစား၊ အက်ကြောင်းများနှင့် မျက်နှာပြင်ဧရိယာတို့သည်လည်း အရှိန်ကို ပြောင်းစေသည်။",
+     "exampleMm": "ဥပမာ — မြန်မာနိုင်ငံ မုတ်သုံဒေသတွင် ကျောက်များ လျင်မြန်စွာ ဆွေးမြေ့နိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Weathering သည် နေရာတွင်ပင် ကွဲအက်ဆွေးမြေ့ခြင်းဖြစ်သည်",
+    "ပူစိုရာသီတွင် chemical weathering မြန်သည်",
+    "အမြစ်များလည်း ကျောက်ကို ကွဲစေနိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Which climate speeds up chemical weathering most?",
+    "options": [
+     "Hot and wet",
+     "Cold and dry",
+     "Polar night",
+     "High and frozen"
+    ],
+    "answer": 0,
+    "explanationMm": "အပူနှင့် ရေများသောအခါ ဓာတုတုံ့ပြန်မှုများ ပိုမြန်လာသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-16",
+   "subjectId": "grade12-geography",
+   "chapterId": "physical",
+   "titleMm": "တောင်စောင်းပြိုကျခြင်း Mass Movement",
+   "titleEn": "Mass Movement on Slopes",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အကြောင်းရင်းများ",
+     "bodyMm": "မိုးအလွန်ရွာခြင်း၊ ငလျင်၊ တောခုတ်ခြင်းနှင့် တောင်စောင်းမတ်စောက်ခြင်းတို့သည် မြေပြိုမှုကို ဖြစ်စေနိုင်သည်။ ရေစိမ့်ဝင်သောအခါ မြေလေးလာပြီး ပွတ်တိုက်မှု လျော့နည်းသွားသည်။ လမ်းဖောက်ရန် တောင်စောင်းကို ဖြတ်တောက်ခြင်းသည်လည်း တည်ငြိမ်မှုကို ပျက်စီးစေနိုင်သည်။",
+     "exampleMm": "ဥပမာ — မုတ်သုံမိုးပြင်းချိန် ရှမ်းပြည်နယ် တောင်လမ်းများတွင် မြေပြိုတတ်သည်။"
+    },
+    {
+     "headingMm": "ကာကွယ်ခြင်း",
+     "bodyMm": "သစ်ပင်စိုက်ခြင်း၊ ရေစီးလမ်းကြောင်း စီမံခြင်းနှင့် retaining wall ဆောက်ခြင်းတို့က အန္တရာယ်ကို လျှော့ချနိုင်သည်။ အန္တရာယ်မြေပုံများဖြင့် အိမ်ဆောက်ရန် မသင့်သောနေရာများကို ရှောင်နိုင်သည်။",
+     "exampleMm": "ဥပမာ — တောင်စောင်းတွင် ရေမြောင်းစနစ်ကောင်းလျှင် မြေပြိုမှု လျော့နည်းသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ရေများခြင်းက မြေပြိုမှုကို တိုးစေသည်",
+    "တောခုတ်ခြင်းက အန္တရာယ်တိုးစေသည်",
+    "ရေစီမံမှုနှင့် သစ်ပင်က ကာကွယ်ပေးသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "What most directly makes a wet slope slide?",
+    "options": [
+     "Rain makes soil lighter",
+     "Added water increases weight and reduces friction",
+     "Trees always cause landslides",
+     "Slopes become flat in rain"
+    ],
+    "answer": 1,
+    "explanationMm": "ရေစိမ့်ဝင်သောအခါ မြေအလေးချိန် တိုးလာပြီး အမှုန်များကြား ပွတ်တိုက်မှု လျော့နည်းသွားသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-17",
+   "subjectId": "grade12-geography",
+   "chapterId": "physical",
+   "titleMm": "ကျောက်သံသရာ Rock Cycle",
+   "titleEn": "The Rock Cycle",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ကျောက်သုံးမျိုး",
+     "bodyMm": "Igneous rock သည် magma သို့မဟုတ် lava အေးခဲရာမှ ဖြစ်ပေါ်သည်။ Sedimentary rock သည် အနည်များ ဖိသိပ်စုပုံရာမှ ဖြစ်ပြီး metamorphic rock သည် အပူနှင့် ဖိအားကြောင့် ပြောင်းလဲလာသော ကျောက်ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ — သဲကျောက်သည် sedimentary rock ဖြစ်ပြီး စကျင်ကျောက်သည် ထုံးကျောက်မှ ပြောင်းလာသည်။"
+    },
+    {
+     "headingMm": "သံသရာ ဆက်လက်လည်ပတ်ပုံ",
+     "bodyMm": "Weathering နှင့် erosion က ကျောက်ကို အနည်အဖြစ် ပြောင်းပြီး မြှုပ်နှံဖိသိပ်မှုက ကျောက်အသစ် ဖြစ်စေသည်။ အပူများလွန်းလျှင် ကျောက် အရည်ပျော်ပြီး magma အဖြစ် ပြန်ဖြစ်နိုင်သည်။",
+     "exampleMm": "ဥပမာ — တောင်တန်းမြင့်တက်လာသောအခါ မြေအောက်ကျောက်များ မျက်နှာပြင်သို့ ရောက်လာသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Igneous သည် အေးခဲရာမှ ဖြစ်သည်",
+    "Sedimentary သည် အနည်ဖိသိပ်ရာမှ ဖြစ်သည်",
+    "Metamorphic သည် အပူနှင့်ဖိအားကြောင့် ဖြစ်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Marble forms when limestone is changed by heat and pressure, so marble is:",
+    "options": [
+     "Igneous",
+     "Sedimentary",
+     "Metamorphic",
+     "A fossil fuel"
+    ],
+    "answer": 2,
+    "explanationMm": "အပူနှင့် ဖိအားကြောင့် ပြောင်းလဲသော ကျောက်ကို metamorphic rock ဟု ခေါ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-18",
+   "subjectId": "grade12-geography",
+   "chapterId": "physical",
+   "titleMm": "မြေဆီလွှာ ဖြစ်ပေါ်ပုံနှင့် အလွှာများ",
+   "titleEn": "Soil Formation and Horizons",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ဖြစ်ပေါ်ပုံ",
+     "bodyMm": "မြေဆီလွှာသည် ကျောက်ဆွေးမြေ့မှုမှ ရသော သတ္တုပစ္စည်း၊ ဆွေးမြေ့နေသော အပင်အကြွင်းအကျန် humus၊ ရေ၊ လေနှင့် သက်ရှိများ ရောနှောထားခြင်း ဖြစ်သည်။ ရာသီဥတု၊ မိခင်ကျောက်၊ မြေမျက်နှာသွင်ပြင်၊ သက်ရှိနှင့် အချိန်တို့သည် မြေအမျိုးအစားကို ဆုံးဖြတ်သည်။",
+     "exampleMm": "ဥပမာ — မြစ်ဝကျွန်းပေါ် alluvial soil သည် အနည်အသစ်များကြောင့် မြေဆီဩဇာ ကောင်းသည်။"
+    },
+    {
+     "headingMm": "အလွှာများ",
+     "bodyMm": "အပေါ်ဆုံးအလွှာတွင် humus များပြီး အရောင်ရင့်တတ်သည်။ အောက်အလွှာများတွင် သတ္တုများ စုပုံလာပြီး အနက်ဆုံးတွင် မိခင်ကျောက် ရှိနေသည်။",
+     "exampleMm": "ဥပမာ — တောမြေတွင် အရွက်ဆွေးအလွှာ ထူထပ်စွာ တွေ့ရသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Humus က မြေကို ဩဇာကောင်းစေသည်",
+    "မိခင်ကျောက်က မြေသတ္တုကို လွှမ်းမိုးသည်",
+    "အချိန်ကြာလျှင် မြေအလွှာ ပိုရှင်းလာသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Which material most improves soil fertility from decayed plants?",
+    "options": [
+     "Salt",
+     "Gravel",
+     "Bedrock",
+     "Humus"
+    ],
+    "answer": 3,
+    "explanationMm": "Humus သည် ဆွေးမြေ့နေသော အပင်ပစ္စည်းဖြစ်ပြီး အာဟာရနှင့် ရေထိန်းနိုင်စွမ်းကို တိုးစေသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-19",
+   "subjectId": "grade12-geography",
+   "chapterId": "climate-weather",
+   "titleMm": "လေထုအလွှာများနှင့် ရာသီဥတု",
+   "titleEn": "Layers of the Atmosphere",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Troposphere",
+     "bodyMm": "ရာသီဥတုဖြစ်စဉ် အများစုသည် မြေမျက်နှာပြင်အနီးရှိ troposphere တွင် ဖြစ်ပေါ်သည်။ အမြင့်တက်လေလေ အပူချိန် ယေဘုယျအားဖြင့် ကျဆင်းလေလေ ဖြစ်သည်။ ထို့ကြောင့် တောင်ပေါ်ဒေသများသည် လွင်ပြင်ထက် အေးတတ်သည်။",
+     "exampleMm": "ဥပမာ — တောင်ကြီးသည် ရန်ကုန်ထက် အေးမြခြင်းမှာ အမြင့်ကြောင့် ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "Stratosphere နှင့် ozone",
+     "bodyMm": "Troposphere အထက်ရှိ stratosphere တွင် ozone အလွှာ ရှိသည်။ Ozone သည် နေမှ ခရမ်းလွန်ရောင်ခြည် အများစုကို စုပ်ယူပြီး သက်ရှိများကို ကာကွယ်ပေးသည်။",
+     "exampleMm": "ဥပမာ — Ozone လျော့နည်းသောအခါ နေလောင်ခြင်းနှင့် အရေပြားအန္တရာယ် တိုးလာနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ရာသီဥတုသည် troposphere တွင် ဖြစ်သည်",
+    "အမြင့်တက်လျှင် အပူချိန် ကျတတ်သည်",
+    "Ozone က UV ကို စုပ်ယူသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Where does most weather occur?",
+    "options": [
+     "Troposphere",
+     "Stratosphere",
+     "Exosphere",
+     "Inner core"
+    ],
+    "answer": 0,
+    "explanationMm": "တိမ်နှင့် မိုးဖြစ်စဉ်အများစုသည် မြေမျက်နှာပြင်အနီးရှိ troposphere တွင် ဖြစ်ပေါ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-20",
+   "subjectId": "grade12-geography",
+   "chapterId": "climate-weather",
+   "titleMm": "လေဖိအားနှင့် လေတိုက်ခြင်း",
+   "titleEn": "Air Pressure and Wind",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ဖိအားကွာခြားမှု",
+     "bodyMm": "လေသည် ဖိအားများသောနေရာမှ ဖိအားနည်းသောနေရာသို့ ရွေ့လျားပြီး ထိုရွေ့လျားမှုကို လေဟု ခေါ်သည်။ Isobar မျဉ်းများ နီးကပ်လေလေ ဖိအားကွာခြားမှု ကြီးပြီး လေပြင်းလေလေ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ — ဆိုင်ကလုန်းအနီးတွင် isobar များ နီးကပ်နေတတ်သည်။"
+    },
+    {
+     "headingMm": "အပူနှင့် ဖိအား",
+     "bodyMm": "မြေပူသောအခါ လေတက်ပြီး ဖိအားနည်းဒေသ ဖြစ်ပေါ်နိုင်သည်။ အေးသောလေသည် ဆင်းသက်ပြီး ဖိအားများဒေသ ဖြစ်စေကာ ရှင်းလင်းသော ရာသီဥတု ဖြစ်တတ်သည်။",
+     "exampleMm": "ဥပမာ — နေ့ခင်း ကုန်းမြေပူသောအခါ ပင်လယ်မှ လေဝင်လာသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "လေသည် ဖိအားများရာမှ နည်းရာသို့ တိုက်သည်",
+    "Isobar နီးလျှင် လေပြင်းသည်",
+    "လေတက်ရာတွင် ဖိအားနည်းတတ်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Closely spaced isobars on a weather map indicate:",
+    "options": [
+     "Calm air",
+     "Strong winds",
+     "No pressure change",
+     "Only fog"
+    ],
+    "answer": 1,
+    "explanationMm": "Isobar နီးကပ်ခြင်းသည် ဖိအားကွာခြားမှု ကြီးမားကြောင်း ပြပြီး လေပြင်းတိုက်စေသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-21",
+   "subjectId": "grade12-geography",
+   "chapterId": "climate-weather",
+   "titleMm": "ကမ္ဘာ့လေစီးကြောင်း စနစ်",
+   "titleEn": "Global Atmospheric Circulation",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Hadley cell",
+     "bodyMm": "အီကွေတာအနီးတွင် ပူသောလေ တက်ပြီး အပူပိုင်းဒေသ၌ မိုးများစေသည်။ ထိုလေသည် အထက်တွင် ဝင်ရိုးစွန်းဘက်သို့ ရွေ့ပြီး အပူပိုင်းအပြင်ဘက်တွင် ဆင်းသက်သောကြောင့် သဲကန္တာရများ ဖြစ်ပေါ်တတ်သည်။",
+     "exampleMm": "ဥပမာ — ဆာဟာရသဲကန္တာရသည် ဆင်းသက်သောလေ ဒေသတွင် ရှိသည်။"
+    },
+    {
+     "headingMm": "လေအမည်များ",
+     "bodyMm": "Trade winds သည် အီကွေတာဘက်သို့ တိုက်ပြီး westerlies သည် အလယ်လတ္တီတွဒ်တွင် အရှေ့ဘက်သို့ တိုက်သည်။ ကမ္ဘာလည်ပတ်မှုကြောင့် လေကြောင်းများ ကွေးသွားခြင်းကို Coriolis effect ဟု ခေါ်သည်။",
+     "exampleMm": "ဥပမာ — မြောက်ကမ္ဘာခြမ်းတွင် လေသည် ညာဘက်သို့ ကွေးသွားတတ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အီကွေတာတွင် လေတက်ပြီး မိုးများသည်",
+    "ဆင်းသက်သောလေက သဲကန္တာရ ဖြစ်စေနိုင်သည်",
+    "Coriolis က လေကို ကွေးစေသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Why are many hot deserts found where air is sinking?",
+    "options": [
+     "Deserts create high mountains",
+     "Sinking air always brings snow",
+     "Sinking air warms and discourages rain",
+     "Trade winds stop there forever"
+    ],
+    "answer": 2,
+    "explanationMm": "ဆင်းသက်သောလေ ပူလာပြီး တိမ်ဖြစ်ရန် ခက်သောကြောင့် မိုးနည်းသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-22",
+   "subjectId": "grade12-geography",
+   "chapterId": "climate-weather",
+   "titleMm": "ပင်လယ်ရေစီးကြောင်းများနှင့် ရာသီဥတု",
+   "titleEn": "Ocean Currents and Climate",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ပူနှင့်အေး ရေစီးကြောင်း",
+     "bodyMm": "ပူသောရေစီးကြောင်းသည် ကမ်းရိုးတန်း၏ အပူချိန်နှင့် စိုထိုင်းဆကို တိုးစေနိုင်သည်။ အေးသောရေစီးကြောင်းသည် ကမ်းရိုးတန်းကို အေးစေပြီး မြူနှင့် မိုးနည်းမှုကို ဖြစ်စေနိုင်သည်။",
+     "exampleMm": "ဥပမာ — Gulf Stream ကြောင့် အနောက်ဥရောပသည် လတ္တီတွဒ်တူဒေသများထက် ပူနွေးသည်။"
+    },
+    {
+     "headingMm": "ငါးလုပ်ငန်းနှင့် El Niño",
+     "bodyMm": "အေးသောရေနက်မှ အာဟာရတက်လာသောနေရာတွင် ငါးများ ပေါများသည်။ ပစိဖိတ်ရေပူ ပုံစံပြောင်းလဲသောအခါ El Niño ဖြစ်ပြီး မိုးပုံစံများ ကမ္ဘာအနှံ့ ပြောင်းလဲနိုင်သည်။",
+     "exampleMm": "ဥပမာ — El Niño နှစ်များတွင် မြန်မာနိုင်ငံ၌ အပူလွန်ခြင်းနှင့် မိုးမမှန်ခြင်း ဖြစ်နိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ပူရေစီးကြောင်းက ကမ်းရိုးတန်းကို ပူစေနိုင်သည်",
+    "အေးရေစီးကြောင်းက မြူဖြစ်စေနိုင်သည်",
+    "El Niño က မိုးပုံစံကို ပြောင်းစေသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "The Gulf Stream mainly makes north-west Europe:",
+    "options": [
+     "Colder and drier",
+     "Free of storms",
+     "A desert",
+     "Warmer than expected for its latitude"
+    ],
+    "answer": 3,
+    "explanationMm": "ပူသောရေစီးကြောင်းသည် လေကို ပူနွေးစေပြီး အနောက်မြောက်ဥရောပ ရာသီဥတုကို ပိုနွေးစေသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-23",
+   "subjectId": "grade12-geography",
+   "chapterId": "climate-weather",
+   "titleMm": "မိုးရွာသွန်းမှု အမျိုးအစားများ",
+   "titleEn": "Types of Rainfall",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Convectional နှင့် orographic",
+     "bodyMm": "မြေပူသောအခါ လေတက်ပြီး အေးကာ convectional rain ရွာနိုင်သည်။ စိုစွတ်သောလေ တောင်စောင်းတက်ရသောအခါ orographic rain ရွာပြီး တောင်တစ်ဖက်တွင် မိုးနည်းသော rain shadow ဖြစ်ပေါ်သည်။",
+     "exampleMm": "ဥပမာ — ရခိုင်ရိုးမအနောက်ဘက်တွင် မိုးများပြီး အလယ်ပိုင်းခြောက်သွေ့ဒေသတွင် မိုးနည်းသည်။"
+    },
+    {
+     "headingMm": "Frontal rain",
+     "bodyMm": "ပူသောလေသည် အေးသောလေအပေါ်သို့ တက်ရသောအခါ frontal rain ရွာသည်။ ဤမိုးသည် အလယ်လတ္တီတွဒ်ဒေသများတွင် ကျယ်ပြန့်ပြီး ကြာရှည်တတ်သည်။",
+     "exampleMm": "ဥပမာ — ဗြိတိန်တွင် ဆောင်းရာသီ၌ frontal rain မကြာခဏ ရွာသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "လေတက်ပြီး အေးလျှင် တိမ်ဖြစ်နိုင်သည်",
+    "တောင်တစ်ဖက်တွင် rain shadow ဖြစ်သည်",
+    "Frontal rain သည် လေထုနှစ်ခု ဆုံရာတွင် ဖြစ်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "A rain shadow forms on which side of a mountain?",
+    "options": [
+     "The sheltered leeward side",
+     "The side facing moist wind",
+     "Only the summit",
+     "Under the sea"
+    ],
+    "answer": 0,
+    "explanationMm": "စိုစွတ်သောလေ တောင်တစ်ဖက်တွင် မိုးရွာပြီးနောက် အခြားဖက်သို့ ဆင်းသောအခါ ခြောက်သွေ့လာသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-24",
+   "subjectId": "grade12-geography",
+   "chapterId": "climate-weather",
+   "titleMm": "ကမ္ဘာ့ရာသီဥတု အမျိုးအစားများ",
+   "titleEn": "World Climate Types",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အပူပိုင်းနှင့် သဲကန္တာရ",
+     "bodyMm": "အီကွေတာရာသီဥတုတွင် တစ်နှစ်လုံး ပူနွေးစိုစွတ်ပြီး မိုးများသည်။ သဲကန္တာရရာသီဥတုတွင် မိုးအလွန်နည်းပြီး နေ့ည အပူချိန်ကွာခြားမှု ကြီးမားတတ်သည်။",
+     "exampleMm": "ဥပမာ — စင်ကာပူသည် အီကွေတာရာသီဥတုဖြစ်ပြီး ဆာဟာရသည် သဲကန္တာရဖြစ်သည်။"
+    },
+    {
+     "headingMm": "အပူချိန်သင့်နှင့် ဝင်ရိုးစွန်း",
+     "bodyMm": "Mediterranean ရာသီဥတုတွင် နွေခြောက်ပြီး ဆောင်းမိုးများသည်။ Tundra တွင် ဆောင်းရှည်အေးပြီး အပင်ကြီးများ မပေါက်နိုင်ဘဲ မြေအောက်အလွှာ အေးခဲနေတတ်သည်။",
+     "exampleMm": "ဥပမာ — မြေထဲပင်လယ်ဒေသတွင် သံလွင်ပင်များ ကောင်းစွာ ပေါက်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အီကွေတာသည် ပူနွေးစိုစွတ်သည်",
+    "သဲကန္တာရတွင် မိုးနည်းသည်",
+    "Mediterranean နွေသည် ခြောက်သွေ့သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Which climate has hot dry summers and mild wet winters?",
+    "options": [
+     "Equatorial",
+     "Mediterranean",
+     "Tundra",
+     "Monsoon only"
+    ],
+    "answer": 1,
+    "explanationMm": "Mediterranean ရာသီဥတု၏ ထူးခြားချက်မှာ နွေခြောက်သွေ့ပြီး ဆောင်းတွင် မိုးရွာခြင်း ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-25",
+   "subjectId": "grade12-geography",
+   "chapterId": "climate-weather",
+   "titleMm": "အပူပိုင်းဆိုင်ကလုန်း ဖြစ်ပေါ်ပုံ",
+   "titleEn": "Tropical Cyclones",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "လိုအပ်သောအခြေအနေ",
+     "bodyMm": "ပူသောပင်လယ်ရေ၊ စိုစွတ်သောလေနှင့် ကမ္ဘာလည်ပတ်မှုတို့ ပေါင်းစပ်သောအခါ ဆိုင်ကလုန်း ဖြစ်ပေါ်နိုင်သည်။ လေတက်ပြီး ဖိအားကျဆင်းလာကာ လေများ လည်ပတ်ပြင်းထန်လာသည်။ အလယ်ဗဟို eye တွင် လေငြိမ်ပြီး တိမ်နည်းတတ်သည်။",
+     "exampleMm": "ဥပမာ — ဘင်္ဂလားပင်လယ်အော်မှ ဆိုင်ကလုန်းများသည် ရခိုင်ကမ်းရိုးတန်းကို ထိခိုက်နိုင်သည်။"
+    },
+    {
+     "headingMm": "အန္တရာယ်များ",
+     "bodyMm": "လေပြင်း၊ မိုးကြီးနှင့် storm surge ဟုခေါ်သော ပင်လယ်ရေတက်မှုတို့သည် အဓိကအန္တရာယ်များ ဖြစ်သည်။ မြေနိမ့်ကမ်းရိုးတန်းတွင် ရေလွှမ်းမှုကြောင့် အသက်အန္တရာယ် အကြီးမားဆုံး ဖြစ်နိုင်သည်။",
+     "exampleMm": "ဥပမာ — နာဂစ်ဆိုင်ကလုန်းတွင် storm surge ကြောင့် မြစ်ဝကျွန်းပေါ် ဆိုးရွားစွာ ထိခိုက်ခဲ့သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ပူသောပင်လယ်ရေက စွမ်းအင်ပေးသည်",
+    "Eye တွင် လေငြိမ်တတ်သည်",
+    "Storm surge သည် အန္တရာယ်ကြီးသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "What usually causes the greatest loss of life in a tropical cyclone on a low coast?",
+    "options": [
+     "Earthquake shaking",
+     "Cold air",
+     "Storm surge flooding",
+     "Drought"
+    ],
+    "answer": 2,
+    "explanationMm": "ပင်လယ်ရေမျက်နှာပြင် မြင့်တက်ပြီး မြေနိမ့်ဒေသကို ရေလွှမ်းခြင်းသည် အသက်အန္တရာယ် အကြီးမားဆုံး ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-26",
+   "subjectId": "grade12-geography",
+   "chapterId": "climate-weather",
+   "titleMm": "ရာသီဥတုပြောင်းလဲခြင်း၏ အကြောင်းရင်းများ",
+   "titleEn": "Causes of Climate Change",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ဖန်လုံအိမ်ဓာတ်ငွေ့",
+     "bodyMm": "ကာဗွန်ဒိုင်အောက်ဆိုက်၊ မီသိန်းနှင့် နိုက်ထရပ်အောက်ဆိုဒ်တို့သည် အပူကို လေထုတွင် ထိန်းထားသည်။ ကျောက်မီးသွေး၊ ရေနံနှင့် သဘာဝဓာတ်ငွေ့ လောင်ကျွမ်းမှုသည် ဤဓာတ်ငွေ့များကို တိုးပွားစေသည်။ တောခုတ်ခြင်းသည်လည်း ကာဗွန်စုပ်ယူမှုကို လျော့ချသည်။",
+     "exampleMm": "ဥပမာ — လျှပ်စစ်ထုတ်ရန် ကျောက်မီးသွေးသုံးခြင်းသည် CO2 အများအပြား ထုတ်သည်။"
+    },
+    {
+     "headingMm": "သဘာဝအကြောင်းရင်း",
+     "bodyMm": "မီးတောင်ပေါက်ကွဲမှု၊ နေစွမ်းအင်ပြောင်းလဲမှုနှင့် ကမ္ဘာပတ်လမ်းပြောင်းလဲမှုတို့သည် သဘာဝရာသီဥတုကို လွှမ်းမိုးနိုင်သည်။ သို့သော် လက်ရှိမြန်ဆန်သော ပူနွေးမှုသည် လူသားလုပ်ဆောင်မှုနှင့် အဓိက ဆက်စပ်နေသည်။",
+     "exampleMm": "ဥပမာ — ရေခဲအလွှာများမှ ရှေးလေထုကို လေ့လာနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဖန်လုံအိမ်ဓာတ်ငွေ့က အပူထိန်းသည်",
+    "လောင်စာလောင်ကျွမ်းမှုက CO2 တိုးစေသည်",
+    "တောခုတ်ခြင်းက စုပ်ယူမှု လျော့စေသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Which activity adds most carbon dioxide to the atmosphere today?",
+    "options": [
+     "Using solar panels",
+     "Planting trees",
+     "Riding bicycles",
+     "Burning fossil fuels"
+    ],
+    "answer": 3,
+    "explanationMm": "ကျောက်မီးသွေး၊ ရေနံနှင့် ဓာတ်ငွေ့ လောင်ကျွမ်းမှုသည် CO2 ထုတ်လွှတ်မှု၏ အကြီးမားဆုံး အရင်းအမြစ် ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-27",
+   "subjectId": "grade12-geography",
+   "chapterId": "landforms",
+   "titleMm": "ခေါက်တောင်တန်းများ ဖြစ်ပေါ်ပုံ",
+   "titleEn": "Fold Mountains",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ဖိအားကြောင့် ခေါက်ခြင်း",
+     "bodyMm": "Plate နှစ်ခု တိုက်မိသောအခါ အနည်ကျောက်အလွှာများ ဖိခံရပြီး အပေါ်သို့ ခေါက်တက်လာသည်။ အပေါ်သို့ ကွေးသောအပိုင်းကို anticline ဟုခေါ်ပြီး အောက်သို့ ကွေးသောအပိုင်းကို syncline ဟုခေါ်သည်။",
+     "exampleMm": "ဥပမာ — ဟိမဝန္တာနှင့် အယ်လ်ပ်တောင်တန်းများသည် ခေါက်တောင်တန်းများ ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "တောင်တန်းနှင့် လူသား",
+     "bodyMm": "တောင်တန်းများသည် ခရီးသွားလာမှု ခက်ခဲစေသော်လည်း ရေ၊ သစ်တောနှင့် ခရီးသွားလုပ်ငန်းတို့ကို ပေးနိုင်သည်။ မတ်စောက်သောစောင်းများတွင် မြေပြိုမှုနှင့် ရေတိုက်စားမှု အန္တရာယ် များသည်။",
+     "exampleMm": "ဥပမာ — ရှမ်းကုန်းပြင်မြင့်သို့ သွားသောလမ်းများသည် တောင်ကွေ့များစွာ ရှိသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "တိုက်မိမှုက ကျောက်လွှာကို ခေါက်စေသည်",
+    "Anticline သည် အပေါ်ကွေးဖြစ်သည်",
+    "တောင်များက ရေအရင်းအမြစ် ပေးနိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "An upward fold in rock layers is called an:",
+    "options": [
+     "Anticline",
+     "Syncline",
+     "Fault",
+     "Delta"
+    ],
+    "answer": 0,
+    "explanationMm": "Anticline သည် ကျောက်အလွှာများ အပေါ်သို့ ကွေးတက်နေသော ခေါက်ပုံစံ ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-28",
+   "subjectId": "grade12-geography",
+   "chapterId": "landforms",
+   "titleMm": "Fault နှင့် Rift Valley",
+   "titleEn": "Faults and Rift Valleys",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ကျောက်လွှာ ပြတ်ရွေ့ခြင်း",
+     "bodyMm": "ဆွဲအားကြောင့် crust ကွဲအက်ပြီး အပိုင်းတစ်ခု အောက်သို့ ကျဆင်းသောအခါ rift valley ဖြစ်ပေါ်သည်။ နှစ်ဖက်တွင် မြင့်တက်နေသော block mountain များ ရှိနိုင်သည်။",
+     "exampleMm": "ဥပမာ — အရှေ့အာဖရိက Rift Valley တွင် ကန်ရှည်များစွာ ရှိသည်။"
+    },
+    {
+     "headingMm": "အရေးပါမှု",
+     "bodyMm": "Rift valley များတွင် ကန်၊ မီးတောင်နှင့် မြေအပူစွမ်းအင် တွေ့ရတတ်သည်။ မြေနိမ့်သောကြောင့် လမ်းနှင့် အခြေချမှုအတွက်လည်း အသုံးဝင်နိုင်သည်။",
+     "exampleMm": "ဥပမာ — ကင်ညာတွင် geothermal စွမ်းအင်ကို rift ဒေသမှ ရရှိသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဆွဲအားက crust ကို ကွဲစေနိုင်သည်",
+    "အလယ်ပိုင်းကျဆင်းလျှင် rift valley ဖြစ်သည်",
+    "ကန်နှင့် မီးတောင် ဆက်စပ်နိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "A rift valley forms mainly when crust is:",
+    "options": [
+     "Compressed into folds only",
+     "Pulled apart and a block drops",
+     "Covered by ice",
+     "Built by a river delta"
+    ],
+    "answer": 1,
+    "explanationMm": "ဆွဲအားကြောင့် crust ကွဲပြီး အလယ်အပိုင်း ကျဆင်းသောအခါ rift valley ဖြစ်ပေါ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-29",
+   "subjectId": "grade12-geography",
+   "chapterId": "landforms",
+   "titleMm": "ကုန်းပြင်မြင့်နှင့် လွင်ပြင်",
+   "titleEn": "Plateaus and Plains",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ကွာခြားချက်",
+     "bodyMm": "Plateau သည် အမြင့်မြင့်ပြီး အပေါ်မျက်နှာပြင် အတော်အတန် ညီညာသော မြေဖြစ်သည်။ Plain သည် မြေနိမ့်ပြီး ညီညာသောကြောင့် စိုက်ပျိုးမှုနှင့် မြို့တည်ထောင်မှုအတွက် သင့်တော်တတ်သည်။",
+     "exampleMm": "ဥပမာ — ရှမ်းကုန်းပြင်မြင့်သည် plateau ဖြစ်ပြီး မြစ်ဝကျွန်းပေါ်သည် plain ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "ဖြစ်ပေါ်ပုံ",
+     "bodyMm": "Plateau သည် မြေမြင့်တက်ခြင်း သို့မဟုတ် lava စီးဆင်းစုပုံခြင်းမှ ဖြစ်နိုင်သည်။ Plain သည် မြစ်အနည်ချခြင်း သို့မဟုတ် ပင်လယ်ရေကျဆင်းပြီး မြေပေါ်လာခြင်းမှ ဖြစ်နိုင်သည်။",
+     "exampleMm": "ဥပမာ — ဒါကန်ကုန်းပြင်မြင့်သည် lava အလွှာများဖြင့် ဖွဲ့စည်းထားသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Plateau သည် မြင့်ပြီး ညီညာသည်",
+    "Plain သည် နိမ့်ပြီး ညီညာသည်",
+    "အနည်ချမှုက လွင်ပြင် ဖြစ်စေနိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Which landform is high but fairly flat on top?",
+    "options": [
+     "Valley",
+     "Delta",
+     "Plateau",
+     "Cliff"
+    ],
+    "answer": 2,
+    "explanationMm": "Plateau သည် ပတ်ဝန်းကျင်ထက် မြင့်သော်လည်း အပေါ်မျက်နှာပြင် အတော်အတန် ညီညာသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-30",
+   "subjectId": "grade12-geography",
+   "chapterId": "landforms",
+   "titleMm": "ချိုင့်ဝှမ်းနှင့် ရေတံခွန်",
+   "titleEn": "Valleys and Waterfalls",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "V ပုံချိုင့်ဝှမ်း",
+     "bodyMm": "မြစ်သည် တောင်စောင်းကို အောက်သို့ တိုက်စားပြီး V ပုံသဏ္ဍာန် ချိုင့်ဝှမ်း ဖြစ်စေသည်။ တောင်စောင်းပြိုကျမှုနှင့် မိုးရေတိုက်စားမှုတို့က ချိုင့်ဝှမ်းကို ကျယ်ပြန့်စေသည်။",
+     "exampleMm": "ဥပမာ — တောင်ပေါ်ချောင်းများတွင် ကျဉ်းမြောင်းသော V ချိုင့်ဝှမ်းများ တွေ့ရသည်။"
+    },
+    {
+     "headingMm": "ရေတံခွန် ဆုတ်ခွာခြင်း",
+     "bodyMm": "မာသောကျောက်အလွှာအောက်ရှိ ပျော့သောကျောက် တိုက်စားခံရသောအခါ ရေတံခွန် ဖြစ်ပေါ်သည်။ အောက်ခြေ တိုက်စားမှုကြောင့် ရေတံခွန်သည် အထက်ဘက်သို့ ဖြည်းဖြည်းဆုတ်ခွာပြီး gorge ကျန်ရစ်သည်။",
+     "exampleMm": "ဥပမာ — ပြင်ဦးလွင်အနီး ရေတံခွန်များသည် ကျောက်အလွှာကွာခြားမှုကြောင့် ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "မြစ်တိုက်စားမှုက V ချိုင့်ဝှမ်း ဖြစ်စေသည်",
+    "မာကျောက်အပေါ်တွင် ရေတံခွန် ဖြစ်နိုင်သည်",
+    "ရေတံခွန်သည် အထက်သို့ ဆုတ်ခွာနိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Why does a waterfall retreat upstream?",
+    "options": [
+     "Sediment builds a delta",
+     "Water flows uphill",
+     "Trees push the cliff",
+     "Soft rock beneath hard rock is eroded"
+    ],
+    "answer": 3,
+    "explanationMm": "အောက်ရှိ ပျော့သောကျောက် တိုက်စားခံရပြီး မာသောအပေါ်အလွှာ ပြိုကျသောကြောင့် ရေတံခွန် ဆုတ်ခွာသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-31",
+   "subjectId": "grade12-geography",
+   "chapterId": "landforms",
+   "titleMm": "မြစ်ကွေ့နှင့် ရေလွှမ်းလွင်ပြင်",
+   "titleEn": "Meanders and Floodplains",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "မြစ်ကွေ့ ဖြစ်ပေါ်ပုံ",
+     "bodyMm": "မြစ်ကွေ့၏ အပြင်ဘက်တွင် ရေစီးမြန်ပြီး တိုက်စားမှုများကာ အတွင်းဘက်တွင် ရေစီးနှေးပြီး အနည်ချသည်။ ထို့ကြောင့် မြစ်ကွေ့သည် ဘေးသို့ ရွေ့လျားပြီး ပိုမိုကွေးလာသည်။",
+     "exampleMm": "ဥပမာ — ချင်းတွင်းမြစ်အောက်ပိုင်းတွင် မြစ်ကွေ့ကြီးများ တွေ့ရသည်။"
+    },
+    {
+     "headingMm": "ရေလွှမ်းလွင်ပြင်",
+     "bodyMm": "ရေကြီးသောအခါ မြစ်သည် ကမ်းကျော်ပြီး အနည်နုများ ချထားကာ မြေဆီဩဇာကောင်းသော floodplain ဖြစ်စေသည်။ သို့သော် ထိုနေရာတွင် အိမ်ဆောက်လျှင် ရေကြီးအန္တရာယ် များသည်။",
+     "exampleMm": "ဥပမာ — ဧရာဝတီကမ်းဘေး လယ်မြေများသည် အနည်နုကြောင့် ဩဇာကောင်းသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အပြင်ကမ်းတွင် တိုက်စားမှုများသည်",
+    "အတွင်းကမ်းတွင် အနည်ချသည်",
+    "Floodplain မြေသည် ဩဇာကောင်းသော်လည်း အန္တရာယ်ရှိသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Deposition in a meander happens mainly on the:",
+    "options": [
+     "Inner bank",
+     "Outer bank",
+     "Cliff top",
+     "River source"
+    ],
+    "answer": 0,
+    "explanationMm": "အတွင်းဘက်တွင် ရေစီးနှေးသောကြောင့် သယ်ဆောင်လာသော အနည်များ ချထားသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-32",
+   "subjectId": "grade12-geography",
+   "chapterId": "landforms",
+   "titleMm": "ကမ်းရိုးတန်း တိုက်စားမှုနှင့် သဲသောင်များ",
+   "titleEn": "Coasts: Cliffs and Beaches",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "လှိုင်းတိုက်စားမှု",
+     "bodyMm": "လှိုင်းများသည် ကျောက်ဆောင်ကို hydraulic action နှင့် abrasion ဖြင့် တိုက်စားသည်။ အောက်ခြေတွင် notch ဖြစ်ပြီး အပေါ်ပိုင်း ပြိုကျသောအခါ cliff ဆုတ်ခွာကာ wave-cut platform ကျန်ရစ်သည်။",
+     "exampleMm": "ဥပမာ — ရခိုင်ကမ်းရိုးတန်း ကျောက်ဆောင်များတွင် လှိုင်းတိုက်စားမှု တွေ့ရသည်။"
+    },
+    {
+     "headingMm": "သဲသောင် ဖြစ်ပေါ်ပုံ",
+     "bodyMm": "လှိုင်းစွမ်းအင် နည်းသောနေရာတွင် သဲနှင့် ကျောက်စရစ်များ အနည်ချပြီး beach ဖြစ်ပေါ်သည်။ ကမ်းတစ်လျှောက် အနည်ရွေ့လျားမှုကို longshore drift ဟု ခေါ်သည်။",
+     "exampleMm": "ဥပမာ — ငပလီကမ်းခြေသည် သဲအနည်စုပုံမှုကြောင့် ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "လှိုင်းက cliff ကို တိုက်စားသည်",
+    "Cliff ဆုတ်ခွာလျှင် platform ကျန်သည်",
+    "စွမ်းအင်နည်းရာတွင် beach ဖြစ်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Longshore drift moves sediment:",
+    "options": [
+     "Straight to the ocean floor only",
+     "Along the coast",
+     "Up a mountain",
+     "Into the atmosphere"
+    ],
+    "answer": 1,
+    "explanationMm": "လှိုင်းများ စောင်းဝင်လာခြင်းကြောင့် သဲသည် ကမ်းရိုးတန်းတစ်လျှောက် ရွေ့လျားသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-33",
+   "subjectId": "grade12-geography",
+   "chapterId": "landforms",
+   "titleMm": "ထုံးကျောက်ဒေသနှင့် ဂူများ",
+   "titleEn": "Karst Limestone Landscapes",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ပျော်ဝင်ခြင်း",
+     "bodyMm": "မိုးရေသည် လေထဲမှ ကာဗွန်ဒိုင်အောက်ဆိုက် စုပ်ယူပြီး အက်ဆစ်အနည်းငယ် ဖြစ်လာသည်။ ထိုရေသည် ထုံးကျောက်အက်ကြောင်းများတွင် စီးဆင်းပြီး ကျောက်ကို ပျော်ဝင်စေကာ ဂူနှင့် မြေအောက်ချောင်းများ ဖြစ်စေသည်။",
+     "exampleMm": "ဥပမာ — ဘားအံဒေသရှိ ထုံးကျောက်တောင်များနှင့် ဂူများသည် karst မြေပုံသဏ္ဍာန်ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "Stalactite နှင့် stalagmite",
+     "bodyMm": "ဂူအမိုးမှ ရေစက်ကျပြီး သတ္တုစုပုံသောအခါ stalactite ဖြစ်ပေါ်သည်။ ကြမ်းပြင်ပေါ်တွင် စုပုံသောအခါ stalagmite ဖြစ်ပြီး နှစ်ခုဆုံလျှင် တိုင်ပုံစံ ဖြစ်နိုင်သည်။",
+     "exampleMm": "ဥပမာ — ဆဒ္ဒန်ဂူအတွင်း ကျောက်စက်ပန်းဆွဲများ တွေ့ရသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အက်ဆစ်ရေက ထုံးကျောက်ကို ပျော်စေသည်",
+    "ဂူသည် အက်ကြောင်းတစ်လျှောက် ဖြစ်သည်",
+    "Stalactite သည် အမိုးမှ ဆင်းသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Stalactites hang from the:",
+    "options": [
+     "River bank",
+     "Cave floor",
+     "Cave roof",
+     "Sea cliff"
+    ],
+    "answer": 2,
+    "explanationMm": "Stalactite သည် ဂူအမိုးမှ အောက်သို့ တွဲလောင်းကျနေသော သတ္တုစုပုံမှု ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-34",
+   "subjectId": "grade12-geography",
+   "chapterId": "landforms",
+   "titleMm": "သဲကန္တာရနှင့် ရေခဲမြစ် မြေပုံသဏ္ဍာန်",
+   "titleEn": "Desert and Glacial Landforms",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "သဲခုံ",
+     "bodyMm": "လေသည် သဲကို သယ်ဆောင်ပြီး အတားအဆီးနောက်တွင် ချထားသောအခါ သဲခုံ ဖြစ်ပေါ်သည်။ သဲခုံ၏ လေတိုက်ဘက်စောင်းသည် ပြေပြစ်ပြီး လေကွယ်ဘက်စောင်းသည် မတ်စောက်သည်။",
+     "exampleMm": "ဥပမာ — ဆာဟာရတွင် လကွေးပုံ သဲခုံများ တွေ့ရသည်။"
+    },
+    {
+     "headingMm": "ရေခဲမြစ် တိုက်စားမှု",
+     "bodyMm": "ရွေ့လျားနေသော ရေခဲသည် ချိုင့်ဝှမ်းကို U ပုံသဏ္ဍာန် ကျယ်ပြန့်စေသည်။ ရေခဲပျော်သောအခါ ကျောက်စများ စုပုံထားသော moraine ကျန်ရစ်သည်။",
+     "exampleMm": "ဥပမာ — ဟိမဝန္တာမြင့်ပိုင်းတွင် ရေခဲမြစ်နှင့် moraine များ ရှိသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "လေက သဲခုံ ဖြစ်စေသည်",
+    "သဲခုံ လေကွယ်ဘက် မတ်စောက်သည်",
+    "ရေခဲမြစ်ချိုင့်ဝှမ်းသည် U ပုံဖြစ်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "A U-shaped valley is mainly formed by:",
+    "options": [
+     "Coral growth",
+     "Wind-blown sand",
+     "A delta",
+     "A glacier"
+    ],
+    "answer": 3,
+    "explanationMm": "ရွေ့လျားသော ရေခဲထုကြီးသည် ချိုင့်ဝှမ်းဘေးနှင့် ကြမ်းပြင်ကို တိုက်စားပြီး U ပုံဖြစ်စေသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-35",
+   "subjectId": "grade12-geography",
+   "chapterId": "hydrology",
+   "titleMm": "ရေသံသရာ အသေးစိတ်",
+   "titleEn": "The Water Cycle in Detail",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အငွေ့ပျံခြင်းနှင့် တိမ်ဖြစ်ခြင်း",
+     "bodyMm": "နေအပူကြောင့် ပင်လယ်၊ ကန်နှင့် မြေမျက်နှာပြင်မှ ရေ အငွေ့ပျံသည်။ အပင်များမှလည်း transpiration ဖြင့် ရေငွေ့ ထွက်သည်။ လေတက်ပြီး အေးသောအခါ ရေငွေ့ စုစည်းကာ တိမ်ဖြစ်လာသည်။",
+     "exampleMm": "ဥပမာ — သစ်တောများသည် ဒေသတွင်း စိုထိုင်းဆကို ထိန်းပေးနိုင်သည်။"
+    },
+    {
+     "headingMm": "မိုးနှင့် စိမ့်ဝင်မှု",
+     "bodyMm": "မိုးရေအချို့သည် မြေပေါ်စီးဆင်းပြီး အချို့သည် မြေထဲစိမ့်ဝင်ကာ မြေအောက်ရေ ဖြစ်လာသည်။ မြေမျက်နှာပြင် ကွန်ကရစ်များလျှင် စိမ့်ဝင်မှု လျော့နည်းပြီး ရေကြီးမှု တိုးနိုင်သည်။",
+     "exampleMm": "ဥပမာ — ရန်ကုန်မြို့တွင် မိုးပြင်းချိန် လမ်းရေလျှံတတ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အငွေ့ပျံမှုကို နေစွမ်းအင် မောင်းနှင်သည်",
+    "Transpiration သည် အပင်မှ ရေငွေ့ထွက်ခြင်းဖြစ်သည်",
+    "ကွန်ကရစ်များလျှင် runoff တိုးသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Transpiration is water vapour released from:",
+    "options": [
+     "Plants",
+     "Rocks",
+     "Icebergs only",
+     "Volcanoes"
+    ],
+    "answer": 0,
+    "explanationMm": "အပင်အရွက်များမှ ရေငွေ့ ထွက်ခြင်းကို transpiration ဟု ခေါ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-36",
+   "subjectId": "grade12-geography",
+   "chapterId": "hydrology",
+   "titleMm": "မြစ်ဝှမ်းနှင့် ရေခွဲမျဉ်း",
+   "titleEn": "Drainage Basins and Watersheds",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "မြစ်ဝှမ်း",
+     "bodyMm": "မြစ်တစ်စင်းနှင့် ၎င်း၏ မြစ်လက်တက်များသို့ ရေစီးဝင်သော ဧရိယာတစ်ခုလုံးကို drainage basin ဟု ခေါ်သည်။ မြစ်ဝှမ်းနှစ်ခုကို ခွဲခြားသော မြင့်သောမြေကို watershed သို့မဟုတ် ရေခွဲမျဉ်း ဟု ခေါ်သည်။",
+     "exampleMm": "ဥပမာ — ဧရာဝတီမြစ်ဝှမ်းသည် မြန်မာနိုင်ငံ၏ အကြီးဆုံးမြစ်ဝှမ်းဖြစ်သည်။"
+    },
+    {
+     "headingMm": "စီမံခန့်ခွဲမှု",
+     "bodyMm": "အထက်ပိုင်းတွင် တောခုတ်ခြင်း သို့မဟုတ် ဆည်ဆောက်ခြင်းသည် အောက်ပိုင်း ရေစီးနှင့် အနည်ကို ထိခိုက်စေသည်။ ထို့ကြောင့် မြစ်ဝှမ်းတစ်ခုလုံးကို ပေါင်းစပ်စီမံရန် လိုအပ်သည်။",
+     "exampleMm": "ဥပမာ — ချင်းတွင်းအထက်ပိုင်း သတ္တုတူးမှုသည် အောက်ပိုင်းရေကို နောက်ကျိစေနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Basin သည် ရေစီးဝင်ဧရိယာဖြစ်သည်",
+    "Watershed က မြစ်ဝှမ်းနှစ်ခု ခွဲသည်",
+    "အထက်ပိုင်းလုပ်ဆောင်မှုက အောက်ပိုင်းကို ထိခိုက်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "A watershed is:",
+    "options": [
+     "The mouth of a river",
+     "High land separating two drainage basins",
+     "A type of dam",
+     "Underground salt water"
+    ],
+    "answer": 1,
+    "explanationMm": "ရေခွဲမျဉ်းသည် မိုးရေကို မြစ်ဝှမ်းနှစ်ခုသို့ ခွဲခြားစီးဆင်းစေသော မြင့်သောမြေ ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-37",
+   "subjectId": "grade12-geography",
+   "chapterId": "hydrology",
+   "titleMm": "Hydrograph ဖတ်ခြင်း",
+   "titleEn": "Reading a Hydrograph",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အစိတ်အပိုင်းများ",
+     "bodyMm": "Hydrograph သည် မိုးရွာပြီးနောက် မြစ်ရေစီးနှုန်း သို့မဟုတ် ရေအမြင့် ပြောင်းလဲမှုကို ပြသည်။ မိုးအပြင်းဆုံးအချိန်မှ ရေစီးအမြင့်ဆုံးအချိန်အထိ ကြာချိန်ကို lag time ဟု ခေါ်သည်။",
+     "exampleMm": "ဥပမာ — မြို့ပြမြစ်ငယ်တွင် lag time တိုပြီး ရေရုတ်တရက် တက်နိုင်သည်။"
+    },
+    {
+     "headingMm": "ရေကြီးအန္တရာယ် ခန့်မှန်းခြင်း",
+     "bodyMm": "မတ်စောက်သောစောင်း၊ မြေစိမ့်ဝင်မှုနည်းခြင်းနှင့် မိုးပြင်းခြင်းတို့သည် ရေစီးအမြင့်ကို တိုးစေသည်။ သစ်တောနှင့် စိမ့်ဝင်မြေများသည် lag time ကို ရှည်စေပြီး ရေကြီးမှု လျော့ချနိုင်သည်။",
+     "exampleMm": "ဥပမာ — တောခုတ်ထားသော တောင်စောင်းတွင် ချောင်းရေ မြန်မြန်တက်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Lag time သည် မိုးနှင့် ရေအမြင့်ကြား အချိန်ဖြစ်သည်",
+    "မြို့ပြမျက်နှာပြင်က lag time တိုစေသည်",
+    "သစ်တောက ရေတက်မှုကို နှေးစေနိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "A short lag time usually means:",
+    "options": [
+     "The river is always dry",
+     "Rain never reaches the river",
+     "Flood peak arrives quickly",
+     "Sediment disappears"
+    ],
+    "answer": 2,
+    "explanationMm": "Lag time တိုလျှင် မိုးရွာပြီး မကြာမီ မြစ်ရေအမြင့်ဆုံး ရောက်လာသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-38",
+   "subjectId": "grade12-geography",
+   "chapterId": "hydrology",
+   "titleMm": "ရေကြီးခြင်း၏ အကြောင်းရင်းနှင့် ကာကွယ်မှု",
+   "titleEn": "Flood Causes and Protection",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အကြောင်းရင်းများ",
+     "bodyMm": "မိုးပြင်းကြာရှည်ခြင်း၊ မြေစိုစွတ်နေခြင်း၊ တောခုတ်ခြင်းနှင့် မြစ်ကြောင်းပိတ်ဆို့ခြင်းတို့သည် ရေကြီးမှုကို ဖြစ်စေနိုင်သည်။ ကမ်းရိုးတန်းတွင် ဆိုင်ကလုန်းနှင့် ဒီရေတက်ခြင်းတို့ ပေါင်းစပ်လျှင် အန္တရာယ် ပိုကြီးသည်။",
+     "exampleMm": "ဥပမာ — မုတ်သုံမိုးကြောင့် ဧရာဝတီအောက်ပိုင်း ရေကြီးတတ်သည်။"
+    },
+    {
+     "headingMm": "ကာကွယ်နည်းများ",
+     "bodyMm": "တာတမံ၊ ရေသိုလှောင်ကန်နှင့် မြစ်ကြောင်းရှင်းလင်းမှုတို့သည် ရေကြီးမှု လျော့ချနိုင်သည်။ ရေလွှမ်းဒေသတွင် ဆောက်လုပ်မှု ကန့်သတ်ခြင်းနှင့် ကြိုတင်သတိပေးစနစ်သည်လည်း အရေးကြီးသည်။",
+     "exampleMm": "ဥပမာ — ဒီရေတောများသည် ကမ်းရိုးတန်းရေလှိုင်းစွမ်းအင်ကို လျော့ချပေးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "မိုးနှင့် မြေအသုံးချမှုက ရေကြီးမှု ဆုံးဖြတ်သည်",
+    "တာတမံတစ်ခုတည်း မလုံလောက်နိုင်ပါ",
+    "သတိပေးစနစ်က အသက်ကယ်နိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Which measure reduces flood damage without building a dam?",
+    "options": [
+     "Blocking drains",
+     "Paving wetlands",
+     "Removing all trees",
+     "Restricting building on floodplains"
+    ],
+    "answer": 3,
+    "explanationMm": "ရေလွှမ်းလွင်ပြင်တွင် အိမ်နှင့် စက်ရုံများ မဆောက်ခြင်းသည် ထိခိုက်မှုကို တိုက်ရိုက် လျော့ချသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-39",
+   "subjectId": "grade12-geography",
+   "chapterId": "hydrology",
+   "titleMm": "မြေအောက်ရေနှင့် ရေတွင်းများ",
+   "titleEn": "Groundwater and Wells",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Aquifer",
+     "bodyMm": "ကျောက်အက်ကြောင်းနှင့် သဲအလွှာများထဲတွင် ရေစုပုံထားသောအလွှာကို aquifer ဟု ခေါ်သည်။ မိုးရေစိမ့်ဝင်မှုက aquifer ကို ပြန်ဖြည့်ပေးပြီး ရေတွင်းများမှ ထုတ်ယူသုံးစွဲနိုင်သည်။",
+     "exampleMm": "ဥပမာ — အလယ်ပိုင်းခြောက်သွေ့ဒေသတွင် မြေအောက်ရေသည် အရေးကြီးသော သောက်ရေအရင်းအမြစ်ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "အလွန်အကျွံ ထုတ်ယူခြင်း",
+     "bodyMm": "ပြန်ဖြည့်မှုထက် ပိုထုတ်ယူလျှင် ရေမျက်နှာပြင် ကျဆင်းပြီး ရေတွင်းများ ခြောက်သွားနိုင်သည်။ ကမ်းရိုးတန်းတွင် ပင်လယ်ရေငန် စိမ့်ဝင်လာပြီး သောက်ရေ ပျက်စီးနိုင်သည်။",
+     "exampleMm": "ဥပမာ — မြို့ပြတွင် ရေတွင်းအလွန်များလျှင် မြေနိမ့်ကျမှု ဖြစ်နိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Aquifer တွင် ရေသိုလှောင်ထားသည်",
+    "စိမ့်ဝင်မှုက ပြန်ဖြည့်ပေးသည်",
+    "အလွန်ထုတ်လျှင် ရေငန်ဝင်နိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Saltwater intrusion happens when:",
+    "options": [
+     "Too much groundwater is pumped near the coast",
+     "Rain falls on a roof",
+     "A river forms a delta",
+     "Trees grow quickly"
+    ],
+    "answer": 0,
+    "explanationMm": "မြေအောက်ရေ အလွန်ထုတ်သောအခါ ပင်လယ်ရေငန်သည် aquifer ထဲသို့ စိမ့်ဝင်လာနိုင်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-40",
+   "subjectId": "grade12-geography",
+   "chapterId": "hydrology",
+   "titleMm": "ကန်၊ စိမ့်မြေနှင့် ရေထိန်းသိမ်းမှု",
+   "titleEn": "Lakes and Wetlands",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "စိမ့်မြေ၏ အခန်းကဏ္ဍ",
+     "bodyMm": "Wetland များသည် ရေကြီးရေကို သိုလှောင်ပြီး ဖြည်းဖြည်းထုတ်ပေးသောကြောင့် အောက်ပိုင်း ရေကြီးမှု လျော့နည်းသည်။ အပင်များနှင့် မြေဆီလွှာသည် ညစ်ညမ်းပစ္စည်းအချို့ကို စစ်ထုတ်ပေးသည်။",
+     "exampleMm": "ဥပမာ — အင်းလေးကန်ပတ်ဝန်းကျင် စိမ့်မြေများသည် ငါးနှင့် ငှက်များအတွက် နေရာပေးသည်။"
+    },
+    {
+     "headingMm": "ခြိမ်းခြောက်မှုများ",
+     "bodyMm": "စိမ့်မြေကို လယ်မြေ သို့မဟုတ် မြို့မြေအဖြစ် ပြောင်းလဲလျှင် ရေသိုလှောင်နိုင်စွမ်း ဆုံးရှုံးသည်။ မြေဩဇာနှင့် မိလ္လာရေဝင်ရောက်မှုသည် ကန်ရေကို အာဟာရလွန်ကဲစေပြီး ရေညှိပွားများစေသည်။",
+     "exampleMm": "ဥပမာ — ကန်ထဲ ရေညှိများလာလျှင် ငါးများ အောက်ဆီဂျင် နည်းသွားနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Wetland က ရေကြီးမှု လျော့စေသည်",
+    "Wetland က ရေကို စစ်ထုတ်နိုင်သည်",
+    "အာဟာရလွန်လျှင် ရေညှိပွားသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Wetlands help reduce flooding because they:",
+    "options": [
+     "Make rain heavier",
+     "Store floodwater and release it slowly",
+     "Block all rivers",
+     "Turn water into salt"
+    ],
+    "answer": 1,
+    "explanationMm": "စိမ့်မြေသည် ရေကို ခဏသိုလှောင်ထားပြီး ဖြည်းဖြည်းထုတ်သောကြောင့် ရေအမြင့်ကို လျော့ချသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-41",
+   "subjectId": "grade12-geography",
+   "chapterId": "hydrology",
+   "titleMm": "ဆည်များ၏ အကျိုးနှင့် ဆိုးကျိုး",
+   "titleEn": "Dams: Benefits and Costs",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အကျိုးကျေးဇူး",
+     "bodyMm": "ဆည်သည် ရေသိုလှောင်ပြီး စိုက်ပျိုးရေ၊ သောက်ရေနှင့် ရေအားလျှပ်စစ် ပေးနိုင်သည်။ မိုးရာသီရေကို ထိန်းထားခြင်းဖြင့် အောက်ပိုင်း ရေကြီးမှုကိုလည်း လျော့ချနိုင်သည်။",
+     "exampleMm": "ဥပမာ — လောပီတရေအားလျှပ်စစ်သည် မြန်မာနိုင်ငံ၏ အရေးပါသော စွမ်းအင်အရင်းအမြစ်ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "ဆိုးကျိုးများ",
+     "bodyMm": "ဆည်နောက်တွင် အနည်စုပုံပြီး သိုလှောင်နိုင်စွမ်း လျော့နည်းလာသည်။ ငါးရွှေ့ပြောင်းမှုနှင့် အောက်ပိုင်း အနည်ရောက်ရှိမှု ပြောင်းလဲပြီး လူများ နေရာရွှေ့ရနိုင်သည်။",
+     "exampleMm": "ဥပမာ — မဲခေါင်မြစ်ပေါ် ဆည်များသည် ငါးလုပ်ငန်းကို ထိခိုက်စေနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဆည်က ရေနှင့် လျှပ်စစ် ပေးနိုင်သည်",
+    "အနည်စုပုံမှုက စွမ်းရည် လျော့စေသည်",
+    "ငါးနှင့် လူမှုအသိုင်းအဝိုင်း ထိခိုက်နိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "A major long-term problem behind a dam is:",
+    "options": [
+     "Rain stopping forever",
+     "Too much fish migration",
+     "Sediment building up in the reservoir",
+     "The river becoming wider everywhere"
+    ],
+    "answer": 2,
+    "explanationMm": "မြစ်သယ်လာသော အနည်များ ရေလှောင်ကန်တွင် စုပုံပြီး ရေသိုလှောင်နိုင်စွမ်း လျော့နည်းလာသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-42",
+   "subjectId": "grade12-geography",
+   "chapterId": "ecosystems",
+   "titleMm": "ဂေဟစနစ် အစိတ်အပိုင်းများ",
+   "titleEn": "Components of an Ecosystem",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "သက်ရှိနှင့် သက်မဲ့",
+     "bodyMm": "Ecosystem တွင် အပင်၊ တိရစ္ဆာန်နှင့် အဏုဇီဝများအပြင် ရေ၊ အလင်း၊ အပူချိန်နှင့် မြေဆီလွှာတို့ ပါဝင်သည်။ အပင်များသည် နေအလင်းဖြင့် အစာထုတ်ပြီး producer ဟု ခေါ်သည်။ တိရစ္ဆာန်များသည် consumer ဖြစ်ပြီး ဆွေးမြေ့စေသူများသည် အာဟာရကို ပြန်လည်လည်ပတ်စေသည်။",
+     "exampleMm": "ဥပမာ — ကန်တစ်ခုတွင် ရေညှိ၊ ငါး၊ ဘက်တီးရီးယားနှင့် ရေအရည်အသွေးတို့ ဆက်စပ်နေသည်။"
+    },
+    {
+     "headingMm": "အပြန်အလှန် မှီခိုမှု",
+     "bodyMm": "မျိုးစိတ်တစ်ခုပြောင်းလဲလျှင် အခြားမျိုးစိတ်များ ထိခိုက်နိုင်သည်။ ဥပမာ ဝတ်မှုန်ကူးသော ပျားများ လျော့နည်းလျှင် အသီးအပင်များ၏ မျိုးပွားမှု ကျဆင်းနိုင်သည်။",
+     "exampleMm": "ဥပမာ — လယ်ကွင်းအနီး ပန်းပင်များသည် ပျားများကို ဆွဲဆောင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Producer က အစာထုတ်သည်",
+    "Consumer က အခြားသက်ရှိ စားသည်",
+    "ဆွေးမြေ့စေသူက အာဟာရ ပြန်ပေးသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Producers in an ecosystem are mainly:",
+    "options": [
+     "Rocks",
+     "Lions",
+     "Fungi only",
+     "Green plants"
+    ],
+    "answer": 3,
+    "explanationMm": "အစိမ်းရောင်အပင်များသည် နေအလင်းဖြင့် အစာထုတ်သောကြောင့် producer ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-43",
+   "subjectId": "grade12-geography",
+   "chapterId": "ecosystems",
+   "titleMm": "အစာကွင်းဆက်နှင့် အစာကွန်ရက်",
+   "titleEn": "Food Chains and Food Webs",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "စွမ်းအင် စီးဆင်းမှု",
+     "bodyMm": "အပင်မှ စွမ်းအင်သည် အပင်စားသတ္တဝါသို့၊ ထို့နောက် အသားစားသတ္တဝါသို့ ကူးပြောင်းသည်။ အဆင့်တိုင်းတွင် အသက်ရှူခြင်း၊ ရွေ့လျားခြင်းနှင့် အပူအဖြစ် စွမ်းအင် ဆုံးရှုံးသောကြောင့် အပေါ်အဆင့်တွင် သက်ရှိနည်းတတ်သည်။",
+     "exampleMm": "ဥပမာ — စပါး၊ ကြွက်၊ မြွေဟူသော ကွင်းဆက်တွင် စွမ်းအင် တဖြည်းဖြည်း လျော့နည်းသွားသည်။"
+    },
+    {
+     "headingMm": "Food web",
+     "bodyMm": "သက်ရှိအများစုသည် အစာတစ်ခုတည်းကို မစားသောကြောင့် ကွင်းဆက်များစွာ ဆက်စပ်ပြီး food web ဖြစ်လာသည်။ မျိုးစိတ်တစ်ခု ပျောက်ကွယ်လျှင် အခြားအစာရွေးချယ်စရာများ ရှိနေနိုင်သည်။",
+     "exampleMm": "ဥပမာ — ဇီးကွက်သည် ကြွက်အပြင် ဖားနှင့် ပိုးကောင်များကိုလည်း စားနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "စွမ်းအင်သည် အပင်မှ စတင်သည်",
+    "အဆင့်တိုင်းတွင် စွမ်းအင် ဆုံးရှုံးသည်",
+    "Food web က ဆက်စပ်မှုများစွာ ပြသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Why are top predators usually fewer than herbivores?",
+    "options": [
+     "Energy is lost at each feeding level",
+     "Predators cannot reproduce",
+     "Plants eat predators",
+     "Sunlight stops at herbivores"
+    ],
+    "answer": 0,
+    "explanationMm": "အဆင့်တိုင်းတွင် စွမ်းအင် အများစု ဆုံးရှုံးသောကြောင့် အပေါ်ဆုံးအသားစားသတ္တဝါများကို ထောက်ပံ့နိုင်သော စွမ်းအင် နည်းသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-44",
+   "subjectId": "grade12-geography",
+   "chapterId": "ecosystems",
+   "titleMm": "အပူပိုင်းမိုးသစ်တောများ",
+   "titleEn": "Tropical Rainforests",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ရာသီဥတုနှင့် အလွှာများ",
+     "bodyMm": "အပူပိုင်းမိုးသစ်တောတွင် တစ်နှစ်လုံး ပူနွေးပြီး မိုးများသောကြောင့် အပင်များ လျင်မြန်စွာ ကြီးထွားသည်။ သစ်ပင်မြင့်များ၏ အပေါ်အလွှာ canopy အောက်တွင် အလင်းနည်းသော အလွှာများ ရှိသည်။",
+     "exampleMm": "ဥပမာ — ကချင်ပြည်နယ်တောင်ပိုင်းနှင့် တနင်္သာရီဒေသတွင် စိုစွတ်သောသစ်တောများ ရှိသည်။"
+    },
+    {
+     "headingMm": "မျိုးစုံကွဲပြားမှုနှင့် ခြိမ်းခြောက်မှု",
+     "bodyMm": "မိုးသစ်တောများတွင် မျိုးစိတ်အများအပြား နေထိုင်ပြီး ကာဗွန်များစွာ သိုလှောင်ထားသည်။ သစ်ခုတ်ခြင်း၊ စိုက်ခင်းချဲ့ခြင်းနှင့် လမ်းဖောက်ခြင်းတို့သည် နေရာပျက်စီးမှုကို ဖြစ်စေသည်။",
+     "exampleMm": "ဥပမာ — သစ်တောပျက်လျှင် မြေတိုက်စားမှုနှင့် ရေကြီးမှုလည်း တိုးနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ပူနွေးစိုစွတ်မှုက ကြီးထွားမှု မြန်စေသည်",
+    "Canopy က အလင်းကို ဖမ်းယူသည်",
+    "တောပျက်လျှင် ကာဗွန်နှင့် မျိုးစိတ် ဆုံးရှုံးသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Tropical rainforests are important for carbon because they:",
+    "options": [
+     "Produce fossil fuels quickly",
+     "Store large amounts in trees and soil",
+     "Reflect all sunlight",
+     "Contain no living things"
+    ],
+    "answer": 1,
+    "explanationMm": "သစ်ပင်နှင့် မြေဆီလွှာထဲတွင် ကာဗွန်များစွာ သိုလှောင်ထားသောကြောင့် ရာသီဥတုအတွက် အရေးကြီးသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-45",
+   "subjectId": "grade12-geography",
+   "chapterId": "ecosystems",
+   "titleMm": "မြက်ခင်းပြင်နှင့် Savanna",
+   "titleEn": "Grasslands and Savanna",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ရာသီအလိုက် မိုး",
+     "bodyMm": "Savanna တွင် မိုးရာသီနှင့် ခြောက်ရာသီ ရှင်းလင်းစွာ ရှိသည်။ မြက်များသည် ခြောက်ရာသီတွင် မြေပေါ်ပိုင်း သေဆုံးနိုင်သော်လည်း အမြစ်များမှ ပြန်ပေါက်လာသည်။",
+     "exampleMm": "ဥပမာ — အာဖရိက savanna တွင် ဆင်နှင့် သစ်ကုလားအုတ်များ နေထိုင်သည်။"
+    },
+    {
+     "headingMm": "မီးနှင့် စားကျက်",
+     "bodyMm": "အချိန်အခါအလိုက် မီးလောင်ခြင်းသည် သစ်ပင်ငယ်များကို ထိန်းပြီး မြက်ပေါက်မှုကို အားပေးနိုင်သည်။ သို့သော် တိရစ္ဆာန် အလွန်များလျှင် မြက်ခင်းပျက်စီးပြီး မြေတိုက်စားမှု ဖြစ်နိုင်သည်။",
+     "exampleMm": "ဥပမာ — စားကျက်လှည့်ပြောင်းသုံးခြင်းသည် မြက်ပြန်ပေါက်ရန် အချိန်ပေးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Savanna တွင် ခြောက်ရာသီ ရှိသည်",
+    "မြက်အမြစ်က ပြန်ပေါက်စေသည်",
+    "အလွန်စားကျက်ချလျှင် မြေပျက်နိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Grass survives the dry season mainly because:",
+    "options": [
+     "Rain falls every day",
+     "It becomes a tree",
+     "Its roots remain alive underground",
+     "Animals water it"
+    ],
+    "answer": 2,
+    "explanationMm": "မြေပေါ်ပိုင်း ခြောက်သွားသော်လည်း အမြစ်များ အသက်ရှင်နေပြီး မိုးရွာသောအခါ ပြန်ပေါက်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-46",
+   "subjectId": "grade12-geography",
+   "chapterId": "ecosystems",
+   "titleMm": "သဲကန္တာရ ဂေဟစနစ်",
+   "titleEn": "Desert Ecosystems",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ရေရှားပါးမှု",
+     "bodyMm": "သဲကန္တာရတွင် မိုးနည်းပြီး အငွေ့ပျံမှုများသောကြောင့် အပင်များသည် ရေကို သိုလှောင်ရန် သို့မဟုတ် ဆုံးရှုံးမှု လျော့ချရန် လိုက်လျောညီထွေ ဖြစ်ရသည်။ ရှားစောင်းပင်များတွင် အသားထူသော ပင်စည်နှင့် ဆူးများရှိသည်။",
+     "exampleMm": "ဥပမာ — အလယ်ပိုင်းခြောက်သွေ့ဒေသတွင် ရှားစောင်းနှင့် ထနောင်းပင်များ တွေ့ရသည်။"
+    },
+    {
+     "headingMm": "တိရစ္ဆာန် လိုက်လျောညီထွေမှု",
+     "bodyMm": "တိရစ္ဆာန်များစွာသည် ညဘက်တွင် လှုပ်ရှားပြီး နေ့ခင်းအပူကို ရှောင်ကြသည်။ အချို့သည် အစာမှ ရေရရှိပြီး အချို့သည် မြေတွင်းထဲတွင် နေထိုင်ကြသည်။",
+     "exampleMm": "ဥပမာ — ကုလားအုတ်သည် အဆီသိုလှောင်ပြီး ရေမသောက်ဘဲ ကြာရှည်နေနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ရေထိန်းသိမ်းမှုသည် အဓိကဖြစ်သည်",
+    "ဆူးက ရေဆုံးရှုံးမှု လျော့စေသည်",
+    "ညလှုပ်ရှားမှုက အပူရှောင်စေသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Cactus spines help mainly by:",
+    "options": [
+     "Attracting floods",
+     "Making rain",
+     "Cooling the whole desert",
+     "Reducing water loss and deterring animals"
+    ],
+    "answer": 3,
+    "explanationMm": "ဆူးများသည် အရွက်အစား ဖြစ်ပေါ်လာပြီး ရေဆုံးရှုံးမှုကို လျော့ချကာ တိရစ္ဆာန်များကို ကာကွယ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-47",
+   "subjectId": "grade12-geography",
+   "chapterId": "ecosystems",
+   "titleMm": "တောင်ပေါ် ဂေဟစနစ်",
+   "titleEn": "Mountain Ecosystems",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အမြင့်နှင့် အပူချိန်",
+     "bodyMm": "အမြင့်တက်လေလေ အပူချိန်ကျဆင်းပြီး လေပြင်းနှင့် ခရမ်းလွန်ရောင်ခြည် တိုးလာသည်။ ထို့ကြောင့် တောင်ခြေမှ ထိပ်အထိ အပင်အမျိုးအစားများ အလွှာလိုက် ပြောင်းလဲသွားသည်။",
+     "exampleMm": "ဥပမာ — ခါကာဘိုရာဇီတောင်တွင် အပူပိုင်းသစ်တောမှ ရေခဲပြင်အထိ တွေ့ရနိုင်သည်။"
+    },
+    {
+     "headingMm": "ထိခိုက်လွယ်မှု",
+     "bodyMm": "တောင်ပေါ်မျိုးစိတ်များသည် အေးသောရာသီဥတုနှင့် လိုက်လျောညီထွေဖြစ်ပြီး ရာသီဥတုပူလာလျှင် ပိုမြင့်ရာသို့ ရွေ့ရနိုင်သည်။ တောင်ထိပ်ရောက်ပြီးလျှင် ရွေ့စရာနေရာ မရှိတော့ပါ။",
+     "exampleMm": "ဥပမာ — ရေခဲမြစ်များ ကျုံ့လာလျှင် အောက်ပိုင်းရေစီး ပြောင်းလဲနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အမြင့်က အပင်အလွှာ ပြောင်းစေသည်",
+    "တောင်ထိပ်မျိုးစိတ် ထိခိုက်လွယ်သည်",
+    "ရေခဲမြစ်က ရေစီးကို ထိန်းပေးသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "As altitude increases, temperature generally:",
+    "options": [
+     "Falls",
+     "Rises quickly",
+     "Stays exactly the same",
+     "Becomes tropical"
+    ],
+    "answer": 0,
+    "explanationMm": "အမြင့်တက်လေလေ လေဖိအားနှင့် အပူချိန် ကျဆင်းလေလေ ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-48",
+   "subjectId": "grade12-geography",
+   "chapterId": "ecosystems",
+   "titleMm": "သန္တာကျောက်တန်းများ",
+   "titleEn": "Coral Reef Ecosystems",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ဖြစ်ပေါ်ပုံ",
+     "bodyMm": "သန္တာများသည် ပူနွေးပြီး ကြည်လင်သော ပင်လယ်ရေနိမ့်တွင် နေထိုင်သော တိရစ္ဆာန်ငယ်များ ဖြစ်သည်။ ၎င်းတို့အတွင်းရှိ ရေညှိများသည် နေအလင်းဖြင့် အစာထုတ်ပြီး သန္တာကို စွမ်းအင်ပေးသည်။",
+     "exampleMm": "ဥပမာ — မြိတ်ကျွန်းစုပတ်ဝန်းကျင်တွင် သန္တာကျောက်တန်းများ ရှိသည်။"
+    },
+    {
+     "headingMm": "ခြိမ်းခြောက်မှုများ",
+     "bodyMm": "ပင်လယ်ရေပူလွန်းလျှင် သန္တာသည် ရေညှိကို ထုတ်ပစ်ပြီး အဖြူရောင်ပြောင်းကာ coral bleaching ဖြစ်ပေါ်သည်။ ညစ်ညမ်းမှု၊ အနည်များခြင်းနှင့် ဖျက်ဆီးသောငါးဖမ်းနည်းများသည်လည်း ကျောက်တန်းကို ပျက်စီးစေသည်။",
+     "exampleMm": "ဥပမာ — ဒီရေတောပျက်လျှင် အနည်များ ပင်လယ်သို့ ပိုရောက်ပြီး သန္တာကို ဖုံးအုပ်နိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "သန္တာသည် ပူကြည်ရေနိမ့် လိုအပ်သည်",
+    "ရေညှိက စွမ်းအင်ပေးသည်",
+    "ရေပူလွန်းလျှင် bleaching ဖြစ်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Coral bleaching is mainly caused by:",
+    "options": [
+     "Too much shade from trees",
+     "Sea water becoming too warm",
+     "Cold freshwater only",
+     "Fish swimming nearby"
+    ],
+    "answer": 1,
+    "explanationMm": "ပင်လယ်ရေအပူချိန် မြင့်လွန်းသောအခါ သန္တာသည် အတွင်းရှိ ရေညှိကို ဆုံးရှုံးပြီး အဖြူရောင် ဖြစ်လာသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-49",
+   "subjectId": "grade12-geography",
+   "chapterId": "population",
+   "titleMm": "လူဦးရေတိုးပွားမှု တိုင်းတာခြင်း",
+   "titleEn": "Measuring Population Growth",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "မွေးနှုန်းနှင့် သေနှုန်း",
+     "bodyMm": "လူဦးရေပြောင်းလဲမှုသည် မွေးဖွားမှု၊ သေဆုံးမှုနှင့် ရွေ့ပြောင်းမှုတို့ပေါ် မူတည်သည်။ မွေးနှုန်းသည် သေနှုန်းထက် များလျှင် သဘာဝတိုးပွားမှု ဖြစ်ပေါ်သည်။ ရွေ့ဝင်မှုများလျှင် လူဦးရေ ပိုမိုတိုးနိုင်သည်။",
+     "exampleMm": "ဥပမာ — စက်မှုမြို့များတွင် အလုပ်ရှာသူများ ဝင်ရောက်သောကြောင့် လူဦးရေ မြန်မြန်တိုးတတ်သည်။"
+    },
+    {
+     "headingMm": "အဆင့်နှစ်ဆကာလ",
+     "bodyMm": "တိုးပွားနှုန်း မြင့်လေလေ လူဦးရေ နှစ်ဆဖြစ်ရန် ကြာချိန် တိုလေလေ ဖြစ်သည်။ အစားအစာ၊ ရေ၊ အိမ်ရာနှင့် အလုပ်အကိုင်တို့အပေါ် ဖိအား တိုးလာနိုင်သည်။",
+     "exampleMm": "ဥပမာ — နှစ်စဉ် ၂ ရာခိုင်နှုန်း တိုးလျှင် လူဦးရေသည် နှစ်ပေါင်း ၃၅ ခန့်တွင် နှစ်ဆဖြစ်နိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "မွေးနှုန်းများလျှင် သဘာဝတိုးပွားသည်",
+    "ရွေ့ပြောင်းမှုကလည်း လူဦးရေ ပြောင်းစေသည်",
+    "တိုးနှုန်းမြင့်လျှင် နှစ်ဆဖြစ်ချိန် တိုသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Natural increase occurs when:",
+    "options": [
+     "People emigrate",
+     "Deaths exceed births",
+     "Births exceed deaths",
+     "No children are born"
+    ],
+    "answer": 2,
+    "explanationMm": "မွေးဖွားမှုသည် သေဆုံးမှုထက် များသောအခါ သဘာဝတိုးပွားမှု ဖြစ်ပေါ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-50",
+   "subjectId": "grade12-geography",
+   "chapterId": "population",
+   "titleMm": "လူဦးရေအသက်အရွယ် ဖွဲ့စည်းပုံ",
+   "titleEn": "Population Pyramids",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ပိရမစ်ဖတ်ခြင်း",
+     "bodyMm": "Population pyramid တွင် အသက်အုပ်စုအလိုက် ကျား၊ မ အရေအတွက်ကို ပြထားသည်။ အောက်ခြေကျယ်လျှင် ကလေးများပြီး မွေးနှုန်းမြင့်ကြောင်း ပြသည်။ အပေါ်ပိုင်းကျယ်လာလျှင် သက်ကြီးရွယ်အိုများ များလာကြောင်း ပြသည်။",
+     "exampleMm": "ဥပမာ — ဖွံ့ဖြိုးဆဲနိုင်ငံများတွင် အောက်ခြေကျယ်သော ပိရမစ် တွေ့ရတတ်သည်။"
+    },
+    {
+     "headingMm": "စီမံကိန်းအတွက် အသုံးဝင်မှု",
+     "bodyMm": "အစိုးရများသည် ကျောင်း၊ ဆေးရုံနှင့် ပင်စင်လိုအပ်ချက်များကို ခန့်မှန်းရန် ပိရမစ်ကို သုံးသည်။ အလုပ်လုပ်နိုင်သောအသက်အုပ်စု ကြီးမားလျှင် စီးပွားရေးအခွင့်အလမ်း ဖြစ်နိုင်သော်လည်း အလုပ်ဖန်တီးရန် လိုအပ်သည်။",
+     "exampleMm": "ဥပမာ — လူငယ်များသောဒေသတွင် ကျောင်းနှင့် အလုပ်သင်တန်း ပိုလိုအပ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အောက်ခြေကျယ်လျှင် ကလေးများသည်",
+    "အပေါ်ကျယ်လျှင် သက်ကြီးများသည်",
+    "ပိရမစ်က ဝန်ဆောင်မှု စီမံရန် ကူညီသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "A wide base on a population pyramid shows:",
+    "options": [
+     "A shrinking workforce only",
+     "Mostly elderly people",
+     "No migration",
+     "Many children and high birth rate"
+    ],
+    "answer": 3,
+    "explanationMm": "အောက်ခြေသည် အငယ်ဆုံးအသက်အုပ်စုကို ပြသောကြောင့် ကျယ်နေလျှင် ကလေးများကြောင်း သိနိုင်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-51",
+   "subjectId": "grade12-geography",
+   "chapterId": "population",
+   "titleMm": "လူဦးရေ ပြောင်းလဲမှု အဆင့်များ",
+   "titleEn": "Demographic Transition",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အဆင့်များ",
+     "bodyMm": "ပထမအဆင့်တွင် မွေးနှုန်းနှင့် သေနှုန်း နှစ်ခုလုံး မြင့်သည်။ ကျန်းမာရေးနှင့် အစားအစာ တိုးတက်လာသောအခါ သေနှုန်း အရင်ကျဆင်းပြီး လူဦးရေ မြန်မြန်တိုးသည်။ နောက်ပိုင်းတွင် မွေးနှုန်းလည်း ကျဆင်းလာသည်။",
+     "exampleMm": "ဥပမာ — မြို့ပြနေထိုင်မှုနှင့် ပညာရေးတိုးတက်မှုသည် မိသားစုအရွယ်အစားကို လျော့နည်းစေတတ်သည်။"
+    },
+    {
+     "headingMm": "နောက်ဆုံးအဆင့်",
+     "bodyMm": "မွေးနှုန်းနှင့် သေနှုန်း နှစ်ခုလုံး နိမ့်သောအခါ လူဦးရေ တည်ငြိမ်နိုင်သည်။ အချို့နိုင်ငံများတွင် မွေးနှုန်း အလွန်နည်းပြီး လူဦးရေ ကျဆင်းကာ သက်ကြီးရွယ်အို အချိုး တိုးလာသည်။",
+     "exampleMm": "ဥပမာ — ဂျပန်တွင် သက်ကြီးရွယ်အိုအချိုး မြင့်မားသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "သေနှုန်း အရင်ကျတတ်သည်",
+    "မွေးနှုန်းနောက်ကျမှ ကျလျှင် လူဦးရေ တိုးသည်",
+    "နောက်ဆုံးတွင် နှစ်ခုလုံး နိမ့်နိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "In demographic transition, rapid growth happens when:",
+    "options": [
+     "Death rate falls before birth rate",
+     "Both rates rise together",
+     "Birth rate falls to zero",
+     "Migration stops"
+    ],
+    "answer": 0,
+    "explanationMm": "သေနှုန်း ကျဆင်းသော်လည်း မွေးနှုန်း မြင့်နေသေးသောအခါ လူဦးရေ မြန်မြန်တိုးပွားသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-52",
+   "subjectId": "grade12-geography",
+   "chapterId": "population",
+   "titleMm": "မှီခိုမှုအချိုးနှင့် အလုပ်သမားအင်အား",
+   "titleEn": "Dependency Ratio and Workforce",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အဓိပ္ပာယ်",
+     "bodyMm": "မှီခိုမှုအချိုးသည် ကလေးနှင့် သက်ကြီးရွယ်အိုအရေအတွက်ကို အလုပ်လုပ်နိုင်သောအသက်ရှိသူများနှင့် နှိုင်းယှဉ်ထားခြင်း ဖြစ်သည်။ အချိုးမြင့်လျှင် အလုပ်လုပ်သူတစ်ဦးချင်းအပေါ် ဝန်ထုပ်ပိုများသည်။",
+     "exampleMm": "ဥပမာ — ကလေးများသောမိသားစုတွင် ပညာရေးကုန်ကျစရိတ် ပိုများသည်။"
+    },
+    {
+     "headingMm": "စီးပွားရေး သက်ရောက်မှု",
+     "bodyMm": "အလုပ်လုပ်နိုင်သူအချိုး မြင့်ပြီး အလုပ်အကိုင် ရှိလျှင် demographic dividend ရရှိနိုင်သည်။ သို့သော် ပညာရေးနှင့် ကျန်းမာရေး မကောင်းလျှင် အခွင့်အလမ်း ဆုံးရှုံးနိုင်သည်။",
+     "exampleMm": "ဥပမာ — လူငယ်များအတွက် အလုပ်သင်တန်းပေးခြင်းသည် ဝင်ငွေတိုးစေနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "မှီခိုသူက ကလေးနှင့် သက်ကြီး ဖြစ်သည်",
+    "အချိုးမြင့်လျှင် ဝန်ထုပ်များသည်",
+    "အလုပ်ရှိမှ dividend ရသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "A high dependency ratio means:",
+    "options": [
+     "Everyone has a job",
+     "Many dependants compared with workers",
+     "No children exist",
+     "Taxes are unnecessary"
+    ],
+    "answer": 1,
+    "explanationMm": "အလုပ်လုပ်နိုင်သူနှင့် နှိုင်းယှဉ်လျှင် ကလေးနှင့် သက်ကြီးရွယ်အို များနေခြင်းကို ဆိုလိုသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-53",
+   "subjectId": "grade12-geography",
+   "chapterId": "population",
+   "titleMm": "လူဦးရေနှင့် အရင်းအမြစ် ဖိအား",
+   "titleEn": "Population and Resource Pressure",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "သယ်ဆောင်နိုင်စွမ်း",
+     "bodyMm": "ဒေသတစ်ခု၏ ရေ၊ မြေ၊ အစားအစာနှင့် စွမ်းအင်တို့သည် ထောက်ပံ့နိုင်သော လူဦးရေပမာဏကို ကန့်သတ်သည်။ နည်းပညာနှင့် ကုန်သွယ်မှုသည် ထိုစွမ်းရည်ကို တိုးစေနိုင်သော်လည်း သဘာဝပတ်ဝန်းကျင် ပျက်စီးမှုကို မဖြစ်စေသင့်ပါ။",
+     "exampleMm": "ဥပမာ — ရေရှားဒေသတွင် လူဦးရေတိုးလျှင် ရေအတွက် ပြိုင်ဆိုင်မှု တိုးလာသည်။"
+    },
+    {
+     "headingMm": "စားသုံးမှုပုံစံ",
+     "bodyMm": "လူဦးရေအရေအတွက်သာမက တစ်ဦးချင်း စားသုံးမှုပမာဏသည်လည်း အရေးကြီးသည်။ ချမ်းသာသောလူ့အဖွဲ့အစည်းများသည် စွမ်းအင်နှင့် ပစ္စည်းများ ပိုမိုသုံးစွဲတတ်သည်။",
+     "exampleMm": "ဥပမာ — ကားများသောမြို့တွင် လောင်စာသုံးစွဲမှု မြင့်မားသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အရင်းအမြစ်က လူဦးရေကို ကန့်သတ်နိုင်သည်",
+    "နည်းပညာက စွမ်းရည် တိုးစေနိုင်သည်",
+    "စားသုံးမှုပုံစံလည်း အရေးကြီးသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Environmental pressure depends on population size and:",
+    "options": [
+     "The number of mountains",
+     "Only the colour of houses",
+     "Consumption per person",
+     "Latitude alone"
+    ],
+    "answer": 2,
+    "explanationMm": "လူတစ်ဦးချင်း သုံးစွဲသော စွမ်းအင်နှင့် ပစ္စည်းပမာဏသည်လည်း ပတ်ဝန်းကျင်ဖိအားကို ဆုံးဖြတ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-54",
+   "subjectId": "grade12-geography",
+   "chapterId": "population",
+   "titleMm": "လူဦးရေဆိုင်ရာ မူဝါဒများ",
+   "titleEn": "Population Policies",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "မွေးနှုန်း လျှော့ချရေး",
+     "bodyMm": "အစိုးရများသည် မိသားစုစီမံကိန်းဝန်ဆောင်မှု၊ မိန်းကလေးပညာရေးနှင့် ကလေးကျန်းမာရေးတို့ကို တိုးမြှင့်ခြင်းဖြင့် မွေးနှုန်းကို လျှော့ချနိုင်သည်။ လူများ အသက်ရှင်နှုန်း မြင့်လာသောအခါ မိသားစုအရွယ်အစား သေးငယ်လာတတ်သည်။",
+     "exampleMm": "ဥပမာ — ကျေးလက်ကျန်းမာရေးဌာနများသည် သားဆက်ခြားအကြံပေးမှု ပေးနိုင်သည်။"
+    },
+    {
+     "headingMm": "လူဦးရေ ကျဆင်းသောနိုင်ငံများ",
+     "bodyMm": "အချို့နိုင်ငံများသည် ကလေးထောက်ပံ့ငွေ၊ မိဘခွင့်ရက်နှင့် ကလေးထိန်းဝန်ဆောင်မှုတို့ဖြင့် မွေးနှုန်းတိုးရန် ကြိုးစားကြသည်။ ရွေ့ဝင်လုပ်သားများကို လက်ခံခြင်းသည်လည်း အလုပ်သမားရှားပါးမှုကို ဖြေရှင်းနိုင်သည်။",
+     "exampleMm": "ဥပမာ — သက်ကြီးများသောနိုင်ငံများတွင် ကျန်းမာရေးလုပ်သား လိုအပ်မှု မြင့်မားသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ပညာရေးက မွေးနှုန်း လျော့စေနိုင်သည်",
+    "မိသားစုစီမံကိန်းက ရွေးချယ်ခွင့် ပေးသည်",
+    "အချို့နိုင်ငံက မွေးနှုန်းတိုးရန် အားပေးသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Which policy most helps reduce birth rates voluntarily?",
+    "options": [
+     "Removing clean water",
+     "Banning schools",
+     "Closing clinics",
+     "Girls' education and family planning services"
+    ],
+    "answer": 3,
+    "explanationMm": "မိန်းကလေးပညာရေးနှင့် မိသားစုစီမံကိန်းဝန်ဆောင်မှုတို့သည် လူများကို မိသားစုအရွယ်အစား ရွေးချယ်နိုင်စေသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-55",
+   "subjectId": "grade12-geography",
+   "chapterId": "population",
+   "titleMm": "သန်းခေါင်စာရင်းနှင့် လူဦးရေအချက်အလက်",
+   "titleEn": "Census and Population Data",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "သန်းခေါင်စာရင်း ကောက်ယူခြင်း",
+     "bodyMm": "သန်းခေါင်စာရင်းသည် နိုင်ငံအတွင်း လူဦးရေ၊ အသက်၊ ကျား၊ မ၊ ပညာရေးနှင့် အိမ်ရာအချက်အလက်များကို ကောက်ယူခြင်း ဖြစ်သည်။ ပုံမှန်ကောက်ယူခြင်းဖြင့် ပြောင်းလဲမှုများကို နှိုင်းယှဉ်နိုင်သည်။",
+     "exampleMm": "ဥပမာ — မြို့နယ်အလိုက် ကျောင်းလိုအပ်ချက်ကို သန်းခေါင်စာရင်းဖြင့် ခန့်မှန်းနိုင်သည်။"
+    },
+    {
+     "headingMm": "အချက်အလက် အရည်အသွေး",
+     "bodyMm": "ဝေးလံဒေသများ၊ ရွေ့ပြောင်းနေထိုင်သူများနှင့် အိမ်ရာမဲ့များကို ရေတွက်ရန် ခက်ခဲနိုင်သည်။ အချက်အလက်မှားယွင်းလျှင် ဝန်ဆောင်မှုစီမံကိန်းများ လွဲချော်နိုင်သည်။",
+     "exampleMm": "ဥပမာ — ရာသီအလိုက် လုပ်သားများသည် တစ်နေရာတွင် ကြာရှည်မနေတတ်ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "သန်းခေါင်စာရင်းက အခြေခံအချက်အလက် ပေးသည်",
+    "ပုံမှန်ကောက်လျှင် နှိုင်းယှဉ်နိုင်သည်",
+    "ရွေ့ပြောင်းသူများကို ရေတွက်ရန် ခက်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Why do governments conduct a census?",
+    "options": [
+     "To plan services using population data",
+     "To stop all migration",
+     "To change the weather",
+     "To count only mountains"
+    ],
+    "answer": 0,
+    "explanationMm": "လူဦးရေနှင့် အိမ်ရာအချက်အလက်များသည် ကျောင်း၊ ဆေးရုံနှင့် လမ်းစီမံကိန်းများအတွက် လိုအပ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-56",
+   "subjectId": "grade12-geography",
+   "chapterId": "settlement-urban",
+   "titleMm": "ကျေးလက်အခြေချမှု ပုံစံများ",
+   "titleEn": "Rural Settlement Patterns",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "စုစည်းနှင့် ပြန့်ကျဲနေထိုင်မှု",
+     "bodyMm": "လူများသည် ရေ၊ လယ်မြေကောင်းနှင့် လမ်းဆုံအနီးတွင် စုစည်းနေထိုင်တတ်ကြသည်။ တောင်ပေါ်ဒေသတွင် လယ်မြေအကွက်ငယ်များ ပြန့်ကျဲနေသောကြောင့် အိမ်များ ပြန့်ကျဲနေတတ်သည်။",
+     "exampleMm": "ဥပမာ — မြစ်ကမ်းဘေးရွာများသည် ရေနှင့် သယ်ယူပို့ဆောင်ရေးကြောင့် စုစည်းနေတတ်သည်။"
+    },
+    {
+     "headingMm": "မျဉ်းပုံ အခြေချမှု",
+     "bodyMm": "လမ်း သို့မဟုတ် မြစ်တစ်လျှောက် အိမ်များ တန်းစီနေခြင်းကို linear settlement ဟု ခေါ်သည်။ ဤပုံစံသည် သယ်ယူပို့ဆောင်ရေးလမ်းကြောင်းကို အသုံးချရန် လွယ်ကူစေသည်။",
+     "exampleMm": "ဥပမာ — အဝေးပြေးလမ်းဘေးရွာများတွင် ဆိုင်များ လမ်းတစ်လျှောက် ရှိနေတတ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ရေနှင့် လမ်းက အခြေချမှု ဆွဲဆောင်သည်",
+    "တောင်ပေါ်တွင် အိမ်ပြန့်ကျဲနိုင်သည်",
+    "Linear သည် လမ်းတစ်လျှောက် ဖြစ်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "A linear settlement grows mainly:",
+    "options": [
+     "In a perfect circle only",
+     "Along a road or river",
+     "Underground",
+     "On a glacier"
+    ],
+    "answer": 1,
+    "explanationMm": "အိမ်များသည် လမ်း သို့မဟုတ် မြစ်တစ်လျှောက် တန်းစီတည်ဆောက်ထားခြင်း ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-57",
+   "subjectId": "grade12-geography",
+   "chapterId": "settlement-urban",
+   "titleMm": "မြို့ပြမြေအသုံးချမှု ပုံစံ",
+   "titleEn": "Urban Land-Use Patterns",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "မြို့လယ်နှင့် အပြင်ဘက်",
+     "bodyMm": "မြို့လယ် CBD တွင် ရုံး၊ ဆိုင်နှင့် သယ်ယူပို့ဆောင်ရေးဆုံမှတ်များ စုစည်းနေပြီး မြေဈေး မြင့်မားသည်။ မြို့အပြင်ဘက်တွင် အိမ်ရာများ ပိုမိုကျယ်ဝန်းပြီး မြေဈေး နိမ့်တတ်သည်။",
+     "exampleMm": "ဥပမာ — ရန်ကုန်မြို့လယ်တွင် အဆောက်အအုံမြင့်များ များပြီး မြို့သစ်များတွင် အိမ်ရာကျယ်များ ရှိသည်။"
+    },
+    {
+     "headingMm": "စက်ရုံနှင့် အိမ်ရာ",
+     "bodyMm": "စက်ရုံများသည် လမ်း၊ ဆိပ်ကမ်းနှင့် လုပ်သားရရှိနိုင်သောနေရာအနီးတွင် တည်ရှိတတ်သည်။ ဝင်ငွေနည်းအိမ်ရာများသည် ဝန်ဆောင်မှုနည်းသောနေရာတွင် ဖြစ်ပေါ်နိုင်ပြီး မညီမျှမှု ဖြစ်စေသည်။",
+     "exampleMm": "ဥပမာ — စက်မှုဇုန်အနီးတွင် အလုပ်သမားအိမ်ရာများ များပြားသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "CBD တွင် မြေဈေး မြင့်သည်",
+    "မြို့ပြင်တွင် အိမ်ရာကျယ်နိုင်သည်",
+    "စက်ရုံက သယ်ယူပို့ဆောင်ရေး လိုအပ်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Land in the CBD is expensive mainly because:",
+    "options": [
+     "No one wants to use it",
+     "It is far from transport",
+     "Many businesses compete for accessible central land",
+     "It is always farmland"
+    ],
+    "answer": 2,
+    "explanationMm": "မြို့လယ်သည် ရောက်ရှိရန်လွယ်ပြီး စီးပွားရေးလုပ်ငန်းများ ပြိုင်ဆိုင်သောကြောင့် မြေဈေး မြင့်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-58",
+   "subjectId": "grade12-geography",
+   "chapterId": "settlement-urban",
+   "titleMm": "မြို့ပြအိမ်ရာနှင့် ကျူးကျော်ရပ်ကွက်များ",
+   "titleEn": "Urban Housing and Informal Settlements",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ဖြစ်ပေါ်ရခြင်း",
+     "bodyMm": "မြို့သို့ ရွေ့ဝင်သူများပြားပြီး တရားဝင်အိမ်ရာ ဈေးကြီးသောအခါ လူများသည် မြေလွတ်များတွင် ကိုယ်တိုင်အိမ်ဆောက်နေထိုင်ကြသည်။ ဤနေရာများတွင် ရေ၊ မိလ္လာ၊ လျှပ်စစ်နှင့် လမ်းများ မပြည့်စုံတတ်ပါ။",
+     "exampleMm": "ဥပမာ — ရန်ကုန်မြို့ပြင်ရပ်ကွက်အချို့တွင် ရေနှင့် လမ်းအခြေခံအဆောက်အအုံ လိုအပ်နေသည်။"
+    },
+    {
+     "headingMm": "ဖြေရှင်းနည်းများ",
+     "bodyMm": "မြေပိုင်ဆိုင်ခွင့် လုံခြုံစေခြင်း၊ အခြေခံဝန်ဆောင်မှုများ တဖြည်းဖြည်းပေးခြင်းနှင့် ဈေးသက်သာအိမ်ရာ ဆောက်လုပ်ခြင်းတို့က အခြေအနေကို တိုးတက်စေသည်။ အတင်းအကျပ် ဖယ်ရှားခြင်းသည် ပြဿနာကို အခြားနေရာသို့ ရွှေ့ပြောင်းစေနိုင်သည်။",
+     "exampleMm": "ဥပမာ — ရပ်ကွက်လူထုပါဝင်သော ရေမြောင်းပြုပြင်မှုသည် ရေလျှံမှုကို လျော့ချနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အိမ်ရာဈေးကြီးမှုက ကျူးကျော်မှု ဖြစ်စေနိုင်သည်",
+    "ဝန်ဆောင်မှုနည်းခြင်းက ကျန်းမာရေး ထိခိုက်စေသည်",
+    "တဖြည်းဖြည်း အဆင့်မြှင့်ခြင်းက ထိရောက်နိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Informal settlements grow mainly because:",
+    "options": [
+     "Jobs are only in villages",
+     "Cities have too many empty luxury homes for all",
+     "People dislike water supply",
+     "Affordable formal housing is insufficient"
+    ],
+    "answer": 3,
+    "explanationMm": "တရားဝင်အိမ်ရာ မလုံလောက်ပြီး ဈေးကြီးသောအခါ လူများသည် ကိုယ်တိုင်အိမ်ဆောက်နေထိုင်ရသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-59",
+   "subjectId": "grade12-geography",
+   "chapterId": "settlement-urban",
+   "titleMm": "မြို့ပြသယ်ယူပို့ဆောင်ရေးနှင့် ယာဉ်ကြောပိတ်ဆို့မှု",
+   "titleEn": "Urban Transport and Congestion",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ပိတ်ဆို့မှု အကြောင်းရင်း",
+     "bodyMm": "ကားအရေအတွက် တိုးလာခြင်း၊ လမ်းကျဉ်းခြင်းနှင့် အများပြည်သူသယ်ယူပို့ဆောင်ရေး မလုံလောက်ခြင်းတို့သည် ယာဉ်ကြောပိတ်ဆို့မှုကို ဖြစ်စေသည်။ ပိတ်ဆို့မှုသည် အချိန်ဖြုန်းတီးပြီး လေထုညစ်ညမ်းမှုနှင့် လောင်စာသုံးစွဲမှုကို တိုးစေသည်။",
+     "exampleMm": "ဥပမာ — ရန်ကုန်တွင် အလုပ်ချိန်များတွင် လမ်းမကြီးများ ပိတ်ဆို့တတ်သည်။"
+    },
+    {
+     "headingMm": "ဖြေရှင်းနည်းများ",
+     "bodyMm": "ဘတ်စ်ကား၊ ရထားနှင့် စက်ဘီးလမ်းများ တိုးမြှင့်ခြင်းသည် ကားအသုံးပြုမှုကို လျော့ချနိုင်သည်။ အိမ်နှင့် အလုပ်နီးစပ်သော မြို့စီမံကိန်းသည်လည်း ခရီးအကွာအဝေးကို တိုစေသည်။",
+     "exampleMm": "ဥပမာ — BRT စနစ်တွင် ဘတ်စ်ကားအတွက် သီးသန့်လမ်းကြောင်း ထားရှိသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ကားများလျှင် ပိတ်ဆို့မှု တိုးသည်",
+    "အများပြည်သူပို့ဆောင်ရေးက လျော့ချနိုင်သည်",
+    "နီးစပ်သောစီမံကိန်းက ခရီးတိုစေသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Bus rapid transit reduces congestion by:",
+    "options": [
+     "Giving buses dedicated lanes and faster journeys",
+     "Removing all roads",
+     "Making cars larger",
+     "Stopping people travelling"
+    ],
+    "answer": 0,
+    "explanationMm": "သီးသန့်လမ်းကြောင်းကြောင့် ဘတ်စ်ကားများ မြန်ဆန်ပြီး လူအများအပြား သယ်ဆောင်နိုင်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-60",
+   "subjectId": "grade12-geography",
+   "chapterId": "settlement-urban",
+   "titleMm": "မြို့ကြီးများ၏ ဝန်ဆောင်မှုနှင့် အဆင့်အတန်း",
+   "titleEn": "Urban Services and Hierarchy",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ဝန်ဆောင်မှုအဆင့်",
+     "bodyMm": "ရွာငယ်တွင် အခြေခံဆိုင်၊ မူလတန်းကျောင်းနှင့် ကျန်းမာရေးဌာနငယ် ရှိနိုင်သည်။ မြို့ကြီးတွင်မူ ဆေးရုံကြီး၊ တက္ကသိုလ်နှင့် အထူးကုန်တိုက်များ ရှိပြီး လူအများအပြားကို ဝန်ဆောင်မှုပေးသည်။",
+     "exampleMm": "ဥပမာ — မန္တလေးသည် အလယ်ပိုင်းဒေသအတွက် အဓိကဝန်ဆောင်မှုမြို့ ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "Sphere of influence",
+     "bodyMm": "မြို့တစ်မြို့၏ ဝန်ဆောင်မှုကို အသုံးပြုသော ပတ်ဝန်းကျင်ဧရိယာကို sphere of influence ဟု ခေါ်သည်။ သယ်ယူပို့ဆောင်ရေး ကောင်းလာလျှင် ထိုဧရိယာ ကျယ်ပြန့်လာနိုင်သည်။",
+     "exampleMm": "ဥပမာ — အဝေးပြေးလမ်းကောင်းသောမြို့သို့ လူများ ဈေးဝယ်ရန် ပိုလာကြသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "မြို့ကြီးတွင် အထူးဝန်ဆောင်မှု များသည်",
+    "ရွာတွင် အခြေခံဝန်ဆောင်မှု ရှိသည်",
+    "လမ်းကောင်းလျှင် ဆွဲဆောင်ဧရိယာ ကျယ်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "A city's sphere of influence is:",
+    "options": [
+     "Its tallest building",
+     "The area it serves",
+     "Only its central market",
+     "The land under its roads"
+    ],
+    "answer": 1,
+    "explanationMm": "မြို့၏ ဆိုင်၊ ဆေးရုံနှင့် ကျောင်းများကို အသုံးပြုသော ပတ်ဝန်းကျင်ဧရိယာကို ဆိုလိုသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-61",
+   "subjectId": "grade12-geography",
+   "chapterId": "settlement-urban",
+   "titleMm": "ကျေးလက်နှင့် မြို့ပြ ဆက်နွယ်မှု",
+   "titleEn": "Rural-Urban Linkages",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အပြန်အလှန် မှီခိုမှု",
+     "bodyMm": "ကျေးလက်သည် မြို့အတွက် အစားအစာ၊ ကုန်ကြမ်းနှင့် လုပ်သားများ ပေးသည်။ မြို့သည် ကျေးလက်အတွက် စက်ပစ္စည်း၊ ဆေးဝါး၊ ပညာရေးနှင့် ဈေးကွက်များ ပေးသည်။",
+     "exampleMm": "ဥပမာ — မြစ်ဝကျွန်းပေါ်စပါးသည် ရန်ကုန်ဈေးကွက်သို့ ရောက်ရှိသည်။"
+    },
+    {
+     "headingMm": "ငွေလွှဲမှုနှင့် ရွေ့ပြောင်းမှု",
+     "bodyMm": "မြို့တွင်အလုပ်လုပ်သူများသည် ကျေးလက်မိသားစုထံသို့ ငွေလွှဲပေးပို့တတ်သည်။ သို့သော် လူငယ်များ ထွက်ခွာသွားလျှင် ကျေးလက်တွင် လုပ်သားနှင့် ဝန်ဆောင်မှု လျော့နည်းနိုင်သည်။",
+     "exampleMm": "ဥပမာ — ငွေလွှဲမှုဖြင့် ရွာတွင် အိမ်ပြုပြင်ခြင်းနှင့် ကျောင်းစရိတ် ပေးနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ကျေးလက်က အစားအစာ ပေးသည်",
+    "မြို့က ဈေးကွက်နှင့် ဝန်ဆောင်မှု ပေးသည်",
+    "ငွေလွှဲမှုက မိသားစုကို ကူညီသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Remittances are:",
+    "options": [
+     "Rainfall records",
+     "Taxes on imports",
+     "Money sent home by migrants",
+     "Types of soil"
+    ],
+    "answer": 2,
+    "explanationMm": "ရွေ့ပြောင်းအလုပ်လုပ်သူများ မိသားစုထံသို့ ပြန်ပို့သော ငွေကို remittance ဟု ခေါ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-62",
+   "subjectId": "grade12-geography",
+   "chapterId": "settlement-urban",
+   "titleMm": "ရေရှည်တည်တံ့သော မြို့များ",
+   "titleEn": "Sustainable Cities",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "စိမ်းလန်းသောစီမံကိန်း",
+     "bodyMm": "ရေရှည်တည်တံ့သောမြို့တွင် အများပြည်သူသယ်ယူပို့ဆောင်ရေး၊ သစ်ပင်စိုက်ခင်းနှင့် စွမ်းအင်ချွေတာအဆောက်အအုံများ ရှိသည်။ အိမ်နှင့် အလုပ်နီးစပ်လျှင် ခရီးသွားလာမှု လျော့နည်းပြီး လေထုညစ်ညမ်းမှု ကျဆင်းသည်။",
+     "exampleMm": "ဥပမာ — မြို့ပန်းခြံများသည် အပူလျော့ချပြီး ရေစိမ့်ဝင်မှုကို ကူညီသည်။"
+    },
+    {
+     "headingMm": "အမှိုက်နှင့် ရေ",
+     "bodyMm": "အမှိုက်ခွဲခြားခြင်း၊ ပြန်လည်အသုံးပြုခြင်းနှင့် မိလ္လာရေသန့်စင်ခြင်းတို့သည် မြစ်များကို ကာကွယ်သည်။ မိုးရေစုဆောင်းခြင်းနှင့် ရေချွေတာခြင်းသည်လည်း အရေးကြီးသည်။",
+     "exampleMm": "ဥပမာ — အိမ်ခေါင်မိုးမှ မိုးရေစုပြီး ဥယျာဉ်အတွက် သုံးနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "သယ်ယူပို့ဆောင်ရေးကောင်းလျှင် ညစ်ညမ်းမှု လျော့သည်",
+    "သစ်ပင်က မြို့အပူ လျော့စေသည်",
+    "အမှိုက်စီမံမှုက မြစ်ကို ကာကွယ်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Which feature most helps a sustainable city?",
+    "options": [
+     "Removing all parks",
+     "More traffic congestion",
+     "Dumping waste in rivers",
+     "Efficient public transport and green space"
+    ],
+    "answer": 3,
+    "explanationMm": "အများပြည်သူသယ်ယူပို့ဆောင်ရေးနှင့် စိမ်းလန်းသောနေရာများသည် ညစ်ညမ်းမှုနှင့် အပူကို လျော့ချသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-63",
+   "subjectId": "grade12-geography",
+   "chapterId": "settlement-urban",
+   "titleMm": "ရန်ကုန်မြို့ ကြီးထွားမှု",
+   "titleEn": "Growth of Yangon",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ဆိပ်ကမ်းမြို့မှ မြို့ကြီးသို့",
+     "bodyMm": "ရန်ကုန်သည် မြစ်နှင့် ပင်လယ်ဆက်သွယ်မှုကောင်းသော ဆိပ်ကမ်းမြို့အဖြစ် ကြီးထွားလာသည်။ ကုန်သွယ်မှု၊ စက်မှုလုပ်ငန်းနှင့် အစိုးရရုံးများကြောင့် လူများ ရွေ့ဝင်လာကြသည်။",
+     "exampleMm": "ဥပမာ — သီလဝါဆိပ်ကမ်းနှင့် စက်မှုဇုန်သည် အလုပ်အကိုင်များ ဖန်တီးပေးသည်။"
+    },
+    {
+     "headingMm": "စိန်ခေါ်မှုများ",
+     "bodyMm": "လူဦးရေတိုးလာသောအခါ အိမ်ရာ၊ ရေ၊ လမ်းနှင့် အမှိုက်စီမံမှုအပေါ် ဖိအား တိုးလာသည်။ မြေနိမ့်ပြီး မိုးများသောကြောင့် ရေလျှံမှုသည်လည်း အရေးကြီးသော ပြဿနာ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ — မုတ်သုံမိုးပြင်းချိန်တွင် မြို့နယ်အချို့ ရေလျှံတတ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဆိပ်ကမ်းက ကြီးထွားမှု အားပေးသည်",
+    "စက်မှုဇုန်က အလုပ်ပေးသည်",
+    "အိမ်ရာနှင့် ရေလျှံမှုသည် စိန်ခေါ်မှုဖြစ်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Yangon grew strongly mainly because of its:",
+    "options": [
+     "Port and trade location",
+     "Desert climate",
+     "High mountains",
+     "Lack of rivers"
+    ],
+    "answer": 0,
+    "explanationMm": "မြစ်နှင့် ပင်လယ်ဆက်သွယ်မှုကောင်းသော ဆိပ်ကမ်းတည်နေရာသည် ကုန်သွယ်မှုနှင့် အလုပ်အကိုင်ကို ဆွဲဆောင်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-64",
+   "subjectId": "grade12-geography",
+   "chapterId": "agriculture",
+   "titleMm": "စိုက်ပျိုးရေးစနစ် အမျိုးအစားများ",
+   "titleEn": "Types of Farming Systems",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ကိုယ်ပိုင်စားသုံးနှင့် စီးပွားဖြစ်",
+     "bodyMm": "Subsistence farming တွင် မိသားစုစားသုံးရန် အဓိကစိုက်ပျိုးပြီး ပိုလျှံမှုအနည်းငယ်သာ ရောင်းချသည်။ Commercial farming တွင် ဈေးကွက်အတွက် အကြီးစားစိုက်ပျိုးပြီး စက်ယန္တရားနှင့် အရင်းအနှီး ပိုသုံးသည်။",
+     "exampleMm": "ဥပမာ — ကျေးလက်မိသားစုလယ်ငယ်သည် subsistence ပုံစံ ဖြစ်နိုင်သည်။"
+    },
+    {
+     "headingMm": "အထူးပြုစိုက်ပျိုးမှု",
+     "bodyMm": "သီးနှံတစ်မျိုးတည်းကို ကျယ်ကျယ်ပြန့်ပြန့် စိုက်ခြင်းကို monoculture ဟု ခေါ်သည်။ ထိရောက်မှုရှိသော်လည်း ပိုးမွှားနှင့် ဈေးနှုန်းကျဆင်းမှုအန္တရာယ် ပိုများသည်။",
+     "exampleMm": "ဥပမာ — ရာဘာစိုက်ခင်းကြီးများသည် monoculture ဥပမာဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Subsistence သည် မိသားစုစားသုံးရန် ဖြစ်သည်",
+    "Commercial သည် ဈေးကွက်အတွက် ဖြစ်သည်",
+    "Monoculture တွင် အန္တရာယ်စုပုံသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Subsistence farming mainly produces food for:",
+    "options": [
+     "Export only",
+     "The farmer's family",
+     "Factories",
+     "Tourists"
+    ],
+    "answer": 1,
+    "explanationMm": "Subsistence farming တွင် ထုတ်လုပ်မှုအများစုကို မိသားစုကိုယ်တိုင် စားသုံးသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-65",
+   "subjectId": "grade12-geography",
+   "chapterId": "agriculture",
+   "titleMm": "ရွှေ့ပြောင်းတောင်ယာ စိုက်ပျိုးမှု",
+   "titleEn": "Shifting Cultivation",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "လုပ်ဆောင်ပုံ",
+     "bodyMm": "တောင်ပေါ်ဒေသတွင် သစ်တောအကွက်ငယ်ကို ရှင်းလင်းပြီး ပြာကို မြေဩဇာအဖြစ် သုံးကာ နှစ်အနည်းငယ် စိုက်ပျိုးသည်။ မြေဆီဩဇာ ကျဆင်းလာသောအခါ အခြားနေရာသို့ ရွှေ့ပြီး မြေကို ပြန်လည်ကောင်းမွန်ရန် အနားပေးသည်။",
+     "exampleMm": "ဥပမာ — ချင်းနှင့် ကချင်တောင်တန်းဒေသများတွင် တောင်ယာစိုက်ပျိုးမှု တွေ့ရသည်။"
+    },
+    {
+     "headingMm": "ဖိအားများ",
+     "bodyMm": "လူဦးရေတိုးပြီး အနားပေးကာလ တိုလာလျှင် မြေဆီဩဇာ မပြန်လည်နိုင်တော့ဘဲ မြေတိုက်စားမှု တိုးလာသည်။ အမြဲတမ်းသီးနှံနှင့် သစ်တောစိုက်ပျိုးမှုပေါင်းစပ်ခြင်းသည် အစားထိုးနည်းလမ်း ဖြစ်နိုင်သည်။",
+     "exampleMm": "ဥပမာ — ကော်ဖီနှင့် သစ်ပင်ရောစိုက်ခြင်းသည် မြေကို ကာကွယ်ပေးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ပြာက ခဏတာ ဩဇာပေးသည်",
+    "အနားပေးကာလက မြေပြန်ကောင်းစေသည်",
+    "အနားပေးချိန်တိုလျှင် မြေပျက်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Shifting cultivation becomes unsustainable when:",
+    "options": [
+     "Rain falls gently",
+     "Farmers rest land for long",
+     "Fallow periods become too short",
+     "Trees regrow fully"
+    ],
+    "answer": 2,
+    "explanationMm": "မြေကို အနားပေးချိန် တိုလွန်းလျှင် မြေဆီဩဇာ ပြန်မကောင်းနိုင်ဘဲ တိုက်စားမှု တိုးလာသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-66",
+   "subjectId": "grade12-geography",
+   "chapterId": "agriculture",
+   "titleMm": "စပါးစိုက်ပျိုးမှုနှင့် ရေစီမံမှု",
+   "titleEn": "Rice Cultivation and Water",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "လိုအပ်သောအခြေအနေ",
+     "bodyMm": "စပါးသည် ပူနွေးသောရာသီနှင့် ရေအလုံအလောက် လိုအပ်ပြီး လယ်ကွင်းတွင် ရေထိန်းထားနိုင်ရန် ကန်သင်းများ ဆောက်လုပ်သည်။ ပျိုးပင်များကို ပျိုးခင်းမှ ရွှေ့စိုက်ခြင်းသည် အထွက်နှုန်း တိုးစေနိုင်သည်။",
+     "exampleMm": "ဥပမာ — မြစ်ဝကျွန်းပေါ်တွင် မုတ်သုံမိုးနှင့် မြစ်ရေကို အသုံးပြု၍ စပါးစိုက်ကြသည်။"
+    },
+    {
+     "headingMm": "စိန်ခေါ်မှုများ",
+     "bodyMm": "ရေငန်ဝင်ရောက်မှု၊ ရေကြီးမှုနှင့် မိုးမမှန်မှုတို့သည် စပါးအထွက်ကို ထိခိုက်စေသည်။ ဆားဒဏ်ခံမျိုးစေ့နှင့် ရေထိန်းတံခါးများသည် ကမ်းရိုးတန်းလယ်သမားများကို ကူညီနိုင်သည်။",
+     "exampleMm": "ဥပမာ — ရခိုင်ကမ်းရိုးတန်းတွင် ဆားငန်ရေကို ကာကွယ်ရန် တာတမံများ လိုအပ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "စပါးက ပူနွေးမှုနှင့် ရေ လိုအပ်သည်",
+    "ကန်သင်းက ရေထိန်းပေးသည်",
+    "ရေငန်က အထွက်လျော့စေနိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Why are bunds built around paddy fields?",
+    "options": [
+     "To make soil salty",
+     "To stop sunlight",
+     "To keep out all farmers",
+     "To hold water in the field"
+    ],
+    "answer": 3,
+    "explanationMm": "ကန်သင်းများသည် လယ်ကွင်းအတွင်း ရေကို ထိန်းထားပြီး စပါးကြီးထွားမှုကို ကူညီသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-67",
+   "subjectId": "grade12-geography",
+   "chapterId": "agriculture",
+   "titleMm": "ခြောက်သွေ့ဒေသ သီးနှံများ",
+   "titleEn": "Dry Zone Crops",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "မိုးနည်းဒေသ စိုက်ပျိုးမှု",
+     "bodyMm": "အလယ်ပိုင်းခြောက်သွေ့ဒေသတွင် နှမ်း၊ ပဲမျိုးစုံ၊ မြေပဲနှင့် ဝါတို့ကို မိုးရေအပေါ် မှီခို၍ စိုက်ပျိုးကြသည်။ သီးနှံအလှည့်ကျစိုက်ခြင်းသည် မြေဆီဩဇာကို ထိန်းသိမ်းပေးပြီး ပိုးမွှားအန္တရာယ်ကို လျော့ချသည်။",
+     "exampleMm": "ဥပမာ — မကွေးနှင့် စစ်ကိုင်းဒေသတွင် နှမ်းနှင့် ပဲစိုက်ပျိုးမှု များပြားသည်။"
+    },
+    {
+     "headingMm": "ရေချွေတာနည်းများ",
+     "bodyMm": "မြေဖုံးအုပ်ခြင်း၊ ရေစက်ချစနစ်နှင့် မိုးရေစုကန်များသည် ရေရှားပါးမှုကို လျော့ချနိုင်သည်။ မိုးခေါင်ဒဏ်ခံမျိုးစေ့များသည်လည်း အရေးကြီးသည်။",
+     "exampleMm": "ဥပမာ — ရေစက်ချစနစ်သည် အပင်အမြစ်အနီးသို့ ရေကို တိုက်ရိုက်ပေးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "နှမ်းနှင့် ပဲသည် ခြောက်သွေ့ဒေသသီးနှံဖြစ်သည်",
+    "အလှည့်ကျစိုက်မှုက မြေထိန်းပေးသည်",
+    "ရေစက်ချစနစ်က ရေချွေတာသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Drip irrigation saves water because it:",
+    "options": [
+     "Delivers water directly to plant roots",
+     "Floods whole fields",
+     "Uses seawater",
+     "Stops plants growing"
+    ],
+    "answer": 0,
+    "explanationMm": "ရေကို အပင်အမြစ်အနီးသို့ ဖြည်းဖြည်းပေးသောကြောင့် အငွေ့ပျံဆုံးရှုံးမှု နည်းသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-68",
+   "subjectId": "grade12-geography",
+   "chapterId": "agriculture",
+   "titleMm": "မွေးမြူရေးနှင့် စားကျက်စီမံမှု",
+   "titleEn": "Livestock and Grazing",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "မွေးမြူရေး အခန်းကဏ္ဍ",
+     "bodyMm": "နွား၊ ဆိတ်၊ ကြက်နှင့် ဝက်တို့သည် အသား၊ နို့၊ ဥနှင့် ဝင်ငွေကို ပေးသည်။ တိရစ္ဆာန်ချေးသည် မြေဩဇာအဖြစ် အသုံးဝင်ပြီး နွားများသည် လယ်ထွန်ရာတွင်လည်း ကူညီနိုင်သည်။",
+     "exampleMm": "ဥပမာ — ခြောက်သွေ့ဒေသတွင် နွားနှင့် ဆိတ်မွေးမြူမှု အရေးကြီးသည်။"
+    },
+    {
+     "headingMm": "အလွန်စားကျက်ချမှု",
+     "bodyMm": "တိရစ္ဆာန် အလွန်များလျှင် မြက်ပင်များ ပျက်စီးပြီး မြေတိုက်စားမှုနှင့် သဲကန္တာရဖြစ်မှု တိုးလာနိုင်သည်။ စားကျက်လှည့်ပြောင်းခြင်းနှင့် ရေအရင်းအမြစ် စီမံခြင်းတို့က မြေကို ကာကွယ်သည်။",
+     "exampleMm": "ဥပမာ — စားကျက်အကွက်များကို အလှည့်ကျအနားပေးခြင်းသည် မြက်ပြန်ပေါက်စေသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "မွေးမြူရေးက အစာနှင့် ဝင်ငွေ ပေးသည်",
+    "ချေးက မြေဩဇာ ဖြစ်သည်",
+    "အလွန်စားကျက်ချလျှင် မြေပျက်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Overgrazing mainly leads to:",
+    "options": [
+     "More grass forever",
+     "Soil erosion and land degradation",
+     "Heavier rainfall",
+     "Richer soil everywhere"
+    ],
+    "answer": 1,
+    "explanationMm": "မြက်အဖုံးပျက်စီးသောအခါ မြေမျက်နှာပြင်သည် လေနှင့် မိုးတိုက်စားမှုကို ခံရလွယ်လာသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-69",
+   "subjectId": "grade12-geography",
+   "chapterId": "agriculture",
+   "titleMm": "စိုက်ခင်းကြီးများနှင့် ကုန်ကြမ်းသီးနှံ",
+   "titleEn": "Plantations and Cash Crops",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "စိုက်ခင်းစနစ်",
+     "bodyMm": "ရာဘာ၊ လက်ဖက်၊ ကော်ဖီနှင့် ဆီအုန်းစိုက်ခင်းကြီးများသည် ဈေးကွက်အတွက် ထုတ်လုပ်ပြီး လုပ်သားများစွာ ငှားရမ်းသည်။ ထုတ်လုပ်မှုကို စက်ရုံတွင် ပြုပြင်ပြီး ပြည်ပသို့ တင်ပို့တတ်သည်။",
+     "exampleMm": "ဥပမာ — ရှမ်းပြည်နယ်တွင် လက်ဖက်စိုက်ပျိုးမှုနှင့် တနင်္သာရီတွင် ရာဘာစိုက်ခင်းများ ရှိသည်။"
+    },
+    {
+     "headingMm": "အကျိုးနှင့် ပြဿနာ",
+     "bodyMm": "စိုက်ခင်းများသည် အလုပ်အကိုင်နှင့် ပြည်ပဝင်ငွေ ပေးနိုင်သည်။ သို့သော် သစ်တောရှင်းလင်းမှု၊ မြေပိုင်ဆိုင်မှုအငြင်းပွားမှုနှင့် ဈေးနှုန်းအတက်အကျတို့သည် ပြဿနာ ဖြစ်နိုင်သည်။",
+     "exampleMm": "ဥပမာ — ရာဘာဈေးကျသောအခါ စိုက်ခင်းလုပ်သားဝင်ငွေ ထိခိုက်နိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Cash crop သည် ရောင်းချရန် ဖြစ်သည်",
+    "စိုက်ခင်းက အလုပ်ပေးနိုင်သည်",
+    "ဈေးနှုန်းအတက်အကျက အန္တရာယ်ဖြစ်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "A cash crop is grown mainly for:",
+    "options": [
+     "Shade only",
+     "Family use only",
+     "Sale in markets",
+     "Soil colour"
+    ],
+    "answer": 2,
+    "explanationMm": "Cash crop ကို မိသားစုစားသုံးရန်ထက် ဈေးကွက်တွင် ရောင်းချရန် အဓိကစိုက်ပျိုးသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-70",
+   "subjectId": "grade12-geography",
+   "chapterId": "agriculture",
+   "titleMm": "အစားအစာလုံခြုံရေးနှင့် ထောက်ပံ့မှုကွင်းဆက်",
+   "titleEn": "Food Security and Supply Chains",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အစားအစာလုံခြုံမှု",
+     "bodyMm": "လူတိုင်း လုံလောက်ပြီး အာဟာရပြည့်ဝသော အစားအစာကို ပုံမှန်ရရှိနိုင်ခြင်းကို food security ဟု ခေါ်သည်။ ထုတ်လုပ်မှုသာမက သယ်ယူပို့ဆောင်မှု၊ သိုလှောင်မှုနှင့် ဝယ်ယူနိုင်သောဝင်ငွေတို့လည်း အရေးကြီးသည်။",
+     "exampleMm": "ဥပမာ — လမ်းပျက်သောဒေသတွင် အစားအစာဈေး မြင့်တက်နိုင်သည်။"
+    },
+    {
+     "headingMm": "ဆုံးရှုံးမှု လျှော့ချခြင်း",
+     "bodyMm": "အအေးခန်းသိုလှောင်မှု၊ ကောင်းမွန်သောထုပ်ပိုးမှုနှင့် လမ်းကောင်းများသည် အစားအစာပျက်စီးမှုကို လျော့ချသည်။ တောင်သူများသည် ဈေးကွက်အချက်အလက် ရရှိလျှင် ပိုမိုကောင်းသော ဈေးနှုန်း ရနိုင်သည်။",
+     "exampleMm": "ဥပမာ — ဖုန်းဖြင့် ဈေးနှုန်းသိရသောတောင်သူသည် ရောင်းချမည့်ဈေးကို ရွေးချယ်နိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Food security တွင် ရရှိနိုင်မှုနှင့် ဝယ်နိုင်မှု ပါဝင်သည်",
+    "သိုလှောင်မှုက ပျက်စီးမှု လျော့စေသည်",
+    "လမ်းကောင်းက ဈေးနှုန်း တည်ငြိမ်စေနိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Food security requires food to be available and:",
+    "options": [
+     "Grown in one place only",
+     "Only exported",
+     "Stored forever",
+     "Affordable and accessible to people"
+    ],
+    "answer": 3,
+    "explanationMm": "အစားအစာ ရှိနေရုံသာမက လူများ ဝယ်ယူနိုင်ပြီး ရရှိနိုင်ရန်လည်း လိုအပ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-71",
+   "subjectId": "grade12-geography",
+   "chapterId": "industry-energy",
+   "titleMm": "စက်မှုလုပ်ငန်း တည်နေရာ ရွေးချယ်မှု",
+   "titleEn": "Industrial Location Factors",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ကုန်ကြမ်းနှင့် ဈေးကွက်",
+     "bodyMm": "စက်ရုံများသည် ကုန်ကြမ်း၊ လုပ်သား၊ စွမ်းအင်၊ သယ်ယူပို့ဆောင်ရေးနှင့် ဈေးကွက်အနီးတွင် တည်ရှိရန် ကြိုးစားကြသည်။ လေးလံသောကုန်ကြမ်းသုံးသောစက်ရုံသည် ကုန်ကြမ်းအရင်းအမြစ်အနီးတွင် ရှိတတ်သည်။",
+     "exampleMm": "ဥပမာ — ဘိလပ်မြေစက်ရုံသည် ထုံးကျောက်ရရှိသောနေရာအနီးတွင် တည်ရှိတတ်သည်။"
+    },
+    {
+     "headingMm": "အစိုးရမူဝါဒနှင့် အခြေခံအဆောက်အအုံ",
+     "bodyMm": "စက်မှုဇုန်၊ လျှပ်စစ်မီး၊ ဆိပ်ကမ်းနှင့် အခွန်သက်သာမှုတို့သည် ရင်းနှီးမြှုပ်နှံမှုကို ဆွဲဆောင်နိုင်သည်။ ပတ်ဝန်းကျင်စည်းမျဉ်းများသည်လည်း တည်နေရာရွေးချယ်မှုကို လွှမ်းမိုးသည်။",
+     "exampleMm": "ဥပမာ — သီလဝါအထူးစီးပွားရေးဇုန်သည် ဆိပ်ကမ်းအနီးတွင် ရှိသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "သယ်ယူပို့ဆောင်ရေးက ကုန်ကျစရိတ် ဆုံးဖြတ်သည်",
+    "လုပ်သားနှင့် စွမ်းအင် လိုအပ်သည်",
+    "စက်မှုဇုန်က ရင်းနှီးမြှုပ်နှံမှု ဆွဲဆောင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "A cement plant is often located near limestone because:",
+    "options": [
+     "Raw material is heavy and costly to transport",
+     "Limestone is a finished product",
+     "Workers dislike cities",
+     "Cement needs sea water"
+    ],
+    "answer": 0,
+    "explanationMm": "ထုံးကျောက်သည် လေးလံသောကြောင့် အနီးတွင်ရှိလျှင် သယ်ယူပို့ဆောင်ရေးကုန်ကျစရိတ် လျော့နည်းသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-72",
+   "subjectId": "grade12-geography",
+   "chapterId": "industry-energy",
+   "titleMm": "အထည်ချုပ်နှင့် ထုတ်လုပ်မှုလုပ်ငန်း",
+   "titleEn": "Textile and Manufacturing Industry",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ထုတ်လုပ်မှု အဆင့်များ",
+     "bodyMm": "ချည်မျှင်ထုတ်လုပ်ခြင်း၊ အထည်ယက်ခြင်း၊ ဆေးဆိုးခြင်းနှင့် အဝတ်ချုပ်ခြင်းတို့သည် အထည်လုပ်ငန်း၏ အဆင့်များ ဖြစ်သည်။ အဝတ်ချုပ်လုပ်ငန်းသည် လုပ်သားများစွာ လိုအပ်သောကြောင့် လုပ်ခသက်သာသောနိုင်ငံများတွင် များပြားသည်။",
+     "exampleMm": "ဥပမာ — ရန်ကုန်ပတ်ဝန်းကျင် အထည်ချုပ်စက်ရုံများသည် ပြည်ပဈေးကွက်အတွက် ထုတ်လုပ်သည်။"
+    },
+    {
+     "headingMm": "စိန်ခေါ်မှုများ",
+     "bodyMm": "လျှပ်စစ်မီးမမှန်ခြင်း၊ လုပ်သားကျွမ်းကျင်မှုနည်းခြင်းနှင့် သယ်ယူပို့ဆောင်ရေးကုန်ကျစရိတ်တို့သည် ယှဉ်ပြိုင်နိုင်စွမ်းကို လျော့ချသည်။ ဆေးဆိုးရေကို မသန့်စင်ဘဲ စွန့်ပစ်လျှင် မြစ်များ ညစ်ညမ်းနိုင်သည်။",
+     "exampleMm": "ဥပမာ — စက်ရုံရေဆိုးသန့်စင်စနစ်သည် ပတ်ဝန်းကျင်ကို ကာကွယ်ပေးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အဝတ်ချုပ်က လုပ်သားများစွာ လိုသည်",
+    "လျှပ်စစ်မီးက ထုတ်လုပ်မှု လွှမ်းမိုးသည်",
+    "ရေဆိုးသန့်စင်ရန် လိုအပ်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Garment factories often locate where:",
+    "options": [
+     "No workers live",
+     "Labour is available at competitive cost",
+     "Ports are absent",
+     "Electricity is unavailable"
+    ],
+    "answer": 1,
+    "explanationMm": "အဝတ်ချုပ်လုပ်ငန်းသည် လုပ်သားများစွာ လိုအပ်သောကြောင့် လုပ်သားရရှိနိုင်မှုနှင့် ကုန်ကျစရိတ်သည် အရေးကြီးသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-73",
+   "subjectId": "grade12-geography",
+   "chapterId": "industry-energy",
+   "titleMm": "သတ္တုတူးဖော်မှုနှင့် ပတ်ဝန်းကျင်",
+   "titleEn": "Mining and the Environment",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "တူးဖော်နည်းများ",
+     "bodyMm": "မြေမျက်နှာပြင်အနီးရှိ သတ္တုကို open-pit နည်းဖြင့် တူးဖော်ပြီး နက်သောသတ္တုကို မြေအောက်တွင်းများဖြင့် တူးဖော်သည်။ ကျောက်စိမ်း၊ ရွှေ၊ ကြေးနီနှင့် ကျောက်မီးသွေးတို့သည် မြန်မာနိုင်ငံ၏ အရေးပါသော သယံဇာတများ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ — ဖားကန့်ဒေသတွင် ကျောက်စိမ်းတူးဖော်မှု များပြားသည်။"
+    },
+    {
+     "headingMm": "သက်ရောက်မှုနှင့် ပြန်လည်ပြုပြင်မှု",
+     "bodyMm": "တူးဖော်မှုသည် မြေပျက်စီးမှု၊ ရေညစ်ညမ်းမှုနှင့် မြေပြိုမှုကို ဖြစ်စေနိုင်သည်။ တူးပြီးသောနေရာကို မြေဖို့ပြီး သစ်ပင်ပြန်စိုက်ခြင်းနှင့် ရေဆိုးထိန်းချုပ်ခြင်းတို့ လိုအပ်သည်။",
+     "exampleMm": "ဥပမာ — မြစ်ထဲ အနည်များဝင်လျှင် ငါးနေရာများ ပျက်စီးနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Open-pit သည် မျက်နှာပြင်တူးဖော်မှုဖြစ်သည်",
+    "တူးဖော်မှုက ရေကို ညစ်ညမ်းစေနိုင်သည်",
+    "ပြန်လည်ပြုပြင်မှုက မြေပြန်ကောင်းစေသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Open-pit mining is used when minerals are:",
+    "options": [
+     "In the atmosphere",
+     "Deep under the ocean only",
+     "Close to the surface",
+     "Inside clouds"
+    ],
+    "answer": 2,
+    "explanationMm": "သတ္တုသိုက် မြေမျက်နှာပြင်အနီးတွင် ရှိသောအခါ အပေါ်မြေကို ဖယ်ရှား၍ တူးဖော်နိုင်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-74",
+   "subjectId": "grade12-geography",
+   "chapterId": "industry-energy",
+   "titleMm": "ရေနံ၊ သဘာဝဓာတ်ငွေ့နှင့် စွမ်းအင်လုံခြုံရေး",
+   "titleEn": "Oil, Gas and Energy Security",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "လောင်စာအရင်းအမြစ်",
+     "bodyMm": "ရေနံနှင့် သဘာဝဓာတ်ငွေ့သည် သယ်ယူပို့ဆောင်ရေး၊ လျှပ်စစ်နှင့် စက်မှုလုပ်ငန်းအတွက် အရေးကြီးသည်။ သို့သော် လောင်ကျွမ်းသောအခါ ကာဗွန်ဒိုင်အောက်ဆိုက် ထုတ်ပြီး ဈေးနှုန်းအတက်အကျကြီးမားနိုင်သည်။",
+     "exampleMm": "ဥပမာ — ကမ်းလွန်ရေနံတွင်းများမှ ဓာတ်ငွေ့ကို ပိုက်လိုင်းဖြင့် ပို့ဆောင်သည်။"
+    },
+    {
+     "headingMm": "စွမ်းအင်လုံခြုံရေး",
+     "bodyMm": "အရင်းအမြစ်တစ်ခုတည်းအပေါ် မှီခိုမှုလျော့ချရန် နေရောင်၊ ရေ၊ လေနှင့် စွမ်းအင်ချွေတာမှုတို့ကို ပေါင်းစပ်သုံးသင့်သည်။ သိုလှောင်မှုနှင့် ပိုက်လိုင်းလုံခြုံရေးသည်လည်း အရေးကြီးသည်။",
+     "exampleMm": "ဥပမာ — အိမ်များတွင် LED မီးသုံးခြင်းသည် လျှပ်စစ်ချွေတာသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "လောင်စာက CO2 ထုတ်သည်",
+    "ဈေးနှုန်းအတက်အကျက အန္တရာယ်ဖြစ်သည်",
+    "အရင်းအမြစ်စုံသုံးမှုက လုံခြုံရေး တိုးစေသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Energy security improves when a country:",
+    "options": [
+     "Closes all power stations",
+     "Depends on one imported fuel only",
+     "Wastes electricity",
+     "Uses a mix of energy sources"
+    ],
+    "answer": 3,
+    "explanationMm": "အရင်းအမြစ်မျိုးစုံ သုံးစွဲခြင်းသည် တစ်ခုပြတ်တောက်လျှင် အခြားတစ်ခုဖြင့် အစားထိုးနိုင်စေသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-75",
+   "subjectId": "grade12-geography",
+   "chapterId": "industry-energy",
+   "titleMm": "နေရောင်နှင့် လေစွမ်းအင်",
+   "titleEn": "Solar and Wind Energy",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "နေရောင်စွမ်းအင်",
+     "bodyMm": "Solar panel များသည် နေအလင်းကို လျှပ်စစ်အဖြစ် ပြောင်းလဲပေးသည်။ မြန်မာနိုင်ငံ၏ ခြောက်သွေ့ဒေသတွင် နေရောင်များသောကြောင့် နေရောင်စွမ်းအင် အလားအလာကောင်းသည်။ ညအချိန်အတွက် ဘက်ထရီသိုလှောင်မှု လိုအပ်နိုင်သည်။",
+     "exampleMm": "ဥပမာ — ကျေးရွာအိမ်ခေါင်မိုးပေါ် solar panel များသည် မီးနှင့် ဖုန်းအားသွင်းရန် ကူညီသည်။"
+    },
+    {
+     "headingMm": "လေစွမ်းအင်",
+     "bodyMm": "လေတိုက်သောအခါ turbine အတောင်များ လည်ပတ်ပြီး လျှပ်စစ်ထုတ်လုပ်သည်။ ကမ်းရိုးတန်းနှင့် တောင်ကြားလမ်းများတွင် လေပြင်းနိုင်သော်လည်း ငှက်များနှင့် ဆူညံမှုကို စဉ်းစားရသည်။",
+     "exampleMm": "ဥပမာ — ပင်လယ်ကမ်းရိုးတန်းတွင် လေစွမ်းအင်စက်များ တပ်ဆင်နိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Solar panel က အလင်းကို လျှပ်စစ်ပြောင်းသည်",
+    "ဘက်ထရီက ညအတွက် သိုလှောင်ပေးသည်",
+    "လေပြင်းရာတွင် turbine ထိရောက်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Solar panels need batteries mainly to:",
+    "options": [
+     "Supply electricity at night or when cloudy",
+     "Make sunlight stronger",
+     "Stop rain",
+     "Cool the roof only"
+    ],
+    "answer": 0,
+    "explanationMm": "နေမရှိသောအချိန်တွင် သုံးနိုင်ရန် လျှပ်စစ်ကို ဘက်ထရီတွင် သိုလှောင်ထားရသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-76",
+   "subjectId": "grade12-geography",
+   "chapterId": "industry-energy",
+   "titleMm": "ရေအားလျှပ်စစ်နှင့် စွမ်းအင်ရောနှောမှု",
+   "titleEn": "Hydropower and Energy Mix",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ရေအားလျှပ်စစ်",
+     "bodyMm": "ဆည်မှ ရေကျဆင်းသောစွမ်းအင်ဖြင့် turbine လည်ပတ်ပြီး လျှပ်စစ်ထုတ်လုပ်သည်။ လောင်စာမလိုသော်လည်း မိုးနည်းသောရာသီတွင် ရေပမာဏ လျော့နည်းနိုင်သည်။",
+     "exampleMm": "ဥပမာ — ဘီလူးချောင်းရေအားလျှပ်စစ်သည် မြန်မာနိုင်ငံ၏ သမိုင်းဝင် စွမ်းအင်အရင်းအမြစ်ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "ရောနှောသုံးစွဲခြင်း",
+     "bodyMm": "ရေ၊ နေရောင်၊ လေနှင့် ဓာတ်ငွေ့တို့ကို ပေါင်းစပ်သုံးခြင်းသည် ထောက်ပံ့မှုကို တည်ငြိမ်စေသည်။ စွမ်းအင်ချွေတာမှုသည် စက်ရုံအသစ်ဆောက်ခြင်းထက် ကုန်ကျစရိတ် သက်သာနိုင်သည်။",
+     "exampleMm": "ဥပမာ — ခြောက်ရာသီတွင် နေရောင်စွမ်းအင်က ရေအားနည်းမှုကို ဖြည့်ပေးနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ရေကျစွမ်းအင်က turbine လည်စေသည်",
+    "မိုးနည်းလျှင် ထုတ်လုပ်မှု ကျဆင်းနိုင်သည်",
+    "ရောနှောမှုက တည်ငြိမ်စေသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Hydropower output often falls in the dry season because:",
+    "options": [
+     "Sunlight disappears",
+     "River flow is lower",
+     "Turbines become heavier",
+     "Dams turn into ice"
+    ],
+    "answer": 1,
+    "explanationMm": "မိုးနည်းသောအခါ မြစ်ရေစီးနှင့် ရေလှောင်ကန်ရေပမာဏ လျော့နည်းသွားသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-77",
+   "subjectId": "grade12-geography",
+   "chapterId": "industry-energy",
+   "titleMm": "လျှပ်စစ်ဓာတ်အားလိုင်းနှင့် ကျေးလက်လျှပ်စစ်",
+   "titleEn": "Electricity Grids and Rural Access",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ဓာတ်အားပို့ဆောင်မှု",
+     "bodyMm": "လျှပ်စစ်ကို ဗို့အားမြင့်လိုင်းများဖြင့် အဝေးသို့ ပို့ဆောင်ပြီး မြို့နှင့် ရွာများတွင် ဗို့အားလျှော့၍ ဖြန့်ဝေသည်။ ပို့ဆောင်မှုအတွင်း စွမ်းအင်အချို့ ဆုံးရှုံးသောကြောင့် ထုတ်လုပ်ရာနေရာနှင့် သုံးစွဲရာနေရာ နီးစပ်လျှင် ပိုထိရောက်သည်။",
+     "exampleMm": "ဥပမာ — ရေအားလျှပ်စစ်စက်ရုံမှ မြို့ကြီးများသို့ ဓာတ်အားလိုင်းများ ဆက်သွယ်ထားသည်။"
+    },
+    {
+     "headingMm": "ကျေးလက်အတွက် ဖြေရှင်းနည်း",
+     "bodyMm": "ဝေးလံသောရွာများတွင် mini-grid နှင့် အိမ်သုံး solar စနစ်များသည် အဓိကလိုင်းစောင့်ဆိုင်းခြင်းထက် မြန်ဆန်နိုင်သည်။ လျှပ်စစ်ရရှိလျှင် ပညာရေး၊ ကျန်းမာရေးနှင့် စီးပွားရေးလုပ်ငန်းများ တိုးတက်လာသည်။",
+     "exampleMm": "ဥပမာ — ရွာဆေးခန်းတွင် ကာကွယ်ဆေးသိုလှောင်ရန် ရေခဲသေတ္တာ သုံးနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဗို့အားမြင့်လိုင်းက အဝေးပို့ပေးသည်",
+    "Mini-grid က ဝေးလံရွာကို ကူညီနိုင်သည်",
+    "လျှပ်စစ်က ဝန်ဆောင်မှုများ တိုးတက်စေသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "A mini-grid is most useful for:",
+    "options": [
+     "Underwater mining",
+     "A single light bulb in a city office",
+     "A remote village far from the main grid",
+     "Stopping all electricity use"
+    ],
+    "answer": 2,
+    "explanationMm": "အဓိကဓာတ်အားလိုင်းနှင့် ဝေးသောရွာအတွက် ဒေသတွင်းထုတ်လုပ်ဖြန့်ဝေစနစ်သည် သင့်တော်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-78",
+   "subjectId": "grade12-geography",
+   "chapterId": "transport-trade",
+   "titleMm": "သယ်ယူပို့ဆောင်ရေးနည်းလမ်းများ နှိုင်းယှဉ်ခြင်း",
+   "titleEn": "Comparing Transport Modes",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ကုန်ကျစရိတ်နှင့် အမြန်နှုန်း",
+     "bodyMm": "ရေကြောင်းပို့ဆောင်မှုသည် ကုန်အများအပြားကို ကုန်ကျစရိတ်သက်သာစွာ သယ်ဆောင်နိုင်သော်လည်း နှေးကွေးသည်။ လေကြောင်းသည် မြန်သော်လည်း ဈေးကြီးပြီး ကာဗွန်ထုတ်လွှတ်မှုများသည်။ ရထားသည် ကုန်လေးများအတွက် ထိရောက်ပြီး လမ်းသည် တံခါးအရောက် ပို့ဆောင်နိုင်သည်။",
+     "exampleMm": "ဥပမာ — ဆန်အမြောက်အမြားကို သင်္ဘောဖြင့် တင်ပို့ခြင်းသည် သက်သာသည်။"
+    },
+    {
+     "headingMm": "ရွေးချယ်မှုအချက်များ",
+     "bodyMm": "ကုန်ပစ္စည်း၏ တန်ဖိုး၊ အလေးချိန်၊ ပျက်စီးလွယ်မှုနှင့် အကွာအဝေးတို့ကို စဉ်းစားရသည်။ အသီးအရွက်ကဲ့သို့ ပျက်စီးလွယ်သောကုန်အတွက် မြန်ဆန်ပြီး အအေးခန်းပါသောပို့ဆောင်မှု လိုအပ်သည်။",
+     "exampleMm": "ဥပမာ — ပန်းများကို လေကြောင်းဖြင့် တင်ပို့တတ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "သင်္ဘောသည် သက်သာသော်လည်း နှေးသည်",
+    "လေကြောင်းသည် မြန်သော်လည်း ဈေးကြီးသည်",
+    "ပျက်စီးလွယ်ကုန်က မြန်ဆန်မှု လိုသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Bulk rice exported overseas is usually cheapest by:",
+    "options": [
+     "Bicycle",
+     "Airplane",
+     "Motorcycle",
+     "Ship"
+    ],
+    "answer": 3,
+    "explanationMm": "သင်္ဘောသည် ကုန်အများအပြားကို တစ်ယူနစ်ကုန်ကျစရိတ် သက်သာစွာ သယ်ဆောင်နိုင်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-79",
+   "subjectId": "grade12-geography",
+   "chapterId": "transport-trade",
+   "titleMm": "ဆိပ်ကမ်းများနှင့် ကုန်သွယ်မှု",
+   "titleEn": "Ports and Trade",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ဆိပ်ကမ်း အခန်းကဏ္ဍ",
+     "bodyMm": "ဆိပ်ကမ်းများသည် ကုန်များကို သင်္ဘော၊ ရထားနှင့် ကားများအကြား ပြောင်းလဲတင်ဆောင်ပေးသည်။ နက်သောရေ၊ ကုန်တင်စက်များနှင့် သိုလှောင်ရုံများသည် ဆိပ်ကမ်းထိရောက်မှုကို တိုးစေသည်။",
+     "exampleMm": "ဥပမာ — ရန်ကုန်နှင့် သီလဝါဆိပ်ကမ်းများသည် မြန်မာနိုင်ငံ၏ အဓိကကုန်သွယ်မှုတံခါးများ ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "နောက်ခံဒေသ",
+     "bodyMm": "ဆိပ်ကမ်းကို အသုံးပြုသော အတွင်းပိုင်းဒေသကို hinterland ဟု ခေါ်သည်။ လမ်းနှင့် ရထားကောင်းလျှင် hinterland ကျယ်ပြန့်ပြီး ကုန်သွယ်မှု တိုးလာသည်။",
+     "exampleMm": "ဥပမာ — မန္တလေးမှ ကုန်များသည် ရန်ကုန်ဆိပ်ကမ်းသို့ ပို့ဆောင်နိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဆိပ်ကမ်းက ပို့ဆောင်ရေးနည်းလမ်း ဆက်သွယ်ပေးသည်",
+    "နက်သောရေက သင်္ဘောကြီး လက်ခံနိုင်သည်",
+    "Hinterland သည် ဆိပ်ကမ်းအသုံးပြုဒေသဖြစ်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "A port's hinterland is:",
+    "options": [
+     "The inland area it serves",
+     "The deep sea beside it",
+     "Only its warehouses",
+     "The ship's captain's cabin"
+    ],
+    "answer": 0,
+    "explanationMm": "Hinterland သည် ဆိပ်ကမ်းမှတစ်ဆင့် ကုန်သွယ်သော အတွင်းပိုင်းဒေသကို ဆိုလိုသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-80",
+   "subjectId": "grade12-geography",
+   "chapterId": "transport-trade",
+   "titleMm": "နယ်စပ်ကုန်သွယ်ရေးနှင့် လမ်းကြောင်းများ",
+   "titleEn": "Border Trade and Corridors",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "နယ်စပ်မြို့များ",
+     "bodyMm": "မူဆယ်၊ မြဝတီနှင့် တာချီလိတ်ကဲ့သို့ နယ်စပ်မြို့များသည် အိမ်နီးချင်းနိုင်ငံများနှင့် ကုန်သွယ်မှုအတွက် အရေးကြီးသည်။ လမ်းကောင်းခြင်းနှင့် အကောက်ခွန်လုပ်ငန်း မြန်ဆန်ခြင်းသည် ကုန်သွယ်မှုကို တိုးစေသည်။",
+     "exampleMm": "ဥပမာ — မူဆယ်မှတစ်ဆင့် တရုတ်နိုင်ငံနှင့် ကုန်သွယ်မှု များပြားသည်။"
+    },
+    {
+     "headingMm": "အခွင့်အလမ်းနှင့် အန္တရာယ်",
+     "bodyMm": "နယ်စပ်ကုန်သွယ်မှုသည် အလုပ်အကိုင်နှင့် ဈေးကွက်အသစ်များ ပေးနိုင်သည်။ သို့သော် တရားမဝင်ကုန်သွယ်မှု၊ လမ်းပိတ်ဆို့မှုနှင့် နယ်စပ်တင်းမာမှုတို့သည် အန္တရာယ် ဖြစ်နိုင်သည်။",
+     "exampleMm": "ဥပမာ — လမ်းပျက်သောအခါ ကုန်ကားများ ရက်ပေါင်းများစွာ စောင့်ဆိုင်းရနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "နယ်စပ်မြို့က ကုန်သွယ်မှု ဆက်သွယ်ပေးသည်",
+    "လမ်းနှင့် အကောက်ခွန်က ထိရောက်မှု ဆုံးဖြတ်သည်",
+    "တရားမဝင်ကုန်သွယ်မှုက ပြဿနာ ဖြစ်နိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Border trade increases most when:",
+    "options": [
+     "Roads are blocked",
+     "Roads and customs procedures are efficient",
+     "Markets close",
+     "Trucks cannot cross"
+    ],
+    "answer": 1,
+    "explanationMm": "လမ်းကောင်းပြီး အကောက်ခွန်လုပ်ငန်း မြန်ဆန်လျှင် ကုန်များ ပိုမိုလွယ်ကူစွာ ဖြတ်သန်းနိုင်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-81",
+   "subjectId": "grade12-geography",
+   "chapterId": "transport-trade",
+   "titleMm": "ပို့ကုန်နှင့် သွင်းကုန် ဟန်ချက်ညီမှု",
+   "titleEn": "Exports, Imports and Trade Balance",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ကုန်သွယ်မှုဟန်ချက်",
+     "bodyMm": "ပို့ကုန်တန်ဖိုးသည် သွင်းကုန်တန်ဖိုးထက် များလျှင် ကုန်သွယ်မှုပိုလျှံမှု ဖြစ်သည်။ သွင်းကုန်ပိုများလျှင် ကုန်သွယ်မှုလိုငွေ ဖြစ်ပြီး နိုင်ငံခြားငွေ ဖိအား တိုးနိုင်သည်။",
+     "exampleMm": "ဥပမာ — စက်ပစ္စည်းနှင့် လောင်စာသွင်းကုန်များသည် တန်ဖိုးကြီးမားတတ်သည်။"
+    },
+    {
+     "headingMm": "တန်ဖိုးမြှင့်ထုတ်လုပ်မှု",
+     "bodyMm": "ကုန်ကြမ်းကိုသာ တင်ပို့ခြင်းထက် ပြုပြင်ထုတ်လုပ်ပြီး တင်ပို့ခြင်းသည် ဝင်ငွေပိုရစေသည်။ ဥပမာ သစ်လုံးအစား ပရိဘောဂ၊ ဆန်အစား ထုပ်ပိုးထားသောအစားအစာ ထုတ်လုပ်နိုင်သည်။",
+     "exampleMm": "ဥပမာ — အထည်ချုပ်ပို့ကုန်သည် အလုပ်အကိုင်များစွာ ဖန်တီးပေးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ပို့ကုန်များလျှင် ပိုလျှံမှုဖြစ်သည်",
+    "သွင်းကုန်များလျှင် လိုငွေဖြစ်သည်",
+    "ပြုပြင်ထုတ်လုပ်မှုက တန်ဖိုးတိုးစေသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "A trade deficit occurs when:",
+    "options": [
+     "No trade happens",
+     "Exports exceed imports",
+     "Imports exceed exports in value",
+     "Prices never change"
+    ],
+    "answer": 2,
+    "explanationMm": "သွင်းကုန်တန်ဖိုးသည် ပို့ကုန်တန်ဖိုးထက် များသောအခါ ကုန်သွယ်မှုလိုငွေ ဖြစ်ပေါ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-82",
+   "subjectId": "grade12-geography",
+   "chapterId": "transport-trade",
+   "titleMm": "ခရီးသွားလုပ်ငန်းနှင့် ဒေသစီးပွားရေး",
+   "titleEn": "Tourism and Local Economies",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ဆွဲဆောင်မှုများ",
+     "bodyMm": "သဘာဝရှုခင်း၊ ယဉ်ကျေးမှု၊ သမိုင်းဝင်နေရာနှင့် အစားအစာတို့သည် ခရီးသွားများကို ဆွဲဆောင်သည်။ ပုဂံ၊ အင်းလေးနှင့် ငပလီတို့သည် မြန်မာနိုင်ငံ၏ ထင်ရှားသောခရီးသွားနေရာများ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ — ပုဂံတွင် ရှေးဟောင်းဘုရားများစွာ ရှိသည်။"
+    },
+    {
+     "headingMm": "အကျိုးနှင့် ထိခိုက်မှု",
+     "bodyMm": "ခရီးသွားလုပ်ငန်းသည် ဟိုတယ်၊ လမ်းညွှန်၊ သယ်ယူပို့ဆောင်ရေးနှင့် လက်မှုပစ္စည်းရောင်းချမှုတွင် အလုပ်အကိုင်များ ဖန်တီးပေးသည်။ သို့သော် အမှိုက်၊ ရေသုံးစွဲမှုနှင့် ယဉ်ကျေးမှုနေရာပျက်စီးမှုတို့ကို စီမံရန် လိုအပ်သည်။",
+     "exampleMm": "ဥပမာ — ဒေသခံပိုင်ဆိုင်သောတည်းခိုခန်းများသည် ဝင်ငွေကို ဒေသတွင်း ထိန်းထားပေးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ယဉ်ကျေးမှုနှင့် သဘာဝက ခရီးသွား ဆွဲဆောင်သည်",
+    "ခရီးသွားလုပ်ငန်းက အလုပ်ဖန်တီးပေးသည်",
+    "အမှိုက်နှင့် ရေကို စီမံရသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Tourism leakage happens when:",
+    "options": [
+     "Visitors buy local crafts",
+     "Rain leaks through a roof",
+     "Local people earn income",
+     "Tourist money leaves the local area to outside owners"
+    ],
+    "answer": 3,
+    "explanationMm": "ခရီးသွားငွေအများစုသည် ပြင်ပပိုင်ရှင်များထံသို့ ရောက်သွားပြီး ဒေသခံများ အကျိုးနည်းခြင်းကို ဆိုလိုသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-83",
+   "subjectId": "grade12-geography",
+   "chapterId": "myanmar-geography",
+   "titleMm": "မြန်မာနိုင်ငံ၏ ဒေသကြီးနှင့် ပြည်နယ်များ",
+   "titleEn": "Regions and States of Myanmar",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အုပ်ချုပ်ရေးခွဲခြားမှု",
+     "bodyMm": "မြန်မာနိုင်ငံတွင် တိုင်းဒေသကြီး ၇ ခု၊ ပြည်နယ် ၇ ခုနှင့် ပြည်ထောင်စုနယ်မြေ ၁ ခု ရှိသည်။ တိုင်းဒေသကြီးများသည် အလယ်ပိုင်းနှင့် မြစ်ဝကျွန်းပေါ်ဒေသတွင် အများဆုံးရှိပြီး ပြည်နယ်များသည် နယ်စပ်တောင်တန်းဒေသများတွင် ရှိတတ်သည်။",
+     "exampleMm": "ဥပမာ — ရှမ်းပြည်နယ်သည် ဧရိယာအကြီးဆုံးပြည်နယ် ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "ဒေသကွဲပြားမှု",
+     "bodyMm": "ဒေသတစ်ခုစီတွင် ရာသီဥတု၊ မြေမျက်နှာသွင်ပြင်၊ လူမျိုးနှင့် စီးပွားရေးလုပ်ငန်းများ ကွဲပြားသည်။ ထို့ကြောင့် ဖွံ့ဖြိုးရေးစီမံကိန်းများသည် ဒေသအခြေအနေနှင့် ကိုက်ညီရန် လိုအပ်သည်။",
+     "exampleMm": "ဥပမာ — ကမ်းရိုးတန်းဒေသတွင် ငါးလုပ်ငန်းအရေးကြီးပြီး တောင်ပေါ်ဒေသတွင် လက်ဖက်စိုက်ပျိုးမှု အရေးကြီးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "တိုင်းဒေသကြီး ၇ ခု ရှိသည်",
+    "ပြည်နယ် ၇ ခု ရှိသည်",
+    "ဒေသအလိုက် စီမံကိန်း ကွဲပြားရသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "How many states does Myanmar have?",
+    "options": [
+     "7",
+     "5",
+     "9",
+     "14"
+    ],
+    "answer": 0,
+    "explanationMm": "မြန်မာနိုင်ငံတွင် ပြည်နယ် ၇ ခုနှင့် တိုင်းဒေသကြီး ၇ ခု ရှိသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-84",
+   "subjectId": "grade12-geography",
+   "chapterId": "myanmar-geography",
+   "titleMm": "ဧရာဝတီမြစ်ဝှမ်း၏ အရေးပါမှု",
+   "titleEn": "Importance of the Ayeyarwady Basin",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "သယ်ယူပို့ဆောင်ရေးနှင့် စိုက်ပျိုးရေး",
+     "bodyMm": "ဧရာဝတီမြစ်သည် မြောက်ပိုင်းတောင်တန်းမှ မြစ်ဝကျွန်းပေါ်အထိ စီးဆင်းပြီး လမ်းကြောင်းအဖြစ်လည်း အသုံးဝင်သည်။ ကမ်းဘေးလွင်ပြင်များသည် စပါးနှင့် အခြားသီးနှံများ စိုက်ပျိုးရန် ကောင်းမွန်သည်။",
+     "exampleMm": "ဥပမာ — မန္တလေးနှင့် ပုဂံသည် ဧရာဝတီကမ်းဘေးမြို့များ ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "စိန်ခေါ်မှုများ",
+     "bodyMm": "မိုးရာသီတွင် ရေကြီးမှုနှင့် ကမ်းပြိုမှုများ ဖြစ်နိုင်သည်။ အထက်ပိုင်းတွင် သစ်တောပျက်စီးလျှင် အနည်များလာပြီး မြစ်ကြောင်းတိမ်လာနိုင်သည်။",
+     "exampleMm": "ဥပမာ — မြစ်ကြောင်းတိမ်သောအခါ သင်္ဘောသွားလာမှု ခက်ခဲလာသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "မြစ်က သယ်ယူပို့ဆောင်ရေး ပေးသည်",
+    "ကမ်းဘေးမြေက စိုက်ပျိုးရန် ကောင်းသည်",
+    "အနည်များလျှင် မြစ်ကြောင်းတိမ်နိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "The Ayeyarwady is important for transport because it:",
+    "options": [
+     "Flows only through desert",
+     "Links northern areas with the delta and sea",
+     "Is frozen all year",
+     "Has no settlements nearby"
+    ],
+    "answer": 1,
+    "explanationMm": "မြစ်သည် မြောက်ပိုင်းမှ မြစ်ဝကျွန်းပေါ်နှင့် ပင်လယ်အထိ ဆက်သွယ်ပေးသောကြောင့် ကုန်နှင့် လူများ သယ်ဆောင်နိုင်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-85",
+   "subjectId": "grade12-geography",
+   "chapterId": "myanmar-geography",
+   "titleMm": "သံလွင်နှင့် မဲခေါင်မြစ်များ",
+   "titleEn": "Thanlwin and Mekong Rivers",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "သံလွင်မြစ်",
+     "bodyMm": "သံလွင်မြစ်သည် တောင်တန်းများအကြား ကျဉ်းမြောင်းသောချိုင့်ဝှမ်းများဖြင့် စီးဆင်းပြီး မော်လမြိုင်အနီးတွင် ပင်လယ်သို့ ဝင်ရောက်သည်။ မြစ်ကြောင်းတစ်လျှောက် ရေအားလျှပ်စစ်အလားအလာ များပြားသည်။",
+     "exampleMm": "ဥပမာ — သံလွင်မြစ်ပေါ်တွင် တံတားများစွာ ဆောက်လုပ်ထားသည်။"
+    },
+    {
+     "headingMm": "မဲခေါင်မြစ်",
+     "bodyMm": "မဲခေါင်မြစ်သည် မြန်မာနိုင်ငံအရှေ့ပိုင်းကို ဖြတ်သန်းပြီး လာအို၊ ထိုင်းနှင့် ဗီယက်နမ်တို့သို့ စီးဆင်းသည်။ နိုင်ငံအများအပြား မျှဝေသုံးစွဲသောမြစ်ဖြစ်သောကြောင့် ပူးပေါင်းစီမံမှု အရေးကြီးသည်။",
+     "exampleMm": "ဥပမာ — မဲခေါင်ငါးလုပ်ငန်းသည် သန်းပေါင်းများစွာသော လူများကို ထောက်ပံ့ပေးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "သံလွင်က တောင်ကြားချိုင့်ဝှမ်း ဖြတ်စီးသည်",
+    "မဲခေါင်သည် နိုင်ငံစုံမျှဝေမြစ်ဖြစ်သည်",
+    "ပူးပေါင်းစီမံမှု လိုအပ်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "The Mekong is a transboundary river because it:",
+    "options": [
+     "Exists only underground",
+     "Flows uphill",
+     "Flows through several countries",
+     "Never reaches the sea"
+    ],
+    "answer": 2,
+    "explanationMm": "မဲခေါင်မြစ်သည် နိုင်ငံအများအပြားကို ဖြတ်သန်းစီးဆင်းသောကြောင့် နိုင်ငံအချင်းချင်း ပူးပေါင်းစီမံရန် လိုအပ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-86",
+   "subjectId": "grade12-geography",
+   "chapterId": "myanmar-geography",
+   "titleMm": "ရှမ်းကုန်းပြင်မြင့်၏ ပထဝီဝင်",
+   "titleEn": "Geography of the Shan Plateau",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "မြေမျက်နှာသွင်ပြင်",
+     "bodyMm": "ရှမ်းကုန်းပြင်မြင့်သည် ပျမ်းမျှအမြင့် မြင့်မားပြီး ထုံးကျောက်တောင်များ၊ ချိုင့်ဝှမ်းများနှင့် ကန်များ ရှိသည်။ အင်းလေးကန်သည် တောင်များအကြားရှိ ထင်ရှားသောကန်တစ်ခု ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ — တောင်ကြီးနှင့် ကလောသည် အေးမြသောတောင်ပေါ်မြို့များ ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "စီးပွားရေးလုပ်ငန်းများ",
+     "bodyMm": "လက်ဖက်၊ ကော်ဖီ၊ ဟင်းသီးဟင်းရွက်နှင့် ပန်းများ စိုက်ပျိုးမှုသည် အရေးကြီးသည်။ ခရီးသွားလုပ်ငန်းနှင့် နယ်စပ်ကုန်သွယ်မှုသည်လည်း ဝင်ငွေပေးသည်။",
+     "exampleMm": "ဥပမာ — အင်းလေးကန်တွင် ရေပေါ်စိုက်ခင်းများ တွေ့ရသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ကုန်းပြင်မြင့်သည် အေးမြသည်",
+    "ထုံးကျောက်မြေပုံသဏ္ဍာန် များသည်",
+    "လက်ဖက်နှင့် ဟင်းသီးဟင်းရွက် အရေးကြီးသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Inle Lake is located in:",
+    "options": [
+     "Tanintharyi Region",
+     "Ayeyarwady Region",
+     "Yangon Region",
+     "Shan State"
+    ],
+    "answer": 3,
+    "explanationMm": "အင်းလေးကန်သည် ရှမ်းပြည်နယ်တောင်ပိုင်း တောင်များအကြားတွင် တည်ရှိသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-87",
+   "subjectId": "grade12-geography",
+   "chapterId": "myanmar-geography",
+   "titleMm": "ရခိုင်ကမ်းရိုးတန်း ပထဝီဝင်",
+   "titleEn": "Geography of the Rakhine Coast",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ကမ်းရိုးတန်းနှင့် တောင်တန်း",
+     "bodyMm": "ရခိုင်ကမ်းရိုးတန်းသည် ဘင်္ဂလားပင်လယ်အော်နှင့် ထိစပ်နေပြီး ရခိုင်ရိုးမသည် ကုန်းတွင်းပိုင်းနှင့် ခွဲခြားထားသည်။ မုတ်သုံမိုးများသောကြောင့် မြစ်ချောင်းများ ရေများစွာ စီးဆင်းသည်။",
+     "exampleMm": "ဥပမာ — စစ်တွေနှင့် ကျောက်ဖြူသည် အရေးပါသော ဆိပ်ကမ်းမြို့များ ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "စီးပွားရေးနှင့် အန္တရာယ်",
+     "bodyMm": "ငါးလုပ်ငန်း၊ ဆားလုပ်ငန်းနှင့် ဆိပ်ကမ်းကုန်သွယ်မှုတို့သည် အရေးကြီးသည်။ သို့သော် ဆိုင်ကလုန်းနှင့် storm surge အန္တရာယ်ကို ရင်ဆိုင်ရပြီး တောင်တန်းကြောင့် သယ်ယူပို့ဆောင်ရေး ခက်ခဲသည်။",
+     "exampleMm": "ဥပမာ — ကျောက်ဖြူဆိပ်ကမ်းသည် ရေနက်ဆိပ်ကမ်းအဖြစ် ဖွံ့ဖြိုးနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ရခိုင်ရိုးမက ကုန်းတွင်းနှင့် ခွဲထားသည်",
+    "ငါးလုပ်ငန်း အရေးကြီးသည်",
+    "ဆိုင်ကလုန်းအန္တရာယ် များသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "The Rakhine coast faces which sea or bay?",
+    "options": [
+     "Bay of Bengal",
+     "South China Sea",
+     "Mediterranean Sea",
+     "Red Sea"
+    ],
+    "answer": 0,
+    "explanationMm": "ရခိုင်ကမ်းရိုးတန်းသည် ဘင်္ဂလားပင်လယ်အော်၏ အရှေ့ဘက်ကမ်းတွင် တည်ရှိသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-88",
+   "subjectId": "grade12-geography",
+   "chapterId": "myanmar-geography",
+   "titleMm": "မြန်မာနိုင်ငံ မြောက်ပိုင်းတောင်တန်းများ",
+   "titleEn": "Northern Mountains of Myanmar",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "မြင့်မားသောတောင်များ",
+     "bodyMm": "ကချင်ပြည်နယ်မြောက်ပိုင်းတွင် ဟိမဝန္တာအဆက်တောင်တန်းများ ရှိပြီး ခါကာဘိုရာဇီတောင်သည် အမြင့်ဆုံးဖြစ်သည်။ တောင်ထိပ်များတွင် ရေခဲများ ရှိပြီး မြစ်များ၏ အရင်းအမြစ် ဖြစ်လာသည်။",
+     "exampleMm": "ဥပမာ — မေခနှင့် မလိခမြစ်များ ဆုံရာမှ ဧရာဝတီမြစ် စတင်သည်။"
+    },
+    {
+     "headingMm": "သဘာဝနှင့် လူနေမှု",
+     "bodyMm": "တောင်ပေါ်သစ်တောများတွင် မျိုးစိတ်များစွာ နေထိုင်ပြီး လူဦးရေသိပ်သည်းဆ နည်းပါးသည်။ လမ်းပန်းဆက်သွယ်ရေး ခက်ခဲသောကြောင့် ဝန်ဆောင်မှုများ ရောက်ရှိရန် စိန်ခေါ်မှု ရှိသည်။",
+     "exampleMm": "ဥပမာ — မြစ်ကြီးနားသည် မြောက်ပိုင်းအတွက် အဓိကမြို့ ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ခါကာဘိုရာဇီသည် အမြင့်ဆုံးတောင်ဖြစ်သည်",
+    "မေခနှင့် မလိခဆုံရာမှ ဧရာဝတီ စတင်သည်",
+    "တောင်ပေါ်တွင် လူဦးရေ နည်းသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "The Ayeyarwady begins where which rivers meet?",
+    "options": [
+     "Chindwin and Thanlwin",
+     "Mali Kha and N'Mai Kha",
+     "Mekong and Salween",
+     "Yangon and Bago rivers"
+    ],
+    "answer": 1,
+    "explanationMm": "မေခနှင့် မလိခမြစ်များ ဆုံရာနေရာမှ ဧရာဝတီမြစ်ဟု စတင်ခေါ်ဆိုသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-89",
+   "subjectId": "grade12-geography",
+   "chapterId": "map-skills",
+   "titleMm": "လတ္တီတွဒ်နှင့် လောင်ဂျီတွဒ်",
+   "titleEn": "Latitude and Longitude",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ကိုဩဒိနိတ် စနစ်",
+     "bodyMm": "လတ္တီတွဒ်မျဉ်းများသည် အီကွေတာနှင့် အပြိုင်ရှိပြီး မြောက်၊ တောင် အကွာအဝေးကို ပြသည်။ လောင်ဂျီတွဒ်မျဉ်းများသည် ဝင်ရိုးစွန်းနှစ်ခုကို ဆက်သွယ်ပြီး အရှေ့၊ အနောက် အကွာအဝေးကို ပြသည်။",
+     "exampleMm": "ဥပမာ — ရန်ကုန်သည် မြောက်လတ္တီတွဒ် ၁၇ ဒီဂရီခန့်တွင် တည်ရှိသည်။"
+    },
+    {
+     "headingMm": "အချိန်နှင့် တည်နေရာ",
+     "bodyMm": "ကမ္ဘာလည်ပတ်မှုကြောင့် လောင်ဂျီတွဒ် ၁၅ ဒီဂရီ ကွာခြားတိုင်း အချိန်တစ်နာရီ ကွာခြားသည်။ GPS စနစ်သည် ကိုဩဒိနိတ်များကို သုံး၍ တည်နေရာအတိအကျကို ပေးနိုင်သည်။",
+     "exampleMm": "ဥပမာ — မြန်မာစံတော်ချိန်သည် UTC+6:30 ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "လတ္တီတွဒ်က မြောက်၊ တောင် ပြသည်",
+    "လောင်ဂျီတွဒ်က အရှေ့၊ အနောက် ပြသည်",
+    "၁၅ ဒီဂရီသည် တစ်နာရီနှင့် ညီသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Lines of longitude measure distance:",
+    "options": [
+     "Above sea level",
+     "North of the equator only",
+     "East or west of the Prime Meridian",
+     "Along a river"
+    ],
+    "answer": 2,
+    "explanationMm": "လောင်ဂျီတွဒ်မျဉ်းများသည် အဓိကလောင်ဂျီတွဒ်မျဉ်းမှ အရှေ့ သို့မဟုတ် အနောက် အကွာအဝေးကို တိုင်းတာသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-90",
+   "subjectId": "grade12-geography",
+   "chapterId": "map-skills",
+   "titleMm": "မြေပုံစကေးဖြင့် အကွာအဝေး တိုင်းခြင်း",
+   "titleEn": "Measuring Distance with Map Scale",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "စကေး အဓိပ္ပာယ်",
+     "bodyMm": "မြေပုံစကေး 1:50,000 ဆိုသည်မှာ မြေပုံပေါ် ၁ စင်တီမီတာသည် မြေပြင်တွင် ၅၀,၀၀၀ စင်တီမီတာ သို့မဟုတ် ၅၀၀ မီတာနှင့် ညီမျှသည်။ စကေးအချိုးကြီးသောမြေပုံသည် ဧရိယာသေးကို အသေးစိတ်ပြသည်။",
+     "exampleMm": "ဥပမာ — မြို့မြေပုံသည် နိုင်ငံမြေပုံထက် အသေးစိတ်ပိုပြသည်။"
+    },
+    {
+     "headingMm": "အကွာအဝေး တွက်ချက်ခြင်း",
+     "bodyMm": "မြေပုံပေါ်အကွာအဝေးကို တိုင်းပြီး စကေးဖြင့် မြှောက်ကာ ယူနစ်ပြောင်းလဲရသည်။ ကွေးသောလမ်းကို တိုင်းရန် ကြိုးတစ်ချောင်းကို လမ်းကြောင်းအတိုင်း ထားပြီး ဖြန့်၍ တိုင်းနိုင်သည်။",
+     "exampleMm": "ဥပမာ — မြေပုံပေါ် ၄ စင်တီမီတာသည် 1:50,000 စကေးတွင် မြေပြင် ၂ ကီလိုမီတာ ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "1:50,000 တွင် ၁ စင်တီမီတာသည် ၅၀၀ မီတာဖြစ်သည်",
+    "စကေးကြီးလျှင် အသေးစိတ်ပိုပြသည်",
+    "ကွေးလမ်းကို ကြိုးဖြင့် တိုင်းနိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "On a 1:50,000 map, 2 cm represents:",
+    "options": [
+     "50 m",
+     "100 m",
+     "10 km",
+     "1 km"
+    ],
+    "answer": 3,
+    "explanationMm": "၁ စင်တီမီတာသည် ၅၀၀ မီတာဖြစ်သောကြောင့် ၂ စင်တီမီတာသည် ၁ ကီလိုမီတာ ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-91",
+   "subjectId": "grade12-geography",
+   "chapterId": "map-skills",
+   "titleMm": "Contour မျဉ်းဖြင့် မြေမျက်နှာသွင်ပြင် ဖတ်ခြင်း",
+   "titleEn": "Reading Relief from Contours",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Contour အဓိပ္ပာယ်",
+     "bodyMm": "Contour မျဉ်းသည် ပင်လယ်ရေမျက်နှာပြင်အထက် အမြင့်တူသောနေရာများကို ဆက်သွယ်ထားခြင်း ဖြစ်သည်။ မျဉ်းများ နီးကပ်လျှင် တောင်စောင်း မတ်စောက်ပြီး ဝေးကွာလျှင် စောင်းပြေပြစ်သည်။",
+     "exampleMm": "ဥပမာ — တောင်ထိပ်ပတ်လည်တွင် contour မျဉ်းများ စက်ဝိုင်းပုံ ရှိနေတတ်သည်။"
+    },
+    {
+     "headingMm": "ချိုင့်ဝှမ်းနှင့် တောင်ကြား",
+     "bodyMm": "မြစ်ချိုင့်ဝှမ်းတွင် contour မျဉ်းများသည် အထက်ဘက်သို့ V ပုံ ကွေးဝင်နေတတ်သည်။ တောင်ကြား spur တွင် contour မျဉ်းများသည် အောက်ဘက်သို့ ထွက်နေတတ်သည်။",
+     "exampleMm": "ဥပမာ — မြစ်စီးဆင်းရာဘက်ကို contour V ပုံမှ ခန့်မှန်းနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Contour က အမြင့်တူနေရာ ဆက်သည်",
+    "မျဉ်းနီးလျှင် စောင်းမတ်စောက်သည်",
+    "ချိုင့်ဝှမ်းတွင် V ပုံ ဖြစ်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Closely spaced contour lines indicate:",
+    "options": [
+     "A steep slope",
+     "A flat plain",
+     "A deep ocean",
+     "A wide river"
+    ],
+    "answer": 0,
+    "explanationMm": "အမြင့်ပြောင်းလဲမှုသည် အကွာအဝေးတိုအတွင်း ဖြစ်ပေါ်သောကြောင့် တောင်စောင်း မတ်စောက်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-92",
+   "subjectId": "grade12-geography",
+   "chapterId": "map-skills",
+   "titleMm": "Grid Reference ဖတ်ခြင်း",
+   "titleEn": "Grid References",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "လေးလုံးနှင့် ခြောက်လုံး ကိုးကားချက်",
+     "bodyMm": "မြေပုံပေါ်တွင် grid မျဉ်းများဖြင့် နေရာကို ဖော်ပြနိုင်သည်။ လေးလုံး grid reference သည် အကွက်တစ်ခုကို ပြပြီး ခြောက်လုံး grid reference သည် အကွက်အတွင်း ပိုမိုတိကျသောနေရာကို ပြသည်။",
+     "exampleMm": "ဥပမာ — ကျောင်းတည်နေရာကို ခြောက်လုံး grid reference ဖြင့် ဖော်ပြနိုင်သည်။"
+    },
+    {
+     "headingMm": "ဖတ်နည်းအစဉ်",
+     "bodyMm": "ပထမဦးစွာ အရှေ့ဘက်သို့ သွားသော easting ကို ဖတ်ပြီး ထို့နောက် မြောက်ဘက်သို့ သွားသော northing ကို ဖတ်ရသည်။ အစဉ်မှားလျှင် နေရာလွဲသွားနိုင်သည်။",
+     "exampleMm": "ဥပမာ — လှေကားတက်သကဲ့သို့ အရင်အလျားလိုက်၊ ထို့နောက် အပေါ်သို့ ဖတ်ရသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Easting ကို အရင်ဖတ်ရသည်",
+    "Northing ကို နောက်မှ ဖတ်ရသည်",
+    "ခြောက်လုံးက ပိုတိကျသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "In a grid reference, which number is read first?",
+    "options": [
+     "Northing",
+     "Easting",
+     "Altitude",
+     "Scale"
+    ],
+    "answer": 1,
+    "explanationMm": "Grid reference တွင် အရှေ့ဘက်အကွာအဝေး easting ကို အရင်ဖတ်ရသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-93",
+   "subjectId": "grade12-geography",
+   "chapterId": "map-skills",
+   "titleMm": "မြေပုံသင်္ကေတနှင့် ဓာတ်ပုံမြေပုံ",
+   "titleEn": "Map Symbols and Aerial Photographs",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "သင်္ကေတ အသုံးပြုမှု",
+     "bodyMm": "မြေပုံသင်္ကေတများသည် လမ်း၊ မြစ်၊ ကျောင်း၊ ဆေးရုံနှင့် မြေအသုံးချမှုတို့ကို အကျဉ်းချုပ် ပြသသည်။ မြေပုံသော့ key ကို ဖတ်ခြင်းဖြင့် သင်္ကေတအဓိပ္ပာယ်ကို သိနိုင်သည်။",
+     "exampleMm": "ဥပမာ — အပြာရောင်မျဉ်းသည် မြစ်ကို ပြသတတ်သည်။"
+    },
+    {
+     "headingMm": "လေကြောင်းဓာတ်ပုံနှင့် ဂြိုဟ်တုပုံ",
+     "bodyMm": "လေကြောင်းဓာတ်ပုံများသည် မြေအသုံးချမှုပြောင်းလဲမှုကို အချိန်အလိုက် နှိုင်းယှဉ်ရန် ကူညီသည်။ ဂြိုဟ်တုပုံများသည် သစ်တောပျက်စီးမှု၊ မြို့ကြီးထွားမှုနှင့် ရေကြီးဧရိယာကို စောင့်ကြည့်နိုင်သည်။",
+     "exampleMm": "ဥပမာ — ဂြိုဟ်တုပုံဖြင့် ဒီရေတောလျော့နည်းမှုကို တိုင်းတာနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Key က သင်္ကေတ ရှင်းပြသည်",
+    "ဓာတ်ပုံက ပြောင်းလဲမှု ပြသည်",
+    "ဂြိုဟ်တုပုံက ရေကြီးဧရိယာ စောင့်ကြည့်နိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Remote sensing images are most useful for:",
+    "options": [
+     "Measuring feelings",
+     "Tasting soil",
+     "Monitoring land-use change over time",
+     "Stopping rain"
+    ],
+    "answer": 2,
+    "explanationMm": "ဂြိုဟ်တုနှင့် လေကြောင်းပုံများကို အချိန်အလိုက် နှိုင်းယှဉ်ခြင်းဖြင့် မြေအသုံးချမှုပြောင်းလဲမှုကို သိနိုင်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-94",
+   "subjectId": "grade12-geography",
+   "chapterId": "map-skills",
+   "titleMm": "ရာသီဥတုမြေပုံနှင့် ဒေတာဂရပ်ဖတ်ခြင်း",
+   "titleEn": "Weather Maps and Data Graphs",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ရာသီဥတုမြေပုံ",
+     "bodyMm": "ရာသီဥတုမြေပုံတွင် ဖိအားနည်းနှင့် ဖိအားများဒေသ၊ လေတိုက်ရာအရပ်၊ မိုးရွာဧရိယာနှင့် အပူချိန်တို့ကို ပြသသည်။ Isobar မျဉ်းများနှင့် လေအမြန်နှုန်းသင်္ကေတများကို ဖတ်ခြင်းဖြင့် လေပြင်းမည့်နေရာကို ခန့်မှန်းနိုင်သည်။",
+     "exampleMm": "ဥပမာ — ဘင်္ဂလားပင်လယ်အော်တွင် ဖိအားနည်းဒေသဖြစ်လျှင် မိုးများနိုင်သည်။"
+    },
+    {
+     "headingMm": "Climate graph",
+     "bodyMm": "Climate graph တွင် လအလိုက် အပူချိန်မျဉ်းနှင့် မိုးရေချိန်တိုင်များကို ပြသသည်။ အပူချိန်အမြင့်ဆုံး၊ မိုးအများဆုံးလများနှင့် ရာသီအလိုက် ကွာခြားမှုကို ဖတ်နိုင်သည်။",
+     "exampleMm": "ဥပမာ — မုတ်သုံရာသီတွင် မိုးတိုင်များ မြင့်တက်လာသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဖိအားနည်းဒေသတွင် မိုးများနိုင်သည်",
+    "Isobar နီးလျှင် လေပြင်းသည်",
+    "Climate graph က အပူနှင့် မိုး ပြသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "On a climate graph, bars usually show:",
+    "options": [
+     "Altitude",
+     "Wind direction",
+     "Population",
+     "Rainfall"
+    ],
+    "answer": 3,
+    "explanationMm": "Climate graph တွင် တိုင်များသည် လအလိုက် မိုးရေချိန်ကို ပြသပြီး မျဉ်းသည် အပူချိန်ကို ပြသတတ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-95",
+   "subjectId": "grade12-geography",
+   "chapterId": "environment",
+   "titleMm": "လေထုညစ်ညမ်းမှုနှင့် ကျန်းမာရေး",
+   "titleEn": "Air Pollution and Health",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အရင်းအမြစ်များ",
+     "bodyMm": "ယာဉ်များ၊ စက်ရုံများ၊ မီးရှို့ခြင်းနှင့် ဖုန်မှုန့်တို့သည် လေထုညစ်ညမ်းမှုကို ဖြစ်စေသည်။ အမှုန်သေးငယ် PM2.5 သည် အဆုတ်အတွင်းသို့ ဝင်ရောက်ပြီး အသက်ရှူလမ်းကြောင်းရောဂါများကို ပိုဆိုးစေနိုင်သည်။",
+     "exampleMm": "ဥပမာ — ခြောက်ရာသီတွင် မြို့ကြီးများ၌ မြူခိုးနှင့် ဖုန်များ များပြားတတ်သည်။"
+    },
+    {
+     "headingMm": "လျှော့ချနည်းများ",
+     "bodyMm": "အများပြည်သူသယ်ယူပို့ဆောင်ရေး၊ သန့်ရှင်းသောလောင်စာနှင့် သစ်ပင်စိုက်ခြင်းတို့သည် ညစ်ညမ်းမှုကို လျော့ချနိုင်သည်။ စက်ရုံများတွင် စစ်ထုတ်ကိရိယာများ တပ်ဆင်ရန်လည်း လိုအပ်သည်။",
+     "exampleMm": "ဥပမာ — လျှပ်စစ်ဘတ်စ်ကားများသည် လမ်းပေါ်တွင် အိတ်ဇောဓာတ်ငွေ့ မထုတ်ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "PM2.5 က အဆုတ်ကို ထိခိုက်စေနိုင်သည်",
+    "ယာဉ်နှင့် စက်ရုံက အဓိကအရင်းအမြစ်ဖြစ်သည်",
+    "သန့်ရှင်းသောပို့ဆောင်ရေးက လျော့ချနိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "PM2.5 is dangerous because the particles:",
+    "options": [
+     "Are small enough to enter deep into lungs",
+     "Are larger than cars",
+     "Only affect buildings",
+     "Turn into rain immediately"
+    ],
+    "answer": 0,
+    "explanationMm": "PM2.5 အမှုန်များသည် အလွန်သေးငယ်သောကြောင့် အဆုတ်အတွင်းပိုင်းအထိ ဝင်ရောက်နိုင်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-96",
+   "subjectId": "grade12-geography",
+   "chapterId": "environment",
+   "titleMm": "ရေညစ်ညမ်းမှုနှင့် သန့်ရှင်းသောရေ",
+   "titleEn": "Water Pollution and Clean Water",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ညစ်ညမ်းမှု အရင်းအမြစ်",
+     "bodyMm": "မိလ္လာရေ၊ စက်ရုံရေဆိုးနှင့် လယ်ယာမြေဩဇာတို့သည် မြစ်နှင့် ကန်များကို ညစ်ညမ်းစေသည်။ အာဟာရများလွန်းလျှင် ရေညှိပွားများပြီး ငါးများအတွက် အောက်ဆီဂျင် လျော့နည်းသွားသည်။",
+     "exampleMm": "ဥပမာ — မြို့အနီးမြစ်များတွင် ပလတ်စတစ်နှင့် မိလ္လာရေ ဝင်ရောက်တတ်သည်။"
+    },
+    {
+     "headingMm": "ကာကွယ်နည်းများ",
+     "bodyMm": "ရေဆိုးသန့်စင်စနစ်၊ မြစ်ကမ်းဘေးသစ်ပင်စိုက်ခြင်းနှင့် မြေဩဇာအသုံးပြုမှု ထိန်းချုပ်ခြင်းတို့သည် ရေအရည်အသွေးကို ကာကွယ်သည်။ သောက်ရေကို စစ်ထုတ်ပြီး ပိုးသတ်ခြင်းသည်လည်း လိုအပ်သည်။",
+     "exampleMm": "ဥပမာ — ကမ်းဘေးမြက်ခင်းသည် လယ်မြေမှ စီးလာသောရေကို စစ်ထုတ်ပေးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "မိလ္လာနှင့် စက်ရုံရေဆိုးက ညစ်ညမ်းစေသည်",
+    "အာဟာရလွန်လျှင် ရေညှိပွားသည်",
+    "သန့်စင်စနစ်က ရေကို ကာကွယ်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Eutrophication is caused by excess:",
+    "options": [
+     "Sand in deserts",
+     "Nutrients such as fertiliser in water",
+     "Sunlight on mountains",
+     "Fish in the sea"
+    ],
+    "answer": 1,
+    "explanationMm": "မြေဩဇာမှ အာဟာရများ ရေထဲဝင်ရောက်သောအခါ ရေညှိများ အလွန်ပွားများလာသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-97",
+   "subjectId": "grade12-geography",
+   "chapterId": "environment",
+   "titleMm": "မြေတိုက်စားမှုနှင့် မြေပျက်စီးမှု",
+   "titleEn": "Soil Erosion and Land Degradation",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အကြောင်းရင်းများ",
+     "bodyMm": "သစ်တောခုတ်ခြင်း၊ အလွန်စားကျက်ချခြင်းနှင့် တောင်စောင်းတွင် လယ်ထွန်ခြင်းတို့သည် မြေအဖုံးကို ပျက်စီးစေသည်။ မိုးပြင်းရွာသောအခါ မြေဆီလွှာအပေါ်ပိုင်း စီးမျောသွားပြီး မြေဆီဩဇာ ကျဆင်းသည်။",
+     "exampleMm": "ဥပမာ — တောင်ယာအနားပေးချိန် တိုလာလျှင် မြေတိုက်စားမှု တိုးလာသည်။"
+    },
+    {
+     "headingMm": "ကာကွယ်နည်းများ",
+     "bodyMm": "Contour လယ်ထွန်ခြင်း၊ လှေကားထစ်လယ်ကွင်း၊ သစ်ပင်စိုက်ခြင်းနှင့် မြေဖုံးသီးနှံစိုက်ခြင်းတို့သည် မြေတိုက်စားမှုကို လျော့ချသည်။ မြစ်ကမ်းဘေးတွင် အပင်အဖုံးထိန်းထားခြင်းသည်လည်း အရေးကြီးသည်။",
+     "exampleMm": "ဥပမာ — လှေကားထစ်လယ်ကွင်းများသည် ရေစီးအရှိန်ကို လျော့ချပေးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အပင်အဖုံးပျက်လျှင် တိုက်စားမှုတိုးသည်",
+    "Contour ထွန်ခြင်းက ရေစီးနှေးစေသည်",
+    "လှေကားထစ်လယ်က မြေထိန်းပေးသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Terracing a hillside reduces erosion by:",
+    "options": [
+     "Removing all plants",
+     "Making slopes steeper",
+     "Slowing water runoff",
+     "Increasing rainfall"
+    ],
+    "answer": 2,
+    "explanationMm": "လှေကားထစ်များသည် ရေစီးဆင်းမှုကို နှေးကွေးစေပြီး မြေဆီလွှာ စီးမျောမှုကို လျော့ချသည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-98",
+   "subjectId": "grade12-geography",
+   "chapterId": "environment",
+   "titleMm": "ဇီဝမျိုးစုံကွဲပြားမှု ထိန်းသိမ်းခြင်း",
+   "titleEn": "Biodiversity Conservation",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အရေးပါမှု",
+     "bodyMm": "မျိုးစိတ်များစွာရှိသော ဂေဟစနစ်သည် ရောဂါနှင့် ရာသီဥတုပြောင်းလဲမှုကို ပိုမိုခံနိုင်ရည်ရှိသည်။ အပင်များသည် ဆေးဝါး၊ အစားအစာနှင့် ဝတ်မှုန်ကူးမှုကဲ့သို့ ဝန်ဆောင်မှုများ ပေးသည်။",
+     "exampleMm": "ဥပမာ — ပျားနှင့် လိပ်ပြာများသည် သီးနှံဝတ်မှုန်ကူးမှုကို ကူညီသည်။"
+    },
+    {
+     "headingMm": "ကာကွယ်နည်းများ",
+     "bodyMm": "အမျိုးသားဥယျာဉ်၊ ဘေးမဲ့တောနှင့် ဒီရေတောထိန်းသိမ်းခြင်းတို့သည် နေရာများကို ကာကွယ်ပေးသည်။ ဒေသခံလူထု ပါဝင်ခြင်းနှင့် အစားထိုးဝင်ငွေရရှိခြင်းသည် ထိန်းသိမ်းမှုကို ရေရှည်တည်တံ့စေသည်။",
+     "exampleMm": "ဥပမာ — ခါကာဘိုရာဇီအမျိုးသားဥယျာဉ်သည် တောင်ပေါ်မျိုးစိတ်များကို ကာကွယ်ပေးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "မျိုးစုံမှုက ခံနိုင်ရည် တိုးစေသည်",
+    "ဝတ်မှုန်ကူးမှုက အစားအစာ ထောက်ပံ့သည်",
+    "ဒေသခံပါဝင်မှုက ထိန်းသိမ်းမှု အောင်မြင်စေသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Biodiversity helps ecosystems by making them:",
+    "options": [
+     "Dependent on one species",
+     "Unable to recover",
+     "Free of all disease forever",
+     "More resilient to change"
+    ],
+    "answer": 3,
+    "explanationMm": "မျိုးစိတ်များစွာရှိလျှင် တစ်ခုထိခိုက်သော်လည်း အခြားမျိုးစိတ်များက ဂေဟစနစ် လုပ်ဆောင်မှုကို ဆက်လက်ထိန်းနိုင်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-99",
+   "subjectId": "grade12-geography",
+   "chapterId": "environment",
+   "titleMm": "ပလတ်စတစ်အမှိုက်နှင့် ပြန်လည်အသုံးပြုမှု",
+   "titleEn": "Plastic Waste and Recycling",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ပြဿနာ",
+     "bodyMm": "ပလတ်စတစ်သည် ဆွေးမြေ့ရန် နှစ်ပေါင်းများစွာ ကြာပြီး မြစ်နှင့် ပင်လယ်သို့ ရောက်ရှိသောအခါ တိရစ္ဆာန်များကို ထိခိုက်စေသည်။ အမှုန်သေးငယ် microplastic များသည် ရေနှင့် အစားအစာကွင်းဆက်ထဲသို့ ဝင်ရောက်နိုင်သည်။",
+     "exampleMm": "ဥပမာ — ပင်လယ်လိပ်များသည် ပလတ်စတစ်အိတ်ကို အစာဟု မှားယွင်းစားမိနိုင်သည်။"
+    },
+    {
+     "headingMm": "ဖြေရှင်းနည်းများ",
+     "bodyMm": "တစ်ခါသုံးပလတ်စတစ် လျှော့ချခြင်း၊ ပြန်လည်အသုံးပြုခြင်းနှင့် အမှိုက်ခွဲခြားခြင်းတို့သည် ပြဿနာကို လျော့ချသည်။ ထုတ်လုပ်သူများသည် ထုပ်ပိုးမှုကို လျှော့ချပြီး ပြန်လည်အသုံးပြုနိုင်သောပစ္စည်း သုံးသင့်သည်။",
+     "exampleMm": "ဥပမာ — ကိုယ်ပိုင်ရေဘူးနှင့် အိတ်သုံးခြင်းသည် အမှိုက်ကို လျော့ချသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ပလတ်စတစ်ဆွေးမြေ့ရန် ကြာရှည်သည်",
+    "Microplastic က အစားအစာကွင်းဆက် ဝင်နိုင်သည်",
+    "လျှော့ချခြင်းက အကောင်းဆုံးဖြစ်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "The most effective first step for plastic waste is to:",
+    "options": [
+     "Reduce single-use plastic",
+     "Dump it in rivers",
+     "Burn it in open air everywhere",
+     "Make more packaging"
+    ],
+    "answer": 0,
+    "explanationMm": "တစ်ခါသုံးပလတ်စတစ် အသုံးပြုမှုကို လျှော့ချခြင်းသည် အမှိုက်မဖြစ်မီ ကာကွယ်ခြင်းဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "g12-geo-lesson-100",
+   "subjectId": "grade12-geography",
+   "chapterId": "environment",
+   "titleMm": "ရာသီဥတုပြောင်းလဲမှုနှင့် လိုက်လျောညီထွေဖြစ်မှု",
+   "titleEn": "Climate Adaptation and Mitigation",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Mitigation",
+     "bodyMm": "ဖန်လုံအိမ်ဓာတ်ငွေ့ထုတ်လွှတ်မှုကို လျှော့ချခြင်းကို mitigation ဟု ခေါ်သည်။ ပြန်လည်ပြည့်ဖြိုးမြဲစွမ်းအင်၊ သစ်တောထိန်းသိမ်းမှုနှင့် စွမ်းအင်ချွေတာမှုတို့သည် ဤနည်းလမ်းများ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ — နေရောင်စွမ်းအင်သုံးခြင်းသည် ကျောက်မီးသွေးလျှပ်စစ်အစားထိုးနိုင်သည်။"
+    },
+    {
+     "headingMm": "Adaptation",
+     "bodyMm": "ပြောင်းလဲနေသောရာသီဥတုနှင့် လိုက်လျောညီထွေဖြစ်ရန် ရေကြီးကာကွယ်မှု၊ မိုးခေါင်ဒဏ်ခံသီးနှံနှင့် ကြိုတင်သတိပေးစနစ်များ လိုအပ်သည်။ ဒီရေတောပြန်စိုက်ခြင်းသည် ကမ်းရိုးတန်းကို ကာကွယ်ပြီး ကာဗွန်လည်း သိုလှောင်ပေးသည်။",
+     "exampleMm": "ဥပမာ — မြစ်ဝကျွန်းပေါ်တွင် ဆားဒဏ်ခံစပါးမျိုးစေ့ သုံးနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Mitigation က ထုတ်လွှတ်မှု လျှော့ချသည်",
+    "Adaptation က ထိခိုက်မှု လျော့ချသည်",
+    "ဒီရေတောက နှစ်မျိုးလုံး ကူညီနိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Planting mangroves is adaptation because it:",
+    "options": [
+     "Increases fossil fuel use",
+     "Protects coasts from storm surge",
+     "Stops the monsoon",
+     "Removes all fish"
+    ],
+    "answer": 1,
+    "explanationMm": "ဒီရေတောများသည် လှိုင်းစွမ်းအင်ကို လျော့ချပြီး ကမ်းရိုးတန်းလူထုကို storm surge မှ ကာကွယ်ပေးသည်။"
    }
   }
  ]
