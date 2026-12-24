@@ -1,6 +1,6 @@
 {
-    "name": "mm_exam_admin",
-    "short_name": "mm_exam_admin",
+    "name": "Mm Exam Admin",
+    "short_name": "Mm Exam Admin",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
