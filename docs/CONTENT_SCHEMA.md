@@ -106,3 +106,56 @@ the passage. The shipped packs use the single-question form.
 - GED written/essay questions belong in RLA only (enforced by test).
 - Every question needs a Burmese explanation.
 - Scores shown to students are estimates, never pass guarantees.
+
+## Lesson files (`assets/lessons/`)
+
+One file per subject pack, `assets/lessons/<packId>.json`, listed in
+`assets/lessons/index.json` as `{"lessons": ["<packId>.json", ...]}`
+(without an index the app tries `<packId>.json` for every question pack;
+lessons may also be embedded in a question pack under a top-level
+`"lessons"` key). Subjects without a lesson file show a "coming soon"
+empty state with the AtuThin course link.
+
+```json
+{
+  "packId": "ged-mathematical-reasoning",
+  "track": "ged",
+  "subjectId": "ged-math",
+  "version": 1,
+  "lessons": [
+    {
+      "id": "ged-mathematical-reasoning-lesson-01",
+      "chapterId": "math-number",
+      "title": "Integers and Fractions",
+      "titleMm": "အနှုတ်ကိန်းနှင့် အပိုင်းကိန်း တွက်ချက်မှု",
+      "order": 1,
+      "minutes": 8,
+      "free": false,
+      "sections": [
+        {"heading": "Step 1", "headingMm": "အဆင့် ၁",
+         "body": "...", "bodyMm": "မြန်မာလို ရှင်းလင်းချက်...",
+         "example": "2 + 3 = 5", "exampleMm": "ဥပမာ ..."}
+      ],
+      "keyPointsMm": ["အဓိကအချက် ၁"],
+      "keyPoints": ["..."],
+      "check": {"prompt": "...", "promptMm": "...",
+                "options": ["A", "B", "C", "D"], "answer": 0,
+                "explanationMm": "..."}
+    }
+  ]
+}
+```
+
+Parser tolerance: `subjectId` may be a catalog id (`ged-math`,
+`g12-physics`) or packId-style (`ged-mathematical-reasoning`,
+`grade12-physics`); `titleEn` is accepted for `title`; `checkQuestion`
+for `check`; `steps` for `sections`; `text`/`content` (+`Mm`) for
+`body`/`bodyMm`; `summary`/`summaryMm` for key points; a flat
+`bodyMm`/`body` lesson becomes one section. `chapterId` should match a
+question-pack chapter so lessons group under chapter headings.
+
+**Gating:** the first 3 lessons of each subject (by `order`, then file
+order) are free forever; `"free": true` lessons are also free. All other
+lessons need the Lifetime licence for that track (GED key → GED lessons,
+Grade 12 key → Grade 12 lessons, ALL → both). Completion is persisted
+locally per lesson.
