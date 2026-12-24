@@ -7,6 +7,7 @@ library;
 
 import 'package:flutter/material.dart';
 
+import 'src/design.dart';
 import 'src/lessons_screens.dart';
 import 'src/screens.dart';
 import 'src/store.dart';
@@ -25,24 +26,20 @@ class MmExamApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    const seed = Color(0xFF1565C0);
-    ThemeData theme(Brightness brightness) => ThemeData(
-      colorScheme: ColorScheme.fromSeed(
-        seedColor: seed,
-        brightness: brightness,
-      ),
-      fontFamily: 'NotoSansMyanmar',
-      useMaterial3: true,
-    );
-    return MaterialApp(
-      title: 'Mm Exam',
-      debugShowCheckedModeBanner: false,
-      theme: theme(Brightness.light),
-      darkTheme: theme(Brightness.dark),
-      themeMode: ThemeMode.system, // dark follows system, no toggle
-      home: AnimatedBuilder(
-        animation: state,
-        builder: (context, _) => state.loaded
+    return AnimatedBuilder(
+      animation: state,
+      builder: (context, _) => MaterialApp(
+        title: 'Mm Exam',
+        debugShowCheckedModeBanner: false,
+        theme: mmTheme(Brightness.light),
+        darkTheme: mmTheme(Brightness.dark),
+        // Smith 2026-12-24: System / Light / Dark selector, persisted.
+        themeMode: switch (state.themeMode) {
+          'light' => ThemeMode.light,
+          'dark' => ThemeMode.dark,
+          _ => ThemeMode.system,
+        },
+        home: state.loaded
             ? ShellScreen(state: state)
             : Scaffold(
                 backgroundColor: Colors.white, // light launch background
@@ -50,7 +47,11 @@ class MmExamApp extends StatelessWidget {
                   child: Column(
                     mainAxisSize: MainAxisSize.min,
                     children: [
-                      const Icon(Icons.school, size: 64, color: seed),
+                      const Icon(
+                        Icons.school_rounded,
+                        size: 64,
+                        color: Brand.primary,
+                      ),
                       const SizedBox(height: 16),
                       Text(
                         'Mm Exam',
@@ -91,6 +92,51 @@ class _ShellScreenState extends State<ShellScreen> {
       appBar: AppBar(
         title: Text(s.appName, overflow: TextOverflow.ellipsis),
         actions: [
+          PopupMenuButton<String>(
+            icon: Icon(switch (state.themeMode) {
+              'light' => Icons.light_mode_outlined,
+              'dark' => Icons.dark_mode_outlined,
+              _ => Icons.brightness_auto_outlined,
+            }),
+            tooltip: s.theme,
+            initialValue: state.themeMode,
+            onSelected: (v) {
+              state.themeMode = v;
+              state.save();
+            },
+            itemBuilder: (_) => [
+              PopupMenuItem(
+                value: 'system',
+                child: Row(
+                  children: [
+                    const Icon(Icons.brightness_auto_outlined),
+                    const SizedBox(width: 8),
+                    Text(s.themeSystem),
+                  ],
+                ),
+              ),
+              PopupMenuItem(
+                value: 'light',
+                child: Row(
+                  children: [
+                    const Icon(Icons.light_mode_outlined),
+                    const SizedBox(width: 8),
+                    Text(s.themeLight),
+                  ],
+                ),
+              ),
+              PopupMenuItem(
+                value: 'dark',
+                child: Row(
+                  children: [
+                    const Icon(Icons.dark_mode_outlined),
+                    const SizedBox(width: 8),
+                    Text(s.themeDark),
+                  ],
+                ),
+              ),
+            ],
+          ),
           TextButton(
             onPressed: () {
               state.langMm = !state.langMm;
@@ -119,10 +165,12 @@ class _ShellScreenState extends State<ShellScreen> {
         destinations: [
           NavigationDestination(
             icon: const Icon(Icons.home_outlined),
+            selectedIcon: const Icon(Icons.home_rounded),
             label: s.home,
           ),
           NavigationDestination(
             icon: const Icon(Icons.menu_book_outlined),
+            selectedIcon: const Icon(Icons.menu_book_rounded),
             label: s.lessons,
           ),
           NavigationDestination(
@@ -131,10 +179,16 @@ class _ShellScreenState extends State<ShellScreen> {
               label: Text('${state.dueWrong.length}'),
               child: const Icon(Icons.book_outlined),
             ),
+            selectedIcon: Badge(
+              isLabelVisible: state.dueWrong.isNotEmpty,
+              label: Text('${state.dueWrong.length}'),
+              child: const Icon(Icons.book_rounded),
+            ),
             label: s.t('အမှား', 'Wrong'),
           ),
           NavigationDestination(
             icon: const Icon(Icons.calendar_month_outlined),
+            selectedIcon: const Icon(Icons.calendar_month_rounded),
             label: s.t('အစီအစဉ်', 'Plan'),
           ),
         ],
