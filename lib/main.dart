@@ -92,50 +92,25 @@ class _ShellScreenState extends State<ShellScreen> {
       appBar: AppBar(
         title: Text(s.appName, overflow: TextOverflow.ellipsis),
         actions: [
-          PopupMenuButton<String>(
+          IconButton(
             icon: Icon(switch (state.themeMode) {
-              'light' => Icons.light_mode_outlined,
-              'dark' => Icons.dark_mode_outlined,
-              _ => Icons.brightness_auto_outlined,
+              'light' => Icons.light_mode_rounded,
+              'dark' => Icons.dark_mode_rounded,
+              _ => Icons.brightness_auto_rounded,
             }),
             tooltip: s.theme,
-            initialValue: state.themeMode,
-            onSelected: (v) {
-              state.themeMode = v;
-              state.save();
-            },
-            itemBuilder: (_) => [
-              PopupMenuItem(
-                value: 'system',
-                child: Row(
-                  children: [
-                    const Icon(Icons.brightness_auto_outlined),
-                    const SizedBox(width: 8),
-                    Text(s.themeSystem),
-                  ],
-                ),
-              ),
-              PopupMenuItem(
-                value: 'light',
-                child: Row(
-                  children: [
-                    const Icon(Icons.light_mode_outlined),
-                    const SizedBox(width: 8),
-                    Text(s.themeLight),
-                  ],
-                ),
-              ),
-              PopupMenuItem(
-                value: 'dark',
-                child: Row(
-                  children: [
-                    const Icon(Icons.dark_mode_outlined),
-                    const SizedBox(width: 8),
-                    Text(s.themeDark),
-                  ],
-                ),
-              ),
-            ],
+            onPressed: () => showThemeSheet(
+              context,
+              current: state.themeMode,
+              title: s.theme,
+              systemLabel: s.themeSystem,
+              lightLabel: s.themeLight,
+              darkLabel: s.themeDark,
+              onSelected: (v) {
+                state.themeMode = v;
+                state.save();
+              },
+            ),
           ),
           TextButton(
             onPressed: () {
@@ -159,36 +134,29 @@ class _ShellScreenState extends State<ShellScreen> {
         animation: state,
         builder: (context, _) => tabs[_tab],
       ),
-      bottomNavigationBar: NavigationBar(
+      bottomNavigationBar: FloatingNav(
         selectedIndex: _tab,
-        onDestinationSelected: (i) => setState(() => _tab = i),
-        destinations: [
-          NavigationDestination(
-            icon: const Icon(Icons.home_outlined),
-            selectedIcon: const Icon(Icons.home_rounded),
+        onSelected: (i) => setState(() => _tab = i),
+        items: [
+          FloatingNavItem(
+            icon: Icons.home_outlined,
+            selectedIcon: Icons.home_rounded,
             label: s.home,
           ),
-          NavigationDestination(
-            icon: const Icon(Icons.menu_book_outlined),
-            selectedIcon: const Icon(Icons.menu_book_rounded),
+          FloatingNavItem(
+            icon: Icons.menu_book_outlined,
+            selectedIcon: Icons.menu_book_rounded,
             label: s.lessons,
           ),
-          NavigationDestination(
-            icon: Badge(
-              isLabelVisible: state.dueWrong.isNotEmpty,
-              label: Text('${state.dueWrong.length}'),
-              child: const Icon(Icons.book_outlined),
-            ),
-            selectedIcon: Badge(
-              isLabelVisible: state.dueWrong.isNotEmpty,
-              label: Text('${state.dueWrong.length}'),
-              child: const Icon(Icons.book_rounded),
-            ),
+          FloatingNavItem(
+            icon: Icons.book_outlined,
+            selectedIcon: Icons.book_rounded,
             label: s.t('အမှား', 'Wrong'),
+            badge: state.dueWrong.length,
           ),
-          NavigationDestination(
-            icon: const Icon(Icons.calendar_month_outlined),
-            selectedIcon: const Icon(Icons.calendar_month_rounded),
+          FloatingNavItem(
+            icon: Icons.calendar_month_outlined,
+            selectedIcon: Icons.calendar_month_rounded,
             label: s.t('အစီအစဉ်', 'Plan'),
           ),
         ],
