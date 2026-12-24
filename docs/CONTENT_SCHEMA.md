@@ -154,7 +154,7 @@ for `check`; `steps` for `sections`; `text`/`content` (+`Mm`) for
 `bodyMm`/`body` lesson becomes one section. `chapterId` should match a
 question-pack chapter so lessons group under chapter headings.
 
-**Gating:** the first 3 lessons of each subject (by `order`, then file
+**Gating:** the first 50 lessons of each subject (by `order`, then file
 order) are free forever; `"free": true` lessons are also free. All other
 lessons need the Lifetime licence for that track (GED key → GED lessons,
 Grade 12 key → Grade 12 lessons, ALL → both). Completion is persisted
