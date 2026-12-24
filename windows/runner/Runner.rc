@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.hidecard" "\0"
-            VALUE "FileDescription", "mm_exam" "\0"
+            VALUE "FileDescription", "Mm Exam" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "mm_exam" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2026 com.hidecard. All rights reserved." "\0"
             VALUE "OriginalFilename", "mm_exam.exe" "\0"
-            VALUE "ProductName", "mm_exam" "\0"
+            VALUE "ProductName", "Mm Exam" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END
