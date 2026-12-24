@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.atuthin" "\0"
-            VALUE "FileDescription", "mm_exam_admin" "\0"
+            VALUE "FileDescription", "Mm Exam Admin" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "mm_exam_admin" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2026 com.atuthin. All rights reserved." "\0"
             VALUE "OriginalFilename", "mm_exam_admin.exe" "\0"
-            VALUE "ProductName", "mm_exam_admin" "\0"
+            VALUE "ProductName", "Mm Exam Admin" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END
