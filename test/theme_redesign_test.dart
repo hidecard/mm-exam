@@ -37,8 +37,8 @@ void main() {
     final state = await loadedState(tester);
     await tester.pumpWidget(MmExamApp(state: state));
     await tester.pumpAndSettle();
-    expect(find.byIcon(Icons.brightness_auto_outlined), findsOneWidget);
-    await tester.tap(find.byIcon(Icons.brightness_auto_outlined));
+    expect(find.byIcon(Icons.brightness_auto_rounded), findsOneWidget);
+    await tester.tap(find.byIcon(Icons.brightness_auto_rounded));
     await tester.pumpAndSettle();
     expect(find.text('အမှောင် (Dark)'), findsOneWidget);
     await tester.tap(find.text('အမှောင် (Dark)'));
@@ -119,6 +119,23 @@ void main() {
       matchesGoldenFile('goldens/$name.png'),
     );
   }
+
+  testWidgets('golden theme sheet phone dark', (tester) async {
+    await loadRealFonts();
+    tester.view.physicalSize = const Size(400, 850);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    final state = await loadedState(tester);
+    state.themeMode = 'dark';
+    await tester.pumpWidget(MmExamApp(state: state));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byIcon(Icons.dark_mode_rounded));
+    await tester.pumpAndSettle();
+    await expectLater(
+      find.byType(MaterialApp),
+      matchesGoldenFile('goldens/theme-sheet-phone-dark.png'),
+    );
+  });
 
   testWidgets('golden home phone light', (tester) async {
     await golden(
