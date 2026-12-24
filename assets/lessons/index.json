@@ -3,68 +3,68 @@
   {
    "file": "ged-mathematical-reasoning.json",
    "packId": "ged-mathematical-reasoning",
-   "lessons": 100
+   "lessons": 250
   },
   {
    "file": "ged-rla.json",
    "packId": "ged-rla",
-   "lessons": 100
+   "lessons": 250
   },
   {
    "file": "ged-science.json",
    "packId": "ged-science",
-   "lessons": 100
+   "lessons": 250
   },
   {
    "file": "ged-social-studies.json",
    "packId": "ged-social-studies",
-   "lessons": 100
+   "lessons": 250
   },
   {
    "file": "grade12-biology.json",
    "packId": "grade12-biology",
-   "lessons": 100
+   "lessons": 250
   },
   {
    "file": "grade12-chemistry.json",
    "packId": "grade12-chemistry",
-   "lessons": 100
+   "lessons": 250
   },
   {
    "file": "grade12-economics.json",
    "packId": "grade12-economics",
-   "lessons": 100
+   "lessons": 250
   },
   {
    "file": "grade12-english.json",
    "packId": "grade12-english",
-   "lessons": 100
+   "lessons": 250
   },
   {
    "file": "grade12-geography.json",
    "packId": "grade12-geography",
-   "lessons": 100
+   "lessons": 250
   },
   {
    "file": "grade12-history.json",
    "packId": "grade12-history",
-   "lessons": 100
+   "lessons": 250
   },
   {
    "file": "grade12-mathematics.json",
    "packId": "grade12-mathematics",
-   "lessons": 100
+   "lessons": 250
   },
   {
    "file": "grade12-myanmar.json",
    "packId": "grade12-myanmar",
-   "lessons": 100
+   "lessons": 250
   },
   {
    "file": "grade12-physics.json",
    "packId": "grade12-physics",
-   "lessons": 100
+   "lessons": 250
   }
  ],
- "totalLessons": 1300
+ "totalLessons": 3250
 }
