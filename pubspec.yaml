@@ -1,7 +1,7 @@
 name: mm_exam
 description: "Mm Exam - GED + Grade 12 mock exam app for Myanmar students. Fully offline, Burmese explanations, lifetime. No account, no API."
 publish_to: "none"
-version: 1.2.1+4
+version: 1.2.2+5
 
 environment:
   sdk: ^3.9.2
