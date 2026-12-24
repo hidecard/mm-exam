@@ -3,7 +3,7 @@
  "track": "grade12",
  "subject": "Physics",
  "subjectMm": "ရူပဗေဒ",
- "version": 2,
+ "version": 3,
  "chapters": [
   {
    "id": "mechanics",
@@ -1509,6 +1509,935 @@
    ],
    "explanationMm": "စွမ်းအင် အများဆုံး particle တွေ ထွက်သွားလို့ ကျန်တဲ့ particle တွေရဲ့ ပျမ်းမျှ KE လျော့ပြီး အပူချိန် ကျပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
    "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-098",
+   "chapterId": "mechanics",
+   "topic": "average speed",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "A train travels 450 m in 30 s at steady speed. Find its speed in m/s.",
+   "answer": 15.0,
+   "tolerance": 0.01,
+   "explanationMm": "အဆင့် ၁: ပျမ်းမျှ speed အတွက် ပုံသေနည်း v = s/t ကို သုံးပါ။ အဆင့် ၂: တန်ဖိုးများ ထည့်ပါ၊ v = 450 m / 30 s။ အဆင့် ၃: စားလိုက်ရင် v = 15 m/s ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-099",
+   "chapterId": "mechanics",
+   "topic": "equations of motion",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A cyclist has initial velocity 3 m/s and accelerates at 2 m/s² for 7 s. Find the final velocity in m/s.",
+   "answer": 17,
+   "tolerance": 0.01,
+   "explanationMm": "အဆင့် ၁: v = u + at ပုံသေနည်းကို သုံးပါ။ အဆင့် ၂: u = 3 m/s၊ a = 2 m/s²၊ t = 7 s ထည့်ပါ၊ v = 3 + 2×7။ အဆင့် ၃: v = 3 + 14 = 17 m/s ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-100",
+   "chapterId": "mechanics",
+   "topic": "distance under acceleration",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A trolley starts at 4 m/s and accelerates at 3 m/s² for 4 s. Find the distance travelled in metres.",
+   "answer": 40.0,
+   "tolerance": 0.01,
+   "explanationMm": "အဆင့် ၁: s = ut + ½at² ကို သုံးပါ။ အဆင့် ၂: s = 4×4 + ½×3×4² = 16 + 24။ အဆင့် ၃: စုစုပေါင်း အကွာအဝေး s = 40 m ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-101",
+   "chapterId": "mechanics",
+   "topic": "power",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "A motor does 600 J of work in 12 s. Find its power in watts.",
+   "answer": 50.0,
+   "tolerance": 0.01,
+   "explanationMm": "အဆင့် ၁: power ဆိုတာ အလုပ်လုပ်နှုန်းဖြစ်လို့ P = W/t ပါ။ အဆင့် ၂: P = 600 J / 12 s ထည့်ပါ။ အဆင့် ၃: P = 50 W ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-102",
+   "chapterId": "mechanics",
+   "topic": "centripetal force",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A 2 kg stone moves in a circle of radius 3 m at 6 m/s. Find the centripetal force in newtons.",
+   "answer": 24.0,
+   "tolerance": 0.01,
+   "explanationMm": "အဆင့် ၁: စက်ဝိုင်းလမ်းကြောင်း အလယ်သို့ ဆွဲအားအတွက် F = mv²/r ကို သုံးပါ။ အဆင့် ၂: F = 2×6²/3 = 2×36/3။ အဆင့် ၃: F = 72/3 = 24 N ဖြစ်ပြီး ဦးတည်ချက်က စက်ဝိုင်းအလယ်သို့ ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-103",
+   "chapterId": "mechanics",
+   "topic": "resultant force",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A box is pushed with 30 N to the east and 10 N to the west. The resultant force is:",
+   "options": [
+    "20 N to the east",
+    "40.0 N to the east",
+    "20.0 N to the west",
+    "3.0 N to the east"
+   ],
+   "answer": 0,
+   "explanationMm": "အဆင့် ၁: ဆန့်ကျင်ဘက် အားနှစ်ခု ဖြစ်လို့ နုတ်ရပါတယ်၊ 30 − 10။ အဆင့် ၂: အကြီးဆုံး အားဘက်ဖြစ်တဲ့ အရှေ့ဘက်သို့ 20 N ကျန်ပါတယ်။ ဒါကြောင့် resultant force က 20 N to the east ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-104",
+   "chapterId": "mechanics",
+   "topic": "kinetic energy scaling",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "The speed of a moving car doubles while its mass stays the same. Its kinetic energy becomes:",
+   "options": [
+    "twice as large as before",
+    "four times as large",
+    "half as large as before",
+    "eight times as large"
+   ],
+   "answer": 1,
+   "explanationMm": "အဆင့် ၁: kinetic energy ပုံသေနည်းက Ek = ½mv² ဖြစ်ပြီး v ကို နှစ်ထပ်ကိန်း တင်ထားပါတယ်။ အဆင့် ၂: speed နှစ်ဆ ဖြစ်ရင် v² က လေးဆ ဖြစ်ပါတယ်။ ဒါကြောင့် kinetic energy က four times as large ဖြစ်သွားပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-105",
+   "chapterId": "mechanics",
+   "topic": "scalar and vector",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: speed is a vector quantity because it always has a direction.",
+   "answer": false,
+   "explanationMm": "မှားပါတယ်။ speed မှာ ပမာဏသာ ရှိပြီး ဦးတည်ချက် မပါလို့ scalar quantity ဖြစ်ပါတယ်။ ဦးတည်ချက်ပါ ပါတဲ့ velocity ကသာ vector ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-106",
+   "chapterId": "mechanics",
+   "topic": "unit of momentum",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "The SI unit of momentum is the ____.",
+   "answer": "kilogram metre per second",
+   "acceptedVariants": [
+    "kg·m/s",
+    "kg m/s",
+    "kilogram meter per second"
+   ],
+   "explanationMm": "momentum = mass × velocity ဖြစ်လို့ unit က kg × m/s = kilogram metre per second (kg·m/s) ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-107",
+   "chapterId": "mechanics",
+   "topic": "scalar quantities",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which of the following are scalar quantities? Select all that apply.",
+   "options": [
+    "distance travelled",
+    "temperature of water",
+    "velocity of a bus",
+    "mass of a stone"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "explanationMm": "distance၊ temperature နဲ့ mass တို့မှာ ပမာဏသာ ရှိလို့ scalar ဖြစ်ပါတယ်။ velocity မှာတော့ ပမာဏနဲ့ ဦးတည်ချက် နှစ်ခုလုံး ပါလို့ vector ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-108",
+   "chapterId": "mechanics",
+   "topic": "inelastic collision",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "A 3 kg trolley moving at 8 m/s hits a stationary 5 kg trolley and they stick together. Find their common speed, and the kinetic energy lost in the collision.",
+   "modelAnswer": "Momentum before = 3×8 = 24 kg·m/s. After sticking, total mass = 8 kg, so common speed v = 24/8 = 3 m/s. Kinetic energy before = ½×3×8² = 96 J. Kinetic energy after = ½×8×3² = 36 J. Energy lost = 96 − 36 = 60 J (changed to heat, sound and deformation).",
+   "rubric": [
+    "Momentum before collision = 24 kg·m/s (1 mark)",
+    "Common speed 3 m/s from conservation of momentum (1 mark)",
+    "Kinetic energies 96 J before and 36 J after (1 mark)",
+    "Energy lost 60 J, with where it goes (1 mark)"
+   ],
+   "explanationMm": "အဆင့် ၁: တိုက်မိခင် momentum = 3×8 = 24 kg·m/s ပါ။ အဆင့် ၂: ကပ်သွားရင် mass စုစုပေါင်း 8 kg ဖြစ်လို့ speed = 24/8 = 3 m/s ပါ။ အဆင့် ၃: kinetic energy က 96 J ကနေ 36 J သို့ လျော့သွားလို့ 60 J ဆုံးရှုံးပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-109",
+   "chapterId": "mechanics",
+   "topic": "mechanics formulae",
+   "difficulty": 1,
+   "type": "matching",
+   "prompt": "Match each quantity with its formula.",
+   "pairs": [
+    [
+     "momentum",
+     "p = mv"
+    ],
+    [
+     "kinetic energy",
+     "Ek = ½mv²"
+    ],
+    [
+     "weight",
+     "W = mg"
+    ],
+    [
+     "pressure",
+     "p = F/A"
+    ]
+   ],
+   "explanationMm": "momentum က p = mv၊ kinetic energy က Ek = ½mv²၊ weight က W = mg၊ pressure က p = F/A ဖြစ်ပါတယ်။ symbol တစ်ခုချင်းစီရဲ့ အဓိပ္ပာယ်ကို မှတ်ထားပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-110",
+   "chapterId": "waves-optics",
+   "topic": "frequency and period",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "A wave has a period of 0.25 s. Find its frequency in hertz.",
+   "answer": 4.0,
+   "tolerance": 0.01,
+   "explanationMm": "အဆင့် ၁: frequency နဲ့ period ဆက်စပ်မှုက f = 1/T ပါ။ အဆင့် ၂: f = 1/0.25 ထည့်ပါ။ အဆင့် ၃: f = 4 Hz ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-111",
+   "chapterId": "waves-optics",
+   "topic": "sound wavelength",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "A sound wave of frequency 500 Hz has wavelength 0.68 m. Find the speed of sound in m/s.",
+   "answer": 340.0,
+   "tolerance": 0.01,
+   "explanationMm": "အဆင့် ၁: လှိုင်းအမြန်နှုန်း ပုံသေနည်းက v = fλ ပါ။ အဆင့် ၂: v = 500 Hz × 0.68 m ထည့်ပါ။ အဆင့် ၃: v = 340 m/s ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-112",
+   "chapterId": "waves-optics",
+   "topic": "critical angle",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "A material has refractive index 1.25. Find its critical angle in degrees, given sin c = 1/n.",
+   "answer": 53.13010235415599,
+   "tolerance": 0.1,
+   "explanationMm": "အဆင့် ၁: sin c = 1/n ပုံသေနည်းကို သုံးပါ။ အဆင့် ၂: sin c = 1/1.25 = 0.8 ဖြစ်ပါတယ်။ အဆင့် ၃: c = sin⁻¹(0.8) ≈ 53.13° ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-113",
+   "chapterId": "waves-optics",
+   "topic": "diverging lens power",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A diverging lens has focal length −0.50 m. Find its power in dioptres.",
+   "answer": -2.0,
+   "tolerance": 0.01,
+   "explanationMm": "အဆင့် ၁: lens power ပုံသေနည်းက P = 1/f ဖြစ်ပြီး f ကို metre နဲ့ သုံးရပါတယ်။ အဆင့် ၂: P = 1/(−0.50) ထည့်ပါ။ အဆင့် ၃: P = −2 dioptres ဖြစ်ပြီး အနှုတ်လက္ခဏာက diverging lens ဖြစ်ကြောင်း ပြပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-114",
+   "chapterId": "waves-optics",
+   "topic": "sound wave structure",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "In a sound wave, a compression is a region where the air particles are:",
+   "options": [
+    "further apart than usual",
+    "moving in circles",
+    "closer together",
+    "completely stationary"
+   ],
+   "answer": 2,
+   "explanationMm": "အသံလှိုင်းက longitudinal wave ဖြစ်ပါတယ်။ compression နေရာမှာ လေအမှုန်များ ပုံမှန်ထက် ပိုနီးကပ်စွာ စုနေပြီး rarefaction နေရာမှာတော့ ပိုဝေးကွာနေပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-115",
+   "chapterId": "waves-optics",
+   "topic": "plane mirror image",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "The image formed by a plane mirror is always:",
+   "options": [
+    "real and inverted image",
+    "magnified two times",
+    "smaller than object",
+    "virtual and upright"
+   ],
+   "answer": 3,
+   "explanationMm": "plane mirror မှာ ပုံရိပ်က မှန်နောက်မှာ ပေါ်သလို ထင်ရတဲ့ virtual image ဖြစ်ပါတယ်။ အရွယ်အစား တူညီပြီး upright ဖြစ်ကာ ဘယ်ညာ ပြောင်းပြန် (laterally inverted) ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-116",
+   "chapterId": "waves-optics",
+   "topic": "refractive index effect",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Two materials have refractive indices 1.3 and 1.6. Which one has the smaller critical angle?",
+   "options": [
+    "the material with n = 1.30",
+    "the material with n = 1.6",
+    "both exactly the same",
+    "cannot be decided"
+   ],
+   "answer": 1,
+   "explanationMm": "အဆင့် ၁: sin c = 1/n ဖြစ်လို့ n ကြီးလေ sin c ငယ်လေ ဖြစ်ပါတယ်။ အဆင့် ၂: n = 1.6 အတွက် sin c = 0.625၊ n = 1.3 အတွက် sin c ≈ 0.769 ပါ။ ဒါကြောင့် n = 1.6 ပစ္စည်းရဲ့ critical angle က ပိုငယ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-117",
+   "chapterId": "waves-optics",
+   "topic": "light in glass",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: light travels more slowly in glass than in a vacuum.",
+   "answer": true,
+   "explanationMm": "မှန်ပါတယ်။ vacuum ထဲမှာ အလင်းအမြန်နှုန်း အများဆုံး ဖြစ်ပြီး glass လို သိပ်သည်းတဲ့ ပစ္စည်းထဲမှာ နှေးသွားပါတယ်။ ဒါကြောင့် refraction ဖြစ်ပေါ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-118",
+   "chapterId": "waves-optics",
+   "topic": "unit of frequency",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "Frequency is measured in ____.",
+   "answer": "hertz",
+   "acceptedVariants": [
+    "Hz",
+    "Hertz"
+   ],
+   "explanationMm": "frequency ဆိုတာ တစ်စက္ကန့်အတွင်း လှိုင်းအကြိမ်ရေ ဖြစ်ပြီး unit က hertz (Hz) ဖြစ်ပါတယ်။ 1 Hz = တစ်စက္ကန့်လျှင် တစ်ကြိမ် ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-119",
+   "chapterId": "waves-optics",
+   "topic": "speed of sound in media",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "Put these in order of increasing speed of sound (slowest first).",
+   "options": [
+    "steel rod",
+    "air at room temperature",
+    "vacuum of space",
+    "water in a tank"
+   ],
+   "answer": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "explanationMm": "vacuum ထဲမှာ အသံ လုံးဝ မသွားနိုင်လို့ အနှေးဆုံး (0) ပါ။ ပြီးရင် air၊ water၊ နောက်ဆုံးမှာ steel လို အစိုင်အခဲထဲမှာ အမြန်ဆုံး ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-120",
+   "chapterId": "waves-optics",
+   "topic": "resonance tube experiment",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "What is the speed of sound found from this experiment, in m/s?",
+   "passage": "A student holds a vibrating 256 Hz tuning fork over a tube partly filled with water. The water level is lowered until the sound becomes loudest. The air column length at this first resonance is 0.33 m, which is one quarter of a wavelength.",
+   "options": [
+    "169.0 m/s",
+    "677.0 m/s",
+    "84.5 m/s",
+    "338 m/s"
+   ],
+   "answer": 3,
+   "explanationMm": "အဆင့် ၁: resonance အရှည် L = 0.33 m က wavelength ရဲ့ လေးပုံတစ်ပုံ ဖြစ်လို့ λ = 4×0.33 = 1.32 m ပါ။ အဆင့် ၂: v = fλ = 256×1.32 ထည့်ပါ။ အဆင့် ၃: v ≈ 338 m/s ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-121",
+   "chapterId": "waves-optics",
+   "topic": "lens image calculation",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "An object 6 cm tall is placed 30 cm from a converging lens of focal length 10 cm. Using 1/f = 1/u + 1/v, find the image distance, the magnification and the image height.",
+   "modelAnswer": "1/v = 1/f − 1/u = 1/10 − 1/30 = 2/30, so v = 15 cm. Magnification m = v/u = 15/30 = 0.5. Image height = 0.5 × 6 cm = 3 cm. The image is real, inverted and diminished.",
+   "rubric": [
+    "Rearranges lens formula correctly (1 mark)",
+    "Image distance v = 15 cm (1 mark)",
+    "Magnification 0.5 (1 mark)",
+    "Image height 3 cm and nature of image (1 mark)"
+   ],
+   "explanationMm": "အဆင့် ၁: 1/v = 1/10 − 1/30 = 2/30 ဖြစ်လို့ v = 15 cm ပါ။ အဆင့် ၂: magnification = v/u = 15/30 = 0.5 ပါ။ အဆင့် ၃: ပုံရိပ်အမြင့် = 0.5×6 = 3 cm ဖြစ်ပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-122",
+   "chapterId": "electricity-magnetism",
+   "topic": "resistance from V and I",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "A resistor has 18 V across it and carries 0.6 A. Find its resistance in ohms.",
+   "answer": 30.0,
+   "tolerance": 0.01,
+   "explanationMm": "အဆင့် ၁: Ohm ပုံသေနည်း V = IR ကနေ R = V/I ရပါတယ်။ အဆင့် ၂: R = 18 V / 0.6 A ထည့်ပါ။ အဆင့် ၃: R = 30 Ω ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-123",
+   "chapterId": "electricity-magnetism",
+   "topic": "electrical energy",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A 12 V lamp carries 2 A for 60 s. Find the electrical energy transferred in joules.",
+   "answer": 1440,
+   "tolerance": 0.01,
+   "explanationMm": "အဆင့် ၁: လျှပ်စစ်စွမ်းအင် ပုံသေနည်းက E = VIt ပါ။ အဆင့် ၂: E = 12×2×60 ထည့်ပါ။ အဆင့် ၃: E = 1440 J ပြောင်းလဲသွားပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-124",
+   "chapterId": "electricity-magnetism",
+   "topic": "series circuit current",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "Resistors of 2 Ω and 4 Ω in series are connected to a 12 V supply. Find the current in amperes.",
+   "answer": 2.0,
+   "tolerance": 0.01,
+   "explanationMm": "အဆင့် ၁: series မှာ စုစုပေါင်း resistance R = 2 + 4 = 6 Ω ပါ။ အဆင့် ၂: I = V/R = 12/6 ထည့်ပါ။ အဆင့် ၃: I = 2 A ဖြစ်ပြီး နေရာတိုင်းမှာ တူညီပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-125",
+   "chapterId": "electricity-magnetism",
+   "topic": "transformer current",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "An ideal transformer steps 240 V down to 12 V. The primary current is 0.5 A. Find the secondary current in amperes.",
+   "answer": 10.0,
+   "tolerance": 0.01,
+   "explanationMm": "အဆင့် ၁: ideal transformer မှာ power မဆုံးရှုံးလို့ VpIp = VsIs ပါ။ အဆင့် ၂: 240×0.5 = 12×Is ဖြစ်လို့ Is = 120/12။ အဆင့် ၃: Is = 10 A ရပါတယ်။ voltage လျော့ရင် current တိုးပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-126",
+   "chapterId": "electricity-magnetism",
+   "topic": "force on charge in field",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "A charge of 2×10⁻⁶ C sits in an electric field of 5000 N/C. Find the force on it in newtons.",
+   "answer": 0.01,
+   "tolerance": 0.01,
+   "explanationMm": "အဆင့် ၁: electric field ထဲက အားအတွက် F = qE ကို သုံးပါ။ အဆင့် ၂: F = 2×10⁻⁶ × 5000 ထည့်ပါ။ အဆင့် ၃: F = 0.01 N ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-127",
+   "chapterId": "electricity-magnetism",
+   "topic": "choosing a fuse",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "An appliance rated 1150 W is used on a 230 V supply. The most suitable fuse rating is:",
+   "options": [
+    "6 A fuse",
+    "3.0 A fuse rating",
+    "13.0 A fuse rating",
+    "1.0 A fuse rating"
+   ],
+   "answer": 0,
+   "explanationMm": "အဆင့် ၁: I = P/V = 1150/230 = 5 A ပါ။ အဆင့် ၂: fuse က ပုံမှန် current ထက် အနည်းငယ် ကြီးရမှာ ဖြစ်လို့ 6 A fuse က အသင့်တော်ဆုံး ဖြစ်ပါတယ်။ 3 A က ပုံမှန်သုံးရင်းနဲ့ပဲ ပြတ်သွားပါမယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-128",
+   "chapterId": "electricity-magnetism",
+   "topic": "motor effect reversal",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "To reverse the direction of force on a current-carrying wire in a magnetic field, you can:",
+   "options": [
+    "increase the current",
+    "use a thicker wire",
+    "reverse the current",
+    "move wire faster"
+   ],
+   "answer": 2,
+   "explanationMm": "motor effect အား ဦးတည်ချက်က current ဦးတည်ချက်နဲ့ magnetic field ဦးတည်ချက် နှစ်ခုလုံးပေါ် မူတည်ပါတယ်။ တစ်ခုခုကို ပြောင်းပြန်လှန်ရင် အားဦးတည်ချက်လည်း ပြောင်းပြန် ဖြစ်သွားပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-129",
+   "chapterId": "electricity-magnetism",
+   "topic": "ammeter connection",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: an ammeter must be connected in series with the component being measured.",
+   "answer": true,
+   "explanationMm": "မှန်ပါတယ်။ ammeter က current ကို တိုင်းတာဖြစ်လို့ component နဲ့ series ဆက်ရပါတယ်။ parallel ဆက်မိရင် short circuit ဖြစ်နိုင်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-130",
+   "chapterId": "electricity-magnetism",
+   "topic": "measuring potential difference",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "Potential difference across a component is measured with a ____ connected in parallel.",
+   "answer": "voltmeter",
+   "acceptedVariants": [
+    "Voltmeter"
+   ],
+   "explanationMm": "potential difference ကို voltmeter နဲ့ တိုင်းပြီး component ရဲ့ နှစ်ဖက်မှာ parallel ဆက်ရပါတယ်။ ammeter ကတော့ series ဆက်ရတာ ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-131",
+   "chapterId": "electricity-magnetism",
+   "topic": "parallel circuits",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which statements about a parallel circuit are correct? Select all that apply.",
+   "options": [
+    "each branch has the same voltage",
+    "total current is sum of branch currents",
+    "removing one lamp stops all lamps",
+    "each branch can be switched separately"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "explanationMm": "parallel circuit မှာ branch တိုင်း voltage တူညီပြီး total current က branch current များ ပေါင်းလဒ် ဖြစ်ပါတယ်။ မီးလုံးတစ်လုံး ဖြုတ်လိုက်ရင် ကျန်တာတွေ ဆက်လင်းနေပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-132",
+   "chapterId": "electricity-magnetism",
+   "topic": "circuit components",
+   "difficulty": 1,
+   "type": "matching",
+   "prompt": "Match each component with its job in a circuit.",
+   "pairs": [
+    [
+     "fuse",
+     "melts if current is too large"
+    ],
+    [
+     "ammeter",
+     "measures electric current"
+    ],
+    [
+     "voltmeter",
+     "measures potential difference"
+    ],
+    [
+     "variable resistor",
+     "changes resistance in circuit"
+    ]
+   ],
+   "explanationMm": "fuse က current အလွန်များရင် အရည်ပျော်ပြီး circuit ဖြတ်ပါတယ်။ ammeter က current၊ voltmeter က potential difference တိုင်းပြီး variable resistor က resistance ကို ပြောင်းလဲနိုင်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-133",
+   "chapterId": "electricity-magnetism",
+   "topic": "household energy cost",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "A 2 kW heater is used for 3 hours. Electricity costs 150 kyat per kilowatt-hour. Find the energy used and the cost, and estimate the current from a 230 V supply.",
+   "modelAnswer": "Energy = power × time = 2 kW × 3 h = 6 kWh. Cost = 6 × 150 = 900 kyat. Current I = P/V = 2000/230 ≈ 8.7 A.",
+   "rubric": [
+    "Energy = 6 kWh using E = Pt (1 mark)",
+    "Cost = 900 kyat (1 mark)",
+    "Uses I = P/V with watts (1 mark)",
+    "Current about 8.7 A (1 mark)"
+   ],
+   "explanationMm": "အဆင့် ၁: စွမ်းအင် E = Pt = 2×3 = 6 kWh ပါ။ အဆင့် ၂: ကုန်ကျစရိတ် = 6×150 = 900 ကျပ် ပါ။ အဆင့် ၃: current I = P/V = 2000/230 ≈ 8.7 A ဖြစ်ပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-134",
+   "chapterId": "modern-physics",
+   "topic": "activity after half-lives",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A source has activity 640 Bq and half-life 5 hours. Find its activity in becquerels after 15 hours.",
+   "answer": 80.0,
+   "tolerance": 0.01,
+   "explanationMm": "အဆင့် ၁: 15 နာရီအတွင်း half-life အကြိမ်ရေ = 15/5 = 3 ကြိမ် ပါ။ အဆင့် ၂: တစ်ကြိမ်တိုင်း တစ်ဝက် လျော့လို့ 640 → 320 → 160 → 80။ အဆင့် ၃: activity = 80 Bq ကျန်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-135",
+   "chapterId": "modern-physics",
+   "topic": "photon energy",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "Find the energy in joules of a photon of frequency 7.5×10¹⁴ Hz. (h = 6.6×10⁻³⁴ J·s)",
+   "answer": 0.0,
+   "tolerance": 1e-21,
+   "explanationMm": "အဆင့် ၁: photon စွမ်းအင် ပုံသေနည်းက E = hf ပါ။ အဆင့် ၂: E = 6.6×10⁻³⁴ × 7.5×10¹⁴ ထည့်ပါ။ အဆင့် ၃: E = 4.95×10⁻¹⁹ J ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-136",
+   "chapterId": "modern-physics",
+   "topic": "neutrons in uranium",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "Uranium-238 has atomic number 92. How many neutrons are in its nucleus?",
+   "answer": 146,
+   "tolerance": 0.01,
+   "explanationMm": "အဆင့် ၁: neutron အရေအတွက် = mass number − atomic number ပါ။ အဆင့် ၂: 238 − 92 ထည့်ပါ။ အဆင့် ၃: neutron 146 လုံး ရှိပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-137",
+   "chapterId": "modern-physics",
+   "topic": "alpha decay atomic number",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Radium-226 (atomic number 88) emits an alpha particle. Find the atomic number of the new nucleus.",
+   "answer": 86,
+   "tolerance": 0.01,
+   "explanationMm": "အဆင့် ၁: alpha particle မှာ proton 2 လုံး ပါလို့ atomic number 2 လျော့ပါတယ်။ အဆင့် ၂: 88 − 2 ထည့်ပါ။ အဆင့် ၃: nucleus အသစ်ရဲ့ atomic number က 86 ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-138",
+   "chapterId": "modern-physics",
+   "topic": "beta decay change",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "During beta-minus decay inside a nucleus, what change happens?",
+   "options": [
+    "a proton becomes a neutron",
+    "two protons are lost",
+    "the mass number falls by 4",
+    "a neutron becomes a proton"
+   ],
+   "answer": 3,
+   "explanationMm": "beta-minus decay မှာ nucleus ထဲက neutron တစ်လုံး proton အဖြစ် ပြောင်းပြီး electron တစ်လုံး ထွက်လာပါတယ်။ ဒါကြောင့် atomic number 1 တိုးပြီး mass number မပြောင်းပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-139",
+   "chapterId": "modern-physics",
+   "topic": "background radiation",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Which of these is a natural source of background radiation?",
+   "options": [
+    "a hospital X-ray tube",
+    "nuclear power station waste",
+    "radon gas from rocks",
+    "a television remote control"
+   ],
+   "answer": 2,
+   "explanationMm": "background radiation က သဘာဝအတိုင်း အမြဲရှိနေပါတယ်။ ကျောက်ဆောင်များမှ ထွက်တဲ့ radon gas၊ cosmic rays နဲ့ မြေကြီးထဲက radioactive ပစ္စည်းများက အဓိက အရင်းအမြစ်များ ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-140",
+   "chapterId": "modern-physics",
+   "topic": "alpha stopping",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: alpha particles are stopped by a sheet of paper or a few centimetres of air.",
+   "answer": true,
+   "explanationMm": "မှန်ပါတယ်။ alpha particle က ကြီးပြီး အားသွင်းမှု များလို့ စွမ်းအင် မြန်မြန် ဆုံးရှုံးပါတယ်။ စာရွက်တစ်ရွက် ဒါမှမဟုတ် လေအနည်းငယ်နဲ့ပဲ ရပ်တန့်သွားပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-141",
+   "chapterId": "modern-physics",
+   "topic": "unit of activity",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "Radioactive activity is measured in ____, where 1 unit means one decay per second.",
+   "answer": "becquerels",
+   "acceptedVariants": [
+    "becquerel",
+    "Bq"
+   ],
+   "explanationMm": "activity ဆိုတာ တစ်စက္ကန့်အတွင်း ပျက်စီးမှု အကြိမ်ရေ ဖြစ်ပြီး unit က becquerel (Bq) ဖြစ်ပါတယ်။ 1 Bq = တစ်စက္ကန့်လျှင် decay တစ်ကြိမ် ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-142",
+   "chapterId": "modern-physics",
+   "topic": "alpha properties",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which statements about alpha particles are correct? Select all that apply.",
+   "options": [
+    "they carry a +2 charge",
+    "they are helium nuclei",
+    "they are strongly ionising",
+    "they pass through thick lead"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "explanationMm": "alpha particle က helium nucleus ဖြစ်ပြီး charge +2 ရှိပါတယ်။ ionising အား ပြင်းပေမဲ့ ထိုးဖောက်နိုင်စွမ်း နည်းလို့ ခဲထူထူကို မဖြတ်နိုင်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-143",
+   "chapterId": "modern-physics",
+   "topic": "ionising power order",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "Put these radiations in order of increasing ionising power (weakest first).",
+   "options": [
+    "alpha particles",
+    "gamma rays",
+    "beta particles"
+   ],
+   "answer": [
+    1,
+    2,
+    0
+   ],
+   "explanationMm": "gamma rays က ionising အား အနည်းဆုံး၊ beta က အလယ်အလတ်၊ alpha က အပြင်းဆုံး ဖြစ်ပါတယ်။ ထိုးဖောက်နိုင်စွမ်းနဲ့ ဆန့်ကျင်ဘက် အစီအစဉ် ဖြစ်တာ သတိပြုပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-144",
+   "chapterId": "modern-physics",
+   "topic": "photoelectric experiment",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "What is the maximum kinetic energy of an emitted electron, in joules?",
+   "passage": "In a photoelectric experiment, light of frequency 9.1×10¹⁴ Hz shines on a metal surface. The work function of the metal is 2.0×10⁻¹⁹ J and Planck constant h = 6.6×10⁻³⁴ J·s.",
+   "options": [
+    "8.0×10⁻¹⁹ J",
+    "4.0×10⁻¹⁹ J",
+    "2.0×10⁻¹⁹ J",
+    "1.2×10⁻¹⁸ J"
+   ],
+   "answer": 1,
+   "explanationMm": "အဆင့် ၁: photon စွမ်းအင် E = hf = 6.6×10⁻³⁴×9.1×10¹⁴ ≈ 6.0×10⁻¹⁹ J ပါ။ အဆင့် ၂: work function 2.0×10⁻¹⁹ J နုတ်ပါ။ အဆင့် ၃: electron ရဲ့ အများဆုံး kinetic energy ≈ 4.0×10⁻¹⁹ J ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-145",
+   "chapterId": "modern-physics",
+   "topic": "half-life from data",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "A radioactive sample has activity 800 counts per minute at the start, 400 after 2 hours and 200 after 4 hours. Find its half-life, and its activity after 8 hours.",
+   "modelAnswer": "Activity halves from 800 to 400 in 2 hours, and again to 200 in the next 2 hours, so half-life = 2 hours. After 8 hours there are 4 half-lives: 800 → 400 → 200 → 100 → 50 counts per minute.",
+   "rubric": [
+    "Identifies halving from the data (1 mark)",
+    "Half-life = 2 hours (1 mark)",
+    "Counts 4 half-lives in 8 hours (1 mark)",
+    "Activity after 8 hours = 50 counts per minute (1 mark)"
+   ],
+   "explanationMm": "အဆင့် ၁: activity က 800 ကနေ 400 သို့ 2 နာရီအတွင်း တစ်ဝက် လျော့လို့ half-life = 2 နာရီ ပါ။ အဆင့် ၂: 8 နာရီမှာ half-life 4 ကြိမ် ဖြစ်ပါတယ်။ အဆင့် ၃: 800 ကို တစ်ဝက်စီ လေးကြိမ် လျော့ရင် 50 counts per minute ကျန်ပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-146",
+   "chapterId": "thermodynamics",
+   "topic": "specific heat of metal",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "How much heat in joules raises 0.4 kg of a metal (c = 900 J/kg°C) by 50 °C?",
+   "answer": 18000.0,
+   "tolerance": 0.01,
+   "explanationMm": "အဆင့် ၁: အပူပမာဏ ပုံသေနည်းက Q = mcΔT ပါ။ အဆင့် ၂: Q = 0.4×900×50 ထည့်ပါ။ အဆင့် ၃: Q = 18000 J လိုအပ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-147",
+   "chapterId": "thermodynamics",
+   "topic": "latent heat of vaporisation",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "How much heat in joules turns 0.05 kg of water at 100 °C into steam? (specific latent heat of vaporisation = 2.26×10⁶ J/kg)",
+   "answer": 113000.0,
+   "tolerance": 0.01,
+   "explanationMm": "အဆင့် ၁: အခြေအနေ ပြောင်းလဲမှုအတွက် Q = mL ကို သုံးပါ။ အဆင့် ၂: Q = 0.05 × 2.26×10⁶ ထည့်ပါ။ အဆင့် ၃: Q = 113000 J ရပြီး အပူချိန် မပြောင်းပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-148",
+   "chapterId": "thermodynamics",
+   "topic": "Boyle law",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "A gas at constant temperature has volume 3 litres at pressure 200 kPa. Find its volume in litres at 150 kPa.",
+   "answer": 4.0,
+   "tolerance": 0.01,
+   "explanationMm": "အဆင့် ၁: အပူချိန် မပြောင်းရင် p₁V₁ = p₂V₂ ပါ။ အဆင့် ၂: V₂ = 200×3/150 ထည့်ပါ။ အဆင့် ၃: V₂ = 4 litres ရပါတယ်။ pressure လျော့ရင် volume တိုးပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-149",
+   "chapterId": "thermodynamics",
+   "topic": "combined gas law",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "A gas occupies 2 litres at 100 kPa and 300 K. Find its volume in litres at 150 kPa and 450 K.",
+   "answer": 2.0,
+   "tolerance": 0.01,
+   "explanationMm": "အဆင့် ၁: pV/T မပြောင်းလို့ V₂ = V₁×(p₁/p₂)×(T₂/T₁) ပါ။ အဆင့် ၂: V₂ = 2×(100/150)×(450/300) ထည့်ပါ။ အဆင့် ၃: V₂ = 2 litres ရပါတယ်။ pressure တိုးမှုနဲ့ အပူချိန်တိုးမှု အချင်းချင်း ကျေသွားပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-150",
+   "chapterId": "thermodynamics",
+   "topic": "conduction in metals",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Metals are good thermal conductors mainly because they contain:",
+   "options": [
+    "free electrons that move",
+    "tightly packed heavy atoms",
+    "large amounts of trapped air",
+    "particles that never vibrate"
+   ],
+   "answer": 0,
+   "explanationMm": "သတ္တုထဲမှာ free electrons များ ရွေ့လျားနိုင်ပြီး အပူစွမ်းအင်ကို တစ်နေရာမှ တစ်နေရာသို့ မြန်မြန် သယ်ဆောင်သွားပါတယ်။ အမှုန်များ တုန်ခါမှုကလည်း ကူညီပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-151",
+   "chapterId": "thermodynamics",
+   "topic": "evaporation factors",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Evaporation from a liquid surface happens faster when:",
+   "options": [
+    "the surface area is smaller",
+    "the air above is very humid",
+    "the temperature is higher",
+    "there is no air movement"
+   ],
+   "answer": 2,
+   "explanationMm": "အပူချိန် မြင့်ရင် အမှုန်များ ပိုမြန်မြန် ရွေ့ပြီး မျက်နှာပြင်မှ လွတ်ထွက်နိုင်သူ ပိုများပါတယ်။ မျက်နှာပြင်ကျယ်ခြင်း၊ လေတိုက်ခြင်းကလည်း evaporation ကို မြန်စေပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-152",
+   "chapterId": "thermodynamics",
+   "topic": "boiling at altitude",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: water boils at a lower temperature on a high mountain than at sea level.",
+   "answer": true,
+   "explanationMm": "မှန်ပါတယ်။ တောင်ပေါ်မှာ လေဖိအား နည်းလို့ ရေအမှုန်များ လွတ်ထွက်ဖို့ လွယ်ကူပြီး boiling point နိမ့်သွားပါတယ်။ ဒါကြောင့် တောင်ပေါ်မှာ ထမင်းချက်ရတာ ပိုကြာပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-153",
+   "chapterId": "thermodynamics",
+   "topic": "convection name",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "Heat transfer by currents in a liquid or gas is called ____.",
+   "answer": "convection",
+   "acceptedVariants": [
+    "Convection"
+   ],
+   "explanationMm": "အရည် ဒါမှမဟုတ် ဓာတ်ငွေ့ထဲမှာ ပူတဲ့အပိုင်း တက်ပြီး အေးတဲ့အပိုင်း ဆင်းတဲ့ စီးကြောင်းများဖြင့် အပူရွေ့တာကို convection လို့ ခေါ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-154",
+   "chapterId": "thermodynamics",
+   "topic": "reducing radiation loss",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which features reduce heat loss by radiation from a hot water tank? Select all that apply.",
+   "options": [
+    "a shiny silver outer surface",
+    "a vacuum layer around the tank",
+    "a matt black outer surface",
+    "insulating foam around the tank"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "explanationMm": "တောက်ပတဲ့ ငွေရောင်မျက်နှာပြင်က radiation ကို နည်းစေပြီး vacuum နဲ့ insulating foam က အပူဆုံးရှုံးမှုကို လျော့စေပါတယ်။ matt black မျက်နှာပြင်ကတော့ radiation ပိုထုတ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-155",
+   "chapterId": "thermodynamics",
+   "topic": "heat transfer examples",
+   "difficulty": 1,
+   "type": "matching",
+   "prompt": "Match each situation with the main heat transfer process.",
+   "pairs": [
+    [
+     "spoon handle heating in soup",
+     "conduction"
+    ],
+    [
+     "warm air rising above a heater",
+     "convection"
+    ],
+    [
+     "Sun warming your face",
+     "radiation"
+    ],
+    [
+     "sweat cooling the skin",
+     "evaporation"
+    ]
+   ],
+   "explanationMm": "ဇွန်းလက်ကိုင် ပူလာတာ conduction၊ ပူတဲ့လေ တက်တာ convection၊ နေရောင်က radiation၊ ချွေးခြောက်ပြီး အေးတာ evaporation ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-156",
+   "chapterId": "thermodynamics",
+   "topic": "specific heat experiment",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "What value of specific heat capacity does this experiment give, in J/kg°C?",
+   "passage": "A student heats 0.5 kg of water with a 60 W immersion heater for 100 s. The temperature of the water rises by 3 °C. Assume all the electrical energy heats the water.",
+   "options": [
+    "4000 J/kg°C",
+    "2000 J/kg°C exactly",
+    "8000 J/kg°C exactly",
+    "400 J/kg°C exactly"
+   ],
+   "answer": 0,
+   "explanationMm": "အဆင့် ၁: heater ပေးတဲ့ စွမ်းအင် E = Pt = 60×100 = 6000 J ပါ။ အဆင့် ၂: Q = mcΔT ကနေ c = Q/(mΔT) = 6000/(0.5×3)။ အဆင့် ၃: c = 4000 J/kg°C ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-phy-157",
+   "chapterId": "thermodynamics",
+   "topic": "gas pressure and temperature",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "A sealed rigid container of gas is heated from 300 K to 450 K. Its pressure starts at 100 kPa. Find the final pressure and explain, using particles, why the pressure changes.",
+   "modelAnswer": "At constant volume p/T is constant, so p₂ = 100 × 450/300 = 150 kPa. Heating gives particles more kinetic energy, so they move faster and hit the walls harder and more often. Volume cannot change, so the extra collisions raise the pressure.",
+   "rubric": [
+    "Uses p/T constant at fixed volume (1 mark)",
+    "Final pressure 150 kPa (1 mark)",
+    "Particles move faster when heated (1 mark)",
+    "Harder, more frequent wall collisions raise pressure (1 mark)"
+   ],
+   "explanationMm": "အဆင့် ၁: volume မပြောင်းရင် p/T မပြောင်းလို့ p₂ = 100×450/300 = 150 kPa ပါ။ အဆင့် ၂: အပူပေးရင် အမှုန်များ ပိုမြန်မြန် ရွေ့ပါတယ်။ အဆင့် ၃: နံရံကို ပိုပြင်းပြင်း၊ ပိုမကြာခဏ တိုက်မိလို့ pressure တိုးလာပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
   }
  ],
  "mocks": [
@@ -1633,6 +2562,53 @@
     "g12-phy-036",
     "g12-phy-001",
     "g12-phy-011"
+   ]
+  },
+  {
+   "id": "g12-phy-mock-4",
+   "title": "Grade 12 Physics Mock Exam 4 (own-written) — Exam-Style (own-written)",
+   "durationMinutes": 180,
+   "questionIds": [
+    "g12-phy-144",
+    "g12-phy-099",
+    "g12-phy-152",
+    "g12-phy-119",
+    "g12-phy-130",
+    "g12-phy-135",
+    "g12-phy-104",
+    "g12-phy-154",
+    "g12-phy-015",
+    "g12-phy-020",
+    "g12-phy-143",
+    "g12-phy-004",
+    "g12-phy-155",
+    "g12-phy-114",
+    "g12-phy-124",
+    "g12-phy-142",
+    "g12-phy-107",
+    "g12-phy-147",
+    "g12-phy-121",
+    "g12-phy-131",
+    "g12-phy-140",
+    "g12-phy-101",
+    "g12-phy-153",
+    "g12-phy-118",
+    "g12-phy-128",
+    "g12-phy-136",
+    "g12-phy-003",
+    "g12-phy-151",
+    "g12-phy-013",
+    "g12-phy-133",
+    "g12-phy-138",
+    "g12-phy-007",
+    "g12-phy-148",
+    "g12-phy-116",
+    "g12-phy-123",
+    "g12-phy-139",
+    "g12-phy-009",
+    "g12-phy-150",
+    "g12-phy-112",
+    "g12-phy-129"
    ]
   }
  ]

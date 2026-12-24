@@ -3,7 +3,7 @@
  "track": "grade12",
  "subject": "Biology",
  "subjectMm": "ဇီဝဗေဒ",
- "version": 2,
+ "version": 3,
  "chapters": [
   {
    "id": "cell",
@@ -74,7 +74,7 @@
    "type": "mcq_single",
    "prompt": "An enzyme works fastest at its optimum temperature. At a much higher temperature its rate falls mainly because:",
    "options": [
-    "Substrate disappears",
+    "Substrate disappears completely from the reaction mixture",
     "The active site changes shape",
     "More products form",
     "pH always rises"
@@ -193,7 +193,7 @@
    "type": "mcq_single",
    "prompt": "Bacteria that convert atmospheric nitrogen into compounds plants can use are carrying out:",
    "options": [
-    "Denitrification",
+    "Denitrification by bacteria in waterlogged soil",
     "Nitrogen fixation",
     "Respiration",
     "Fermentation"
@@ -516,7 +516,7 @@
    "prompt": "Based on the passage, which conclusion is best supported?",
    "passage": "Starch disappeared in 120 seconds at 20°C, 60 seconds at 30°C, and 35 seconds at 40°C in an amylase experiment.",
    "options": [
-    "Amylase works slower when warmer",
+    "Amylase works slower when warmer, even within this tested range",
     "Amylase worked faster as temperature rose in this range",
     "Temperature had no effect",
     "Starch was not digested"
@@ -618,7 +618,7 @@
    "type": "mcq_single",
    "prompt": "The cell surface membrane mainly controls:",
    "options": [
-    "The colour of the cell",
+    "The colour of the cell and all of its internal structures",
     "What enters and leaves the cell",
     "The shape of every organelle",
     "How fast the cell divides only"
@@ -670,7 +670,7 @@
    "prompt": "Root hair cells can absorb mineral ions against a concentration gradient by:",
    "options": [
     "Active transport using energy",
-    "Osmosis alone",
+    "Osmosis alone, without any energy being used by the cell",
     "Simple diffusion only",
     "Evaporation from leaves"
    ],
@@ -847,7 +847,7 @@
    "type": "mcq_single",
    "prompt": "Meiosis is important for sexual reproduction mainly because it:",
    "options": [
-    "Makes identical body cells",
+    "Makes identical body cells for growth and repair of tissues",
     "Halves the chromosome number in gametes",
     "Doubles DNA in every cell",
     "Removes all variation"
@@ -1045,7 +1045,7 @@
    "prompt": "Guard cells help a plant mainly by:",
    "options": [
     "Making seeds",
-    "Absorbing mineral ions",
+    "Absorbing mineral ions from the soil into root hair cells",
     "Carrying water in xylem",
     "Opening and closing stomata"
    ],
@@ -1239,7 +1239,7 @@
    "prompt": "Alveoli are well adapted for gas exchange because they have:",
    "options": [
     "A large surface area and thin walls",
-    "Thick walls and few capillaries",
+    "Thick walls and few capillaries surrounding each air sac",
     "No blood supply",
     "A small surface area"
    ],
@@ -1364,7 +1364,7 @@
    "prompt": "Based on the passage, breathing rate rose mainly because:",
    "passage": "During exercise, a student's breathing becomes faster and deeper. Her heart rate also rises, and she feels warmer than at rest.",
    "options": [
-    "The lungs stopped working",
+    "The lungs stopped working properly during the exercise period",
     "Blood stopped flowing",
     "Food was digested faster",
     "Muscles needed more oxygen and produced more carbon dioxide"
@@ -1449,7 +1449,7 @@
    "type": "mcq_single",
    "prompt": "Photosynthesis removes which gas from the air?",
    "options": [
-    "Oxygen",
+    "Oxygen released by plants during photosynthesis in daylight",
     "Nitrogen",
     "Hydrogen",
     "Carbon dioxide"
@@ -1468,7 +1468,7 @@
    "passage": "Students place a square frame at random positions in a field and count the daisies inside it each time. They use the mean count to estimate daisies in the whole field.",
    "options": [
     "Estimate numbers of organisms in an area",
-    "Measure rainfall",
+    "Measure rainfall accurately over a whole growing season",
     "Catch flying insects only",
     "Test soil temperature"
    ],
@@ -1599,6 +1599,1029 @@
    ],
    "explanationMm": "သစ်ပင်ခုတ်ခြင်းက မြေတိုက်စားမှု၊ ရေကြီးမှုနှင့် ဇီဝမျိုးစုံလျော့နည်းမှုကို ဖြစ်စေနိုင်သည်။",
    "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-bio-94",
+   "chapterId": "cell",
+   "topic": "membrane structure",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "The cell surface membrane is mainly made of a double layer of:",
+   "explanationMm": "၁) Membrane သည် phospholipid bilayer ဖြင့် ဖွဲ့စည်းထားသည်။ ၂) ၎င်းအတွင်းတွင် protein များလည်း ပါဝင်ပြီး ပစ္စည်းဝင်ထွက်မှုကို ထိန်းချုပ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Phospholipid molecules",
+    "Cellulose fibres woven into a thick protective wall",
+    "Protein molecules only, with no lipid present at all",
+    "Starch grains stored between two layers of cytoplasm"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-bio-95",
+   "chapterId": "cell",
+   "topic": "enzyme specificity",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "An enzyme usually acts on only one type of substrate because:",
+   "explanationMm": "၁) Enzyme ၏ active site ပုံသဏ္ဍာန်သည် substrate တစ်ခုနှင့်သာ ကိုက်ညီသည်။ ၂) ထို့ကြောင့် enzyme တစ်ခုသည် substrate အမျိုးအစားတစ်ခုကိုသာ အများအားဖြင့် ချေဖျက်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "It is used up completely in every single reaction",
+    "It works only at exactly one temperature in the body",
+    "Its active site has a specific shape",
+    "It contains DNA instructions for that one substrate"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-bio-96",
+   "chapterId": "cell",
+   "topic": "mitochondria structure",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "The folded inner membrane of a mitochondrion is useful because it:",
+   "explanationMm": "၁) အတွင်းအမြှေးပါး ခေါက်ထားသောကြောင့် မျက်နှာပြင်ဧရိယာ ကြီးမားသည်။ ၂) ထိုမျက်နှာပြင်ပေါ်တွင် respiration reaction များ ဖြစ်ပေါ်ပြီး ATP ထုတ်ပေးသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Stores starch grains for the cell to use later on",
+    "Provides a large surface area for respiration reactions",
+    "Captures sunlight for making glucose from water",
+    "Contains the chromosomes that carry genetic information"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-bio-97",
+   "chapterId": "cell",
+   "topic": "rough endoplasmic reticulum",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Cells that secrete large amounts of protein usually contain much rough endoplasmic reticulum because it:",
+   "explanationMm": "၁) Rough ER ပေါ်ရှိ ribosome များက protein ပြုလုပ်သည်။ ၂) ER က ထို protein များကို Golgi apparatus သို့ သယ်ဆောင်ပေးသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Breaks down glucose to release energy for secretion",
+    "Stores water so the cell does not burst or shrink",
+    "Makes lipids that form the cell wall of animal cells",
+    "Transports proteins made by attached ribosomes"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-bio-98",
+   "chapterId": "cell",
+   "topic": "active transport",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Active transport differs from diffusion because active transport:",
+   "explanationMm": "၁) Diffusion တွင် ပစ္စည်းများသည် concentration မြင့်ရာမှ နိမ့်ရာသို့ ရွေ့သည်။ ၂) Active transport တွင် စွမ်းအင်သုံး၍ ဆန့်ကျင်ဘက်သို့ ရွေ့နိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Moves only water molecules across a partially permeable membrane",
+    "Happens only in dead cells that no longer use energy",
+    "Always moves substances from high to low concentration",
+    "Moves substances against a concentration gradient using energy"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-bio-99",
+   "chapterId": "cell",
+   "topic": "osmosis potato data",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "What conclusion is best supported by the potato cylinder results?",
+   "explanationMm": "၁) Dilute solution တွင် cylinder mass တိုးလာသောကြောင့် ရေဝင်လာသည်။ ၂) Concentrated solution တွင် mass လျော့နည်းသောကြောင့် ရေထွက်သွားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Potato cylinders of equal mass were placed in sugar solutions for one hour. In pure water their mass rose by 12%. In a concentrated sugar solution their mass fell by 9%. In a medium solution their mass barely changed.",
+   "options": [
+    "Water left the cylinders in every solution that was tested during the hour",
+    "Water entered the cylinders in the dilute solution, increasing their mass",
+    "The cylinders gained mass because salt entered their cells",
+    "Mass changes were largest in the most concentrated solution"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-bio-100",
+   "chapterId": "cell",
+   "topic": "diffusion factors",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which TWO changes usually increase the rate of diffusion? Select all that apply.",
+   "explanationMm": "၁) Concentration ကွာခြားမှု ကြီးလေ diffusion မြန်လေ ဖြစ်သည်။ ၂) အကွာအဝေး တိုလေလည်း မြန်ပြီး အမြှေးပါးထူလျှင် နှေးသွားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "A larger concentration gradient between the two sides",
+    "A shorter diffusion distance for molecules to travel",
+    "A thicker membrane for molecules to pass through",
+    "A smaller surface area available for exchange"
+   ],
+   "answer": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "g12-bio-101",
+   "chapterId": "cell",
+   "topic": "ATP",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "The energy-carrying molecule made during respiration is called ____.",
+   "explanationMm": "၁) Respiration မှ ရသော စွမ်းအင်ကို ATP တွင် သိမ်းဆည်းသည်။ ၂) ဆဲလ်များသည် လုပ်ငန်းများအတွက် ATP ကို အသုံးပြုသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "ATP",
+   "acceptedVariants": [
+    "atp",
+    "adenosine triphosphate"
+   ]
+  },
+  {
+   "id": "g12-bio-102",
+   "chapterId": "cell",
+   "topic": "percentage mass change",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "A potato cylinder of mass 5.0 g rises to 5.5 g in water. What is the percentage increase in mass? Give the percentage number.",
+   "explanationMm": "၁) တိုးလာသော mass မှာ 5.5 − 5.0 = 0.5 g ဖြစ်သည်။ ၂) 0.5 ÷ 5.0 × 100 = 10 ဖြစ်သောကြောင့် 10% တိုးလာသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 10,
+   "tolerance": 0.01
+  },
+  {
+   "id": "g12-bio-103",
+   "chapterId": "cell",
+   "topic": "organelle roles matching",
+   "difficulty": 1,
+   "type": "matching",
+   "prompt": "Match each organelle with the job it does in the cell.",
+   "explanationMm": "၁) Ribosome က protein တည်ဆောက်ပြီး chloroplast တွင် photosynthesis ဖြစ်ပေါ်သည်။ ၂) Vacuole က cell sap သိမ်းဆည်းပြီး nucleus တွင် DNA ရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "ribosome",
+     "assembles proteins from amino acids"
+    ],
+    [
+     "chloroplast",
+     "site of photosynthesis in plant cells"
+    ],
+    [
+     "vacuole",
+     "stores cell sap and helps keep shape"
+    ],
+    [
+     "nucleus",
+     "contains DNA and controls cell activities"
+    ]
+   ]
+  },
+  {
+   "id": "g12-bio-104",
+   "chapterId": "cell",
+   "topic": "enzyme temperature written",
+   "difficulty": 2,
+   "type": "written",
+   "prompt": "Explain why the rate of an enzyme-controlled reaction rises with temperature up to an optimum, then falls sharply at higher temperatures.",
+   "explanationMm": "၁) အပူချိန်တက်လာလျှင် မော်လီကျူးများ မြန်မြန်ရွေ့၍ တိုက်မိမှု များလာသည်။ ၂) အလွန်ပူလျှင် enzyme ပုံသဏ္ဍာန် ပျက်စီးပြီး active site ပြောင်းသွားသောကြောင့် rate ကျဆင်းသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "modelAnswer": "As temperature rises, substrate and enzyme molecules move faster, so collisions between substrate and active sites are more frequent and more reactions occur per second. Above the optimum, heat breaks bonds holding the enzyme in shape; the active site changes shape (denaturation), so substrate no longer fits and the rate falls sharply.",
+   "rubric": [
+    "Faster molecular movement / more collisions as temperature rises",
+    "Optimum temperature idea mentioned",
+    "Denaturation / active site shape change at high temperature",
+    "Substrate no longer fits, so rate falls"
+   ]
+  },
+  {
+   "id": "g12-bio-105",
+   "chapterId": "cell",
+   "topic": "bacterial cells",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Which feature is found in bacterial cells but not in typical animal cells?",
+   "explanationMm": "၁) ဘက်တီးရီးယားဆဲလ်တွင် cell wall ရှိသော်လည်း တိရစ္ဆာန်ဆဲလ်တွင် မရှိပါ။ ၂) ဘက်တီးရီးယားတွင် nucleus အစစ်နှင့် mitochondria လည်း မရှိပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "A nucleus surrounded by a double membrane",
+    "Mitochondria that carry out aerobic respiration",
+    "A cell wall outside the membrane",
+    "Chloroplasts containing the green pigment chlorophyll"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-bio-106",
+   "chapterId": "genetics",
+   "topic": "DNA replication",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "DNA replication is described as semi-conservative because each new DNA molecule contains:",
+   "explanationMm": "၁) DNA strand နှစ်ခု ကွဲထွက်ပြီး တစ်ခုစီသည် template အဖြစ် ဆောင်ရွက်သည်။ ၂) DNA အသစ်တစ်ခုစီတွင် မူလ strand တစ်ခုနှင့် အသစ်တစ်ခု ပါဝင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "One original strand and one newly made strand",
+    "Two completely new strands made from free nucleotides",
+    "Two original strands copied without separating them",
+    "One strand of DNA joined to one strand of protein"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-bio-107",
+   "chapterId": "genetics",
+   "topic": "transcription",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "During transcription, the molecule produced from a DNA template is:",
+   "explanationMm": "၁) Transcription တွင် gene ၏ DNA sequence ကို mRNA အဖြစ် ကူးယူသည်။ ၂) ထို mRNA သည် ribosome သို့ သွား၍ protein ပြုလုပ်ရာတွင် အသုံးပြုသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "A new copy of the whole chromosome set",
+    "Messenger RNA",
+    "A protein chain of joined amino acids",
+    "A double helix identical to the original DNA"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-bio-108",
+   "chapterId": "genetics",
+   "topic": "codon",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "A codon is best described as:",
+   "explanationMm": "၁) mRNA ပေါ်ရှိ base သုံးခုသည် codon တစ်ခုဖြစ်သည်။ ၂) Codon တစ်ခုစီသည် amino acid တစ်ခုကို သတ်မှတ်ပေးသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Three bases on mRNA coding for one amino acid",
+    "A whole chromosome carrying many different genes",
+    "A protein that switches a gene on or off in a cell",
+    "The pair of alleles an organism has for one gene"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-bio-109",
+   "chapterId": "genetics",
+   "topic": "sex-linked inheritance",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Why are males more likely than females to show this recessive condition?",
+   "explanationMm": "၁) အမျိုးသားတွင် X chromosome တစ်ခုသာ ရှိသည်။ ၂) ထို့ကြောင့် recessive allele တစ်ခုရှိရုံဖြင့် ရောဂါလက္ခဏာ ပြသနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A recessive condition is caused by an allele on the X chromosome. Females have two X chromosomes and males have one X and one Y chromosome.",
+   "options": [
+    "Males inherit two copies of every gene from their father",
+    "Females cannot inherit alleles on the X chromosome at all",
+    "The condition is caused by a gene on the Y chromosome",
+    "Males have only one X chromosome, so one recessive allele is enough"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-bio-110",
+   "chapterId": "genetics",
+   "topic": "mutation effect",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A substitution mutation changes one base in a gene. The protein may be unchanged if:",
+   "explanationMm": "၁) Codon အချို့သည် amino acid တူညီတစ်ခုကိုပင် သတ်မှတ်သည်။ ၂) Base ပြောင်းသော်လည်း amino acid မပြောင်းလျှင် protein လည်း မပြောင်းနိုင်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "The mutation happens in a cell that never divides again",
+    "The gene is copied twice during DNA replication",
+    "The new codon still codes for the same amino acid",
+    "The organism has two copies of every chromosome"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-bio-111",
+   "chapterId": "genetics",
+   "topic": "variation sources",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which TWO processes during meiosis and fertilisation increase genetic variation? Select all that apply.",
+   "explanationMm": "၁) Crossing over သည် allele ပေါင်းစပ်မှုအသစ်များ ဖန်တီးသည်။ ၂) Gamete များ ကျပန်းပေါင်းစပ်ခြင်းကလည်း variation ကို တိုးစေသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Crossing over between homologous chromosomes",
+    "Random fusion of gametes from two parents",
+    "Exact copying of DNA before cell division",
+    "Production of identical daughter cells by mitosis"
+   ],
+   "answer": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "g12-bio-112",
+   "chapterId": "genetics",
+   "topic": "dominant allele frequency",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: A dominant allele is always the most common allele in a population.",
+   "explanationMm": "၁) Dominant ဆိုသည်မှာ လက္ခဏာပြသမှုကိုသာ ဆိုလိုပြီး အရေအတွက်များခြင်းကို မဆိုလိုပါ။ ၂) Recessive allele သည်လည်း လူဦးရေတွင် ပိုများနိုင်သောကြောင့် မှားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": false
+  },
+  {
+   "id": "g12-bio-113",
+   "chapterId": "genetics",
+   "topic": "genome term",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "All the genetic material of an organism is called its ____.",
+   "explanationMm": "၁) သက်ရှိတစ်ခု၏ DNA အားလုံးကို genome ဟု ခေါ်သည်။ ၂) Gene များအားလုံး genome အတွင်းတွင် ပါဝင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "genome",
+   "acceptedVariants": [
+    "Genome"
+   ]
+  },
+  {
+   "id": "g12-bio-114",
+   "chapterId": "genetics",
+   "topic": "punnett percentage",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "In a cross Aa x Aa, what percentage of offspring are expected to be heterozygous (Aa)? Give the percentage number.",
+   "explanationMm": "၁) သားသမီးများမှာ AA, Aa, Aa, aa ဟူ၍ ဖြစ်နိုင်သည်။ ၂) Aa သည် လေးခုအနက် နှစ်ခုဖြစ်သောကြောင့် 50% ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 50,
+   "tolerance": 0.01
+  },
+  {
+   "id": "g12-bio-115",
+   "chapterId": "genetics",
+   "topic": "meiosis stages order",
+   "difficulty": 1,
+   "type": "ordering",
+   "prompt": "Put these events of meiosis in a sensible order.",
+   "explanationMm": "၁) ပထမဦးစွာ chromosome များ ကူးယူခံရသည်။ ၂) ထို့နောက် homologous chromosome များ တွဲ၍ crossing over ဖြစ်ပြီး ကွဲထွက်ကာ haploid ဆဲလ်လေးခု ဖြစ်လာသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "four haploid cells are formed",
+    "chromosomes are copied once",
+    "homologous chromosomes pair and cross over",
+    "homologous chromosomes separate to opposite poles"
+   ],
+   "answer": [
+    1,
+    2,
+    3,
+    0
+   ]
+  },
+  {
+   "id": "g12-bio-116",
+   "chapterId": "genetics",
+   "topic": "genetic engineering written",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Describe how bacteria can be genetically engineered to produce human insulin, and give one advantage of producing insulin this way.",
+   "explanationMm": "၁) Insulin gene ကို ဖြတ်ထုတ်၍ bacterial plasmid ထဲသို့ ထည့်သွင်းရမည်။ ၂) ထို့နောက် ဘက်တီးရီးယားများကို မွေးမြူ၍ insulin ထုတ်လုပ်စေပြီး သန့်စင်ရမည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "modelAnswer": "The human insulin gene is cut out using restriction enzymes and inserted into a bacterial plasmid cut with the same enzyme, using ligase to join the DNA. Bacteria taking up the recombinant plasmid are grown in fermenters and produce human insulin, which is extracted and purified. An advantage is that large amounts of pure human insulin can be made reliably without relying on animal pancreases.",
+   "rubric": [
+    "Insulin gene isolated / cut with restriction enzyme",
+    "Inserted into plasmid with ligase (recombinant DNA)",
+    "Bacteria grown in fermenter and insulin extracted/purified",
+    "Valid advantage, e.g. large amounts, pure, reliable supply"
+   ]
+  },
+  {
+   "id": "g12-bio-117",
+   "chapterId": "genetics",
+   "topic": "allele definition",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Two alleles of the same gene are found at the same position on:",
+   "explanationMm": "၁) Allele များသည် homologous chromosome အတွဲ၏ တူညီသောနေရာတွင် ရှိသည်။ ၂) တစ်ခုကို မိခင်ထံမှ၊ တစ်ခုကို ဖခင်ထံမှ ရရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Two completely unrelated chromosomes in the cell",
+    "The same strand of a single DNA molecule only",
+    "A pair of homologous chromosomes",
+    "Different ribosomes floating in the cytoplasm"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-bio-118",
+   "chapterId": "plant",
+   "topic": "palisade cells",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Palisade mesophyll cells contain many chloroplasts mainly because they:",
+   "explanationMm": "၁) Palisade cell များသည် အရွက်၏ အပေါ်မျက်နှာပြင်နှင့် နီးကပ်သည်။ ၂) Chloroplast များစွာရှိသောကြောင့် photosynthesis အများစုကို ၎င်းတို့က လုပ်ဆောင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Transport water from the roots to the leaf veins",
+    "Protect the leaf from being eaten by herbivores",
+    "Store starch for the plant through the winter season",
+    "Carry out most of the leaf’s photosynthesis"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-bio-119",
+   "chapterId": "plant",
+   "topic": "xylem structure",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Xylem vessels are well suited to carrying water because they are:",
+   "explanationMm": "၁) Xylem vessel များသည် အခေါင်းပေါက်ပြွန်များဖြစ်သောကြောင့် ရေ လွယ်ကူစွာ စီးဆင်းနိုင်သည်။ ၂) Lignin က ပြွန်များကို ခိုင်မာစေပြီး ဖိအားကြောင့် ပိတ်မသွားစေရန် ကာကွယ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Hollow tubes strengthened with lignin",
+    "Living cells filled with cytoplasm and nuclei",
+    "Thin-walled cells that collapse under pressure",
+    "Covered in tiny hairs that absorb soil water"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-bio-120",
+   "chapterId": "plant",
+   "topic": "phloem translocation",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Translocation in the phloem mainly moves:",
+   "explanationMm": "၁) အရွက်တွင် ပြုလုပ်သော သကြားများကို phloem က သယ်ဆောင်သည်။ ၂) ၎င်းတို့ကို ကြီးထွားနေသော အစိတ်အပိုင်းများနှင့် သိုလှောင်ရာနေရာများသို့ ပို့ပေးသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Water from roots up to the leaves for photosynthesis",
+    "Sugars from leaves to growing or storage parts",
+    "Mineral ions from soil into the root hair cells",
+    "Oxygen from leaves down to respiring root cells"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-bio-121",
+   "chapterId": "plant",
+   "topic": "nitrate use",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Plants need nitrate ions from the soil mainly to make:",
+   "explanationMm": "၁) Nitrate သည် nitrogen ပါဝင်သော ion ဖြစ်သည်။ ၂) အပင်များသည် nitrogen ကို amino acid နှင့် protein ပြုလုပ်ရန် အသုံးပြုသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Amino acids and proteins",
+    "Glucose during photosynthesis in the leaves",
+    "Cellulose for building strong cell walls",
+    "Chlorophyll pigment inside their chloroplasts"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-bio-122",
+   "chapterId": "plant",
+   "topic": "limiting factor graph",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "After point X, why does the photosynthesis rate stop rising even though light keeps increasing?",
+   "explanationMm": "၁) အလင်းတိုးသော်လည်း rate မတိုးတော့သောကြောင့် အခြားအရာတစ်ခု ကန့်သတ်နေသည်။ ၂) Carbon dioxide သို့မဟုတ် အပူချိန်ကဲ့သို့ factor တစ်ခု limiting factor ဖြစ်လာသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A plant’s photosynthesis rate was measured as light intensity increased. The rate rose steeply at first, then levelled off at point X and stayed constant at higher light intensities. Carbon dioxide and temperature were unchanged.",
+   "options": [
+    "The plant has used up all the water stored inside its leaves and stem",
+    "Light begins to destroy chlorophyll at that intensity",
+    "Another factor, such as carbon dioxide, has become limiting",
+    "The temperature must have fallen below freezing point"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-bio-123",
+   "chapterId": "plant",
+   "topic": "stomata closing",
+   "difficulty": 3,
+   "type": "mcq_multi",
+   "prompt": "Which TWO responses help a plant reduce water loss on a hot, dry day? Select all that apply.",
+   "explanationMm": "၁) Stomata ပိတ်လျှင် ရေငွေ့ထွက်မှု လျော့နည်းသွားသည်။ ၂) အရွက်လိပ်ခြင်းကလည်း stomata အနီးတွင် စိုစွတ်သောလေကို ထိန်းထားပေးသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Guard cells close the stomata in the leaves",
+    "Leaves roll up to trap moist air near stomata",
+    "Stomata open wider to let more air into leaves",
+    "Root hairs stop absorbing water from the soil"
+   ],
+   "answer": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "g12-bio-124",
+   "chapterId": "plant",
+   "topic": "germination conditions",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: Most seeds need water, oxygen and a suitable temperature to germinate.",
+   "explanationMm": "၁) မျိုးစေ့ပေါက်ရန် ရေက enzyme များကို လှုံ့ဆော်ပေးသည်။ ၂) Oxygen နှင့် သင့်တော်သော အပူချိန်လည်း လိုအပ်သောကြောင့် မှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "g12-bio-125",
+   "chapterId": "plant",
+   "topic": "stomata term",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "The tiny pores in a leaf surface, surrounded by guard cells, are called ____.",
+   "explanationMm": "၁) အရွက်မျက်နှာပြင်ရှိ အပေါက်ငယ်များကို stomata ဟု ခေါ်သည်။ ၂) Guard cell များက ၎င်းတို့ကို ဖွင့်ပိတ်ပေးသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "stomata",
+   "acceptedVariants": [
+    "Stomata",
+    "stoma"
+   ]
+  },
+  {
+   "id": "g12-bio-126",
+   "chapterId": "plant",
+   "topic": "photosynthesis rate bubbles",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Pondweed releases 90 bubbles in 2 minutes. What is the mean rate in bubbles per minute?",
+   "explanationMm": "၁) Rate = bubble အရေအတွက် ÷ အချိန် ဖြစ်သည်။ ၂) 90 ÷ 2 = 45 ဖြစ်သောကြောင့် တစ်မိနစ်လျှင် 45 bubbles ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 45,
+   "tolerance": 0.01
+  },
+  {
+   "id": "g12-bio-127",
+   "chapterId": "plant",
+   "topic": "pollination matching",
+   "difficulty": 1,
+   "type": "matching",
+   "prompt": "Match each flower feature with the pollination method it suits.",
+   "explanationMm": "၁) အရောင်တောက်သော ပွင့်ချပ်နှင့် nectar သည် အင်းဆက်များကို ဆွဲဆောင်သည်။ ၂) အမွေးပွသော stigma နှင့် ပေါ့ပါးသော pollen သည် လေဖြင့် ဝတ်မှုန်ကူးရန် သင့်တော်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "bright petals",
+     "attract insects to the flower"
+    ],
+    [
+     "feathery stigma hanging out",
+     "catches pollen carried by wind"
+    ],
+    [
+     "sweet nectar",
+     "food reward for visiting insects"
+    ],
+    [
+     "light, smooth pollen grains",
+     "carried easily by moving air"
+    ]
+   ]
+  },
+  {
+   "id": "g12-bio-128",
+   "chapterId": "plant",
+   "topic": "transpiration stream written",
+   "difficulty": 2,
+   "type": "written",
+   "prompt": "Explain how water moves from the soil to the leaves of a tall tree, naming the tissues and processes involved.",
+   "explanationMm": "၁) ရေသည် root hair မှ osmosis ဖြင့် ဝင်ပြီး xylem သို့ ရောက်သည်။ ၂) အရွက်မှ ရေငွေ့ထွက်မှုက ဆွဲအားဖြစ်စေပြီး ရေကော်လံကို အပေါ်သို့ ဆွဲတင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "modelAnswer": "Water enters root hair cells by osmosis, then passes across the root cortex to the xylem. Evaporation of water from leaf mesophyll cells through stomata (transpiration) creates a pull. Cohesion between water molecules and adhesion to xylem walls keep a continuous column of water moving up the xylem vessels to the leaves, replacing water lost.",
+   "rubric": [
+    "Water enters root hairs by osmosis",
+    "Xylem vessels named as the transport tissue",
+    "Transpiration/evaporation from leaves creates pull",
+    "Cohesion/adhesion or continuous water column mentioned"
+   ]
+  },
+  {
+   "id": "g12-bio-129",
+   "chapterId": "plant",
+   "topic": "seed dispersal",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Seeds with hooks on their coats are most likely dispersed by:",
+   "explanationMm": "၁) ချိတ်များသည် တိရစ္ဆာန်အမွေးတွင် ကပ်ငြိနိုင်သည်။ ၂) တိရစ္ဆာန် ရွေ့လျားသွားသောအခါ မျိုးစေ့များကို နေရာသစ်သို့ သယ်ဆောင်သွားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Floating away on the surface of water",
+    "Sticking to animal fur",
+    "Being blown long distances by strong winds",
+    "Exploding out of a dry pod with great force"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-bio-130",
+   "chapterId": "human",
+   "topic": "heart valves",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Valves in the heart and veins are important because they:",
+   "explanationMm": "၁) Valve များသည် သွေးကို တစ်လမ်းတည်းသာ စီးဆင်းစေသည်။ ၂) ထို့ကြောင့် သွေးသည် နောက်ပြန်မစီးနိုင်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Pump blood around the body with each heartbeat",
+    "Filter waste products out of the blood stream",
+    "Add oxygen to blood passing through the heart",
+    "Prevent blood flowing backwards"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-bio-131",
+   "chapterId": "human",
+   "topic": "bile function",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Bile helps fat digestion mainly by:",
+   "explanationMm": "၁) Bile သည် အဆီအစက်ကြီးများကို အစက်ငယ်များအဖြစ် ခွဲပေးသည်။ ၂) မျက်နှာပြင်ဧရိယာ ကြီးလာသောကြောင့် lipase က ပိုမြန်မြန် ချေဖျက်နိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Breaking fat molecules down with its own enzymes",
+    "Neutralising acid coming from the stomach only",
+    "Absorbing fatty acids directly into the bloodstream",
+    "Emulsifying large fat droplets into smaller ones"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-bio-132",
+   "chapterId": "human",
+   "topic": "nephron filtration",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "In the kidney, small molecules are filtered from blood into the nephron mainly because:",
+   "explanationMm": "၁) Glomerulus တွင် သွေးဖိအား မြင့်မားသည်။ ၂) ထိုဖိအားက ရေနှင့် မော်လီကျူးငယ်များကို nephron အတွင်းသို့ တွန်းပို့သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Active transport pumps every molecule out of the blood",
+    "High blood pressure forces them through capillary walls",
+    "The nephron secretes enzymes that dissolve the blood",
+    "Gravity pulls them down from the renal artery"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-bio-133",
+   "chapterId": "human",
+   "topic": "synapse transmission",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A nerve impulse crosses a synapse by means of:",
+   "explanationMm": "၁) Impulse ရောက်လာသောအခါ neurotransmitter များ ထုတ်လွှတ်သည်။ ၂) ၎င်းတို့သည် synapse ကွက်လပ်ကို diffusion ဖြင့် ဖြတ်သန်း၍ နောက် neurone ကို လှုံ့ဆော်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "An electrical current jumping directly between neurones",
+    "Blood flowing from one neurone into the next one",
+    "Chemical transmitter molecules diffusing across the gap",
+    "Hormones carried around the whole body in plasma"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-bio-134",
+   "chapterId": "human",
+   "topic": "exercise heart data",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What is the best explanation for the heart-rate change in the passage?",
+   "explanationMm": "၁) လေ့ကျင့်ခန်းလုပ်စဉ် ကြွက်သားများသည် oxygen ပိုလိုအပ်သည်။ ၂) နှလုံးသည် သွေးကို ပိုမြန်မြန် ညှစ်ထုတ်၍ oxygen ပိုပို့ပေးသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A student’s heart rate was 70 beats per minute at rest. After running for two minutes it rose to 150 beats per minute, then gradually returned towards 70 during ten minutes of rest.",
+   "options": [
+    "Muscles needed more oxygen, so the heart pumped faster",
+    "The heart slowed down to save energy while the student was exercising hard",
+    "Blood stopped flowing to the muscles while running",
+    "The lungs produced extra blood for the working muscles"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-bio-135",
+   "chapterId": "human",
+   "topic": "smoking alveoli",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Why does damage to alveoli walls make breathing less effective?",
+   "explanationMm": "၁) Alveoli နံရံများ ပျက်စီးလျှင် လေအိတ်ငယ်များ ပေါင်းသွားသည်။ ၂) မျက်နှာပြင်ဧရိယာ လျော့နည်းသောကြောင့် gas exchange နှေးသွားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "In a lung disease linked to smoking, the walls between many alveoli break down, forming fewer, larger air spaces instead of many tiny sacs.",
+   "options": [
+    "The lungs can no longer produce any mucus at all",
+    "Surface area for gas exchange is reduced",
+    "Blood flow to the lungs stops completely in smokers",
+    "Oxygen molecules become too large to diffuse"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-bio-136",
+   "chapterId": "human",
+   "topic": "immunity memory",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which TWO happen during a secondary immune response to the same pathogen? Select all that apply.",
+   "explanationMm": "၁) Memory cell များက antigen ကို လျင်မြန်စွာ မှတ်မိသည်။ ၂) ထို့ကြောင့် antibody များကို ပိုမြန်မြန်နှင့် ပိုများများ ထုတ်လုပ်နိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Memory cells recognise the antigen quickly",
+    "Antibodies are produced faster and in larger amounts",
+    "The pathogen is ignored because it was seen before",
+    "No white blood cells are involved in the response"
+   ],
+   "answer": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "g12-bio-137",
+   "chapterId": "human",
+   "topic": "platelets clotting",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: Platelets help blood to clot at the site of a wound.",
+   "explanationMm": "၁) Platelet များသည် ဒဏ်ရာနေရာတွင် စုဝေးလာသည်။ ၂) ၎င်းတို့က သွေးခဲမှုကို စတင်စေပြီး သွေးထွက်မှုကို ရပ်စေသောကြောင့် မှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "g12-bio-138",
+   "chapterId": "human",
+   "topic": "glucagon term",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "The pancreatic hormone that raises blood glucose by releasing glucose from the liver is ____.",
+   "explanationMm": "၁) Glucagon သည် အသည်းတွင် သိမ်းထားသော glycogen ကို glucose အဖြစ် ပြောင်းစေသည်။ ၂) ထို့ကြောင့် သွေးအတွင်း glucose ပမာဏ တက်လာသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "glucagon",
+   "acceptedVariants": [
+    "Glucagon"
+   ]
+  },
+  {
+   "id": "g12-bio-139",
+   "chapterId": "human",
+   "topic": "cardiac output",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Each heartbeat pumps 70 cm³ of blood and the heart beats 60 times per minute. What is the cardiac output in cm³ per minute?",
+   "explanationMm": "၁) Cardiac output = stroke volume × heart rate ဖြစ်သည်။ ၂) 70 × 60 = 4200 ဖြစ်သောကြောင့် တစ်မိနစ်လျှင် 4200 cm³ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 4200,
+   "tolerance": 1
+  },
+  {
+   "id": "g12-bio-140",
+   "chapterId": "human",
+   "topic": "blood circulation order",
+   "difficulty": 1,
+   "type": "ordering",
+   "prompt": "Put the path of blood through the heart and lungs in order, starting at the right atrium.",
+   "explanationMm": "၁) သွေးသည် right atrium သို့ ဝင်ပြီး right ventricle က အဆုတ်သို့ ညှစ်ပို့သည်။ ၂) အဆုတ်တွင် oxygen ရယူပြီးနောက် left ventricle က ခန္ဓာကိုယ်သို့ ပို့ပေးသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "left ventricle pumps blood to the body",
+    "right atrium receives blood from the body",
+    "blood picks up oxygen in the lungs",
+    "right ventricle pumps blood to the lungs"
+   ],
+   "answer": [
+    1,
+    3,
+    2,
+    0
+   ]
+  },
+  {
+   "id": "g12-bio-141",
+   "chapterId": "human",
+   "topic": "ADH kidney written",
+   "difficulty": 2,
+   "type": "written",
+   "prompt": "Explain how the body reduces water loss in urine on a hot day when little water is drunk.",
+   "explanationMm": "၁) သွေးအတွင်း ရေနည်းလာသောအခါ ADH ပိုထုတ်လွှတ်သည်။ ၂) ကျောက်ကပ်က ရေကို ပိုစုပ်ယူသောကြောင့် ဆီးပမာဏ နည်းပြီး ပျစ်လာသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "modelAnswer": "When blood water level falls, the pituitary gland releases more ADH into the blood. ADH makes the kidney collecting ducts more permeable to water, so more water is reabsorbed back into the blood. A smaller volume of concentrated urine is produced, conserving water.",
+   "rubric": [
+    "Low blood water detected / pituitary releases ADH",
+    "Collecting ducts become more permeable to water",
+    "More water reabsorbed into blood",
+    "Small volume of concentrated urine produced"
+   ]
+  },
+  {
+   "id": "g12-bio-142",
+   "chapterId": "ecology",
+   "topic": "food web passage",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "If the grasshoppers in this food web all died, the most immediate effect would be:",
+   "explanationMm": "၁) ဖားများသည် ကျိုင်းကောင်များကို စားသည်။ ၂) ကျိုင်းကောင် မရှိတော့လျှင် ဖားများအတွက် အစာ နည်းသွားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "In a food web, grass is eaten by grasshoppers and rabbits. Grasshoppers are eaten by frogs, rabbits are eaten by foxes, and frogs are eaten by snakes.",
+   "options": [
+    "Frogs would have less food available",
+    "Grass would immediately stop growing in the field",
+    "Snakes would start eating grass instead of frogs",
+    "All the producers in the web would die at once"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-bio-143",
+   "chapterId": "ecology",
+   "topic": "nitrogen cycle",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Nitrifying bacteria in soil are important because they:",
+   "explanationMm": "၁) Nitrifying bacteria သည် ammonium ကို nitrate အဖြစ် ပြောင်းပေးသည်။ ၂) အပင်များသည် nitrate ကို အမြစ်မှ စုပ်ယူ၍ protein ပြုလုပ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Turn nitrogen gas directly into protein inside leaves",
+    "Break down dead organisms into carbon dioxide gas",
+    "Remove all nitrate from soil so plants cannot use it",
+    "Convert ammonium compounds into nitrates plants can absorb"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-bio-144",
+   "chapterId": "ecology",
+   "topic": "competition",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Two plant species growing in the same field compete mainly for:",
+   "explanationMm": "၁) အပင်များသည် အလင်း၊ ရေနှင့် mineral ion များကို လိုအပ်သည်။ ၂) ထိုအရာများ ကန့်သတ်ထားသောကြောင့် အပင်မျိုးစိတ်များ ယှဉ်ပြိုင်ကြသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Oxygen gas released by their own leaves",
+    "Space inside the bodies of herbivores nearby",
+    "Light, water and mineral ions",
+    "Pollen carried between flowers by insects"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-bio-145",
+   "chapterId": "ecology",
+   "topic": "biodiversity index",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "A woodland with many species each in moderate numbers usually has higher biodiversity than one where:",
+   "explanationMm": "၁) Biodiversity သည် မျိုးစိတ်အရေအတွက်နှင့် တစ်ခုစီ၏ အရေအတွက် ညီမျှမှုအပေါ် မူတည်သည်။ ၂) မျိုးစိတ်တစ်ခုတည်းက လွှမ်းမိုးနေလျှင် biodiversity နိမ့်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Every species present has exactly the same population",
+    "No species is able to reproduce successfully there",
+    "Almost all individuals belong to a single species",
+    "Only producers are present and no consumers live there"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-bio-146",
+   "chapterId": "ecology",
+   "topic": "abiotic factors",
+   "difficulty": 1,
+   "type": "mcq_multi",
+   "prompt": "Which TWO are abiotic factors affecting organisms in a pond? Select all that apply.",
+   "explanationMm": "၁) Abiotic factor ဆိုသည်မှာ သက်မဲ့အရာများကို ဆိုလိုသည်။ ၂) ရေအပူချိန်နှင့် ပျော်ဝင်နေသော oxygen သည် abiotic ဖြစ်ပြီး သက်ရှိများမှာ biotic ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Water temperature in the pond",
+    "Amount of dissolved oxygen in water",
+    "Number of fish predators hunting there",
+    "Types of plants growing at the edge"
+   ],
+   "answer": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "g12-bio-147",
+   "chapterId": "ecology",
+   "topic": "energy recycling",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: Energy is recycled around an ecosystem in the same way as nutrients.",
+   "explanationMm": "၁) အာဟာရဓာတ်များသည် ecosystem အတွင်း ပြန်လည်လည်ပတ်သည်။ ၂) စွမ်းအင်မူကား အဆင့်တိုင်းတွင် အပူအဖြစ် ဆုံးရှုံးပြီး နေရောင်ခြည်မှ အသစ်ဝင်လာရသောကြောင့် မှားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": false
+  },
+  {
+   "id": "g12-bio-148",
+   "chapterId": "ecology",
+   "topic": "niche term",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "The role of an organism in its ecosystem, including what it eats and where it lives, is its ____.",
+   "explanationMm": "၁) သက်ရှိတစ်ခု၏ အခန်းကဏ္ဍနှင့် နေထိုင်စားသောက်ပုံကို niche ဟု ခေါ်သည်။ ၂) Habitat သည် နေထိုင်ရာနေရာကိုသာ ဆိုလိုသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "niche",
+   "acceptedVariants": [
+    "Niche"
+   ]
+  },
+  {
+   "id": "g12-bio-149",
+   "chapterId": "ecology",
+   "topic": "energy transfer",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Producers in a food chain store 20,000 kJ of energy. If 10% is transferred to herbivores, how much energy in kJ reaches the herbivores?",
+   "explanationMm": "၁) 20,000 ၏ 10% ကို တွက်ပါ။ ၂) 20,000 × 0.10 = 2,000 ဖြစ်သောကြောင့် 2,000 kJ ရောက်ရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 2000,
+   "tolerance": 1
+  },
+  {
+   "id": "g12-bio-150",
+   "chapterId": "ecology",
+   "topic": "mark recapture",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "In a mark-release-recapture study, 40 snails were marked and released. Later, 50 snails were caught and 10 of them were marked. Estimate the total snail population.",
+   "explanationMm": "၁) Population = (ပထမအကြိမ် မှတ်သားထားသောအရေအတွက် × ဒုတိယအကြိမ် ဖမ်းမိသောအရေအတွက်) ÷ ပြန်မိသော မှတ်သားထားသည့်အရေအတွက် ဖြစ်သည်။ ၂) 40 × 50 ÷ 10 = 200 ဖြစ်သောကြောင့် ခန့်မှန်းလူဦးရေမှာ 200 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 200,
+   "tolerance": 1
+  },
+  {
+   "id": "g12-bio-151",
+   "chapterId": "ecology",
+   "topic": "ecology roles matching",
+   "difficulty": 1,
+   "type": "matching",
+   "prompt": "Match each organism role with an example.",
+   "explanationMm": "၁) Producer သည် ကိုယ်ပိုင်အစာ ပြုလုပ်ပြီး herbivore သည် အပင်ကို စားသည်။ ၂) Carnivore သည် အခြားတိရစ္ဆာန်ကို စားပြီး decomposer သည် သေဆုံးသောအရာများကို ချေဖျက်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "producer",
+     "grass making glucose by photosynthesis"
+    ],
+    [
+     "herbivore",
+     "rabbit eating grass in a field"
+    ],
+    [
+     "carnivore",
+     "fox hunting rabbits for food"
+    ],
+    [
+     "decomposer",
+     "fungus breaking down dead leaves"
+    ]
+   ]
+  },
+  {
+   "id": "g12-bio-152",
+   "chapterId": "ecology",
+   "topic": "eutrophication order",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "Put these eutrophication events in order.",
+   "explanationMm": "၁) မြေဩဇာသည် ရေကန်ထဲသို့ စီးဝင်လာပြီး algae များ လျင်မြန်စွာ ကြီးထွားသည်။ ၂) Algae သေဆုံးသောအခါ decomposer များက oxygen ကို သုံးစွဲပြီး ငါးများ သေဆုံးနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "algae die and decomposers use up oxygen",
+    "fertiliser washes into a pond",
+    "fish die from lack of dissolved oxygen",
+    "algae grow rapidly on the surface"
+   ],
+   "answer": [
+    1,
+    3,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "g12-bio-153",
+   "chapterId": "ecology",
+   "topic": "eutrophication written",
+   "difficulty": 2,
+   "type": "written",
+   "prompt": "Explain how excess fertiliser entering a lake can lead to the death of fish, and suggest one way farmers can reduce this problem.",
+   "explanationMm": "၁) မြေဩဇာပိုလျှံမှုက algae ကြီးထွားမှုကို မြန်စေပြီး အလင်းကို ပိတ်ဆို့သည်။ ၂) Decomposer များက oxygen ကို သုံးစွဲသောကြောင့် ငါးများ သေဆုံးနိုင်ပြီး မြေဩဇာသုံးစွဲမှုကို လျှော့ချရန် နည်းလမ်းတစ်ခု ဖော်ပြရမည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "modelAnswer": "Nitrate and phosphate from fertiliser cause rapid algal growth. The algae block light, so submerged plants die. When algae and plants die, decomposer bacteria multiply and use up dissolved oxygen in respiration. Fish then suffocate. Farmers can reduce runoff by applying fertiliser only when crops need it, avoiding spreading before heavy rain, or leaving buffer strips of vegetation beside waterways.",
+   "rubric": [
+    "Algal bloom from extra nitrate/phosphate",
+    "Light blocked / plants die",
+    "Decomposers use dissolved oxygen",
+    "Fish die from lack of oxygen",
+    "Sensible prevention method given"
+   ]
   }
  ],
  "mocks": [
@@ -1723,6 +2746,53 @@
     "g12-bio-53",
     "g12-bio-92",
     "g12-bio-62"
+   ]
+  },
+  {
+   "id": "g12-bio-mock-4",
+   "title": "Grade 12 Biology Mock Exam 4 (own-written) — Exam-Style (own-written)",
+   "durationMinutes": 180,
+   "questionIds": [
+    "g12-bio-94",
+    "g12-bio-126",
+    "g12-bio-141",
+    "g12-bio-09",
+    "g12-bio-116",
+    "g12-bio-99",
+    "g12-bio-125",
+    "g12-bio-12",
+    "g12-bio-146",
+    "g12-bio-106",
+    "g12-bio-97",
+    "g12-bio-06",
+    "g12-bio-139",
+    "g12-bio-148",
+    "g12-bio-112",
+    "g12-bio-98",
+    "g12-bio-120",
+    "g12-bio-130",
+    "g12-bio-151",
+    "g12-bio-20",
+    "g12-bio-96",
+    "g12-bio-121",
+    "g12-bio-133",
+    "g12-bio-147",
+    "g12-bio-115",
+    "g12-bio-03",
+    "g12-bio-127",
+    "g12-bio-138",
+    "g12-bio-153",
+    "g12-bio-04",
+    "g12-bio-100",
+    "g12-bio-122",
+    "g12-bio-14",
+    "g12-bio-145",
+    "g12-bio-05",
+    "g12-bio-15",
+    "g12-bio-124",
+    "g12-bio-18",
+    "g12-bio-144",
+    "g12-bio-108"
    ]
   }
  ]

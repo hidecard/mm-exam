@@ -3,7 +3,7 @@
  "track": "ged",
  "subject": "Reasoning Through Language Arts",
  "subjectMm": "ဘာသာစကားအနုပညာ ကျိုးကြောင်းဆင်ခြင်ခြင်း",
- "version": 2,
+ "version": 3,
  "chapters": [
   {
    "id": "rla-reading",
@@ -2015,6 +2015,1065 @@
     0,
     2
    ]
+  },
+  {
+   "id": "ged-rla-115",
+   "chapterId": "rla-reading",
+   "topic": "main idea",
+   "difficulty": 1,
+   "type": "passage_set",
+   "prompt": "What is the main idea of the lighthouse passage?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — စာပိုဒ်တစ်ခုလုံးသည် မုန်တိုင်းအတွင်း Nilar မီးပြတိုက်မီးကို လက်ဖြင့်ထွန်း၍ လှေများကို ကယ်တင်ပုံကို ဖော်ပြသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Nilar's quick action during the storm guided the boats safely to harbour.",
+    "The harbour master was the first person to notice the storm approaching the coast.",
+    "Fishing boats should always carry extra lanterns, matches, and heavy raincoats.",
+    "The old lighthouse lamp was more beautiful than the modern electric lights."
+   ],
+   "answer": 0,
+   "passage": "When the storm cut the power to the harbour, Nilar climbed the lighthouse steps with a lantern and a tin of matches. Below, fishing boats were feeling their way toward the rocks, their horns sounding through the rain. She lit the old lamp by hand, turning its heavy lens until a steady beam swept the water. One by one the boats altered course. At dawn the harbour master found her asleep beside the lamp, her coat still wet, and quietly placed a blanket over her shoulders."
+  },
+  {
+   "id": "ged-rla-116",
+   "chapterId": "rla-reading",
+   "topic": "inference",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What can the reader infer about Nilar from her actions in the storm?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — သူမသည် အန္တရာယ်ကြားတွင် တက်ကြွစွာ လုပ်ဆောင်ပြီး လှေများ လုံခြုံသည်အထိ စောင့်ကြည့်ခဲ့သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "She prefers working alone because she dislikes the harbour master greatly.",
+    "She stays calm and takes responsibility when others are in danger.",
+    "She had planned for many weeks to sleep beside the lighthouse lamp.",
+    "She believes fishing boats should not leave harbour during rainy weather."
+   ],
+   "answer": 1,
+   "passage": "When the storm cut the power to the harbour, Nilar climbed the lighthouse steps with a lantern and a tin of matches. Below, fishing boats were feeling their way toward the rocks, their horns sounding through the rain. She lit the old lamp by hand, turning its heavy lens until a steady beam swept the water. One by one the boats altered course. At dawn the harbour master found her asleep beside the lamp, her coat still wet, and quietly placed a blanket over her shoulders."
+  },
+  {
+   "id": "ged-rla-117",
+   "chapterId": "rla-reading",
+   "topic": "supporting detail",
+   "difficulty": 1,
+   "type": "passage_set",
+   "prompt": "Which detail best supports the idea that mangroves protect coastal villages?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — လှိုင်းစွမ်းအင်ကို စုပ်ယူပေးသည်ဟူသောအချက်က ကျေးရွာများကို ကာကွယ်ပေးကြောင်း တိုက်ရိုက်ပြသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Young crabs shelter among the roots and feed on fallen leaves there.",
+    "Bacteria break down fallen mangrove leaves in the muddy shore water.",
+    "Their dense forest absorbs wave energy before it reaches houses and fields.",
+    "Sediment trapped by roots can cloud nearby seagrass beds over time."
+   ],
+   "answer": 2,
+   "passage": "Mangrove trees grow where salty tides wash over muddy shores. Their tangled roots slow the water, trapping sediment that would otherwise cloud nearby seagrass beds. Young fish and crabs shelter among the roots, feeding on fallen leaves broken down by bacteria. When coastal villages replant mangroves, they also gain a living barrier: during storms, the dense forest absorbs wave energy before it reaches houses and fields behind the shore."
+  },
+  {
+   "id": "ged-rla-118",
+   "chapterId": "rla-reading",
+   "topic": "cause and effect",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "According to the mangrove passage, why do young fish gather among the roots?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အမြစ်များကြားတွင် ခိုလှုံရာရပြီး ဆွေးမြေ့သောအရွက်များမှ အစာရသောကြောင့် ဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "The salty tide water is warmer there than in the open sea nearby.",
+    "Village fishers regularly scatter extra food among the mangrove roots.",
+    "Seagrass beds nearby attract larger fish that protect the young ones.",
+    "The roots provide shelter and a food source from decaying leaves."
+   ],
+   "answer": 3,
+   "passage": "Mangrove trees grow where salty tides wash over muddy shores. Their tangled roots slow the water, trapping sediment that would otherwise cloud nearby seagrass beds. Young fish and crabs shelter among the roots, feeding on fallen leaves broken down by bacteria. When coastal villages replant mangroves, they also gain a living barrier: during storms, the dense forest absorbs wave energy before it reaches houses and fields behind the shore."
+  },
+  {
+   "id": "ged-rla-119",
+   "chapterId": "rla-reading",
+   "topic": "theme",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "Which theme does the market memoir develop most strongly?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ဖောက်သည်တစ်ဦးချင်းကို မှတ်မိဂရုစိုက်ခြင်းက ယုံကြည်မှုတည်ဆောက်သည်ဟူသော အတွေးကို တစ်ပိုဒ်လုံး ဖော်ပြသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Treating people with personal care builds lasting trust and loyalty.",
+    "Working before sunrise is the only reliable way to succeed in business.",
+    "Children should help their grandparents carry baskets to the morning market.",
+    "Jasmine and roses are the two flowers customers value above all others."
+   ],
+   "answer": 0,
+   "passage": "My grandmother sold flowers at the morning market for forty years, rising before the roosters. As a boy I complained about carrying her baskets, but she taught me to greet every customer by name and to remember who liked jasmine and who preferred roses for a sick parent. Years later, running my own small shop, I understood her lesson: people returned not only for fresh flowers, but because she had made each of them feel known."
+  },
+  {
+   "id": "ged-rla-120",
+   "chapterId": "rla-reading",
+   "topic": "author's purpose",
+   "difficulty": 1,
+   "type": "passage_set",
+   "prompt": "Why does the narrator mention remembering customers' flower preferences?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အကြိုက်ကို မှတ်မိခြင်းသည် ဖောက်သည်ကို အသိအမှတ်ပြုခံရစေသော နည်းလမ်းအဖြစ် ပြထားသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "To prove that roses are the best gift for a parent who is seriously ill.",
+    "To show how his grandmother made each customer feel personally known.",
+    "To explain why he disliked carrying heavy baskets as a young boy.",
+    "To describe the different kinds of flowers sold at morning markets."
+   ],
+   "answer": 1,
+   "passage": "My grandmother sold flowers at the morning market for forty years, rising before the roosters. As a boy I complained about carrying her baskets, but she taught me to greet every customer by name and to remember who liked jasmine and who preferred roses for a sick parent. Years later, running my own small shop, I understood her lesson: people returned not only for fresh flowers, but because she had made each of them feel known."
+  },
+  {
+   "id": "ged-rla-121",
+   "chapterId": "rla-reading",
+   "topic": "main idea",
+   "difficulty": 1,
+   "type": "passage_set",
+   "prompt": "What is the main idea of the archive passage?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ဓာတ်ပုံများ ကယ်ဆယ်ခြင်း၊ စကင်ဖတ်ခြင်းနှင့် အမည်ဖော်ထုတ်ခြင်းတို့က သမိုင်းကို ထိန်းသိမ်းခဲ့ပုံကို အဓိကဖော်ပြသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Flood water is the greatest danger to paper records stored in basements.",
+    "Older residents remember old streets and shops better than young students do.",
+    "Careful rescue and identification work preserved the city's photographic history.",
+    "Digital scanning is faster than drying photographs with blotting paper sheets."
+   ],
+   "answer": 2,
+   "passage": "City archivist Daw May spent three years rescuing flood-damaged photographs from a basement store. Volunteers dried each print between sheets of blotting paper, then scanned it before the image faded further. Where names were missing, they invited older residents to identify streets, shops, and faces. The finished digital collection now lets students compare their neighbourhood today with scenes from seventy years ago, and families have recovered pictures they believed were lost forever."
+  },
+  {
+   "id": "ged-rla-122",
+   "chapterId": "rla-reading",
+   "topic": "vocabulary in context",
+   "difficulty": 1,
+   "type": "passage_set",
+   "prompt": "As used in the archive passage, 'rescuing' most nearly means:",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ရေဘေးဒဏ်ခံဓာတ်ပုံများကို ပျက်စီးဆုံးရှုံးမှုမှ ကယ်တင်ခြင်းကို ဆိုလိုသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "selling to collectors abroad",
+    "hiding from public view",
+    "copying without permission",
+    "saving from damage or loss"
+   ],
+   "answer": 3,
+   "passage": "City archivist Daw May spent three years rescuing flood-damaged photographs from a basement store. Volunteers dried each print between sheets of blotting paper, then scanned it before the image faded further. Where names were missing, they invited older residents to identify streets, shops, and faces. The finished digital collection now lets students compare their neighbourhood today with scenes from seventy years ago, and families have recovered pictures they believed were lost forever."
+  },
+  {
+   "id": "ged-rla-123",
+   "chapterId": "rla-reading",
+   "topic": "supporting detail",
+   "difficulty": 1,
+   "type": "passage_set",
+   "prompt": "According to the beekeeper passage, what does U Than do when a hive is crowded?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ပျားအုံ ကျပ်လာလျှင် အပေါ်တွင် သေတ္တာအလွတ်တစ်လုံး ထပ်တင်သည်ဟု တိုက်ရိုက်ဖော်ပြထားသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "He adds an empty box above the hive to give it more space.",
+    "He moves the hive nearer to flowering trees in the dry season.",
+    "He removes the queen so that she stops laying eggs for a while.",
+    "He opens the hive at midday when the colony is most active."
+   ],
+   "answer": 0,
+   "passage": "To keep bees through the dry season, U Than checks each hive at dawn, when the colony is calm. He looks for capped honey cells, signs of disease, and enough space for the queen to lay eggs. If a hive is crowded, he adds an empty box above it; if stores are low, he moves it nearer flowering trees. 'The bees tell you what they need,' he says, 'but only if you visit often enough to notice small changes.'"
+  },
+  {
+   "id": "ged-rla-124",
+   "chapterId": "rla-reading",
+   "topic": "inference",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "What does U Than's closing remark suggest about successful beekeeping?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — သေးငယ်သောပြောင်းလဲမှုများကို သတိပြုမိရန် မကြာခဏ လာရောက်ကြည့်ရှုရမည်ဟု ဆိုလိုသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "It requires visiting hives only when serious disease is already visible.",
+    "It depends on frequent, careful observation of small changes.",
+    "It is mainly a matter of owning many hives near flowering trees.",
+    "It improves when the beekeeper talks to the bees every morning."
+   ],
+   "answer": 1,
+   "passage": "To keep bees through the dry season, U Than checks each hive at dawn, when the colony is calm. He looks for capped honey cells, signs of disease, and enough space for the queen to lay eggs. If a hive is crowded, he adds an empty box above it; if stores are low, he moves it nearer flowering trees. 'The bees tell you what they need,' he says, 'but only if you visit often enough to notice small changes.'"
+  },
+  {
+   "id": "ged-rla-125",
+   "chapterId": "rla-reading",
+   "topic": "conclusion",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What conclusion can be drawn from the bridge passage?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — မူလမျက်နှာစာကို ထိန်းထားပြီး အတွင်းပိုင်းကို အားဖြည့်နိုင်ခဲ့ကြောင်း ပြထားသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Old stone bridges should always be demolished once cracks appear in them.",
+    "Steel-reinforced concrete is unsuitable for repairing bridges used by buses.",
+    "Historic structures can sometimes be strengthened without losing their character.",
+    "Numbering stones is the most expensive part of any bridge repair project."
+   ],
+   "answer": 2,
+   "passage": "The old stone bridge had carried carts, buses, and schoolchildren for ninety years before engineers found cracks in two of its arches. Instead of demolishing it, the town chose a slower repair: workers numbered every stone, lifted them out in sections, and replaced the weakened core with steel-reinforced concrete. A year later the bridge reopened, its familiar face unchanged, but strong enough for another century of crossings."
+  },
+  {
+   "id": "ged-rla-126",
+   "chapterId": "rla-reading",
+   "topic": "tone",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "How would you describe the tone of the bridge passage?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — တန်ဖိုးထားထိန်းသိမ်းသော လုပ်ဆောင်ချက်ကို အပြုသဘော ဖော်ပြထားသောကြောင့် လေသံမှာ တန်ဖိုးထားသောလေသံ ဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Angry at the engineers who found cracks",
+    "Amused by the town's slow repair choice",
+    "Fearful that the bridge will collapse soon",
+    "Appreciative of careful preservation work"
+   ],
+   "answer": 3,
+   "passage": "The old stone bridge had carried carts, buses, and schoolchildren for ninety years before engineers found cracks in two of its arches. Instead of demolishing it, the town chose a slower repair: workers numbered every stone, lifted them out in sections, and replaced the weakened core with steel-reinforced concrete. A year later the bridge reopened, its familiar face unchanged, but strong enough for another century of crossings."
+  },
+  {
+   "id": "ged-rla-127",
+   "chapterId": "rla-argument",
+   "topic": "claim and support",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Which statement best expresses the congestion-charge author's claim?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — လမ်းနေရာ ရှားပါးမှုကို ဈေးနှုန်းဖြင့် စီမံခြင်းသည် တရားမျှတသည်ဟု စာရေးသူက အဆိုပြုသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Charging for peak-hour road space is a fair way to manage scarcity.",
+    "Motorists should be punished for driving into the city centre at 8 a.m.",
+    "Buses and delivery vehicles cause most of the congestion in city centres.",
+    "Road space in a crowded centre is unlimited if drivers are patient enough."
+   ],
+   "answer": 0,
+   "passage": "A city that charges drivers to enter its crowded centre at peak hours is not punishing motorists; it is pricing a scarce resource. Road space at 8 a.m. is limited, and when it is free, too many cars chase it, so buses crawl and deliveries stall. In cities that introduced such charges, traffic fell, bus journeys sped up, and the revenue funded better pavements. Drivers who truly need the road can still use it, while others gain a real alternative."
+  },
+  {
+   "id": "ged-rla-128",
+   "chapterId": "rla-argument",
+   "topic": "evidence",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Which evidence in the congestion passage most directly supports the claim?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အခကြေးငွေစတင်သောမြို့များတွင် ယာဉ်ကြောကျပ်တည်းမှု လျော့ကျသည်ဟူသော ရလဒ်က အဆိုကို တိုက်ရိုက်ထောက်ခံသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Road space at eight in the morning is limited in a crowded city centre.",
+    "Traffic fell and bus journeys sped up where charges were introduced.",
+    "Drivers who truly need the road are still allowed to use it daily.",
+    "The revenue from charges was used to fund better pavements for walkers."
+   ],
+   "answer": 1,
+   "passage": "A city that charges drivers to enter its crowded centre at peak hours is not punishing motorists; it is pricing a scarce resource. Road space at 8 a.m. is limited, and when it is free, too many cars chase it, so buses crawl and deliveries stall. In cities that introduced such charges, traffic fell, bus journeys sped up, and the revenue funded better pavements. Drivers who truly need the road can still use it, while others gain a real alternative."
+  },
+  {
+   "id": "ged-rla-129",
+   "chapterId": "rla-argument",
+   "topic": "claim and support",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What is the homework author's central claim?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အိမ်စာစုစုပေါင်းအချိန်ကို ညှိနှိုင်း၍ ကန့်သတ်သင့်သည်ဟု အဓိကအဆိုပြုထားသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Teachers should never assign any homework to older students at all.",
+    "Five hours of homework is reasonable after a full day at school.",
+    "Schools should coordinate and limit total homework time for students.",
+    "Reading for pleasure matters more than every subject taught at school."
+   ],
+   "answer": 2,
+   "passage": "Homework should have a ceiling. When teachers each assign an hour without coordinating, a student can face five hours after a full school day, leaving no time for sleep, family, or reading for pleasure. Research linking homework to achievement is strongest for older students and modest amounts; beyond that, extra hours add stress more than learning. A coordinated limit would force schools to choose the most valuable tasks instead of simply assigning more."
+  },
+  {
+   "id": "ged-rla-130",
+   "chapterId": "rla-argument",
+   "topic": "counterargument",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "How does the homework author handle the idea that homework improves achievement?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အကျိုးကျေးဇူးရှိသော်လည်း ပမာဏနှင့် အသက်အရွယ်အပေါ် မူတည်ကြောင်း ဝန်ခံ၍ ပြန်လည်ချေပထားသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "By denying that any research on homework and achievement exists at all.",
+    "By arguing that stress always improves learning for younger students greatly.",
+    "By claiming teachers assign homework only to punish students after school.",
+    "By noting the benefit is strongest for modest amounts and older students."
+   ],
+   "answer": 3,
+   "passage": "Homework should have a ceiling. When teachers each assign an hour without coordinating, a student can face five hours after a full school day, leaving no time for sleep, family, or reading for pleasure. Research linking homework to achievement is strongest for older students and modest amounts; beyond that, extra hours add stress more than learning. A coordinated limit would force schools to choose the most valuable tasks instead of simply assigning more."
+  },
+  {
+   "id": "ged-rla-131",
+   "chapterId": "rla-argument",
+   "topic": "author's purpose",
+   "difficulty": 1,
+   "type": "passage_set",
+   "prompt": "What is the author's main purpose in the swimming-pool passage?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ရပ်ကွက်တိုင်းတွင် အများပြည်သူရေကူးကန် ရှိသင့်ကြောင်း စည်းရုံးရန် ရေးထားသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "To persuade readers that neighbourhoods should have public pools.",
+    "To explain how children learn to swim safely in public pools.",
+    "To compare the running costs of pools with those of parking lots.",
+    "To describe the exercises older residents do to protect their joints."
+   ],
+   "answer": 0,
+   "passage": "Every neighbourhood deserves a public swimming pool within walking distance. Pools teach children a life-saving skill, give teenagers a safe place to gather, and offer older residents gentle exercise that protects joints. Critics point to running costs, but a pool shared by schools in the morning and families in the evening spreads those costs across thousands of users. A town that can fund parking lots can fund a place where its people stay healthy together."
+  },
+  {
+   "id": "ged-rla-132",
+   "chapterId": "rla-argument",
+   "topic": "counterargument",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "How does the pool author answer critics who mention running costs?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ကျောင်းများနှင့် မိသားစုများ မျှဝေသုံးစွဲခြင်းဖြင့် ကုန်ကျစရိတ်ကို လူများစွာအပေါ် ဖြန့်ဝေနိုင်ကြောင်း ပြန်ဖြေထားသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Parking lots are always more expensive to build than swimming pools.",
+    "Shared use by schools and families spreads costs across many users.",
+    "Teenagers gathering at pools will pay all the running costs themselves.",
+    "Older residents do not need exercise that protects their joints at all."
+   ],
+   "answer": 1,
+   "passage": "Every neighbourhood deserves a public swimming pool within walking distance. Pools teach children a life-saving skill, give teenagers a safe place to gather, and offer older residents gentle exercise that protects joints. Critics point to running costs, but a pool shared by schools in the morning and families in the evening spreads those costs across thousands of users. A town that can fund parking lots can fund a place where its people stay healthy together."
+  },
+  {
+   "id": "ged-rla-133",
+   "chapterId": "rla-argument",
+   "topic": "claim and support",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Which statement best expresses the local-news author's claim?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ဒေသခံသတင်းစာပညာကို ထောက်ပံ့ခြင်းသည် တာဝန်ခံမှုရှိသော အုပ်ချုပ်ရေးကို ကာကွယ်ကြောင်း အဆိုပြုသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "National outlets cover every town's water board and school budget well.",
+    "Rumours are a reliable substitute for reporters at council meetings.",
+    "Supporting local journalism protects accountable local government.",
+    "Public grants should control what local newspapers are allowed to print."
+   ],
+   "answer": 2,
+   "passage": "Local news is disappearing, and with it goes the reporter who attends council meetings, checks court lists, and asks why a road contract doubled in price. National outlets cannot cover every town's water board or school budget. When no one watches, small decisions escape scrutiny and rumours fill the gap. Supporting local journalism — through subscriptions, library partnerships, or public grants with editorial safeguards — is therefore an investment in accountable government, not nostalgia."
+  },
+  {
+   "id": "ged-rla-134",
+   "chapterId": "rla-argument",
+   "topic": "inference",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "What does the local-news author imply happens when reporting disappears?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — စောင့်ကြည့်သူမရှိလျှင် ဆုံးဖြတ်ချက်များ စစ်ဆေးမှုလွတ်ပြီး ကောလာဟလများ ပြည့်လာမည်ဟု ဆိုလိုသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Council meetings become shorter and road contracts become much cheaper.",
+    "National outlets immediately send reporters to every small town council.",
+    "Library partnerships stop working because residents stop reading books.",
+    "Small public decisions escape scrutiny and rumours replace facts."
+   ],
+   "answer": 3,
+   "passage": "Local news is disappearing, and with it goes the reporter who attends council meetings, checks court lists, and asks why a road contract doubled in price. National outlets cannot cover every town's water board or school budget. When no one watches, small decisions escape scrutiny and rumours fill the gap. Supporting local journalism — through subscriptions, library partnerships, or public grants with editorial safeguards — is therefore an investment in accountable government, not nostalgia."
+  },
+  {
+   "id": "ged-rla-135",
+   "chapterId": "rla-reading",
+   "topic": "vocabulary in context",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "'The committee reached a unanimous decision.' Unanimous most nearly means:",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — unanimous ဆိုသည်မှာ အားလုံး သဘောတူညီခြင်းကို ဆိုလိုသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "agreed by everyone",
+    "announced very loudly",
+    "delayed for a month",
+    "kept completely secret"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-rla-136",
+   "chapterId": "rla-reading",
+   "topic": "text structure",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A passage lists events from a scientist's childhood, education, discoveries, and retirement in time order. Its structure is:",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အဖြစ်အပျက်များကို အချိန်အစဉ်အတိုင်း စီထားသောကြောင့် chronological order ဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "problem and solution",
+    "chronological order",
+    "compare and contrast",
+    "cause and effect only"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-rla-137",
+   "chapterId": "rla-reading",
+   "topic": "inference",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "'Moe reread the letter twice, smiled, and immediately telephoned her brother.' What can the reader infer?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ပြုံးပြီး ချက်ချင်းဖုန်းဆက်ခြင်းက သတင်းကို မျှဝေလိုကြောင်း ပြသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "The letter was written in a foreign language",
+    "Moe had forgotten her brother's telephone number",
+    "The letter brought news she wanted to share",
+    "The letter contained instructions for repairing a phone"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-rla-138",
+   "chapterId": "rla-argument",
+   "topic": "fact and opinion",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Which statement about the new market hall is a fact?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ဖွင့်လှစ်သည့်ရက်ကို စစ်ဆေးအတည်ပြုနိုင်သောကြောင့် အချက်အလက်ဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "The market hall is the most beautiful building in the whole district.",
+    "Every trader in town prefers the new hall to the old market square.",
+    "The council was foolish to spend money on a hall for market traders.",
+    "The market hall opened to traders on the first Monday of June."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-rla-139",
+   "chapterId": "rla-argument",
+   "topic": "evidence",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Claim: Planting street trees lowers summer pavement temperatures. Which evidence is most relevant?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အရိပ်ရလမ်းခင်းများ အပူချိန်နည်းကြောင်း တိုင်းတာချက်က အဆိုနှင့် တိုက်ရိုက်သက်ဆိုင်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Measurements showed shaded pavements were several degrees cooler at noon.",
+    "Many residents said they enjoy walking beneath trees in the evening.",
+    "The council planted two hundred trees along the main road last year.",
+    "Trees in the park are taller than the trees planted beside the road."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-rla-140",
+   "chapterId": "rla-argument",
+   "topic": "logical fallacy",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "'My neighbour's grandfather smoked and lived to ninety, so smoking cannot harm health.' This argument is weak because it:",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — လူတစ်ဦး၏ ဥပမာတစ်ခုတည်းဖြင့် ကျယ်ပြန့်သောအထောက်အထားကို ငြင်းပယ်၍ မရပါ။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "uses a comparison between two very different generations of people",
+    "relies on one personal example instead of wider evidence",
+    "appeals to the authority of a medical expert without naming one",
+    "presents only two choices when many other choices actually exist"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-rla-141",
+   "chapterId": "rla-argument",
+   "topic": "source credibility",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Which source is most credible for information about a new medicine's side effects?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — စစ်ဆေးအကဲဖြတ်ထားသော ဆေးပညာဂျာနယ်နှင့် ထိန်းချုပ်လေ့လာမှုက အယုံကြည်ရဆုံးဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "An advertisement paid for by the company selling the medicine",
+    "A social-media post by a celebrity who tried the medicine once",
+    "A peer-reviewed medical journal reporting a controlled study",
+    "A comment thread where users guess why the medicine works"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-rla-142",
+   "chapterId": "rla-argument",
+   "topic": "conclusion",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A writer shows that bus ridership rose after fares fell, routes were extended, and evening services began. Which conclusion is best supported?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အချက်သုံးချက် ပေါင်းစပ်မှုကို ပြထားသောကြောင့် တစ်ခုတည်းကြောင့်ဟု မဆိုနိုင်ပါ။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Lower fares alone always guarantee higher ridership in every city.",
+    "Evening services are unnecessary when routes are extended further.",
+    "Bus drivers prefer working in the evening to working in the morning.",
+    "Several improvements together made buses more attractive to riders."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-rla-143",
+   "chapterId": "rla-grammar",
+   "topic": "dangling modifier",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Choose the sentence without a dangling modifier.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — Walking to school ကို လုပ်ဆောင်သူမှာ the children ဖြစ်ရမည်ဖြစ်ပြီး ပထမဝါကျတွင် ရှင်းလင်းသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Walking to school, the children noticed the flooded footpath.",
+    "Walking to school, the flooded footpath was noticed by the children nearby.",
+    "The flooded footpath, walking to school, was noticed by all the children.",
+    "Noticed by the children, walking to school, the footpath was flooded."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-rla-144",
+   "chapterId": "rla-grammar",
+   "topic": "pronoun case",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Choose the correct sentence about the award.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — to ၏နောက်တွင် object pronoun me ကို သုံးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "The award was given to Maria and I after the ceremony ended yesterday.",
+    "The award was given to Maria and me after the ceremony ended.",
+    "The award was given to I and Maria after the long ceremony ended.",
+    "Between Maria and I, the award was shared after the ceremony ended."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-rla-145",
+   "chapterId": "rla-grammar",
+   "topic": "apostrophes",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Choose the sentence with correct apostrophe use.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — children သည် ပုံမှန်မဟုတ်သော ဗဟုဝစနဖြစ်ပြီး ပိုင်ဆိုင်မှုအတွက် children's ဟု ရေးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "The childrens' coats were hanging beside the classroom door today.",
+    "The children's coat's were hanging beside the classroom door.",
+    "The children's coats were hanging beside the classroom door.",
+    "The childrens coat were hanging beside the classroom door today."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-rla-146",
+   "chapterId": "rla-grammar",
+   "topic": "comma splice",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Choose the sentence that avoids a comma splice.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ဝါကျခွဲနှစ်ခုကို so ဖြင့် ချိတ်ဆက်ထားသောကြောင့် comma splice မဖြစ်ပါ။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "The rain stopped, the match continued under bright evening skies above.",
+    "The rain stopped the match continued under bright evening skies above.",
+    "The rain, stopped, the match continued under bright evening skies above.",
+    "The rain stopped, so the match continued under bright evening skies."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-rla-147",
+   "chapterId": "rla-grammar",
+   "topic": "parallel structure",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Choose the sentence with correct parallel structure about the course.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — to plan, draft, revise ဟူ၍ ကြိယာပုံစံ တူညီစွာ စီထားသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "The course teaches students to plan, draft, and revise their essays.",
+    "The course teaches students planning, to draft, and revising their essays.",
+    "The course teaches students to plan, drafting, and revision of their essays.",
+    "The course teaches students plan, drafted, and revising their long essays."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-rla-148",
+   "chapterId": "rla-grammar",
+   "topic": "who and whom",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Choose the correct sentence about the editor.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — emailed ၏ object ဖြစ်သောကြောင့် whom ကို သုံးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "The editor who you emailed yesterday has replied to your long message.",
+    "The editor whom you emailed yesterday has replied to your message.",
+    "The editor whom emailed you yesterday has replied to your message.",
+    "The editor, whom has replied, was emailed by you yesterday morning."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-rla-149",
+   "chapterId": "rla-grammar",
+   "topic": "verb tense consistency",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Choose the sentence with consistent verb tense about the visit.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အတိတ်ဖြစ်ရပ်များကို opened, crossed, knocked ဟု တူညီစွာ သုံးထားသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "She opened the gate, crosses the yard, and knocked on the door.",
+    "She opens the gate, crossed the yard, and knocks on the door.",
+    "She opened the gate, crossed the yard, and knocked on the door.",
+    "She opened the gate, crossing the yard, and knocks on the door."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-rla-150",
+   "chapterId": "rla-grammar",
+   "topic": "comparatives",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Choose the correct sentence comparing the two routes.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — နှစ်ခုနှိုင်းယှဉ်ရာတွင် shorter than ကို သုံးပြီး more ထပ်မထည့်ရပါ။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "This route is more shorter than the route through the busy market.",
+    "This route is shortest than the route through the busy market.",
+    "This route is more short than the route through the busy market.",
+    "This route is shorter than the route through the busy market."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-rla-151",
+   "chapterId": "rla-grammar",
+   "topic": "subject-verb agreement",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Choose the correct sentence about the team of engineers.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အဓိကနာမ် team ကို တစ်စုတည်းအဖြစ် သတ်မှတ်၍ is သုံးထားသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "The team of engineers is inspecting the bridge this morning.",
+    "The team of engineers are inspecting the bridge this morning.",
+    "The team of engineers were inspecting the bridge this morning.",
+    "The team of engineers be inspecting the bridge this morning."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-rla-152",
+   "chapterId": "rla-grammar",
+   "topic": "prepositions",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Choose the correct sentence about the meeting.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — discuss နောက်တွင် about မလိုဘဲ direct object တိုက်ရိုက်လိုက်ရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "We discussed about the budget during the meeting on Tuesday.",
+    "We discussed the budget during the meeting on Tuesday afternoon.",
+    "We discussed on the budget during the meeting at Tuesday afternoon.",
+    "We discussed with the budget during the meeting in Tuesday afternoon."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-rla-153",
+   "chapterId": "rla-grammar",
+   "topic": "adverb placement",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Choose the clearest sentence about the report.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — almost သည် every page ကို အထူးပြုသောကြောင့် ၎င်းရှေ့တွင် ထားရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "The manager approved almost every page of the final report today.",
+    "Almost the manager approved every page of the final report today.",
+    "The manager almost approved every page of the final report.",
+    "The manager approved every page almost of the final report today."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-rla-154",
+   "chapterId": "rla-grammar",
+   "topic": "capitalization",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Choose the sentence with correct capitalization of a book title.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — စာအုပ်ခေါင်းစဉ်တွင် အဓိကစကားလုံးများကို စာလုံးကြီးဖြင့် စရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "She is reading 'The river between us' for her evening class.",
+    "She is reading 'the River Between Us' for her Evening Class.",
+    "She Is Reading 'The River Between Us' For Her Evening Class.",
+    "She is reading 'The River Between Us' for her evening class."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-rla-155",
+   "chapterId": "rla-grammar",
+   "topic": "verb form",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "Fill in the blank: By the time we arrived, the film ___. (already / start)",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အတိတ်ဖြစ်ရပ်နှစ်ခုအနက် စောသောဖြစ်ရပ်အတွက် past perfect had started ကို သုံးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "had already started",
+   "acceptedVariants": [
+    "had started already"
+   ]
+  },
+  {
+   "id": "ged-rla-156",
+   "chapterId": "rla-grammar",
+   "topic": "articles",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "Fill in the blank: She plays ___ piano beautifully at school concerts.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — တူရိယာအမည်ရှေ့တွင် the ကို သုံးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "the",
+   "acceptedVariants": [
+    "The"
+   ]
+  },
+  {
+   "id": "ged-rla-157",
+   "chapterId": "rla-grammar",
+   "topic": "prepositions",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "Fill in the blank: The manager is responsible ___ training new staff members.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — responsible for ဟူသော ပုံသေတွဲဖက်မှုကို သုံးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "for",
+   "acceptedVariants": [
+    "For"
+   ]
+  },
+  {
+   "id": "ged-rla-158",
+   "chapterId": "rla-grammar",
+   "topic": "comparative form",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "Fill in the blank: This exercise is ___ than the previous one. (easy)",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — easy ၏ comparative မှာ easier ဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "easier",
+   "acceptedVariants": [
+    "more easy"
+   ]
+  },
+  {
+   "id": "ged-rla-159",
+   "chapterId": "rla-grammar",
+   "topic": "conditional",
+   "difficulty": 3,
+   "type": "fill_blank",
+   "prompt": "Fill in the blank: If she had left earlier, she ___ the train. (catch)",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ဖြစ်မလာခဲ့သော အတိတ်အခြေအနေအတွက် would have + past participle သုံးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "would have caught",
+   "acceptedVariants": [
+    "would've caught"
+   ]
+  },
+  {
+   "id": "ged-rla-160",
+   "chapterId": "rla-grammar",
+   "topic": "plural nouns",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "Fill in the blank: The farmer keeps two ___ in the field behind his house. (ox)",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ox ၏ ဗဟုဝစနမှာ oxen ဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "oxen",
+   "acceptedVariants": [
+    "Oxen"
+   ]
+  },
+  {
+   "id": "ged-rla-161",
+   "chapterId": "rla-grammar",
+   "topic": "adverbs",
+   "difficulty": 1,
+   "type": "mcq_multi",
+   "prompt": "Select every adverb in the list below.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — carefully နှင့် yesterday တို့သည် မည်သို့/မည်သည့်အချိန်ကို ပြသောကြောင့် adverb များဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "carefully",
+    "wooden",
+    "yesterday",
+    "honest"
+   ],
+   "answer": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": "ged-rla-162",
+   "chapterId": "rla-reading",
+   "topic": "reading strategies",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which strategies help a reader find an author's main idea? Select all that apply.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ခေါင်းစဉ်၊ ထပ်ခါအချက်နှင့် အဆုံးသတ်ကို စစ်ခြင်းက အဓိကအတွေးကို ဖော်ထုတ်ပေးသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Notice repeated key ideas",
+    "Read only the first word",
+    "Check the title and conclusion",
+    "Ignore every supporting detail"
+   ],
+   "answer": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": "ged-rla-163",
+   "chapterId": "rla-argument",
+   "topic": "strong evidence",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which are examples of strong evidence in an argument about road safety? Select all that apply.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ထိန်းချုပ်တိုင်းတာချက်နှင့် ကျယ်ပြန့်သောအချက်အလက်များက ခိုင်မာသောအထောက်အထားဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Crash data from five years of records",
+    "One driver's opinion about other drivers",
+    "A controlled study of new road markings",
+    "A slogan printed on a campaign poster"
+   ],
+   "answer": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": "ged-rla-164",
+   "chapterId": "rla-grammar",
+   "topic": "punctuation",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: A semicolon can join two closely related complete sentences.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — မှန်သည်။ Semicolon သည် ဆက်စပ်နေသော ပြည့်စုံဝါကျနှစ်ခုကို ချိတ်ဆက်နိုင်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "ged-rla-165",
+   "chapterId": "rla-reading",
+   "topic": "main idea",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: Supporting details are always more important than the main idea of a passage.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — မှားသည်။ အသေးစိတ်အချက်များသည် အဓိကအတွေးကို ထောက်ခံရန်ဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": false
+  },
+  {
+   "id": "ged-rla-166",
+   "chapterId": "rla-argument",
+   "topic": "bias",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: A writer can be biased even when every fact stated is accurate, by selecting only one side's facts.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — မှန်သည်။ တစ်ဖက်သတ်အချက်များကိုသာ ရွေးချယ်ဖော်ပြခြင်းဖြင့် ဘက်လိုက်မှု ဖြစ်နိုင်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "ged-rla-167",
+   "chapterId": "rla-reading",
+   "topic": "vocabulary",
+   "difficulty": 1,
+   "type": "matching",
+   "prompt": "Match each word with its closest meaning in this set.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — candid=ပွင့်လင်းသော၊ diminish=လျော့နည်းစေသော၊ vivid=ထင်ရှားသော၊ sturdy=ခိုင်ခံ့သော ဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "candid",
+     "frank and honest"
+    ],
+    [
+     "diminish",
+     "make smaller"
+    ],
+    [
+     "vivid",
+     "bright and clear"
+    ],
+    [
+     "sturdy",
+     "strongly built"
+    ]
+   ]
+  },
+  {
+   "id": "ged-rla-168",
+   "chapterId": "rla-grammar",
+   "topic": "sentence parts",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each sentence part with its function in a sentence.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — Subject သည် လုပ်ဆောင်သူ၊ verb သည် လုပ်ဆောင်ချက်၊ object သည် ခံရသူ၊ adjective သည် နာမ်ကို အထူးပြုသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "subject",
+     "who or what the sentence is about"
+    ],
+    [
+     "verb",
+     "action or state"
+    ],
+    [
+     "object",
+     "receives the action"
+    ],
+    [
+     "adjective",
+     "describes a noun"
+    ]
+   ]
+  },
+  {
+   "id": "ged-rla-169",
+   "chapterId": "rla-reading",
+   "topic": "paragraph order",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "Arrange these sentences into a paragraph about repairing a bicycle tyre.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အရင် ဘီးဖြုတ်၊ ထို့နောက် အပေါက်ရှာ၊ ဖာပြီး နောက်ဆုံး လေဖြည့်စစ်ဆေးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Finally, pump up the tyre and check that it holds air.",
+    "First, remove the wheel and take out the inner tube.",
+    "Then, patch the hole and let the glue dry completely.",
+    "Next, inflate the tube slightly to find where air escapes."
+   ],
+   "answer": [
+    1,
+    3,
+    2,
+    0
+   ]
+  },
+  {
+   "id": "ged-rla-170",
+   "chapterId": "rla-grammar",
+   "topic": "sentence order",
+   "difficulty": 1,
+   "type": "ordering",
+   "prompt": "Put the word groups in order to make a clear sentence about the library.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — Subject၊ verb၊ object၊ place အစဉ်အတိုင်း စီရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "in the quiet library",
+    "The students",
+    "their history essays",
+    "wrote"
+   ],
+   "answer": [
+    1,
+    3,
+    2,
+    0
+   ]
+  },
+  {
+   "id": "ged-rla-171",
+   "chapterId": "rla-grammar",
+   "topic": "paragraph order",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "Arrange these sentences into a paragraph about planning a school fair.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အစီအစဉ်ဆွဲ၊ တာဝန်ခွဲ၊ ကြေညာပြီး နောက်ဆုံး ကျင်းပရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "On the day, each class ran its stall and welcomed visitors.",
+    "First, the committee chose a date and listed the stalls needed.",
+    "Then, posters were put up around the school and neighbourhood.",
+    "Next, teachers assigned duties to every class and club."
+   ],
+   "answer": [
+    1,
+    3,
+    2,
+    0
+   ]
+  },
+  {
+   "id": "ged-rla-172",
+   "chapterId": "rla-extended",
+   "topic": "social media age limits",
+   "difficulty": 2,
+   "type": "written",
+   "prompt": "Write an essay analyzing both arguments about a minimum age for social-media accounts. Which position is better supported by evidence? Use specific details from both sources.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အရင်းအမြစ်နှစ်ခုလုံး၏ အထောက်အထားကို နှိုင်းယှဉ်ပြီး မည်သည့်ဘက်က ပိုခိုင်မာကြောင်း အကြောင်းပြချက်ဖြင့် ဆုံးဖြတ်ရမည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Source A: Supporters of a minimum age of sixteen for social-media accounts argue that younger teenagers are especially vulnerable to comparison, harassment, and addictive design. They cite studies linking heavy use with poor sleep and anxiety, and say platforms have failed to enforce their own age rules. Source B: Opponents reply that bans are easy to evade with false birthdays and may push teenagers to less regulated sites. They argue that digital literacy lessons, parental tools, and stricter design rules would protect young people without cutting them off from friends and support communities.",
+   "modelAnswer": "Sample structure: Introduction stating clearly which position is better supported and previewing the reasons. Body paragraph 1: present the stronger side's best evidence with specific details from its source and explain why that evidence is convincing. Body paragraph 2: fairly summarise the opposing side's strongest point, then show its limits or why it is weaker. Conclusion: restate the judgement and the key evidence behind it. Use your own words and refer to both sources throughout.",
+   "rubric": [
+    "Clear position on which argument is better supported",
+    "Specific details from both sources are used accurately",
+    "Evidence is analysed, not merely summarised",
+    "Opposing view is addressed fairly",
+    "Organised paragraphs with a conclusion",
+    "Standard English grammar, spelling, and punctuation"
+   ]
+  },
+  {
+   "id": "ged-rla-173",
+   "chapterId": "rla-extended",
+   "topic": "green space versus housing",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Write an essay analyzing both arguments about building homes on a central green. Which position is better supported by evidence? Use specific details from both sources.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အရင်းအမြစ်နှစ်ခုလုံး၏ အထောက်အထားကို နှိုင်းယှဉ်ပြီး မည်သည့်ဘက်က ပိုခိုင်မာကြောင်း အကြောင်းပြချက်ဖြင့် ဆုံးဖြတ်ရမည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Source A: Planners who want to preserve a central green argue that parks cool overheated streets, absorb floodwater, and give residents of small flats space to exercise and meet. Once built over, they say, such land is almost never recovered. Source B: Housing advocates respond that the same site could hold hundreds of affordable homes near jobs and transport. They argue that protecting one park while families commute for hours from distant estates is not environmental justice, and that smaller green spaces can be woven into a housing development.",
+   "modelAnswer": "Sample structure: Introduction stating clearly which position is better supported and previewing the reasons. Body paragraph 1: present the stronger side's best evidence with specific details from its source and explain why that evidence is convincing. Body paragraph 2: fairly summarise the opposing side's strongest point, then show its limits or why it is weaker. Conclusion: restate the judgement and the key evidence behind it. Use your own words and refer to both sources throughout.",
+   "rubric": [
+    "Clear position on which argument is better supported",
+    "Specific details from both sources are used accurately",
+    "Evidence is analysed, not merely summarised",
+    "Opposing view is addressed fairly",
+    "Organised paragraphs with a conclusion",
+    "Standard English grammar, spelling, and punctuation"
+   ]
+  },
+  {
+   "id": "ged-rla-174",
+   "chapterId": "rla-extended",
+   "topic": "free public transport",
+   "difficulty": 2,
+   "type": "written",
+   "prompt": "Write an essay analyzing both arguments about fare-free public transport. Which position is better supported by evidence? Use specific details from both sources.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အရင်းအမြစ်နှစ်ခုလုံး၏ အထောက်အထားကို နှိုင်းယှဉ်ပြီး မည်သည့်ဘက်က ပိုခိုင်မာကြောင်း အကြောင်းပြချက်ဖြင့် ဆုံးဖြတ်ရမည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Source A: Supporters of fare-free buses say removing fares speeds boarding, cuts car trips, and helps low-income riders reach work and school. Trial cities reported large rises in ridership, especially among students and older people. Source B: Critics warn that fares fund drivers, fuel, and repairs; without them, services may become crowded and unreliable unless taxes rise. They argue that targeted free passes for students and low-income riders would help those most in need at far lower cost.",
+   "modelAnswer": "Sample structure: Introduction stating clearly which position is better supported and previewing the reasons. Body paragraph 1: present the stronger side's best evidence with specific details from its source and explain why that evidence is convincing. Body paragraph 2: fairly summarise the opposing side's strongest point, then show its limits or why it is weaker. Conclusion: restate the judgement and the key evidence behind it. Use your own words and refer to both sources throughout.",
+   "rubric": [
+    "Clear position on which argument is better supported",
+    "Specific details from both sources are used accurately",
+    "Evidence is analysed, not merely summarised",
+    "Opposing view is addressed fairly",
+    "Organised paragraphs with a conclusion",
+    "Standard English grammar, spelling, and punctuation"
+   ]
   }
  ],
  "mocks": [
@@ -2151,6 +3210,55 @@
     "ged-rla-039",
     "ged-rla-094",
     "ged-rla-082"
+   ]
+  },
+  {
+   "id": "ged-rla-mock-4",
+   "title": "GED Reasoning Through Language Arts Mock Exam 4 (own-written) — Exam-Style (own-written)",
+   "durationMinutes": 150,
+   "questionIds": [
+    "ged-rla-013",
+    "ged-rla-116",
+    "ged-rla-170",
+    "ged-rla-019",
+    "ged-rla-166",
+    "ged-rla-120",
+    "ged-rla-153",
+    "ged-rla-021",
+    "ged-rla-142",
+    "ged-rla-012",
+    "ged-rla-159",
+    "ged-rla-172",
+    "ged-rla-127",
+    "ged-rla-135",
+    "ged-rla-143",
+    "ged-rla-174",
+    "ged-rla-015",
+    "ged-rla-121",
+    "ged-rla-023",
+    "ged-rla-020",
+    "ged-rla-133",
+    "ged-rla-006",
+    "ged-rla-146",
+    "ged-rla-173",
+    "ged-rla-011",
+    "ged-rla-125",
+    "ged-rla-160",
+    "ged-rla-017",
+    "ged-rla-004",
+    "ged-rla-171",
+    "ged-rla-139",
+    "ged-rla-136",
+    "ged-rla-158",
+    "ged-rla-132",
+    "ged-rla-115",
+    "ged-rla-022",
+    "ged-rla-007",
+    "ged-rla-010",
+    "ged-rla-147",
+    "ged-rla-138",
+    "ged-rla-162",
+    "ged-rla-024"
    ]
   }
  ]

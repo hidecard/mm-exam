@@ -3,7 +3,7 @@
  "track": "ged",
  "subject": "Science",
  "subjectMm": "သိပ္ပံ",
- "version": 2,
+ "version": 3,
  "chapters": [
   {
    "id": "sci-life",
@@ -1914,6 +1914,1029 @@
     2,
     0
    ]
+  },
+  {
+   "id": "ged-sci-115",
+   "chapterId": "sci-life",
+   "topic": "enzyme pH data",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "At which pH did the enzyme work fastest in this test?",
+   "explanationMm": "၁) ဇယားတွင် product အများဆုံးဖြစ်သော pH ကို ရှာပါ။ ၂) pH 7 တွင် 42 units ဖြင့် အများဆုံးဖြစ်သည်။ ထို့ကြောင့် ထို pH တွင် enzyme အမြန်ဆုံးအလုပ်လုပ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A student tested the same enzyme at four pH values, keeping temperature and substrate amount the same. Product formed in 5 minutes: pH 3 = 4 units, pH 5 = 18 units, pH 7 = 42 units, pH 11 = 6 units.",
+   "options": [
+    "pH 7, where the most product formed in five minutes",
+    "pH 3, where almost no product was measured at all",
+    "pH 11, where the reaction had nearly stopped completely",
+    "pH 5, where only a small amount of product formed"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-116",
+   "chapterId": "sci-life",
+   "topic": "food web change",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What is the most likely effect on grasshoppers if the frogs are removed?",
+   "explanationMm": "၁) ဖားများက ကျိုင်းကောင်များကို စားသည်။ ၂) ဖားမရှိတော့လျှင် ကျိုင်းကောင်ကို စားမည့်သူ နည်းသွားသည်။ ထို့ကြောင့် ကျိုင်းကောင်အရေအတွက် တိုးလာနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "In a pond-side food web, grass is eaten by grasshoppers. Grasshoppers are eaten by frogs, and frogs are eaten by snakes. A disease removes nearly all the frogs from the area.",
+   "options": [
+    "Their numbers will fall to zero within one single day",
+    "They will start eating frogs and other larger animals instead",
+    "Their numbers may rise because fewer predators are eating them",
+    "They will stop needing grass or any other food source"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-117",
+   "chapterId": "sci-life",
+   "topic": "inheritance chance",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "What is the chance that a child of these parents inherits two recessive copies?",
+   "explanationMm": "၁) မိဘနှစ်ဦးစလုံး Aa ဖြစ်သောကြောင့် သားသမီးမှာ AA, Aa, Aa, aa ဟူ၍ လေးမျိုးဖြစ်နိုင်သည်။ ၂) aa သည် လေးခုအနက် တစ်ခုဖြစ်သည်။ ထို့ကြောင့် 25% ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A trait is controlled by one gene. The dominant copy is written A and the recessive copy is written a. Both parents have genotype Aa, so neither shows the recessive trait.",
+   "options": [
+    "0%, because neither parent shows the recessive trait at all",
+    "25%",
+    "50%, because one parent must pass on a recessive copy",
+    "100%, because both parents carry the recessive copy of the gene"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-118",
+   "chapterId": "sci-life",
+   "topic": "light and photosynthesis rate",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What do the results show about light distance and bubble rate?",
+   "explanationMm": "၁) မီးအိမ်နီးလာသည်နှင့်အမျှ အလင်းပိုရသည်။ ၂) bubble အရေအတွက် 5 မှ 28 သို့ တိုးလာသည်။ ထို့ကြောင့် အလင်းပိုရလျှင် photosynthesis ပိုမြန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Pondweed was placed at different distances from a lamp. Bubbles of oxygen per minute were counted: at 40 cm = 5, at 30 cm = 11, at 20 cm = 19, at 10 cm = 28. Temperature was kept the same.",
+   "options": [
+    "Bubbles stay exactly the same at every lamp distance tested",
+    "Bubbles are fastest when the lamp is farthest from the plant",
+    "Bubbles stop completely whenever the lamp is switched on",
+    "Bubbles increase as the lamp moves closer"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-119",
+   "chapterId": "sci-life",
+   "topic": "antibiotic zones",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Which antibiotic worked best against these bacteria in the test?",
+   "explanationMm": "၁) clear zone ကြီးလေ ဘက်တီးရီးယား သေဆုံးမှုများလေ ဖြစ်သည်။ ၂) C ၏ zone 24 mm သည် အကြီးဆုံးဖြစ်သည်။ ထို့ကြောင့် C အထိရောက်ဆုံးဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Paper discs soaked in four antibiotics were placed on agar covered with the same bacteria. After one day, the clear zones where bacteria had died measured: A = 8 mm, B = 0 mm, C = 24 mm, D = 15 mm.",
+   "options": [
+    "Antibiotic A, which left only a very small clear zone",
+    "Antibiotic B, which produced no clear zone around the disc",
+    "Antibiotic D, whose clear zone was smaller than that of C",
+    "Antibiotic C"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-120",
+   "chapterId": "sci-life",
+   "topic": "ribosome function",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "What is the main job of ribosomes inside a cell?",
+   "explanationMm": "၁) Ribosome သည် amino acid များကို ဆက်စပ်၍ protein တည်ဆောက်သည်။ ၂) ထို့ကြောင့် ၎င်း၏ အဓိကလုပ်ငန်းမှာ protein ပြုလုပ်ခြင်းဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Storing water and dissolved substances for long periods",
+    "Making proteins",
+    "Carrying out photosynthesis using captured sunlight energy",
+    "Breaking down worn-out parts and recycling their materials"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-121",
+   "chapterId": "sci-life",
+   "topic": "digestion enzyme",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Saliva contains amylase. Which food substance does amylase begin to break down?",
+   "explanationMm": "၁) Amylase သည် starch ကို ချေဖျက်သော enzyme ဖြစ်သည်။ ၂) ပါးစပ်တွင် starch သည် သေးငယ်သော သကြားများအဖြစ် စတင်ပြိုကွဲသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Protein into amino acids in the stomach wall",
+    "Fat into a milky mixture of tiny droplets",
+    "Starch into smaller sugars",
+    "Fibre into vitamins that the body can absorb"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-122",
+   "chapterId": "sci-life",
+   "topic": "carrying capacity",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A deer population stops growing even though births continue. The most likely reason is that the habitat has reached its:",
+   "explanationMm": "၁) အစာ၊ ရေနှင့် နေရာကန့်သတ်ချက်ကြောင့် လူဦးရေတစ်ခု ဆက်မတိုးနိုင်တော့ပါ။ ၂) ထိုအမြင့်ဆုံးအဆင့်ကို carrying capacity ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Carrying capacity",
+    "Maximum possible temperature for the whole region",
+    "Largest number of predators it could ever support",
+    "Point where no deer need food or water any longer"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-123",
+   "chapterId": "sci-life",
+   "topic": "human breathing",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "When you breathe in, air travels from the windpipe mainly into which structures?",
+   "explanationMm": "၁) ရှူသွင်းသောလေသည် လေပြွန်မှတစ်ဆင့် အဆုတ်သို့ ရောက်သည်။ ၂) အဆုတ်အတွင်းရှိ alveoli ဟုခေါ်သော လေအိတ်ငယ်များတွင် gas exchange ဖြစ်ပေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "The stomach, where air helps to digest food",
+    "The lungs and their tiny air sacs",
+    "The heart chambers, where air is pumped to the body",
+    "The kidneys, where air is filtered from the blood"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-124",
+   "chapterId": "sci-life",
+   "topic": "living things",
+   "difficulty": 1,
+   "type": "mcq_multi",
+   "prompt": "Which THREE are features shared by living things? Select all that apply.",
+   "explanationMm": "၁) သက်ရှိများသည် ကြီးထွားနိုင်ပြီး စွမ်းအင်လိုအပ်ကာ မျိုးပွားနိုင်သည်။ ၂) မည်သည့်သက်ရှိမျှ ကိုယ်ပိုင်နေရောင်ခြည်ကို မဖန်တီးနိုင်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "They can grow and develop over time",
+    "They need a source of energy to live",
+    "They can reproduce to make new organisms",
+    "They are all able to make their own sunlight"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "ged-sci-125",
+   "chapterId": "sci-life",
+   "topic": "beneficial bacteria",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: Some bacteria are helpful to humans, for example in making yoghurt.",
+   "explanationMm": "၁) ဘက်တီးရီးယားအချို့သည် ရောဂါဖြစ်စေသော်လည်း အားလုံးမဟုတ်ပါ။ ၂) Yoghurt ပြုလုပ်ရာတွင် အကျိုးပြုဘက်တီးရီးယားများကို အသုံးပြုသောကြောင့် မှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "ged-sci-126",
+   "chapterId": "sci-life",
+   "topic": "DNA location",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "In most cells, the inherited instructions are stored in a molecule called ____.",
+   "explanationMm": "၁) မျိုးရိုးဗီဇအချက်အလက်များကို DNA မော်လီကျူးတွင် သိမ်းဆည်းထားသည်။ ၂) ထို့ကြောင့် ကွက်လပ်တွင် DNA ဟု ဖြည့်ရမည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "DNA",
+   "acceptedVariants": [
+    "dna",
+    "deoxyribonucleic acid"
+   ]
+  },
+  {
+   "id": "ged-sci-127",
+   "chapterId": "sci-life",
+   "topic": "percent increase",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A frog population rises from 400 to 500. By what percentage did it increase?",
+   "explanationMm": "၁) တိုးလာသောအရေအတွက်မှာ 500 − 400 = 100 ဖြစ်သည်။ ၂) 100 ÷ 400 = 0.25 ဖြစ်ပြီး ရာခိုင်နှုန်းအဖြစ် 25% ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 25,
+   "tolerance": 0.01
+  },
+  {
+   "id": "ged-sci-128",
+   "chapterId": "sci-life",
+   "topic": "cell parts matching",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each cell part with its main job.",
+   "explanationMm": "၁) Nucleus တွင် မျိုးရိုးဗီဇအချက်အလက်ရှိပြီး mitochondrion က စွမ်းအင်ထုတ်ပေးသည်။ ၂) Membrane က ဝင်ထွက်မှုကို ထိန်းချုပ်ပြီး chloroplast က အလင်းဖမ်းယူသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "nucleus",
+     "contains the genetic instructions"
+    ],
+    [
+     "mitochondrion",
+     "releases energy from food"
+    ],
+    [
+     "cell membrane",
+     "controls what enters and leaves"
+    ],
+    [
+     "chloroplast",
+     "captures light for photosynthesis"
+    ]
+   ]
+  },
+  {
+   "id": "ged-sci-129",
+   "chapterId": "sci-life",
+   "topic": "butterfly life cycle",
+   "difficulty": 1,
+   "type": "ordering",
+   "prompt": "Put the stages of a butterfly life cycle in order, first stage first.",
+   "explanationMm": "၁) ဥမှ caterpillar ပေါက်လာသည်။ ၂) ထို့နောက် pupa အဆင့်ကို ဖြတ်သန်းပြီး နောက်ဆုံးတွင် အရွယ်ရောက် လိပ်ပြာဖြစ်လာသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "adult butterfly",
+    "pupa (chrysalis)",
+    "egg",
+    "caterpillar (larva)"
+   ],
+   "answer": [
+    2,
+    3,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "ged-sci-130",
+   "chapterId": "sci-physical",
+   "topic": "spring stretch data",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What pattern do the spring results show?",
+   "explanationMm": "၁) Force 1 N တွင် 2 cm၊ 2 N တွင် 4 cm၊ 4 N တွင် 8 cm ဆန့်သည်။ ၂) Force နှစ်ဆတိုးလျှင် ဆန့်မှုလည်း နှစ်ဆတိုးသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A student hung weights on a spring and measured how much it stretched. Force 1 N stretched it 2 cm, 2 N stretched it 4 cm, 3 N stretched it 6 cm, and 4 N stretched it 8 cm.",
+   "options": [
+    "Stretch doubles when force doubles",
+    "Stretch stays the same no matter how much force is applied",
+    "Stretch is largest when the smallest force is applied to it",
+    "Stretch decreases steadily as the applied force increases"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-131",
+   "chapterId": "sci-physical",
+   "topic": "dissolving rate",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "Which cup would dissolve the sugar fastest, based on the results?",
+   "explanationMm": "၁) ရေနွေးနှင့် မွှေခြင်းနှစ်မျိုးလုံးက ပျော်ဝင်မှုကို မြန်စေသည်။ ၂) Cup D တွင် နှစ်မျိုးလုံးရှိပြီး 20 seconds ဖြင့် အမြန်ဆုံးဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Equal sugar was added to four cups. Times to dissolve completely: A cold water, not stirred = 180 s; B cold water, stirred = 90 s; C warm water, not stirred = 70 s; D warm water, stirred = 20 s.",
+   "options": [
+    "Cup A, with cold water and no stirring at all",
+    "Cup B, with cold water that was stirred gently",
+    "Cup C, with warm water but no stirring applied",
+    "Cup D, with warm water and stirring together"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-132",
+   "chapterId": "sci-physical",
+   "topic": "series circuit",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "What happens to bulb brightness when a second identical bulb is added in series?",
+   "explanationMm": "၁) Series circuit တွင် resistance တိုးလာသောကြောင့် current လျော့နည်းသွားသည်။ ၂) Current နည်းလျှင် မီးလုံးတစ်လုံးစီ ပိုမှိန်သွားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A single bulb connected to a battery glows brightly. A second identical bulb is then connected in series with the first, using the same battery. The total resistance of the circuit increases.",
+   "options": [
+    "Each bulb becomes much brighter than before it was added",
+    "The first bulb goes out while the second shines brightly",
+    "Each bulb becomes dimmer because the current through them is smaller",
+    "Both bulbs keep exactly the same brightness as the single bulb"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-133",
+   "chapterId": "sci-physical",
+   "topic": "metal expansion data",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "Which metal rod expanded the most for the same temperature rise?",
+   "explanationMm": "၁) အပူချိန်တိုးမှုတူညီသောအခါ lengthening အများဆုံးကို ရှာပါ။ ၂) Rod C သည် 1.8 mm တိုးပြီး အများဆုံးဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Four metal rods of equal starting length were heated by the same temperature rise. Lengthening measured: A = 0.6 mm, B = 1.1 mm, C = 1.8 mm, D = 0.3 mm.",
+   "options": [
+    "Rod A, which lengthened by only a very small amount",
+    "Rod B, whose lengthening was less than that of rod C",
+    "Rod C",
+    "Rod D, which hardly changed in length when heated"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-134",
+   "chapterId": "sci-physical",
+   "topic": "proton charge",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "What electric charge does a proton carry?",
+   "explanationMm": "၁) Atom ၏ nucleus တွင် proton နှင့် neutron ရှိသည်။ ၂) Proton တွင် positive charge ရှိပြီး neutron တွင် charge မရှိပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "A negative charge, the same as an electron carries",
+    "No charge at all, because it is completely neutral",
+    "A charge that changes sign every few seconds",
+    "A positive charge"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-135",
+   "chapterId": "sci-physical",
+   "topic": "melting",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Ice turning into liquid water is an example of:",
+   "explanationMm": "၁) အစိုင်အခဲမှ အရည်သို့ ပြောင်းခြင်းကို melting ဟု ခေါ်သည်။ ၂) ရေခဲသည် အရည်ရေဖြစ်လာသောကြောင့် melting ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Melting, a change from solid to liquid without a new substance forming",
+    "Evaporation, where liquid becomes a gas or vapour",
+    "Condensation, where a gas cools into a liquid",
+    "Freezing, where a liquid becomes a solid instead"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-136",
+   "chapterId": "sci-physical",
+   "topic": "friction effect",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "A sliding box slows down and stops on a rough floor mainly because of:",
+   "explanationMm": "၁) မျက်နှာပြင်နှစ်ခု ထိတွေ့ရာတွင် friction ဖြစ်ပေါ်သည်။ ၂) Friction သည် ရွေ့လျားမှုကို ဆန့်ကျင်သောကြောင့် သေတ္တာနှေးပြီး ရပ်သွားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Gravity pulling the box sideways across the floor",
+    "Friction opposing its motion",
+    "Magnetism between the box and the floor surface",
+    "Air pressure pushing the box backwards strongly"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-137",
+   "chapterId": "sci-physical",
+   "topic": "sound amplitude",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A louder sound wave, compared with a quieter one of the same pitch, has a larger:",
+   "explanationMm": "၁) Pitch ကို frequency က ဆုံးဖြတ်သည်။ ၂) အသံပိုကျယ်လျှင် wave ၏ amplitude ပိုကြီးသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Amplitude",
+    "Wavelength, because loud sounds always travel more slowly",
+    "Frequency, which is what decides the pitch of a sound",
+    "Speed, because loud sounds reach listeners much sooner"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-138",
+   "chapterId": "sci-physical",
+   "topic": "alkali pH",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "A solution with pH 9 is best described as:",
+   "explanationMm": "၁) pH 7 သည် neutral ဖြစ်သည်။ ၂) pH 7 ထက်ကြီးလျှင် alkaline ဖြစ်ပြီး 9 သည် weakly alkaline ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Strongly acidic, like concentrated hydrochloric acid",
+    "Exactly neutral, the same as pure distilled water",
+    "Weakly alkaline",
+    "A gas rather than a liquid solution of any kind"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-139",
+   "chapterId": "sci-physical",
+   "topic": "insulator",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Which material is the best electrical insulator for covering a wire?",
+   "explanationMm": "၁) Insulator သည် လျှပ်စစ်စီးဆင်းမှုကို တားဆီးသည်။ ၂) ရာဘာသည် လျှပ်စစ်မစီးသောကြောင့် ဝါယာကြိုးအဖုံးအဖြစ် သင့်တော်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Copper metal drawn into a long thin strand",
+    "Rubber coating",
+    "Aluminium foil wrapped tightly around the wire",
+    "Salt water soaked into a piece of cloth material"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-140",
+   "chapterId": "sci-physical",
+   "topic": "radiation heat",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Heat from the Sun reaches Earth mainly by:",
+   "explanationMm": "၁) နေ�နှင့် ကမ္ဘာကြားတွင် အများအားဖြင့် လေဟာနယ်ရှိသည်။ ၂) Radiation သာ လေဟာနယ်ကို ဖြတ်သန်းနိုင်သောကြောင့် အပူသည် radiation ဖြင့် ရောက်လာသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Conduction through solid material between them",
+    "Convection currents flowing through outer space",
+    "Sound waves travelling from the Sun to Earth",
+    "Radiation through empty space"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-141",
+   "chapterId": "sci-physical",
+   "topic": "chemical change sign",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Which observation is the strongest sign that a chemical reaction has happened?",
+   "explanationMm": "၁) အသစ်သော gas ထွက်လာခြင်းသည် အသစ်သောပစ္စည်း ဖြစ်ပေါ်ကြောင်း ပြသည်။ ၂) ကျန်ရွေးချယ်မှုများသည် physical change များသာဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Ice melts into water when left in a warm room",
+    "A metal rod becomes longer when it is heated",
+    "Sugar dissolves and disappears into a cup of tea",
+    "Bubbles of a new gas form when two clear liquids are mixed together"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-142",
+   "chapterId": "sci-physical",
+   "topic": "metal properties",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which THREE properties are typical of most metals? Select all that apply.",
+   "explanationMm": "၁) သတ္တုအများစုသည် လျှပ်စစ်နှင့် အပူကို ကောင်းစွာစီးဆင်းစေသည်။ ၂) ၎င်းတို့သည် malleable ဖြစ်ပြီး ကျိုးလွယ်သော brittle မဟုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "They conduct electricity well",
+    "They conduct heat well",
+    "They can be hammered into shape",
+    "They are brittle and shatter easily"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "ged-sci-143",
+   "chapterId": "sci-physical",
+   "topic": "sound medium",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: Sound cannot travel through a vacuum because it needs particles to vibrate.",
+   "explanationMm": "၁) အသံသည် အမှုန်များ တုန်ခါမှုဖြင့် စီးဆင်းသည်။ ၂) လေဟာနယ်တွင် အမှုန်မရှိသောကြောင့် အသံမစီးဆင်းနိုင်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "ged-sci-144",
+   "chapterId": "sci-physical",
+   "topic": "current unit",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "Electric current is measured in units called ____.",
+   "explanationMm": "၁) လျှပ်စစ်စီးကြောင်းကို ampere ဖြင့် တိုင်းတာသည်။ ၂) ထို့ကြောင့် ကွက်လပ်တွင် amperes ဟု ဖြည့်ရမည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "amperes",
+   "acceptedVariants": [
+    "ampere",
+    "amps",
+    "amp",
+    "Amperes"
+   ]
+  },
+  {
+   "id": "ged-sci-145",
+   "chapterId": "sci-physical",
+   "topic": "density calculation",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A stone has mass 90 g and volume 30 cm³. What is its density in g/cm³?",
+   "explanationMm": "၁) Density = mass ÷ volume ဖြစ်သည်။ ၂) 90 ÷ 30 = 3 ဖြစ်သောကြောင့် density မှာ 3 g/cm³ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 3,
+   "tolerance": 0.01
+  },
+  {
+   "id": "ged-sci-146",
+   "chapterId": "sci-physical",
+   "topic": "voltage calculation",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "A current of 2 A flows through a resistance of 6 ohms. What is the voltage in volts? (Voltage = current × resistance.)",
+   "explanationMm": "၁) Voltage = current × resistance ဖြစ်သည်။ ၂) 2 × 6 = 12 ဖြစ်သောကြောင့် voltage မှာ 12 volts ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 12,
+   "tolerance": 0.01
+  },
+  {
+   "id": "ged-sci-147",
+   "chapterId": "sci-physical",
+   "topic": "work calculation",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A force of 10 N pushes a box 5 m in the direction of the force. How much work is done, in joules? (Work = force × distance.)",
+   "explanationMm": "၁) Work = force × distance ဖြစ်သည်။ ၂) 10 × 5 = 50 ဖြစ်သောကြောင့် work မှာ 50 joules ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 50,
+   "tolerance": 0.01
+  },
+  {
+   "id": "ged-sci-148",
+   "chapterId": "sci-earth",
+   "topic": "tide pattern",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "How many high tides were recorded at this harbour each day?",
+   "explanationMm": "၁) ဇယားတွင် တစ်နေ့လျှင် high tide အချိန်နှစ်ခု ဖော်ပြထားသည်။ ၂) ထို့ကြောင့် တစ်နေ့လျှင် high tide နှစ်ကြိမ် ရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "At a harbour, the water level rose to a high tide at about 06:10 and again at about 18:35 on Monday. On Tuesday the high tides came at about 07:00 and 19:25, roughly 50 minutes later.",
+   "options": [
+    "One high tide in the morning and none later on",
+    "Two high tides",
+    "Three high tides spread evenly through the day",
+    "No high tides at all during the whole week"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-149",
+   "chapterId": "sci-earth",
+   "topic": "climate data",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Which month was both the wettest and among the warmest in this data?",
+   "explanationMm": "၁) Rainfall အများဆုံးလမှာ July ဖြစ်ပြီး 210 mm ရသည်။ ၂) ၎င်း၏ အပူချိန် 29°C သည်လည်း မြင့်မားသောကြောင့် July ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Monthly averages for a town: January 18°C and 20 mm rain; April 27°C and 60 mm rain; July 29°C and 210 mm rain; October 25°C and 90 mm rain.",
+   "options": [
+    "January, which was cold and received very little rainfall",
+    "April, which was warm but had only moderate rainfall",
+    "July, with the highest rainfall and a high temperature",
+    "October, which was mild with rainfall in the middle range"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-150",
+   "chapterId": "sci-earth",
+   "topic": "ocean warming",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What is the most likely cause of the coral turning white in this passage?",
+   "explanationMm": "၁) ပင်လယ်ရေ ပုံမှန်ထက် ပူနွေးလာပြီးနောက် coral များ အဖြူရောင်ပြောင်းသွားသည်။ ၂) ထို့ကြောင့် ရေပူနွေးမှုသည် အဖြစ်နိုင်ဆုံးအကြောင်းရင်းဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "During a long hot spell, sea temperatures near a reef stayed about 2°C above normal for six weeks. Many corals then turned white and some died, although fishing and rainfall stayed much the same.",
+   "options": [
+    "The unusually warm sea water",
+    "A sudden increase in the number of fish nearby",
+    "Colder water rising from the deep ocean floor",
+    "Extra sunlight reaching the coral at midday"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-151",
+   "chapterId": "sci-earth",
+   "topic": "earthquake depth",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Which statement is best supported by the earthquake data?",
+   "explanationMm": "၁) Magnitude တူညီသော်လည်း နက်သော earthquake တွင် ပျက်စီးမှု နည်းသည်။ ၂) ထို့ကြောင့် အနက်သည် မျက်နှာပြင်ပျက်စီးမှုကို လျော့နည်းစေကြောင်း ဒေတာက ပြသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Two earthquakes had the same magnitude. One began 10 km below a town and damaged many buildings. The other began 300 km below a similar town and caused only light shaking with almost no damage.",
+   "options": [
+    "Shallow earthquakes never cause any damage to buildings",
+    "Deeper earthquakes caused less surface damage here",
+    "Earthquake magnitude alone decides exactly how much damage occurs",
+    "Deep earthquakes always destroy more buildings than shallow ones"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-152",
+   "chapterId": "sci-earth",
+   "topic": "ozone layer",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "The ozone layer in the atmosphere mainly protects living things by absorbing much of the Sun’s:",
+   "explanationMm": "၁) Ozone သည် ultraviolet radiation ကို စုပ်ယူသည်။ ၂) ထိုရောင်ခြည်သည် အရေပြားနှင့် မျက်လုံးကို ထိခိုက်စေနိုင်သောကြောင့် ozone layer က ကာကွယ်ပေးသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Ultraviolet radiation, which can damage skin and eyes",
+    "Visible light that plants need for photosynthesis",
+    "Heat energy that keeps the oceans from freezing",
+    "Sound energy travelling from the Sun to Earth"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-153",
+   "chapterId": "sci-earth",
+   "topic": "soil erosion prevention",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Which action best helps prevent soil erosion on a bare hillside?",
+   "explanationMm": "၁) အပင်အမြစ်များသည် မြေဆီလွှာကို ခိုင်မြဲစွာ ထိန်းထားသည်။ ၂) အရွက်များကလည်း မိုးရေ၏ တိုက်ရိုက်ထိခိုက်မှုကို လျော့နည်းစေသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Removing every plant so rain hits bare soil",
+    "Ploughing deep furrows straight down the slope",
+    "Burning all ground cover before the rainy season",
+    "Planting grass and trees whose roots hold the soil in place"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-154",
+   "chapterId": "sci-earth",
+   "topic": "fossil fuels",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Coal, oil and natural gas are called fossil fuels because they formed from:",
+   "explanationMm": "၁) လွန်ခဲ့သော နှစ်သန်းပေါင်းများစွာက သေဆုံးသော သက်ရှိများ မြေအောက်တွင် မြှုပ်နှံခံခဲ့ရသည်။ ၂) အပူနှင့် ဖိအားကြောင့် ၎င်းတို့သည် fossil fuel များအဖြစ် ပြောင်းလဲသွားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Rocks that melted deep inside the Earth recently",
+    "Sunlight stored directly inside empty underground caves",
+    "Ancient organisms buried over millions of years",
+    "Seawater that dried up on the surface last century"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-155",
+   "chapterId": "sci-earth",
+   "topic": "moon phase",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A new moon occurs when the Moon is positioned:",
+   "explanationMm": "၁) New moon တွင် လသည် ကမ္ဘာနှင့် နေ�ကြားတွင် ရှိသည်။ ၂) အလင်းရသော ဘက်သည် ကမ္ဘာမှ မျက်နှာလွှဲထားသောကြောင့် လမှောင်နေသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "On the opposite side of Earth from the Sun",
+    "Directly above the North Pole of the Earth",
+    "Between Earth and the Sun",
+    "Halfway around its orbit with half lit for us"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-156",
+   "chapterId": "sci-earth",
+   "topic": "plate boundaries",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Mountain ranges such as the Himalayas form mainly where two tectonic plates:",
+   "explanationMm": "၁) Plate နှစ်ခု တိုက်မိသောအခါ crust ကို ဖိညှစ်၍ ခေါက်တက်စေသည်။ ၂) ထိုသို့ ခေါက်တက်လာသော ကျောက်လွှာများက တောင်တန်းများ ဖြစ်လာသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Move apart and allow new ocean floor to form",
+    "Slide past each other without any vertical movement",
+    "Stop moving completely for millions of years at a time",
+    "Push into each other and crumple the crust upward"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-157",
+   "chapterId": "sci-earth",
+   "topic": "erosion agents",
+   "difficulty": 1,
+   "type": "mcq_multi",
+   "prompt": "Which THREE can erode rock and soil over time? Select all that apply.",
+   "explanationMm": "၁) ရေ၊ လေနှင့် ရေခဲတို့သည် ကျောက်နှင့် မြေဆီလွှာကို တိုက်စားနိုင်သည်။ ၂) နေရောင်ခြည်တစ်ခုတည်းက တိုက်စားမှုကို မဖြစ်စေပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Flowing water in rivers",
+    "Wind carrying sand grains",
+    "Ice moving in glaciers",
+    "Sunlight shining on a hillside"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "ged-sci-158",
+   "chapterId": "sci-earth",
+   "topic": "plate movement",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: Earth’s tectonic plates move very slowly, typically a few centimetres per year.",
+   "explanationMm": "၁) Plate များသည် တစ်နှစ်လျှင် စင်တီမီတာအနည်းငယ်သာ ရွေ့သည်။ ၂) နှေးသော်လည်း နှစ်သန်းပေါင်းများစွာအတွင်း တိုက်ကြီးများ ရွေ့လျားသွားနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "ged-sci-159",
+   "chapterId": "sci-earth",
+   "topic": "seasons distance",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: The Moon causes the seasons by blocking sunlight in winter.",
+   "explanationMm": "၁) ရာသီများကို ကမ္ဘာ၏ axis စောင်းနေမှုက ဖြစ်စေသည်။ ၂) လသည် ရာသီများကို မဖြစ်စေသောကြောင့် မှားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": false
+  },
+  {
+   "id": "ged-sci-160",
+   "chapterId": "sci-earth",
+   "topic": "precipitation term",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "Water falling from clouds as rain, snow or hail is called ____.",
+   "explanationMm": "၁) မိုး၊ နှင်းနှင့် မိုးသီးတို့ကို စုပေါင်း၍ precipitation ဟု ခေါ်သည်။ ၂) ၎င်းသည် water cycle ၏ အစိတ်အပိုင်းတစ်ခုဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "precipitation",
+   "acceptedVariants": [
+    "Precipitation"
+   ]
+  },
+  {
+   "id": "ged-sci-161",
+   "chapterId": "sci-earth",
+   "topic": "rock types matching",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each rock type with how it forms.",
+   "explanationMm": "၁) Igneous rock သည် အရည်ပျော်ကျောက် အေးခဲရာမှ ဖြစ်လာသည်။ ၂) Sedimentary သည် အလွှာများ ဖိသိပ်ခံရပြီး metamorphic သည် အပူနှင့် ဖိအားကြောင့် ပြောင်းလဲသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "igneous",
+     "molten rock cools and solidifies"
+    ],
+    [
+     "sedimentary",
+     "layers of sediment are compacted"
+    ],
+    [
+     "metamorphic",
+     "existing rock changed by heat and pressure"
+    ],
+    [
+     "fossil fuel",
+     "ancient organisms buried and compressed"
+    ]
+   ]
+  },
+  {
+   "id": "ged-sci-162",
+   "chapterId": "sci-earth",
+   "topic": "water cycle order",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "Put these water-cycle stages in a sensible order, starting with evaporation.",
+   "explanationMm": "၁) ပင်လယ်ရေသည် အငွေ့ပျံ၍ အပေါ်သို့ တက်သည်။ ၂) အေးလာသောအခါ တိမ်ဖြစ်ပြီး မိုးရွာကာ မြစ်နှင့် ပင်လယ်တွင် ပြန်စုသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "condensation into clouds",
+    "collection in rivers and seas",
+    "evaporation from the sea",
+    "precipitation as rain"
+   ],
+   "answer": [
+    2,
+    0,
+    3,
+    1
+   ]
+  },
+  {
+   "id": "ged-sci-163",
+   "chapterId": "sci-method",
+   "topic": "placebo trial",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Why did one group receive a placebo pill with no medicine in it?",
+   "explanationMm": "၁) Placebo group သည် နှိုင်းယှဉ်ရန် အခြေခံအဖြစ် ဆောင်ရွက်သည်။ ၂) ဆေးအစစ်ရသော group နှင့် နှိုင်းယှဉ်မှသာ ဆေး၏ အကျိုးသက်ရောက်မှုကို သိနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "In a trial of a new headache medicine, 100 patients received the medicine and 100 received an identical-looking pill containing no medicine. Neither group knew which pill they had. Headaches eased in 70 of the medicine group and 45 of the other group.",
+   "options": [
+    "To compare against the real medicine fairly",
+    "To make sure every patient received the strongest treatment",
+    "To hide the results from the doctors running the trial",
+    "To cure the illness faster than the real medicine could"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-164",
+   "chapterId": "sci-method",
+   "topic": "outlier data",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Which value is an outlier that the student should check before averaging?",
+   "explanationMm": "၁) တန်ဖိုးအများစုသည် 48–52 cm အတွင်း ရှိသည်။ ၂) 95 cm သည် အလွန်ကွာခြားသောကြောင့် outlier ဖြစ်ပြီး စစ်ဆေးသင့်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A student measured the same plant’s height five times on one day: 48 cm, 50 cm, 52 cm, 49 cm and 95 cm. She planned to calculate a mean height.",
+   "options": [
+    "The 48 cm measurement, which is close to the others",
+    "The 95 cm measurement",
+    "The 50 cm measurement, which sits in the middle range",
+    "The 52 cm measurement, which is near the other values"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-165",
+   "chapterId": "sci-method",
+   "topic": "scatter graph",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What relationship does this scatter graph description show?",
+   "explanationMm": "၁) အမှတ်များသည် ညာဘက်အပေါ်သို့ တက်နေသည်။ ၂) ထို့ကြောင့် စာကျက်ချိန်များလေ အမှတ်များလေ ဖြစ်တတ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A scatter graph plots hours studied (horizontal axis) against test score (vertical axis) for 30 students. The points form a band rising from lower-left to upper-right, with some scatter.",
+   "options": [
+    "As study time rises, test scores tend to rise",
+    "As study time rises, test scores always fall sharply",
+    "Study time and test scores show no pattern at all",
+    "Every student who studied scored exactly the same mark"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-166",
+   "chapterId": "sci-method",
+   "topic": "sample size effect",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Why is the second survey’s result more trustworthy?",
+   "explanationMm": "၁) လူအများကြီးကို ကျပန်းရွေးချယ်မေးမြန်းလျှင် sample သည် လူထုကို ပိုကိုယ်စားပြုသည်။ ၂) ထို့ကြောင့် ဒုတိယ survey က ပိုယုံကြည်စိတ်ချရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A claim about a town was based first on asking 8 shoppers outside one shop. A second survey asked 600 residents chosen at random from across the whole town and found a different result.",
+   "options": [
+    "It asked only people who already agreed with the claim",
+    "It was carried out more quickly than the first survey",
+    "It asked many more people chosen at random",
+    "It produced a result that the researchers liked better"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-167",
+   "chapterId": "sci-method",
+   "topic": "repeat trials",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "Why did the student repeat each measurement three times?",
+   "explanationMm": "၁) ထပ်ခါတိုင်းတာခြင်းဖြင့် ရလဒ်များ ကိုက်ညီမှု ရှိမရှိ စစ်ဆေးနိုင်သည်။ ၂) မှားယွင်းသော တိုင်းတာမှုကိုလည်း သတိပြုမိနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Testing how far a toy car rolls from ramps of different heights, a student repeated each ramp height three times and averaged the distances before comparing them.",
+   "options": [
+    "To make the experiment take as long as possible",
+    "To check consistency and spot mistakes",
+    "To avoid having to record any of the results",
+    "To change the variable being tested each time"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-168",
+   "chapterId": "sci-method",
+   "topic": "control variable",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "In a fair test of fertiliser on tomato plants, which is a control variable?",
+   "explanationMm": "၁) စမ်းသပ်မှုတွင် fertiliser ကိုသာ ပြောင်းလဲရမည်။ ၂) ရေပမာဏကဲ့သို့ အခြားအရာများကို တူညီစွာ ထိန်းထားခြင်းကို control variable ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "The type of fertiliser given to each plant group",
+    "The height the tomato plants grow to in a month",
+    "The conclusion written at the end of the experiment",
+    "The amount of water each plant receives"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-169",
+   "chapterId": "sci-method",
+   "topic": "peer review",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "What is the main purpose of peer review before a study is published?",
+   "explanationMm": "၁) ကျွမ်းကျင်သူများက နည်းလမ်းနှင့် ကောက်ချက်များကို စစ်ဆေးသည်။ ၂) အမှားများကို ရှာဖွေ၍ ပြင်ဆင်နိုင်သောကြောင့် သုတေသန ပိုယုံကြည်စိတ်ချရလာသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "To make sure the study agrees with popular opinion",
+    "To keep the results secret from other researchers",
+    "To sell the study to the highest-paying journal",
+    "Other scientists check the methods, data and conclusions for errors"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-170",
+   "chapterId": "sci-method",
+   "topic": "precision accuracy",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Measurements of 9.9 cm, 10.0 cm and 10.1 cm for a true length of 10.0 cm are best described as:",
+   "explanationMm": "၁) တိုင်းတာမှုများသည် အချင်းချင်း နီးကပ်သောကြောင့် precise ဖြစ်သည်။ ၂) အမှန်တန်ဖိုး 10.0 cm နှင့်လည်း နီးကပ်သောကြောင့် accurate လည်း ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Precise but very far from the true value",
+    "Both precise and accurate",
+    "Accurate but scattered widely from each other",
+    "Neither close together nor near the true value"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-171",
+   "chapterId": "sci-method",
+   "topic": "good graph features",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which THREE features make a graph easier to interpret correctly? Select all that apply.",
+   "explanationMm": "၁) Axis အမည်နှင့် unit၊ ခေါင်းစဉ်နှင့် ညီညာသော scale တို့က graph ကို မှန်ကန်စွာ ဖတ်နိုင်စေသည်။ ၂) အလှဆင်ထားသော 3-D effect များက ဖတ်ရခက်စေသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Labelled axes with units shown",
+    "A clear title describing the data",
+    "An even scale on each axis",
+    "Decorative 3-D effects on every bar"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "ged-sci-172",
+   "chapterId": "sci-method",
+   "topic": "anecdote evidence",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: One person’s story about a remedy working is strong scientific evidence that it works for everyone.",
+   "explanationMm": "၁) လူတစ်ဦး၏ အတွေ့အကြုံသည် အခြားအကြောင်းရင်းများကြောင့် ဖြစ်နိုင်သည်။ ၂) ထိန်းချုပ်ထားသော စမ်းသပ်မှုနှင့် လူများစွာ၏ ဒေတာ လိုအပ်သောကြောင့် မှားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": false
+  },
+  {
+   "id": "ged-sci-173",
+   "chapterId": "sci-method",
+   "topic": "median term",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "The middle value in an ordered list of numbers is called the ____.",
+   "explanationMm": "၁) ကိန်းများကို အစဉ်လိုက် စီပြီးနောက် အလယ်တန်ဖိုးကို median ဟု ခေါ်သည်။ ၂) ၎င်းသည် ပျမ်းမျှတန်ဖိုးတစ်မျိုးဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "median",
+   "acceptedVariants": [
+    "Median"
+   ]
+  },
+  {
+   "id": "ged-sci-174",
+   "chapterId": "sci-method",
+   "topic": "median calculation",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "Five trial results are 4, 7, 9, 12 and 18 seconds. What is the median result in seconds?",
+   "explanationMm": "၁) ကိန်းများကို အစဉ်လိုက် စီထားပြီး စုစုပေါင်း ငါးခု ရှိသည်။ ၂) အလယ်ဖြစ်သော တတိယတန်ဖိုးမှာ 9 seconds ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 9,
+   "tolerance": 0.01
   }
  ],
  "mocks": [
@@ -2025,6 +3048,45 @@
     "ged-sci-069",
     "ged-sci-017",
     "ged-sci-098"
+   ]
+  },
+  {
+   "id": "ged-sci-mock-4",
+   "title": "GED Science Mock Exam 4 (own-written) — Exam-Style (own-written)",
+   "durationMinutes": 90,
+   "questionIds": [
+    "ged-sci-049",
+    "ged-sci-014",
+    "ged-sci-065",
+    "ged-sci-120",
+    "ged-sci-059",
+    "ged-sci-087",
+    "ged-sci-121",
+    "ged-sci-043",
+    "ged-sci-153",
+    "ged-sci-097",
+    "ged-sci-050",
+    "ged-sci-104",
+    "ged-sci-052",
+    "ged-sci-131",
+    "ged-sci-047",
+    "ged-sci-128",
+    "ged-sci-137",
+    "ged-sci-013",
+    "ged-sci-117",
+    "ged-sci-081",
+    "ged-sci-150",
+    "ged-sci-058",
+    "ged-sci-144",
+    "ged-sci-041",
+    "ged-sci-115",
+    "ged-sci-071",
+    "ged-sci-152",
+    "ged-sci-127",
+    "ged-sci-136",
+    "ged-sci-149",
+    "ged-sci-077",
+    "ged-sci-036"
    ]
   }
  ]

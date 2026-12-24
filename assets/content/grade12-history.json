@@ -3,7 +3,7 @@
  "track": "grade12",
  "subject": "History",
  "subjectMm": "သမိုင်း",
- "version": 2,
+ "version": 3,
  "chapters": [
   {
    "id": "myanmar-early",
@@ -69,7 +69,7 @@
    "type": "mcq_single",
    "prompt": "Myanmar (then called Burma) was under British colonial rule before independence in:",
    "options": [
-    "1800",
+    "1800, long before the twentieth century began",
     "1900",
     "1948",
     "2000"
@@ -172,7 +172,7 @@
    "prompt": "The Industrial Revolution began in:",
    "options": [
     "Britain",
-    "Myanmar",
+    "Myanmar, in mainland Southeast Asia",
     "Egypt",
     "Japan"
    ],
@@ -188,10 +188,10 @@
    "type": "mcq_single",
    "prompt": "Early kingdoms in the region grew partly because of:",
    "options": [
-    "Air travel",
-    "Oil drilling",
+    "Air travel between distant capital cities",
+    "Oil drilling by large modern companies",
     "River trade and agriculture",
-    "Internet trade"
+    "Internet trade through online marketplaces"
    ],
    "answer": 2,
    "explanationMm": "မြစ်ကြောင်းကုန်သွယ်မှုနှင့် စိုက်ပျိုးရေးက ရှေးနိုင်ငံများ တိုးတက်မှုကို ထောက်ပံ့ခဲ့သည်။",
@@ -496,9 +496,9 @@
    "passage": "Port records show large amounts of rice leaving Myanmar for foreign markets during colonial rule, while many farmers borrowed money each season.",
    "options": [
     "The colonial economy was linked to rice exports",
-    "No farming took place",
-    "Farmers never borrowed",
-    "Trade had ended"
+    "No farming of any kind took place in the countryside",
+    "Farmers never borrowed money from any lender at all",
+    "Trade with foreign markets had completely ended"
    ],
    "answer": 0,
    "explanationMm": "ဆန်တင်ပို့မှုများခြင်းက ကိုလိုနီစီးပွားရေးသည် တင်ပို့ကုန်အပေါ် မှီခိုကြောင်း ပြသသည်။",
@@ -834,8 +834,8 @@
    "prompt": "Based on the passage, a historian could reasonably conclude that Bagan:",
    "passage": "Archaeologists at Bagan find objects and artistic styles linked to regions beyond the Ayeyarwady valley, alongside many Buddhist monuments.",
    "options": [
-    "Was completely isolated",
-    "Had no contact with other regions",
+    "Was completely isolated from all neighbouring regions",
+    "Had no contact at all with other regions or peoples",
     "Was connected to wider trade and religious networks",
     "Was a modern industrial city"
    ],
@@ -938,8 +938,8 @@
    "options": [
     "Peasants against colonial conditions",
     "British officials against London",
-    "Merchants demanding more imports",
-    "Students demanding a holiday"
+    "Merchants demanding many more imported luxury goods",
+    "Students demanding a longer school holiday each year"
    ],
    "answer": 0,
    "explanationMm": "ဆရာစံအရေးတော်ပုံသည် ကိုလိုနီအခြေအနေများကို ဆန့်ကျင်သော လယ်သမားပုန်ကန်မှုဖြစ်သည်။",
@@ -1157,10 +1157,10 @@
    "type": "mcq_single",
    "prompt": "A constitution is important for a new state mainly because it:",
    "options": [
-    "Builds railways by itself",
+    "Builds railways and ports entirely by itself",
     "Sets out how the state is governed",
     "Stops all trade",
-    "Chooses a king automatically"
+    "Chooses a new king automatically every single year"
    ],
    "answer": 1,
    "explanationMm": "ဖွဲ့စည်းပုံအခြေခံဥပဒေသည် နိုင်ငံအုပ်ချုပ်ပုံကို သတ်မှတ်ပေးသည်။",
@@ -1175,7 +1175,7 @@
    "prompt": "In 1962, power in Burma was taken by the military under:",
    "options": [
     "U Nu",
-    "King Mindon",
+    "King Mindon, the nineteenth-century monarch",
     "General Ne Win",
     "Aung San"
    ],
@@ -1310,8 +1310,8 @@
    "prompt": "Based on the passage, the new state faced the challenge of:",
    "passage": "After 1948, Burma's leaders had to govern a diverse country, rebuild after war damage, and manage disagreements about how power should be shared.",
    "options": [
-    "Having no population",
-    "Returning to Bagan",
+    "Having no population living within its borders",
+    "Returning to the ancient capital at Bagan again",
     "Ending all farming",
     "Building unity and stable government"
    ],
@@ -1362,7 +1362,7 @@
    "prompt": "The First World War began in:",
    "options": [
     "1914",
-    "1939",
+    "1939, the year the next world war began",
     "1945",
     "1789"
    ],
@@ -1431,7 +1431,7 @@
    "options": [
     "1989",
     "1945",
-    "1961",
+    "1961, the year the wall was first built",
     "1991"
    ],
    "answer": 0,
@@ -1603,6 +1603,1028 @@
    ],
    "explanationMm": "စစ်ပြီးနောက် ကိုလိုနီအင်အားကြီးနိုင်ငံများ အားနည်းလာပြီး လွတ်လပ်ရေးတောင်းဆိုမှုများ တိုးလာသည်။",
    "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-94",
+   "chapterId": "myanmar-early",
+   "topic": "Pyu cities",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Sri Ksetra was an important city of which early people?",
+   "options": [
+    "The Pyu",
+    "The British colonial administration in Rangoon",
+    "The Mongol armies from Central Asia",
+    "The Portuguese traders on the coast"
+   ],
+   "answer": 0,
+   "explanationMm": "သရေခေတ္တရာသည် ပျူလူမျိုးတို့၏ အရေးပါသောမြို့ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-95",
+   "chapterId": "myanmar-early",
+   "topic": "Thaton Mon",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Thaton is remembered in early Myanmar history as a centre of:",
+   "options": [
+    "British railways",
+    "Mon culture and Buddhism",
+    "Modern factories",
+    "French government"
+   ],
+   "answer": 1,
+   "explanationMm": "သထုံသည် မွန်ယဉ်ကျေးမှုနှင့် ဗုဒ္ဓဘာသာ၏ ဗဟိုဌာနအဖြစ် မှတ်တမ်းဝင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-96",
+   "chapterId": "myanmar-early",
+   "topic": "Kyansittha",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "King Kyansittha is associated with which Bagan-era achievement?",
+   "options": [
+    "Signing independence from Britain in 1948",
+    "Building the first railway to Mandalay city",
+    "Strengthening the kingdom after Anawrahta",
+    "Founding the United Nations after the war"
+   ],
+   "answer": 2,
+   "explanationMm": "ကျန်စစ်သားသည် အနော်ရထာနောက်ပိုင်း ပုဂံပြည်ကို ခိုင်မာစေခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-97",
+   "chapterId": "myanmar-early",
+   "topic": "Ayeyarwady transport",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Early kingdoms in Myanmar often grew along the Ayeyarwady because the river provided:",
+   "options": [
+    "A railway to foreign capitals",
+    "Protection from every flood",
+    "A border traders cannot cross",
+    "Transport, water and fertile land"
+   ],
+   "answer": 3,
+   "explanationMm": "ဧရာဝတီမြစ်သည် သယ်ယူပို့ဆောင်ရေး၊ ရေနှင့် မြေဩဇာကောင်းသော မြေကို ပေးခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-98",
+   "chapterId": "myanmar-early",
+   "topic": "Tabinshwehti",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "King Tabinshwehti is remembered as a ruler who:",
+   "options": [
+    "Reunited much of the country under Taungoo",
+    "Led Myanmar to independence in 1948",
+    "Was the last king exiled by the British",
+    "Founded the city of Yangon as a port"
+   ],
+   "answer": 0,
+   "explanationMm": "တပင်ရွှေထီးသည် တောင်ငူအောက်တွင် နိုင်ငံအများစုကို ပြန်လည်စုစည်းခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-99",
+   "chapterId": "myanmar-early",
+   "topic": "Mindon Mandalay",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Mandalay was founded as a royal capital during the reign of King:",
+   "options": [
+    "Anawrahta of early Bagan",
+    "Mindon",
+    "Thibaw, the last Burmese king",
+    "Alaungpaya, founder of Konbaung"
+   ],
+   "answer": 1,
+   "explanationMm": "မန္တလေးကို မင်းတုန်းမင်းလက်ထက်တွင် နန်းမြို့အဖြစ် တည်ထောင်ခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-100",
+   "chapterId": "myanmar-early",
+   "topic": "inscription source",
+   "difficulty": 3,
+   "type": "passage_set",
+   "passage": "Stone inscriptions from the Bagan period record donations of land, rice and labour to monasteries, often naming the donor and the date. Because they were carved at the time of the gift, historians treat them as direct evidence of religious life, language and landholding in that period, though they mainly reflect the views of wealthy donors.",
+   "prompt": "Based on the passage, why are inscriptions valuable to historians?",
+   "options": [
+    "They were written recently by modern novelists for entertainment",
+    "They always agree with every later chronicle in all details",
+    "They are records made at the time",
+    "They describe only events in countries far from Myanmar"
+   ],
+   "answer": 2,
+   "explanationMm": "ကျောက်စာများသည် ထိုခေတ်ကပင် ရေးထိုးခဲ့သော မှတ်တမ်းများဖြစ်သောကြောင့် တန်ဖိုးရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-101",
+   "chapterId": "myanmar-early",
+   "topic": "river kingdoms",
+   "difficulty": 2,
+   "type": "written",
+   "prompt": "Explain two reasons why early kingdoms in Myanmar often developed near rivers.",
+   "modelAnswer": "Rivers such as the Ayeyarwady provided water for rice farming on fertile floodplains, supporting a large population. They also served as transport routes, linking inland towns with ports and trade, so rulers could move goods, officials and soldiers and collect revenue from trade.",
+   "rubric": [
+    "Water and fertile land for farming",
+    "Transport and trade links",
+    "Population and revenue",
+    "Example of a river such as the Ayeyarwady"
+   ],
+   "explanationMm": "မြစ်များအနီးတွင် ရှေးပြည်များ ဖွံ့ဖြိုးရသော အကြောင်းရင်းနှစ်ခုကို ဥပမာဖြင့် ရှင်းပြရမည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-102",
+   "chapterId": "myanmar-early",
+   "topic": "Bagan features",
+   "difficulty": 1,
+   "type": "mcq_multi",
+   "prompt": "Which TWO describe Bagan in its golden age? Select all that apply.",
+   "options": [
+    "Many Buddhist temples were built",
+    "It was a centre of religion and learning",
+    "It was ruled by British governors",
+    "It had an international airport"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanationMm": "ပုဂံခေတ်တွင် ဘုရားများစွာ တည်ဆောက်ခဲ့ပြီး ဘာသာရေးနှင့် ပညာရေးဗဟို ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-103",
+   "chapterId": "myanmar-early",
+   "topic": "palm leaf manuscripts",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "Palm-leaf manuscripts were one way texts were preserved in pre-colonial Myanmar.",
+   "answer": true,
+   "explanationMm": "မှန်သည်။ ပေရွက်စာမူများသည် စာပေထိန်းသိမ်းသော နည်းလမ်းတစ်ခု ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-104",
+   "chapterId": "myanmar-early",
+   "topic": "Bagan coast",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "Bagan was a seaport on the coast of the Bay of Bengal.",
+   "answer": false,
+   "explanationMm": "မှားသည်။ ပုဂံသည် ဧရာဝတီမြစ်ကမ်းရှိ ကုန်းတွင်းမြို့ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-105",
+   "chapterId": "myanmar-early",
+   "topic": "Pyu city fill",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "An important Pyu city near modern Pyay was Sri ______.",
+   "answer": "Ksetra",
+   "acceptedVariants": [
+    "ksetra",
+    "Khettara"
+   ],
+   "explanationMm": "ပြည်အနီးရှိ ပျူမြို့မှာ သရေခေတ္တရာ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-106",
+   "chapterId": "myanmar-early",
+   "topic": "dynasty fill",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "Alaungpaya founded the ______ dynasty in the 18th century.",
+   "answer": "Konbaung",
+   "acceptedVariants": [
+    "konbaung"
+   ],
+   "explanationMm": "အလောင်းဘုရားသည် ကုန်းဘောင်မင်းဆက်ကို တည်ထောင်ခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-107",
+   "chapterId": "myanmar-early",
+   "topic": "early places",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each place with its description.",
+   "pairs": [
+    [
+     "Bagan",
+     "temple city on the Ayeyarwady"
+    ],
+    [
+     "Thaton",
+     "Mon centre in the south"
+    ],
+    [
+     "Mandalay",
+     "Konbaung royal capital"
+    ],
+    [
+     "Sri Ksetra",
+     "early Pyu city"
+    ]
+   ],
+   "explanationMm": "ရှေးမြို့များနှင့် ၎င်းတို့၏ ဖော်ပြချက်များကို တွဲဖက်ထားသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-108",
+   "chapterId": "myanmar-early",
+   "topic": "early order",
+   "difficulty": 3,
+   "type": "ordering",
+   "prompt": "Put these in chronological order, earliest first.",
+   "options": [
+    "Founding of Mandalay",
+    "Pyu city-states",
+    "Bagan kingdom at its height",
+    "Taungoo reunification"
+   ],
+   "answer": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "explanationMm": "အစဉ်မှာ ပျူမြို့များ၊ ပုဂံ၊ တောင်ငူ၊ မန္တလေး ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-109",
+   "chapterId": "colonial",
+   "topic": "first anglo burmese war",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "The First Anglo-Burmese War ended with which treaty in 1826?",
+   "options": [
+    "The Panglong Agreement of the hill leaders",
+    "The Aung San-Attlee Agreement in London",
+    "The Treaty of Versailles after World War I",
+    "The Treaty of Yandabo"
+   ],
+   "answer": 3,
+   "explanationMm": "1826 ခုနှစ်တွင် ရန္တပိုစာချုပ်ဖြင့် ပထမအင်္ဂလိပ်-မြန်မာစစ် ပြီးဆုံးခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-110",
+   "chapterId": "colonial",
+   "topic": "three wars annexation",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Britain annexed Burma in stages after:",
+   "options": [
+    "Three Anglo-Burmese wars",
+    "One election held in Rangoon city",
+    "A vote of the United Nations General Assembly",
+    "The signing of the Panglong Agreement"
+   ],
+   "answer": 0,
+   "explanationMm": "အင်္ဂလိပ်-မြန်မာစစ် သုံးကြိမ်အပြီးတွင် ဗြိတိသျှတို့ အဆင့်ဆင့် သိမ်းယူခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-111",
+   "chapterId": "colonial",
+   "topic": "teak export",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Besides rice, which forest product was a major colonial export from Burma?",
+   "options": [
+    "Coffee grown on high mountain estates",
+    "Teak",
+    "Rubber tapped from delta rice fields",
+    "Wool sheared from sheep in the dry zone"
+   ],
+   "answer": 1,
+   "explanationMm": "ဆန်အပြင် ကျွန်းသစ်သည် ကိုလိုနီခေတ် အဓိကတင်ပို့ကုန် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-112",
+   "chapterId": "colonial",
+   "topic": "moneylenders debt",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Many delta farmers fell into debt partly because they:",
+   "options": [
+    "Refused to grow rice for any market at all",
+    "Were paid too much for every harvest they sold",
+    "Borrowed from moneylenders at high interest",
+    "Owned all the mills and ports in Rangoon"
+   ],
+   "answer": 2,
+   "explanationMm": "ငွေချေးသူများထံမှ အတိုးမြင့်စွာ ချေးယူရသောကြောင့် လယ်သမားများစွာ အကြွေးတင်ခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-113",
+   "chapterId": "colonial",
+   "topic": "GCBA",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "The General Council of Burmese Associations (GCBA) was important because it:",
+   "options": [
+    "Ran the British colonial army in Burma",
+    "Built railways for the colonial government",
+    "Negotiated independence in January 1948",
+    "Organised nationalist political activity"
+   ],
+   "answer": 3,
+   "explanationMm": "GCBA သည် အမျိုးသားရေး နိုင်ငံရေးလှုပ်ရှားမှုကို စည်းရုံးခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-114",
+   "chapterId": "colonial",
+   "topic": "Dobama",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "The Dobama Asiayone movement of the 1930s promoted:",
+   "options": [
+    "Burmese nationalism and the slogan 'Burma for the Burmans'",
+    "Loyalty to the British king above all other aims",
+    "A return to rule by the Konbaung kings of Mandalay",
+    "Trade only with countries in South America"
+   ],
+   "answer": 0,
+   "explanationMm": "တို့ဗမာအစည်းအရုံးသည် ဗမာအမျိုးသားရေးကို မြှင့်တင်ခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-115",
+   "chapterId": "colonial",
+   "topic": "delta rice passage",
+   "difficulty": 2,
+   "type": "passage_set",
+   "passage": "As foreign demand for rice grew, farmers cleared new land in the Irrawaddy delta and borrowed money to buy seed, cattle and tools. In good years, a large harvest could repay the loan and leave a profit. But when prices fell or rains failed, the same farmers still owed money, and some lost their land to lenders. Export farming tied village incomes to world markets they could not control.",
+   "prompt": "Based on the passage, colonial rice expansion brought farmers both:",
+   "options": [
+    "Guaranteed wealth with no chance of any loss at all",
+    "Income opportunities and greater risk",
+    "Freedom from taxes, rent and debt in every season",
+    "An end to the need for rain in rice farming"
+   ],
+   "answer": 1,
+   "explanationMm": "ဆန်စိုက်ချဲ့ထွင်မှုသည် ဝင်ငွေအခွင့်အလမ်းနှင့် အန္တရာယ်နှစ်မျိုးလုံး ယူဆောင်လာခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-116",
+   "chapterId": "colonial",
+   "topic": "Burma Road passage",
+   "difficulty": 3,
+   "type": "passage_set",
+   "passage": "During the Second World War, supplies for China were carried overland from Burma along a difficult mountain road to Kunming. Trucks climbed steep passes with fuel, weapons and medicine. When Japanese forces occupied much of Burma, this land route was cut, and supplies had to be flown over the mountains at great cost and danger.",
+   "prompt": "Based on the passage, the Burma Road was built mainly to:",
+   "options": [
+    "Carry tourists between Mandalay and the coast in peacetime",
+    "Export teak logs directly to ports in Europe",
+    "Supply China during the war with Japan",
+    "Connect Bagan temples for religious pilgrims each year"
+   ],
+   "answer": 2,
+   "explanationMm": "မြန်မာလမ်းမကြီးကို ဂျပန်နှင့်စစ်အတွင်း တရုတ်နိုင်ငံသို့ ထောက်ပံ့ရန် ဆောက်ခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-117",
+   "chapterId": "colonial",
+   "topic": "nationalism growth",
+   "difficulty": 2,
+   "type": "written",
+   "prompt": "Explain two reasons why nationalist feeling grew in Burma under British rule.",
+   "modelAnswer": "Colonial rule placed Burmese people in subordinate positions and the economy served British export interests, while farmers faced debt and land loss. Western-style education and student and political associations spread ideas of self-government, and events such as the 1920 student strike showed organised opposition. The separation from India in 1937 also raised expectations of further reform.",
+   "rubric": [
+    "Subordinate status / export economy",
+    "Farmer debt or land loss",
+    "Education and political associations",
+    "Organised protest such as 1920 strike"
+   ],
+   "explanationMm": "ကိုလိုနီခေတ်တွင် အမျိုးသားရေးစိတ်ဓာတ် ကြီးထွားရသော အကြောင်းရင်းနှစ်ခုကို ရှင်းပြရမည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-118",
+   "chapterId": "colonial",
+   "topic": "ww2 burma",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Explain two ways the Second World War affected Burma.",
+   "modelAnswer": "Japanese occupation brought fighting, shortages and hardship, and the Burma Road supply route was cut. The war also weakened British power and strengthened Burmese nationalist organisations, including armed forces that later pressed for independence, so Britain negotiated transfer of power soon after the war.",
+   "rubric": [
+    "Japanese occupation and hardship",
+    "Fighting / supply route cut",
+    "Weakened British power",
+    "Growth of nationalist forces toward independence"
+   ],
+   "explanationMm": "ဒုတိယကမ္ဘာစစ်က မြန်မာနိုင်ငံကို သက်ရောက်ခဲ့ပုံ နှစ်မျိုးကို ရှင်းပြရမည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-119",
+   "chapterId": "colonial",
+   "topic": "colonial changes",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which TWO changes happened under British colonial rule? Select all that apply.",
+   "options": [
+    "Rangoon grew as a major port",
+    "Railways linked inland areas to ports",
+    "Bagan became the colonial capital",
+    "Burma joined the United Nations"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanationMm": "ရန်ကုန် ဆိပ်ကမ်းကြီးဖြစ်လာခြင်းနှင့် မီးရထားလမ်းများ ဆောက်လုပ်ခြင်းတို့ ဖြစ်ပေါ်ခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-120",
+   "chapterId": "colonial",
+   "topic": "Thibaw exile",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "King Thibaw was exiled after the British annexation of Upper Burma in 1885.",
+   "answer": true,
+   "explanationMm": "မှန်သည်။ 1885 ခုနှစ်နောက်ပိုင်း သီပေါမင်းကို ပြည်နှင်ဒဏ် ပေးခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-121",
+   "chapterId": "colonial",
+   "topic": "treaty fill",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "The First Anglo-Burmese War ended with the Treaty of ______ in 1826.",
+   "answer": "Yandabo",
+   "acceptedVariants": [
+    "yandabo"
+   ],
+   "explanationMm": "1826 ခုနှစ်တွင် ရန္တပိုစာချုပ် ချုပ်ဆိုခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-122",
+   "chapterId": "colonial",
+   "topic": "colonial events match",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each colonial-period year with the event that happened then.",
+   "pairs": [
+    [
+     "1826",
+     "Treaty of Yandabo"
+    ],
+    [
+     "1885",
+     "annexation of Upper Burma"
+    ],
+    [
+     "1920",
+     "student strike in Rangoon"
+    ],
+    [
+     "1937",
+     "separation from British India"
+    ]
+   ],
+   "explanationMm": "ကိုလိုနီခေတ် အဖြစ်အပျက်များနှင့် ခုနှစ်များကို တွဲဖက်ထားသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-123",
+   "chapterId": "colonial",
+   "topic": "colonial years numeric",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Upper Burma was annexed in 1885. How many years before independence in 1948 was that?",
+   "answer": 63,
+   "tolerance": 0,
+   "explanationMm": "1948 − 1885 = 63 နှစ် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-124",
+   "chapterId": "independence",
+   "topic": "Attlee agreement",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "The Aung San-Attlee Agreement of January 1947 concerned:",
+   "options": [
+    "Founding the United Nations",
+    "Trade with Japan after the war",
+    "Building a new capital",
+    "Burma's path to independence from Britain"
+   ],
+   "answer": 3,
+   "explanationMm": "1947 ဇန်နဝါရီ သဘောတူညီချက်သည် လွတ်လပ်ရေးလမ်းကြောင်းနှင့် သက်ဆိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-125",
+   "chapterId": "independence",
+   "topic": "Martyrs Day",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Martyrs' Day in Myanmar, 19 July, commemorates:",
+   "options": [
+    "The assassination of Aung San and colleagues in 1947",
+    "The signing of the Panglong Agreement by hill leaders",
+    "The day independence was declared in January 1948",
+    "The founding of Mandalay by King Mindon long ago"
+   ],
+   "answer": 0,
+   "explanationMm": "ဇူလိုင် 19 ရက်သည် အာဇာနည်နေ့ဖြစ်ပြီး 1947 လုပ်ကြံမှုကို အောက်မေ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-126",
+   "chapterId": "independence",
+   "topic": "Union Day",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Union Day, 12 February, is linked to which event?",
+   "options": [
+    "The annexation of Upper Burma by Britain",
+    "The Panglong Agreement",
+    "The first Anglo-Burmese War and its treaty",
+    "The opening of the Burma Road in wartime"
+   ],
+   "answer": 1,
+   "explanationMm": "ဖေဖော်ဝါရီ 12 ရက် ပြည်ထောင်စုနေ့သည် ပင်လုံစာချုပ်နှင့် ဆက်စပ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-127",
+   "chapterId": "independence",
+   "topic": "1947 constitution",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "The constitution adopted in 1947 created a state that was:",
+   "options": [
+    "A kingdom ruled by a hereditary monarch in Mandalay",
+    "A province governed directly from London by Britain",
+    "A union with states for some ethnic areas",
+    "A city-state limited to Rangoon and its port area"
+   ],
+   "answer": 2,
+   "explanationMm": "1947 ဖွဲ့စည်းပုံသည် တိုင်းရင်းသားဒေသအချို့အတွက် ပြည်နယ်များပါသော ပြည်ထောင်စုကို ဖန်တီးခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-128",
+   "chapterId": "independence",
+   "topic": "neutral foreign policy",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "In the 1950s, Burma's foreign policy under U Nu is best described as:",
+   "options": [
+    "A formal military alliance with the Soviet Union",
+    "A member of a Western military alliance in Asia",
+    "Isolation with no contact with any other country",
+    "Neutral between the Cold War blocs"
+   ],
+   "answer": 3,
+   "explanationMm": "1950 ပြည့်လွန်နှစ်များတွင် မြန်မာသည် စစ်အေးတိုက်ပွဲ အစုအဖွဲ့များအကြား ကြားနေခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-129",
+   "chapterId": "independence",
+   "topic": "independence date detail",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Myanmar became independent on:",
+   "options": [
+    "4 January 1948",
+    "12 February 1947, at Panglong town",
+    "19 July 1947, in the Secretariat building",
+    "1 January 1886, after annexation by Britain"
+   ],
+   "answer": 0,
+   "explanationMm": "မြန်မာနိုင်ငံသည် 1948 ခုနှစ် ဇန်နဝါရီ 4 ရက်တွင် လွတ်လပ်ရေး ရခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-130",
+   "chapterId": "independence",
+   "topic": "new state passage",
+   "difficulty": 2,
+   "type": "passage_set",
+   "passage": "When independence came in January 1948, the new government inherited a country with many languages, religions and regions, and with armed groups still active in some areas. Leaders spoke of a union in which every group would have a fair place. Turning that promise into working institutions, while also rebuilding an economy damaged by war, was the central task of the early years.",
+   "prompt": "Based on the passage, one task facing leaders in 1948 was:",
+   "options": [
+    "Choosing a new king to rule from Mandalay palace",
+    "Building trust among different groups",
+    "Persuading Britain to annex the country once again",
+    "Moving the whole population to a new capital city"
+   ],
+   "answer": 1,
+   "explanationMm": "1948 ခုနှစ်တွင် ခေါင်းဆောင်များသည် အုပ်စုအမျိုးမျိုးအကြား ယုံကြည်မှု တည်ဆောက်ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-131",
+   "chapterId": "independence",
+   "topic": "union promise",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Explain why keeping the spirit of the Panglong Agreement mattered for the new union after 1948.",
+   "modelAnswer": "Panglong expressed agreement between Aung San and Shan, Kachin and Chin leaders to join a union with promises of autonomy and equal treatment. Honouring that spirit helped hold diverse areas together voluntarily; breaking trust risked grievances and conflict, so federal arrangements and respect for minority rights remained central questions for the union.",
+   "rubric": [
+    "Agreement to join a union",
+    "Promises of autonomy / equal treatment",
+    "Trust holding diverse areas together",
+    "Risk of grievance or conflict if broken"
+   ],
+   "explanationMm": "ပင်လုံစာချုပ်၏ စိတ်ဓာတ်ကို ထိန်းသိမ်းရန် အရေးကြီးပုံကို ရှင်းပြရမည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-132",
+   "chapterId": "independence",
+   "topic": "independence aims two",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which TWO were hopes expressed at independence? Select all that apply.",
+   "options": [
+    "A united union of different peoples",
+    "Self-government free from colonial rule",
+    "Return of the British governor to Rangoon",
+    "Restoration of the Konbaung monarchy"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanationMm": "စည်းလုံးသော ပြည်ထောင်စုနှင့် ကိုလိုနီအုပ်ချုပ်မှုမှ ကိုယ်ပိုင်အုပ်ချုပ်ခွင့်တို့ မျှော်လင့်ခဲ့ကြသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-133",
+   "chapterId": "independence",
+   "topic": "AFPFL",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "The AFPFL was a major political alliance in Burma in the 1940s.",
+   "answer": true,
+   "explanationMm": "မှန်သည်။ ဖဆပလသည် 1940 ပြည့်လွန်နှစ်များတွင် အဓိက နိုင်ငံရေးအဖွဲ့ချုပ် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-134",
+   "chapterId": "independence",
+   "topic": "independence king",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "Myanmar became a monarchy again immediately after independence in 1948.",
+   "answer": false,
+   "explanationMm": "မှားသည်။ လွတ်လပ်ရေးနောက်ပိုင်း မြန်မာသည် သမ္မတနိုင်ငံ ဖြစ်လာခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-135",
+   "chapterId": "independence",
+   "topic": "union day fill",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "Union Day is celebrated on 12 ______.",
+   "answer": "February",
+   "acceptedVariants": [
+    "february",
+    "Feb"
+   ],
+   "explanationMm": "ပြည်ထောင်စုနေ့သည် ဖေဖော်ဝါရီ 12 ရက် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-136",
+   "chapterId": "independence",
+   "topic": "independence match",
+   "difficulty": 1,
+   "type": "matching",
+   "prompt": "Match each date with its event.",
+   "pairs": [
+    [
+     "12 February 1947",
+     "Panglong Agreement"
+    ],
+    [
+     "19 July 1947",
+     "assassination of Aung San"
+    ],
+    [
+     "4 January 1948",
+     "independence from Britain"
+    ],
+    [
+     "1947",
+     "new constitution adopted"
+    ]
+   ],
+   "explanationMm": "လွတ်လပ်ရေးခေတ် ရက်စွဲများနှင့် အဖြစ်အပျက်များကို တွဲဖက်ထားသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-137",
+   "chapterId": "independence",
+   "topic": "independence order",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "Put these independence-era events in chronological order, earliest first.",
+   "options": [
+    "Independence from Britain",
+    "Panglong Agreement",
+    "Assassination of Aung San",
+    "Aung San-Attlee Agreement"
+   ],
+   "answer": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "explanationMm": "အစဉ်မှာ Attlee သဘောတူညီချက်၊ ပင်လုံ၊ လုပ်ကြံမှု၊ လွတ်လပ်ရေး ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-138",
+   "chapterId": "independence",
+   "topic": "panglong to independence",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "The Panglong Agreement was signed in 1947 and independence came in 1948. How many years apart are these calendar years?",
+   "answer": 1,
+   "tolerance": 0,
+   "explanationMm": "1948 − 1947 = 1 နှစ် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-139",
+   "chapterId": "world",
+   "topic": "Roman empire",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "The Roman Empire was centred on the city of:",
+   "options": [
+    "Athens, in ancient Greece",
+    "Cairo, on the River Nile in Egypt",
+    "Rome",
+    "Baghdad, on the River Tigris in Iraq"
+   ],
+   "answer": 2,
+   "explanationMm": "ရောမအင်ပါယာသည် ရောမမြို့ကို ဗဟိုပြုခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-140",
+   "chapterId": "world",
+   "topic": "Silk Road",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "The Silk Road is best described as:",
+   "options": [
+    "A single paved highway built by one empire",
+    "A sea route used only by modern container ships",
+    "A railway across Siberia built in the 1800s",
+    "Trade routes linking Asia and Europe"
+   ],
+   "answer": 3,
+   "explanationMm": "ပိုးလမ်းမသည် အာရှနှင့် ဥရောပကို ဆက်သွယ်သော ကုန်သွယ်ရေးလမ်းများ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-141",
+   "chapterId": "world",
+   "topic": "League of Nations",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "The League of Nations was created after which war?",
+   "options": [
+    "The First World War",
+    "The Second World War in Europe and Asia",
+    "The American Civil War between North and South",
+    "The Anglo-Burmese wars of the 1800s"
+   ],
+   "answer": 0,
+   "explanationMm": "နိုင်ငံပေါင်းချုပ်အသင်းကို ပထမကမ္ဘာစစ်အပြီးတွင် ဖွဲ့စည်းခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-142",
+   "chapterId": "world",
+   "topic": "Cuban missile crisis",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "The Cuban Missile Crisis of 1962 brought the USA and USSR close to:",
+   "options": [
+    "Signing a peace treaty ending the Cold War",
+    "Nuclear war",
+    "Jointly landing astronauts on the Moon together",
+    "Forming a single military alliance in Europe"
+   ],
+   "answer": 1,
+   "explanationMm": "1962 ကျူးဘားဒုံးပျံအကျပ်အတည်းသည် နျူကလီးယားစစ်အနီးသို့ ရောက်စေခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-143",
+   "chapterId": "world",
+   "topic": "ancient Greece democracy",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Democracy as a form of government developed notably in ancient:",
+   "options": [
+    "Egypt, under the pharaohs of the Nile",
+    "Rome, under its later emperors alone",
+    "Athens",
+    "China, under the first emperor's rule"
+   ],
+   "answer": 2,
+   "explanationMm": "ဒီမိုကရေစီသည် ရှေးဂရိ အေသင်မြို့တွင် ထင်ရှားစွာ ဖွံ့ဖြိုးခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-144",
+   "chapterId": "world",
+   "topic": "printing effects",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "The spread of printing in Europe helped to:",
+   "options": [
+    "End all European trade",
+    "Stop people learning to read",
+    "Keep only handwritten books",
+    "Share books and ideas more widely"
+   ],
+   "answer": 3,
+   "explanationMm": "ပုံနှိပ်နည်းပြန့်ပွားမှုကြောင့် စာအုပ်နှင့် အယူအဆများ ပိုမိုကျယ်ပြန့်စွာ မျှဝေနိုင်ခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-145",
+   "chapterId": "world",
+   "topic": "factory town world passage",
+   "difficulty": 2,
+   "type": "passage_set",
+   "passage": "As factories opened, workers poured into industrial towns faster than houses could be built. Whole families lived in single rooms, streets had open drains, and clean water was hard to find. Disease spread quickly in the crowded districts. Only later did town governments build sewers, water supplies and rules for housing, after reformers exposed the conditions in reports and newspapers.",
+   "prompt": "Based on the passage, industrial towns often faced the problem of:",
+   "options": [
+    "Crowded housing and poor sanitation",
+    "Too few workers willing to move there for factory jobs",
+    "A complete lack of coal, iron or transport links nearby",
+    "Governments banning all factories from urban areas"
+   ],
+   "answer": 0,
+   "explanationMm": "စက်မှုမြို့များသည် လူနေထူထပ်မှုနှင့် သန့်ရှင်းရေးညံ့ဖျင်းမှု ပြဿနာများ ကြုံခဲ့ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-146",
+   "chapterId": "world",
+   "topic": "decolonisation passage",
+   "difficulty": 3,
+   "type": "passage_set",
+   "passage": "After the Second World War, Britain and France were financially weakened and faced growing nationalist movements across Asia and Africa. Soldiers returning home questioned why they had fought for freedom abroad while their own countries remained colonies. International opinion, expressed through the new United Nations, also turned against empire. Within two decades, most colonies had become independent states.",
+   "prompt": "Based on the passage, which factor weakened colonial rule after 1945?",
+   "options": [
+    "Colonial peoples suddenly lost interest in independence",
+    "Colonial powers were exhausted by war",
+    "The United Nations ordered colonies to remain colonies",
+    "European empires grew richer and stronger from the war"
+   ],
+   "answer": 1,
+   "explanationMm": "စစ်ကြောင့် ပင်ပန်းနွမ်းနယ်မှုက ကိုလိုနီအုပ်ချုပ်မှုကို အားနည်းစေခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-147",
+   "chapterId": "world",
+   "topic": "industrial revolution effects",
+   "difficulty": 2,
+   "type": "written",
+   "prompt": "Explain two effects of the Industrial Revolution on everyday life.",
+   "modelAnswer": "Machine production made many goods cheaper and more available, and factory work drew people into growing towns. At the same time, long hours, child labour and crowded, unhealthy housing created new social problems that later led to factory laws, public health measures and trade unions.",
+   "rubric": [
+    "Cheaper / more available goods",
+    "Factory work and town growth",
+    "Long hours or child labour",
+    "Reforms: laws, health, unions"
+   ],
+   "explanationMm": "စက်မှုတော်လှန်ရေးက နေ့စဉ်ဘဝကို သက်ရောက်ခဲ့ပုံ နှစ်မျိုးကို ရှင်းပြရမည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-148",
+   "chapterId": "world",
+   "topic": "cold war nature",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Explain why the Cold War is called 'cold' and give one example of its tensions.",
+   "modelAnswer": "It is called cold because the USA and USSR, the two superpowers, avoided direct declared war with each other, partly from fear of nuclear weapons. Instead they competed through alliances, arms races, propaganda and proxy conflicts; the Cuban Missile Crisis of 1962 showed how close direct confrontation could come.",
+   "rubric": [
+    "No direct declared war between superpowers",
+    "Nuclear fear",
+    "Competition: alliances/arms/proxy wars",
+    "Example such as Cuban Missile Crisis"
+   ],
+   "explanationMm": "စစ်အေးတိုက်ပွဲကို 'အေး' ဟု ခေါ်ရခြင်းနှင့် ဥပမာတစ်ခုကို ရှင်းပြရမည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-149",
+   "chapterId": "world",
+   "topic": "ww2 results",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which TWO were results of the Second World War? Select all that apply.",
+   "options": [
+    "The United Nations was founded",
+    "Many colonies moved toward independence",
+    "The Roman Empire was restored in Europe",
+    "Bagan became a world capital city"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanationMm": "ကုလသမဂ္ဂ တည်ထောင်ခြင်းနှင့် ကိုလိုနီများ လွတ်လပ်ရေးဆီ ရွေ့လျားခြင်းတို့ ဖြစ်ပေါ်ခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-150",
+   "chapterId": "world",
+   "topic": "UN headquarters",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "The headquarters of the United Nations is in New York.",
+   "answer": true,
+   "explanationMm": "မှန်သည်။ ကုလသမဂ္ဂ ဌာနချုပ်သည် နယူးယောက်တွင် ရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-151",
+   "chapterId": "world",
+   "topic": "Mesopotamia rivers",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "Ancient Mesopotamia developed between the Tigris and ______ rivers.",
+   "answer": "Euphrates",
+   "acceptedVariants": [
+    "euphrates"
+   ],
+   "explanationMm": "မက်ဆိုပိုတေးမီးယားသည် တိုက်ဂရစ်နှင့် ယူဖရေးတီးမြစ်များအကြား ဖွံ့ဖြိုးခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-152",
+   "chapterId": "world",
+   "topic": "world order two",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "Put these world-history events in chronological order, earliest first.",
+   "options": [
+    "Fall of the Berlin Wall",
+    "First World War begins",
+    "United Nations founded",
+    "French Revolution begins"
+   ],
+   "answer": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "explanationMm": "အစဉ်မှာ ပြင်သစ်တော်လှန်ရေး၊ ပထမကမ္ဘာစစ်၊ ကုလသမဂ္ဂ၊ ဘာလင်တံတိုင်း ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-his-153",
+   "chapterId": "world",
+   "topic": "ww1 to ww2 numeric",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "The First World War began in 1914 and the Second World War began in 1939. How many years apart are these?",
+   "answer": 25,
+   "tolerance": 0,
+   "explanationMm": "1939 − 1914 = 25 နှစ် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
   }
  ],
  "mocks": [
@@ -1726,6 +2748,53 @@
     "g12-his-07",
     "g12-his-56",
     "g12-his-24"
+   ]
+  },
+  {
+   "id": "g12-his-mock-4",
+   "title": "Grade 12 History Mock Exam 4 (own-written) — Exam-Style (own-written)",
+   "durationMinutes": 180,
+   "questionIds": [
+    "g12-his-127",
+    "g12-his-106",
+    "g12-his-113",
+    "g12-his-141",
+    "g12-his-131",
+    "g12-his-105",
+    "g12-his-116",
+    "g12-his-146",
+    "g12-his-135",
+    "g12-his-101",
+    "g12-his-115",
+    "g12-his-153",
+    "g12-his-125",
+    "g12-his-10",
+    "g12-his-110",
+    "g12-his-140",
+    "g12-his-137",
+    "g12-his-97",
+    "g12-his-112",
+    "g12-his-149",
+    "g12-his-132",
+    "g12-his-02",
+    "g12-his-16",
+    "g12-his-142",
+    "g12-his-133",
+    "g12-his-108",
+    "g12-his-04",
+    "g12-his-17",
+    "g12-his-128",
+    "g12-his-01",
+    "g12-his-22",
+    "g12-his-150",
+    "g12-his-134",
+    "g12-his-107",
+    "g12-his-119",
+    "g12-his-144",
+    "g12-his-130",
+    "g12-his-95",
+    "g12-his-117",
+    "g12-his-139"
    ]
   }
  ]

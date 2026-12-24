@@ -3,7 +3,7 @@
  "track": "grade12",
  "subject": "Economics",
  "subjectMm": "စီးပွားရေးပညာ",
- "version": 2,
+ "version": 3,
  "chapters": [
   {
    "id": "demand-supply",
@@ -1588,6 +1588,1020 @@
    ],
    "explanationMm": "အလုပ်လက်မဲ့မှုက လူပုဂ္ဂိုလ်ဝင်ငွေနှင့် အစိုးရဘဏ္ဍာရေးကို ထိခိုက်စေသည်။",
    "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-95",
+   "chapterId": "demand-supply",
+   "topic": "demand schedule",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "A demand schedule shows, for a good:",
+   "options": [
+    "The quantity demanded at each possible price",
+    "The profit made by every seller in a market",
+    "The tax paid by consumers to the government",
+    "The quantity produced in other countries"
+   ],
+   "answer": 0,
+   "explanationMm": "ပထမ demand schedule သည် ဈေးအဆင့်တစ်ခုချင်းစီတွင် ဝယ်ယူလိုသော ပမာဏကို ပြသည်။ ထို့ကြောင့် ပထမအဖြေ မှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-96",
+   "chapterId": "demand-supply",
+   "topic": "supply curve",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "A supply curve usually slopes upward from left to right because a higher price:",
+   "options": [
+    "Always reduces the cost of raw materials to exactly zero",
+    "Encourages producers to supply a larger quantity",
+    "Forces every consumer to buy more of the good",
+    "Makes the good impossible to produce at all"
+   ],
+   "answer": 1,
+   "explanationMm": "ပထမ ဈေးမြင့်လာသောအခါ ထုတ်လုပ်သူများ အမြတ်ပိုရနိုင်သည်။ ထို့ကြောင့် ၎င်းတို့သည် ပမာဏပိုမို ရောင်းချလိုကြပြီး supply curve အပေါ်သို့ တက်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-97",
+   "chapterId": "demand-supply",
+   "topic": "extension of demand",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "If the price of mangoes falls and other things stay equal, there is usually:",
+   "options": [
+    "A shift of the whole demand curve far to the left",
+    "No change in quantity demanded at all",
+    "An increase in quantity demanded along the curve",
+    "A shift of the supply curve to the right"
+   ],
+   "answer": 2,
+   "explanationMm": "ပထမ ကိုယ်ပိုင်ဈေး ကျဆင်းခြင်းသည် demand curve တစ်ခုလုံး ရွေ့ခြင်း မဟုတ်ပါ။ Curve တစ်လျှောက် ရွေ့ပြီး quantity demanded တိုးလာသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-98",
+   "chapterId": "demand-supply",
+   "topic": "derived demand",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Demand for flour by bakeries is called derived demand because it depends on:",
+   "options": [
+    "The colour of the bakery building and its sign",
+    "The number of banks in the town centre",
+    "Weather in a country that does not trade",
+    "Demand for bread and other baked goods"
+   ],
+   "answer": 3,
+   "explanationMm": "ပထမ မုန့်ဆိုင်များသည် ဂျုံမှုန့်ကို သူ့ချည်း လိုချင်၍ မဟုတ်ပါ။ ပေါင်မုန့်နှင့် မုန့်များ ရောင်းချရန်အတွက် လိုအပ်သောကြောင့် derived demand ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-99",
+   "chapterId": "demand-supply",
+   "topic": "shortage adjustment",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "At a price where there is a shortage, market price will tend to:",
+   "options": [
+    "Rise, encouraging supply and discouraging demand",
+    "Fall until nobody wants the good",
+    "Stay fixed by the laws of nature",
+    "Become zero in every competitive market in the country"
+   ],
+   "answer": 0,
+   "explanationMm": "ပထမ shortage တွင် ဝယ်လိုအားက ရောင်းလိုအားထက် များသည်။ ဝယ်သူများ ယှဉ်ပြိုင်သောကြောင့် ဈေးတက်လာပြီး supply တိုးကာ demand လျော့နည်းလာသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-100",
+   "chapterId": "demand-supply",
+   "topic": "supply shifters",
+   "difficulty": 1,
+   "type": "mcq_multi",
+   "prompt": "Which TWO can shift the supply curve for rice to the right?",
+   "options": [
+    "A government subsidy to rice farmers",
+    "A severe drought destroying rice crops",
+    "Good weather giving a larger harvest",
+    "A rise in the price of rice itself"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanationMm": "ပထမ subsidy က ထုတ်လုပ်မှုကုန်ကျစရိတ်ကို လျော့နည်းစေပြီး ရာသီဥတုကောင်းခြင်းက အထွက်တိုးစေသည်။ နှစ်ခုစလုံးက supply ကို ညာဘက်သို့ ရွေ့စေသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-101",
+   "chapterId": "demand-supply",
+   "topic": "supply terminology",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "'Supply' and 'quantity supplied' mean exactly the same thing in economics.",
+   "answer": false,
+   "explanationMm": "ပထမ supply သည် ဈေးအမျိုးမျိုးတွင် ရောင်းလိုသော ပမာဏများ၏ ဆက်နွယ်မှုတစ်ခုလုံး ဖြစ်သည်။ Quantity supplied သည် ဈေးတစ်ခုတည်းတွင်ရှိသော ပမာဏသာ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-102",
+   "chapterId": "demand-supply",
+   "topic": "complements",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "Goods that are used together, such as a phone and its charger, are called _______.",
+   "answer": "complements",
+   "acceptedVariants": [
+    "Complements",
+    "complement",
+    "Complement"
+   ],
+   "explanationMm": "ပထမ ဖုန်းနှင့် အားသွင်းကြိုးကို အတူတကွ အသုံးပြုသည်။ ထိုကဲ့သို့ အတူသုံးသောပစ္စည်းများကို complements ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-103",
+   "chapterId": "demand-supply",
+   "topic": "equilibrium calculation",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "Demand is Qd = 100 - 2P and supply is Qs = 20 + 2P. What is the equilibrium price P?",
+   "answer": 20,
+   "tolerance": 0.01,
+   "explanationMm": "ပထမ equilibrium တွင် Qd = Qs ဖြစ်သောကြောင့် 100 − 2P = 20 + 2P ဖြစ်သည်။ 80 = 4P ဖြစ်သောကြောင့် P = 20 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-104",
+   "chapterId": "demand-supply",
+   "topic": "revenue calculation",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A seller lowers price to 1,600 kyat and sells 70 units. What is total revenue in kyat?",
+   "answer": 112000,
+   "tolerance": 1,
+   "explanationMm": "ပထမ total revenue = ဈေး × ရောင်းရပမာဏ ဖြစ်သည်။ 1,600 × 70 = 112,000 ကျပ် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-105",
+   "chapterId": "demand-supply",
+   "topic": "demand terms",
+   "difficulty": 1,
+   "type": "matching",
+   "prompt": "Match each demand term with its meaning.",
+   "pairs": [
+    [
+     "Substitute",
+     "Used instead of another good"
+    ],
+    [
+     "Complement",
+     "Used together with another good"
+    ],
+    [
+     "Normal good",
+     "Demand rises as income rises"
+    ],
+    [
+     "Inferior good",
+     "Demand falls as income rises"
+    ]
+   ],
+   "explanationMm": "ပထမ substitute သည် အစားထိုးသုံးပြီး complement သည် အတူသုံးသည်။ Normal good ၏ demand သည် ဝင်ငွေနှင့်အတူ တိုးပြီး inferior good ၏ demand သည် ဝင်ငွေတိုးလျှင် ကျဆင်းသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-106",
+   "chapterId": "demand-supply",
+   "topic": "subsidy",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Explain how a government subsidy to rice farmers could affect the price and quantity of rice, and give one possible cost of the policy.",
+   "modelAnswer": "A subsidy lowers farmers' effective costs, shifting supply to the right. Market price tends to fall and quantity traded tends to rise, helping consumers and farmers who sell more. However, the government must pay for the subsidy from taxes, and if it is poorly targeted some support may go to farmers who do not need it.",
+   "rubric": [
+    "Supply shifts right (costs fall)",
+    "Price falls",
+    "Quantity rises",
+    "Government/tax cost or targeting problem"
+   ],
+   "explanationMm": "ပထမ subsidy က လယ်သမားများ၏ ကုန်ကျစရိတ်ကို လျော့နည်းစေပြီး supply တိုးစေသည်။ ဈေးကျနိုင်ပြီး ပမာဏတိုးနိုင်သော်လည်း အစိုးရက အခွန်ငွေဖြင့် ပေးဆောင်ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-107",
+   "chapterId": "market",
+   "topic": "monopolistic competition",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Monopolistic competition is a market with:",
+   "options": [
+    "One seller of a product with no close substitutes at all",
+    "Many firms selling similar but differentiated products",
+    "Two firms that always charge the same price",
+    "No firms selling to consumers at all"
+   ],
+   "answer": 1,
+   "explanationMm": "ပထမ monopolistic competition တွင် လုပ်ငန်းများစွာ ရှိသည်။ ၎င်းတို့၏ ထုတ်ကုန်များသည် ဆင်တူသော်လည်း အမှတ်တံဆိပ် သို့မဟုတ် အရည်အသွေးဖြင့် ကွဲပြားသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-108",
+   "chapterId": "market",
+   "topic": "social cost",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Social cost is equal to:",
+   "options": [
+    "Private cost minus all external costs",
+    "The price paid by consumers only",
+    "Private cost plus external cost",
+    "Government tax revenue from a firm"
+   ],
+   "answer": 2,
+   "explanationMm": "ပထမ private cost သည် ထုတ်လုပ်သူ ပေးဆောင်ရသော ကုန်ကျစရိတ် ဖြစ်သည်။ အခြားသူများအပေါ် ကျရောက်သော external cost ကို ပေါင်းလျှင် social cost ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-109",
+   "chapterId": "market",
+   "topic": "merit good",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Education is often called a merit good because:",
+   "options": [
+    "Nobody benefits from going to school at all",
+    "It can only be sold by one private firm",
+    "Its price is always set by foreign governments",
+    "It brings benefits that people may undervalue"
+   ],
+   "answer": 3,
+   "explanationMm": "ပထမ ပညာရေးသည် ကျောင်းသားကိုယ်တိုင်နှင့် လူ့အဖွဲ့အစည်းကို အကျိုးပြုသည်။ လူများက ထိုအကျိုးကို လျှော့တွက်နိုင်သောကြောင့် merit good ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-110",
+   "chapterId": "market",
+   "topic": "elasticity determinants",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Demand for a basic necessity with few substitutes is usually:",
+   "options": [
+    "Price inelastic, so quantity changes little",
+    "Perfectly elastic at every possible price in the market",
+    "Unrelated to price in every situation",
+    "Always greater than supply at any price"
+   ],
+   "answer": 0,
+   "explanationMm": "ပထမ အခြေခံလိုအပ်ချက်ကို အစားထိုးရန် ခက်ခဲသည်။ ဈေးပြောင်းသော်လည်း ဝယ်ယူပမာဏ သိပ်မပြောင်းသောကြောင့် demand သည် inelastic ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-111",
+   "chapterId": "market",
+   "topic": "perfect competition",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which TWO are features of a perfectly competitive market?",
+   "options": [
+    "Many buyers and many sellers",
+    "One seller controlling the whole market",
+    "Identical products sold by firms",
+    "Very strong barriers stopping new firms"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanationMm": "ပထမ perfectly competitive market တွင် ဝယ်သူနှင့် ရောင်းသူ များစွာ ရှိသည်။ ထုတ်ကုန်များလည်း တူညီသောကြောင့် မည်သည့်လုပ်ငန်းကမျှ ဈေးကို ထိန်းချုပ်နိုင်ခြင်း မရှိပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-112",
+   "chapterId": "market",
+   "topic": "elastic demand",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "Demand is price elastic when the percentage change in quantity demanded is greater than the percentage change in price.",
+   "answer": true,
+   "explanationMm": "ပထမ ရာခိုင်နှုန်းနှစ်ခုကို နှိုင်းယှဉ်ရသည်။ Quantity demanded ၏ ရာခိုင်နှုန်းပြောင်းလဲမှုက ဈေးပြောင်းလဲမှုထက် ကြီးလျှင် demand သည် elastic ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-113",
+   "chapterId": "market",
+   "topic": "externality",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "A cost or benefit to a third party who is not part of a transaction is called an _______.",
+   "answer": "externality",
+   "acceptedVariants": [
+    "Externality"
+   ],
+   "explanationMm": "ပထမ ဝယ်သူနှင့် ရောင်းသူမဟုတ်သော တတိယလူအပေါ် သက်ရောက်မှုကို စဉ်းစားပါ။ ထိုကုန်ကျစရိတ် သို့မဟုတ် အကျိုးကို externality ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-114",
+   "chapterId": "market",
+   "topic": "elasticity calculation",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "Price rises from 100 to 120 kyat and quantity demanded falls from 500 to 400 units. What is price elasticity of demand (ignore the sign)?",
+   "answer": 1,
+   "tolerance": 0.01,
+   "explanationMm": "ပထမ ဈေးသည် 20 ÷ 100 × 100 = 20% တက်ပြီး ပမာဏသည် 100 ÷ 500 × 100 = 20% ကျသည်။ Elasticity = 20 ÷ 20 = 1 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-115",
+   "chapterId": "market",
+   "topic": "elasticity terms",
+   "difficulty": 1,
+   "type": "matching",
+   "prompt": "Match each elasticity term with its value.",
+   "pairs": [
+    [
+     "Elastic demand",
+     "Elasticity greater than 1"
+    ],
+    [
+     "Inelastic demand",
+     "Elasticity less than 1"
+    ],
+    [
+     "Unit elastic demand",
+     "Elasticity equal to 1"
+    ],
+    [
+     "Perfectly inelastic demand",
+     "Elasticity equal to 0"
+    ]
+   ],
+   "explanationMm": "ပထမ elasticity 1 ထက် ကြီးလျှင် elastic ဖြစ်ပြီး 1 ထက် နည်းလျှင် inelastic ဖြစ်သည်။ 1 နှင့် တူလျှင် unit elastic ဖြစ်ပြီး 0 ဖြစ်လျှင် perfectly inelastic ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-116",
+   "chapterId": "market",
+   "topic": "tax effect",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "Put these effects of a new tax on cigarettes in a sensible order.",
+   "options": [
+    "Quantity demanded of cigarettes falls",
+    "The government adds a tax on cigarettes",
+    "Harm to other people from smoking falls",
+    "The shop price of cigarettes rises"
+   ],
+   "answer": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "explanationMm": "ပထမ အစိုးရက အခွန်ကောက်သောအခါ ဆိုင်ဈေး တက်လာသည်။ ဝယ်ယူပမာဏ ကျဆင်းပြီး အခြားသူများအပေါ် ဆေးလိပ်ငွေ့၏ ထိခိုက်မှုလည်း လျော့နည်းလာသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-117",
+   "chapterId": "market",
+   "topic": "market concentration",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "Based on the data, this market is best described as:",
+   "passage": "In a town, three large shops sell 75% of all mobile phones. Many small stalls sell the remaining 25%, and the three large shops advertise heavily and watch each other's prices.",
+   "options": [
+    "A monopoly with only one seller",
+    "An oligopoly dominated by a few large firms",
+    "Perfect competition with many identical small firms",
+    "A market with no competition at all"
+   ],
+   "answer": 1,
+   "explanationMm": "ပထမ လုပ်ငန်းကြီးသုံးခုက ရောင်းအား၏ 75% ကို ထိန်းချုပ်ထားသည်။ လုပ်ငန်းအနည်းငယ်က ဈေးကွက်ကို လွှမ်းမိုးသောကြောင့် oligopoly ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-118",
+   "chapterId": "market",
+   "topic": "advertising",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Discuss one possible benefit and one possible cost of advertising for consumers.",
+   "modelAnswer": "Advertising can inform consumers about new products, prices and features, helping them choose and encouraging firms to compete. However, persuasive advertising may make people buy things they do not need, and its cost may be added to prices, so consumers may pay more.",
+   "rubric": [
+    "Benefit: information/choice/competition",
+    "Cost: persuasive buying",
+    "Cost added to prices",
+    "Balanced judgement"
+   ],
+   "explanationMm": "ပထမ ကြော်ငြာက ထုတ်ကုန်နှင့် ဈေးနှုန်းအချက်အလက်များ ပေးနိုင်သည်။ သို့သော် လူများကို မလိုအပ်သောပစ္စည်း ဝယ်စေနိုင်ပြီး ကြော်ငြာကုန်ကျစရိတ်က ဈေးကို မြင့်စေနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-119",
+   "chapterId": "money-banking",
+   "topic": "liquidity",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "The most liquid asset is:",
+   "options": [
+    "A house that takes months to sell",
+    "Land in a remote village area",
+    "Cash that can be spent immediately",
+    "A machine used in a factory"
+   ],
+   "answer": 2,
+   "explanationMm": "ပထမ liquidity ဆိုသည်မှာ ပစ္စည်းတစ်ခုကို ငွေအဖြစ် မည်မျှလွယ်ကူစွာ ပြောင်းနိုင်သည်ကို ဆိုလိုသည်။ လက်ငင်းငွေသားသည် ချက်ချင်းသုံးနိုင်သောကြောင့် အရည်အဖြစ်ဆုံး ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-120",
+   "chapterId": "money-banking",
+   "topic": "inflation and saving",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "If inflation is higher than the interest rate on savings, the real value of savings will usually:",
+   "options": [
+    "Rise quickly every year",
+    "Stay exactly the same forever",
+    "Double in a single month",
+    "Fall over time"
+   ],
+   "answer": 3,
+   "explanationMm": "ပထမ အတိုးရသော်လည်း ဈေးနှုန်းများ ပိုမြန်စွာ တက်နေသည်။ ထို့ကြောင့် စုဆောင်းငွေဖြင့် ဝယ်နိုင်သော ပမာဏ လျော့နည်းလာသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-121",
+   "chapterId": "money-banking",
+   "topic": "open market operations",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "If a central bank sells government securities to banks, it is usually trying to:",
+   "options": [
+    "Reduce money in the banking system",
+    "Increase the money supply very quickly",
+    "Make every commercial bank close down",
+    "Stop all trade with other countries"
+   ],
+   "answer": 0,
+   "explanationMm": "ပထမ ဘဏ်များက securities ဝယ်သောအခါ ငွေသည် ဗဟိုဘဏ်သို့ ရောက်သွားသည်။ ဘဏ်စနစ်ထဲရှိ ငွေလျော့နည်းသောကြောင့် ချေးငွေနှင့် သုံးစွဲမှု လျော့နည်းနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-122",
+   "chapterId": "money-banking",
+   "topic": "bank profit",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A commercial bank mainly earns profit from lending by:",
+   "options": [
+    "Printing new banknotes for its customers every single day",
+    "Charging borrowers more interest than it pays savers",
+    "Selling government land to foreign buyers",
+    "Collecting income tax for the government"
+   ],
+   "answer": 1,
+   "explanationMm": "ပထမ ဘဏ်သည် စုဆောင်းသူများကို အတိုးပေးသည်။ ချေးယူသူများထံမှ ပိုများသော အတိုးကောက်သောကြောင့် ကွာခြားချက်မှ အမြတ်ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-123",
+   "chapterId": "money-banking",
+   "topic": "causes of inflation",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which TWO can cause inflation?",
+   "options": [
+    "Demand rising faster than supply",
+    "Costs of production rising",
+    "Demand falling sharply in a recession",
+    "Productivity rising with stable costs"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanationMm": "ပထမ demand သည် supply ထက် မြန်စွာ တိုးလျှင် ဈေးတက်နိုင်သည်။ ထုတ်လုပ်မှုကုန်ကျစရိတ် တက်လျှင်လည်း လုပ်ငန်းများက ဈေးမြှင့်နိုင်သောကြောင့် inflation ဖြစ်နိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-124",
+   "chapterId": "money-banking",
+   "topic": "deflation",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "Deflation is a sustained fall in the general level of prices.",
+   "answer": true,
+   "explanationMm": "ပထမ inflation သည် ယေဘုယျဈေးနှုန်းများ ဆက်တိုက် တက်ခြင်းဖြစ်သည်။ Deflation သည် ၎င်းနှင့် ဆန့်ကျင်ဘက်ဖြစ်ပြီး ဈေးနှုန်းများ ဆက်တိုက် ကျဆင်းခြင်းဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-125",
+   "chapterId": "money-banking",
+   "topic": "central bank",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "A central bank usually lends money directly to households for everyday shopping.",
+   "answer": false,
+   "explanationMm": "ပထမ ဗဟိုဘဏ်သည် ငွေကြေးစနစ်နှင့် ဘဏ်များကို ကြီးကြပ်သည်။ အိမ်ထောင်စုများအတွက် နေ့စဉ်ချေးငွေများကို ပုံမှန်အားဖြင့် စီးပွားရေးဘဏ်များက ပေးသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-126",
+   "chapterId": "money-banking",
+   "topic": "principal",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "The original amount of money borrowed, before interest is added, is called the _______.",
+   "answer": "principal",
+   "acceptedVariants": [
+    "Principal"
+   ],
+   "explanationMm": "ပထမ ချေးယူသောငွေပမာဏကိုယ်တိုင်ကို စဉ်းစားပါ။ အတိုးမပေါင်းမီ ထိုပမာဏကို principal ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-127",
+   "chapterId": "money-banking",
+   "topic": "compound interest",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "Using compound interest, how much interest in kyat is earned on 1,000,000 kyat at 10% per year for 2 years?",
+   "answer": 210000,
+   "tolerance": 1,
+   "explanationMm": "ပထမ တစ်နှစ်အကြာတွင် 1,000,000 × 1.10 = 1,100,000 ကျပ် ဖြစ်သည်။ နှစ်နှစ်အကြာတွင် 1,100,000 × 1.10 = 1,210,000 ကျပ် ဖြစ်သောကြောင့် အတိုးမှာ 210,000 ကျပ် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-128",
+   "chapterId": "money-banking",
+   "topic": "real interest rate",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "The nominal interest rate is 12% and inflation is 5%. What is the approximate real interest rate (%)?",
+   "answer": 7,
+   "tolerance": 0.1,
+   "explanationMm": "ပထမ real interest rate ≈ nominal rate − inflation rate ဖြစ်သည်။ 12 − 5 = 7% ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-129",
+   "chapterId": "money-banking",
+   "topic": "demand-pull inflation",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "Put these steps in demand-pull inflation in a sensible order.",
+   "options": [
+    "Prices rise across many goods",
+    "Household incomes and spending rise",
+    "Demand grows faster than supply",
+    "Shortages appear in some markets"
+   ],
+   "answer": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "explanationMm": "ပထမ ဝင်ငွေနှင့် သုံးစွဲမှု တိုးလာသောအခါ demand သည် supply ထက် မြန်စွာ တိုးသည်။ ပစ္စည်းပြတ်လပ်မှုများ ဖြစ်လာပြီး ဈေးနှုန်းများ တက်လာသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-130",
+   "chapterId": "money-banking",
+   "topic": "savings and inflation",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Based on the passage, the saver's money is:",
+   "passage": "A saver earns 6% interest in a year. During the same year, the general level of prices rises by 9%.",
+   "options": [
+    "Gaining real value quickly",
+    "Exactly keeping its real value",
+    "Losing real value",
+    "Doubling in real value"
+   ],
+   "answer": 2,
+   "explanationMm": "ပထမ စုဆောင်းငွေသည် 6% တိုးသော်လည်း ဈေးနှုန်းများသည် 9% တက်သည်။ ဝယ်နိုင်စွမ်း လျော့နည်းသောကြောင့် real value ကျဆင်းသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-131",
+   "chapterId": "trade",
+   "topic": "absolute advantage",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A country has an absolute advantage in a good when it can:",
+   "options": [
+    "Sell it only to its own citizens at home",
+    "Ban imports of it from every other country",
+    "Produce it without using any resources at all, ever",
+    "Produce it using fewer resources than another country"
+   ],
+   "answer": 3,
+   "explanationMm": "ပထမ absolute advantage သည် ထုတ်လုပ်မှုစွမ်းရည်ကို နှိုင်းယှဉ်ခြင်းဖြစ်သည်။ အရင်းအမြစ် ပိုနည်းစွာ သုံးပြီး ထုတ်လုပ်နိုင်သောနိုင်ငံက absolute advantage ရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-132",
+   "chapterId": "trade",
+   "topic": "embargo",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "An embargo is:",
+   "options": [
+    "A complete ban on trade in a good or with a country",
+    "A tax added to the price of imported goods from abroad",
+    "A limit on the quantity of imports allowed",
+    "Money paid to help domestic producers"
+   ],
+   "answer": 0,
+   "explanationMm": "ပထမ tariff သည် အခွန်ဖြစ်ပြီး quota သည် ပမာဏကန့်သတ်ချက်ဖြစ်သည်။ Embargo သည် ကုန်သွယ်မှုကို လုံးဝ တားမြစ်ခြင်းဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-133",
+   "chapterId": "trade",
+   "topic": "depreciation and imports",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "If a country's currency depreciates, imports into that country usually become:",
+   "options": [
+    "Cheaper in domestic currency",
+    "More expensive in domestic currency",
+    "Free of all transport and insurance costs",
+    "Impossible to buy at any price"
+   ],
+   "answer": 1,
+   "explanationMm": "ပထမ ငွေကြေးတန်ဖိုး ကျဆင်းသောအခါ နိုင်ငံခြားငွေတစ်ယူနစ်ဝယ်ရန် ပြည်တွင်းငွေ ပိုလိုအပ်သည်။ ထို့ကြောင့် သွင်းကုန်ဈေးများ ပြည်တွင်းငွေဖြင့် ပိုမြင့်လာသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-134",
+   "chapterId": "trade",
+   "topic": "terms of trade",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "A country's terms of trade improve when:",
+   "options": [
+    "Import prices rise sharply relative to export prices",
+    "All trade with other countries stops",
+    "Export prices rise relative to import prices",
+    "Its currency is abolished completely"
+   ],
+   "answer": 2,
+   "explanationMm": "ပထမ terms of trade သည် ပို့ကုန်ဈေးနှင့် သွင်းကုန်ဈေး၏ အချိုးဖြစ်သည်။ ပို့ကုန်ဈေးသည် သွင်းကုန်ဈေးထက် ပိုတက်လျှင် terms of trade ကောင်းမွန်လာသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-135",
+   "chapterId": "trade",
+   "topic": "benefits of trade",
+   "difficulty": 1,
+   "type": "mcq_multi",
+   "prompt": "Which TWO are possible benefits of international trade?",
+   "options": [
+    "Wider choice of goods for consumers",
+    "Scarcity disappears completely forever",
+    "Firms can sell to larger markets",
+    "Unemployment becomes impossible"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanationMm": "ပထမ ကုန်သွယ်မှုက စားသုံးသူများအတွက် ရွေးချယ်စရာ ပိုများစေသည်။ လုပ်ငန်းများလည်း ပိုကြီးသော ဈေးကွက်သို့ ရောင်းချနိုင်သော်လည်း scarcity နှင့် unemployment လုံးဝ ပျောက်မသွားပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-136",
+   "chapterId": "trade",
+   "topic": "free trade",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "Free trade means trade without tariffs, quotas or similar restrictions.",
+   "answer": true,
+   "explanationMm": "ပထမ free trade တွင် အခွန်၊ ပမာဏကန့်သတ်ချက်စသော ကန့်သတ်ချက်များ မရှိပါ။ ကုန်ပစ္စည်းများသည် နိုင်ငံများအကြား လွတ်လပ်စွာ ရွေ့ပြောင်းနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-137",
+   "chapterId": "trade",
+   "topic": "dumping",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "Selling goods abroad at a price below their cost of production is called _______.",
+   "answer": "dumping",
+   "acceptedVariants": [
+    "Dumping"
+   ],
+   "explanationMm": "ပထမ လုပ်ငန်းတစ်ခုသည် နိုင်ငံခြားဈေးကွက်တွင် ထုတ်လုပ်မှုကုန်ကျစရိတ်အောက် ဈေးဖြင့် ရောင်းချနိုင်သည်။ ထိုလုပ်ရပ်ကို dumping ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-138",
+   "chapterId": "trade",
+   "topic": "exchange conversion",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "In an example, 1 US dollar exchanges for 2,100 kyat. How many kyat are 50 US dollars worth?",
+   "answer": 105000,
+   "tolerance": 1,
+   "explanationMm": "ပထမ ဒေါ်လာပမာဏကို ငွေလဲနှုန်းဖြင့် မြှောက်ရသည်။ 50 × 2,100 = 105,000 ကျပ် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-139",
+   "chapterId": "trade",
+   "topic": "trade policy terms",
+   "difficulty": 1,
+   "type": "matching",
+   "prompt": "Match each trade policy with its meaning.",
+   "pairs": [
+    [
+     "Tariff",
+     "Tax on imported goods"
+    ],
+    [
+     "Quota",
+     "Limit on import quantity"
+    ],
+    [
+     "Embargo",
+     "Complete ban on trade"
+    ],
+    [
+     "Subsidy",
+     "Payment to help producers"
+    ]
+   ],
+   "explanationMm": "ပထမ tariff သည် သွင်းကုန်အခွန်ဖြစ်ပြီး quota သည် ပမာဏကန့်သတ်ချက်ဖြစ်သည်။ Embargo သည် လုံးဝတားမြစ်ခြင်းဖြစ်ပြီး subsidy သည် ထုတ်လုပ်သူများကို ကူညီသောငွေ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-140",
+   "chapterId": "trade",
+   "topic": "export process",
+   "difficulty": 1,
+   "type": "ordering",
+   "prompt": "Put these steps for exporting goods in a sensible order.",
+   "options": [
+    "Goods are shipped to the foreign buyer",
+    "Goods are produced and packed",
+    "Customs checks the export documents",
+    "Goods are transported to the port"
+   ],
+   "answer": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "explanationMm": "ပထမ ကုန်ပစ္စည်းများကို ထုတ်လုပ်ပြီး ထုပ်ပိုးရသည်။ ထို့နောက် ဆိပ်ကမ်းသို့ ပို့ဆောင်ကာ အကောက်ခွန်စစ်ဆေးပြီးမှ နိုင်ငံခြားဝယ်သူထံ တင်ပို့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-141",
+   "chapterId": "trade",
+   "topic": "trade balance data",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Based on the passage, what is most likely to happen to the trade balance?",
+   "passage": "A country imports most of its fuel and exports rice and garments. World fuel prices rise sharply, while the value of its rice and garment exports stays about the same.",
+   "options": [
+    "It will improve because imports cost much more",
+    "It must become exactly zero at once",
+    "It cannot change when prices change",
+    "It will worsen because import spending rises"
+   ],
+   "answer": 3,
+   "explanationMm": "ပထမ လောင်စာသွင်းကုန်ကုန်ကျစရိတ် တက်လာသော်လည်း ပို့ကုန်ဝင်ငွေ မပြောင်းပါ။ သွင်းကုန်တန်ဖိုးက ပို့ကုန်ထက် ပိုများလာသောကြောင့် trade balance ဆိုးရွားလာသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-142",
+   "chapterId": "trade",
+   "topic": "depreciation effects",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Explain how a depreciation of the kyat could affect exporters, importers and consumers in Myanmar.",
+   "modelAnswer": "A depreciation makes Myanmar's exports cheaper in foreign currency, so exporters may sell more and earn more kyat. Imports become more expensive in kyat, raising costs for importers and prices for consumers, especially for fuel and imported goods. The overall effect depends on how much quantities respond.",
+   "rubric": [
+    "Exports cheaper abroad / exporters gain",
+    "Imports more expensive in kyat",
+    "Consumer prices may rise",
+    "Depends on quantity response"
+   ],
+   "explanationMm": "ပထမ ကျပ်ငွေတန်ဖိုး ကျဆင်းလျှင် ပို့ကုန်များ နိုင်ငံခြားငွေဖြင့် ဈေးသက်သာလာသည်။ သို့သော် သွင်းကုန်များ ကျပ်ငွေဖြင့် ဈေးမြင့်လာပြီး စားသုံးသူဈေးများ တက်နိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-143",
+   "chapterId": "development",
+   "topic": "HDI",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "The Human Development Index (HDI) combines measures of:",
+   "options": [
+    "Health, education and income",
+    "Only exports, imports and tariffs",
+    "Rainfall, temperature and soil quality",
+    "Population, land area and coastline"
+   ],
+   "answer": 0,
+   "explanationMm": "ပထမ HDI သည် ဖွံ့ဖြိုးမှုကို ဝင်ငွေတစ်ခုတည်းဖြင့် မတိုင်းပါ။ ကျန်းမာရေး၊ ပညာရေးနှင့် ဝင်ငွေတို့ကို ပေါင်းစပ်တိုင်းတာသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-144",
+   "chapterId": "development",
+   "topic": "frictional unemployment",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Frictional unemployment occurs when people are:",
+   "options": [
+    "Replaced permanently by new machines",
+    "Between jobs and searching for new work",
+    "Out of work because total demand has fallen",
+    "Working only in a particular season"
+   ],
+   "answer": 1,
+   "explanationMm": "ပထမ လူများသည် အလုပ်တစ်ခုမှ နောက်တစ်ခုသို့ ပြောင်းရွှေ့စဉ် ခဏတာ အလုပ်မရှိဖြစ်နိုင်သည်။ ထိုအလုပ်လက်မဲ့မှုကို frictional unemployment ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-145",
+   "chapterId": "development",
+   "topic": "supply-side policy",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Which is a supply-side policy to raise long-run growth?",
+   "options": [
+    "Raising taxes to cut all spending",
+    "Banning firms from investing",
+    "Training workers in new skills",
+    "Reducing the quality of roads"
+   ],
+   "answer": 2,
+   "explanationMm": "ပထမ supply-side policy သည် ထုတ်လုပ်မှုစွမ်းရည်ကို တိုးမြှင့်ရန် ရည်ရွယ်သည်။ အလုပ်သမားများကို ကျွမ်းကျင်မှုသင်ကြားပေးခြင်းက ထုတ်လုပ်နိုင်စွမ်းကို တိုးစေသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-146",
+   "chapterId": "development",
+   "topic": "poverty cycle",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "In a poverty cycle, low income can lead to low saving, which leads to:",
+   "options": [
+    "High investment and rapid growth at once",
+    "No need for education or health care",
+    "A large trade surplus every year",
+    "Low investment and low future income"
+   ],
+   "answer": 3,
+   "explanationMm": "ပထမ ဝင်ငွေနည်းသောအခါ စုဆောင်းငွေ နည်းသည်။ ရင်းနှီးမြှုပ်နှံမှု နည်းသောကြောင့် ထုတ်လုပ်မှုနှင့် အနာဂတ်ဝင်ငွေလည်း နည်းနေနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-147",
+   "chapterId": "development",
+   "topic": "real GDP",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Real GDP is GDP adjusted to remove the effect of:",
+   "options": [
+    "Changes in the general price level",
+    "Changes in population size only",
+    "Trade with other countries",
+    "Government spending and taxation"
+   ],
+   "answer": 0,
+   "explanationMm": "ပထမ nominal GDP သည် ဈေးတက်ခြင်းကြောင့်လည်း တိုးနိုင်သည်။ Real GDP သည် ဈေးနှုန်းပြောင်းလဲမှုကို ဖယ်ရှားပြီး ထုတ်လုပ်မှုပမာဏ ပြောင်းလဲမှုကို ပြသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-148",
+   "chapterId": "development",
+   "topic": "supply-side policies",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which TWO are supply-side policies?",
+   "options": [
+    "Improving roads and electricity supply",
+    "Cutting spending on worker training",
+    "Providing training for new skills",
+    "Making it harder for firms to invest"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanationMm": "ပထမ လမ်းနှင့် လျှပ်စစ်ကောင်းမွန်ခြင်းက လုပ်ငန်းများ၏ ကုန်ကျစရိတ်ကို လျော့နည်းစေသည်။ ကျွမ်းကျင်မှုသင်ကြားပေးခြင်းက အလုပ်သမားထုတ်လုပ်နိုင်စွမ်းကို တိုးစေသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-149",
+   "chapterId": "development",
+   "topic": "growth and inequality",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "Economic growth always reduces income inequality in a country.",
+   "answer": false,
+   "explanationMm": "ပထမ စီးပွားရေးတိုးတက်မှုက ပျမ်းမျှဝင်ငွေကို တိုးစေနိုင်သည်။ သို့သော် အကျိုးအမြတ်များကို လူအနည်းငယ်ကသာ ရရှိလျှင် ဝင်ငွေမညီမျှမှု တိုးလာနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-150",
+   "chapterId": "development",
+   "topic": "underemployment",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "People who work fewer hours than they want, or in jobs below their skills, are said to face _______.",
+   "answer": "underemployment",
+   "acceptedVariants": [
+    "Underemployment"
+   ],
+   "explanationMm": "ပထမ လူတစ်ဦးသည် အလုပ်ရှိသော်လည်း လိုချင်သောအချိန်ထက် နည်းစွာ လုပ်ရနိုင်သည်။ ကျွမ်းကျင်မှုအောက် အလုပ်လုပ်ရခြင်းကိုလည်း underemployment ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-151",
+   "chapterId": "development",
+   "topic": "unemployment rate",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A labour force has 2,000,000 people and 160,000 are unemployed. What is the unemployment rate (%)?",
+   "answer": 8,
+   "tolerance": 0.1,
+   "explanationMm": "ပထမ unemployment rate = အလုပ်လက်မဲ့ဦးရေ ÷ labour force × 100 ဖြစ်သည်။ 160,000 ÷ 2,000,000 × 100 = 8% ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-152",
+   "chapterId": "development",
+   "topic": "unemployment types",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each type of unemployment with its cause.",
+   "pairs": [
+    [
+     "Frictional",
+     "People between jobs"
+    ],
+    [
+     "Structural",
+     "Skills no longer needed"
+    ],
+    [
+     "Cyclical",
+     "Total demand falls in recession"
+    ],
+    [
+     "Seasonal",
+     "Work only at certain times of year"
+    ]
+   ],
+   "explanationMm": "ပထမ frictional သည် အလုပ်ပြောင်းစဉ် ဖြစ်ပြီး structural သည် ကျွမ်းကျင်မှု မလိုအပ်တော့သောကြောင့် ဖြစ်သည်။ Cyclical သည် demand ကျဆင်းမှုကြောင့်ဖြစ်ပြီး seasonal သည် ရာသီအလိုက် အလုပ်ကြောင့် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-153",
+   "chapterId": "development",
+   "topic": "growth and development",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Based on the passage, which conclusion about growth and development is best supported?",
+   "passage": "Over ten years, a country's GDP per person rose by 30%. In the same period, income inequality widened, air pollution in cities worsened, and rural clinics reported shortages of staff.",
+   "options": [
+    "Growth guarantees development for everyone in society",
+    "Growth alone does not guarantee wider development",
+    "GDP per person must have fallen",
+    "Pollution always improves living standards"
+   ],
+   "answer": 1,
+   "explanationMm": "ပထမ GDP per person တိုးလာသော်လည်း မညီမျှမှု၊ လေထုညစ်ညမ်းမှုနှင့် ကျန်းမာရေးပြဿနာများ ရှိသည်။ ထို့ကြောင့် တိုးတက်မှုတစ်ခုတည်းက ဖွံ့ဖြိုးမှုကို အာမမခံနိုင်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-eco-154",
+   "chapterId": "development",
+   "topic": "education and growth",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Explain how better education can raise long-run economic growth and development.",
+   "modelAnswer": "Better education raises workers' skills and productivity, so firms can produce more and better goods and adopt new technology. Higher incomes can improve health and living standards, and educated citizens can make better decisions. Benefits take time and need jobs and good-quality teaching.",
+   "rubric": [
+    "Skills and productivity rise",
+    "Technology adoption / better output",
+    "Income, health and living standards",
+    "Time, job availability or quality condition"
+   ],
+   "explanationMm": "ပထမ ပညာရေးကောင်းမွန်ခြင်းက ကျွမ်းကျင်မှုနှင့် ထုတ်လုပ်နိုင်စွမ်းကို တိုးစေသည်။ ဝင်ငွေတိုးလာသောအခါ ကျန်းမာရေးနှင့် လူနေမှုအဆင့်အတန်းလည်း ကောင်းမွန်လာနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
   }
  ],
  "mocks": [
@@ -1711,6 +2725,53 @@
     "g12-eco-81",
     "g12-eco-04",
     "g12-eco-15"
+   ]
+  },
+  {
+   "id": "g12-eco-mock-4",
+   "title": "Grade 12 Economics Mock Exam 4 (own-written) — Exam-Style (own-written)",
+   "durationMinutes": 180,
+   "questionIds": [
+    "g12-eco-10",
+    "g12-eco-16",
+    "g12-eco-114",
+    "g12-eco-02",
+    "g12-eco-06",
+    "g12-eco-11",
+    "g12-eco-136",
+    "g12-eco-118",
+    "g12-eco-23",
+    "g12-eco-14",
+    "g12-eco-21",
+    "g12-eco-08",
+    "g12-eco-108",
+    "g12-eco-13",
+    "g12-eco-130",
+    "g12-eco-153",
+    "g12-eco-141",
+    "g12-eco-111",
+    "g12-eco-105",
+    "g12-eco-20",
+    "g12-eco-144",
+    "g12-eco-133",
+    "g12-eco-116",
+    "g12-eco-99",
+    "g12-eco-121",
+    "g12-eco-154",
+    "g12-eco-22",
+    "g12-eco-18",
+    "g12-eco-102",
+    "g12-eco-119",
+    "g12-eco-151",
+    "g12-eco-09",
+    "g12-eco-109",
+    "g12-eco-100",
+    "g12-eco-125",
+    "g12-eco-143",
+    "g12-eco-132",
+    "g12-eco-113",
+    "g12-eco-95",
+    "g12-eco-129"
    ]
   }
  ]

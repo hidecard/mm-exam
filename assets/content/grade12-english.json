@@ -3,7 +3,7 @@
  "track": "grade12",
  "subject": "English",
  "subjectMm": "အင်္ဂလိပ်စာ",
- "version": 2,
+ "version": 3,
  "chapters": [
   {
    "id": "g12-en-ch-grammar",
@@ -2187,6 +2187,1053 @@
     "A reason for liking the season is included",
     "Spelling and sentence structure are mostly correct"
    ]
+  },
+  {
+   "id": "g12-en-125",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "main idea",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What is the main idea of the rain-gauge passage?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ကျောင်းသားများ ကိုယ်တိုင်လုပ်သော မိုးရေတိုင်းကိရိယာဖြင့် စနစ်တကျ မှတ်တမ်းတင်ပုံကို အဓိကဖော်ပြသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Students used a simple homemade gauge to record rainfall carefully.",
+    "Plastic bottles and rulers are expensive tools for science projects.",
+    "The heaviest rain of the year always falls in the second week.",
+    "School fairs should only display instruments bought from shops."
+   ],
+   "answer": 0,
+   "passage": "For their science project, four students built a simple rain gauge from a clear plastic bottle and a ruler. They placed it in an open part of the school garden, away from trees and roofs. Every morning for a month, one student recorded the water level and emptied the bottle. Their chart showed that the heaviest rain fell during the second week. At the school fair, visitors were surprised that such a cheap instrument could produce careful, useful records."
+  },
+  {
+   "id": "g12-en-126",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "supporting detail",
+   "difficulty": 1,
+   "type": "passage_set",
+   "prompt": "Where did the students place the rain gauge?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — သစ်ပင်နှင့် အမိုးများနှင့် ဝေးသော ကျောင်းဥယျာဉ်၏ ပွင့်လင်းသောနေရာတွင် ထားခဲ့သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Under the tallest tree beside the school garden fence",
+    "In an open part of the school garden, away from trees and roofs",
+    "On the roof of the classroom nearest the science laboratory",
+    "Inside a clear plastic bottle kept in the school office"
+   ],
+   "answer": 1,
+   "passage": "For their science project, four students built a simple rain gauge from a clear plastic bottle and a ruler. They placed it in an open part of the school garden, away from trees and roofs. Every morning for a month, one student recorded the water level and emptied the bottle. Their chart showed that the heaviest rain fell during the second week. At the school fair, visitors were surprised that such a cheap instrument could produce careful, useful records."
+  },
+  {
+   "id": "g12-en-127",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "inference",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What can we infer about Daw Khin from the pump passage?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — သူမသည် လက်တွေ့ကျပြီး လူငယ်များကိုပါ သင်ပေးခဲ့သောကြောင့် ထိုသို့ ကောက်ချက်ချနိုင်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "She prefers walking to the river before sunrise every day.",
+    "She had never repaired any machine before that morning.",
+    "She is practical and willing to teach others her skills.",
+    "She believes teenagers should not help with village work."
+   ],
+   "answer": 2,
+   "passage": "When the village hand pump broke, families had to walk to the river before sunrise. Daw Khin, who had once worked as a mechanic's assistant, opened the pump and found a worn rubber seal. She cut a replacement from an old bicycle inner tube, fitted it with the help of two teenagers, and showed them how to check the bolts each month. Within an hour, clean water was flowing again, and the village had two new young pump-keepers."
+  },
+  {
+   "id": "g12-en-128",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "vocabulary in context",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "In the pump passage, 'worn' most nearly means:",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ကြာရှည်သုံးစွဲမှုကြောင့် ပျက်စီးနေသော ရာဘာကွင်းကို ဆိုလိုသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "decorated with paint",
+    "hidden under water",
+    "made of strong metal",
+    "damaged by long use"
+   ],
+   "answer": 3,
+   "passage": "When the village hand pump broke, families had to walk to the river before sunrise. Daw Khin, who had once worked as a mechanic's assistant, opened the pump and found a worn rubber seal. She cut a replacement from an old bicycle inner tube, fitted it with the help of two teenagers, and showed them how to check the bolts each month. Within an hour, clean water was flowing again, and the village had two new young pump-keepers."
+  },
+  {
+   "id": "g12-en-129",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "main idea",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What is the main idea of the bee passage?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ပျားများသည် ပန်းရှိရာနေရာကို အကလှုပ်ရှားမှုဖြင့် အခြားပျားများအား အသိပေးပုံကို ဖော်ပြသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Bees use movements to tell other bees where flowers are.",
+    "Worker bees prefer nectar from flowers near the honeycomb.",
+    "The sun is the only guide bees use when searching for food.",
+    "Honeycomb patterns are built by bees returning from flowers."
+   ],
+   "answer": 0,
+   "passage": "Bees communicate the location of flowers through movement. When a worker bee finds a rich source of nectar, she returns to the hive and performs a pattern of turns on the honeycomb. The direction of her movement relates to the position of the sun, and the length of the dance suggests distance. Other bees follow her closely, then fly out and search in the indicated area. In this way, one bee's discovery can guide many others to food."
+  },
+  {
+   "id": "g12-en-130",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "supporting detail",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "According to the bee passage, what does the length of the dance suggest?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အကအချိန်ကြာမြင့်မှုက အစာရှိရာသို့ အကွာအဝေးကို ညွှန်ပြသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "The number of bees inside the hive",
+    "The distance to the source of nectar",
+    "The colour of the flowers outside",
+    "The position of the sun at sunset"
+   ],
+   "answer": 1,
+   "passage": "Bees communicate the location of flowers through movement. When a worker bee finds a rich source of nectar, she returns to the hive and performs a pattern of turns on the honeycomb. The direction of her movement relates to the position of the sun, and the length of the dance suggests distance. Other bees follow her closely, then fly out and search in the indicated area. In this way, one bee's discovery can guide many others to food."
+  },
+  {
+   "id": "g12-en-131",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "main idea",
+   "difficulty": 1,
+   "type": "passage_set",
+   "prompt": "What is the main idea of the umbrella story?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ဘတ်စ်ကားဂိတ်တွင် မေးမြန်း၍ ပျောက်သောထီးကို ပြန်ရပုံက အဓိကအချက်ဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Bus drivers should call out every stop on crowded routes daily.",
+    "Lost-property cupboards contain gloves, books, and lunch boxes.",
+    "Thiri recovered her lost umbrella by asking at the bus station.",
+    "Wooden-handled umbrellas are easier to describe than blue ones."
+   ],
+   "answer": 2,
+   "passage": "Thiri lost her umbrella on a crowded bus, but she remembered the driver had called out the market stop as she got off. She returned to the bus station the next morning and described the blue umbrella with a wooden handle. The clerk smiled and brought it from a cupboard of lost property, where gloves, books, and lunch boxes waited for their owners. Thiri thanked him and promised herself to check her seat before leaving any bus again."
+  },
+  {
+   "id": "g12-en-132",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "inference",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "Why did Thiri go to the bus station the next morning?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ပျောက်ဆုံးပစ္စည်းအဖြစ် အပ်ထားမည်ဟု မျှော်လင့်၍ သွားခဲ့ခြင်းဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "She wanted to buy a blue umbrella with a wooden handle there.",
+    "The driver had invited her to visit the market stop with him.",
+    "She had left her gloves and lunch box in the station cupboard.",
+    "She hoped her umbrella had been handed in as lost property."
+   ],
+   "answer": 3,
+   "passage": "Thiri lost her umbrella on a crowded bus, but she remembered the driver had called out the market stop as she got off. She returned to the bus station the next morning and described the blue umbrella with a wooden handle. The clerk smiled and brought it from a cupboard of lost property, where gloves, books, and lunch boxes waited for their owners. Thiri thanked him and promised herself to check her seat before leaving any bus again."
+  },
+  {
+   "id": "g12-en-133",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "author's purpose",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What is the main purpose of the compost passage?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — မြေဆွေးပြုလုပ်နည်းကို အဆင့်ဆင့် ရှင်းပြရန် ရေးထားသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "To explain how to make compost for garden plants.",
+    "To persuade readers to stop eating vegetables and meat.",
+    "To describe why dry leaves smell earthy after several months.",
+    "To compare shaded corners with sunny parts of a garden."
+   ],
+   "answer": 0,
+   "passage": "To make compost, collect vegetable peelings, dry leaves, and a little soil in a shaded corner. Keep the pile damp, but not soaking wet, and turn it with a fork every week so air can enter. Avoid adding meat or oily food, which attract pests and slow the process. After several months the mixture becomes dark, crumbly, and earthy-smelling. Spread this compost around plants to improve the soil and help it hold water during dry weeks."
+  },
+  {
+   "id": "g12-en-134",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "supporting detail",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "According to the compost passage, why should the pile be turned weekly?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — လေဝင်နိုင်ရန် အပတ်တိုင်း လှန်ပေးရမည်ဟု ဖော်ပြထားသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "So that pests are attracted to the pile",
+    "So that air can enter the mixture",
+    "So that the pile becomes soaking wet",
+    "So that meat and oil break down faster"
+   ],
+   "answer": 1,
+   "passage": "To make compost, collect vegetable peelings, dry leaves, and a little soil in a shaded corner. Keep the pile damp, but not soaking wet, and turn it with a fork every week so air can enter. Avoid adding meat or oily food, which attract pests and slow the process. After several months the mixture becomes dark, crumbly, and earthy-smelling. Spread this compost around plants to improve the soil and help it hold water during dry weeks."
+  },
+  {
+   "id": "g12-en-135",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "past continuous",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "While the students ___ in the hall, the lights suddenly went out.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အတိတ်တွင် ဆက်ဖြစ်နေသောလုပ်ဆောင်ချက်အတွက် were singing သုံးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "sings yesterday",
+    "has sing",
+    "were singing",
+    "sing tomorrow"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-136",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "second conditional",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "If I ___ a bicycle, I would cycle to school every morning.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — မဖြစ်သေးသောအခြေအနေအတွက် If + past simple, would + verb ပုံစံသုံးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "have yesterday",
+    "has",
+    "will has",
+    "had"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-137",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "passive voice",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "The new library ___ by the mayor next month.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အနာဂတ် passive အတွက် will be + past participle သုံးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "will be opened",
+    "opens yesterday",
+    "is open by",
+    "opened by will"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-138",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "superlative",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Mount Everest is the ___ mountain in the world.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အမြင့်ဆုံးဟု ဆိုရာတွင် the highest သုံးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "higher than",
+    "highest",
+    "most high than",
+    "highly"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-139",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "articles",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "She wants to become ___ engineer when she leaves school.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — engineer သည် သရသံဖြင့် စသောကြောင့် an သုံးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "a yesterday",
+    "the engineers",
+    "an",
+    "some engineer"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-140",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "prepositions of time",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "The examination begins ___ Monday morning at nine o'clock.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — နေ့ရက်ရှေ့တွင် on ကို သုံးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "in Monday",
+    "at Monday",
+    "by Monday morning o'clock",
+    "on"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-141",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "relative clauses",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "The book ___ cover is torn belongs to the school library.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ပိုင်ဆိုင်မှုကို ပြရာတွင် whose ကို သုံးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "whose",
+    "who yesterday",
+    "whom cover",
+    "which's"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-142",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "modals of advice",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "You have a fever. You ___ see a doctor as soon as possible.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အကြံပေးရာတွင် should + verb အခြေခံပုံစံ သုံးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "must yesterday",
+    "should",
+    "might to",
+    "can to"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-143",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "reported speech",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "She said, 'I will help you tomorrow.' She said that she ___ me the next day.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — Reported speech တွင် will သည် would ဖြစ်သွားသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "will helps",
+    "help yesterday",
+    "would help",
+    "would helped"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-144",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "gerunds",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "He avoided ___ the same mistake in the second test.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — avoid နောက်တွင် verb-ing ပုံစံ လိုက်ရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "make yesterday",
+    "to makes",
+    "made to",
+    "making"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-145",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "synonyms",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Choose the word closest in meaning to 'ancient'.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ancient ဆိုသည်မှာ အလွန်ရှေးကျသော ဟု အဓိပ္ပာယ်ရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "very old",
+    "very new and modern",
+    "very tall and narrow",
+    "very loud and sudden"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-146",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "antonyms",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Choose the opposite of 'brave'.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — brave ၏ ဆန့်ကျင်ဘက်မှာ cowardly ဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "courageous and bold",
+    "cowardly",
+    "careful and quiet",
+    "cheerful and friendly"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-147",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "word meaning",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A 'generous' person is one who ___ .",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — generous ဆိုသည်မှာ ရက်ရက်ရောရော ပေးကမ်းတတ်သူကို ဆိုလိုသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "keeps everything for himself always",
+    "speaks loudly in every meeting",
+    "gives freely to others",
+    "arrives late for every appointment"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-148",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "word meaning",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "To 'postpone' a meeting means to ___ .",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — postpone ဆိုသည်မှာ နောက်အချိန်သို့ ရွှေ့ဆိုင်းခြင်းဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "cancel it and never hold it again",
+    "hold it in a much larger room",
+    "announce it to every staff member",
+    "arrange it for a later time"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-149",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "word meaning",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Clean water is 'valuable' because it is ___ .",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — valuable ဆိုသည်မှာ အသုံးဝင်ပြီး အရေးကြီးသော ဟု အဓိပ္ပာယ်ရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "useful and important",
+    "easy to waste every day",
+    "difficult to see clearly",
+    "found only in deep wells"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-150",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "synonyms",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Choose the word closest in meaning to 'ordinary'.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ordinary ဆိုသည်မှာ ပုံမှန်ဖြစ်သော usual နှင့် အဓိပ္ပာယ်တူသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "extraordinary and rare",
+    "usual",
+    "expensive and fashionable",
+    "dangerous and forbidden"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-151",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "antonyms",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Choose the opposite of 'permanent'.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — permanent ၏ ဆန့်ကျင်ဘက်မှာ ယာယီဖြစ်သော temporary ဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "lasting for a long time",
+    "strong and unbreakable",
+    "temporary",
+    "official and well known"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-152",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "word meaning",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "The instructions were 'ambiguous', so students ___ .",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ambiguous ဆိုသည်မှာ အဓိပ္ပာယ်နှစ်မျိုး ကောက်ယူနိုင်ခြင်းကို ဆိုလိုသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "followed them without any difficulty at all",
+    "memorised them in a few minutes easily",
+    "translated them into three languages quickly",
+    "could understand them in two ways"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-153",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "punctuation",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Choose the correctly punctuated sentence about the trip.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အဖွင့်စကားစုနောက်တွင် ကော်မာထည့်ရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "After lunch, we visited the museum near the river.",
+    "After lunch we, visited the museum near the river.",
+    "After, lunch we visited, the museum near the river.",
+    "After lunch, we visited, the museum, near the river."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-154",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "topic sentence",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Which is the best topic sentence for a paragraph about planting trees at school?",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အဓိကအချက်ကို ခြုံငုံဖော်ပြသော ဝါကျက topic sentence အဖြစ် အကောင်းဆုံးဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Trees can grow very tall if they receive enough water daily.",
+    "Planting trees at school benefits students in several important ways.",
+    "Our school garden has a fence, a gate, and two water tanks.",
+    "Last year, one class planted a mango tree near the library."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-155",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "linking words",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "The road was flooded. ___, the bus arrived on time.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ဆန့်ကျင်ဘက်အခြေအနေကို ပြရာတွင် Nevertheless သုံးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Because of the flood yesterday",
+    "Therefore the road was flooded",
+    "Nevertheless",
+    "For example, the flooded road"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-156",
+   "chapterId": "g12-en-ch-cloze",
+   "topic": "cloze verb form",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Either the principal or the teachers ___ in the office now.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — nor နောက်ရှိ students နှင့် ကိုက်ညီအောင် are သုံးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "is yesterday",
+    "was absenting",
+    "be",
+    "are"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-157",
+   "chapterId": "g12-en-ch-cloze",
+   "topic": "cloze vocabulary",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "I was hungry, so I ate a bowl of ___ for lunch.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ဗိုက်ဆာသောကြောင့် စားနိုင်သောအရာ rice ကို ရွေးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "rice",
+    "water in a glass",
+    "music from the radio",
+    "homework in my bag"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-158",
+   "chapterId": "g12-en-ch-cloze",
+   "topic": "cloze prepositions",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "She succeeded ___ passing the entrance examination.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — succeed in + verb-ing ဟူသော ပုံစံကို သုံးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "on passing yesterday",
+    "in",
+    "at to pass",
+    "for pass"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-159",
+   "chapterId": "g12-en-ch-cloze",
+   "topic": "cloze prepositions",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "The cat jumped ___ the fence into the neighbour's garden. (Fill in one word meaning over.)",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ခြံစည်းရိုးအပေါ်မှ ကျော်သွားခြင်းကို over ဖြင့် ဖော်ပြသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "over",
+   "acceptedVariants": [
+    "Over"
+   ]
+  },
+  {
+   "id": "g12-en-160",
+   "chapterId": "g12-en-ch-cloze",
+   "topic": "cloze verb form",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "They ___ their grandparents every Sunday afternoon. (Fill in the correct form of 'visit'.)",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — they နှင့် present simple visit သုံးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "visit",
+   "acceptedVariants": [
+    "Visit"
+   ]
+  },
+  {
+   "id": "g12-en-161",
+   "chapterId": "g12-en-ch-cloze",
+   "topic": "cloze articles",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "I saw ___ interesting film about ocean animals last night.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — interesting သည် သရသံဖြင့် စသောကြောင့် an သုံးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "an",
+   "acceptedVariants": [
+    "An"
+   ]
+  },
+  {
+   "id": "g12-en-162",
+   "chapterId": "g12-en-ch-cloze",
+   "topic": "cloze conditionals",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "If you mix blue and yellow paint, you ___ green paint. (Fill in one word.)",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ယေဘုယျအမှန်တရားအတွက် present simple get သုံးရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "get",
+   "acceptedVariants": [
+    "make"
+   ]
+  },
+  {
+   "id": "g12-en-163",
+   "chapterId": "g12-en-ch-cloze",
+   "topic": "cloze vocabulary",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "At the museum, visitors can ___ about the history of our town. (Fill in one word.)",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — ပြတိုက်တွင် မြို့၏သမိုင်းအကြောင်း လေ့လာနိုင်သောကြောင့် learn သင့်တော်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "learn",
+   "acceptedVariants": [
+    "study"
+   ]
+  },
+  {
+   "id": "g12-en-164",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "verb forms",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "By next June, she ___ at this school for ten years. (teach)",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အနာဂတ်အချိန်တစ်ခုအထိ ပြီးစီးနေမည်ကို will have taught ဖြင့် ဖော်ပြသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "will have taught",
+   "acceptedVariants": [
+    "will have been teaching"
+   ]
+  },
+  {
+   "id": "g12-en-165",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "comparatives",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "This road is ___ than the old road to the village. (narrow)",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — narrow ၏ comparative မှာ narrower ဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "narrower",
+   "acceptedVariants": [
+    "more narrow"
+   ]
+  },
+  {
+   "id": "g12-en-166",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "antonyms",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "The opposite of 'early' is ______. (Fill in one word.)",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — early ၏ ဆန့်ကျင်ဘက်မှာ late ဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "late",
+   "acceptedVariants": [
+    "Late"
+   ]
+  },
+  {
+   "id": "g12-en-167",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "question tags",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: In 'She can swim, can't she?', the question tag is correct.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — မှန်သည်။ အပြုသဘောဝါကျနောက်တွင် အငြင်းသဘော tag လိုက်ရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "g12-en-168",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "synonyms",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: 'Rapid' and 'slow' have almost the same meaning.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — မှားသည်။ Rapid မှာ မြန်သော၊ slow မှာ နှေးသော ဟု ဆန့်ကျင်ဘက်ဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": false
+  },
+  {
+   "id": "g12-en-169",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "paragraphs",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: The main idea of a paragraph is often stated in its topic sentence.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — မှန်သည်။ Topic sentence သည် စာပိုဒ်၏ အဓိကအချက်ကို ဖော်ပြလေ့ရှိသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "g12-en-170",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "writing process",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: Revising a draft to fix spelling and punctuation improves a piece of writing.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — မှန်သည်။ စာလုံးပေါင်း စစ်ဆေးခြင်းသည် ကောင်းမွန်သော စာရေးသားမှု၏ အစိတ်အပိုင်းဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "g12-en-171",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "adjectives",
+   "difficulty": 1,
+   "type": "mcq_multi",
+   "prompt": "Which of these words are adjectives? Select all that apply.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — tall နှင့် wooden တို့သည် နာမ်ကို အထူးပြုသောကြောင့် adjective များဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "tall",
+    "quickly",
+    "wooden",
+    "sing"
+   ],
+   "answer": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": "g12-en-172",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "word groups",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Choose all the words related to health.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — doctor, medicine, exercise တို့သည် ကျန်းမာရေးနှင့် ဆက်စပ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "doctor",
+    "medicine",
+    "exercise",
+    "harbour"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "g12-en-173",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "good writing",
+   "difficulty": 3,
+   "type": "mcq_multi",
+   "prompt": "Which features make a paragraph clear and well organised? Select all that apply.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အဓိကအချက်တစ်ခုတည်း၊ ထောက်ခံအချက်နှင့် ချိတ်ဆက်စကားလုံးများက ရှင်းလင်းသောစာပိုဒ်ကို ဖြစ်စေသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "one main idea",
+    "supporting details",
+    "linking words",
+    "unrelated sentences"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "g12-en-174",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "synonyms",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each word with its synonym in this set.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — difficult=hard, polite=courteous, wealthy=rich, silent=quiet ဟု အဓိပ္ပာယ်တူသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "difficult",
+     "hard"
+    ],
+    [
+     "polite",
+     "courteous"
+    ],
+    [
+     "wealthy",
+     "rich"
+    ],
+    [
+     "silent",
+     "quiet"
+    ]
+   ]
+  },
+  {
+   "id": "g12-en-175",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "antonyms",
+   "difficulty": 1,
+   "type": "matching",
+   "prompt": "Match 'open, above, first, noisy' with their antonyms.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — open ၏ ဆန့်ကျင် closed, above ၏ ဆန့်ကျင် below, first ၏ ဆန့်ကျင် last, noisy ၏ ဆန့်ကျင် quiet ဖြစ်သည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "open",
+     "closed"
+    ],
+    [
+     "above",
+     "below"
+    ],
+    [
+     "first",
+     "last"
+    ],
+    [
+     "noisy",
+     "quiet"
+    ]
+   ]
+  },
+  {
+   "id": "g12-en-176",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "verb forms",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each verb with its past participle in this set.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — break-broken, choose-chosen, drive-driven, write-written ဟု တွဲရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "break",
+     "broken"
+    ],
+    [
+     "choose",
+     "chosen"
+    ],
+    [
+     "drive",
+     "driven"
+    ],
+    [
+     "write",
+     "written"
+    ]
+   ]
+  },
+  {
+   "id": "g12-en-177",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "word order",
+   "difficulty": 1,
+   "type": "ordering",
+   "prompt": "Put the words in the correct order to make a sentence about the market.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — Subject၊ verb၊ object၊ place အစဉ်အတိုင်း စီရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "vegetables",
+    "My mother",
+    "at the morning market",
+    "buys"
+   ],
+   "answer": [
+    1,
+    3,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "g12-en-178",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "paragraph order",
+   "difficulty": 3,
+   "type": "ordering",
+   "prompt": "Put the sentences in the correct order to make a paragraph about a school trip.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အရင် စီစဉ်၊ ထို့နောက် သွား၊ လေ့လာပြီး နောက်ဆုံး ပြန်လာရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Finally, we returned to school and wrote about the trip.",
+    "First, our teacher booked a bus for the class visit.",
+    "Then, we explored the museum and asked many questions.",
+    "Next, we travelled to the museum early in the morning."
+   ],
+   "answer": [
+    1,
+    3,
+    2,
+    0
+   ]
+  },
+  {
+   "id": "g12-en-179",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "essay steps",
+   "difficulty": 1,
+   "type": "ordering",
+   "prompt": "Put the summary-writing steps in the correct order.",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — အဓိကအချက်မှတ်၊ ကိုယ်ပိုင်စကားဖြင့်ရေး၊ အရှည်စစ်ပြီး နောက်ဆုံး ပြန်ဖတ်ရသည်။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Check the length and read it through",
+    "Read the passage and note main points",
+    "Write the summary in your own words",
+    "Remove opinions and minor details"
+   ],
+   "answer": [
+    1,
+    2,
+    3,
+    0
+   ]
+  },
+  {
+   "id": "g12-en-180",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "paragraph writing",
+   "difficulty": 2,
+   "type": "written",
+   "prompt": "Write a paragraph about how students can keep their school clean. (For self-checking only — this question is not auto-marked.)",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — နမူနာအဖြေနှင့် နှိုင်းယှဉ်၍ အဓိကအချက်၊ အစီအစဉ်နှင့် စာလုံးပေါင်းတို့ကို ကိုယ်တိုင်စစ်ဆေးပါ။ ဤမေးခွန်းသည် အလိုအလျောက် အမှတ်ပေးမည် မဟုတ်ပါ။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "modelAnswer": "Keeping our school clean is a responsibility shared by every student. We should throw rubbish into the bins provided and avoid writing on desks or walls. Each class can take turns sweeping its classroom and caring for the plants outside. When everyone does a small part, the school becomes a pleasant place to learn and visitors receive a good impression.",
+   "rubric": [
+    "Topic sentence states the main idea",
+    "At least three practical actions are described",
+    "Linking words connect the ideas",
+    "Sentences are complete and punctuated",
+    "Spelling is checked"
+   ]
+  },
+  {
+   "id": "g12-en-181",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "formal letter",
+   "difficulty": 2,
+   "type": "written",
+   "prompt": "Write a formal letter to your head teacher asking for permission to start a science club at school. (For self-checking only — this question is not auto-marked.)",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — နမူနာအဖြေနှင့် နှိုင်းယှဉ်၍ အဓိကအချက်၊ အစီအစဉ်နှင့် စာလုံးပေါင်းတို့ကို ကိုယ်တိုင်စစ်ဆေးပါ။ ဤမေးခွန်းသည် အလိုအလျောက် အမှတ်ပေးမည် မဟုတ်ပါ။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "modelAnswer": "Dear Head Teacher,\n\nI am writing to ask for permission to start a science club for students in Grades 10 to 12. The club would meet every Friday afternoon in the science room, where members could carry out simple experiments and prepare projects for the school fair. Our science teacher has kindly agreed to supervise the meetings. I believe the club would encourage students to enjoy science and to work together.\n\nI would be grateful for your permission and for any advice you may wish to give.\n\nYours faithfully,\nAye Chan",
+   "rubric": [
+    "Formal greeting and closing are used",
+    "Purpose of the letter is stated clearly",
+    "Meeting time, place, and supervision are mentioned",
+    "Polite formal language throughout",
+    "Paragraphs and punctuation are correct"
+   ]
+  },
+  {
+   "id": "g12-en-182",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "summary writing",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Read the passage and write a summary of about 60-80 words in your own words. (For self-checking only — this question is not auto-marked.)",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — နမူနာအဖြေနှင့် နှိုင်းယှဉ်၍ အဓိကအချက်၊ အစီအစဉ်နှင့် စာလုံးပေါင်းတို့ကို ကိုယ်တိုင်စစ်ဆေးပါ။ ဤမေးခွန်းသည် အလိုအလျောက် အမှတ်ပေးမည် မဟုတ်ပါ။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "modelAnswer": "A summary should state that the town planted shade trees along its main streets, that volunteers watered the young trees during the dry season, and that after three years the shaded streets were cooler and more pleasant for walkers and shopkeepers. It should be written in the student's own words, without copying whole sentences from the passage.",
+   "rubric": [
+    "All main points are included",
+    "Written in own words, not copied",
+    "About 60-80 words",
+    "No personal opinions added",
+    "Clear sentences and correct punctuation"
+   ],
+   "passage": "Three years ago, the town council planted shade trees along its main streets. Shopkeepers at first worried that the trees would hide their signs, but volunteers watered the young trees through two dry seasons and pruned them each year. Today the pavements are shaded at midday, walkers rest on benches beneath the branches, and shopkeepers say more customers stroll along the cooler streets. The council now plans to plant trees in two more neighbourhoods."
+  },
+  {
+   "id": "g12-en-183",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "opinion essay",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Write a short opinion essay: 'Every student should learn to swim.' Give reasons for your opinion. (For self-checking only — this question is not auto-marked.)",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — နမူနာအဖြေနှင့် နှိုင်းယှဉ်၍ အဓိကအချက်၊ အစီအစဉ်နှင့် စာလုံးပေါင်းတို့ကို ကိုယ်တိုင်စစ်ဆေးပါ။ ဤမေးခွန်းသည် အလိုအလျောက် အမှတ်ပေးမည် မဟုတ်ပါ။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "modelAnswer": "In my opinion, every student should learn to swim. First, swimming is a life-saving skill, especially in a country with many rivers and a long coastline. A student who can swim confidently is safer near water and may one day help someone else. Second, swimming is excellent exercise that strengthens the whole body without harming the joints. Finally, learning to swim teaches patience and courage, because progress comes step by step. For these reasons, schools should give every student the chance to learn this valuable skill.",
+   "rubric": [
+    "Clear opinion in the introduction",
+    "At least three reasons with support",
+    "Linking words such as first, second, finally",
+    "Conclusion restates the opinion",
+    "Grammar, spelling, and punctuation checked"
+   ]
+  },
+  {
+   "id": "g12-en-184",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "informal letter",
+   "difficulty": 1,
+   "type": "written",
+   "prompt": "Write a letter to a friend describing a school trip you enjoyed. (For self-checking only — this question is not auto-marked.)",
+   "explanationMm": "အဆင့် ၁ — မေးခွန်းက အတိအကျ တောင်းဆိုသောအချက်ကို အရင်ခွဲခြားပါ။ အဆင့် ၂ — နမူနာအဖြေနှင့် နှိုင်းယှဉ်၍ အဓိကအချက်၊ အစီအစဉ်နှင့် စာလုံးပေါင်းတို့ကို ကိုယ်တိုင်စစ်ဆေးပါ။ ဤမေးခွန်းသည် အလိုအလျောက် အမှတ်ပေးမည် မဟုတ်ပါ။ အဆင့် ၃ — ကျန်ရွေးချယ်စရာများနှင့် နှိုင်းယှဉ်၍ မကိုက်ညီသောအချက်များကို ဖယ်ထုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "modelAnswer": "Dear Thandar,\n\nI hope you are well. Last Friday our class went on a trip to the botanical garden, and I thought of you because you love plants. We saw orchids of many colours and a tree that was more than a hundred years old. Our teacher let us sketch our favourite plants, and we ate lunch under a large shady tree. I wish you could have joined us. Write soon and tell me about your school.\n\nWith best wishes,\nMay",
+   "rubric": [
+    "Friendly greeting and closing",
+    "Trip is described with specific details",
+    "Past tense used correctly for events",
+    "Paragraphs are organised",
+    "Spelling and punctuation checked"
+   ]
   }
  ],
  "mocks": [
@@ -2326,6 +3373,53 @@
     "g12-en-034",
     "g12-en-097",
     "g12-en-067"
+   ]
+  },
+  {
+   "id": "g12-en-mock-4",
+   "title": "Grade 12 English Mock Exam 4 (own-written) — Exam-Style (own-written)",
+   "durationMinutes": 180,
+   "questionIds": [
+    "g12-en-006",
+    "g12-en-017",
+    "g12-en-169",
+    "g12-en-161",
+    "g12-en-179",
+    "g12-en-130",
+    "g12-en-007",
+    "g12-en-168",
+    "g12-en-178",
+    "g12-en-157",
+    "g12-en-184",
+    "g12-en-126",
+    "g12-en-165",
+    "g12-en-145",
+    "g12-en-153",
+    "g12-en-162",
+    "g12-en-180",
+    "g12-en-132",
+    "g12-en-137",
+    "g12-en-152",
+    "g12-en-177",
+    "g12-en-156",
+    "g12-en-173",
+    "g12-en-128",
+    "g12-en-144",
+    "g12-en-166",
+    "g12-en-155",
+    "g12-en-158",
+    "g12-en-181",
+    "g12-en-134",
+    "g12-en-176",
+    "g12-en-088",
+    "g12-en-154",
+    "g12-en-163",
+    "g12-en-183",
+    "g12-en-127",
+    "g12-en-142",
+    "g12-en-089",
+    "g12-en-159",
+    "g12-en-170"
    ]
   }
  ]

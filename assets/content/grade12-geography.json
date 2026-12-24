@@ -3,7 +3,7 @@
  "track": "grade12",
  "subject": "Geography",
  "subjectMm": "ပထဝီဝင်",
- "version": 2,
+ "version": 3,
  "chapters": [
   {
    "id": "physical",
@@ -75,7 +75,7 @@
    "prompt": "Freeze-thaw weathering mainly breaks rock because water in cracks:",
    "options": [
     "Evaporates",
-    "Dissolves rock quickly",
+    "Dissolves the rock very quickly in a few days",
     "Expands when it freezes",
     "Becomes acidic always"
    ],
@@ -179,7 +179,7 @@
     "Area divided by population",
     "Births minus deaths",
     "Population divided by land area",
-    "Population multiplied by area"
+    "Population multiplied by the total land area"
    ],
    "answer": 2,
    "explanationMm": "လူဦးရေသိပ်သည်းဆ = လူဦးရေ / မြေဧရိယာ ဖြစ်သည်။",
@@ -210,7 +210,7 @@
    "type": "mcq_single",
    "prompt": "Deforestation on steep slopes most directly increases risk of:",
    "options": [
-    "Tsunami",
+    "Tsunami waves coming in from under the sea",
     "Soil erosion and landslides",
     "Volcanoes",
     "Earthquakes"
@@ -230,7 +230,7 @@
     "Flows uphill",
     "Drops sediment as it enters the sea",
     "Freezes",
-    "Disappears underground"
+    "Disappears underground into deep caves below the hills"
    ],
    "answer": 1,
    "explanationMm": "မြစ်သည် ပင်လယ်သို့ဝင်သောအခါ အနည်အနှစ်များ စုပုံပြီး မြစ်ဝကျွန်းပေါ် ဖြစ်လာသည်။",
@@ -511,7 +511,7 @@
    "prompt": "Based on the passage, which description best fits this place?",
    "passage": "A town is hot all year. Almost all its rain falls from June to September, and the other months are dry.",
    "options": [
-    "Rain evenly all year",
+    "Rain evenly spread through every month of the year",
     "A distinct wet season and dry season",
     "Cold winters with snow",
     "No rain at all"
@@ -684,7 +684,7 @@
    "options": [
     "Longshore drift depositing sediment",
     "Rivers freezing",
-    "Earthquakes lifting cliffs",
+    "Earthquakes lifting the cliffs high above the sea",
     "Wind removing the sea"
    ],
    "answer": 0,
@@ -823,7 +823,7 @@
    "type": "mcq_single",
    "prompt": "The Chindwin River is a major tributary of which river?",
    "options": [
-    "Thanlwin",
+    "Thanlwin River in the east of the country",
     "Ayeyarwady",
     "Mekong",
     "Sittaung"
@@ -875,7 +875,7 @@
    "prompt": "Which country borders Myanmar to the west and north-west along with India?",
    "options": [
     "Bangladesh",
-    "Thailand",
+    "Thailand, to the south-east of Myanmar",
     "Laos",
     "Vietnam"
    ],
@@ -894,7 +894,7 @@
     "On the Equator",
     "In the rain shadow of western hills",
     "Under the sea",
-    "At the North Pole"
+    "At the North Pole, far away from the tropics"
    ],
    "answer": 1,
    "explanationMm": "အနောက်ဘက်တောင်တန်းများ၏ မိုးရိပ်တွင် ရှိသောကြောင့် အလယ်ပိုင်း မိုးနည်းသည်။",
@@ -1628,6 +1628,1025 @@
    "answer": 0,
    "explanationMm": "ရေရှားပါးလာသောကြောင့် ချွေတာခြင်းနှင့် ပြန်လည်အသုံးပြုခြင်းက အရေးကြီးသည်။",
    "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-95",
+   "chapterId": "physical",
+   "topic": "contour lines",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "On a map, contour lines that are very close together show:",
+   "options": [
+    "A steep slope",
+    "A gentle, almost flat slope across the whole hillside",
+    "A river flowing uphill towards the summit",
+    "Land that is always below sea level"
+   ],
+   "answer": 0,
+   "explanationMm": "ပထမ contour မျဉ်းတစ်ခုသည် အမြင့်တူနေရာများကို ဆက်ထားသည်ကို သတိရပါ။ မျဉ်းများ နီးကပ်လေလေ တိုတောင်းသောအကွာအဝေးအတွင်း အမြင့်ပိုပြောင်းလေလေဖြစ်သောကြောင့် slope မတ်စောက်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-96",
+   "chapterId": "physical",
+   "topic": "longitude",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Lines of longitude are used to measure a place's position:",
+   "options": [
+    "North or south of the Equator in degrees",
+    "East or west of the Prime Meridian",
+    "Height above sea level in metres",
+    "Depth below the surface of the ocean"
+   ],
+   "answer": 1,
+   "explanationMm": "ပထမ လတ္တီတွဒ်သည် အီကွေတာမှ မြောက်/တောင်ကို တိုင်းသည်ကို ခွဲခြားပါ။ လောင်ဂျီတွဒ်သည် Prime Meridian မှ အရှေ့/အနောက်ကို တိုင်းသောကြောင့် တတိယအဖြေ မှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-97",
+   "chapterId": "physical",
+   "topic": "oxbow lake",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "An oxbow lake forms when:",
+   "options": [
+    "A glacier melts and fills a deep valley with water",
+    "Sea water floods a low coastal plain at high tide",
+    "A meander loop is cut off from the river",
+    "Wind blows sand into a crescent-shaped dune"
+   ],
+   "answer": 2,
+   "explanationMm": "ပထမ မြစ်ကွေ့သည် တိုက်စားမှုကြောင့် ပိုကွေ့လာသည်။ နောက်ဆုံး ကွေ့၏ လည်ပင်းပိုင်း ပြတ်သွားပြီး မြစ်က လမ်းသစ်မှ စီးသောအခါ ကွေ့ဟောင်းသည် oxbow lake ဖြစ်ကျန်ခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-98",
+   "chapterId": "physical",
+   "topic": "igneous rock",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Igneous rock is formed when:",
+   "options": [
+    "Layers of sand are squeezed for millions of years",
+    "Heat and pressure change an older rock completely",
+    "Shells collect on the sea floor and harden slowly",
+    "Magma or lava cools and solidifies"
+   ],
+   "answer": 3,
+   "explanationMm": "ပထမ magma သည် မြေအောက်ရှိ ကျောက်ရည်ပူဖြစ်ပြီး lava သည် မြေမျက်နှာပြင်သို့ ထွက်လာသော ကျောက်ရည်ဖြစ်သည်။ ၎င်းတို့ အေးခဲမာကျောလာသောအခါ igneous rock ဖြစ်လာသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-99",
+   "chapterId": "physical",
+   "topic": "longshore drift",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Longshore drift moves sediment along a coast mainly because:",
+   "options": [
+    "Waves approach the beach at an angle",
+    "Rivers always flow parallel to every coastline",
+    "The Moon pulls sand sideways along the shore",
+    "Cliffs collapse evenly along the whole coast"
+   ],
+   "answer": 0,
+   "explanationMm": "ပထမ လှိုင်းများသည် ကမ်းခြေသို့ ထောင့်ဖြတ်ဝင်လာသောကြောင့် သဲကို ကမ်းတစ်လျှောက် ရွှေ့သည်။ ရေပြန်ဆင်းသောအခါ သဲသည် မတ်စောက်စွာ ပြန်ဆင်းပြီး zigzag ပုံစံဖြင့် ရွေ့လျားသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-100",
+   "chapterId": "physical",
+   "topic": "deposition features",
+   "difficulty": 1,
+   "type": "mcq_multi",
+   "prompt": "Which TWO landforms are built mainly by deposition?",
+   "options": [
+    "A levee beside a river channel",
+    "A waterfall over a hard rock step",
+    "A delta at a river mouth",
+    "A cliff cut by wave erosion"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanationMm": "ပထမ deposition ဆိုသည်မှာ အနည်များ ချထားခြင်းဖြစ်သည်။ Levee နှင့် delta တို့သည် အနည်စုပုံ၍ ဖြစ်လာပြီး waterfall နှင့် cliff တို့သည် တိုက်စားမှုနှင့် ပိုဆိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-101",
+   "chapterId": "physical",
+   "topic": "sedimentary rock",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "Sedimentary rocks may contain fossils because sediment can bury the remains of living things.",
+   "answer": true,
+   "explanationMm": "ပထမ သတ္တဝါ သို့မဟုတ် အပင်၏ အကြွင်းအကျန်ကို အနည်များ ဖုံးအုပ်နိုင်သည်။ အချိန်ကြာလာသောအခါ အနည်မာကျောပြီး fossil အဖြစ် ကျန်ရစ်နိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-102",
+   "chapterId": "physical",
+   "topic": "elevation",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "The height of a place above sea level is called its _______.",
+   "answer": "elevation",
+   "acceptedVariants": [
+    "Elevation",
+    "altitude",
+    "Altitude"
+   ],
+   "explanationMm": "ပထမ ပင်လယ်ရေမျက်နှာပြင်ကို အခြေခံအမြင့် 0 အဖြစ် ယူသည်။ ထိုအထက်ရှိ အမြင့်ကို elevation သို့မဟုတ် altitude ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-103",
+   "chapterId": "physical",
+   "topic": "map scale",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A map scale is 1:50,000. Two places are 4 cm apart on the map. What is the real distance in kilometres?",
+   "answer": 2,
+   "tolerance": 0.01,
+   "explanationMm": "ပထမ 1 cm သည် မြေပြင်တွင် 50,000 cm = 0.5 km ဖြစ်သည်။ ထို့ကြောင့် 4 cm × 0.5 km = 2 km ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-104",
+   "chapterId": "physical",
+   "topic": "gradient",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A path rises 240 metres over a horizontal distance of 4 kilometres. What is the average rise in metres per kilometre?",
+   "answer": 60,
+   "tolerance": 0.1,
+   "explanationMm": "ပထမ ပျမ်းမျှတက်နှုန်းကို ရရန် စုစုပေါင်းအမြင့်ကို အကွာအဝေးဖြင့် စားရသည်။ 240 ÷ 4 = 60 မီတာ/ကီလိုမီတာ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-105",
+   "chapterId": "physical",
+   "topic": "processes",
+   "difficulty": 1,
+   "type": "matching",
+   "prompt": "Match each process with its meaning.",
+   "pairs": [
+    [
+     "Weathering",
+     "Rock breaks down in place"
+    ],
+    [
+     "Erosion",
+     "Material is worn away and removed"
+    ],
+    [
+     "Transportation",
+     "Sediment is carried along"
+    ],
+    [
+     "Deposition",
+     "Sediment is laid down"
+    ]
+   ],
+   "explanationMm": "ပထမ weathering သည် နေရာတူတွင် ပြိုကွဲခြင်းဖြစ်သည်။ ထို့နောက် erosion က ဖယ်ရှားပြီး transportation က သယ်ဆောင်ကာ deposition က အနည်ချသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-106",
+   "chapterId": "physical",
+   "topic": "coastal erosion",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "Put these stages in the erosion of a headland in order.",
+   "options": [
+    "An arch forms through the headland",
+    "Waves widen cracks into a cave",
+    "The arch roof collapses, leaving a stack",
+    "Waves attack cracks at the cliff base"
+   ],
+   "answer": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "explanationMm": "ပထမ လှိုင်းများသည် အက်ကြောင်းများကို တိုက်စားပြီး cave ဖြစ်လာသည်။ ထို့နောက် arch ဖြစ်လာပြီး အမိုးပြိုကျသောအခါ stack ကျန်ရစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-107",
+   "chapterId": "myanmar",
+   "topic": "Thanlwin River",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "The Thanlwin River flows mainly through which part of Myanmar before reaching the sea near Mawlamyine?",
+   "options": [
+    "The far western coast only",
+    "The eastern part of the country",
+    "The central dry zone from west to east",
+    "The southern tip of Tanintharyi only"
+   ],
+   "answer": 1,
+   "explanationMm": "ပထမ သံလွင်မြစ်သည် မြန်မာနိုင်ငံ အရှေ့ပိုင်းမှ စီးဆင်းလာသည်။ နောက်ဆုံး မော်လမြိုင်အနီးတွင် ပင်လယ်သို့ ဝင်ရောက်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-108",
+   "chapterId": "myanmar",
+   "topic": "Hkakabo Razi",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Myanmar's highest mountain, Hkakabo Razi, is located in:",
+   "options": [
+    "The Ayeyarwady Delta lowland in the south",
+    "The Rakhine coast near the Bay of Bengal",
+    "Kachin State in the far north",
+    "The central plain near Mandalay city"
+   ],
+   "answer": 2,
+   "explanationMm": "ပထမ ခါကာဘိုရာဇီသည် မြန်မာနိုင်ငံ၏ အမြင့်ဆုံးတောင်ဖြစ်သည်။ ၎င်းသည် မြောက်ဘက်အစွန်းရှိ ကချင်ပြည်နယ်တွင် တည်ရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-109",
+   "chapterId": "myanmar",
+   "topic": "Andaman Sea",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Which sea lies to the south of the Ayeyarwady Delta?",
+   "options": [
+    "The South China Sea, east of Vietnam",
+    "The Caspian Sea in Central Asia",
+    "The Mediterranean Sea between Europe and Africa",
+    "The Andaman Sea"
+   ],
+   "answer": 3,
+   "explanationMm": "ပထမ ဧရာဝတီမြစ်ဝကျွန်းပေါ်သည် မြန်မာနိုင်ငံ တောင်ပိုင်းတွင် ရှိသည်။ ၎င်း၏ တောင်ဘက်တွင် အန္ဒာမန်ပင်လယ် တည်ရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-110",
+   "chapterId": "myanmar",
+   "topic": "Bagan",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "The ancient city of Bagan stands on the bank of which river?",
+   "options": [
+    "The Ayeyarwady River",
+    "The Thanlwin River in the east",
+    "The Mekong River beyond the border",
+    "The Chindwin River in the north-west"
+   ],
+   "answer": 0,
+   "explanationMm": "ပထမ ပုဂံသည် မြန်မာနိုင်ငံ အလယ်ပိုင်း ခြောက်သွေ့ဒေသတွင် ရှိသည်။ ၎င်းသည် ဧရာဝတီမြစ်၏ ကမ်းဘေးတွင် တည်ရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-111",
+   "chapterId": "myanmar",
+   "topic": "Rakhine Yoma",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "The Rakhine Yoma is a mountain range that runs roughly:",
+   "options": [
+    "East to west across the flat delta plain in the south",
+    "North to south along the western side",
+    "In a circle around Inle Lake",
+    "Along the border with Thailand only"
+   ],
+   "answer": 1,
+   "explanationMm": "ပထမ ရခိုင်ရိုးမသည် မြန်မာနိုင်ငံ အနောက်ဘက်တွင် ရှိသည်။ ၎င်းသည် ကမ်းရိုးတန်းနှင့် အပြိုင်နီးပါး မြောက်မှ တောင်သို့ သွယ်တန်းသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-112",
+   "chapterId": "myanmar",
+   "topic": "coastal states",
+   "difficulty": 1,
+   "type": "mcq_multi",
+   "prompt": "Which TWO of these have a sea coastline?",
+   "options": [
+    "Shan State in the eastern highlands",
+    "Rakhine State",
+    "Kachin State in the far north",
+    "Tanintharyi Region"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanationMm": "ပထမ ရှမ်းနှင့် ကချင်တို့သည် ကုန်းတွင်းပိုင်း ပြည်နယ်များဖြစ်သည်။ ရခိုင်ပြည်နယ်နှင့် တနင်္သာရီတိုင်းတို့တွင် ပင်လယ်ကမ်းရိုးတန်း ရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-113",
+   "chapterId": "myanmar",
+   "topic": "Mandalay",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "Mandalay is an inland city in central Myanmar, not a coastal port.",
+   "answer": true,
+   "explanationMm": "ပထမ မန္တလေးသည် နိုင်ငံအလယ်ပိုင်းတွင် တည်ရှိသည်။ ပင်လယ်ကမ်းရိုးတန်းနှင့် ဝေးသောကြောင့် ဆိပ်ကမ်းမြို့ မဟုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-114",
+   "chapterId": "myanmar",
+   "topic": "Tanintharyi",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "Myanmar's long, narrow southern coastal region is _______ Region.",
+   "answer": "Tanintharyi",
+   "acceptedVariants": [
+    "tanintharyi"
+   ],
+   "explanationMm": "ပထမ မြန်မာနိုင်ငံ တောင်ပိုင်းတွင် ကမ်းရိုးတန်းတစ်လျှောက် ရှည်လျားကျဉ်းမြောင်းသော ဒေသရှိသည်။ ထိုဒေသကို တနင်္သာရီတိုင်း ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-115",
+   "chapterId": "myanmar",
+   "topic": "density",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A region has 2,400,000 people living on 40,000 square kilometres. What is its population density in people per square kilometre?",
+   "answer": 60,
+   "tolerance": 0.1,
+   "explanationMm": "ပထမ သိပ်သည်းဆ = လူဦးရေ ÷ မြေဧရိယာ ဖြစ်သည်။ 2,400,000 ÷ 40,000 = 60 ဦး/စတုရန်းကီလိုမီတာ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-116",
+   "chapterId": "myanmar",
+   "topic": "places",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each Myanmar feature with its description.",
+   "pairs": [
+    [
+     "Hkakabo Razi",
+     "Highest mountain in Myanmar"
+    ],
+    [
+     "Rakhine Yoma",
+     "Western mountain range"
+    ],
+    [
+     "Thanlwin",
+     "Major river in the east"
+    ],
+    [
+     "Inle Lake",
+     "Lake in Shan State"
+    ]
+   ],
+   "explanationMm": "ပထမ ခါကာဘိုရာဇီသည် အမြင့်ဆုံးတောင်ဖြစ်ပြီး ရခိုင်ရိုးမသည် အနောက်ဘက်တောင်တန်းဖြစ်သည်။ သံလွင်သည် အရှေ့ဘက်မြစ်ကြီးဖြစ်ပြီး အင်းလေးကန်သည် ရှမ်းပြည်နယ်တွင် ရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-117",
+   "chapterId": "myanmar",
+   "topic": "delta salinity",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Based on the passage, what problem is the village most likely facing in the dry season?",
+   "passage": "A delta village uses river water for its rice fields. In the dry season, when river flow is low, the water in its channels tastes salty and young rice plants grow poorly.",
+   "options": [
+    "Snow melting too quickly in the hills",
+    "The river freezing for several months",
+    "Salt water moving inland from the sea",
+    "Volcanic ash covering the fields"
+   ],
+   "answer": 2,
+   "explanationMm": "ပထမ ခြောက်သွေ့ရာသီတွင် မြစ်ရေစီးနည်းလာသည်။ ထိုအခါ ပင်လယ်ရေငန်သည် မြစ်ချောင်းများထဲသို့ အတွင်းဘက်သို့ ဝင်လာပြီး စပါးကို ထိခိုက်စေနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-118",
+   "chapterId": "myanmar",
+   "topic": "population distribution",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Explain why population density is generally higher in the Ayeyarwady Delta and central plain than in Myanmar's mountain areas.",
+   "modelAnswer": "The delta and central plain have flat, fertile land, river water for farming and transport, and many towns, roads and jobs, so they can support more people. Mountain areas have steep slopes, thinner soils, harder transport and fewer services, so farming and building are more difficult and density is lower.",
+   "rubric": [
+    "Flat fertile land and water in delta/plain",
+    "Transport, towns and jobs",
+    "Steep slopes and thin soils in mountains",
+    "Harder transport and fewer services"
+   ],
+   "explanationMm": "ပထမ မြေပြန့်ဒေသများတွင် စိုက်ပျိုးရေး၊ ရေနှင့် သယ်ယူပို့ဆောင်ရေး ပိုလွယ်ကူသည်။ တောင်တန်းဒေသများတွင် မတ်စောက်မှုနှင့် သယ်ယူပို့ဆောင်ရေး ခက်ခဲမှုကြောင့် လူနေသိပ်သည်းဆ နည်းသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-119",
+   "chapterId": "climate",
+   "topic": "convectional rain",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Convectional rainfall is most likely when:",
+   "options": [
+    "Cold air slides under warm air along a front",
+    "Moist air is forced over a high mountain range",
+    "Air sinks and warms over a desert",
+    "The ground heats air, which rises and cools"
+   ],
+   "answer": 3,
+   "explanationMm": "ပထမ မြေပြင်ပူလာသောအခါ အထက်ရှိလေလည်း ပူပြီး အပေါ်သို့ တက်သည်။ လေအေးလာသောအခါ ရေငွေ့ ငွေ့ရည်ဖွဲ့ပြီး မိုးရွာနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-120",
+   "chapterId": "climate",
+   "topic": "air pressure",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A low-pressure area usually brings cloudy weather because air there:",
+   "options": [
+    "Rises, cools and water vapour condenses",
+    "Sinks quickly and becomes much warmer",
+    "Stops moving in every direction at once for weeks",
+    "Is always completely dry and clear"
+   ],
+   "answer": 0,
+   "explanationMm": "ပထမ လေဖိအားနည်းသောနေရာတွင် လေသည် အပေါ်သို့ တက်သည်။ လေအေးလာသောအခါ ရေငွေ့ ငွေ့ရည်ဖွဲ့ပြီး တိမ်များ ဖြစ်လာသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-121",
+   "chapterId": "climate",
+   "topic": "continentality",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Inland places often have a larger yearly temperature range than coastal places mainly because:",
+   "options": [
+    "The sea stops all winds from reaching inland areas",
+    "Land heats up and cools down faster than the sea",
+    "Inland places are always nearer to the Equator",
+    "Rain never falls in the interior of a continent"
+   ],
+   "answer": 1,
+   "explanationMm": "ပထမ ကုန်းမြေသည် ပင်လယ်ထက် မြန်မြန်ပူပြီး မြန်မြန်အေးသည်။ ထို့ကြောင့် ကုန်းတွင်းပိုင်းတွင် နွေရာသီ ပိုပူပြီး ဆောင်းရာသီ ပိုအေးနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-122",
+   "chapterId": "climate",
+   "topic": "dew point",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "The dew point is the temperature at which:",
+   "options": [
+    "Water in a river begins to freeze solid in winter",
+    "The Sun is directly overhead at noon",
+    "Air becomes saturated and condensation can begin",
+    "Wind speed reaches its daily maximum"
+   ],
+   "answer": 2,
+   "explanationMm": "ပထမ လေအေးလာသည်နှင့်အမျှ ရေငွေ့ထိန်းနိုင်စွမ်း နည်းလာသည်။ လေပြည့်ဝသွားသော အပူချိန်ကို dew point ဟုခေါ်ပြီး ငွေ့ရည်ဖွဲ့ခြင်း စတင်နိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-123",
+   "chapterId": "climate",
+   "topic": "ozone layer",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "The ozone layer in the upper atmosphere mainly helps life on Earth by:",
+   "options": [
+    "Making rain fall evenly in every month",
+    "Stopping all greenhouse gases from forming in the air",
+    "Keeping ocean tides at the same height",
+    "Absorbing much of the Sun's ultraviolet radiation"
+   ],
+   "answer": 3,
+   "explanationMm": "ပထမ အိုဇုန်းလွှာသည် လေထုအပေါ်ပိုင်းတွင် ရှိသည်။ ၎င်းသည် နေမှ ခရမ်းလွန်ရောင်ခြည် အများစုကို စုပ်ယူပြီး သက်ရှိများကို ကာကွယ်ပေးသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-124",
+   "chapterId": "climate",
+   "topic": "greenhouse gases",
+   "difficulty": 1,
+   "type": "mcq_multi",
+   "prompt": "Which TWO are greenhouse gases?",
+   "options": [
+    "Carbon dioxide from burning fuels",
+    "Oxygen that people breathe in",
+    "Methane from livestock and waste",
+    "Nitrogen, the main gas in air"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanationMm": "ပထမ ကာဗွန်ဒိုင်အောက်ဆိုဒ်နှင့် မီသိန်းတို့သည် အပူကို ထိန်းထားနိုင်သော ဖန်လုံအိမ်ဓာတ်ငွေ့များဖြစ်သည်။ အောက်ဆီဂျင်နှင့် နိုက်ထရိုဂျင်တို့သည် ထိုကဲ့သို့ အဓိက မလုပ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-125",
+   "chapterId": "climate",
+   "topic": "wind direction",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "Wind generally blows from areas of higher air pressure towards areas of lower air pressure.",
+   "answer": true,
+   "explanationMm": "ပထမ လေဖိအား ကွာခြားမှုကြောင့် လေရွေ့လျားသည်။ လေသည် ဖိအားများသောနေရာမှ ဖိအားနည်းသောနေရာသို့ တိုက်ခတ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-126",
+   "chapterId": "climate",
+   "topic": "anemometer",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "The instrument used to measure wind speed is an _______.",
+   "answer": "anemometer",
+   "acceptedVariants": [
+    "Anemometer"
+   ],
+   "explanationMm": "ပထမ လေတိုက်နှုန်းကို တိုင်းသော ကိရိယာကို စဉ်းစားပါ။ ထိုကိရိယာကို anemometer ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-127",
+   "chapterId": "climate",
+   "topic": "lapse rate",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "Air temperature falls by about 6.5°C for every 1,000 metres of height. If it is 30°C at sea level, what temperature in °C is expected at 2,000 metres?",
+   "answer": 17,
+   "tolerance": 0.1,
+   "explanationMm": "ပထမ 2,000 မီတာတွင် အပူချိန်ကျဆင်းမှုသည် 6.5 × 2 = 13°C ဖြစ်သည်။ ထို့ကြောင့် 30 − 13 = 17°C ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-128",
+   "chapterId": "climate",
+   "topic": "Myanmar seasons",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "Put these parts of Myanmar's year in order starting in March.",
+   "options": [
+    "Cool, dry season (about November to February)",
+    "Hot season before the monsoon (about March to May)",
+    "Southwest monsoon rains (about June to September)",
+    "Rains easing as the monsoon retreats (about October)"
+   ],
+   "answer": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "explanationMm": "ပထမ မတ်လမှ မေလအထိ ပူပြင်းခြောက်သွေ့သည်။ ထို့နောက် အနောက်တောင်မုတ်သုံမိုးရွာပြီး အောက်တိုဘာတွင် လျော့နည်းကာ အေးမြခြောက်သွေ့သောရာသီ ရောက်လာသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-129",
+   "chapterId": "climate",
+   "topic": "rainfall data",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Based on the data, which statement is best supported?",
+   "passage": "A town records average rainfall of 12 mm in January, 18 mm in February, 340 mm in July and 310 mm in August. Its average temperature stays between 25°C and 30°C all year.",
+   "options": [
+    "Most rain falls in the middle of the year",
+    "Rain falls evenly in every month",
+    "The town has a cold, snowy winter",
+    "No rain falls in July or August"
+   ],
+   "answer": 0,
+   "explanationMm": "ပထမ ဇန်နဝါရီနှင့် ဖေဖော်ဝါရီတွင် မိုးနည်းပြီး ဇူလိုင်နှင့် သြဂုတ်တွင် မိုးများစွာ ရွာသည်။ ထို့ကြောင့် မိုးအများစုသည် နှစ်လယ်ပိုင်းတွင် ရွာသည်ဟု ဆိုနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-130",
+   "chapterId": "climate",
+   "topic": "coastal climate",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Explain why a coastal town often has cooler summers and warmer winters than an inland town at a similar latitude.",
+   "modelAnswer": "The sea heats up and cools down more slowly than land. In summer, air over the cooler sea keeps the coast cooler; in winter, the sea releases stored heat and keeps coastal air warmer. Inland, land heats and cools quickly, giving hotter summers and colder winters.",
+   "rubric": [
+    "Sea heats/cools slowly",
+    "Cooler coastal summer explained",
+    "Warmer coastal winter explained",
+    "Inland land heats/cools quickly"
+   ],
+   "explanationMm": "ပထမ ပင်လယ်သည် ကုန်းမြေထက် ဖြည်းဖြည်းပူပြီး ဖြည်းဖြည်းအေးသည်။ ထို့ကြောင့် ကမ်းရိုးတန်းမြို့တွင် နွေရာသီ သိပ်မပူဘဲ ဆောင်းရာသီ သိပ်မအေးပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-131",
+   "chapterId": "population",
+   "topic": "dependency ratio",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "A high dependency ratio means:",
+   "options": [
+    "Most people work in factories in large cities far from home",
+    "Many children and older people depend on working-age people",
+    "Every worker has no family to support at all",
+    "The population is falling in every age group"
+   ],
+   "answer": 1,
+   "explanationMm": "ပထမ dependency ratio သည် အလုပ်လုပ်နိုင်သောအရွယ်နှင့် မှီခိုသူများ၏ အချိုးဖြစ်သည်။ ကလေးနှင့် သက်ကြီးရွယ်အို များလေလေ အလုပ်လုပ်သူများအပေါ် ဝန်ပိုများလေလေ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-132",
+   "chapterId": "population",
+   "topic": "ageing population",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "An ageing population is most likely to increase demand for:",
+   "options": [
+    "Primary school places for young children in villages",
+    "New playgrounds in every village",
+    "Health care and pensions for older people",
+    "University places for teenagers only"
+   ],
+   "answer": 2,
+   "explanationMm": "ပထမ သက်ကြီးရွယ်အို အချိုးများလာသောအခါ ကျန်းမာရေးစောင့်ရှောက်မှု ပိုလိုအပ်သည်။ အငြိမ်းစားပင်စင်နှင့် စောင့်ရှောက်မှုဝန်ဆောင်မှုများလည်း ပိုလိုအပ်လာသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-133",
+   "chapterId": "population",
+   "topic": "settlement site",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "The site of a settlement means:",
+   "options": [
+    "Its links with other towns and cities",
+    "The number of people who live there",
+    "The jobs done by all its residents",
+    "The exact land it is built on"
+   ],
+   "answer": 3,
+   "explanationMm": "ပထမ site ဆိုသည်မှာ အခြေချနေရာတည်ရှိရာ မြေနေရာကိုယ်တိုင် ဖြစ်သည်။ အခြားမြို့များနှင့် ဆက်သွယ်မှုကိုမူ situation ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-134",
+   "chapterId": "population",
+   "topic": "census",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "A population census is carried out mainly to:",
+   "options": [
+    "Count people and collect information about them",
+    "Decide the price of rice in local markets each week",
+    "Measure rainfall in every township",
+    "Choose the members of a sports team"
+   ],
+   "answer": 0,
+   "explanationMm": "ပထမ သန်းခေါင်စာရင်းကောက်ယူခြင်းသည် လူဦးရေကို ရေတွက်သည်။ အသက်၊ အလုပ်အကိုင်စသော အချက်အလက်များကိုလည်း စုဆောင်းပြီး စီမံကိန်းချရန် အသုံးပြုသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-135",
+   "chapterId": "population",
+   "topic": "delta density",
+   "difficulty": 1,
+   "type": "mcq_multi",
+   "prompt": "Which TWO help explain high population density in a river delta?",
+   "options": [
+    "Flat, fertile land for farming",
+    "Steep slopes that are hard to build on",
+    "River transport and fishing",
+    "Very dry soil with no water supply"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanationMm": "ပထမ မြစ်ဝကျွန်းပေါ်တွင် မြေပြန့်ပြီး မြေဆီလွှာကောင်းသောကြောင့် စိုက်ပျိုးရေး ကောင်းသည်။ မြစ်သယ်ယူပို့ဆောင်ရေးနှင့် ငါးဖမ်းလုပ်ငန်းကလည်း လူများကို ဆွဲဆောင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-136",
+   "chapterId": "population",
+   "topic": "net migration",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "Net migration is calculated as births minus deaths in a year.",
+   "answer": false,
+   "explanationMm": "ပထမ မွေးဖွားမှုမှ သေဆုံးမှုကို နုတ်ခြင်းသည် natural increase ဖြစ်သည်။ Net migration သည် ဝင်လာသူများမှ ထွက်သွားသူများကို နုတ်ခြင်း ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-137",
+   "chapterId": "population",
+   "topic": "rural settlement",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "A rural settlement is usually smaller and more spread out than an urban settlement.",
+   "answer": true,
+   "explanationMm": "ပထမ ကျေးလက်အခြေချနေရာများတွင် လူဦးရေ နည်းတတ်သည်။ အိမ်များလည်း မြို့ပြထက် ပိုမိုပြန့်ကျဲနေတတ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-138",
+   "chapterId": "population",
+   "topic": "internal migration",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "Movement of people from one part of a country to another part of the same country is _______ migration.",
+   "answer": "internal",
+   "acceptedVariants": [
+    "Internal"
+   ],
+   "explanationMm": "ပထမ လူများသည် နိုင်ငံတစ်နိုင်ငံအတွင်း တစ်နေရာမှ တစ်နေရာသို့ ရွေ့ပြောင်းသည်။ နိုင်ငံခြားသို့ မသွားသောကြောင့် internal migration ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-139",
+   "chapterId": "population",
+   "topic": "birth rate",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "A town of 45,000 people has 900 births in one year. What is the birth rate per 1,000 people?",
+   "answer": 20,
+   "tolerance": 0.1,
+   "explanationMm": "ပထမ birth rate = မွေးဖွားမှု ÷ လူဦးရေ × 1,000 ဖြစ်သည်။ 900 ÷ 45,000 × 1,000 = 20 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-140",
+   "chapterId": "population",
+   "topic": "settlement terms",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each settlement term with its meaning.",
+   "pairs": [
+    [
+     "Site",
+     "Land a settlement is built on"
+    ],
+    [
+     "Situation",
+     "Links with surrounding places"
+    ],
+    [
+     "Rural",
+     "Countryside settlement"
+    ],
+    [
+     "Urban",
+     "Town or city settlement"
+    ]
+   ],
+   "explanationMm": "ပထမ site သည် မြေနေရာကိုယ်တိုင်ဖြစ်ပြီး situation သည် ပတ်ဝန်းကျင်နှင့် ဆက်သွယ်မှုဖြစ်သည်။ Rural သည် ကျေးလက်ဖြစ်ပြီး urban သည် မြို့ပြဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-141",
+   "chapterId": "population",
+   "topic": "ageing data",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Based on the data, which challenge is most likely to grow?",
+   "passage": "In a country, people aged 65 and over rose from 8% of the population in 2000 to 16% in 2025, while the share of children fell. Hospitals report more patients with long-term illnesses.",
+   "options": [
+    "Finding places in primary schools for young children",
+    "Providing health care for older people",
+    "Building more children's playgrounds",
+    "Coping with a rising birth rate"
+   ],
+   "answer": 1,
+   "explanationMm": "ပထမ သက်ကြီးရွယ်အို အချိုးသည် 8% မှ 16% သို့ နှစ်ဆတိုးလာသည်။ ထို့ကြောင့် ကျန်းမာရေးစောင့်ရှောက်မှုနှင့် ရေရှည်ရောဂါကုသမှု ပိုလိုအပ်လာမည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-142",
+   "chapterId": "population",
+   "topic": "ageing",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Discuss one benefit and one problem of a population in which people are living longer.",
+   "modelAnswer": "Longer lives can bring experience, skills and family support, and older people may keep working or volunteering. However, more older people can raise spending on health care and pensions while fewer working-age people pay taxes, so governments and families may face higher costs.",
+   "rubric": [
+    "Benefit of longer lives (experience/work/support)",
+    "Health-care cost problem",
+    "Pension/tax pressure",
+    "Balanced conclusion or family effect"
+   ],
+   "explanationMm": "ပထမ အသက်ရှည်ခြင်းက အတွေ့အကြုံနှင့် မိသားစုထောက်ပံ့မှုကို ပေးနိုင်သည်။ သို့သော် ကျန်းမာရေးနှင့် ပင်စင်ကုန်ကျစရိတ်လည်း တိုးလာနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-143",
+   "chapterId": "resources",
+   "topic": "soil conservation",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Contour ploughing on a hillside helps reduce soil erosion because it:",
+   "options": [
+    "Makes rain water run straight downhill faster",
+    "Removes all plants from the slope at once",
+    "Slows run-off and helps water soak into soil",
+    "Turns the hillside into a flat concrete surface"
+   ],
+   "answer": 2,
+   "explanationMm": "ပထမ contour မျဉ်းတစ်လျှောက် ထွန်ယက်ခြင်းက ရေစီးဆင်းမှုကို နှေးစေသည်။ ရေမြေထဲသို့ စိမ့်ဝင်နိုင်သောကြောင့် မြေဆီလွှာ တိုက်စားမှု လျော့နည်းသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-144",
+   "chapterId": "resources",
+   "topic": "mangroves",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Mangrove forests along a coast are valuable mainly because they:",
+   "options": [
+    "Stop all storms from ever reaching the land at all",
+    "Turn sea water into fresh drinking water",
+    "Make the coastline completely straight",
+    "Provide shelter for young fish and protect shores"
+   ],
+   "answer": 3,
+   "explanationMm": "ပထမ ဒီရေတောများသည် ငါးငယ်များ ခိုလှုံရာနေရာ ပေးသည်။ ၎င်းတို့၏ အမြစ်များက လှိုင်းအားကို လျော့နည်းစေပြီး ကမ်းရိုးတန်းကို ကာကွယ်ပေးသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-145",
+   "chapterId": "resources",
+   "topic": "non-renewable",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Which of these is a non-renewable resource?",
+   "options": [
+    "Coal mined from underground seams",
+    "Sunlight reaching solar panels",
+    "Wind turning turbine blades",
+    "Water flowing through a river"
+   ],
+   "answer": 0,
+   "explanationMm": "ပထမ နေရောင်ခြည်၊ လေနှင့် မြစ်ရေတို့သည် သဘာဝအတိုင်း ပြန်လည်ရရှိနိုင်သည်။ ကျောက်မီးသွေးသည် သုံးပြီးလျှင် လူ့သက်တမ်းအတွင်း ပြန်မဖြစ်နိုင်သောကြောင့် non-renewable ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-146",
+   "chapterId": "resources",
+   "topic": "water pollution",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Fertiliser washed from fields into a lake can harm fish mainly because it:",
+   "options": [
+    "Makes the water freeze solid in warm summer weather",
+    "Encourages algae growth that uses up oxygen",
+    "Turns the lake into a salt-water sea",
+    "Stops sunlight from reaching the Earth"
+   ],
+   "answer": 1,
+   "explanationMm": "ပထမ မြေဩဇာထဲရှိ အာဟာရများက ရေမှော်များ အလွန်ပွားများစေသည်။ ရေမှော်များ သေပြီး ပုပ်သောအခါ အောက်ဆီဂျင် ကုန်ခမ်းပြီး ငါးများ သေနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-147",
+   "chapterId": "resources",
+   "topic": "sustainable fishing",
+   "difficulty": 1,
+   "type": "mcq_multi",
+   "prompt": "Which TWO help make fishing more sustainable?",
+   "options": [
+    "Using nets with larger mesh for young fish",
+    "Catching every fish in a breeding area",
+    "Closing fishing during breeding seasons",
+    "Throwing all small fish away dead"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanationMm": "ပထမ ပိုက်ကွက်ကြီးခြင်းက ငါးငယ်များကို လွတ်မြောက်စေပြီး ကြီးထွားစေသည်။ သားပေါက်ရာသီတွင် ငါးဖမ်းပိတ်ခြင်းက ငါးအရေအတွက် ပြန်လည်တိုးပွားစေသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-148",
+   "chapterId": "resources",
+   "topic": "plantations",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "A plantation of a single tree species always supports the same variety of wildlife as a natural forest.",
+   "answer": false,
+   "explanationMm": "ပထမ သစ်မျိုးတစ်မျိုးတည်း စိုက်ထားသောတောတွင် အပင်နှင့် တိရစ္ဆာန် အမျိုးအစား နည်းတတ်သည်။ သဘာဝတောတွင် မျိုးစိတ်များစွာ ရှိသောကြောင့် အမြဲတမ်း တူညီသည်ဟု မဆိုနိုင်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-149",
+   "chapterId": "resources",
+   "topic": "biodegradable",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "Material that can be broken down naturally by living organisms is called _______.",
+   "answer": "biodegradable",
+   "acceptedVariants": [
+    "Biodegradable"
+   ],
+   "explanationMm": "ပထမ အချို့ပစ္စည်းများကို ဘက်တီးရီးယားစသော သက်ရှိများက ပြိုကွဲစေနိုင်သည်။ ထိုပစ္စည်းများကို biodegradable ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-150",
+   "chapterId": "resources",
+   "topic": "water saving",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A school cuts its water use from 1,200 litres per day to 900 litres per day. What is the percentage reduction (%)?",
+   "answer": 25,
+   "tolerance": 0.1,
+   "explanationMm": "ပထမ လျော့နည်းမှုသည် 1,200 − 900 = 300 လီတာ ဖြစ်သည်။ ရာခိုင်နှုန်း = 300 ÷ 1,200 × 100 = 25% ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-151",
+   "chapterId": "resources",
+   "topic": "energy drawbacks",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each energy source with a common drawback.",
+   "pairs": [
+    [
+     "Solar power",
+     "Output falls at night and in cloud"
+    ],
+    [
+     "Wind power",
+     "Output varies with wind speed"
+    ],
+    [
+     "Large dam",
+     "Can flood land and block fish"
+    ],
+    [
+     "Coal",
+     "Releases carbon dioxide when burned"
+    ]
+   ],
+   "explanationMm": "ပထမ နေရောင်ခြည်နှင့် လေစွမ်းအင်တို့သည် အချိန်အလိုက် ပြောင်းလဲတတ်သည်။ ဆည်ကြီးများက မြေကိုရေလွှမ်းနိုင်ပြီး ကျောက်မီးသွေးက ကာဗွန်ဒိုင်အောက်ဆိုဒ် ထုတ်လွှတ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-152",
+   "chapterId": "resources",
+   "topic": "recycling",
+   "difficulty": 1,
+   "type": "ordering",
+   "prompt": "Put these recycling steps in a sensible order.",
+   "options": [
+    "Sorted material is cleaned and processed",
+    "Used cans and bottles are collected",
+    "New products are made from the material",
+    "Collected material is sorted by type"
+   ],
+   "answer": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "explanationMm": "ပထမ အသုံးပြုပြီးပစ္စည်းများကို စုဆောင်းရသည်။ ထို့နောက် အမျိုးအစားခွဲ၊ သန့်ရှင်းပြုပြင်ပြီး ပစ္စည်းအသစ်များ ပြုလုပ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-153",
+   "chapterId": "resources",
+   "topic": "mangrove data",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Based on the passage, which conclusion is best supported?",
+   "passage": "Two similar coastal villages faced the same storm. The village behind a wide mangrove belt had little flooding and its fish catch stayed steady. The village where mangroves had been cleared flooded badly and catches later fell.",
+   "options": [
+    "Clearing mangroves always increases fish catches nearby",
+    "Storms never damage villages without mangroves",
+    "Mangroves can protect coasts and support fisheries",
+    "Fish catches are unrelated to coastal habitats"
+   ],
+   "answer": 2,
+   "explanationMm": "ပထမ ဒီရေတောရှိသောရွာတွင် ရေလွှမ်းမှု နည်းပြီး ငါးဖမ်းရမှု တည်ငြိမ်သည်။ ဒီရေတော ရှင်းထားသောရွာတွင် ရေလွှမ်းပြီး ငါးရမှု ကျဆင်းသောကြောင့် ဒီရေတောကာကွယ်မှုကို ထောက်ခံသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-geo-154",
+   "chapterId": "resources",
+   "topic": "dams",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Discuss one benefit and one cost of building a large dam on a river.",
+   "modelAnswer": "A large dam can store water for irrigation and drinking and generate hydroelectric power without burning fuel. However, it can flood farmland and homes, block fish migration and trap sediment that downstream farms and deltas need, so local people and ecosystems may lose out.",
+   "rubric": [
+    "Benefit: water storage or hydroelectric power",
+    "Cost: flooding land/homes",
+    "Fish migration or sediment blocked",
+    "Effect on local people/ecosystem"
+   ],
+   "explanationMm": "ပထမ ဆည်သည် ရေသိုလှောင်ခြင်းနှင့် လျှပ်စစ်ထုတ်လုပ်ခြင်းကို ပေးနိုင်သည်။ သို့သော် မြေရေလွှမ်းခြင်း၊ ငါးရွေ့ပြောင်းမှု ပိတ်ခြင်းနှင့် အနည်ပိတ်ခြင်းတို့ ဖြစ်နိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
   }
  ],
  "mocks": [
@@ -1751,6 +2770,53 @@
     "g12-geo-23",
     "g12-geo-06",
     "g12-geo-35"
+   ]
+  },
+  {
+   "id": "g12-geo-mock-4",
+   "title": "Grade 12 Geography Mock Exam 4 (own-written) — Exam-Style (own-written)",
+   "durationMinutes": 180,
+   "questionIds": [
+    "g12-geo-02",
+    "g12-geo-14",
+    "g12-geo-112",
+    "g12-geo-10",
+    "g12-geo-122",
+    "g12-geo-105",
+    "g12-geo-134",
+    "g12-geo-113",
+    "g12-geo-153",
+    "g12-geo-07",
+    "g12-geo-104",
+    "g12-geo-135",
+    "g12-geo-04",
+    "g12-geo-148",
+    "g12-geo-125",
+    "g12-geo-99",
+    "g12-geo-21",
+    "g12-geo-114",
+    "g12-geo-154",
+    "g12-geo-123",
+    "g12-geo-100",
+    "g12-geo-138",
+    "g12-geo-116",
+    "g12-geo-147",
+    "g12-geo-126",
+    "g12-geo-102",
+    "g12-geo-132",
+    "g12-geo-107",
+    "g12-geo-144",
+    "g12-geo-119",
+    "g12-geo-106",
+    "g12-geo-136",
+    "g12-geo-108",
+    "g12-geo-145",
+    "g12-geo-121",
+    "g12-geo-03",
+    "g12-geo-133",
+    "g12-geo-117",
+    "g12-geo-18",
+    "g12-geo-17"
    ]
   }
  ]

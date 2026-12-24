@@ -3,7 +3,7 @@
  "track": "ged",
  "subject": "Social Studies",
  "subjectMm": "လူမှုရေးဘာသာရပ်",
- "version": 2,
+ "version": 3,
  "chapters": [
   {
    "id": "ss-civics",
@@ -2001,6 +2001,1061 @@
     3,
     1
    ]
+  },
+  {
+   "id": "ged-ss-115",
+   "chapterId": "ss-civics",
+   "topic": "census notice",
+   "difficulty": 1,
+   "type": "passage_set",
+   "passage": "Notice to residents: Every ten years, the national government counts everyone living in the country. The count helps decide how many representatives each state sends to the House of Representatives. It also helps governments plan schools, roads, hospitals and other services where people actually live. Please answer the census form for your household, including children and anyone staying with you on census day.",
+   "prompt": "According to the notice, why does the government count the population?",
+   "options": [
+    "To plan services and representation",
+    "To decide which families must move to another state",
+    "To choose the winner of the next presidential election",
+    "To set the price of food in every local shop"
+   ],
+   "answer": 0,
+   "explanationMm": "လူဦးရေစာရင်းသည် ဝန်ဆောင်မှုများစီစဉ်ရန်နှင့် ကိုယ်စားပြုမှုအတွက် အသုံးဝင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-116",
+   "chapterId": "ss-civics",
+   "topic": "peaceful protest",
+   "difficulty": 2,
+   "type": "passage_set",
+   "passage": "On Saturday, several hundred residents walked quietly through the town centre carrying signs about clean drinking water. They had told the police their route in advance so traffic could be directed around them. Speakers at the park asked the council to publish water test results each month. No property was damaged, and the crowd went home after the speeches ended.",
+   "prompt": "What right are the marchers in the passage exercising?",
+   "options": [
+    "The right to close every public road without any permission",
+    "The right to assemble peacefully",
+    "The right to vote twice in the same local election",
+    "The right to ignore court orders they dislike"
+   ],
+   "answer": 1,
+   "explanationMm": "ငြိမ်းချမ်းစွာ စုဝေးခွင့်သည် ပထမပြင်ဆင်ချက်ဖြင့် ကာကွယ်ထားသော အခွင့်အရေးဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-117",
+   "chapterId": "ss-civics",
+   "topic": "school board",
+   "difficulty": 1,
+   "type": "passage_set",
+   "passage": "The school board meets on Tuesday evening. The roof of the main school leaks when it rains, and repairs would cost most of this year's building budget. Two school buses are also old and often break down. Board members say they cannot pay for both projects this year, so parents are invited to speak before the board votes on which project comes first.",
+   "prompt": "What decision must the school board make at the meeting?",
+   "options": [
+    "Which students may attend school",
+    "Whether to elect a new mayor",
+    "Whether to repair the roof or buy new buses first",
+    "How much national tax to charge"
+   ],
+   "answer": 2,
+   "explanationMm": "ကျောင်းဘုတ်အဖွဲ့သည် အမိုးပြင်ခြင်းနှင့် ဘတ်စ်ကားအသစ်ဝယ်ခြင်းအကြား ရွေးချယ်ရမည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-118",
+   "chapterId": "ss-civics",
+   "topic": "due process idea",
+   "difficulty": 3,
+   "type": "passage_set",
+   "passage": "A fair government does not punish a person on rumour alone. Before the state takes away someone's freedom or property, that person should know the charge, see the evidence, and have a chance to answer before an impartial decision-maker. These steps may take time, but they protect the innocent and make the final decision worthy of public trust.",
+   "prompt": "Which idea about fair hearings does the passage mainly defend?",
+   "options": [
+    "Officials may punish anyone they suspect, without any hearing at all",
+    "Only wealthy people deserve a chance to speak in court",
+    "Trials should be kept secret from the public and the press",
+    "People should get a fair hearing before punishment"
+   ],
+   "answer": 3,
+   "explanationMm": "အပြစ်မပေးမီ တရားမျှတသော ကြားနာခွင့်ရခြင်းသည် due process ၏ အဓိကအယူအဆဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-119",
+   "chapterId": "ss-civics",
+   "topic": "electoral college",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "In a United States presidential election, the Electoral College:",
+   "options": [
+    "Formally elects the president",
+    "Writes all federal laws for Congress to pass each year",
+    "Counts ballots only in the largest cities of each state",
+    "Chooses judges for the Supreme Court after each election"
+   ],
+   "answer": 0,
+   "explanationMm": "Electoral College က သမ္မတကို တရားဝင် ရွေးချယ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-120",
+   "chapterId": "ss-civics",
+   "topic": "impeachment",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Which body has the power to impeach a United States president?",
+   "options": [
+    "The Supreme Court, acting alone without any vote in Congress",
+    "The House of Representatives",
+    "The governors of the fifty states meeting together",
+    "The president's own cabinet of department secretaries"
+   ],
+   "answer": 1,
+   "explanationMm": "House of Representatives က သမ္မတကို စွပ်စွဲပြစ်တင် (impeach) နိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-121",
+   "chapterId": "ss-civics",
+   "topic": "federal judges",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Federal judges in the United States are:",
+   "options": [
+    "Elected by voters in every state every two years",
+    "Chosen by state governors for four-year terms only",
+    "Nominated by the president and confirmed by the Senate",
+    "Appointed by the Speaker of the House alone"
+   ],
+   "answer": 2,
+   "explanationMm": "ဖက်ဒရယ်တရားသူကြီးများကို သမ္မတက အမည်စာရင်းတင်၍ Senate က အတည်ပြုသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-122",
+   "chapterId": "ss-civics",
+   "topic": "citizenship amendment",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "The Fourteenth Amendment is best known for:",
+   "options": [
+    "Giving women the right to vote in all federal elections",
+    "Ending the sale of alcohol across the whole country",
+    "Lowering the voting age from twenty-one to eighteen",
+    "Defining citizenship and equal protection"
+   ],
+   "answer": 3,
+   "explanationMm": "ဆယ့်လေးခုမြောက် ပြင်ဆင်ချက်သည် နိုင်ငံသားဖြစ်မှုနှင့် တန်းတူအကာအကွယ်ကို သတ်မှတ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-123",
+   "chapterId": "ss-civics",
+   "topic": "city council",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "A city council mainly:",
+   "options": [
+    "Makes local laws and budgets",
+    "Commands the national armed forces during wartime",
+    "Decides cases in the federal court system",
+    "Signs treaties with foreign governments for the nation"
+   ],
+   "answer": 0,
+   "explanationMm": "မြို့တော်ကောင်စီသည် ဒေသခံဥပဒေများနှင့် ဘတ်ဂျက်ကို ဆုံးဖြတ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-124",
+   "chapterId": "ss-civics",
+   "topic": "naturalization",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Naturalization is the process by which:",
+   "options": [
+    "A citizen gives up the right to vote in elections",
+    "An immigrant becomes a citizen",
+    "A state joins the union as a new member state",
+    "Congress approves a treaty with another country"
+   ],
+   "answer": 1,
+   "explanationMm": "Naturalization ဆိုသည်မှာ ရွှေ့ပြောင်းနေထိုင်သူ နိုင်ငံသားဖြစ်လာသော လုပ်ငန်းစဉ်ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-125",
+   "chapterId": "ss-civics",
+   "topic": "levels of government duties",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which duties belong mainly to state governments? Select all that apply.",
+   "options": [
+    "Running public schools",
+    "Issuing driver's licences",
+    "Declaring war on another country",
+    "Conducting foreign policy with other nations"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanationMm": "အစိုးရကျောင်းများနှင့် ယာဉ်မောင်းလိုင်စင်သည် ပြည်နယ်အစိုးရ၏ တာဝန်များဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-126",
+   "chapterId": "ss-civics",
+   "topic": "senators per state",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: Each state has two senators in the United States Senate.",
+   "answer": true,
+   "explanationMm": "မှန်သည်။ ပြည်နယ်တိုင်းတွင် Senate အမတ် နှစ်ဦးစီ ရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-127",
+   "chapterId": "ss-civics",
+   "topic": "vice president role",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "Fill in the blank: If the president cannot serve, the ___ President takes over the office.",
+   "answer": "Vice",
+   "acceptedVariants": [
+    "vice",
+    "Vice President"
+   ],
+   "explanationMm": "သမ္မတ မဆောင်ရွက်နိုင်ပါက ဒုတိယသမ္မတက တာဝန်ယူသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-128",
+   "chapterId": "ss-civics",
+   "topic": "government terms",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each government term — veto, amendment, census, treaty — with its meaning.",
+   "pairs": [
+    [
+     "veto",
+     "president rejects a bill"
+    ],
+    [
+     "amendment",
+     "change to the constitution"
+    ],
+    [
+     "census",
+     "official population count"
+    ],
+    [
+     "treaty",
+     "formal agreement between countries"
+    ]
+   ],
+   "explanationMm": "Veto၊ amendment၊ census နှင့် treaty တို့၏ အဓိပ္ပာယ်များကို တွဲဖက်ထားသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-129",
+   "chapterId": "ss-civics",
+   "topic": "election steps",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "Put these steps in a typical election in order, first step first.",
+   "options": [
+    "Voters cast their ballots",
+    "Candidates campaign and debate",
+    "Results are counted and announced",
+    "Citizens register to vote"
+   ],
+   "answer": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "explanationMm": "အစဉ်မှာ မဲစာရင်းသွင်း၊ မဲဆွယ်၊ မဲပေး၊ ရလဒ်ကြေညာခြင်း ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-130",
+   "chapterId": "ss-history",
+   "topic": "canal building",
+   "difficulty": 2,
+   "type": "passage_set",
+   "passage": "In the early 1800s, moving a ton of grain by wagon over rough roads was slow and expensive. Workers dug canals so flat boats, pulled by horses or mules, could carry heavy loads between rivers and lakes. Towns along a canal often grew quickly, with warehouses, mills and shops opening near the water. Later, railways took much of this traffic, but canals had already linked inland farms to distant markets.",
+   "prompt": "Why were canals important in the early United States, according to the passage?",
+   "options": [
+    "They allowed ocean ships to sail directly into every farm",
+    "They replaced the need for roads and railways everywhere",
+    "They made moving heavy goods cheaper",
+    "They were built mainly as places for swimming and fishing"
+   ],
+   "answer": 2,
+   "explanationMm": "တူးမြောင်းများကြောင့် လေးသောကုန်ပစ္စည်းများ သယ်ယူခ သက်သာလာသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-131",
+   "chapterId": "ss-history",
+   "topic": "great migration letter",
+   "difficulty": 1,
+   "type": "passage_set",
+   "passage": "Dear Sister, We arrived last week and are staying with cousins. The factories here are hiring, and Thomas starts work on Monday at wages higher than we ever earned at home. Life is crowded and rent is dear, but the children can attend school without the daily insults we feared before. Many families from our county have made the same journey north, and the church helps newcomers find rooms and work.",
+   "prompt": "What mainly drew the letter writer's family to the northern city?",
+   "options": [
+    "A promise that the city would give every family a free farm",
+    "An order from the army requiring all families to move north",
+    "Cheaper train tickets for holidays by the sea each summer",
+    "The hope of better jobs and safety"
+   ],
+   "answer": 3,
+   "explanationMm": "အလုပ်အကိုင်ကောင်းနှင့် လုံခြုံမှုမျှော်လင့်ချက်က မိသားစုကို မြောက်ပိုင်းမြို့သို့ ဆွဲဆောင်ခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-132",
+   "chapterId": "ss-history",
+   "topic": "sit-in account",
+   "difficulty": 3,
+   "type": "passage_set",
+   "passage": "Four college students sat down at a lunch counter where Black customers were not allowed to be served. They politely asked for coffee, and when they were refused, they stayed in their seats, reading their textbooks. The next day more students joined them. Newspapers carried photographs of the quiet protest, and similar sit-ins spread to other towns. After months of pressure, the store agreed to serve all customers.",
+   "prompt": "What method did the students in the passage use to protest?",
+   "options": [
+    "Nonviolent protest at a segregated counter",
+    "Destroying the store so nobody could shop there at all",
+    "Refusing to attend any classes for an entire school year",
+    "Asking a foreign government to send soldiers to the town"
+   ],
+   "answer": 0,
+   "explanationMm": "ကျောင်းသားများသည် ခွဲခြားဆက်ဆံသော ကောင်တာတွင် အကြမ်းမဖက် ဆန္ဒပြခဲ့ကြသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-133",
+   "chapterId": "ss-history",
+   "topic": "space race newspaper",
+   "difficulty": 1,
+   "type": "passage_set",
+   "passage": "Crowds gathered around radios today as news arrived that a human being had travelled into space and returned safely to Earth. The flight lasted less than two hours, but it showed that rockets could carry a person beyond the atmosphere. Leaders in rival countries promised to speed up their own space programmes, and schoolchildren were urged to study science and mathematics.",
+   "prompt": "What event does the newspaper report describe?",
+   "options": [
+    "The first flight across the Atlantic",
+    "A person travelling into space for the first time",
+    "A new railway station opening",
+    "A treaty ending a large war"
+   ],
+   "answer": 1,
+   "explanationMm": "သတင်းစာသည် လူတစ်ဦး အာကာသသို့ ပထမဆုံး သွားရောက်ခြင်းကို ဖော်ပြသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-134",
+   "chapterId": "ss-history",
+   "topic": "treaty port account",
+   "difficulty": 2,
+   "type": "passage_set",
+   "passage": "When the new trade agreement lowered taxes on imported cloth, shoppers in the port city found cheaper shirts in the markets. Local weavers, however, sold fewer of their own goods and some closed their workshops. At the same time, farmers who grew cotton for export earned more, because foreign mills bought larger harvests. The same agreement helped some workers and hurt others.",
+   "prompt": "Which conclusion is best supported by the passage?",
+   "options": [
+    "Farmers always earn more from imports",
+    "Governments never influence trade",
+    "Trade agreements can change which goods a country produces",
+    "Ports matter less as trade grows"
+   ],
+   "answer": 2,
+   "explanationMm": "ကုန်သွယ်ရေးသဘောတူညီချက်များသည် နိုင်ငံတစ်ခု ထုတ်လုပ်သောကုန်များကို ပြောင်းလဲနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-135",
+   "chapterId": "ss-history",
+   "topic": "louisiana purchase",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "The Louisiana Purchase of 1803:",
+   "options": [
+    "Ended the American Civil War between North and South",
+    "Gave women the right to vote in federal elections",
+    "Built the first railway across the whole continent",
+    "Greatly expanded United States territory"
+   ],
+   "answer": 3,
+   "explanationMm": "1803 Louisiana Purchase က အမေရိကန်နယ်မြေကို များစွာ ကျယ်ပြန့်စေခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-136",
+   "chapterId": "ss-history",
+   "topic": "emancipation proclamation",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "The Emancipation Proclamation of 1863:",
+   "options": [
+    "Declared enslaved people in rebelling states free",
+    "Gave all adults the vote at once",
+    "Created the first national park",
+    "Ended all taxes on imports"
+   ],
+   "answer": 0,
+   "explanationMm": "1863 ကြေညာချက်သည် ပုန်ကန်သောပြည်နယ်များရှိ ကျွန်များကို လွတ်လပ်စေခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-137",
+   "chapterId": "ss-history",
+   "topic": "pearl harbor",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "The attack on Pearl Harbor in 1941 led directly to:",
+   "options": [
+    "The signing of the Declaration of Independence in Philadelphia",
+    "The United States entering World War II",
+    "The first landing of humans on the surface of the Moon",
+    "The building of the first transcontinental railway line"
+   ],
+   "answer": 1,
+   "explanationMm": "1941 Pearl Harbor တိုက်ခိုက်မှုကြောင့် အမေရိကန်သည် ဒုတိယကမ္ဘာစစ်သို့ ဝင်ရောက်ခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-138",
+   "chapterId": "ss-history",
+   "topic": "brown v board",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "In Brown v. Board of Education (1954), the Supreme Court ruled that:",
+   "options": [
+    "States could charge a tax for voting in federal elections",
+    "The president could serve unlimited terms in office",
+    "Segregated public schools were unconstitutional",
+    "Railway companies could set any price they wished"
+   ],
+   "answer": 2,
+   "explanationMm": "1954 ဆုံးဖြတ်ချက်အရ ခွဲခြားထားသော အစိုးရကျောင်းများသည် ဖွဲ့စည်းပုံနှင့် မညီပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-139",
+   "chapterId": "ss-history",
+   "topic": "great depression jobs",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "During the Great Depression, many Americans:",
+   "options": [
+    "Bought large houses easily with rising wages everywhere",
+    "Left the country because factories could not hire enough people",
+    "Stopped using money and returned to trading only with shells",
+    "Lost jobs and struggled to find work"
+   ],
+   "answer": 3,
+   "explanationMm": "စီးပွားပျက်ကပ်အတွင်း အမေရိကန်များစွာ အလုပ်လက်မဲ့ဖြစ်ခဲ့ကြသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-140",
+   "chapterId": "ss-history",
+   "topic": "industrialisation effects us",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which changes came with industrialisation in the United States? Select all that apply.",
+   "options": [
+    "Growth of factory cities",
+    "More goods made by machines",
+    "End of all farming in the country",
+    "Return to handmade goods only"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanationMm": "စက်ရုံမြို့များ ကြီးထွားလာခြင်းနှင့် စက်ဖြင့်ကုန်ထုတ်လုပ်မှု တိုးလာခြင်းတို့ ဖြစ်ပေါ်ခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-141",
+   "chapterId": "ss-history",
+   "topic": "civil rights act year",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: The Civil Rights Act of 1964 outlawed segregation in public places in the United States.",
+   "answer": true,
+   "explanationMm": "မှန်သည်။ 1964 Civil Rights Act က အများပြည်သူနေရာများတွင် ခွဲခြားမှုကို တားမြစ်ခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-142",
+   "chapterId": "ss-history",
+   "topic": "first capital city",
+   "difficulty": 3,
+   "type": "fill_blank",
+   "prompt": "Fill in the blank: Before Washington, D.C., the first capital city under the Constitution was ___.",
+   "answer": "New York City",
+   "acceptedVariants": [
+    "New York",
+    "NYC"
+   ],
+   "explanationMm": "ဖွဲ့စည်းပုံအရ ပထမမြို့တော်မှာ New York City ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-143",
+   "chapterId": "ss-history",
+   "topic": "presidents and events",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each president with an event linked to his time in office.",
+   "pairs": [
+    [
+     "Abraham Lincoln",
+     "Civil War and emancipation"
+    ],
+    [
+     "Franklin Roosevelt",
+     "New Deal during the Depression"
+    ],
+    [
+     "John F. Kennedy",
+     "early 1960s space programme push"
+    ],
+    [
+     "George Washington",
+     "first president under the Constitution"
+    ]
+   ],
+   "explanationMm": "သမ္မတများနှင့် ၎င်းတို့ခေတ် အဖြစ်အပျက်များကို တွဲဖက်ထားသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-144",
+   "chapterId": "ss-history",
+   "topic": "us events order",
+   "difficulty": 3,
+   "type": "ordering",
+   "prompt": "Arrange these events from earliest to latest.",
+   "options": [
+    "First Moon landing",
+    "Louisiana Purchase",
+    "Civil Rights Act of 1964",
+    "Attack on Pearl Harbor"
+   ],
+   "answer": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "explanationMm": "အစဉ်မှာ Louisiana Purchase၊ Pearl Harbor၊ 1964 Act၊ လဆင်းသက်ခြင်း ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-145",
+   "chapterId": "ss-economics",
+   "topic": "lemonade stand",
+   "difficulty": 1,
+   "type": "passage_set",
+   "passage": "Maya rents a small stall at the weekend market for a fixed amount each Saturday. For every cup of lemonade she sells, she uses lemons, sugar and a paper cup, so those costs rise with each sale. On a hot day she sells twice as many cups, but the stall rent is exactly the same as on a quiet, rainy day.",
+   "prompt": "Which cost in the passage stays the same whether Maya sells many cups or few?",
+   "options": [
+    "The rent for her market stall",
+    "The lemons she buys for each cup of lemonade",
+    "The sugar she uses in every single drink she sells",
+    "The cups she hands to each paying customer"
+   ],
+   "answer": 0,
+   "explanationMm": "ဈေးဆိုင်ခန်းငှားခသည် ရောင်းရသည်ဖြစ်စေ မရောင်းရသည်ဖြစ်စေ မပြောင်းပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-146",
+   "chapterId": "ss-economics",
+   "topic": "rent chart",
+   "difficulty": 2,
+   "type": "passage_set",
+   "passage": "A chart compares average rents and average wages in a city over ten years. At the start, a typical worker spent about a quarter of monthly pay on rent. Ten years later, rents had risen by sixty percent, while wages had risen by only twenty percent. The same worker now spent well over a third of monthly pay on rent, leaving less for food, transport and savings.",
+   "prompt": "What trend does the chart description show?",
+   "options": [
+    "Wages rose much faster than rents in every year shown",
+    "Rents rose faster than wages",
+    "Both rents and wages fell steadily over the whole period",
+    "Rents stayed exactly the same while wages doubled"
+   ],
+   "answer": 1,
+   "explanationMm": "အိမ်ငှားခသည် လစာထက် ပိုမြန်စွာ တိုးလာခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-147",
+   "chapterId": "ss-economics",
+   "topic": "bank loan",
+   "difficulty": 1,
+   "type": "passage_set",
+   "passage": "When a bakery owner borrows money to buy a new oven, the bank expects the loan to be repaid with interest over three years. The interest is the price of borrowing: it gives the bank income, and it also covers the risk that some borrowers may fail to repay. Borrowers with a good record of repaying usually pay lower interest than those seen as risky.",
+   "prompt": "Why does the bank charge interest on the loan in the passage?",
+   "options": [
+    "To punish people who borrow",
+    "Because banks must lend for free",
+    "To earn income and cover the risk of lending",
+    "So nobody repays on time"
+   ],
+   "answer": 2,
+   "explanationMm": "ဘဏ်သည် ဝင်ငွေရရန်နှင့် ချေးငွေအန္တရာယ်ကို ကာမိရန် အတိုးကောက်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-148",
+   "chapterId": "ss-economics",
+   "topic": "job training",
+   "difficulty": 3,
+   "type": "passage_set",
+   "passage": "When the town's main factory closed, many workers found that their old skills were no longer in demand. A training centre began offering courses in computer repair, nursing support and bookkeeping. Employers helped design the courses, so graduates learned exactly the skills local businesses were hiring for. Within a year, most graduates had found new jobs, though often in different industries from before.",
+   "prompt": "How does training help workers in the passage?",
+   "options": [
+    "It guarantees every worker a job for the rest of their life",
+    "It removes the need for businesses to pay any wages",
+    "It stops new technology from changing any kind of work",
+    "It gives them skills employers want"
+   ],
+   "answer": 3,
+   "explanationMm": "သင်တန်းသည် အလုပ်ရှင်များ လိုချင်သော ကျွမ်းကျင်မှုများကို ပေးသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-149",
+   "chapterId": "ss-economics",
+   "topic": "import prices",
+   "difficulty": 3,
+   "type": "passage_set",
+   "passage": "Shoes made abroad now arrive in the country's shops at prices well below those of shoes made at home, where wages are higher. Shoppers welcome the lower prices and buy more pairs. Local shoe factories, however, lose orders, cut working hours, and ask the government to raise taxes on imported shoes to protect their workers.",
+   "prompt": "What is one likely effect of cheaper imported shoes in the passage?",
+   "options": [
+    "Local shoe makers face stronger competition",
+    "Every local shoe shop will immediately double its prices",
+    "Shoppers will have fewer choices than they had before",
+    "The country will stop importing goods from anywhere else"
+   ],
+   "answer": 0,
+   "explanationMm": "ဈေးသက်သာသော တင်သွင်းဖိနပ်များကြောင့် ဒေသခံဖိနပ်လုပ်သူများ ပြိုင်ဆိုင်မှု ပိုခံရသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-150",
+   "chapterId": "ss-economics",
+   "topic": "producer meaning",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "In economics, a producer is someone who:",
+   "options": [
+    "Buys goods only for personal use at home",
+    "Makes goods or provides services",
+    "Collects taxes for the national government each year",
+    "Decides the interest rate for every bank in the country"
+   ],
+   "answer": 1,
+   "explanationMm": "Producer ဆိုသည်မှာ ကုန်ပစ္စည်းထုတ်လုပ်သူ သို့မဟုတ် ဝန်ဆောင်မှုပေးသူ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-151",
+   "chapterId": "ss-economics",
+   "topic": "competition benefit",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Competition among businesses usually benefits consumers by:",
+   "options": [
+    "Forcing every shop to sell exactly the same product",
+    "Making it illegal for new businesses to open anywhere",
+    "Pushing prices down and quality up",
+    "Guaranteeing that prices rise every month without fail"
+   ],
+   "answer": 2,
+   "explanationMm": "ပြိုင်ဆိုင်မှုကြောင့် ဈေးနှုန်းကျပြီး အရည်အသွေး တက်လာတတ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-152",
+   "chapterId": "ss-economics",
+   "topic": "specialization trade",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Trade between countries grows when each country:",
+   "options": [
+    "Refuses to buy anything made in another country",
+    "Produces every good itself, however costly that may be",
+    "Uses only paper money printed by its own government",
+    "Specialises in what it produces efficiently"
+   ],
+   "answer": 3,
+   "explanationMm": "နိုင်ငံတစ်ခုချင်းစီ ထိရောက်စွာ ထုတ်လုပ်နိုင်သည်ကို အထူးပြုသောအခါ ကုန်သွယ်မှု တိုးလာသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-153",
+   "chapterId": "ss-economics",
+   "topic": "federal reserve",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "The Federal Reserve is the United States':",
+   "options": [
+    "Central bank",
+    "Largest private shopping company in the whole country",
+    "Court that decides all trade disputes between states",
+    "Agency that builds highways and bridges across the nation"
+   ],
+   "answer": 0,
+   "explanationMm": "Federal Reserve သည် အမေရိကန်၏ ဗဟိုဘဏ် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-154",
+   "chapterId": "ss-economics",
+   "topic": "recession meaning",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A recession is a period when:",
+   "options": [
+    "All prices fall to zero",
+    "Economic activity declines for a time",
+    "Government stops collecting taxes",
+    "Every business doubles profits"
+   ],
+   "answer": 1,
+   "explanationMm": "Recession ဆိုသည်မှာ စီးပွားရေးလုပ်ဆောင်မှု ခေတ္တ ကျဆင်းသော ကာလဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-155",
+   "chapterId": "ss-economics",
+   "topic": "needs and wants",
+   "difficulty": 1,
+   "type": "mcq_multi",
+   "prompt": "Which are basic needs rather than wants? Select all that apply.",
+   "options": [
+    "Food",
+    "Shelter",
+    "A luxury sports car",
+    "Designer jewellery for parties"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanationMm": "အစားအစာနှင့် နေအိမ်သည် အခြေခံလိုအပ်ချက်များ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-156",
+   "chapterId": "ss-economics",
+   "topic": "savings interest tf",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: Saving money in a bank account can earn interest over time.",
+   "answer": true,
+   "explanationMm": "မှန်သည်။ ဘဏ်တွင် စုဆောင်းထားသော ငွေသည် အတိုး ရနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-157",
+   "chapterId": "ss-economics",
+   "topic": "money borrowed term",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "Fill in the blank: Money borrowed that must be repaid is called a ___.",
+   "answer": "loan",
+   "acceptedVariants": [
+    "Loan"
+   ],
+   "explanationMm": "ပြန်ဆပ်ရသော ချေးငွေကို loan ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-158",
+   "chapterId": "ss-economics",
+   "topic": "econ terms two",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each economics term — consumer, producer, market, profit — with its meaning.",
+   "pairs": [
+    [
+     "consumer",
+     "person who buys goods"
+    ],
+    [
+     "producer",
+     "person who makes goods"
+    ],
+    [
+     "market",
+     "where buyers and sellers meet"
+    ],
+    [
+     "profit",
+     "money left after costs"
+    ]
+   ],
+   "explanationMm": "Consumer၊ producer၊ market နှင့် profit တို့၏ အဓိပ္ပာယ်များကို တွဲဖက်ထားသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-159",
+   "chapterId": "ss-economics",
+   "topic": "discount calc",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A jacket priced at 80 dollars is discounted by 25 percent. How many dollars is the discount?",
+   "answer": 20,
+   "tolerance": 0.01,
+   "explanationMm": "80×25÷100=20 ဖြစ်သောကြောင့် လျှော့ဈေးမှာ 20 dollars ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-160",
+   "chapterId": "ss-geography",
+   "topic": "rain shadow",
+   "difficulty": 3,
+   "type": "passage_set",
+   "passage": "Moist air from the ocean rises as it meets a high mountain range. As the air climbs, it cools and drops much of its rain on the western slopes, where forests grow thick. By the time the air descends on the eastern side, it is dry and warm. Farms there need irrigation, and the landscape is open grassland and desert scrub.",
+   "prompt": "Why is the land east of the mountains dry in the passage?",
+   "options": [
+    "The ocean moves away from the coast every winter season",
+    "Rivers flow uphill and carry all the rain back to the sea",
+    "Air loses its moisture crossing the mountains",
+    "Farmers there refuse to plant any crops that need water"
+   ],
+   "answer": 2,
+   "explanationMm": "လေသည် တောင်များကို ဖြတ်ကျော်စဉ် အစိုဓာတ် ဆုံးရှုံးသွားသောကြောင့် အရှေ့ဘက် ခြောက်သွေ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-161",
+   "chapterId": "ss-geography",
+   "topic": "monsoon",
+   "difficulty": 1,
+   "type": "passage_set",
+   "passage": "For months the land waits under a hot, dry sky, and wells fall lower each week. Then the winds reverse, blowing in from the ocean, and dark clouds build over the hills. Rain falls heavily for weeks, filling rivers and rice fields. Farmers time their planting to this seasonal change, knowing that a late or weak monsoon can mean a poor harvest.",
+   "prompt": "What does the monsoon bring to the region in the passage?",
+   "options": [
+    "Snow that covers the fields for the whole year",
+    "A complete end to farming in every village nearby",
+    "Winds that never change direction at any time of year",
+    "Seasonal heavy rains"
+   ],
+   "answer": 3,
+   "explanationMm": "မုတ်သုံလေသည် ရာသီအလိုက် မိုးသည်းထန်စွာ ရွာသွန်းစေသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-162",
+   "chapterId": "ss-geography",
+   "topic": "oasis",
+   "difficulty": 1,
+   "type": "passage_set",
+   "passage": "In the middle of a vast desert, a cluster of palm trees marks an oasis. Beneath the sand, water from distant mountains collects in underground layers and rises close to the surface here. Families dig wells, grow dates and vegetables in small gardens, and rest their animals in the shade before crossing the dry land beyond.",
+   "prompt": "Why can people farm at the oasis in the passage?",
+   "options": [
+    "Water is available underground there",
+    "Rain falls every day of the year in that desert",
+    "The sand itself contains all the food plants need",
+    "Trucks bring soil from distant mountains each morning"
+   ],
+   "answer": 0,
+   "explanationMm": "မြေအောက်ရေ ရရှိသောကြောင့် အိုအေစစ်တွင် စိုက်ပျိုးနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-163",
+   "chapterId": "ss-geography",
+   "topic": "island trade winds",
+   "difficulty": 2,
+   "type": "passage_set",
+   "passage": "Sailors crossing the ocean learned that in certain latitudes the wind blew steadily from the same direction for much of the year. By sailing into these belts of reliable wind, captains could plan long voyages between island groups and trading ports. A ship that missed the favourable winds might wait weeks for weather that would carry it home.",
+   "prompt": "How did steady winds help sailors in the passage?",
+   "options": [
+    "They stopped waves from forming anywhere on the ocean",
+    "They made long ocean voyages more predictable",
+    "They allowed ships to sail without any sails or crew",
+    "They kept every island exactly the same distance apart"
+   ],
+   "answer": 1,
+   "explanationMm": "တည်ငြိမ်သော လေများကြောင့် ပင်လယ်ခရီးရှည်များကို ပိုမို ခန့်မှန်းနိုင်ခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-164",
+   "chapterId": "ss-geography",
+   "topic": "longitude lines",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Lines of longitude measure distance:",
+   "options": [
+    "North or south of the equator in every hemisphere",
+    "Above or below sea level on mountain peaks",
+    "East or west of the prime meridian",
+    "Between the poles along the surface of the ocean"
+   ],
+   "answer": 2,
+   "explanationMm": "Longitude မျဉ်းများသည် prime meridian ၏ အရှေ့/အနောက် အကွာအဝေးကို တိုင်းသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-165",
+   "chapterId": "ss-geography",
+   "topic": "amazon continent",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "The Amazon rainforest is mainly in:",
+   "options": [
+    "Northern Europe, near the Arctic Circle",
+    "Central Asia, between high mountain ranges",
+    "Southern Australia, along the dry interior",
+    "South America"
+   ],
+   "answer": 3,
+   "explanationMm": "Amazon မိုးသစ်တောသည် တောင်အမေရိကတွင် အဓိက တည်ရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-166",
+   "chapterId": "ss-geography",
+   "topic": "nile river",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "The Nile River flows through which continent?",
+   "options": [
+    "Africa",
+    "Asia, from the Himalayas to the Pacific Ocean",
+    "Europe, from the Alps to the Mediterranean Sea",
+    "North America, from Canada to the Gulf of Mexico"
+   ],
+   "answer": 0,
+   "explanationMm": "နိုင်းမြစ်သည် အာဖရိကတိုက်ကို ဖြတ်သန်း စီးဆင်းသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-167",
+   "chapterId": "ss-geography",
+   "topic": "tectonic plates",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Earthquakes often occur where:",
+   "options": [
+    "Rivers slow down and drop their sediment load",
+    "Tectonic plates meet and move",
+    "Ocean tides rise and fall along sandy beaches",
+    "Desert winds pile sand into large moving dunes"
+   ],
+   "answer": 1,
+   "explanationMm": "မြေလွှာပြားများ ဆုံတွေ့ ရွေ့လျားသောနေရာများတွင် ငလျင် လှုပ်တတ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-168",
+   "chapterId": "ss-geography",
+   "topic": "climate vs weather",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Climate differs from weather because climate describes:",
+   "options": [
+    "The temperature at one moment on a single afternoon",
+    "Only whether it will rain later today or tomorrow",
+    "Typical conditions over a long period",
+    "The direction of the wind during one passing storm"
+   ],
+   "answer": 2,
+   "explanationMm": "Climate ဆိုသည်မှာ ကာလရှည် ပုံမှန်အခြေအနေများကို ဖော်ပြသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-169",
+   "chapterId": "ss-geography",
+   "topic": "australia hemisphere",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Australia is located mainly in the:",
+   "options": [
+    "Northern Hemisphere, above the equator line",
+    "Western edge of the continent of Europe",
+    "Arctic region near the North Pole itself",
+    "Southern Hemisphere"
+   ],
+   "answer": 3,
+   "explanationMm": "ဩစတြေးလျသည် တောင်ကမ္ဘာခြမ်းတွင် အဓိက တည်ရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-170",
+   "chapterId": "ss-geography",
+   "topic": "japan capital geo",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "The capital city of Japan is:",
+   "options": [
+    "Tokyo",
+    "Seoul, the capital of South Korea",
+    "Beijing, the capital city of China",
+    "Bangkok, the capital city of Thailand"
+   ],
+   "answer": 0,
+   "explanationMm": "ဂျပန်၏ မြို့တော်မှာ တိုကျို ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-171",
+   "chapterId": "ss-geography",
+   "topic": "delta formation",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A river delta forms when a river:",
+   "options": [
+    "Cuts a canyon through rock",
+    "Drops sediment as it slows near its mouth",
+    "Freezes in a long cold winter",
+    "Flows uphill from the sea"
+   ],
+   "answer": 1,
+   "explanationMm": "မြစ်သည် မြစ်ဝနားတွင် နှေးသွား၍ အနည်အနှစ် ချသောအခါ မြစ်ဝကျွန်းပေါ် ဖြစ်လာသည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-172",
+   "chapterId": "ss-geography",
+   "topic": "water bodies",
+   "difficulty": 1,
+   "type": "mcq_multi",
+   "prompt": "Which are bodies of water? Select all that apply.",
+   "options": [
+    "Ocean",
+    "Lake",
+    "Mountain range",
+    "Desert plateau"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanationMm": "သမုဒ္ဒရာနှင့် ရေကန်သည် ရေထုများ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-173",
+   "chapterId": "ss-geography",
+   "topic": "equator climate tf",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: The equator is an imaginary line around the middle of Earth.",
+   "answer": true,
+   "explanationMm": "မှန်သည်။ အီကွေတာသည် ကမ္ဘာအလယ်ကို ပတ်သော စိတ်ကူးမျဉ်း ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "ged-ss-174",
+   "chapterId": "ss-geography",
+   "topic": "largest desert hot",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "Fill in the blank: The large hot desert in northern Africa is the ___.",
+   "answer": "Sahara",
+   "acceptedVariants": [
+    "Sahara Desert",
+    "sahara"
+   ],
+   "explanationMm": "မြောက်အာဖရိကရှိ ပူပြင်းသော သဲကန္တာရကြီးမှာ Sahara ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/"
   }
  ],
  "mocks": [
@@ -2114,6 +3169,46 @@
     "ged-ss-035",
     "ged-ss-047",
     "ged-ss-063"
+   ]
+  },
+  {
+   "id": "ged-ss-mock-4",
+   "title": "GED Social Studies Mock Exam 4 (own-written) — Exam-Style (own-written)",
+   "durationMinutes": 70,
+   "questionIds": [
+    "ged-ss-051",
+    "ged-ss-030",
+    "ged-ss-076",
+    "ged-ss-133",
+    "ged-ss-089",
+    "ged-ss-043",
+    "ged-ss-129",
+    "ged-ss-144",
+    "ged-ss-036",
+    "ged-ss-146",
+    "ged-ss-124",
+    "ged-ss-131",
+    "ged-ss-090",
+    "ged-ss-147",
+    "ged-ss-058",
+    "ged-ss-130",
+    "ged-ss-029",
+    "ged-ss-127",
+    "ged-ss-136",
+    "ged-ss-050",
+    "ged-ss-116",
+    "ged-ss-141",
+    "ged-ss-086",
+    "ged-ss-128",
+    "ged-ss-135",
+    "ged-ss-033",
+    "ged-ss-119",
+    "ged-ss-140",
+    "ged-ss-148",
+    "ged-ss-120",
+    "ged-ss-103",
+    "ged-ss-150",
+    "ged-ss-122"
    ]
   }
  ]
