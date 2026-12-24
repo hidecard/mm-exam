@@ -1,995 +1,2105 @@
 {
-  "packId": "ged-mathematical-reasoning",
-  "track": "ged",
-  "subject": "Mathematical Reasoning",
-  "subjectMm": "သင်္ချာ ဆင်ခြင်တွေးခေါ်မှု",
-  "version": 1,
-  "chapters": [
-    {
-      "id": "math-number",
-      "title": "Number Sense and Operations",
-      "titleMm": "ကိန်းဂဏန်းနှင့် လုပ်ဆောင်ချက်များ"
-    },
-    {
-      "id": "math-ratio",
-      "title": "Ratios, Proportions and Percents",
-      "titleMm": "အချိုး၊ အချိုးကျမှုနှင့် ရာခိုင်နှုန်း"
-    },
-    {
-      "id": "math-algebra",
-      "title": "Algebra and Equations",
-      "titleMm": "အက္ခရာသင်္ချာနှင့် ညီမျှခြင်းများ"
-    },
-    {
-      "id": "math-functions",
-      "title": "Functions and Graphs",
-      "titleMm": "ဖန်ရှင်နှင့် ဂရပ်များ"
-    },
-    {
-      "id": "math-geometry",
-      "title": "Geometry and Measurement",
-      "titleMm": "ဂျီဩမေတြီနှင့် တိုင်းတာမှု"
-    },
-    {
-      "id": "math-data",
-      "title": "Data and Probability",
-      "titleMm": "ဒေတာနှင့် ဖြစ်နိုင်ခြေ"
-    }
-  ],
-  "questions": [
-    {
-      "id": "ged-math-001",
-      "chapterId": "math-number",
-      "topic": "integers",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "A freezer temperature rises from -14°C to -3°C. What is the increase in temperature?",
-      "explanationMm": "-3 - (-14) = 11 ဒီဂရီ တိုးလာသည်။ အနှုတ်ကိန်းနုတ်ခြင်းသည် ပေါင်းခြင်းနှင့် တူသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "11°C",
-        "9°C",
-        "14 degrees Celsius",
-        "17°C"
-      ],
-      "answer": 0,
-      "promptMm": "အပူချိန် ဘယ်လောက် တိုးလာသလဲ။"
-    },
-    {
-      "id": "ged-math-002",
-      "chapterId": "math-number",
-      "topic": "fractions",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "What is 3/4 + 5/6?",
-      "explanationMm": "ဘုံပိုင်းခြေ 12 ထားပါ။ 9/12 + 10/12 = 19/12 = 1 7/12 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "8/10",
-        "1 7/12",
-        "19/24",
-        "1 1/12"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "ged-math-003",
-      "chapterId": "math-number",
-      "topic": "order of operations",
-      "difficulty": 1,
-      "type": "numeric",
-      "prompt": "Evaluate: 6 + 4 × (9 - 5) ÷ 2",
-      "explanationMm": "ကွင်းအတွင်း အရင်တွက်ပါ။ 9-5=4၊ 4×4÷2=8၊ ထို့နောက် 6+8=14 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": 14,
-      "tolerance": 0
-    },
-    {
-      "id": "ged-math-004",
-      "chapterId": "math-number",
-      "topic": "prime factors",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "What is the greatest common factor of 36 and 54?",
-      "explanationMm": "36=2²×3²၊ 54=2×3³ ဖြစ်သည်။ ဘုံအချက်များမှာ 2×3²=18 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "6",
-        "9",
-        "18",
-        "12"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "ged-math-005",
-      "chapterId": "math-number",
-      "topic": "exponents",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "Simplify: (2³)² ÷ 2⁴",
-      "explanationMm": "(2³)²=2⁶ ဖြစ်သည်။ 2⁶÷2⁴=2²=4 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "2",
-        "16",
-        "8",
-        "4"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "ged-math-006",
-      "chapterId": "math-number",
-      "topic": "square roots",
-      "difficulty": 2,
-      "type": "fill_blank",
-      "prompt": "The square root of 169 is ____.",
-      "explanationMm": "13×13=169 ဖြစ်သောကြောင့် အဖြေမှာ 13 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": "13",
-      "acceptedVariants": [
-        "13.0",
-        "+13"
-      ]
-    },
-    {
-      "id": "ged-math-007",
-      "chapterId": "math-number",
-      "topic": "scientific notation",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "Which number is written in scientific notation correctly for 0.00042?",
-      "explanationMm": "ဒသမအမှတ်ကို ညာဘက် 4 နေရာ ရွှေ့ရသည်။ ထို့ကြောင့် 4.2×10⁻⁴ ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "4.2 × 10⁻⁴",
-        "42 × 10⁻⁵",
-        "4.2 × 10⁴",
-        "0.42 × 10⁻³"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "ged-math-008",
-      "chapterId": "math-number",
-      "topic": "multi-select factors",
-      "difficulty": 2,
-      "type": "mcq_multi",
-      "prompt": "Select ALL numbers that are multiples of both 4 and 6.",
-      "explanationMm": "4 နှင့် 6 ၏ ဘုံဆတိုးကိန်းများသည် 12 ၏ ဆတိုးကိန်းများ ဖြစ်သည်။ 24 နှင့် 36 ကိုက်ညီသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "18",
-        "24",
-        "30",
-        "36",
-        "42"
-      ],
-      "answer": [
-        1,
-        3
-      ]
-    },
-    {
-      "id": "ged-math-009",
-      "chapterId": "math-number",
-      "topic": "ordering decimals",
-      "difficulty": 1,
-      "type": "ordering",
-      "prompt": "Put these numbers in order from smallest to largest.",
-      "explanationMm": "အနှုတ်ကိန်းတွင် -1.2 က -0.8 ထက် ငယ်သည်။ ထို့နောက် 0.05၊ 0.5 အစဉ်လိုက် ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "0.5",
-        "-0.8",
-        "0.05",
-        "-1.2"
-      ],
-      "answer": [
-        3,
-        1,
-        2,
-        0
-      ]
-    },
-    {
-      "id": "ged-math-010",
-      "chapterId": "math-ratio",
-      "topic": "unit rate",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "A cyclist travels 84 km in 3.5 hours at a constant speed. What is the speed?",
-      "explanationMm": "အမြန်နှုန်း = အကွာအဝေး ÷ အချိန် = 84 ÷ 3.5 = 24 km/h ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "21 kilometers per hour",
-        "24 km/h",
-        "28 km/h",
-        "32 km/h"
-      ],
-      "answer": 1,
-      "promptMm": "တစ်နာရီ အမြန်နှုန်းကို ရှာပါ။"
-    },
-    {
-      "id": "ged-math-011",
-      "chapterId": "math-ratio",
-      "topic": "percent discount",
-      "difficulty": 1,
-      "type": "numeric",
-      "prompt": "A jacket originally costs $80 and is discounted by 25%. What is the sale price in dollars?",
-      "explanationMm": "လျှော့စျေးမှာ 80×0.25=20 ဒေါ်လာ ဖြစ်သည်။ ရောင်းစျေး 80-20=60 ဒေါ်လာ ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": 60,
-      "tolerance": 0.01
-    },
-    {
-      "id": "ged-math-012",
-      "chapterId": "math-ratio",
-      "topic": "proportion",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "A recipe uses 3 cups of flour for 12 muffins. How many cups are needed for 20 muffins?",
-      "explanationMm": "တစ်လုံးအတွက် 3÷12=0.25 ခွက် လိုသည်။ 20×0.25=5 ခွက် ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "4 cups",
-        "4.5 cups",
-        "5 cups",
-        "6 cups"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "ged-math-013",
-      "chapterId": "math-ratio",
-      "topic": "percent increase",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "A town's population grows from 2,400 to 2,760. What is the percent increase?",
-      "explanationMm": "တိုးလာမှုမှာ 360 ဖြစ်သည်။ 360÷2400=0.15၊ ဆိုလိုသည်မှာ 15% ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "12 percent",
-        "13%",
-        "18%",
-        "15%"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "ged-math-014",
-      "chapterId": "math-ratio",
-      "topic": "ratio sharing",
-      "difficulty": 2,
-      "type": "numeric",
-      "prompt": "Two workers share $350 in the ratio 3:4. How many dollars does the worker with the larger share receive?",
-      "explanationMm": "အပိုင်းစုစုပေါင်း 7 ပိုင်း၊ တစ်ပိုင်းမှာ 50 ဒေါ်လာ ဖြစ်သည်။ ကြီးသောအပိုင်း 4×50=200 ဒေါ်လာ ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": 200,
-      "tolerance": 0.01
-    },
-    {
-      "id": "ged-math-015",
-      "chapterId": "math-ratio",
-      "topic": "tax",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "An item costs $45 before 8% sales tax. What is the total cost?",
-      "explanationMm": "အခွန်မှာ 45×0.08=3.60 ဖြစ်သည်။ စုစုပေါင်း 48.60 ဒေါ်လာ ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "$48.60",
-        "$47.60 total cost",
-        "$46.80",
-        "$49.00"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "ged-math-016",
-      "chapterId": "math-ratio",
-      "topic": "scale",
-      "difficulty": 3,
-      "type": "mcq_single",
-      "prompt": "On a map, 2 cm represents 15 km. Two villages are 7 cm apart on the map. What is the real distance?",
-      "explanationMm": "1 cm သည် 7.5 km ကိုယ်စားပြုသည်။ 7×7.5=52.5 km ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "45 km",
-        "52.5 km",
-        "50 km",
-        "105 kilometers"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "ged-math-017",
-      "chapterId": "math-ratio",
-      "topic": "percent of number",
-      "difficulty": 1,
-      "type": "fill_blank",
-      "prompt": "15% of 240 is ____.",
-      "explanationMm": "240×0.15=36 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": "36",
-      "acceptedVariants": [
-        "36.0"
-      ]
-    },
-    {
-      "id": "ged-math-018",
-      "chapterId": "math-ratio",
-      "topic": "matching rates",
-      "difficulty": 2,
-      "type": "matching",
-      "prompt": "Match each situation with its unit rate.",
-      "explanationMm": "တစ်ခုချင်းစီကို အချိန်ဖြင့် စားပါ။ 120÷4=30၊ 90÷2=45၊ 100÷5=20 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "pairs": [
-        [
-          "120 km in 4 hours",
-          "30 km per hour"
-        ],
-        [
-          "90 km in 2 hours",
-          "45 km per hour"
-        ],
-        [
-          "100 pages in 5 hours",
-          "20 pages per hour"
-        ]
-      ]
-    },
-    {
-      "id": "ged-math-019",
-      "chapterId": "math-algebra",
-      "topic": "linear equation",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "Solve for x: 3x + 7 = 25",
-      "explanationMm": "နှစ်ဖက်လုံးမှ 7 နုတ်ပါ။ 3x=18၊ ထို့ကြောင့် x=6 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "4",
-        "5",
-        "6",
-        "8"
-      ],
-      "answer": 2,
-      "promptMm": "x ၏ တန်ဖိုးကို ရှာပါ။"
-    },
-    {
-      "id": "ged-math-020",
-      "chapterId": "math-algebra",
-      "topic": "two-step equation",
-      "difficulty": 2,
-      "type": "numeric",
-      "prompt": "Solve for x: 5(x - 2) = 35",
-      "explanationMm": "နှစ်ဖက်လုံးကို 5 ဖြင့် စားပါ။ x-2=7၊ ထို့ကြောင့် x=9 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": 9,
-      "tolerance": 0
-    },
-    {
-      "id": "ged-math-021",
-      "chapterId": "math-algebra",
-      "topic": "inequality",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "Which value satisfies 2x - 3 > 9?",
-      "explanationMm": "2x>12၊ x>6 ဖြစ်သည်။ ရွေးချယ်စရာများထဲမှ 7 သာ 6 ထက် ကြီးသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "4",
-        "5",
-        "6",
-        "7"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "ged-math-022",
-      "chapterId": "math-algebra",
-      "topic": "system",
-      "difficulty": 3,
-      "type": "mcq_single",
-      "prompt": "If x + y = 14 and x - y = 4, what is x?",
-      "explanationMm": "ညီမျှခြင်းနှစ်ခုကို ပေါင်းပါ။ 2x=18၊ ထို့ကြောင့် x=9 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "9",
-        "7",
-        "5",
-        "10"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "ged-math-023",
-      "chapterId": "math-algebra",
-      "topic": "expanding",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "Expand: 4(2x - 3) + 5x",
-      "explanationMm": "8x-12+5x=13x-12 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "13x + 12",
-        "13x - 12",
-        "7x - 12",
-        "8x - 7"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "ged-math-024",
-      "chapterId": "math-algebra",
-      "topic": "factoring",
-      "difficulty": 3,
-      "type": "mcq_single",
-      "prompt": "Factor completely: x² - 9",
-      "explanationMm": "x²-9 သည် နှစ်ထပ်ကိန်းခြားနားချက် ဖြစ်သည်။ (x-3)(x+3) ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "(x - 9)(x + 1)",
-        "(x - 3)²",
-        "(x - 3)(x + 3)",
-        "(x + 9)(x - 1)"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "ged-math-025",
-      "chapterId": "math-algebra",
-      "topic": "word problem",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "A plumber charges a $40 call-out fee plus $35 per hour. The total bill is $180. How many hours did the plumber work?",
-      "explanationMm": "40+35h=180 ဖြစ်သည်။ 35h=140၊ h=4 နာရီ ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "3 hours",
-        "6 hours of work",
-        "5 hours",
-        "4 hours"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "ged-math-026",
-      "chapterId": "math-algebra",
-      "topic": "substitution",
-      "difficulty": 1,
-      "type": "fill_blank",
-      "prompt": "If a = 4 and b = -2, then 3a - b = ____.",
-      "explanationMm": "3×4 - (-2) = 12+2 = 14 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": "14",
-      "acceptedVariants": [
-        "14.0",
-        "+14"
-      ]
-    },
-    {
-      "id": "ged-math-027",
-      "chapterId": "math-algebra",
-      "topic": "quadratic roots",
-      "difficulty": 3,
-      "type": "mcq_multi",
-      "prompt": "Select ALL solutions of x² - 5x + 6 = 0.",
-      "explanationMm": "(x-2)(x-3)=0 ဖြစ်သောကြောင့် x=2 သို့မဟုတ် x=3 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "1",
-        "2",
-        "3",
-        "6"
-      ],
-      "answer": [
-        1,
-        2
-      ]
-    },
-    {
-      "id": "ged-math-028",
-      "chapterId": "math-algebra",
-      "topic": "rearranging formula",
-      "difficulty": 3,
-      "type": "mcq_single",
-      "prompt": "The formula for the area of a trapezoid is A = (a+b)h/2. Which expression gives h in terms of A, a and b?",
-      "explanationMm": "နှစ်ဖက်လုံးကို 2 ဖြင့် မြှောက်၍ (a+b) ဖြင့် စားပါ။ h=2A/(a+b) ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "h = 2A/(a+b)",
-        "h = A/(a+b)",
-        "h = 2A(a+b)",
-        "h = (a+b)/2A"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "ged-math-029",
-      "chapterId": "math-functions",
-      "topic": "function value",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "If f(x) = 2x² - 3, what is f(3)?",
-      "explanationMm": "f(3)=2×9-3=18-3=15 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "9",
-        "15",
-        "12",
-        "33"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "ged-math-030",
-      "chapterId": "math-functions",
-      "topic": "slope from table",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "A table shows x: 0, 1, 2, 3 and y: 5, 8, 11, 14. What is the slope of the line through these points?",
-      "explanationMm": "x တစ်ခု တိုးတိုင်း y 3 တိုးသည်။ ထို့ကြောင့် လျှောစောက် slope မှာ 3 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "2",
-        "5",
-        "3",
-        "8"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "ged-math-031",
-      "chapterId": "math-functions",
-      "topic": "graph description intercept",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "A line on a graph crosses the y-axis at (0, -2) and passes through (4, 6). What is its equation?",
-      "explanationMm": "slope=(6-(-2))÷4=2 ဖြစ်ပြီး y-intercept မှာ -2 ဖြစ်သည်။ y=2x-2 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "y = 2x + 6",
-        "y = -2x + 2",
-        "y = 4x - 2",
-        "y = 2x - 2"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "ged-math-032",
-      "chapterId": "math-functions",
-      "topic": "interpreting graph",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "A distance-time graph shows a cyclist: 0 min at 0 km, 10 min at 3 km, 20 min at 3 km, 30 min at 7 km. During which interval was the cyclist resting?",
-      "explanationMm": "10 မှ 20 မိနစ်အတွင်း အကွာအဝေး 3 km တွင် မပြောင်းလဲသောကြောင့် ရပ်နေခြင်း ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "10-20 minutes",
-        "0-10 minutes",
-        "20-30 minutes",
-        "The cyclist never rested"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "ged-math-033",
-      "chapterId": "math-functions",
-      "topic": "proportional graph",
-      "difficulty": 1,
-      "type": "numeric",
-      "prompt": "A proportional relationship passes through (6, 42). What is y when x = 10?",
-      "explanationMm": "အချိုးမှာ 42÷6=7 ဖြစ်သည်။ y=7×10=70 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": 70,
-      "tolerance": 0
-    },
-    {
-      "id": "ged-math-034",
-      "chapterId": "math-functions",
-      "topic": "matching equations",
-      "difficulty": 2,
-      "type": "matching",
-      "prompt": "Match each equation with its y-intercept.",
-      "explanationMm": "y=mx+c ပုံစံတွင် c သည် y-intercept ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "pairs": [
-        [
-          "y = 3x + 4",
-          "4"
-        ],
-        [
-          "y = -x - 7",
-          "-7"
-        ],
-        [
-          "y = 0.5x",
-          "0"
-        ]
-      ]
-    },
-    {
-      "id": "ged-math-035",
-      "chapterId": "math-functions",
-      "topic": "ordering slopes",
-      "difficulty": 3,
-      "type": "ordering",
-      "prompt": "Order these lines by slope, from smallest to largest: A: y=2x+1, B: y=-3x+5, C: y=0.5x-2, D: y=x+4",
-      "explanationMm": "slope များမှာ A=2၊ B=-3၊ C=0.5၊ D=1 ဖြစ်သည်။ အစဉ်မှာ B၊ C၊ D၊ A ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "A: y = 2x + 1",
-        "B: y = -3x + 5",
-        "C: y = 0.5x - 2",
-        "D: y = x + 4"
-      ],
-      "answer": [
-        1,
-        2,
-        3,
-        0
-      ]
-    },
-    {
-      "id": "ged-math-036",
-      "chapterId": "math-functions",
-      "topic": "function table fill",
-      "difficulty": 1,
-      "type": "fill_blank",
-      "prompt": "For y = 4x - 1, when x = 5, y = ____.",
-      "explanationMm": "4×5-1=19 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": "19",
-      "acceptedVariants": [
-        "19.0"
-      ]
-    },
-    {
-      "id": "ged-math-037",
-      "chapterId": "math-geometry",
-      "topic": "rectangle area",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "A rectangle is 9 cm long and 6 cm wide. What is its area?",
-      "explanationMm": "ဧရိယာ=အလျား×အနံ=9×6=54 cm² ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "15 cm²",
-        "54 cm²",
-        "30 cm²",
-        "108 cm²"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "ged-math-038",
-      "chapterId": "math-geometry",
-      "topic": "triangle angles",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "Two angles of a triangle measure 48° and 67°. What is the third angle?",
-      "explanationMm": "တြိဂံထောင့်များ ပေါင်းလဒ် 180° ဖြစ်သည်။ 180-48-67=65° ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "55°",
-        "75°",
-        "65°",
-        "115°"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "ged-math-039",
-      "chapterId": "math-geometry",
-      "topic": "circle circumference",
-      "difficulty": 2,
-      "type": "numeric",
-      "prompt": "A circle has radius 7 cm. Using π ≈ 3.14, what is its circumference in cm?",
-      "explanationMm": "ပတ်လည်အလျား=2πr=2×3.14×7=43.96 cm ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": 43.96,
-      "tolerance": 0.05
-    },
-    {
-      "id": "ged-math-040",
-      "chapterId": "math-geometry",
-      "topic": "pythagoras",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "A right triangle has legs of 6 m and 8 m. What is the length of the hypotenuse?",
-      "explanationMm": "6²+8²=36+64=100 ဖြစ်ပြီး √100=10 m ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "9 m",
-        "14 meters long",
-        "12 m",
-        "10 m"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "ged-math-041",
-      "chapterId": "math-geometry",
-      "topic": "volume cylinder",
-      "difficulty": 3,
-      "type": "mcq_single",
-      "prompt": "A cylinder has radius 3 cm and height 10 cm. Using π ≈ 3.14, what is its volume?",
-      "explanationMm": "ထုထည်=πr²h=3.14×9×10=282.6 cm³ ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "282.6 cm³",
-        "188.4 cm³",
-        "94.2 cm³",
-        "942 cm³"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "ged-math-042",
-      "chapterId": "math-geometry",
-      "topic": "perimeter word",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "A square garden has area 121 m². What is its perimeter?",
-      "explanationMm": "ဘေးတစ်ဖက်မှာ √121=11 m ဖြစ်သည်။ ပတ်လည်=4×11=44 m ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "22 m",
-        "44 m",
-        "33 m",
-        "121 m"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "ged-math-043",
-      "chapterId": "math-geometry",
-      "topic": "similar triangles",
-      "difficulty": 3,
-      "type": "numeric",
-      "prompt": "Two similar triangles have corresponding sides 4 cm and 10 cm. If the smaller triangle has a side of 6 cm, what is the corresponding side of the larger triangle in cm?",
-      "explanationMm": "စကေးအချိုးမှာ 10÷4=2.5 ဖြစ်သည်။ 6×2.5=15 cm ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": 15,
-      "tolerance": 0.01
-    },
-    {
-      "id": "ged-math-044",
-      "chapterId": "math-geometry",
-      "topic": "coordinate distance",
-      "difficulty": 3,
-      "type": "mcq_single",
-      "prompt": "What is the distance between points (1, 2) and (4, 6) on a coordinate grid?",
-      "explanationMm": "x ကွာခြားချက် 3၊ y ကွာခြားချက် 4 ဖြစ်သည်။ 3²+4²=25၊ အကွာအဝေး 5 ယူနစ် ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "4 units",
-        "6 units",
-        "5 units",
-        "7 units"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "ged-math-045",
-      "chapterId": "math-geometry",
-      "topic": "unit conversion",
-      "difficulty": 1,
-      "type": "fill_blank",
-      "prompt": "3.5 kilometres is equal to ____ metres.",
-      "explanationMm": "1 km=1000 m ဖြစ်သောကြောင့် 3.5×1000=3500 m ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": "3500",
-      "acceptedVariants": [
-        "3,500",
-        "3500.0"
-      ]
-    },
-    {
-      "id": "ged-math-046",
-      "chapterId": "math-geometry",
-      "topic": "multi-select shapes",
-      "difficulty": 2,
-      "type": "mcq_multi",
-      "prompt": "Select ALL statements that are true about a rhombus.",
-      "explanationMm": "ရုမ်းဘတ်စ်၏ ဘေးအားလုံး တူညီပြီး ဆန့်ကျင်ထောင့်များ တူညီသည်။ ထောင့်အားလုံး 90° ဖြစ်ရန် မလိုပါ။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "All four sides are equal",
-        "All angles must be 90°",
-        "Opposite angles are equal",
-        "It has exactly one pair of parallel sides"
-      ],
-      "answer": [
-        0,
-        2
-      ]
-    },
-    {
-      "id": "ged-math-047",
-      "chapterId": "math-data",
-      "topic": "mean",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "What is the mean of 4, 8, 6, 10 and 7?",
-      "explanationMm": "ပေါင်းလဒ် 35 ဖြစ်ပြီး 35÷5=7 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "6",
-        "35",
-        "8",
-        "7"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "ged-math-048",
-      "chapterId": "math-data",
-      "topic": "median",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "What is the median of 12, 5, 9, 20, 7?",
-      "explanationMm": "အစဉ်လိုက်ထားပါ- 5,7,9,12,20။ အလယ်ကိန်းမှာ 9 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "9",
-        "7",
-        "12",
-        "10.6"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "ged-math-049",
-      "chapterId": "math-data",
-      "topic": "probability",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "A bag contains 3 red and 7 blue marbles. One marble is chosen at random. What is the probability it is red?",
-      "explanationMm": "စုစုပေါင်း 10 လုံးထဲမှ အနီ 3 လုံး ဖြစ်သည်။ ဖြစ်နိုင်ခြေ 3/10 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "3/7",
-        "3/10",
-        "7/10",
-        "1/3"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "ged-math-050",
-      "chapterId": "math-data",
-      "topic": "bar chart reading",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "A bar chart shows books read: Mon 4, Tue 7, Wed 5, Thu 7, Fri 2. What is the mode of the daily values?",
-      "explanationMm": "7 သည် နှစ်ကြိမ် ပေါ်ပြီး အများဆုံး ဖြစ်သည်။ mode မှာ 7 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "2",
-        "5",
-        "7",
-        "25"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "ged-math-051",
-      "chapterId": "math-data",
-      "topic": "range",
-      "difficulty": 1,
-      "type": "numeric",
-      "prompt": "What is the range of the data set 15, 22, 9, 31, 18?",
-      "explanationMm": "အကြီးဆုံး 31 မှ အငယ်ဆုံး 9 နုတ်ပါ။ range=22 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": 22,
-      "tolerance": 0
-    },
-    {
-      "id": "ged-math-052",
-      "chapterId": "math-data",
-      "topic": "compound probability",
-      "difficulty": 3,
-      "type": "mcq_single",
-      "prompt": "A fair coin is tossed twice. What is the probability of getting heads both times?",
-      "explanationMm": "တစ်ကြိမ်စီတွင် 1/2 ဖြစ်သည်။ 1/2×1/2=1/4 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "1/2",
-        "1/3",
-        "3/4",
-        "1/4"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "ged-math-053",
-      "chapterId": "math-data",
-      "topic": "ordering statistics",
-      "difficulty": 2,
-      "type": "ordering",
-      "prompt": "For the data 2, 2, 2, 5, 6, 10, order these statistics from smallest to largest: A mode, B median, C mean, D range",
-      "explanationMm": "mode=2၊ median=(2+5)÷2=3.5၊ mean=27÷6=4.5၊ range=10-2=8 ဖြစ်သည်။ အစဉ်မှာ A၊ B၊ C၊ D ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "A: mode",
-        "B: median",
-        "C: mean",
-        "D: range"
-      ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ]
-    },
-    {
-      "id": "ged-math-054",
-      "chapterId": "math-data",
-      "topic": "matching probability",
-      "difficulty": 2,
-      "type": "matching",
-      "prompt": "Match each event with its probability when rolling a fair six-sided die.",
-      "explanationMm": "မျက်နှာ 6 ခုရှိသည်။ စုံဂဏန်း 3 ခု၊ 6 တစ်ခု၊ 4 ထက်ကြီးသော ကိန်း 2 ခု ရှိသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "pairs": [
-        [
-          "Rolling an even number",
-          "1/2"
-        ],
-        [
-          "Rolling a 6",
-          "1/6"
-        ],
-        [
-          "Rolling a number greater than 4",
-          "1/3"
-        ]
-      ]
-    }
-  ],
-  "mocks": [
-    {
-      "id": "ged-math-mock-1",
-      "title": "GED Mathematical Reasoning Mock Test 1 — Exam-Style (own-written)",
-      "durationMinutes": 115,
-      "questionIds": [
-        "ged-math-001",
-        "ged-math-003",
-        "ged-math-005",
-        "ged-math-007",
-        "ged-math-009",
-        "ged-math-011",
-        "ged-math-013",
-        "ged-math-015",
-        "ged-math-017",
-        "ged-math-019",
-        "ged-math-021",
-        "ged-math-023",
-        "ged-math-025",
-        "ged-math-027",
-        "ged-math-029",
-        "ged-math-031",
-        "ged-math-033",
-        "ged-math-035",
-        "ged-math-037",
-        "ged-math-039",
-        "ged-math-041",
-        "ged-math-043",
-        "ged-math-045",
-        "ged-math-047",
-        "ged-math-049",
-        "ged-math-051",
-        "ged-math-053",
-        "ged-math-002",
-        "ged-math-004",
-        "ged-math-006"
-      ]
-    }
-  ]
+ "packId": "ged-mathematical-reasoning",
+ "track": "ged",
+ "subject": "Mathematical Reasoning",
+ "subjectMm": "သင်္ချာ ဆင်ခြင်တွေးခေါ်မှု",
+ "version": 2,
+ "chapters": [
+  {
+   "id": "math-number",
+   "title": "Number Sense and Operations",
+   "titleMm": "ကိန်းဂဏန်းနှင့် လုပ်ဆောင်ချက်များ"
+  },
+  {
+   "id": "math-ratio",
+   "title": "Ratios, Proportions and Percents",
+   "titleMm": "အချိုး၊ အချိုးကျမှုနှင့် ရာခိုင်နှုန်း"
+  },
+  {
+   "id": "math-algebra",
+   "title": "Algebra and Equations",
+   "titleMm": "အက္ခရာသင်္ချာနှင့် ညီမျှခြင်းများ"
+  },
+  {
+   "id": "math-functions",
+   "title": "Functions and Graphs",
+   "titleMm": "ဖန်ရှင်နှင့် ဂရပ်များ"
+  },
+  {
+   "id": "math-geometry",
+   "title": "Geometry and Measurement",
+   "titleMm": "ဂျီဩမေတြီနှင့် တိုင်းတာမှု"
+  },
+  {
+   "id": "math-data",
+   "title": "Data and Probability",
+   "titleMm": "ဒေတာနှင့် ဖြစ်နိုင်ခြေ"
+  }
+ ],
+ "questions": [
+  {
+   "id": "ged-math-001",
+   "chapterId": "math-number",
+   "topic": "integers",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "A freezer temperature rises from -14°C to -3°C. What is the increase in temperature?",
+   "explanationMm": "-3 - (-14) = 11 ဒီဂရီ တိုးလာသည်။ အနှုတ်ကိန်းနုတ်ခြင်းသည် ပေါင်းခြင်းနှင့် တူသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "11°C",
+    "9°C",
+    "14 degrees Celsius",
+    "17°C"
+   ],
+   "answer": 0,
+   "promptMm": "အပူချိန် ဘယ်လောက် တိုးလာသလဲ။"
+  },
+  {
+   "id": "ged-math-002",
+   "chapterId": "math-number",
+   "topic": "fractions",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "What is 3/4 + 5/6?",
+   "explanationMm": "ဘုံပိုင်းခြေ 12 ထားပါ။ 9/12 + 10/12 = 19/12 = 1 7/12 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "8/10",
+    "1 7/12",
+    "19/24",
+    "1 1/12"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-math-003",
+   "chapterId": "math-number",
+   "topic": "order of operations",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "Evaluate: 6 + 4 × (9 - 5) ÷ 2",
+   "explanationMm": "ကွင်းအတွင်း အရင်တွက်ပါ။ 9-5=4၊ 4×4÷2=8၊ ထို့နောက် 6+8=14 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 14,
+   "tolerance": 0
+  },
+  {
+   "id": "ged-math-004",
+   "chapterId": "math-number",
+   "topic": "prime factors",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "What is the greatest common factor of 36 and 54?",
+   "explanationMm": "36=2²×3²၊ 54=2×3³ ဖြစ်သည်။ ဘုံအချက်များမှာ 2×3²=18 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "6",
+    "9",
+    "18",
+    "12"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-math-005",
+   "chapterId": "math-number",
+   "topic": "exponents",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Simplify: (2³)² ÷ 2⁴",
+   "explanationMm": "(2³)²=2⁶ ဖြစ်သည်။ 2⁶÷2⁴=2²=4 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "2",
+    "16",
+    "8",
+    "4"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-math-006",
+   "chapterId": "math-number",
+   "topic": "square roots",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "The square root of 169 is ____.",
+   "explanationMm": "13×13=169 ဖြစ်သောကြောင့် အဖြေမှာ 13 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "13",
+   "acceptedVariants": [
+    "13.0",
+    "+13"
+   ]
+  },
+  {
+   "id": "ged-math-007",
+   "chapterId": "math-number",
+   "topic": "scientific notation",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Which number is written in scientific notation correctly for 0.00042?",
+   "explanationMm": "ဒသမအမှတ်ကို ညာဘက် 4 နေရာ ရွှေ့ရသည်။ ထို့ကြောင့် 4.2×10⁻⁴ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "4.2 × 10⁻⁴",
+    "42 × 10⁻⁵",
+    "4.2 × 10⁴",
+    "0.42 × 10⁻³"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-math-008",
+   "chapterId": "math-number",
+   "topic": "multi-select factors",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Select ALL numbers that are multiples of both 4 and 6.",
+   "explanationMm": "4 နှင့် 6 ၏ ဘုံဆတိုးကိန်းများသည် 12 ၏ ဆတိုးကိန်းများ ဖြစ်သည်။ 24 နှင့် 36 ကိုက်ညီသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "18",
+    "24",
+    "30",
+    "36",
+    "42"
+   ],
+   "answer": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "ged-math-009",
+   "chapterId": "math-number",
+   "topic": "ordering decimals",
+   "difficulty": 1,
+   "type": "ordering",
+   "prompt": "Put these numbers in order from smallest to largest.",
+   "explanationMm": "အနှုတ်ကိန်းတွင် -1.2 က -0.8 ထက် ငယ်သည်။ ထို့နောက် 0.05၊ 0.5 အစဉ်လိုက် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "0.5",
+    "-0.8",
+    "0.05",
+    "-1.2"
+   ],
+   "answer": [
+    3,
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "id": "ged-math-010",
+   "chapterId": "math-ratio",
+   "topic": "unit rate",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "A cyclist travels 84 km in 3.5 hours at a constant speed. What is the speed?",
+   "explanationMm": "အမြန်နှုန်း = အကွာအဝေး ÷ အချိန် = 84 ÷ 3.5 = 24 km/h ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "21 kilometers per hour",
+    "24 km/h",
+    "28 km/h",
+    "32 km/h"
+   ],
+   "answer": 1,
+   "promptMm": "တစ်နာရီ အမြန်နှုန်းကို ရှာပါ။"
+  },
+  {
+   "id": "ged-math-011",
+   "chapterId": "math-ratio",
+   "topic": "percent discount",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "A jacket originally costs $80 and is discounted by 25%. What is the sale price in dollars?",
+   "explanationMm": "လျှော့စျေးမှာ 80×0.25=20 ဒေါ်လာ ဖြစ်သည်။ ရောင်းစျေး 80-20=60 ဒေါ်လာ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 60,
+   "tolerance": 0.01
+  },
+  {
+   "id": "ged-math-012",
+   "chapterId": "math-ratio",
+   "topic": "proportion",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A recipe uses 3 cups of flour for 12 muffins. How many cups are needed for 20 muffins?",
+   "explanationMm": "တစ်လုံးအတွက် 3÷12=0.25 ခွက် လိုသည်။ 20×0.25=5 ခွက် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "4 cups",
+    "4.5 cups",
+    "5 cups",
+    "6 cups"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-math-013",
+   "chapterId": "math-ratio",
+   "topic": "percent increase",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A town's population grows from 2,400 to 2,760. What is the percent increase?",
+   "explanationMm": "တိုးလာမှုမှာ 360 ဖြစ်သည်။ 360÷2400=0.15၊ ဆိုလိုသည်မှာ 15% ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "12 percent",
+    "13%",
+    "18%",
+    "15%"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-math-014",
+   "chapterId": "math-ratio",
+   "topic": "ratio sharing",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Two workers share $350 in the ratio 3:4. How many dollars does the worker with the larger share receive?",
+   "explanationMm": "အပိုင်းစုစုပေါင်း 7 ပိုင်း၊ တစ်ပိုင်းမှာ 50 ဒေါ်လာ ဖြစ်သည်။ ကြီးသောအပိုင်း 4×50=200 ဒေါ်လာ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 200,
+   "tolerance": 0.01
+  },
+  {
+   "id": "ged-math-015",
+   "chapterId": "math-ratio",
+   "topic": "tax",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "An item costs $45 before 8% sales tax. What is the total cost?",
+   "explanationMm": "အခွန်မှာ 45×0.08=3.60 ဖြစ်သည်။ စုစုပေါင်း 48.60 ဒေါ်လာ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "$48.60",
+    "$47.60 total cost",
+    "$46.80",
+    "$49.00"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-math-016",
+   "chapterId": "math-ratio",
+   "topic": "scale",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "On a map, 2 cm represents 15 km. Two villages are 7 cm apart on the map. What is the real distance?",
+   "explanationMm": "1 cm သည် 7.5 km ကိုယ်စားပြုသည်။ 7×7.5=52.5 km ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "45 km",
+    "52.5 km",
+    "50 km",
+    "105 kilometers"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-math-017",
+   "chapterId": "math-ratio",
+   "topic": "percent of number",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "15% of 240 is ____.",
+   "explanationMm": "240×0.15=36 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "36",
+   "acceptedVariants": [
+    "36.0"
+   ]
+  },
+  {
+   "id": "ged-math-018",
+   "chapterId": "math-ratio",
+   "topic": "matching rates",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each situation with its unit rate.",
+   "explanationMm": "တစ်ခုချင်းစီကို အချိန်ဖြင့် စားပါ။ 120÷4=30၊ 90÷2=45၊ 100÷5=20 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "120 km in 4 hours",
+     "30 km per hour"
+    ],
+    [
+     "90 km in 2 hours",
+     "45 km per hour"
+    ],
+    [
+     "100 pages in 5 hours",
+     "20 pages per hour"
+    ]
+   ]
+  },
+  {
+   "id": "ged-math-019",
+   "chapterId": "math-algebra",
+   "topic": "linear equation",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Solve for x: 3x + 7 = 25",
+   "explanationMm": "နှစ်ဖက်လုံးမှ 7 နုတ်ပါ။ 3x=18၊ ထို့ကြောင့် x=6 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "answer": 2,
+   "promptMm": "x ၏ တန်ဖိုးကို ရှာပါ။"
+  },
+  {
+   "id": "ged-math-020",
+   "chapterId": "math-algebra",
+   "topic": "two-step equation",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Solve for x: 5(x - 2) = 35",
+   "explanationMm": "နှစ်ဖက်လုံးကို 5 ဖြင့် စားပါ။ x-2=7၊ ထို့ကြောင့် x=9 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 9,
+   "tolerance": 0
+  },
+  {
+   "id": "ged-math-021",
+   "chapterId": "math-algebra",
+   "topic": "inequality",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Which value satisfies 2x - 3 > 9?",
+   "explanationMm": "2x>12၊ x>6 ဖြစ်သည်။ ရွေးချယ်စရာများထဲမှ 7 သာ 6 ထက် ကြီးသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-math-022",
+   "chapterId": "math-algebra",
+   "topic": "system",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "If x + y = 14 and x - y = 4, what is x?",
+   "explanationMm": "ညီမျှခြင်းနှစ်ခုကို ပေါင်းပါ။ 2x=18၊ ထို့ကြောင့် x=9 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "9",
+    "7",
+    "5",
+    "10"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-math-023",
+   "chapterId": "math-algebra",
+   "topic": "expanding",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Expand: 4(2x - 3) + 5x",
+   "explanationMm": "8x-12+5x=13x-12 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "13x + 12",
+    "13x - 12",
+    "7x - 12",
+    "8x - 7"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-math-024",
+   "chapterId": "math-algebra",
+   "topic": "factoring",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Factor completely: x² - 9",
+   "explanationMm": "x²-9 သည် နှစ်ထပ်ကိန်းခြားနားချက် ဖြစ်သည်။ (x-3)(x+3) ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "(x - 9)(x + 1)",
+    "(x - 3)²",
+    "(x - 3)(x + 3)",
+    "(x + 9)(x - 1)"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-math-025",
+   "chapterId": "math-algebra",
+   "topic": "word problem",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A plumber charges a $40 call-out fee plus $35 per hour. The total bill is $180. How many hours did the plumber work?",
+   "explanationMm": "40+35h=180 ဖြစ်သည်။ 35h=140၊ h=4 နာရီ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "3 hours",
+    "6 hours of work",
+    "5 hours",
+    "4 hours"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-math-026",
+   "chapterId": "math-algebra",
+   "topic": "substitution",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "If a = 4 and b = -2, then 3a - b = ____.",
+   "explanationMm": "3×4 - (-2) = 12+2 = 14 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "14",
+   "acceptedVariants": [
+    "14.0",
+    "+14"
+   ]
+  },
+  {
+   "id": "ged-math-027",
+   "chapterId": "math-algebra",
+   "topic": "quadratic roots",
+   "difficulty": 3,
+   "type": "mcq_multi",
+   "prompt": "Select ALL solutions of x² - 5x + 6 = 0.",
+   "explanationMm": "(x-2)(x-3)=0 ဖြစ်သောကြောင့် x=2 သို့မဟုတ် x=3 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "6"
+   ],
+   "answer": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "ged-math-028",
+   "chapterId": "math-algebra",
+   "topic": "rearranging formula",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "The formula for the area of a trapezoid is A = (a+b)h/2. Which expression gives h in terms of A, a and b?",
+   "explanationMm": "နှစ်ဖက်လုံးကို 2 ဖြင့် မြှောက်၍ (a+b) ဖြင့် စားပါ။ h=2A/(a+b) ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "h = 2A/(a+b)",
+    "h = A/(a+b)",
+    "h = 2A(a+b)",
+    "h = (a+b)/2A"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-math-029",
+   "chapterId": "math-functions",
+   "topic": "function value",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "If f(x) = 2x² - 3, what is f(3)?",
+   "explanationMm": "f(3)=2×9-3=18-3=15 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "9",
+    "15",
+    "12",
+    "33"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-math-030",
+   "chapterId": "math-functions",
+   "topic": "slope from table",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A table shows x: 0, 1, 2, 3 and y: 5, 8, 11, 14. What is the slope of the line through these points?",
+   "explanationMm": "x တစ်ခု တိုးတိုင်း y 3 တိုးသည်။ ထို့ကြောင့် လျှောစောက် slope မှာ 3 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "2",
+    "5",
+    "3",
+    "8"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-math-031",
+   "chapterId": "math-functions",
+   "topic": "graph description intercept",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A line on a graph crosses the y-axis at (0, -2) and passes through (4, 6). What is its equation?",
+   "explanationMm": "slope=(6-(-2))÷4=2 ဖြစ်ပြီး y-intercept မှာ -2 ဖြစ်သည်။ y=2x-2 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "y = 2x + 6",
+    "y = -2x + 2",
+    "y = 4x - 2",
+    "y = 2x - 2"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-math-032",
+   "chapterId": "math-functions",
+   "topic": "interpreting graph",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A distance-time graph shows a cyclist: 0 min at 0 km, 10 min at 3 km, 20 min at 3 km, 30 min at 7 km. During which interval was the cyclist resting?",
+   "explanationMm": "10 မှ 20 မိနစ်အတွင်း အကွာအဝေး 3 km တွင် မပြောင်းလဲသောကြောင့် ရပ်နေခြင်း ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "10-20 minutes",
+    "0-10 minutes",
+    "20-30 minutes",
+    "The cyclist never rested"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-math-033",
+   "chapterId": "math-functions",
+   "topic": "proportional graph",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "A proportional relationship passes through (6, 42). What is y when x = 10?",
+   "explanationMm": "အချိုးမှာ 42÷6=7 ဖြစ်သည်။ y=7×10=70 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 70,
+   "tolerance": 0
+  },
+  {
+   "id": "ged-math-034",
+   "chapterId": "math-functions",
+   "topic": "matching equations",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each equation with its y-intercept.",
+   "explanationMm": "y=mx+c ပုံစံတွင် c သည် y-intercept ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "y = 3x + 4",
+     "4"
+    ],
+    [
+     "y = -x - 7",
+     "-7"
+    ],
+    [
+     "y = 0.5x",
+     "0"
+    ]
+   ]
+  },
+  {
+   "id": "ged-math-035",
+   "chapterId": "math-functions",
+   "topic": "ordering slopes",
+   "difficulty": 3,
+   "type": "ordering",
+   "prompt": "Order these lines by slope, from smallest to largest: A: y=2x+1, B: y=-3x+5, C: y=0.5x-2, D: y=x+4",
+   "explanationMm": "slope များမှာ A=2၊ B=-3၊ C=0.5၊ D=1 ဖြစ်သည်။ အစဉ်မှာ B၊ C၊ D၊ A ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "A: y = 2x + 1",
+    "B: y = -3x + 5",
+    "C: y = 0.5x - 2",
+    "D: y = x + 4"
+   ],
+   "answer": [
+    1,
+    2,
+    3,
+    0
+   ]
+  },
+  {
+   "id": "ged-math-036",
+   "chapterId": "math-functions",
+   "topic": "function table fill",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "For y = 4x - 1, when x = 5, y = ____.",
+   "explanationMm": "4×5-1=19 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "19",
+   "acceptedVariants": [
+    "19.0"
+   ]
+  },
+  {
+   "id": "ged-math-037",
+   "chapterId": "math-geometry",
+   "topic": "rectangle area",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "A rectangle is 9 cm long and 6 cm wide. What is its area?",
+   "explanationMm": "ဧရိယာ=အလျား×အနံ=9×6=54 cm² ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "15 cm²",
+    "54 cm²",
+    "30 cm²",
+    "108 cm²"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-math-038",
+   "chapterId": "math-geometry",
+   "topic": "triangle angles",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Two angles of a triangle measure 48° and 67°. What is the third angle?",
+   "explanationMm": "တြိဂံထောင့်များ ပေါင်းလဒ် 180° ဖြစ်သည်။ 180-48-67=65° ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "55°",
+    "75°",
+    "65°",
+    "115°"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-math-039",
+   "chapterId": "math-geometry",
+   "topic": "circle circumference",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A circle has radius 7 cm. Using π ≈ 3.14, what is its circumference in cm?",
+   "explanationMm": "ပတ်လည်အလျား=2πr=2×3.14×7=43.96 cm ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 43.96,
+   "tolerance": 0.05
+  },
+  {
+   "id": "ged-math-040",
+   "chapterId": "math-geometry",
+   "topic": "pythagoras",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A right triangle has legs of 6 m and 8 m. What is the length of the hypotenuse?",
+   "explanationMm": "6²+8²=36+64=100 ဖြစ်ပြီး √100=10 m ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "9 m",
+    "14 meters long",
+    "12 m",
+    "10 m"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-math-041",
+   "chapterId": "math-geometry",
+   "topic": "volume cylinder",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "A cylinder has radius 3 cm and height 10 cm. Using π ≈ 3.14, what is its volume?",
+   "explanationMm": "ထုထည်=πr²h=3.14×9×10=282.6 cm³ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "282.6 cm³",
+    "188.4 cm³",
+    "94.2 cm³",
+    "942 cm³"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-math-042",
+   "chapterId": "math-geometry",
+   "topic": "perimeter word",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A square garden has area 121 m². What is its perimeter?",
+   "explanationMm": "ဘေးတစ်ဖက်မှာ √121=11 m ဖြစ်သည်။ ပတ်လည်=4×11=44 m ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "22 m",
+    "44 m",
+    "33 m",
+    "121 m"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-math-043",
+   "chapterId": "math-geometry",
+   "topic": "similar triangles",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "Two similar triangles have corresponding sides 4 cm and 10 cm. If the smaller triangle has a side of 6 cm, what is the corresponding side of the larger triangle in cm?",
+   "explanationMm": "စကေးအချိုးမှာ 10÷4=2.5 ဖြစ်သည်။ 6×2.5=15 cm ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 15,
+   "tolerance": 0.01
+  },
+  {
+   "id": "ged-math-044",
+   "chapterId": "math-geometry",
+   "topic": "coordinate distance",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "What is the distance between points (1, 2) and (4, 6) on a coordinate grid?",
+   "explanationMm": "x ကွာခြားချက် 3၊ y ကွာခြားချက် 4 ဖြစ်သည်။ 3²+4²=25၊ အကွာအဝေး 5 ယူနစ် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "4 units",
+    "6 units",
+    "5 units",
+    "7 units"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-math-045",
+   "chapterId": "math-geometry",
+   "topic": "unit conversion",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "3.5 kilometres is equal to ____ metres.",
+   "explanationMm": "1 km=1000 m ဖြစ်သောကြောင့် 3.5×1000=3500 m ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "3500",
+   "acceptedVariants": [
+    "3,500",
+    "3500.0"
+   ]
+  },
+  {
+   "id": "ged-math-046",
+   "chapterId": "math-geometry",
+   "topic": "multi-select shapes",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Select ALL statements that are true about a rhombus.",
+   "explanationMm": "ရုမ်းဘတ်စ်၏ ဘေးအားလုံး တူညီပြီး ဆန့်ကျင်ထောင့်များ တူညီသည်။ ထောင့်အားလုံး 90° ဖြစ်ရန် မလိုပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "All four sides are equal",
+    "All angles must be 90°",
+    "Opposite angles are equal",
+    "It has exactly one pair of parallel sides"
+   ],
+   "answer": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": "ged-math-047",
+   "chapterId": "math-data",
+   "topic": "mean",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "What is the mean of 4, 8, 6, 10 and 7?",
+   "explanationMm": "ပေါင်းလဒ် 35 ဖြစ်ပြီး 35÷5=7 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "6",
+    "35",
+    "8",
+    "7"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-math-048",
+   "chapterId": "math-data",
+   "topic": "median",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "What is the median of 12, 5, 9, 20, 7?",
+   "explanationMm": "အစဉ်လိုက်ထားပါ- 5,7,9,12,20။ အလယ်ကိန်းမှာ 9 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "9",
+    "7",
+    "12",
+    "10.6"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-math-049",
+   "chapterId": "math-data",
+   "topic": "probability",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "A bag contains 3 red and 7 blue marbles. One marble is chosen at random. What is the probability it is red?",
+   "explanationMm": "စုစုပေါင်း 10 လုံးထဲမှ အနီ 3 လုံး ဖြစ်သည်။ ဖြစ်နိုင်ခြေ 3/10 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "3/7",
+    "3/10",
+    "7/10",
+    "1/3"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-math-050",
+   "chapterId": "math-data",
+   "topic": "bar chart reading",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A bar chart shows books read: Mon 4, Tue 7, Wed 5, Thu 7, Fri 2. What is the mode of the daily values?",
+   "explanationMm": "7 သည် နှစ်ကြိမ် ပေါ်ပြီး အများဆုံး ဖြစ်သည်။ mode မှာ 7 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "2",
+    "5",
+    "7",
+    "25"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-math-051",
+   "chapterId": "math-data",
+   "topic": "range",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "What is the range of the data set 15, 22, 9, 31, 18?",
+   "explanationMm": "အကြီးဆုံး 31 မှ အငယ်ဆုံး 9 နုတ်ပါ။ range=22 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 22,
+   "tolerance": 0
+  },
+  {
+   "id": "ged-math-052",
+   "chapterId": "math-data",
+   "topic": "compound probability",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "A fair coin is tossed twice. What is the probability of getting heads both times?",
+   "explanationMm": "တစ်ကြိမ်စီတွင် 1/2 ဖြစ်သည်။ 1/2×1/2=1/4 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "1/2",
+    "1/3",
+    "3/4",
+    "1/4"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-math-053",
+   "chapterId": "math-data",
+   "topic": "ordering statistics",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "For the data 2, 2, 2, 5, 6, 10, order these statistics from smallest to largest: A mode, B median, C mean, D range",
+   "explanationMm": "mode=2၊ median=(2+5)÷2=3.5၊ mean=27÷6=4.5၊ range=10-2=8 ဖြစ်သည်။ အစဉ်မှာ A၊ B၊ C၊ D ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "A: mode",
+    "B: median",
+    "C: mean",
+    "D: range"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "ged-math-054",
+   "chapterId": "math-data",
+   "topic": "matching probability",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each event with its probability when rolling a fair six-sided die.",
+   "explanationMm": "မျက်နှာ 6 ခုရှိသည်။ စုံဂဏန်း 3 ခု၊ 6 တစ်ခု၊ 4 ထက်ကြီးသော ကိန်း 2 ခု ရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "Rolling an even number",
+     "1/2"
+    ],
+    [
+     "Rolling a 6",
+     "1/6"
+    ],
+    [
+     "Rolling a number greater than 4",
+     "1/3"
+    ]
+   ]
+  },
+  {
+   "id": "ged-math-055",
+   "chapterId": "math-number",
+   "topic": "integers",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "A bank account balance is -$45. Then $80 is deposited. What is the new balance?",
+   "explanationMm": "−45+80=35 ဖြစ်သည်။ အကြွေး 45 ကို ဆပ်ပြီးနောက် 35 ကျန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "$35",
+    "-$125",
+    "$45",
+    "$125"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-math-056",
+   "chapterId": "math-number",
+   "topic": "fractions",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "What is 2/3 × 9/10 in simplest form?",
+   "explanationMm": "2×9=18၊ 3×10=30 ဖြစ်ပြီး 18/30 ကို 6 ဖြင့် စားလျှင် 3/5 ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "18/30",
+    "3/5",
+    "5/3",
+    "11/13"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-math-057",
+   "chapterId": "math-number",
+   "topic": "order of operations",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Evaluate: 18 - 3 × (4 + 2) + 5",
+   "explanationMm": "ကွင်းအတွင်း 4+2=6၊ 3×6=18၊ ထို့နောက် 18−18+5=5 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 5,
+   "tolerance": 0
+  },
+  {
+   "id": "ged-math-058",
+   "chapterId": "math-number",
+   "topic": "least common multiple",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "What is the least common multiple of 8 and 12?",
+   "explanationMm": "8 ၏ ဆတိုးကိန်းများနှင့် 12 ၏ ဆတိုးကိန်းများတွင် အငယ်ဆုံး ဘုံတန်ဖိုးမှာ 24 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "192",
+    "4",
+    "24",
+    "20"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-math-059",
+   "chapterId": "math-number",
+   "topic": "exponents",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "4³ = ____.",
+   "explanationMm": "4³ ဆိုသည်မှာ 4×4×4 ဖြစ်ပြီး 64 ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "64",
+   "acceptedVariants": [
+    "64.0"
+   ]
+  },
+  {
+   "id": "ged-math-060",
+   "chapterId": "math-number",
+   "topic": "decimal division",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "What is 7.2 ÷ 0.9?",
+   "explanationMm": "ကိန်းနှစ်ခုလုံးကို 10 ဖြင့် မြှောက်လျှင် 72÷9=8 ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "0.8",
+    "7.2",
+    "80",
+    "8"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-math-061",
+   "chapterId": "math-number",
+   "topic": "prime numbers",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Select ALL numbers that are prime.",
+   "explanationMm": "29 နှင့် 37 သည် 1 နှင့် ၎င်းတို့ကိုယ်တိုင်ဖြင့်သာ စား၍ရသည်။ ကျန်ကိန်းများတွင် အခြားစားကိန်းများ ရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "21",
+    "29",
+    "33",
+    "37",
+    "39"
+   ],
+   "answer": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "ged-math-062",
+   "chapterId": "math-number",
+   "topic": "ordering fractions and percents",
+   "difficulty": 1,
+   "type": "ordering",
+   "prompt": "Arrange the following values from least to greatest.",
+   "explanationMm": "ဒသမအဖြစ် ပြောင်းလျှင် 0.35၊ 0.375၊ 0.40၊ 0.42 ဟူ၍ အစဉ်လိုက် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "0.42",
+    "3/8",
+    "40%",
+    "0.35"
+   ],
+   "answer": [
+    3,
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "id": "ged-math-063",
+   "chapterId": "math-number",
+   "topic": "absolute value",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "What is |-9| - |4|?",
+   "explanationMm": "|-9|=9 နှင့် |4|=4 ဖြစ်သောကြောင့် 9−4=5 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "5",
+    "-5",
+    "13",
+    "-13"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-math-064",
+   "chapterId": "math-number",
+   "topic": "exponents with negatives",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "Evaluate: (-3)² - 2³",
+   "explanationMm": "(−3)²=9 နှင့် 2³=8 ဖြစ်သောကြောင့် 9−8=1 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 1,
+   "tolerance": 0
+  },
+  {
+   "id": "ged-math-065",
+   "chapterId": "math-ratio",
+   "topic": "unit price",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Six pens cost $4.80 in total. What is the cost of one pen?",
+   "explanationMm": "စုစုပေါင်းဈေးကို 6 ဖြင့် စားပါ။ 4.80÷6=0.80 ဒေါ်လာ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "$1.25",
+    "$0.80",
+    "$0.60",
+    "$2.88 total"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-math-066",
+   "chapterId": "math-ratio",
+   "topic": "percent decrease",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A price falls from $90 to $72. What is the percent decrease? Give the number of percent.",
+   "explanationMm": "ကျဆင်းမှုမှာ 18 ဖြစ်သည်။ 18÷90=0.20 ဖြစ်သောကြောင့် 20% ကျသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 20,
+   "tolerance": 0
+  },
+  {
+   "id": "ged-math-067",
+   "chapterId": "math-ratio",
+   "topic": "simplifying ratios",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "A class has 12 boys and 18 girls. What is the ratio of boys to girls in simplest form?",
+   "explanationMm": "12 နှင့် 18 နှစ်ခုလုံးကို 6 ဖြင့် စားလျှင် 2:3 ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "12:18",
+    "3:2",
+    "2:3",
+    "1:6"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-math-068",
+   "chapterId": "math-ratio",
+   "topic": "tip and total",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A meal costs $60 before a 15% tip. What is the total including the tip?",
+   "explanationMm": "အပိုဆုမှာ 60 ၏ 15% = 9 ဖြစ်သည်။ စုစုပေါင်း 60+9=69 ဒေါ်လာ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "$75.00",
+    "$66",
+    "$51",
+    "$69"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-math-069",
+   "chapterId": "math-ratio",
+   "topic": "successive percent change",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "A $200 item rises in price by 10%, then the new price falls by 10%. What is the final price?",
+   "explanationMm": "200×1.10=220 ဖြစ်ပြီး 220×0.90=198 ဖြစ်သည်။ ရာခိုင်နှုန်းနှစ်ခု၏ အခြေခံ မတူသောကြောင့် မူလဈေးသို့ မပြန်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "$198",
+    "$200",
+    "$220.00",
+    "$180"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-math-070",
+   "chapterId": "math-ratio",
+   "topic": "proportion",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "If x/15 = 4/5, then x = ____.",
+   "explanationMm": "4/5 ကို ပိုင်းခြေ 15 ဖြစ်အောင် 3 ဖြင့် မြှောက်လျှင် 12/15 ရသည်။ ထို့ကြောင့် x=12 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "12",
+   "acceptedVariants": [
+    "12.0"
+   ]
+  },
+  {
+   "id": "ged-math-071",
+   "chapterId": "math-ratio",
+   "topic": "fraction to percent",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "What is 3/5 written as a percent?",
+   "explanationMm": "3÷5=0.6 ဖြစ်ပြီး ဒသမကို 100 ဖြင့် မြှောက်လျှင် 60% ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "35%",
+    "60%",
+    "0.60%",
+    "6%"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-math-072",
+   "chapterId": "math-ratio",
+   "topic": "combined work rate",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Ana can paint a room in 6 hours and Ben can paint it in 3 hours. Working together at those rates, how long will they take?",
+   "explanationMm": "တစ်နာရီတွင် Ana က 1/6၊ Ben က 1/3 ပြီးသည်။ စုစုပေါင်း 1/2 ဖြစ်သောကြောင့် 2 နာရီ ကြာသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "4.5 hours",
+    "9 hours",
+    "2 hours",
+    "1.5 hours"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-math-073",
+   "chapterId": "math-ratio",
+   "topic": "percent equivalents",
+   "difficulty": 1,
+   "type": "matching",
+   "prompt": "Match each percent with an equal value.",
+   "explanationMm": "ရာခိုင်နှုန်းကို 100 ဖြင့် စားလျှင် ဒသမရသည်။ 25%=0.25၊ 40%=2/5၊ 75%=3/4၊ 10%=0.10 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "25%",
+     "0.25"
+    ],
+    [
+     "40%",
+     "2/5"
+    ],
+    [
+     "75%",
+     "3/4"
+    ],
+    [
+     "10%",
+     "0.10"
+    ]
+   ]
+  },
+  {
+   "id": "ged-math-074",
+   "chapterId": "math-ratio",
+   "topic": "simple interest",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "How many dollars of simple interest are earned on $500 at 4% per year for 3 years?",
+   "explanationMm": "အတိုး� = 500×0.04×3 = 60 ဒေါ်လာ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 60,
+   "tolerance": 0
+  },
+  {
+   "id": "ged-math-075",
+   "chapterId": "math-algebra",
+   "topic": "linear equation",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Solve for x: 4x - 5 = 19",
+   "explanationMm": "နှစ်ဖက်လုံးတွင် 5 ပေါင်းလျှင် 4x=24 ဖြစ်ပြီး x=6 ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "x = 3.5",
+    "x = 24",
+    "x = 5",
+    "x = 6"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-math-076",
+   "chapterId": "math-algebra",
+   "topic": "equation both sides",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Solve for x: 2(x + 3) = x + 14",
+   "explanationMm": "ချဲ့လျှင် 2x+6=x+14 ဖြစ်သည်။ x ကို နုတ်လျှင် x=8 ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 8,
+   "tolerance": 0
+  },
+  {
+   "id": "ged-math-077",
+   "chapterId": "math-algebra",
+   "topic": "inequality sign flip",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Which inequality is equivalent to -2x > 10?",
+   "explanationMm": "အနှုတ်ကိန်း −2 ဖြင့် စားသောအခါ မညီမျှမှု သင်္ကေတ ပြောင်းပြန်လှန်ရသည်။ ထို့ကြောင့် x<−5 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "x < -5",
+    "x > -5",
+    "x < 5",
+    "x < -10"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-math-078",
+   "chapterId": "math-algebra",
+   "topic": "system of equations",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "If 2x + y = 11 and x - y = 1, what is x?",
+   "explanationMm": "ညီမျှခြင်းနှစ်ခုကို ပေါင်းလျှင် 3x=12 ဖြစ်ပြီး x=4 ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "16",
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-math-079",
+   "chapterId": "math-algebra",
+   "topic": "substitution",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "If a = 7, then 5a + 2 = ____.",
+   "explanationMm": "a နေရာတွင် 7 ထည့်ပါ။ 5×7+2=37 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "37",
+   "acceptedVariants": [
+    "37.0"
+   ]
+  },
+  {
+   "id": "ged-math-080",
+   "chapterId": "math-algebra",
+   "topic": "expanding binomials",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Expand: (x + 4)(x - 2)",
+   "explanationMm": "x²−2x+4x−8 ကို ပေါင်းလျှင် x²+2x−8 ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "x² - 2x - 8 with signs swapped",
+    "x² + 6x - 8",
+    "x² + 2x - 8",
+    "x² + 2x + 8"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-math-081",
+   "chapterId": "math-algebra",
+   "topic": "factoring trinomial",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Factor completely: x² + 7x + 12",
+   "explanationMm": "3 နှင့် 4 ၏ မြှောက်လဒ်မှာ 12၊ ပေါင်းလဒ်မှာ 7 ဖြစ်သောကြောင့် (x+3)(x+4) ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "(x + 2)(x + 6)",
+    "(x - 3)(x - 4)",
+    "(x + 1)(x + 12)",
+    "(x + 3)(x + 4)"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-math-082",
+   "chapterId": "math-algebra",
+   "topic": "square equation solutions",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Select ALL solutions of x² = 49.",
+   "explanationMm": "(−7)²=49 နှင့် 7²=49 နှစ်ခုလုံး မှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "-7",
+    "0",
+    "7",
+    "49"
+   ],
+   "answer": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": "ged-math-083",
+   "chapterId": "math-algebra",
+   "topic": "quadratic root",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "What is the positive solution of x² - 4x - 12 = 0?",
+   "explanationMm": "(x−6)(x+2)=0 ဖြစ်သောကြောင့် x=6 သို့မဟုတ် x=−2 ဖြစ်သည်။ အပေါင်းအဖြေမှာ 6 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 6,
+   "tolerance": 0
+  },
+  {
+   "id": "ged-math-084",
+   "chapterId": "math-algebra",
+   "topic": "perimeter expression",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A rectangle has length x + 3 and width x. Which expression gives its perimeter?",
+   "explanationMm": "ပတ်လည်မှာ 2(x+3)+2x = 4x+6 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "4x + 6",
+    "2x + 3",
+    "x² + 3x",
+    "4x + 3"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-math-085",
+   "chapterId": "math-functions",
+   "topic": "function value",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "If f(x) = 3x - 5, what is f(4)?",
+   "explanationMm": "x နေရာတွင် 4 ထည့်ပါ။ 3×4−5=7 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "17",
+    "7",
+    "12",
+    "2"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-math-086",
+   "chapterId": "math-functions",
+   "topic": "slope from points",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "What is the slope of the line through (2, 3) and (6, 11)?",
+   "explanationMm": "စောင်းမှာ (11−3)÷(6−2)=8÷4=2 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "1/2",
+    "4",
+    "2",
+    "8"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-math-087",
+   "chapterId": "math-functions",
+   "topic": "function table fill",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "For y = -x + 9, when x = 2, y = ____.",
+   "explanationMm": "−2+9=7 ဖြစ်သောကြောင့် y=7 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "7",
+   "acceptedVariants": [
+    "7.0"
+   ]
+  },
+  {
+   "id": "ged-math-088",
+   "chapterId": "math-functions",
+   "topic": "y-intercept",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "What is the y-intercept of the line 2x + 3y = 12?",
+   "explanationMm": "y-ဖြတ်မှတ်တွင် x=0 ဖြစ်သည်။ 3y=12 ဖြစ်သောကြောင့် y=4 ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "6",
+    "3",
+    "12",
+    "4"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-math-089",
+   "chapterId": "math-functions",
+   "topic": "quadratic vertex",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "What is the vertex of the graph of y = (x - 3)² + 2?",
+   "explanationMm": "y=(x−h)²+k ပုံစံတွင် ထိပ်မှတ်မှာ (h,k)=(3,2) ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "(3, 2)",
+    "(-3, 2)",
+    "(3, -2)",
+    "(2, 3)"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-math-090",
+   "chapterId": "math-functions",
+   "topic": "proportional graph",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A line through the origin passes through (4, 18). What is y when x = 10?",
+   "explanationMm": "အချိုးမှာ 18÷4=4.5 ဖြစ်သည်။ x=10 ဖြစ်လျှင် y=4.5×10=45 ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 45,
+   "tolerance": 0
+  },
+  {
+   "id": "ged-math-091",
+   "chapterId": "math-functions",
+   "topic": "matching function values",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "For f(x) = x² - 1, match each input with its output.",
+   "explanationMm": "x တန်ဖိုးထည့်၍ နှစ်ထပ်ကိန်းမှ 1 နုတ်ပါ။ f(0)=−1၊ f(2)=3၊ f(3)=8၊ f(1)=0 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "f(0)",
+     "-1"
+    ],
+    [
+     "f(2)",
+     "3"
+    ],
+    [
+     "f(3)",
+     "8"
+    ],
+    [
+     "f(1)",
+     "0"
+    ]
+   ]
+  },
+  {
+   "id": "ged-math-092",
+   "chapterId": "math-functions",
+   "topic": "ordering intercepts",
+   "difficulty": 3,
+   "type": "ordering",
+   "prompt": "Rank lines A-D by their y-intercept, least first: A: y = 2x + 5, B: y = -x - 1, C: y = 3x, D: y = x + 2",
+   "explanationMm": "y-ဖြတ်မှတ်များမှာ A=5၊ B=−1၊ C=0၊ D=2 ဖြစ်သောကြောင့် B၊ C၊ D၊ A အစဉ်ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "A: y = 2x + 5",
+    "B: y = -x - 1",
+    "C: y = 3x",
+    "D: y = x + 2"
+   ],
+   "answer": [
+    1,
+    2,
+    3,
+    0
+   ]
+  },
+  {
+   "id": "ged-math-093",
+   "chapterId": "math-functions",
+   "topic": "function definition",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Which relation is a function?",
+   "explanationMm": "ဖန်ရှင်တွင် ထည့်သွင်းတန်ဖိုးတစ်ခုစီအတွက် ထွက်တန်ဖိုး တစ်ခုတည်းသာ ရှိရသည်။ ပထမအစုံတွင် ထည့်သွင်းတန်ဖိုး မထပ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "{(1, 4), (1, 5), (2, 6)}",
+    "{(1, 4), (2, 5), (3, 6)}",
+    "{(2, 3), (2, 4)}",
+    "{(5, 1), (5, 2), (5, 3)}"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-math-094",
+   "chapterId": "math-functions",
+   "topic": "exponential growth",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A culture starts with 100 bacteria and doubles every hour. How many bacteria are there after 3 hours?",
+   "explanationMm": "နှစ်ဆတိုးခြင်းကို သုံးကြိမ် လုပ်ပါ။ 100→200→400→800 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "3,000",
+    "600",
+    "800",
+    "400"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-math-095",
+   "chapterId": "math-geometry",
+   "topic": "triangle area",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "A triangle has base 10 cm and height 6 cm. What is its area?",
+   "explanationMm": "တြိဂံဧရိယာ = ½×10×6 = 30 စတုရန်းစင်တီမီတာ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "600 cm²",
+    "16 cm²",
+    "36 cm²",
+    "30 cm²"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-math-096",
+   "chapterId": "math-geometry",
+   "topic": "square perimeter",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "A square has side length 7.5 cm. What is its perimeter in cm?",
+   "explanationMm": "စတုရန်းပတ်လည်မှာ 4×7.5=30 စင်တီမီတာ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 30,
+   "tolerance": 0
+  },
+  {
+   "id": "ged-math-097",
+   "chapterId": "math-geometry",
+   "topic": "circle area",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Using π ≈ 3.14, find the area of a circle with radius 5 cm.",
+   "explanationMm": "ဧရိယာ = πr² = 3.14×25 = 78.5 စတုရန်းစင်တီမီတာ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "78.5 cm²",
+    "31.4 cm²",
+    "25 cm²",
+    "157 cm²"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-math-098",
+   "chapterId": "math-geometry",
+   "topic": "complementary angles",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Two angles are complementary. One measures 35°. What is the other?",
+   "explanationMm": "ဖြည့်စွက်ထောင့်များ၏ ပေါင်းလဒ်မှာ 90° ဖြစ်သည်။ 90−35=55° ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "145°",
+    "55°",
+    "65°",
+    "35°"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-math-099",
+   "chapterId": "math-geometry",
+   "topic": "cone volume",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Using π ≈ 3.14, find the volume of a cone with radius 3 cm and height 8 cm.",
+   "explanationMm": "ကတော့ထုထည် = ⅓πr²h = ⅓×3.14×9×8 = 75.36 ကုဗစင်တီမီတာ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "226.08 cm³",
+    "56.52 cm³",
+    "75.36 cm³",
+    "150.72 cm³"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-math-100",
+   "chapterId": "math-geometry",
+   "topic": "polygon angle sum",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "The sum of the interior angles of a pentagon is ____ degrees.",
+   "explanationMm": "ပဉ္စဂံအတွက် (5−2)×180°=540° ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "540",
+   "acceptedVariants": [
+    "540°"
+   ]
+  },
+  {
+   "id": "ged-math-101",
+   "chapterId": "math-geometry",
+   "topic": "similar area ratio",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Two similar figures have corresponding sides in the ratio 2:3. The smaller has area 20 cm². What is the area of the larger?",
+   "explanationMm": "ဧရိယာအချိုးမှာ ဘေးအချိုး၏ နှစ်ထပ်ကိန်း 4:9 ဖြစ်သည်။ 20×9/4=45 ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "30 cm²",
+    "40 cm²",
+    "90 cm²",
+    "45 cm²"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-math-102",
+   "chapterId": "math-geometry",
+   "topic": "midpoint",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "What is the midpoint of the segment joining (2, 4) and (8, 10)?",
+   "explanationMm": "အလယ်မှတ်မှာ ((2+8)/2, (4+10)/2) = (5,7) ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "(5, 7)",
+    "(10, 14)",
+    "(3, 3)",
+    "(6, 8)"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-math-103",
+   "chapterId": "math-geometry",
+   "topic": "unit conversion",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "How many centimetres are in 2.4 metres?",
+   "explanationMm": "1 မီတာတွင် 100 စင်တီမီတာ ရှိသည်။ 2.4×100=240 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "24 cm",
+    "240 cm",
+    "2,400 cm",
+    "0.024 cm"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-math-104",
+   "chapterId": "math-geometry",
+   "topic": "rectangle properties",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Select ALL statements that are true about every rectangle.",
+   "explanationMm": "ထောင့်မှန်စတုဂံတွင် ဆန့်ကျင်ဘေးများ တူညီသည်၊ ထောင့်အားလုံး ထောင့်မှန်ဖြစ်သည်၊ ထောင့်ဖြတ်မျဉ်းများ တူညီသည်။ ဘေးအားလုံး တူညီရန် မလိုပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Opposite sides are equal.",
+    "All four sides must be equal.",
+    "All angles are right angles.",
+    "Diagonals are equal in length."
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "ged-math-105",
+   "chapterId": "math-data",
+   "topic": "mean",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "What is the mean of 6, 9, 12, 15 and 18?",
+   "explanationMm": "ပေါင်းလဒ် 60 ကို ကိန်း 5 လုံးဖြင့် စားလျှင် ပျမ်းမျှ 12 ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "15.5",
+    "60",
+    "12",
+    "10"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-math-106",
+   "chapterId": "math-data",
+   "topic": "median even count",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "What is the median of 4, 8, 10 and 14?",
+   "explanationMm": "အလယ်ကိန်းနှစ်ခုမှာ 8 နှင့် 10 ဖြစ်သည်။ ၎င်းတို့၏ ပျမ်းမျှမှာ 9 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 9,
+   "tolerance": 0
+  },
+  {
+   "id": "ged-math-107",
+   "chapterId": "math-data",
+   "topic": "probability spinner",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "A spinner has 8 equal sections, 2 of which are green. What is the probability of landing on green?",
+   "explanationMm": "အစိမ်းအပိုင်း 2 ပိုင်းကို စုစုပေါင်း 8 ပိုင်းဖြင့် စားလျှင် 2/8=1/4 ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "6/8",
+    "1/8",
+    "3/4",
+    "1/4"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-math-108",
+   "chapterId": "math-data",
+   "topic": "two dice probability",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Two fair six-sided dice are rolled. What is the probability that the sum is 7?",
+   "explanationMm": "ပေါင်းလဒ် 7 ရသော အတွဲ 6 တွဲ ရှိပြီး စုစုပေါင်း ရလဒ် 36 ခု ရှိသည်။ 6/36=1/6 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "1/6",
+    "1/12",
+    "7/36",
+    "1/36"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-math-109",
+   "chapterId": "math-data",
+   "topic": "complement probability",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "If the probability of rain tomorrow is 0.35, the probability of no rain is ____.",
+   "explanationMm": "ဖြည့်စွက်ဖြစ်နိုင်ခြေမှာ 1−0.35=0.65 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "0.65",
+   "acceptedVariants": [
+    "65%",
+    ".65"
+   ]
+  },
+  {
+   "id": "ged-math-110",
+   "chapterId": "math-data",
+   "topic": "matching statistics",
+   "difficulty": 1,
+   "type": "matching",
+   "prompt": "Match each statistic with its meaning.",
+   "explanationMm": "mean သည် ပျမ်းမျှ၊ median သည် အလယ်တန်ဖိုး၊ mode သည် အများဆုံးထပ်တန်ဖိုး၊ range သည် အကြီးဆုံးမှ အငယ်ဆုံး နုတ်ထားခြင်း ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "mean",
+     "average of the values"
+    ],
+    [
+     "median",
+     "middle value when ordered"
+    ],
+    [
+     "mode",
+     "most frequent value"
+    ],
+    [
+     "range",
+     "largest minus smallest"
+    ]
+   ]
+  },
+  {
+   "id": "ged-math-111",
+   "chapterId": "math-data",
+   "topic": "ordering probabilities",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "Arrange the following probabilities from least to greatest.",
+   "explanationMm": "ဒသမအဖြစ် ပြောင်းလျှင် 1/3≈0.333၊ 35%=0.35၊ 3/8=0.375၊ 0.4 ဟူ၍ အငယ်မှ အကြီးသို့ အစဉ်လိုက် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "0.4",
+    "1/3",
+    "35%",
+    "3/8"
+   ],
+   "answer": [
+    1,
+    2,
+    3,
+    0
+   ]
+  },
+  {
+   "id": "ged-math-112",
+   "chapterId": "math-data",
+   "topic": "bar chart reading",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "A chart shows club members: Art 14, Music 9, Sport 18, Drama 11. Which club has the most members?",
+   "explanationMm": "အရေအတွက်များတွင် 18 သည် အများဆုံးဖြစ်ပြီး Sport ကလပ်ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Art",
+    "Sport",
+    "Drama",
+    "Music"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-math-113",
+   "chapterId": "math-data",
+   "topic": "biased sample",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A survey about exercise habits asks only people leaving a gym. Why is the sample biased?",
+   "explanationMm": "နမူနာတွင် အားကစားရုံသုံးသူများသာ ပါသောကြောင့် လူထုတစ်ခုလုံးကို ကိုယ်စားမပြုပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "The survey has too many questions in it.",
+    "Gyms are open at many different hours.",
+    "Gym users likely exercise more than the general public.",
+    "Exercise habits never change over time."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-math-114",
+   "chapterId": "math-data",
+   "topic": "weighted mean",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "A course grade counts a test score of 80 with weight 3 and a project score of 92 with weight 1. What is the weighted mean?",
+   "explanationMm": "(80×3+92×1)÷4 = 332÷4 = 83 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 83,
+   "tolerance": 0
+  }
+ ],
+ "mocks": [
+  {
+   "id": "ged-math-mock-1",
+   "title": "GED Mathematical Reasoning Mock Test 1 — Exam-Style (own-written)",
+   "durationMinutes": 115,
+   "questionIds": [
+    "ged-math-001",
+    "ged-math-003",
+    "ged-math-005",
+    "ged-math-007",
+    "ged-math-009",
+    "ged-math-011",
+    "ged-math-013",
+    "ged-math-015",
+    "ged-math-017",
+    "ged-math-019",
+    "ged-math-021",
+    "ged-math-023",
+    "ged-math-025",
+    "ged-math-027",
+    "ged-math-029",
+    "ged-math-031",
+    "ged-math-033",
+    "ged-math-035",
+    "ged-math-037",
+    "ged-math-039",
+    "ged-math-041",
+    "ged-math-043",
+    "ged-math-045",
+    "ged-math-047",
+    "ged-math-049",
+    "ged-math-051",
+    "ged-math-053",
+    "ged-math-002",
+    "ged-math-004",
+    "ged-math-006"
+   ]
+  },
+  {
+   "id": "ged-math-mock-2",
+   "title": "GED Mathematical Reasoning Mock Exam 2 (own-written) — Exam-Style (own-written)",
+   "durationMinutes": 115,
+   "questionIds": [
+    "ged-math-064",
+    "ged-math-106",
+    "ged-math-090",
+    "ged-math-066",
+    "ged-math-080",
+    "ged-math-104",
+    "ged-math-063",
+    "ged-math-110",
+    "ged-math-089",
+    "ged-math-072",
+    "ged-math-082",
+    "ged-math-097",
+    "ged-math-057",
+    "ged-math-108",
+    "ged-math-086",
+    "ged-math-074",
+    "ged-math-076",
+    "ged-math-099",
+    "ged-math-062",
+    "ged-math-114",
+    "ged-math-093",
+    "ged-math-070",
+    "ged-math-077",
+    "ged-math-102",
+    "ged-math-061",
+    "ged-math-105",
+    "ged-math-088",
+    "ged-math-068",
+    "ged-math-075",
+    "ged-math-100",
+    "ged-math-056",
+    "ged-math-113",
+    "ged-math-091",
+    "ged-math-069",
+    "ged-math-084",
+    "ged-math-096",
+    "ged-math-060",
+    "ged-math-112",
+    "ged-math-085",
+    "ged-math-065",
+    "ged-math-078",
+    "ged-math-098"
+   ]
+  },
+  {
+   "id": "ged-math-mock-3",
+   "title": "GED Mathematical Reasoning Mock Exam 3 (own-written) — Exam-Style (own-written)",
+   "durationMinutes": 115,
+   "questionIds": [
+    "ged-math-016",
+    "ged-math-087",
+    "ged-math-111",
+    "ged-math-038",
+    "ged-math-008",
+    "ged-math-022",
+    "ged-math-018",
+    "ged-math-094",
+    "ged-math-054",
+    "ged-math-042",
+    "ged-math-055",
+    "ged-math-020",
+    "ged-math-067",
+    "ged-math-034",
+    "ged-math-052",
+    "ged-math-040",
+    "ged-math-059",
+    "ged-math-079",
+    "ged-math-010",
+    "ged-math-032",
+    "ged-math-109",
+    "ged-math-046",
+    "ged-math-058",
+    "ged-math-026",
+    "ged-math-012",
+    "ged-math-092",
+    "ged-math-048",
+    "ged-math-103",
+    "ged-math-024",
+    "ged-math-071",
+    "ged-math-030",
+    "ged-math-107",
+    "ged-math-044",
+    "ged-math-081",
+    "ged-math-073",
+    "ged-math-036",
+    "ged-math-050",
+    "ged-math-101",
+    "ged-math-083",
+    "ged-math-014",
+    "ged-math-095",
+    "ged-math-028"
+   ]
+  }
+ ]
 }

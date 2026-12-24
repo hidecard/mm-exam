@@ -1,1182 +1,2332 @@
 {
-  "packId": "grade12-english",
-  "track": "grade12",
-  "subject": "English",
-  "subjectMm": "အင်္ဂလိပ်စာ",
-  "version": 1,
-  "chapters": [
-    {
-      "id": "g12-en-ch-grammar",
-      "title": "Grammar",
-      "titleMm": "သဒ္ဒါ"
-    },
-    {
-      "id": "g12-en-ch-vocab",
-      "title": "Vocabulary",
-      "titleMm": "ဝေါဟာရ"
-    },
-    {
-      "id": "g12-en-ch-reading",
-      "title": "Reading Comprehension",
-      "titleMm": "စာဖတ်နားလည်မှု"
-    },
-    {
-      "id": "g12-en-ch-cloze",
-      "title": "Cloze and Usage",
-      "titleMm": "ကွက်လပ်ဖြည့်နှင့် အသုံးအနှုန်း"
-    },
-    {
-      "id": "g12-en-ch-writing",
-      "title": "Writing Skills",
-      "titleMm": "စာရေးသားမှု ကျွမ်းကျင်မှု"
-    },
-    {
-      "id": "g12-en-ch-sentence",
-      "title": "Sentence Skills",
-      "titleMm": "ဝါကျဖွဲ့စည်းမှု"
-    }
-  ],
-  "questions": [
-    {
-      "id": "g12-en-001",
-      "chapterId": "g12-en-ch-grammar",
-      "topic": "present perfect",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "She ___ her homework already.",
-      "explanationMm": "“Already” သည် ပြီးစီးသွားသောအလုပ်ကို ပြပြီး “she” နှင့် “has + past participle” ကို သုံးရသောကြောင့် “has finished” မှန်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "has finished",
-        "finish",
-        "finishes yesterday",
-        "is finish"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "g12-en-002",
-      "chapterId": "g12-en-ch-grammar",
-      "topic": "past simple",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "We ___ to the market yesterday.",
-      "explanationMm": "“Yesterday” သည် အတိတ်အချိန်ကို ပြသောကြောင့် “go” ၏ past simple ပုံစံဖြစ်သော “went” ကို သုံးရသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "go",
-        "went",
-        "goes",
-        "gone tomorrow"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "g12-en-003",
-      "chapterId": "g12-en-ch-grammar",
-      "topic": "first conditional",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "If it rains tomorrow, we ___ at home.",
-      "explanationMm": "အနာဂတ်တွင် ဖြစ်နိုင်သောအခြေအနေကို “If + present simple, will + verb” ပုံစံဖြင့် ရေးရသောကြောင့် “will stay” မှန်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "would stayed",
-        "stays yesterday",
-        "will stay",
-        "stay last week"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "g12-en-004",
-      "chapterId": "g12-en-ch-grammar",
-      "topic": "passive voice",
-      "difficulty": 3,
-      "type": "mcq_single",
-      "prompt": "The bridge ___ in 2010.",
-      "explanationMm": "တံတားသည် ဆောက်လုပ်ခြင်းကို ခံရသောအရာဖြစ်ပြီး ၂၀၁၀ သည် အတိတ်ဖြစ်သောကြောင့် passive ပုံစံ “was built” ကို သုံးရသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "built",
-        "is build",
-        "builds",
-        "was built"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "g12-en-005",
-      "chapterId": "g12-en-ch-grammar",
-      "topic": "comparative",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "My brother is ___ than me.",
-      "explanationMm": "နှစ်ဦးကို နှိုင်းယှဉ်ပြီး “than” ပါသောကြောင့် comparative ပုံစံ “taller” ကို သုံးရသည်။ “Tallest” မှာ သုံးဦးနှင့်အထက် နှိုင်းယှဉ်ရာတွင် သုံးသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "taller",
-        "tallest",
-        "more tall",
-        "tall"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "g12-en-006",
-      "chapterId": "g12-en-ch-grammar",
-      "topic": "articles",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "He is ___ honest man.",
-      "explanationMm": "“Honest” တွင် “h” အသံမထွက်ဘဲ သရအသံဖြင့် စသောကြောင့် “a” အစား “an” ကို သုံးရသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "a",
-        "an",
-        "the an",
-        "no article needed here"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "g12-en-007",
-      "chapterId": "g12-en-ch-grammar",
-      "topic": "prepositions",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "She is interested ___ science.",
-      "explanationMm": "“Interested” ၏နောက်တွင် ပုံသေတွဲသုံးသော preposition မှာ “in” ဖြစ်သောကြောင့် “interested in science” ဟု ရေးရသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "on",
-        "at of",
-        "in",
-        "for to"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "g12-en-008",
-      "chapterId": "g12-en-ch-grammar",
-      "topic": "relative clauses",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "The student ___ won the prize is my friend.",
-      "explanationMm": "လူကို ညွှန်းပြီး နောက်ဝါကျပိုင်း၏ subject အဖြစ် လုပ်ဆောင်သောကြောင့် relative pronoun “who” ကို သုံးရသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "which place",
-        "whom book",
-        "whose yesterday",
-        "who"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "g12-en-009",
-      "chapterId": "g12-en-ch-grammar",
-      "topic": "modals",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "You ___ wear a uniform at school. It is a rule.",
-      "explanationMm": "စည်းကမ်းအရ မဖြစ်မနေ လုပ်ရသောအရာကို “must” ဖြင့် ဖော်ပြရသည်။ “Might” မှာ ဖြစ်နိုင်ခြေကိုသာ ပြသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "must",
-        "might yesterday",
-        "can to",
-        "would yesterday"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "g12-en-010",
-      "chapterId": "g12-en-ch-grammar",
-      "topic": "reported speech",
-      "difficulty": 3,
-      "type": "mcq_single",
-      "prompt": "He said, “I am tired.” → He said that he ___ tired.",
-      "explanationMm": "Reported speech တွင် reporting verb မှာ အတိတ်ဖြစ်သောကြောင့် “am” သည် “was” သို့ ပြောင်းပြီး “I” သည် “he” ဖြစ်သွားသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "is tomorrow",
-        "was",
-        "am",
-        "be yesterday"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "g12-en-011",
-      "chapterId": "g12-en-ch-grammar",
-      "topic": "gerunds",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "They enjoy ___ football after school.",
-      "explanationMm": "“Enjoy” ၏နောက်တွင် verb ကို “-ing” ပုံစံဖြင့် သုံးရသောကြောင့် “enjoy playing” မှန်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "play yesterday",
-        "to plays",
-        "playing",
-        "played tomorrow"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "g12-en-012",
-      "chapterId": "g12-en-ch-grammar",
-      "topic": "future plans",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "Look at the clouds! It ___ rain.",
-      "explanationMm": "လက်ရှိအထောက်အထား (တိမ်များ) ကို ကြည့်၍ ခန့်မှန်းသောအခါ “be going to” ကို သုံးရသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "rains yesterday",
-        "rain last night",
-        "rained tomorrow",
-        "is going to"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "g12-en-013",
-      "chapterId": "g12-en-ch-grammar",
-      "topic": "subject-verb agreement",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "Each student ___ a notebook.",
-      "explanationMm": "“Each student” သည် တစ်ဦးချင်းကို ညွှန်းသောကြောင့် singular verb ဖြစ်သော “has” ကို သုံးရသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "has",
-        "have",
-        "are have",
-        "having"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "g12-en-014",
-      "chapterId": "g12-en-ch-grammar",
-      "topic": "adverbs",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "She sings ___ .",
-      "explanationMm": "သီဆိုပုံကို ဖော်ပြသောကြောင့် ကြိယာကို အထူးပြုသည့် adverb “beautifully” ကို သုံးရသည်။ “Beautiful” မှာ adjective ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "beautiful",
-        "beautifully",
-        "beauty",
-        "more beautiful noun"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "g12-en-015",
-      "chapterId": "g12-en-ch-vocab",
-      "topic": "synonyms",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "Choose the word closest in meaning to “rapid”.",
-      "explanationMm": "“Rapid” နှင့် “fast” နှစ်လုံးစလုံးသည် မြန်ဆန်သောသဘောကို ဖော်ပြသောကြောင့် အဓိပ္ပာယ်တူသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "slow",
-        "weak",
-        "fast",
-        "quiet"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "g12-en-016",
-      "chapterId": "g12-en-ch-vocab",
-      "topic": "antonyms",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "Choose the opposite of “generous”.",
-      "explanationMm": "“Generous” သည် ရက်ရောသောသဘောဖြစ်ပြီး ဆန့်ကျင်ဘက်မှာ ပေးကမ်းရန် ဝန်လေးသော “stingy” ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "kind",
-        "helpful",
-        "friendly",
-        "stingy"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "g12-en-017",
-      "chapterId": "g12-en-ch-vocab",
-      "topic": "word meaning",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "A “diligent” student is one who ___.",
-      "explanationMm": "“Diligent” ဆိုသည်မှာ ကြိုးစား၍ ဂရုတစိုက် အလုပ်လုပ်သောသဘောဖြစ်သောကြောင့် ပထမအဖြေမှန်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "works hard and carefully",
-        "often arrives late for lessons in the morning",
-        "dislikes studying",
-        "forgets homework"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "g12-en-018",
-      "chapterId": "g12-en-ch-vocab",
-      "topic": "word meaning",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "Water is “scarce” in the dry season. “Scarce” means ___.",
-      "explanationMm": "“Scarce” ဆိုသည်မှာ လိုအပ်သလောက် မလုံလောက်ဘဲ ရှာရခက်သောသဘောဖြစ်သည်။ ခြောက်သွေ့ရာသီတွင် ရေရှားပါးခြင်းနှင့် ကိုက်ညီသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "plentiful and easy to find everywhere",
-        "not enough; hard to find",
-        "very clean",
-        "extremely cold"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "g12-en-019",
-      "chapterId": "g12-en-ch-vocab",
-      "topic": "word meaning",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "To “achieve” a goal means to ___.",
-      "explanationMm": "“Achieve” ဆိုသည်မှာ ရည်မှန်းချက်ကို အောင်မြင်စွာ ပြည့်မီခြင်းဖြစ်သည်။ ပြောဆိုရုံမျှဖြင့် မပြီးပါ။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "forget about it",
-        "talk about it only",
-        "succeed in reaching it",
-        "avoid it"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "g12-en-020",
-      "chapterId": "g12-en-ch-vocab",
-      "topic": "word meaning",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "To “predict” the weather means to ___.",
-      "explanationMm": "“Predict” ဆိုသည်မှာ နောင်တွင် ဖြစ်လာနိုင်သည်ကို ကြိုတင်ခန့်မှန်းပြောဆိုခြင်းဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "measure yesterday's rain",
-        "complain about rain",
-        "enjoy the sunshine",
-        "say what will probably happen"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "g12-en-021",
-      "chapterId": "g12-en-ch-vocab",
-      "topic": "word meaning",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "One “benefit” of exercise is better health. “Benefit” means ___.",
-      "explanationMm": "“Benefit” ဆိုသည်မှာ ရရှိသောအကျိုး သို့မဟုတ် အားသာချက်ဖြစ်သောကြောင့် “advantage” နှင့် အဓိပ္ပာယ်တူသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "advantage",
-        "problem",
-        "cost",
-        "habit"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "g12-en-022",
-      "chapterId": "g12-en-ch-vocab",
-      "topic": "word meaning",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "Sleep is “essential” for students. “Essential” means ___.",
-      "explanationMm": "“Essential” ဆိုသည်မှာ မရှိမဖြစ် လိုအပ်သောသဘောဖြစ်သောကြောင့် “necessary” နှင့် အဓိပ္ပာယ်တူသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "unimportant",
-        "necessary",
-        "expensive",
-        "unusual"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "g12-en-023",
-      "chapterId": "g12-en-ch-sentence",
-      "topic": "punctuation",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "Choose the correctly punctuated sentence.",
-      "explanationMm": "အစတွင်ပါသော အချိန်ဖော်ပြစာပိုင်းနောက်တွင် comma ထားရပြီး ဝါကျအဆုံးတွင် full stop ပါရသောကြောင့် ပထမဝါကျမှန်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "After lunch we, went to the library.",
-        "After, lunch we went to the library",
-        "After lunch, we went to the library.",
-        "After lunch we went, to the library."
-      ],
-      "answer": 2
-    },
-    {
-      "id": "g12-en-024",
-      "chapterId": "g12-en-ch-sentence",
-      "topic": "topic sentence",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "Which is the best topic sentence for a paragraph about the benefits of exercise?",
-      "explanationMm": "Topic sentence သည် စာပိုဒ်တစ်ခုလုံး၏ အဓိကအကြောင်းကို ဖော်ပြရသည်။ လေ့ကျင့်ခန်း၏အကျိုးကို ဖော်ပြသောဝါကျသာ ခေါင်းစဉ်နှင့် ကိုက်ညီသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "I bought a pair of new running shoes at the market yesterday.",
-        "Exercise is a word with eight letters.",
-        "Some people own bicycles.",
-        "Regular exercise improves both body and mind."
-      ],
-      "answer": 3
-    },
-    {
-      "id": "g12-en-025",
-      "chapterId": "g12-en-ch-sentence",
-      "topic": "linking words",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "He studied hard. ___, he did not pass the test.",
-      "explanationMm": "ကြိုးစားသော်လည်း မအောင်ခြင်းမှာ မျှော်လင့်ချက်နှင့် ဆန့်ကျင်သောကြောင့် ဆန့်ကျင်ဘက်ပြသော “However” ကို သုံးရသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "However",
-        "Therefore result",
-        "Because of yesterday",
-        "For example list"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "g12-en-026",
-      "chapterId": "g12-en-ch-sentence",
-      "topic": "formal letter",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "Which greeting is suitable for a formal letter to a head teacher?",
-      "explanationMm": "တရားဝင်စာတွင် လေးစားသောလေသံ သုံးရပြီး အမည်အတိအကျ မသိသောအခါ “Dear Sir/Madam,” ဟု ရေးရသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Hi friend,",
-        "Dear Sir/Madam,",
-        "Hey there,",
-        "Dear buddy,"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "g12-en-027",
-      "chapterId": "g12-en-ch-sentence",
-      "topic": "essay structure",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "What is the main purpose of an essay conclusion?",
-      "explanationMm": "နိဂုံးသည် အဓိကအချက်များကို အနှစ်ချုပ်၍ စာကို ရှင်းလင်းစွာ အဆုံးသတ်ရန် ဖြစ်သည်။ အကြောင်းအရာအသစ်ကို နိဂုံးတွင် မစတင်ရပါ။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "To introduce a completely new topic that was not mentioned before",
-        "To list references only",
-        "To summarise the main points and end clearly",
-        "To repeat the title many times"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "g12-en-028",
-      "chapterId": "g12-en-ch-sentence",
-      "topic": "pronoun clarity",
-      "difficulty": 3,
-      "type": "mcq_single",
-      "prompt": "Choose the sentence in which the pronoun reference is clear.",
-      "explanationMm": "အမည်ကို ပြန်ဖော်ပြထားသောကြောင့် မည်သူဆုရသည်ကို ရှင်းလင်းစွာ သိနိုင်သည်။ ကျန်ဝါကျများတွင် pronoun မည်သူ့ကို ညွှန်းသည်မှာ မရှင်းပါ။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Sara told May that she had won the prize, but nobody knew who.",
-        "When the teacher met the student, he smiled and it was unclear.",
-        "The book fell on the table and it broke it.",
-        "Sara told May that Sara had won the prize."
-      ],
-      "answer": 3
-    },
-    {
-      "id": "g12-en-029",
-      "chapterId": "g12-en-ch-grammar",
-      "topic": "adjectives",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "An adjective describes a noun.",
-      "explanationMm": "မှန်သည်။ Adjective သည် နာမ်၏ အရည်အသွေး သို့မဟုတ် အခြေအနေကို ဖော်ပြသည်။ ဥပမာ “a tall tree” တွင် “tall” မှာ adjective ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": true
-    },
-    {
-      "id": "g12-en-030",
-      "chapterId": "g12-en-ch-grammar",
-      "topic": "irregular verbs",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "The past tense of “teach” is “teached”.",
-      "explanationMm": "မှားသည်။ “Teach” သည် irregular verb ဖြစ်ပြီး past tense မှာ “taught” ဖြစ်သည်။ “-ed” ထည့်၍ မရေးရပါ။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": false
-    },
-    {
-      "id": "g12-en-031",
-      "chapterId": "g12-en-ch-writing",
-      "topic": "paragraphs",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "A good paragraph usually has one main idea.",
-      "explanationMm": "မှန်သည်။ စာပိုဒ်တစ်ခုတွင် အဓိကအတွေးတစ်ခု ရှိပြီး ကျန်ဝါကျများက ထိုအချက်ကို ထောက်ခံရှင်းပြရသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": true
-    },
-    {
-      "id": "g12-en-032",
-      "chapterId": "g12-en-ch-grammar",
-      "topic": "possessives",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "“Their” is used to show possession, as in “their house”.",
-      "explanationMm": "မှန်သည်။ “Their” သည် ပိုင်ဆိုင်မှုကို ပြပြီး “there” မှာ နေရာကို ပြသောကြောင့် နှစ်လုံးကို ခွဲခြားသုံးရသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": true
-    },
-    {
-      "id": "g12-en-033",
-      "chapterId": "g12-en-ch-sentence",
-      "topic": "punctuation",
-      "difficulty": 3,
-      "type": "true_false",
-      "prompt": "Two complete sentences can always be joined by a comma alone.",
-      "explanationMm": "မှားသည်။ ဝါကျအပြည့်နှစ်ခုကို comma တစ်ခုတည်းဖြင့် ဆက်ခြင်းမှာ comma splice အမှားဖြစ်သည်။ Full stop သို့မဟုတ် ဆက်စပ်စကားလုံး လိုအပ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": false
-    },
-    {
-      "id": "g12-en-034",
-      "chapterId": "g12-en-ch-grammar",
-      "topic": "adverbs",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "An adverb can only describe a noun.",
-      "explanationMm": "မှားသည်။ Adverb သည် ကြိယာ၊ adjective သို့မဟုတ် အခြား adverb ကို အထူးပြုသည်။ နာမ်ကို အထူးပြုသည်မှာ adjective ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": false
-    },
-    {
-      "id": "g12-en-035",
-      "chapterId": "g12-en-ch-cloze",
-      "topic": "cloze prepositions",
-      "difficulty": 1,
-      "type": "fill_blank",
-      "prompt": "She has lived in this town ___ 2020. (Fill in one word.)",
-      "explanationMm": "အတိတ်အချိန်အမှတ်တစ်ခုမှ စတင်၍ ယနေ့အထိ ဆက်ဖြစ်နေသောအခါ present perfect နှင့် “since” ကို တွဲသုံးရသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": "since",
-      "acceptedVariants": []
-    },
-    {
-      "id": "g12-en-036",
-      "chapterId": "g12-en-ch-cloze",
-      "topic": "cloze verbs",
-      "difficulty": 1,
-      "type": "fill_blank",
-      "prompt": "The sun ___ in the east. (Fill in the correct verb form.)",
-      "explanationMm": "အမြဲမှန်သောအချက်ကို present simple ဖြင့် ရေးပြီး “the sun” သည် singular ဖြစ်သောကြောင့် “rises” ဟု “-s” ထည့်ရသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": "rises",
-      "acceptedVariants": []
-    },
-    {
-      "id": "g12-en-037",
-      "chapterId": "g12-en-ch-cloze",
-      "topic": "cloze vocabulary",
-      "difficulty": 2,
-      "type": "fill_blank",
-      "prompt": "Please speak more ___; I cannot hear you. (Fill in one word.)",
-      "explanationMm": "မကြားရသောကြောင့် အသံကျယ်ကျယ် ပြောရန် တောင်းဆိုခြင်းဖြစ်ပြီး ကြိယာကို အထူးပြုသော adverb “loudly” ကို သုံးရသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": "loudly",
-      "acceptedVariants": [
-        "clearly"
-      ]
-    },
-    {
-      "id": "g12-en-038",
-      "chapterId": "g12-en-ch-cloze",
-      "topic": "cloze articles",
-      "difficulty": 1,
-      "type": "fill_blank",
-      "prompt": "I saw ___ elephant at the zoo yesterday.",
-      "explanationMm": "“Elephant” သည် သရအသံဖြင့် စပြီး ပထမဆုံးဖော်ပြခြင်းဖြစ်သောကြောင့် “an” ကို သုံးရသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": "an",
-      "acceptedVariants": []
-    },
-    {
-      "id": "g12-en-039",
-      "chapterId": "g12-en-ch-cloze",
-      "topic": "cloze conditionals",
-      "difficulty": 2,
-      "type": "fill_blank",
-      "prompt": "If you heat ice, it ___. (Fill in one word.)",
-      "explanationMm": "အမြဲမှန်သော သိပ္ပံအချက်ကို zero conditional ပုံစံဖြင့် ရေးပြီး “it” နှင့် “melts” ကို သုံးရသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": "melts",
-      "acceptedVariants": []
-    },
-    {
-      "id": "g12-en-040",
-      "chapterId": "g12-en-ch-cloze",
-      "topic": "cloze vocabulary",
-      "difficulty": 2,
-      "type": "fill_blank",
-      "prompt": "The library is a quiet place where students can ___ books.",
-      "explanationMm": "စာကြည့်တိုက်မှ စာအုပ်ငှားခြင်းကို “borrow” ဟု ခေါ်ပြီး ဖတ်ခြင်းကိုလည်း လုပ်နိုင်သောကြောင့် နှစ်လုံးစလုံး လက်ခံနိုင်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": "borrow",
-      "acceptedVariants": [
-        "read"
-      ]
-    },
-    {
-      "id": "g12-en-041",
-      "chapterId": "g12-en-ch-cloze",
-      "topic": "cloze linking words",
-      "difficulty": 2,
-      "type": "fill_blank",
-      "prompt": "He was tired, ___ he continued working. (Fill in a contrast word.)",
-      "explanationMm": "ပင်ပန်းသော်လည်း ဆက်လုပ်ခြင်းမှာ ဆန့်ကျင်ဘက်သဘောဖြစ်သောကြောင့် “but” သို့မဟုတ် “yet” ကို သုံးရသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": "but",
-      "acceptedVariants": [
-        "yet"
-      ]
-    },
-    {
-      "id": "g12-en-042",
-      "chapterId": "g12-en-ch-cloze",
-      "topic": "cloze comparatives",
-      "difficulty": 1,
-      "type": "fill_blank",
-      "prompt": "This bag is ___ than that one. (Use the comparative of “heavy”.)",
-      "explanationMm": "“Than” ပါသောကြောင့် comparative ပုံစံ လိုအပ်ပြီး “heavy” ၏ “y” ကို “i” ပြောင်း၍ “-er” ထည့်ရသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": "heavier",
-      "acceptedVariants": []
-    },
-    {
-      "id": "g12-en-043",
-      "chapterId": "g12-en-ch-vocab",
-      "topic": "synonyms",
-      "difficulty": 2,
-      "type": "matching",
-      "prompt": "Match each word with its synonym.",
-      "explanationMm": "အတွဲတိုင်းရှိ စကားလုံးနှစ်လုံးသည် အဓိပ္ပာယ်တူကြသည်။ ဥပမာ “rapid” နှင့် “fast” နှစ်လုံးစလုံးသည် မြန်ဆန်ခြင်းကို ဖော်ပြသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "pairs": [
-        [
-          "rapid",
-          "fast"
-        ],
-        [
-          "brave",
-          "courageous"
-        ],
-        [
-          "begin",
-          "start"
-        ],
-        [
-          "finish",
-          "complete"
-        ]
-      ]
-    },
-    {
-      "id": "g12-en-044",
-      "chapterId": "g12-en-ch-grammar",
-      "topic": "parts of speech",
-      "difficulty": 1,
-      "type": "matching",
-      "prompt": "Match each word with its part of speech.",
-      "explanationMm": "“Teacher” သည် လူကိုညွှန်းသောနာမ်၊ “run” သည် ပြုလုပ်မှုပြကြိယာ၊ “happy” သည် ခံစားချက်ဖော်ပြ adjective၊ “quickly” သည် ပြုလုပ်ပုံဖော်ပြ adverb ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "pairs": [
-        [
-          "teacher",
-          "noun"
-        ],
-        [
-          "run",
-          "verb"
-        ],
-        [
-          "happy",
-          "adjective"
-        ],
-        [
-          "quickly",
-          "adverb"
-        ]
-      ]
-    },
-    {
-      "id": "g12-en-045",
-      "chapterId": "g12-en-ch-vocab",
-      "topic": "antonyms",
-      "difficulty": 2,
-      "type": "matching",
-      "prompt": "Match each word with its antonym.",
-      "explanationMm": "အတွဲတိုင်းရှိ စကားလုံးများသည် ဆန့်ကျင်ဘက်အဓိပ္ပာယ် ရှိကြသည်။ ဥပမာ “victory” သည် အောင်ပွဲဖြစ်ပြီး “defeat” မှာ ရှုံးနိမ့်ခြင်းဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "pairs": [
-        [
-          "ancient",
-          "modern"
-        ],
-        [
-          "generous",
-          "stingy"
-        ],
-        [
-          "victory",
-          "defeat"
-        ],
-        [
-          "include",
-          "exclude"
-        ]
-      ]
-    },
-    {
-      "id": "g12-en-046",
-      "chapterId": "g12-en-ch-sentence",
-      "topic": "word order",
-      "difficulty": 1,
-      "type": "ordering",
-      "prompt": "Put the words in the correct order to make a sentence.",
-      "explanationMm": "အင်္ဂလိပ်ဝါကျတွင် subject၊ verb၊ object၊ place အစီအစဉ်ဖြင့် ထားရသောကြောင့် “The students read books in the library” ဟု စီရသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "books",
-        "The students",
-        "in the library",
-        "read"
-      ],
-      "answer": [
-        1,
-        3,
-        0,
-        2
-      ]
-    },
-    {
-      "id": "g12-en-047",
-      "chapterId": "g12-en-ch-writing",
-      "topic": "essay writing steps",
-      "difficulty": 2,
-      "type": "ordering",
-      "prompt": "Put the essay-writing steps in the correct order.",
-      "explanationMm": "မေးခွန်းကို အရင်နားလည်ပြီး အချက်စုဆောင်း၍ အစီအစဉ်ချပြီးမှ ရေးသားရသည်။ ရေးပြီးနောက် ပြန်စစ်ခြင်းက အမှားများကို ပြင်နိုင်စေသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Make a plan",
-        "Understand the question",
-        "Write the body paragraphs",
-        "Collect ideas",
-        "Check spelling and grammar",
-        "Write the introduction",
-        "Write the conclusion"
-      ],
-      "answer": [
-        1,
-        3,
-        0,
-        5,
-        2,
-        6,
-        4
-      ]
-    },
-    {
-      "id": "g12-en-048",
-      "chapterId": "g12-en-ch-writing",
-      "topic": "letter structure",
-      "difficulty": 2,
-      "type": "ordering",
-      "prompt": "Put the parts of a formal letter in the correct order.",
-      "explanationMm": "တရားဝင်စာသည် လိပ်စာနှင့် ရက်စွဲမှ စတင်ပြီး နှုတ်ခွန်းဆက်၊ အကြောင်းအရာ၊ နိဂုံးနှုတ်ဆက်တို့ကို ဖြတ်ကာ လက်မှတ်ဖြင့် အဆုံးသတ်ရသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Main body of the letter",
-        "Sender's address and date",
-        "Signature and name",
-        "Dear Sir/Madam,",
-        "Yours faithfully,"
-      ],
-      "answer": [
-        1,
-        3,
-        0,
-        4,
-        2
-      ]
-    },
-    {
-      "id": "g12-en-049",
-      "chapterId": "g12-en-ch-grammar",
-      "topic": "verbs",
-      "difficulty": 1,
-      "type": "mcq_multi",
-      "prompt": "Choose all the verbs in the list below.",
-      "explanationMm": "“Write” နှင့် “sing” တို့သည် ပြုလုပ်မှုကို ပြသောကြောင့် ကြိယာများဖြစ်သည်။ “Quickly” မှာ adverb၊ “beautiful” မှာ adjective ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "write",
-        "quickly",
-        "sing",
-        "beautiful"
-      ],
-      "answer": [
-        0,
-        2
-      ]
-    },
-    {
-      "id": "g12-en-050",
-      "chapterId": "g12-en-ch-writing",
-      "topic": "good writing",
-      "difficulty": 2,
-      "type": "mcq_multi",
-      "prompt": "Choose all the features of good writing.",
-      "explanationMm": "အဓိကအချက်ရှင်းလင်းခြင်း၊ အစီအစဉ်ကျခြင်းနှင့် စာလုံးပေါင်း၊ သတ်ပုံသင်္ကေတ မှန်ခြင်းတို့က စာကောင်းဖြစ်စေသည်။ မဆိုင်သောအချက်များက စာဖတ်သူကို လမ်းလွဲစေသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Clear main idea",
-        "Ideas in a logical order",
-        "Many unrelated points",
-        "Correct spelling and punctuation"
-      ],
-      "answer": [
-        0,
-        1,
-        3
-      ]
-    },
-    {
-      "id": "g12-en-051",
-      "chapterId": "g12-en-ch-reading",
-      "topic": "main idea",
-      "difficulty": 2,
-      "type": "passage_set",
-      "prompt": "What is the main idea of the passage?",
-      "explanationMm": "စာပိုဒ်တစ်ခုလုံးသည် ကျောင်းသားများ စာဖတ်ထောင့်တစ်ခု ဖန်တီးပြီး ကလေးငယ်များ စာအုပ်ကို စိတ်ဝင်စားလာခြင်းကို ဖော်ပြထားသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "In a small town, a group of students noticed that many younger children had few books at home. They asked their head teacher for permission to open a reading corner in an empty classroom. Parents donated old storybooks, and the students repaired torn covers with coloured paper. Every Friday afternoon, older students read stories aloud to the younger ones. After three months, the younger children were choosing books by themselves and asking for longer stories.",
-      "options": [
-        "Students created a reading corner that helped younger children enjoy books",
-        "Parents bought a new classroom for the younger children to read in",
-        "Older students disliked reading aloud",
-        "Storybooks are difficult to repair"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "g12-en-052",
-      "chapterId": "g12-en-ch-reading",
-      "topic": "detail",
-      "difficulty": 1,
-      "type": "passage_set",
-      "prompt": "When did older students read stories aloud?",
-      "explanationMm": "စာပိုဒ်တွင် သောကြာနေ့မွန်းလွဲတိုင်း အသံထွက်ဖတ်ပေးကြောင်း တိုက်ရိုက်ဖော်ပြထားသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "In a small town, a group of students noticed that many younger children had few books at home. They asked their head teacher for permission to open a reading corner in an empty classroom. Parents donated old storybooks, and the students repaired torn covers with coloured paper. Every Friday afternoon, older students read stories aloud to the younger ones. After three months, the younger children were choosing books by themselves and asking for longer stories.",
-      "options": [
-        "Every Monday morning",
-        "Every Friday afternoon",
-        "Only during holidays",
-        "Once a year"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "g12-en-053",
-      "chapterId": "g12-en-ch-reading",
-      "topic": "inference",
-      "difficulty": 3,
-      "type": "passage_set",
-      "prompt": "What can we infer about the younger children after three months?",
-      "explanationMm": "စာအုပ်များကို ကိုယ်တိုင်ရွေးချယ်ပြီး ပိုရှည်သောပုံပြင်များ တောင်းဆိုလာခြင်းက ယုံကြည်မှုနှင့် စိတ်ဝင်စားမှု တိုးလာကြောင်း ပြသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "In a small town, a group of students noticed that many younger children had few books at home. They asked their head teacher for permission to open a reading corner in an empty classroom. Parents donated old storybooks, and the students repaired torn covers with coloured paper. Every Friday afternoon, older students read stories aloud to the younger ones. After three months, the younger children were choosing books by themselves and asking for longer stories.",
-      "options": [
-        "They had stopped visiting the reading corner",
-        "They only wanted picture books",
-        "They had become more confident and interested readers",
-        "They repaired all the torn covers"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "g12-en-054",
-      "chapterId": "g12-en-ch-reading",
-      "topic": "vocabulary in context",
-      "difficulty": 2,
-      "type": "passage_set",
-      "prompt": "In the passage, “donated” means ___.",
-      "explanationMm": "မိဘများသည် စာအုပ်ဟောင်းများကို အခမဲ့ ပေးကမ်းခဲ့ကြသောကြောင့် “donated” မှာ အကူအညီအဖြစ် ပေးလှူခြင်းကို ဆိုလိုသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "In a small town, a group of students noticed that many younger children had few books at home. They asked their head teacher for permission to open a reading corner in an empty classroom. Parents donated old storybooks, and the students repaired torn covers with coloured paper. Every Friday afternoon, older students read stories aloud to the younger ones. After three months, the younger children were choosing books by themselves and asking for longer stories.",
-      "options": [
-        "sold for a high price",
-        "borrowed for a week",
-        "hid in a classroom",
-        "gave freely to help others"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "g12-en-055",
-      "chapterId": "g12-en-ch-reading",
-      "topic": "main idea",
-      "difficulty": 2,
-      "type": "passage_set",
-      "prompt": "What is the main idea of the passage?",
-      "explanationMm": "ဥယျာဉ်မှ သိပ္ပံ၊ စိတ်ရှည်မှုနှင့် အသင်းလိုက်လုပ်ဆောင်မှုတို့ကို သင်ယူရကြောင်း အဆုံးသတ်တွင် ဖော်ပြထားသောကြောင့် ဤအချက်မှာ အဓိကအကြောင်းဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "A village school started a small garden behind its classrooms. Each class looked after one vegetable bed and recorded how much water the plants received. The students learned that too much water could harm young plants, while too little made them weak. At the end of the term, they harvested tomatoes and beans for the school lunch. The garden taught them science, patience, and teamwork at the same time.",
-      "options": [
-        "A school garden taught students practical lessons",
-        "Tomatoes and beans are the best vegetables to grow at school",
-        "Classrooms need more water",
-        "School lunch is always free"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "g12-en-056",
-      "chapterId": "g12-en-ch-reading",
-      "topic": "detail",
-      "difficulty": 1,
-      "type": "passage_set",
-      "prompt": "What did each class look after?",
-      "explanationMm": "စာပိုဒ်တွင် အတန်းတိုင်းသည် ဟင်းသီးဟင်းရွက်စိုက်ခင်းတစ်ခင်းကို တာဝန်ယူကြောင်း ဖော်ပြထားသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "A village school started a small garden behind its classrooms. Each class looked after one vegetable bed and recorded how much water the plants received. The students learned that too much water could harm young plants, while too little made them weak. At the end of the term, they harvested tomatoes and beans for the school lunch. The garden taught them science, patience, and teamwork at the same time.",
-      "options": [
-        "One classroom roof",
-        "One vegetable bed",
-        "One water tank",
-        "One school bus"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "g12-en-057",
-      "chapterId": "g12-en-ch-reading",
-      "topic": "cause and effect",
-      "difficulty": 2,
-      "type": "passage_set",
-      "prompt": "According to the passage, what happens if young plants receive too much water?",
-      "explanationMm": "စာပိုဒ်တွင် ရေများလွန်းလျှင် အပင်ငယ်များကို ထိခိုက်စေနိုင်ကြောင်း တိုက်ရိုက်ဖော်ပြထားသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "A village school started a small garden behind its classrooms. Each class looked after one vegetable bed and recorded how much water the plants received. The students learned that too much water could harm young plants, while too little made them weak. At the end of the term, they harvested tomatoes and beans for the school lunch. The garden taught them science, patience, and teamwork at the same time.",
-      "options": [
-        "They grow twice as fast",
-        "They need no sunlight",
-        "They can be harmed",
-        "They become tomatoes"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "g12-en-058",
-      "chapterId": "g12-en-ch-reading",
-      "topic": "vocabulary in context",
-      "difficulty": 2,
-      "type": "passage_set",
-      "prompt": "In the passage, “harvested” means ___.",
-      "explanationMm": "ကျောင်းနေ့လယ်စာအတွက် ခရမ်းချဉ်သီးနှင့် ပဲများကို စုဆောင်းယူခြင်းဖြစ်သောကြောင့် “harvested” မှာ ရင့်မှည့်သောသီးနှံကို ရိတ်သိမ်းခြင်းကို ဆိုလိုသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "A village school started a small garden behind its classrooms. Each class looked after one vegetable bed and recorded how much water the plants received. The students learned that too much water could harm young plants, while too little made them weak. At the end of the term, they harvested tomatoes and beans for the school lunch. The garden taught them science, patience, and teamwork at the same time.",
-      "options": [
-        "planted new seeds",
-        "watered the beds",
-        "recorded the rainfall",
-        "gathered the ripe crops"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "g12-en-059",
-      "chapterId": "g12-en-ch-writing",
-      "topic": "paragraph writing",
-      "difficulty": 2,
-      "type": "written",
-      "prompt": "Write a paragraph about a healthy daily routine for a student. (For self-checking only — this question is not auto-marked.)",
-      "explanationMm": "နမူနာအဖြေနှင့် နှိုင်းယှဉ်၍ အဓိကအချက်၊ ဆက်စပ်စကားလုံးများနှင့် စာလုံးပေါင်းတို့ကို ကိုယ်တိုင်စစ်ဆေးပါ။ ဤမေးခွန်းသည် အလိုအလျောက် အမှတ်ပေးမည် မဟုတ်ပါ။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "modelAnswer": "A healthy daily routine helps a student study well. A student should wake up early, eat a balanced breakfast, and arrive at school on time. During the day, short breaks between study periods keep the mind fresh. In the evening, light exercise and a review of the day's lessons are useful. Finally, going to bed early gives the body enough rest for the next day.",
-      "rubric": [
-        "Topic sentence states the main idea",
-        "At least four routine activities are described",
-        "Linking words such as first, during, finally are used",
-        "Sentences are complete and correctly punctuated",
-        "Spelling is checked"
-      ]
-    },
-    {
-      "id": "g12-en-060",
-      "chapterId": "g12-en-ch-writing",
-      "topic": "formal letter",
-      "difficulty": 3,
-      "type": "written",
-      "prompt": "Write a formal letter to your head teacher asking for permission to use the school hall for a reading club meeting. (For self-checking only — this question is not auto-marked.)",
-      "explanationMm": "တရားဝင်စာပုံစံ၊ လေသံနှင့် အချက်စုံလင်မှုကို နမူနာနှင့် နှိုင်းယှဉ်၍ ကိုယ်တိုင်စစ်ဆေးပါ။ အလိုအလျောက် အမှတ်ပေးမည် မဟုတ်ပါ။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "modelAnswer": "Dear Sir/Madam,\n\nI am writing to ask for permission to use the school hall for a reading club meeting next Friday afternoon. About thirty students will attend, and two teachers have agreed to supervise us. We will arrange the chairs before the meeting and clean the hall afterwards.\n\nI would be grateful if you could give us permission. Thank you for your kind consideration.\n\nYours faithfully,\n(Name, Class)",
-      "rubric": [
-        "Formal greeting and closing are used",
-        "Purpose of the letter is stated in the first paragraph",
-        "Date, number of students, and supervision are mentioned",
-        "Polite request language is used",
-        "Paragraphs and punctuation are clear"
-      ]
-    },
-    {
-      "id": "g12-en-061",
-      "chapterId": "g12-en-ch-writing",
-      "topic": "informal letter",
-      "difficulty": 2,
-      "type": "written",
-      "prompt": "Write a letter to a friend describing your study plan for the coming examination. (For self-checking only — this question is not auto-marked.)",
-      "explanationMm": "သူငယ်ချင်းထံရေးသောလေသံနှင့် အစီအစဉ်ရှင်းလင်းမှုကို နမူနာနှင့် နှိုင်းယှဉ်၍ ကိုယ်တိုင်စစ်ဆေးပါ။ အလိုအလျောက် အမှတ်ပေးမည် မဟုတ်ပါ။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "modelAnswer": "Dear Friend,\n\nI hope you are well. The examination is coming soon, so I have made a study plan. I revise difficult subjects in the morning and practise questions in the afternoon. On Sundays, I review everything I studied during the week.\n\nI also take short breaks and sleep early so that I can concentrate. Why don't you make a plan too? We can test each other at the weekend.\n\nBest wishes,\n(Your name)",
-      "rubric": [
-        "Friendly greeting and closing are used",
-        "Study plan is described with times or days",
-        "At least three study activities are mentioned",
-        "A suggestion or invitation to the friend is included",
-        "Spelling and punctuation are checked"
-      ]
-    },
-    {
-      "id": "g12-en-062",
-      "chapterId": "g12-en-ch-writing",
-      "topic": "essay",
-      "difficulty": 3,
-      "type": "written",
-      "prompt": "Write a short essay on the advantages of reading books. (For self-checking only — this question is not auto-marked.)",
-      "explanationMm": "အချက်များကို အကြောင်းပြချက်ဖြင့် ထောက်ခံထားမှုနှင့် စာစီစာကုံးဖွဲ့စည်းပုံကို နမူနာနှင့် နှိုင်းယှဉ်၍ ကိုယ်တိုင်စစ်ဆေးပါ။ အလိုအလျောက် အမှတ်ပေးမည် မဟုတ်ပါ။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "modelAnswer": "Reading books has many advantages for students. First, books increase our knowledge about science, history, and the lives of people in other places. A reader can travel to distant countries without leaving home.\n\nSecond, reading improves vocabulary and writing skills. Students who read regularly learn new words and see how good sentences are built. Reading also trains concentration and imagination.\n\nIn conclusion, reading is a simple habit with lasting benefits. Every student should set aside some time to read each day.",
-      "rubric": [
-        "Introduction, body, and conclusion are present",
-        "At least two advantages are explained",
-        "Linking words such as first, second, in conclusion are used",
-        "Examples or reasons support each point",
-        "Spelling and grammar are checked"
-      ]
-    },
-    {
-      "id": "g12-en-063",
-      "chapterId": "g12-en-ch-writing",
-      "topic": "opinion essay",
-      "difficulty": 3,
-      "type": "written",
-      "prompt": "Write a short opinion essay: “Technology helps students learn better.” Give reasons for your opinion. (For self-checking only — this question is not auto-marked.)",
-      "explanationMm": "အမြင်ရှင်းလင်းမှု၊ အကြောင်းပြချက်နှင့် ဆန့်ကျင်ဘက်အချက်ကို ထည့်သွင်းထားမှုတို့ကို နမူနာနှင့် နှိုင်းယှဉ်၍ ကိုယ်တိုင်စစ်ဆေးပါ။ အလိုအလျောက် အမှတ်ပေးမည် မဟုတ်ပါ။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "modelAnswer": "In my opinion, technology helps students learn better when it is used wisely. Online lessons and digital libraries give students access to information that may not be available in their own school. Students can also practise exercises and receive quick feedback.\n\nHowever, technology can distract students if they spend too much time on games or social media. Therefore, teachers and parents should guide students to use devices for learning.\n\nIn conclusion, technology is a powerful learning tool, but self-discipline is necessary to gain its full benefit.",
-      "rubric": [
-        "Opinion is stated clearly in the introduction",
-        "At least two supporting reasons are given",
-        "A contrasting point is considered",
-        "Conclusion restates the opinion",
-        "Linking words and punctuation are used correctly"
-      ]
-    },
-    {
-      "id": "g12-en-064",
-      "chapterId": "g12-en-ch-writing",
-      "topic": "story writing",
-      "difficulty": 2,
-      "type": "written",
-      "prompt": "Write the opening of a story beginning with: “The old door opened slowly, and ...” Continue for about 80–100 words. (For self-checking only — this question is not auto-marked.)",
-      "explanationMm": "အချိန်ကာလတသမတ်တည်းရှိမှု၊ ဖော်ပြချက်နှင့် စိတ်ဝင်စားဖွယ်အဆုံးသတ်တို့ကို နမူနာနှင့် နှိုင်းယှဉ်၍ ကိုယ်တိုင်စစ်ဆေးပါ။ အလိုအလျောက် အမှတ်ပေးမည် မဟုတ်ပါ။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "modelAnswer": "The old door opened slowly, and a soft light spread across the floor. Min Thu held his breath and stepped inside. The room smelled of old paper and rain. On a wooden table lay a small notebook with his grandfather's name on the cover. His hands trembled as he opened the first page. Inside, in careful handwriting, were the words: “For the one who is brave enough to ask questions.” Min Thu smiled. His adventure was only beginning.",
-      "rubric": [
-        "Continues naturally from the given opening",
-        "Setting and character are described",
-        "Past tense is used consistently",
-        "Descriptive details create interest",
-        "Ending makes the reader want to continue"
-      ]
-    }
-  ],
-  "mocks": [
-    {
-      "id": "g12-en-mock-1",
-      "title": "Grade 12 English — Exam-Style Mock 1 (own-written)",
-      "durationMinutes": 180,
-      "questionIds": [
-        "g12-en-001",
-        "g12-en-002",
-        "g12-en-003",
-        "g12-en-004",
-        "g12-en-005",
-        "g12-en-006",
-        "g12-en-007",
-        "g12-en-008",
-        "g12-en-009",
-        "g12-en-010",
-        "g12-en-011",
-        "g12-en-012",
-        "g12-en-013",
-        "g12-en-014",
-        "g12-en-015",
-        "g12-en-016",
-        "g12-en-029",
-        "g12-en-030",
-        "g12-en-031",
-        "g12-en-035",
-        "g12-en-036",
-        "g12-en-037",
-        "g12-en-038",
-        "g12-en-043",
-        "g12-en-044",
-        "g12-en-046",
-        "g12-en-047",
-        "g12-en-049",
-        "g12-en-051",
-        "g12-en-052",
-        "g12-en-053",
-        "g12-en-054",
-        "g12-en-055",
-        "g12-en-056",
-        "g12-en-059",
-        "g12-en-060",
-        "g12-en-061"
-      ]
-    }
-  ]
+ "packId": "grade12-english",
+ "track": "grade12",
+ "subject": "English",
+ "subjectMm": "အင်္ဂလိပ်စာ",
+ "version": 2,
+ "chapters": [
+  {
+   "id": "g12-en-ch-grammar",
+   "title": "Grammar",
+   "titleMm": "သဒ္ဒါ"
+  },
+  {
+   "id": "g12-en-ch-vocab",
+   "title": "Vocabulary",
+   "titleMm": "ဝေါဟာရ"
+  },
+  {
+   "id": "g12-en-ch-reading",
+   "title": "Reading Comprehension",
+   "titleMm": "စာဖတ်နားလည်မှု"
+  },
+  {
+   "id": "g12-en-ch-cloze",
+   "title": "Cloze and Usage",
+   "titleMm": "ကွက်လပ်ဖြည့်နှင့် အသုံးအနှုန်း"
+  },
+  {
+   "id": "g12-en-ch-writing",
+   "title": "Writing Skills",
+   "titleMm": "စာရေးသားမှု ကျွမ်းကျင်မှု"
+  },
+  {
+   "id": "g12-en-ch-sentence",
+   "title": "Sentence Skills",
+   "titleMm": "ဝါကျဖွဲ့စည်းမှု"
+  }
+ ],
+ "questions": [
+  {
+   "id": "g12-en-001",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "present perfect",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "She ___ her homework already.",
+   "explanationMm": "“Already” သည် ပြီးစီးသွားသောအလုပ်ကို ပြပြီး “she” နှင့် “has + past participle” ကို သုံးရသောကြောင့် “has finished” မှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "has finished",
+    "finish",
+    "finishes yesterday",
+    "is finish"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-002",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "past simple",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "We ___ to the market yesterday.",
+   "explanationMm": "“Yesterday” သည် အတိတ်အချိန်ကို ပြသောကြောင့် “go” ၏ past simple ပုံစံဖြစ်သော “went” ကို သုံးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "go",
+    "went",
+    "goes",
+    "gone tomorrow"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-003",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "first conditional",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "If it rains tomorrow, we ___ at home.",
+   "explanationMm": "အနာဂတ်တွင် ဖြစ်နိုင်သောအခြေအနေကို “If + present simple, will + verb” ပုံစံဖြင့် ရေးရသောကြောင့် “will stay” မှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "would stayed",
+    "stays yesterday",
+    "will stay",
+    "stay last week"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-004",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "passive voice",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "The bridge ___ in 2010.",
+   "explanationMm": "တံတားသည် ဆောက်လုပ်ခြင်းကို ခံရသောအရာဖြစ်ပြီး ၂၀၁၀ သည် အတိတ်ဖြစ်သောကြောင့် passive ပုံစံ “was built” ကို သုံးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "built",
+    "is build",
+    "builds",
+    "was built"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-005",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "comparative",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "My brother is ___ than me.",
+   "explanationMm": "နှစ်ဦးကို နှိုင်းယှဉ်ပြီး “than” ပါသောကြောင့် comparative ပုံစံ “taller” ကို သုံးရသည်။ “Tallest” မှာ သုံးဦးနှင့်အထက် နှိုင်းယှဉ်ရာတွင် သုံးသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "taller",
+    "tallest",
+    "more tall",
+    "tall"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-006",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "articles",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "He is ___ honest man.",
+   "explanationMm": "“Honest” တွင် “h” အသံမထွက်ဘဲ သရအသံဖြင့် စသောကြောင့် “a” အစား “an” ကို သုံးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "a",
+    "an",
+    "the an",
+    "no article needed here"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-007",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "prepositions",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "She is interested ___ science.",
+   "explanationMm": "“Interested” ၏နောက်တွင် ပုံသေတွဲသုံးသော preposition မှာ “in” ဖြစ်သောကြောင့် “interested in science” ဟု ရေးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "on",
+    "at of",
+    "in",
+    "for to"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-008",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "relative clauses",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "The student ___ won the prize is my friend.",
+   "explanationMm": "လူကို ညွှန်းပြီး နောက်ဝါကျပိုင်း၏ subject အဖြစ် လုပ်ဆောင်သောကြောင့် relative pronoun “who” ကို သုံးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "which place",
+    "whom book",
+    "whose yesterday",
+    "who"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-009",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "modals",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "You ___ wear a uniform at school. It is a rule.",
+   "explanationMm": "စည်းကမ်းအရ မဖြစ်မနေ လုပ်ရသောအရာကို “must” ဖြင့် ဖော်ပြရသည်။ “Might” မှာ ဖြစ်နိုင်ခြေကိုသာ ပြသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "must",
+    "might yesterday",
+    "can to",
+    "would yesterday"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-010",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "reported speech",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "He said, “I am tired.” → He said that he ___ tired.",
+   "explanationMm": "Reported speech တွင် reporting verb မှာ အတိတ်ဖြစ်သောကြောင့် “am” သည် “was” သို့ ပြောင်းပြီး “I” သည် “he” ဖြစ်သွားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "is tomorrow",
+    "was",
+    "am",
+    "be yesterday"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-011",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "gerunds",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "They enjoy ___ football after school.",
+   "explanationMm": "“Enjoy” ၏နောက်တွင် verb ကို “-ing” ပုံစံဖြင့် သုံးရသောကြောင့် “enjoy playing” မှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "play yesterday",
+    "to plays",
+    "playing",
+    "played tomorrow"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-012",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "future plans",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Look at the clouds! It ___ rain.",
+   "explanationMm": "လက်ရှိအထောက်အထား (တိမ်များ) ကို ကြည့်၍ ခန့်မှန်းသောအခါ “be going to” ကို သုံးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "rains yesterday",
+    "rain last night",
+    "rained tomorrow",
+    "is going to"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-013",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "subject-verb agreement",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Each student ___ a notebook.",
+   "explanationMm": "“Each student” သည် တစ်ဦးချင်းကို ညွှန်းသောကြောင့် singular verb ဖြစ်သော “has” ကို သုံးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "has",
+    "have",
+    "are have",
+    "having"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-014",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "adverbs",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "She sings ___ .",
+   "explanationMm": "သီဆိုပုံကို ဖော်ပြသောကြောင့် ကြိယာကို အထူးပြုသည့် adverb “beautifully” ကို သုံးရသည်။ “Beautiful” မှာ adjective ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "beautiful",
+    "beautifully",
+    "beauty",
+    "more beautiful noun"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-015",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "synonyms",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Choose the word closest in meaning to “rapid”.",
+   "explanationMm": "“Rapid” နှင့် “fast” နှစ်လုံးစလုံးသည် မြန်ဆန်သောသဘောကို ဖော်ပြသောကြောင့် အဓိပ္ပာယ်တူသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "slow",
+    "weak",
+    "fast",
+    "quiet"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-016",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "antonyms",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Choose the opposite of “generous”.",
+   "explanationMm": "“Generous” သည် ရက်ရောသောသဘောဖြစ်ပြီး ဆန့်ကျင်ဘက်မှာ ပေးကမ်းရန် ဝန်လေးသော “stingy” ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "kind",
+    "helpful",
+    "friendly",
+    "stingy"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-017",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "word meaning",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A “diligent” student is one who ___.",
+   "explanationMm": "“Diligent” ဆိုသည်မှာ ကြိုးစား၍ ဂရုတစိုက် အလုပ်လုပ်သောသဘောဖြစ်သောကြောင့် ပထမအဖြေမှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "works hard and carefully",
+    "often arrives late for lessons in the morning",
+    "dislikes studying",
+    "forgets homework"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-018",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "word meaning",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Water is “scarce” in the dry season. “Scarce” means ___.",
+   "explanationMm": "“Scarce” ဆိုသည်မှာ လိုအပ်သလောက် မလုံလောက်ဘဲ ရှာရခက်သောသဘောဖြစ်သည်။ ခြောက်သွေ့ရာသီတွင် ရေရှားပါးခြင်းနှင့် ကိုက်ညီသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "plentiful and easy to find everywhere",
+    "not enough; hard to find",
+    "very clean",
+    "extremely cold"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-019",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "word meaning",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "To “achieve” a goal means to ___.",
+   "explanationMm": "“Achieve” ဆိုသည်မှာ ရည်မှန်းချက်ကို အောင်မြင်စွာ ပြည့်မီခြင်းဖြစ်သည်။ ပြောဆိုရုံမျှဖြင့် မပြီးပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "forget about it",
+    "talk about it only",
+    "succeed in reaching it",
+    "avoid it"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-020",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "word meaning",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "To “predict” the weather means to ___.",
+   "explanationMm": "“Predict” ဆိုသည်မှာ နောင်တွင် ဖြစ်လာနိုင်သည်ကို ကြိုတင်ခန့်မှန်းပြောဆိုခြင်းဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "measure yesterday's rain",
+    "complain about rain",
+    "enjoy the sunshine",
+    "say what will probably happen"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-021",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "word meaning",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "One “benefit” of exercise is better health. “Benefit” means ___.",
+   "explanationMm": "“Benefit” ဆိုသည်မှာ ရရှိသောအကျိုး သို့မဟုတ် အားသာချက်ဖြစ်သောကြောင့် “advantage” နှင့် အဓိပ္ပာယ်တူသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "advantage",
+    "problem",
+    "cost",
+    "habit"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-022",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "word meaning",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Sleep is “essential” for students. “Essential” means ___.",
+   "explanationMm": "“Essential” ဆိုသည်မှာ မရှိမဖြစ် လိုအပ်သောသဘောဖြစ်သောကြောင့် “necessary” နှင့် အဓိပ္ပာယ်တူသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "unimportant",
+    "necessary",
+    "expensive",
+    "unusual"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-023",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "punctuation",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Choose the correctly punctuated sentence.",
+   "explanationMm": "အစတွင်ပါသော အချိန်ဖော်ပြစာပိုင်းနောက်တွင် comma ထားရပြီး ဝါကျအဆုံးတွင် full stop ပါရသောကြောင့် ပထမဝါကျမှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "After lunch we, went to the library.",
+    "After, lunch we went to the library",
+    "After lunch, we went to the library.",
+    "After lunch we went, to the library."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-024",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "topic sentence",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Which is the best topic sentence for a paragraph about the benefits of exercise?",
+   "explanationMm": "Topic sentence သည် စာပိုဒ်တစ်ခုလုံး၏ အဓိကအကြောင်းကို ဖော်ပြရသည်။ လေ့ကျင့်ခန်း၏အကျိုးကို ဖော်ပြသောဝါကျသာ ခေါင်းစဉ်နှင့် ကိုက်ညီသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "I bought a pair of new running shoes at the market yesterday.",
+    "Exercise is a word with eight letters.",
+    "Some people own bicycles.",
+    "Regular exercise improves both body and mind."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-025",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "linking words",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "He studied hard. ___, he did not pass the test.",
+   "explanationMm": "ကြိုးစားသော်လည်း မအောင်ခြင်းမှာ မျှော်လင့်ချက်နှင့် ဆန့်ကျင်သောကြောင့် ဆန့်ကျင်ဘက်ပြသော “However” ကို သုံးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "However",
+    "Therefore result",
+    "Because of yesterday",
+    "For example list"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-026",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "formal letter",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Which greeting is suitable for a formal letter to a head teacher?",
+   "explanationMm": "တရားဝင်စာတွင် လေးစားသောလေသံ သုံးရပြီး အမည်အတိအကျ မသိသောအခါ “Dear Sir/Madam,” ဟု ရေးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Hi friend,",
+    "Dear Sir/Madam,",
+    "Hey there,",
+    "Dear buddy,"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-027",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "essay structure",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "What is the main purpose of an essay conclusion?",
+   "explanationMm": "နိဂုံးသည် အဓိကအချက်များကို အနှစ်ချုပ်၍ စာကို ရှင်းလင်းစွာ အဆုံးသတ်ရန် ဖြစ်သည်။ အကြောင်းအရာအသစ်ကို နိဂုံးတွင် မစတင်ရပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "To introduce a completely new topic that was not mentioned before",
+    "To list references only",
+    "To summarise the main points and end clearly",
+    "To repeat the title many times"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-028",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "pronoun clarity",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Choose the sentence in which the pronoun reference is clear.",
+   "explanationMm": "အမည်ကို ပြန်ဖော်ပြထားသောကြောင့် မည်သူဆုရသည်ကို ရှင်းလင်းစွာ သိနိုင်သည်။ ကျန်ဝါကျများတွင် pronoun မည်သူ့ကို ညွှန်းသည်မှာ မရှင်းပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Sara told May that she had won the prize, but nobody knew who.",
+    "When the teacher met the student, he smiled and it was unclear.",
+    "The book fell on the table and it broke it.",
+    "Sara told May that Sara had won the prize."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-029",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "adjectives",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "An adjective describes a noun.",
+   "explanationMm": "မှန်သည်။ Adjective သည် နာမ်၏ အရည်အသွေး သို့မဟုတ် အခြေအနေကို ဖော်ပြသည်။ ဥပမာ “a tall tree” တွင် “tall” မှာ adjective ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "g12-en-030",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "irregular verbs",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "The past tense of “teach” is “teached”.",
+   "explanationMm": "မှားသည်။ “Teach” သည် irregular verb ဖြစ်ပြီး past tense မှာ “taught” ဖြစ်သည်။ “-ed” ထည့်၍ မရေးရပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": false
+  },
+  {
+   "id": "g12-en-031",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "paragraphs",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "A good paragraph usually has one main idea.",
+   "explanationMm": "မှန်သည်။ စာပိုဒ်တစ်ခုတွင် အဓိကအတွေးတစ်ခု ရှိပြီး ကျန်ဝါကျများက ထိုအချက်ကို ထောက်ခံရှင်းပြရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "g12-en-032",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "possessives",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "“Their” is used to show possession, as in “their house”.",
+   "explanationMm": "မှန်သည်။ “Their” သည် ပိုင်ဆိုင်မှုကို ပြပြီး “there” မှာ နေရာကို ပြသောကြောင့် နှစ်လုံးကို ခွဲခြားသုံးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "g12-en-033",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "punctuation",
+   "difficulty": 3,
+   "type": "true_false",
+   "prompt": "Two complete sentences can always be joined by a comma alone.",
+   "explanationMm": "မှားသည်။ ဝါကျအပြည့်နှစ်ခုကို comma တစ်ခုတည်းဖြင့် ဆက်ခြင်းမှာ comma splice အမှားဖြစ်သည်။ Full stop သို့မဟုတ် ဆက်စပ်စကားလုံး လိုအပ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": false
+  },
+  {
+   "id": "g12-en-034",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "adverbs",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "An adverb can only describe a noun.",
+   "explanationMm": "မှားသည်။ Adverb သည် ကြိယာ၊ adjective သို့မဟုတ် အခြား adverb ကို အထူးပြုသည်။ နာမ်ကို အထူးပြုသည်မှာ adjective ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": false
+  },
+  {
+   "id": "g12-en-035",
+   "chapterId": "g12-en-ch-cloze",
+   "topic": "cloze prepositions",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "She has lived in this town ___ 2020. (Fill in one word.)",
+   "explanationMm": "အတိတ်အချိန်အမှတ်တစ်ခုမှ စတင်၍ ယနေ့အထိ ဆက်ဖြစ်နေသောအခါ present perfect နှင့် “since” ကို တွဲသုံးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "since",
+   "acceptedVariants": []
+  },
+  {
+   "id": "g12-en-036",
+   "chapterId": "g12-en-ch-cloze",
+   "topic": "cloze verbs",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "The sun ___ in the east. (Fill in the correct verb form.)",
+   "explanationMm": "အမြဲမှန်သောအချက်ကို present simple ဖြင့် ရေးပြီး “the sun” သည် singular ဖြစ်သောကြောင့် “rises” ဟု “-s” ထည့်ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "rises",
+   "acceptedVariants": []
+  },
+  {
+   "id": "g12-en-037",
+   "chapterId": "g12-en-ch-cloze",
+   "topic": "cloze vocabulary",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "Please speak more ___; I cannot hear you. (Fill in one word.)",
+   "explanationMm": "မကြားရသောကြောင့် အသံကျယ်ကျယ် ပြောရန် တောင်းဆိုခြင်းဖြစ်ပြီး ကြိယာကို အထူးပြုသော adverb “loudly” ကို သုံးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "loudly",
+   "acceptedVariants": [
+    "clearly"
+   ]
+  },
+  {
+   "id": "g12-en-038",
+   "chapterId": "g12-en-ch-cloze",
+   "topic": "cloze articles",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "I saw ___ elephant at the zoo yesterday.",
+   "explanationMm": "“Elephant” သည် သရအသံဖြင့် စပြီး ပထမဆုံးဖော်ပြခြင်းဖြစ်သောကြောင့် “an” ကို သုံးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "an",
+   "acceptedVariants": []
+  },
+  {
+   "id": "g12-en-039",
+   "chapterId": "g12-en-ch-cloze",
+   "topic": "cloze conditionals",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "If you heat ice, it ___. (Fill in one word.)",
+   "explanationMm": "အမြဲမှန်သော သိပ္ပံအချက်ကို zero conditional ပုံစံဖြင့် ရေးပြီး “it” နှင့် “melts” ကို သုံးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "melts",
+   "acceptedVariants": []
+  },
+  {
+   "id": "g12-en-040",
+   "chapterId": "g12-en-ch-cloze",
+   "topic": "cloze vocabulary",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "The library is a quiet place where students can ___ books.",
+   "explanationMm": "စာကြည့်တိုက်မှ စာအုပ်ငှားခြင်းကို “borrow” ဟု ခေါ်ပြီး ဖတ်ခြင်းကိုလည်း လုပ်နိုင်သောကြောင့် နှစ်လုံးစလုံး လက်ခံနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "borrow",
+   "acceptedVariants": [
+    "read"
+   ]
+  },
+  {
+   "id": "g12-en-041",
+   "chapterId": "g12-en-ch-cloze",
+   "topic": "cloze linking words",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "He was tired, ___ he continued working. (Fill in a contrast word.)",
+   "explanationMm": "ပင်ပန်းသော်လည်း ဆက်လုပ်ခြင်းမှာ ဆန့်ကျင်ဘက်သဘောဖြစ်သောကြောင့် “but” သို့မဟုတ် “yet” ကို သုံးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "but",
+   "acceptedVariants": [
+    "yet"
+   ]
+  },
+  {
+   "id": "g12-en-042",
+   "chapterId": "g12-en-ch-cloze",
+   "topic": "cloze comparatives",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "This bag is ___ than that one. (Use the comparative of “heavy”.)",
+   "explanationMm": "“Than” ပါသောကြောင့် comparative ပုံစံ လိုအပ်ပြီး “heavy” ၏ “y” ကို “i” ပြောင်း၍ “-er” ထည့်ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "heavier",
+   "acceptedVariants": []
+  },
+  {
+   "id": "g12-en-043",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "synonyms",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each word with its synonym.",
+   "explanationMm": "အတွဲတိုင်းရှိ စကားလုံးနှစ်လုံးသည် အဓိပ္ပာယ်တူကြသည်။ ဥပမာ “rapid” နှင့် “fast” နှစ်လုံးစလုံးသည် မြန်ဆန်ခြင်းကို ဖော်ပြသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "rapid",
+     "fast"
+    ],
+    [
+     "brave",
+     "courageous"
+    ],
+    [
+     "begin",
+     "start"
+    ],
+    [
+     "finish",
+     "complete"
+    ]
+   ]
+  },
+  {
+   "id": "g12-en-044",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "parts of speech",
+   "difficulty": 1,
+   "type": "matching",
+   "prompt": "Match each word with its part of speech.",
+   "explanationMm": "“Teacher” သည် လူကိုညွှန်းသောနာမ်၊ “run” သည် ပြုလုပ်မှုပြကြိယာ၊ “happy” သည် ခံစားချက်ဖော်ပြ adjective၊ “quickly” သည် ပြုလုပ်ပုံဖော်ပြ adverb ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "teacher",
+     "noun"
+    ],
+    [
+     "run",
+     "verb"
+    ],
+    [
+     "happy",
+     "adjective"
+    ],
+    [
+     "quickly",
+     "adverb"
+    ]
+   ]
+  },
+  {
+   "id": "g12-en-045",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "antonyms",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each word with its antonym.",
+   "explanationMm": "အတွဲတိုင်းရှိ စကားလုံးများသည် ဆန့်ကျင်ဘက်အဓိပ္ပာယ် ရှိကြသည်။ ဥပမာ “victory” သည် အောင်ပွဲဖြစ်ပြီး “defeat” မှာ ရှုံးနိမ့်ခြင်းဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "ancient",
+     "modern"
+    ],
+    [
+     "generous",
+     "stingy"
+    ],
+    [
+     "victory",
+     "defeat"
+    ],
+    [
+     "include",
+     "exclude"
+    ]
+   ]
+  },
+  {
+   "id": "g12-en-046",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "word order",
+   "difficulty": 1,
+   "type": "ordering",
+   "prompt": "Put the words in the correct order to make a sentence.",
+   "explanationMm": "အင်္ဂလိပ်ဝါကျတွင် subject၊ verb၊ object၊ place အစီအစဉ်ဖြင့် ထားရသောကြောင့် “The students read books in the library” ဟု စီရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "books",
+    "The students",
+    "in the library",
+    "read"
+   ],
+   "answer": [
+    1,
+    3,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "g12-en-047",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "essay writing steps",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "Put the essay-writing steps in the correct order.",
+   "explanationMm": "မေးခွန်းကို အရင်နားလည်ပြီး အချက်စုဆောင်း၍ အစီအစဉ်ချပြီးမှ ရေးသားရသည်။ ရေးပြီးနောက် ပြန်စစ်ခြင်းက အမှားများကို ပြင်နိုင်စေသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Make a plan",
+    "Understand the question",
+    "Write the body paragraphs",
+    "Collect ideas",
+    "Check spelling and grammar",
+    "Write the introduction",
+    "Write the conclusion"
+   ],
+   "answer": [
+    1,
+    3,
+    0,
+    5,
+    2,
+    6,
+    4
+   ]
+  },
+  {
+   "id": "g12-en-048",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "letter structure",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "Put the parts of a formal letter in the correct order.",
+   "explanationMm": "တရားဝင်စာသည် လိပ်စာနှင့် ရက်စွဲမှ စတင်ပြီး နှုတ်ခွန်းဆက်၊ အကြောင်းအရာ၊ နိဂုံးနှုတ်ဆက်တို့ကို ဖြတ်ကာ လက်မှတ်ဖြင့် အဆုံးသတ်ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Main body of the letter",
+    "Sender's address and date",
+    "Signature and name",
+    "Dear Sir/Madam,",
+    "Yours faithfully,"
+   ],
+   "answer": [
+    1,
+    3,
+    0,
+    4,
+    2
+   ]
+  },
+  {
+   "id": "g12-en-049",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "verbs",
+   "difficulty": 1,
+   "type": "mcq_multi",
+   "prompt": "Choose all the verbs in the list below.",
+   "explanationMm": "“Write” နှင့် “sing” တို့သည် ပြုလုပ်မှုကို ပြသောကြောင့် ကြိယာများဖြစ်သည်။ “Quickly” မှာ adverb၊ “beautiful” မှာ adjective ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "write",
+    "quickly",
+    "sing",
+    "beautiful"
+   ],
+   "answer": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": "g12-en-050",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "good writing",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Choose all the features of good writing.",
+   "explanationMm": "အဓိကအချက်ရှင်းလင်းခြင်း၊ အစီအစဉ်ကျခြင်းနှင့် စာလုံးပေါင်း၊ သတ်ပုံသင်္ကေတ မှန်ခြင်းတို့က စာကောင်းဖြစ်စေသည်။ မဆိုင်သောအချက်များက စာဖတ်သူကို လမ်းလွဲစေသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Clear main idea",
+    "Ideas in a logical order",
+    "Many unrelated points",
+    "Correct spelling and punctuation"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "g12-en-051",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "main idea",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What is the main idea of the passage?",
+   "explanationMm": "စာပိုဒ်တစ်ခုလုံးသည် ကျောင်းသားများ စာဖတ်ထောင့်တစ်ခု ဖန်တီးပြီး ကလေးငယ်များ စာအုပ်ကို စိတ်ဝင်စားလာခြင်းကို ဖော်ပြထားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "In a small town, a group of students noticed that many younger children had few books at home. They asked their head teacher for permission to open a reading corner in an empty classroom. Parents donated old storybooks, and the students repaired torn covers with coloured paper. Every Friday afternoon, older students read stories aloud to the younger ones. After three months, the younger children were choosing books by themselves and asking for longer stories.",
+   "options": [
+    "Students created a reading corner that helped younger children enjoy books",
+    "Parents bought a new classroom for the younger children to read in",
+    "Older students disliked reading aloud",
+    "Storybooks are difficult to repair"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-052",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "detail",
+   "difficulty": 1,
+   "type": "passage_set",
+   "prompt": "When did older students read stories aloud?",
+   "explanationMm": "စာပိုဒ်တွင် သောကြာနေ့မွန်းလွဲတိုင်း အသံထွက်ဖတ်ပေးကြောင်း တိုက်ရိုက်ဖော်ပြထားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "In a small town, a group of students noticed that many younger children had few books at home. They asked their head teacher for permission to open a reading corner in an empty classroom. Parents donated old storybooks, and the students repaired torn covers with coloured paper. Every Friday afternoon, older students read stories aloud to the younger ones. After three months, the younger children were choosing books by themselves and asking for longer stories.",
+   "options": [
+    "Every Monday morning",
+    "Every Friday afternoon",
+    "Only during holidays",
+    "Once a year"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-053",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "inference",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "What can we infer about the younger children after three months?",
+   "explanationMm": "စာအုပ်များကို ကိုယ်တိုင်ရွေးချယ်ပြီး ပိုရှည်သောပုံပြင်များ တောင်းဆိုလာခြင်းက ယုံကြည်မှုနှင့် စိတ်ဝင်စားမှု တိုးလာကြောင်း ပြသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "In a small town, a group of students noticed that many younger children had few books at home. They asked their head teacher for permission to open a reading corner in an empty classroom. Parents donated old storybooks, and the students repaired torn covers with coloured paper. Every Friday afternoon, older students read stories aloud to the younger ones. After three months, the younger children were choosing books by themselves and asking for longer stories.",
+   "options": [
+    "They had stopped visiting the reading corner",
+    "They only wanted picture books",
+    "They had become more confident and interested readers",
+    "They repaired all the torn covers"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-054",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "vocabulary in context",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "In the passage, “donated” means ___.",
+   "explanationMm": "မိဘများသည် စာအုပ်ဟောင်းများကို အခမဲ့ ပေးကမ်းခဲ့ကြသောကြောင့် “donated” မှာ အကူအညီအဖြစ် ပေးလှူခြင်းကို ဆိုလိုသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "In a small town, a group of students noticed that many younger children had few books at home. They asked their head teacher for permission to open a reading corner in an empty classroom. Parents donated old storybooks, and the students repaired torn covers with coloured paper. Every Friday afternoon, older students read stories aloud to the younger ones. After three months, the younger children were choosing books by themselves and asking for longer stories.",
+   "options": [
+    "sold for a high price",
+    "borrowed for a week",
+    "hid in a classroom",
+    "gave freely to help others"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-055",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "main idea",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What is the main idea of the passage?",
+   "explanationMm": "ဥယျာဉ်မှ သိပ္ပံ၊ စိတ်ရှည်မှုနှင့် အသင်းလိုက်လုပ်ဆောင်မှုတို့ကို သင်ယူရကြောင်း အဆုံးသတ်တွင် ဖော်ပြထားသောကြောင့် ဤအချက်မှာ အဓိကအကြောင်းဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A village school started a small garden behind its classrooms. Each class looked after one vegetable bed and recorded how much water the plants received. The students learned that too much water could harm young plants, while too little made them weak. At the end of the term, they harvested tomatoes and beans for the school lunch. The garden taught them science, patience, and teamwork at the same time.",
+   "options": [
+    "A school garden taught students practical lessons",
+    "Tomatoes and beans are the best vegetables to grow at school",
+    "Classrooms need more water",
+    "School lunch is always free"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-056",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "detail",
+   "difficulty": 1,
+   "type": "passage_set",
+   "prompt": "What did each class look after?",
+   "explanationMm": "စာပိုဒ်တွင် အတန်းတိုင်းသည် ဟင်းသီးဟင်းရွက်စိုက်ခင်းတစ်ခင်းကို တာဝန်ယူကြောင်း ဖော်ပြထားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A village school started a small garden behind its classrooms. Each class looked after one vegetable bed and recorded how much water the plants received. The students learned that too much water could harm young plants, while too little made them weak. At the end of the term, they harvested tomatoes and beans for the school lunch. The garden taught them science, patience, and teamwork at the same time.",
+   "options": [
+    "One classroom roof",
+    "One vegetable bed",
+    "One water tank",
+    "One school bus"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-057",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "cause and effect",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "According to the passage, what happens if young plants receive too much water?",
+   "explanationMm": "စာပိုဒ်တွင် ရေများလွန်းလျှင် အပင်ငယ်များကို ထိခိုက်စေနိုင်ကြောင်း တိုက်ရိုက်ဖော်ပြထားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A village school started a small garden behind its classrooms. Each class looked after one vegetable bed and recorded how much water the plants received. The students learned that too much water could harm young plants, while too little made them weak. At the end of the term, they harvested tomatoes and beans for the school lunch. The garden taught them science, patience, and teamwork at the same time.",
+   "options": [
+    "They grow twice as fast",
+    "They need no sunlight",
+    "They can be harmed",
+    "They become tomatoes"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-058",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "vocabulary in context",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "In the passage, “harvested” means ___.",
+   "explanationMm": "ကျောင်းနေ့လယ်စာအတွက် ခရမ်းချဉ်သီးနှင့် ပဲများကို စုဆောင်းယူခြင်းဖြစ်သောကြောင့် “harvested” မှာ ရင့်မှည့်သောသီးနှံကို ရိတ်သိမ်းခြင်းကို ဆိုလိုသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A village school started a small garden behind its classrooms. Each class looked after one vegetable bed and recorded how much water the plants received. The students learned that too much water could harm young plants, while too little made them weak. At the end of the term, they harvested tomatoes and beans for the school lunch. The garden taught them science, patience, and teamwork at the same time.",
+   "options": [
+    "planted new seeds",
+    "watered the beds",
+    "recorded the rainfall",
+    "gathered the ripe crops"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-059",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "paragraph writing",
+   "difficulty": 2,
+   "type": "written",
+   "prompt": "Write a paragraph about a healthy daily routine for a student. (For self-checking only — this question is not auto-marked.)",
+   "explanationMm": "နမူနာအဖြေနှင့် နှိုင်းယှဉ်၍ အဓိကအချက်၊ ဆက်စပ်စကားလုံးများနှင့် စာလုံးပေါင်းတို့ကို ကိုယ်တိုင်စစ်ဆေးပါ။ ဤမေးခွန်းသည် အလိုအလျောက် အမှတ်ပေးမည် မဟုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "modelAnswer": "A healthy daily routine helps a student study well. A student should wake up early, eat a balanced breakfast, and arrive at school on time. During the day, short breaks between study periods keep the mind fresh. In the evening, light exercise and a review of the day's lessons are useful. Finally, going to bed early gives the body enough rest for the next day.",
+   "rubric": [
+    "Topic sentence states the main idea",
+    "At least four routine activities are described",
+    "Linking words such as first, during, finally are used",
+    "Sentences are complete and correctly punctuated",
+    "Spelling is checked"
+   ]
+  },
+  {
+   "id": "g12-en-060",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "formal letter",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Write a formal letter to your head teacher asking for permission to use the school hall for a reading club meeting. (For self-checking only — this question is not auto-marked.)",
+   "explanationMm": "တရားဝင်စာပုံစံ၊ လေသံနှင့် အချက်စုံလင်မှုကို နမူနာနှင့် နှိုင်းယှဉ်၍ ကိုယ်တိုင်စစ်ဆေးပါ။ အလိုအလျောက် အမှတ်ပေးမည် မဟုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "modelAnswer": "Dear Sir/Madam,\n\nI am writing to ask for permission to use the school hall for a reading club meeting next Friday afternoon. About thirty students will attend, and two teachers have agreed to supervise us. We will arrange the chairs before the meeting and clean the hall afterwards.\n\nI would be grateful if you could give us permission. Thank you for your kind consideration.\n\nYours faithfully,\n(Name, Class)",
+   "rubric": [
+    "Formal greeting and closing are used",
+    "Purpose of the letter is stated in the first paragraph",
+    "Date, number of students, and supervision are mentioned",
+    "Polite request language is used",
+    "Paragraphs and punctuation are clear"
+   ]
+  },
+  {
+   "id": "g12-en-061",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "informal letter",
+   "difficulty": 2,
+   "type": "written",
+   "prompt": "Write a letter to a friend describing your study plan for the coming examination. (For self-checking only — this question is not auto-marked.)",
+   "explanationMm": "သူငယ်ချင်းထံရေးသောလေသံနှင့် အစီအစဉ်ရှင်းလင်းမှုကို နမူနာနှင့် နှိုင်းယှဉ်၍ ကိုယ်တိုင်စစ်ဆေးပါ။ အလိုအလျောက် အမှတ်ပေးမည် မဟုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "modelAnswer": "Dear Friend,\n\nI hope you are well. The examination is coming soon, so I have made a study plan. I revise difficult subjects in the morning and practise questions in the afternoon. On Sundays, I review everything I studied during the week.\n\nI also take short breaks and sleep early so that I can concentrate. Why don't you make a plan too? We can test each other at the weekend.\n\nBest wishes,\n(Your name)",
+   "rubric": [
+    "Friendly greeting and closing are used",
+    "Study plan is described with times or days",
+    "At least three study activities are mentioned",
+    "A suggestion or invitation to the friend is included",
+    "Spelling and punctuation are checked"
+   ]
+  },
+  {
+   "id": "g12-en-062",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "essay",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Write a short essay on the advantages of reading books. (For self-checking only — this question is not auto-marked.)",
+   "explanationMm": "အချက်များကို အကြောင်းပြချက်ဖြင့် ထောက်ခံထားမှုနှင့် စာစီစာကုံးဖွဲ့စည်းပုံကို နမူနာနှင့် နှိုင်းယှဉ်၍ ကိုယ်တိုင်စစ်ဆေးပါ။ အလိုအလျောက် အမှတ်ပေးမည် မဟုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "modelAnswer": "Reading books has many advantages for students. First, books increase our knowledge about science, history, and the lives of people in other places. A reader can travel to distant countries without leaving home.\n\nSecond, reading improves vocabulary and writing skills. Students who read regularly learn new words and see how good sentences are built. Reading also trains concentration and imagination.\n\nIn conclusion, reading is a simple habit with lasting benefits. Every student should set aside some time to read each day.",
+   "rubric": [
+    "Introduction, body, and conclusion are present",
+    "At least two advantages are explained",
+    "Linking words such as first, second, in conclusion are used",
+    "Examples or reasons support each point",
+    "Spelling and grammar are checked"
+   ]
+  },
+  {
+   "id": "g12-en-063",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "opinion essay",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Write a short opinion essay: “Technology helps students learn better.” Give reasons for your opinion. (For self-checking only — this question is not auto-marked.)",
+   "explanationMm": "အမြင်ရှင်းလင်းမှု၊ အကြောင်းပြချက်နှင့် ဆန့်ကျင်ဘက်အချက်ကို ထည့်သွင်းထားမှုတို့ကို နမူနာနှင့် နှိုင်းယှဉ်၍ ကိုယ်တိုင်စစ်ဆေးပါ။ အလိုအလျောက် အမှတ်ပေးမည် မဟုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "modelAnswer": "In my opinion, technology helps students learn better when it is used wisely. Online lessons and digital libraries give students access to information that may not be available in their own school. Students can also practise exercises and receive quick feedback.\n\nHowever, technology can distract students if they spend too much time on games or social media. Therefore, teachers and parents should guide students to use devices for learning.\n\nIn conclusion, technology is a powerful learning tool, but self-discipline is necessary to gain its full benefit.",
+   "rubric": [
+    "Opinion is stated clearly in the introduction",
+    "At least two supporting reasons are given",
+    "A contrasting point is considered",
+    "Conclusion restates the opinion",
+    "Linking words and punctuation are used correctly"
+   ]
+  },
+  {
+   "id": "g12-en-064",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "story writing",
+   "difficulty": 2,
+   "type": "written",
+   "prompt": "Write the opening of a story beginning with: “The old door opened slowly, and ...” Continue for about 80–100 words. (For self-checking only — this question is not auto-marked.)",
+   "explanationMm": "အချိန်ကာလတသမတ်တည်းရှိမှု၊ ဖော်ပြချက်နှင့် စိတ်ဝင်စားဖွယ်အဆုံးသတ်တို့ကို နမူနာနှင့် နှိုင်းယှဉ်၍ ကိုယ်တိုင်စစ်ဆေးပါ။ အလိုအလျောက် အမှတ်ပေးမည် မဟုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "modelAnswer": "The old door opened slowly, and a soft light spread across the floor. Min Thu held his breath and stepped inside. The room smelled of old paper and rain. On a wooden table lay a small notebook with his grandfather's name on the cover. His hands trembled as he opened the first page. Inside, in careful handwriting, were the words: “For the one who is brave enough to ask questions.” Min Thu smiled. His adventure was only beginning.",
+   "rubric": [
+    "Continues naturally from the given opening",
+    "Setting and character are described",
+    "Past tense is used consistently",
+    "Descriptive details create interest",
+    "Ending makes the reader want to continue"
+   ]
+  },
+  {
+   "id": "g12-en-065",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "past continuous",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "While I ___ dinner, the phone rang.",
+   "explanationMm": "အတိတ်တွင် ဆက်ဖြစ်နေသောလုပ်ရပ်ကို past continuous ဖြင့် ပြရပြီး “I” နှင့် “was cooking” ကို သုံးရသည်။ ဖုန်းမြည်ခြင်းမှာ ထိုအချိန်တွင် ဖြစ်ပွားသောလုပ်ရပ်ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "was cooking",
+    "cooks",
+    "cooked tomorrow",
+    "cook"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-066",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "second conditional",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "If I had more time, I ___ a new language.",
+   "explanationMm": "လက်ရှိအခြေအနေနှင့် ဆန့်ကျင်သော စိတ်ကူးယဉ်အခြေအနေတွင် “If + past simple, would + verb” ပုံစံကို သုံးရသောကြောင့် “would learn” မှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "learns",
+    "will learn",
+    "learn yesterday",
+    "would learn"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-067",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "passive voice",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "English ___ in many countries around the world.",
+   "explanationMm": "“English” သည် ပြောဆိုခြင်းကို ခံရသူဖြစ်ပြီး လက်ရှိအမှန်တရားဖြစ်သောကြောင့် present passive “is spoken” ကို သုံးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "is spoken",
+    "speak",
+    "speaking yesterday",
+    "speaks"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-068",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "superlative",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "This is the ___ building in our town.",
+   "explanationMm": "အရာအားလုံးအနက် အမြင့်ဆုံးကို ဖော်ပြရာတွင် “the + superlative” ကို သုံးရသောကြောင့် “the tallest” မှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "tall",
+    "taller",
+    "tallest",
+    "more tall"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-069",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "articles",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "___ sun rises in the east every morning.",
+   "explanationMm": "ကမ္ဘာပေါ်တွင် တစ်ခုတည်းရှိသော အရာများကို ညွှန်းရာတွင် “the” ကို သုံးရသောကြောင့် “The sun” ဟု ရေးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "A",
+    "An",
+    "The",
+    "No article needed here at all"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-070",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "prepositions of time",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Our class starts ___ eight o'clock.",
+   "explanationMm": "နာရီအချိန်အတိအကျကို ဖော်ပြရာတွင် “at” ကို သုံးရသောကြောင့် “at eight o'clock” မှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "by yesterday"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-071",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "relative clauses",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "The girl ___ bag is red is my sister.",
+   "explanationMm": "ပိုင်ဆိုင်မှုကို ပြသော relative pronoun မှာ “whose” ဖြစ်ပြီး “whose bag” ဟု သုံးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "whose",
+    "which",
+    "whom yesterday",
+    "who"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-072",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "modals of advice",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "You look tired. You ___ take a rest.",
+   "explanationMm": "အကြံပေးရာတွင် “should” ကို သုံးသည်။ ပင်ပန်းနေသူအား အနားယူရန် အကြံပေးသောကြောင့် “should take a rest” မှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "should",
+    "must yesterday",
+    "might yesterday",
+    "can yesterday"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-073",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "infinitive of purpose",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "She went to the library ___ some books.",
+   "explanationMm": "ရည်ရွယ်ချက်ကို ဖော်ပြရာတွင် “to + verb” ပုံစံကို သုံးရသောကြောင့် “to borrow” မှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "borrow",
+    "borrows",
+    "to borrow",
+    "borrowed yesterday"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-074",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "used to",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "He ___ play football every day, but now he is too busy.",
+   "explanationMm": "အတိတ်က အလေ့အကျင့်ဖြစ်ပြီး ယခုမလုပ်တော့သောအခါ “used to + verb” ကို သုံးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "used to",
+    "use to yesterday",
+    "using to",
+    "uses to"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-075",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "quantifiers",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "How ___ water do you drink every day?",
+   "explanationMm": "“Water” သည် မရေတွက်နိုင်သောနာမ်ဖြစ်သောကြောင့် “much” ကို သုံးရသည်။ “Many” ကို ရေတွက်နိုင်သောနာမ်များနှင့်သာ သုံးသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "much",
+    "few",
+    "several",
+    "many"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-076",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "word order",
+   "difficulty": 1,
+   "type": "ordering",
+   "prompt": "Put the words in the correct order to make a sentence about visiting grandparents.",
+   "explanationMm": "အင်္ဂလိပ်ဝါကျတွင် subject၊ verb၊ object၊ time အစီအစဉ်ဖြင့် ထားရသောကြောင့် “My sister visits her grandparents every Sunday” ဟု စီရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "every Sunday",
+    "her grandparents",
+    "My sister",
+    "visits"
+   ],
+   "answer": [
+    2,
+    3,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "g12-en-077",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "question tags",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "In the sentence “You are a student, aren't you?”, the question tag is correct.",
+   "explanationMm": "မှန်သည်။ အပြုသဘောဝါကျဖြစ်သော “You are” အတွက် အငြင်းသဘော question tag “aren't you” ကို သုံးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "g12-en-078",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "comparatives",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "The comparative form of “good” is “gooder”.",
+   "explanationMm": "မှားသည်။ “Good” ၏ comparative ပုံစံမှာ ပုံမှန်မဟုတ်သော “better” ဖြစ်ပြီး “gooder” ဟု မသုံးပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": false
+  },
+  {
+   "id": "g12-en-079",
+   "chapterId": "g12-en-ch-cloze",
+   "topic": "cloze prepositions",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "The cat is hiding ___ the table. (Fill in one word meaning below.)",
+   "explanationMm": "စားပွဲအောက်တွင် ပုန်းနေခြင်းကို ပြသောကြောင့် နေရာပြစကားလုံး “under” ကို ဖြည့်ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "under",
+   "acceptedVariants": [
+    "beneath"
+   ]
+  },
+  {
+   "id": "g12-en-080",
+   "chapterId": "g12-en-ch-cloze",
+   "topic": "cloze verbs",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "They ___ to school by bus every day. (Fill in the correct verb form of “go”.)",
+   "explanationMm": "“They” သည် အများကိန်းဖြစ်ပြီး နေ့တိုင်းလုပ်သောအလေ့အကျင့်ဖြစ်သောကြောင့် present simple “go” ကို သုံးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "go",
+   "acceptedVariants": []
+  },
+  {
+   "id": "g12-en-081",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "verb forms",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each verb with its past participle.",
+   "explanationMm": "အတွဲတိုင်းတွင် ဒုတိယစကားလုံးမှာ ပထမကြိယာ၏ past participle ပုံစံဖြစ်သည်။ ဥပမာ “write” ၏ past participle မှာ “written” ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "write",
+     "written"
+    ],
+    [
+     "break",
+     "broken"
+    ],
+    [
+     "choose",
+     "chosen"
+    ],
+    [
+     "speak",
+     "spoken"
+    ]
+   ]
+  },
+  {
+   "id": "g12-en-082",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "paragraph writing steps",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "Put the paragraph-writing steps in the correct order.",
+   "explanationMm": "အဓိကအချက်ကို အရင်စဉ်းစားပြီး အသေးစိတ်အချက်များ စုဆောင်းကာ topic sentence ရေးပြီးမှ စာပိုဒ်ကို ရေးသားရသည်။ နောက်ဆုံးတွင် ပြန်စစ်ခြင်းက အမှားများကို ပြင်နိုင်စေသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Write the supporting sentences",
+    "Choose the main idea",
+    "Check spelling and punctuation",
+    "Write the topic sentence",
+    "Collect supporting details"
+   ],
+   "answer": [
+    1,
+    4,
+    3,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "g12-en-083",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "adjectives",
+   "difficulty": 1,
+   "type": "mcq_multi",
+   "prompt": "Choose all the adjectives in the list below.",
+   "explanationMm": "“Happy” နှင့် “careful” တို့သည် နာမ်ကို ဖော်ပြသော adjective များဖြစ်သည်။ “Quickly” မှာ adverb၊ “run” မှာ verb ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "happy",
+    "quickly",
+    "careful",
+    "run"
+   ],
+   "answer": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": "g12-en-084",
+   "chapterId": "g12-en-ch-grammar",
+   "topic": "modal verbs",
+   "difficulty": 3,
+   "type": "mcq_multi",
+   "prompt": "Choose all the modal verbs in the list below.",
+   "explanationMm": "“Can” နှင့် “must” တို့မှာ modal verb များဖြစ်သည်။ “Quickly” မှာ adverb၊ “beautiful” မှာ adjective ဖြစ်သောကြောင့် modal မဟုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "can",
+    "quickly",
+    "must",
+    "beautiful"
+   ],
+   "answer": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": "g12-en-085",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "synonyms",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Choose the word closest in meaning to “happy”.",
+   "explanationMm": "“Happy” နှင့် “glad” နှစ်လုံးစလုံးသည် ပျော်ရွှင်သောခံစားချက်ကို ဖော်ပြသောကြောင့် အဓိပ္ပာယ်အနီးစပ်ဆုံး ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "angry",
+    "tired",
+    "sad",
+    "glad"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-086",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "antonyms",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Choose the opposite of “ancient”.",
+   "explanationMm": "“Ancient” သည် ရှေးဟောင်းခြင်းကို ဆိုလိုပြီး ဆန့်ကျင်ဘက်မှာ ခေတ်သစ်ဖြစ်သော “modern” ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "weak",
+    "narrow",
+    "old",
+    "modern"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-087",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "word meaning",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A “polite” person is one who ___.",
+   "explanationMm": "ယဉ်ကျေးသောသူသည် အခြားသူများကို လေးစားစွာ ဆက်ဆံပြီး ကောင်းသောအမူအကျင့်ရှိသောကြောင့် ဤအဖြေ မှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "speaks rudely to others",
+    "works very quickly",
+    "shows good manners",
+    "tells many stories"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-088",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "word meaning",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Please “reduce” the noise in the classroom. “Reduce” means ___.",
+   "explanationMm": "“Reduce” သည် ပမာဏ သို့မဟုတ် အဆင့်ကို လျှော့ချခြင်းကို ဆိုလိုသောကြောင့် ဆူညံသံကို လျှော့ချရန် ပြောခြင်းဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "make smaller or less",
+    "make louder",
+    "start again",
+    "listen carefully"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-089",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "word meaning",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "The new law will “affect” every school in the country. “Affect” means ___.",
+   "explanationMm": "“Affect” သည် တစ်စုံတစ်ခုအပေါ် လွှမ်းမိုးသက်ရောက်မှုရှိခြင်းကို ဆိုလိုသည်။ ဥပဒေအသစ်သည် ကျောင်းတိုင်းအပေါ် သက်ရောက်မှုရှိမည်ဟု ဆိုလိုသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "build quickly",
+    "describe in detail",
+    "protect from danger",
+    "have an influence on"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-090",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "word meaning",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "We need to “protect” the forest from fire. “Protect” means ___.",
+   "explanationMm": "“Protect” သည် အန္တရာယ်မှ ကာကွယ်စောင့်ရှောက်ခြင်းကို ဆိုလိုသောကြောင့် သစ်တောကို မီးမှ ကာကွယ်ရန် ပြောခြင်းဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "cut down",
+    "burn slowly",
+    "keep safe",
+    "visit often"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-091",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "word families",
+   "difficulty": 1,
+   "type": "mcq_multi",
+   "prompt": "Choose all the words related to education.",
+   "explanationMm": "“Teacher” နှင့် “lesson” တို့မှာ ပညာရေးနှင့် ဆက်စပ်သောစကားလုံးများဖြစ်သည်။ “River” နှင့် “market” တို့မှာ အခြားနယ်ပယ်များနှင့် ဆက်စပ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "teacher",
+    "river",
+    "lesson",
+    "market"
+   ],
+   "answer": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": "g12-en-092",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "vocabulary in context",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "The instructions were so “clear” that everyone understood them at once. “Clear” here means ___.",
+   "explanationMm": "ဤဝါကျတွင် “clear” သည် ရာသီဥတုကို မဆိုလိုဘဲ နားလည်ရလွယ်ကူခြင်းကို ဆိုလိုသည်။ အားလုံး ချက်ချင်းနားလည်ကြသည်ဟု ဖော်ပြထားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "empty and clean",
+    "loud and strong",
+    "bright and sunny",
+    "easy to understand"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-093",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "synonyms",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "“Begin” and “finish” have almost the same meaning.",
+   "explanationMm": "မှားသည်။ “Begin” သည် စတင်ခြင်းကို၊ “finish” သည် ပြီးဆုံးခြင်းကို ဆိုလိုသောကြောင့် ဆန့်ကျင်ဘက်အဓိပ္ပာယ်ရှိကြသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": false
+  },
+  {
+   "id": "g12-en-094",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "antonyms",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "The opposite of “hot” is ______. (Fill in one word.)",
+   "explanationMm": "အပူချိန်မြင့်ခြင်းနှင့် ဆန့်ကျင်ဘက်မှာ အေးခြင်းဖြစ်သောကြောင့် အဖြေမှာ “cold” ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "cold",
+   "acceptedVariants": [
+    "cool"
+   ]
+  },
+  {
+   "id": "g12-en-095",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "word meaning",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "A person who writes books is called a ______. (Fill in one word.)",
+   "explanationMm": "စာအုပ်ရေးသားသူကို “writer” သို့မဟုတ် “author” ဟု ခေါ်သောကြောင့် ဤစကားလုံးကို ဖြည့်ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "writer",
+   "acceptedVariants": [
+    "author"
+   ]
+  },
+  {
+   "id": "g12-en-096",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "antonyms",
+   "difficulty": 1,
+   "type": "matching",
+   "prompt": "Match “strong, early, easy, full” with their antonyms.",
+   "explanationMm": "အတွဲတိုင်းရှိ စကားလုံးနှစ်လုံးသည် ဆန့်ကျင်ဘက်အဓိပ္ပာယ်ရှိကြသည်။ ဥပမာ “strong” ၏ ဆန့်ကျင်ဘက်မှာ “weak” ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "strong",
+     "weak"
+    ],
+    [
+     "early",
+     "late"
+    ],
+    [
+     "easy",
+     "difficult"
+    ],
+    [
+     "full",
+     "empty"
+    ]
+   ]
+  },
+  {
+   "id": "g12-en-097",
+   "chapterId": "g12-en-ch-vocab",
+   "topic": "word meaning",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Choose all the words that describe a person's character.",
+   "explanationMm": "“Honest” နှင့် “kind” တို့သည် လူတစ်ဦး၏ စရိုက်ကို ဖော်ပြသည်။ “Wooden” မှာ ပစ္စည်းကို၊ “daily” မှာ အချိန်ကို ဖော်ပြသောကြောင့် စရိုက်မဟုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "honest",
+    "wooden",
+    "kind",
+    "daily"
+   ],
+   "answer": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": "g12-en-098",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "punctuation",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Choose the correctly punctuated question about a book.",
+   "explanationMm": "မေးခွန်းဝါကျများကို မေးခွန်းသင်္ကေတ “?” ဖြင့် အဆုံးသတ်ရသောကြောင့် ဒုတိယဝါကျ မှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Where is my book,",
+    "Where, is my book?",
+    "Where is my book.",
+    "Where is my book?"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-099",
+   "chapterId": "g12-en-ch-cloze",
+   "topic": "cloze vocabulary",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "I was thirsty, so I drank a glass of ___.",
+   "explanationMm": "ရေငတ်သောအခါ ရေသောက်ရသောကြောင့် “a glass of water” ဟု ဖြည့်ရသည်။ အခြားရွေးချယ်မှုများမှာ သောက်စရာမဟုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "bread",
+    "paper",
+    "rice",
+    "water"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-100",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "linking words",
+   "difficulty": 1,
+   "type": "matching",
+   "prompt": "Match each linking word with its use.",
+   "explanationMm": "“However” သည် ဆန့်ကျင်ဘက်ကို၊ “Therefore” သည် ရလဒ်ကို၊ “Moreover” သည် ထပ်ဖြည့်အချက်ကို၊ “For example” သည် ဥပမာကို ပြသောကြောင့် ဤသို့ တွဲရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "however",
+     "shows contrast"
+    ],
+    [
+     "therefore",
+     "shows result"
+    ],
+    [
+     "moreover",
+     "adds information"
+    ],
+    [
+     "for example",
+     "gives an example"
+    ]
+   ]
+  },
+  {
+   "id": "g12-en-101",
+   "chapterId": "g12-en-ch-cloze",
+   "topic": "cloze grammar",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Neither the teacher nor the students ___ in the hall now.",
+   "explanationMm": "“Neither...nor” တွင် ကြိယာသည် အနီးဆုံးကတ္တားဖြစ်သော “the students” နှင့် ကိုက်ညီရသောကြောင့် အများကိန်း “are” ကို သုံးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "is",
+    "are",
+    "was yesterday",
+    "be yesterday"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-102",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "topic sentence",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Which is the best topic sentence for a paragraph about saving water at home?",
+   "explanationMm": "Topic sentence သည် စာပိုဒ်၏ အဓိကအကြောင်းကို ရှင်းလင်းစွာ ဖော်ပြရသည်။ ဤဝါကျသည် အိမ်တွင် ရေချွေတာနည်းများအကြောင်း ဖြစ်ကြောင်း ပြသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Water is wet and cold.",
+    "Many families use water every day.",
+    "There are simple ways to save water at home.",
+    "My house has two bathrooms and a large kitchen"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-103",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "paragraphs",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "A topic sentence usually gives the main idea of a paragraph.",
+   "explanationMm": "မှန်သည်။ Topic sentence သည် စာပိုဒ်တစ်ခုလုံး၏ အဓိကအကြောင်းကို စာဖတ်သူအား ကြိုတင်သိစေသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "g12-en-104",
+   "chapterId": "g12-en-ch-cloze",
+   "topic": "cloze linking words",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "First, wash your hands. ______, dry them with a clean towel. (Fill in a sequencing word.)",
+   "explanationMm": "အဆင့်များကို အစီအစဉ်အတိုင်း ဖော်ပြရာတွင် “First” နောက်၌ “Then” သို့မဟုတ် “Next” ကို သုံးရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "Then",
+   "acceptedVariants": [
+    "Next",
+    "Afterwards",
+    "Afterward"
+   ]
+  },
+  {
+   "id": "g12-en-105",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "formal letter",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Which closing is suitable for a formal letter?",
+   "explanationMm": "တရားဝင်စာများတွင် “Yours faithfully” ကဲ့သို့သော လေးစားသောအဆုံးသတ်စကားကို သုံးရသည်။ အခြားအဆုံးသတ်များမှာ ရင်းနှီးသောစာများအတွက် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "See you soon,",
+    "Best wishes to your family,",
+    "Yours faithfully,",
+    "Write back quickly,"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-106",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "sentence variety",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Choose the sentence that combines the ideas correctly: “She was ill. She went to school.”",
+   "explanationMm": "နေမကောင်းသော်လည်း ကျောင်းသွားခြင်းမှာ ဆန့်ကျင်ဘက်သဘောဖြစ်သောကြောင့် “Although” ဖြင့် ဆက်စပ်ရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "She was ill, so she went to school.",
+    "Although she was ill, she went to school.",
+    "She was ill because she went to school.",
+    "She was ill, and therefore she went to school."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-107",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "essay structure",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "What is the main purpose of an essay introduction?",
+   "explanationMm": "နိဒါန်းသည် စာဖတ်သူအား ခေါင်းစဉ်နှင့် အဓိကအကြောင်းကို မိတ်ဆက်ပေးရန် ဖြစ်သည်။ အသေးစိတ်အချက်များကို စာကိုယ်တွင် ဖော်ပြရသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "To repeat every detail",
+    "To present the topic",
+    "To list all references",
+    "To end the discussion"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-108",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "pronoun clarity",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Choose the sentence about Aung in which the pronoun reference is clear.",
+   "explanationMm": "“His” သည် Aung ကို ရှင်းလင်းစွာ ညွှန်းပြသည်။ အခြားဝါကျများတွင် pronoun သည် မည်သူ့ကို ညွှန်းသည်မှာ မရှင်းလင်းပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "When Sara met May, she smiled.",
+    "The teacher told the student that he was late.",
+    "Nilar gave her notebook to her friend.",
+    "Aung put his bag on his desk."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "g12-en-109",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "paragraph writing",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Which sentence best supports the idea “Exercise keeps us healthy”?",
+   "explanationMm": "နှလုံးသန်မာစေခြင်းသည် ကျန်းမာရေးကောင်းစေကြောင်း တိုက်ရိုက်ထောက်ခံသောအချက်ဖြစ်သည်။ အခြားဝါကျများမှာ အဓိကအချက်နှင့် မဆက်စပ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Many people own bicycles.",
+    "Regular exercise strengthens the heart.",
+    "Gyms open early in the morning.",
+    "Sports shoes come in many colours and sizes today"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-110",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "writing process",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "Checking your writing for spelling mistakes is part of good writing.",
+   "explanationMm": "မှန်သည်။ စာလုံးပေါင်းနှင့် သတ်ပုံကို ပြန်စစ်ခြင်းသည် စာရေးသားမှု၏ အရည်အသွေးကို မြှင့်တင်ပေးသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "g12-en-111",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "story writing",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Write the ending of a story in which a lost dog finds its way home. Write about 80–100 words. (For self-checking only — this question is not auto-marked.)",
+   "explanationMm": "နမူနာအဖြေနှင့် နှိုင်းယှဉ်၍ ဇာတ်လမ်းအဆုံးသတ်၊ ဆက်စပ်စကားလုံးများနှင့် စာလုံးပေါင်းတို့ကို ကိုယ်တိုင်စစ်ဆေးပါ။ ဤမေးခွန်းသည် အလိုအလျောက် အမှတ်ပေးမည် မဟုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "modelAnswer": "As the sun began to set, Milo heard a familiar voice calling his name. He ran towards the sound, his tail wagging with joy. At the end of the lane stood his owner, holding his favourite toy. She knelt down and hugged him tightly, and Milo licked her face again and again. That evening, safe and warm at home, Milo slept beside the fire, dreaming of his long adventure. He had learned that home was the best place in the world.",
+   "rubric": [
+    "The ending resolves the problem of the lost dog",
+    "Events are in a clear order with linking words",
+    "Feelings of the dog or owner are described",
+    "Past tense and spelling are mostly correct"
+   ]
+  },
+  {
+   "id": "g12-en-112",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "main idea",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What is the main idea of the passage about the water filter?",
+   "explanationMm": "စာပိုဒ်တစ်ခုလုံးသည် ကျောင်းသားများ ရေစစ်ကိရိယာတစ်ခု တည်ဆောက်ပြီး သိပ္ပံပြပွဲတွင် ပြသခဲ့ခြင်းကို ဖော်ပြထားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Last term, students at a village school built a simple water filter for their science fair. They filled a large plastic bottle with layers of sand, small stones and cloth. When they poured muddy water through the bottle, cleaner water came out at the bottom. The students explained that the layers trapped dirt, although the water still needed boiling before drinking. Their project won second prize, and the students later showed younger classes how to build the same filter.",
+   "options": [
+    "Muddy water is dangerous to drink",
+    "Students built a simple water filter",
+    "Plastic bottles should not be thrown away",
+    "Younger classes enjoy science lessons"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-113",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "detail",
+   "difficulty": 1,
+   "type": "passage_set",
+   "prompt": "What did the students put inside the plastic bottle?",
+   "explanationMm": "စာပိုဒ်တွင် သဲ၊ ကျောက်ခဲငယ်များနှင့် အဝတ်အလွှာများ ထည့်ထားသည်ဟု ဖော်ပြထားသောကြောင့် ဤအဖြေ မှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Last term, students at a village school built a simple water filter for their science fair. They filled a large plastic bottle with layers of sand, small stones and cloth. When they poured muddy water through the bottle, cleaner water came out at the bottom. The students explained that the layers trapped dirt, although the water still needed boiling before drinking. Their project won second prize, and the students later showed younger classes how to build the same filter.",
+   "options": [
+    "Sand, small stones and cloth",
+    "Rice, salt and sugar",
+    "Leaves, flowers and soil",
+    "Paper, glass and metal"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-114",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "inference",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "What can we infer from the passage about the filtered water?",
+   "explanationMm": "ကျောင်းသားများက ရေကို သောက်မီ ကျိုချက်ရန် လိုအပ်သေးသည်ဟု ရှင်းပြထားသောကြောင့် စစ်ပြီးရေကို တိုက်ရိုက်သောက်ရန် မလုံခြုံသေးကြောင်း ကောက်ချက်ချနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Last term, students at a village school built a simple water filter for their science fair. They filled a large plastic bottle with layers of sand, small stones and cloth. When they poured muddy water through the bottle, cleaner water came out at the bottom. The students explained that the layers trapped dirt, although the water still needed boiling before drinking. Their project won second prize, and the students later showed younger classes how to build the same filter.",
+   "options": [
+    "It was safe to drink at once",
+    "It was cleaner but not yet safe to drink",
+    "It tasted better than boiled water",
+    "It could only be used for washing"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-115",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "vocabulary in context",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "In the passage, “trapped” means ___.",
+   "explanationMm": "အလွှာများက အညစ်အကြေးများကို ဖမ်းထားပြီး ရေနှင့်အတူ မထွက်စေသောကြောင့် “trapped” သည် ဖမ်းဆီးထားခြင်းကို ဆိုလိုသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Last term, students at a village school built a simple water filter for their science fair. They filled a large plastic bottle with layers of sand, small stones and cloth. When they poured muddy water through the bottle, cleaner water came out at the bottom. The students explained that the layers trapped dirt, although the water still needed boiling before drinking. Their project won second prize, and the students later showed younger classes how to build the same filter.",
+   "options": [
+    "caught and held",
+    "washed away",
+    "heated slowly",
+    "poured quickly"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "g12-en-116",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "main idea",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What is the main idea of the passage about the Saturday bicycle rides?",
+   "explanationMm": "စာပိုဒ်တစ်ခုလုံးသည် အိမ်နီးချင်းများ အပတ်စဉ် စက်ဘီးအတူစီးပြီး ကျန်းမာရေးနှင့် မိတ်ဆွေဖွဲ့မှုအတွက် အကျိုးရှိခြင်းကို ဖော်ပြထားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Every Saturday morning, a group of neighbours in a small town meets at the park gate with their bicycles. They ride together along quiet roads to a nearby village, stopping halfway to rest and drink water. The group began with only four riders, but now more than twenty people join each week, including several teenagers. Members say the rides help them stay fit and make new friends. They always wear helmets and remind each other to ride safely.",
+   "options": [
+    "Bicycles are cheaper than cars",
+    "Neighbours ride bicycles together every Saturday",
+    "Teenagers should always wear helmets when cycling",
+    "Parks are good places to rest"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-117",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "detail",
+   "difficulty": 1,
+   "type": "passage_set",
+   "prompt": "Where does the group meet on Saturday mornings?",
+   "explanationMm": "စာပိုဒ်တွင် အုပ်စုသည် ပန်းခြံဂိတ်တွင် ဆုံကြသည်ဟု ဖော်ပြထားသောကြောင့် ဤအဖြေ မှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Every Saturday morning, a group of neighbours in a small town meets at the park gate with their bicycles. They ride together along quiet roads to a nearby village, stopping halfway to rest and drink water. The group began with only four riders, but now more than twenty people join each week, including several teenagers. Members say the rides help them stay fit and make new friends. They always wear helmets and remind each other to ride safely.",
+   "options": [
+    "At the school gate",
+    "At the market",
+    "At the park gate",
+    "At the village shop"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "g12-en-118",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "cause and effect",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "According to the passage, why do members enjoy the rides?",
+   "explanationMm": "အဖွဲ့ဝင်များက စက်ဘီးစီးခြင်းသည် ကျန်းမာစေပြီး မိတ်ဆွေအသစ်များ ရစေသည်ဟု ပြောထားသောကြောင့် ဤအဖြေ မှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Every Saturday morning, a group of neighbours in a small town meets at the park gate with their bicycles. They ride together along quiet roads to a nearby village, stopping halfway to rest and drink water. The group began with only four riders, but now more than twenty people join each week, including several teenagers. Members say the rides help them stay fit and make new friends. They always wear helmets and remind each other to ride safely.",
+   "options": [
+    "They can win prizes at bicycle races every week",
+    "The rides keep them fit and friendly",
+    "The roads are always empty",
+    "They do not need to wear helmets"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-119",
+   "chapterId": "g12-en-ch-reading",
+   "topic": "vocabulary in context",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "In the passage, “remind” means ___.",
+   "explanationMm": "အဖွဲ့ဝင်များက တစ်ဦးကိုတစ်ဦး လုံခြုံစွာ စီးရန် သတိပေးကြသောကြောင့် “remind” သည် သတိရစေရန် ပြောခြင်းကို ဆိုလိုသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Every Saturday morning, a group of neighbours in a small town meets at the park gate with their bicycles. They ride together along quiet roads to a nearby village, stopping halfway to rest and drink water. The group began with only four riders, but now more than twenty people join each week, including several teenagers. Members say the rides help them stay fit and make new friends. They always wear helmets and remind each other to ride safely.",
+   "options": [
+    "forget completely",
+    "tell someone to remember",
+    "ask a question",
+    "teach a new skill"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "g12-en-120",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "letter structure",
+   "difficulty": 1,
+   "type": "matching",
+   "prompt": "Match each part of a letter with its purpose.",
+   "explanationMm": "နှုတ်ဆက်စကားသည် လက်ခံသူကို နှုတ်ဆက်ရန်၊ စာကိုယ်သည် အဓိကအချက်ဖော်ပြရန်၊ အဆုံးသတ်စကားသည် စာကို ပိတ်ရန်၊ လက်မှတ်သည် ရေးသူကို ဖော်ပြရန် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "greeting",
+     "addresses the reader"
+    ],
+    [
+     "body",
+     "gives the main message"
+    ],
+    [
+     "closing",
+     "ends the letter politely"
+    ],
+    [
+     "signature",
+     "shows who wrote it"
+    ]
+   ]
+  },
+  {
+   "id": "g12-en-121",
+   "chapterId": "g12-en-ch-sentence",
+   "topic": "sentence order",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "Put the sentences in the correct order to make a paragraph.",
+   "explanationMm": "စာပိုဒ်သည် အဓိကအချက်ဖြင့် စတင်ပြီး အသေးစိတ်အချက်များ ဆက်လက်ဖော်ပြ၍ နိဂုံးချုပ်ဝါကျဖြင့် အဆုံးသတ်ရသောကြောင့် ဤအစီအစဉ် မှန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Therefore, reading is a useful habit for everyone.",
+    "Reading books is a good habit.",
+    "It also improves our vocabulary and writing.",
+    "Books give us knowledge about many subjects."
+   ],
+   "answer": [
+    1,
+    3,
+    2,
+    0
+   ]
+  },
+  {
+   "id": "g12-en-122",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "essay",
+   "difficulty": 2,
+   "type": "written",
+   "prompt": "Write a short essay on the importance of protecting the environment. (For self-checking only — this question is not auto-marked.)",
+   "explanationMm": "နမူနာအဖြေနှင့် နှိုင်းယှဉ်၍ အချက်စုံလင်မှု၊ အစီအစဉ်ကျမှုနှင့် စာလုံးပေါင်းတို့ကို ကိုယ်တိုင်စစ်ဆေးပါ။ ဤမေးခွန်းသည် အလိုအလျောက် အမှတ်ပေးမည် မဟုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "modelAnswer": "The environment gives us clean air, water and food, so protecting it is very important. When forests are cut down and rivers are polluted, both people and animals suffer. Dirty air can make us ill, and a lack of clean water can cause serious problems in villages and towns.\n\nHowever, everyone can help in simple ways. We can plant trees, throw rubbish in bins, and save water and electricity at home. Schools can also teach students to care for nature.\n\nIn conclusion, protecting the environment is not only the duty of governments but of every person. If we act together now, future generations will enjoy a cleaner and healthier world.",
+   "rubric": [
+    "Introduction, body and conclusion are present",
+    "At least two problems and two solutions are given",
+    "Linking words such as however and in conclusion are used",
+    "Spelling and grammar are mostly correct"
+   ]
+  },
+  {
+   "id": "g12-en-123",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "formal letter",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Write a formal letter to your head teacher asking for permission to hold a charity sale at school. (For self-checking only — this question is not auto-marked.)",
+   "explanationMm": "နမူနာအဖြေနှင့် နှိုင်းယှဉ်၍ စာပုံစံ၊ လေးစားသောအသုံးအနှုန်းနှင့် အချက်စုံလင်မှုတို့ကို ကိုယ်တိုင်စစ်ဆေးပါ။ ဤမေးခွန်းသည် အလိုအလျောက် အမှတ်ပေးမည် မဟုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "modelAnswer": "Grade 12 (A)\nNo. 1 Basic Education High School\n24 December 2026\n\nThe Head Teacher\nNo. 1 Basic Education High School\n\nDear Sir/Madam,\n\nI am writing to ask for permission to hold a charity sale at school next month. Our class would like to sell handmade cards and snacks during the lunch break, and all the money raised will be donated to buy books for the school library.\n\nWe will organise the sale carefully with the help of our class teacher, and we will keep the school compound clean afterwards.\n\nI would be grateful if you would kindly give us permission. Thank you for your consideration.\n\nYours faithfully,\nAung Khant\nClass Monitor, Grade 12 (A)",
+   "rubric": [
+    "Addresses, date and greeting are present",
+    "The request and its purpose are clearly stated",
+    "Formal and polite language is used",
+    "Closing and signature are present"
+   ]
+  },
+  {
+   "id": "g12-en-124",
+   "chapterId": "g12-en-ch-writing",
+   "topic": "paragraph writing",
+   "difficulty": 1,
+   "type": "written",
+   "prompt": "Write a paragraph about your favourite season. (For self-checking only — this question is not auto-marked.)",
+   "explanationMm": "နမူနာအဖြေနှင့် နှိုင်းယှဉ်၍ အဓိကအချက်၊ ဖော်ပြချက်များနှင့် စာလုံးပေါင်းတို့ကို ကိုယ်တိုင်စစ်ဆေးပါ။ ဤမေးခွန်းသည် အလိုအလျောက် အမှတ်ပေးမည် မဟုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "modelAnswer": "My favourite season is winter. In the early morning, a cool wind blows and mist covers the roads, making everything look quiet and beautiful. I enjoy wearing warm clothes and drinking hot tea with my family. The sky is clear at night, so we can see many bright stars. For these reasons, winter is the season I like best.",
+   "rubric": [
+    "Topic sentence states the favourite season",
+    "At least three details about the season are given",
+    "A reason for liking the season is included",
+    "Spelling and sentence structure are mostly correct"
+   ]
+  }
+ ],
+ "mocks": [
+  {
+   "id": "g12-en-mock-1",
+   "title": "Grade 12 English — Exam-Style Mock 1 (own-written)",
+   "durationMinutes": 180,
+   "questionIds": [
+    "g12-en-001",
+    "g12-en-002",
+    "g12-en-003",
+    "g12-en-004",
+    "g12-en-005",
+    "g12-en-006",
+    "g12-en-007",
+    "g12-en-008",
+    "g12-en-009",
+    "g12-en-010",
+    "g12-en-011",
+    "g12-en-012",
+    "g12-en-013",
+    "g12-en-014",
+    "g12-en-015",
+    "g12-en-016",
+    "g12-en-029",
+    "g12-en-030",
+    "g12-en-031",
+    "g12-en-035",
+    "g12-en-036",
+    "g12-en-037",
+    "g12-en-038",
+    "g12-en-043",
+    "g12-en-044",
+    "g12-en-046",
+    "g12-en-047",
+    "g12-en-049",
+    "g12-en-051",
+    "g12-en-052",
+    "g12-en-053",
+    "g12-en-054",
+    "g12-en-055",
+    "g12-en-056",
+    "g12-en-059",
+    "g12-en-060",
+    "g12-en-061"
+   ]
+  },
+  {
+   "id": "g12-en-mock-2",
+   "title": "Grade 12 English Mock Exam 2 (own-written) — Exam-Style (own-written)",
+   "durationMinutes": 180,
+   "questionIds": [
+    "g12-en-114",
+    "g12-en-076",
+    "g12-en-086",
+    "g12-en-099",
+    "g12-en-122",
+    "g12-en-071",
+    "g12-en-115",
+    "g12-en-103",
+    "g12-en-092",
+    "g12-en-104",
+    "g12-en-111",
+    "g12-en-078",
+    "g12-en-113",
+    "g12-en-108",
+    "g12-en-096",
+    "g12-en-079",
+    "g12-en-109",
+    "g12-en-083",
+    "g12-en-118",
+    "g12-en-102",
+    "g12-en-087",
+    "g12-en-101",
+    "g12-en-105",
+    "g12-en-084",
+    "g12-en-117",
+    "g12-en-106",
+    "g12-en-094",
+    "g12-en-080",
+    "g12-en-110",
+    "g12-en-072",
+    "g12-en-112",
+    "g12-en-121",
+    "g12-en-085",
+    "g12-en-082",
+    "g12-en-073",
+    "g12-en-116",
+    "g12-en-100",
+    "g12-en-090",
+    "g12-en-107",
+    "g12-en-081"
+   ]
+  },
+  {
+   "id": "g12-en-mock-3",
+   "title": "Grade 12 English Mock Exam 3 (own-written) — Exam-Style (own-written)",
+   "durationMinutes": 180,
+   "questionIds": [
+    "g12-en-123",
+    "g12-en-027",
+    "g12-en-042",
+    "g12-en-032",
+    "g12-en-018",
+    "g12-en-119",
+    "g12-en-064",
+    "g12-en-026",
+    "g12-en-041",
+    "g12-en-065",
+    "g12-en-022",
+    "g12-en-057",
+    "g12-en-062",
+    "g12-en-028",
+    "g12-en-039",
+    "g12-en-068",
+    "g12-en-021",
+    "g12-en-058",
+    "g12-en-050",
+    "g12-en-098",
+    "g12-en-040",
+    "g12-en-069",
+    "g12-en-020",
+    "g12-en-048",
+    "g12-en-033",
+    "g12-en-074",
+    "g12-en-045",
+    "g12-en-063",
+    "g12-en-024",
+    "g12-en-070",
+    "g12-en-091",
+    "g12-en-124",
+    "g12-en-023",
+    "g12-en-066",
+    "g12-en-093",
+    "g12-en-120",
+    "g12-en-025",
+    "g12-en-034",
+    "g12-en-097",
+    "g12-en-067"
+   ]
+  }
+ ]
 }

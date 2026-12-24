@@ -1,1070 +1,2062 @@
 {
-  "packId": "grade12-mathematics",
-  "track": "grade12",
-  "subject": "Mathematics",
-  "subjectMm": "သင်္ချာ",
-  "version": 1,
-  "chapters": [
-    {
-      "id": "algebra-functions",
-      "title": "Algebra and Functions",
-      "titleMm": "အက္ခရာသင်္ချာနှင့် function များ"
-    },
-    {
-      "id": "trigonometry",
-      "title": "Trigonometry",
-      "titleMm": "တြိဂံမီတာ"
-    },
-    {
-      "id": "calculus",
-      "title": "Introduction to Calculus",
-      "titleMm": "calculus အခြေခံ"
-    },
-    {
-      "id": "vectors-matrices",
-      "title": "Vectors and Matrices",
-      "titleMm": "vector နှင့် matrix များ"
-    },
-    {
-      "id": "probability-statistics",
-      "title": "Probability and Statistics",
-      "titleMm": "ဖြစ်နိုင်ခြေနှင့် စာရင်းအင်း"
-    },
-    {
-      "id": "geometry",
-      "title": "Geometry",
-      "titleMm": "ဂျီဩမေတြီ"
-    }
-  ],
-  "questions": [
-    {
-      "id": "g12-math-001",
-      "chapterId": "algebra-functions",
-      "topic": "quadratic roots",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "If x² − 7x + 12 = 0, what is the larger root?",
-      "options": [
-        "4",
-        "3",
-        "6",
-        "12"
-      ],
-      "answer": 0,
-      "explanationMm": "အချက်ခွဲရင် (x−3)(x−4)=0 ဖြစ်လို့ root တွေက 3 နဲ့ 4 ပါ။ ကြီးတာက 4 ဖြစ်ပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-002",
-      "chapterId": "algebra-functions",
-      "topic": "logarithms",
-      "difficulty": 2,
-      "type": "numeric",
-      "prompt": "Evaluate log₂ 96 − log₂ 3.",
-      "answer": 5.0,
-      "tolerance": 0.001,
-      "explanationMm": "log စည်းမျဉ်းအရ log₂(96/3)=log₂32=5 ဖြစ်ပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-003",
-      "chapterId": "algebra-functions",
-      "topic": "function value",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "For f(x)=2x²−3x+1, find f(−2).",
-      "options": [
-        "3",
-        "15",
-        "5",
-        "11"
-      ],
-      "answer": 1,
-      "explanationMm": "x=−2 ထည့်ရင် 2(4)−3(−2)+1=8+6+1=15 ရပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-004",
-      "chapterId": "algebra-functions",
-      "topic": "exponent laws",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "True or false: (a³)² = a⁵ for all real a.",
-      "answer": false,
-      "explanationMm": "power ကို power တင်ရင် exponent တွေ မြှောက်ရပါတယ်။ 3×2=6 ဖြစ်လို့ a⁶ ပါ၊ a⁵ မဟုတ်ပါဘူး။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-005",
-      "chapterId": "algebra-functions",
-      "topic": "sequences",
-      "difficulty": 2,
-      "type": "fill_blank",
-      "prompt": "The arithmetic sequence 5, 9, 13, … has common difference ____.",
-      "answer": "4",
-      "acceptedVariants": [
-        "four"
-      ],
-      "explanationMm": "နောက်အပုဒ်ကနေ ရှေ့အပုဒ်နှုတ်ရင် 9−5=4 ဖြစ်ပြီး common difference က 4 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-006",
-      "chapterId": "algebra-functions",
-      "topic": "inequalities",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "Solve 3x − 5 > 10.",
-      "options": [
-        "x > 15",
-        "x < 5",
-        "x > 5",
-        "x > 3"
-      ],
-      "answer": 2,
-      "explanationMm": "နှစ်ဖက်လုံး 5 ပေါင်းရင် 3x>15၊ 3 နဲ့စားရင် x>5 ရပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-007",
-      "chapterId": "algebra-functions",
-      "topic": "geometric series",
-      "difficulty": 2,
-      "type": "numeric",
-      "prompt": "Find the sum of the first 5 terms of 3, 6, 12, 24, …",
-      "answer": 93.0,
-      "tolerance": 0.001,
-      "explanationMm": "r=2 ဖြစ်လို့ S₅=3(2⁵−1)/(2−1)=3×31=93 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-008",
-      "chapterId": "algebra-functions",
-      "topic": "factorisation",
-      "difficulty": 2,
-      "type": "mcq_multi",
-      "prompt": "Which of the following are factors of x² − x − 6? Select all that apply.",
-      "options": [
-        "x − 3",
-        "x + 2",
-        "x − 2",
-        "x + 3"
-      ],
-      "answer": [
-        0,
-        1
-      ],
-      "explanationMm": "x²−x−6=(x−3)(x+2) ဖြစ်လို့ factor တွေက x−3 နဲ့ x+2 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-009",
-      "chapterId": "algebra-functions",
-      "topic": "domain",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "What is the domain of f(x)=√(x−4)?",
-      "options": [
-        "x > 4",
-        "x ≤ 4",
-        "all real x",
-        "x ≥ 4"
-      ],
-      "answer": 3,
-      "explanationMm": "sqrt အောက်က တန်ဖိုး အနှုတ်မဖြစ်ရလို့ x−4≥0၊ ဒါကြောင့် x≥4 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-010",
-      "chapterId": "algebra-functions",
-      "topic": "simultaneous equations",
-      "difficulty": 2,
-      "type": "numeric",
-      "prompt": "If 2x + y = 11 and x − y = 1, find x.",
-      "answer": 4.0,
-      "tolerance": 0.001,
-      "explanationMm": "ညီမျှခြင်းနှစ်ခု ပေါင်းရင် 3x=12 ဖြစ်လို့ x=4 ရပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-011",
-      "chapterId": "algebra-functions",
-      "topic": "quadratic modelling",
-      "difficulty": 3,
-      "type": "written",
-      "prompt": "A rectangle's length is 3 cm more than its width. Its area is 40 cm². Find its dimensions, showing your working.",
-      "modelAnswer": "Let width = w cm, so length = w+3. Area: w(w+3)=40, so w²+3w−40=0, (w+8)(w−5)=0. Width must be positive, so w=5 cm and length = 8 cm. Check: 5×8=40 cm².",
-      "rubric": [
-        "Sets up width w and length w+3 (1 mark)",
-        "Forms w(w+3)=40 and rearranges to w²+3w−40=0 (1 mark)",
-        "Factorises or uses quadratic formula correctly (1 mark)",
-        "Rejects negative root with reason (1 mark)",
-        "States width 5 cm and length 8 cm with units (1 mark)"
-      ],
-      "explanationMm": "အကျယ်ကို w လို့ထားပြီး အလျား w+3၊ ဧရိယာ w(w+3)=40 ညီမျှခြင်းချပါ။ အချက်ခွဲရင် w=5 သို့မဟုတ် w=−8 ရပြီး အနှုတ်ကို ပယ်ရပါတယ်။ ဒါကြောင့် 5 cm × 8 cm ပါ။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-012",
-      "chapterId": "algebra-functions",
-      "topic": "inverse function",
-      "difficulty": 3,
-      "type": "mcq_single",
-      "prompt": "If f(x) = (x+1)/2, what is f⁻¹(x)?",
-      "options": [
-        "2x − 1",
-        "(x−1)/2",
-        "2x + 1",
-        "1/(2x+2)"
-      ],
-      "answer": 0,
-      "explanationMm": "y=(x+1)/2 ဆိုရင် 2y=x+1၊ x=2y−1 ဖြစ်လို့ inverse က 2x−1 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-013",
-      "chapterId": "trigonometry",
-      "topic": "exact values",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "What is sin 30°?",
-      "options": [
-        "√3/2",
-        "1/2",
-        "1/√2",
-        "√3"
-      ],
-      "answer": 1,
-      "explanationMm": "30-60-90 တြိဂံမှာ sin30°=မျက်နှာချင်းဆိုင်/ထောင့်မှန်ခံ=1/2 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-014",
-      "chapterId": "trigonometry",
-      "topic": "right triangle",
-      "difficulty": 2,
-      "type": "numeric",
-      "prompt": "In a right triangle, the hypotenuse is 13 cm and one leg is 5 cm. Find the other leg in cm.",
-      "answer": 12.0,
-      "tolerance": 0.001,
-      "explanationMm": "Pythagoras အရ အခြားဘက်=√(13²−5²)=√144=12 cm ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-015",
-      "chapterId": "trigonometry",
-      "topic": "identity",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "Simplify sin²θ + cos²θ.",
-      "options": [
-        "0",
-        "2sinθcosθ",
-        "1",
-        "tanθ"
-      ],
-      "answer": 2,
-      "explanationMm": "အခြေခံ identity အရ sin²θ+cos²θ အမြဲ 1 ဖြစ်ပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-016",
-      "chapterId": "trigonometry",
-      "topic": "trig signs",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "True or false: cos 120° is positive.",
-      "answer": false,
-      "explanationMm": "120° က ဒုတိယ quadrant မှာရှိပြီး အဲဒီမှာ cos အနှုတ်ဖြစ်လို့ မှားပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-017",
-      "chapterId": "trigonometry",
-      "topic": "angle of elevation",
-      "difficulty": 2,
-      "type": "numeric",
-      "prompt": "A ladder leans so its top is 6 m high and its foot is 8 m from the wall. Find tan of the angle at the foot.",
-      "answer": 0.75,
-      "tolerance": 0.001,
-      "explanationMm": "tan = မျက်နှာချင်းဆိုင်/ကပ်လျက် = 6/8 = 0.75 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-018",
-      "chapterId": "trigonometry",
-      "topic": "radians",
-      "difficulty": 2,
-      "type": "fill_blank",
-      "prompt": "180 degrees equals ____ radians. (Give the symbol form.)",
-      "answer": "π",
-      "acceptedVariants": [
-        "pi",
-        "3.14159"
-      ],
-      "explanationMm": "π radians = 180° ဆိုတဲ့ အဓိပ္ပါယ်ဖွင့်ဆိုချက်အရ အဖြေက π ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-019",
-      "chapterId": "trigonometry",
-      "topic": "sine rule",
-      "difficulty": 3,
-      "type": "mcq_single",
-      "prompt": "In triangle ABC, a=10, A=30°, B=90°. Using the sine rule, find b.",
-      "options": [
-        "5",
-        "10√3",
-        "15",
-        "20"
-      ],
-      "answer": 3,
-      "explanationMm": "b/sin90°=10/sin30°=10/(1/2)=20 ဖြစ်လို့ b=20 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-020",
-      "chapterId": "trigonometry",
-      "topic": "trig equations",
-      "difficulty": 3,
-      "type": "mcq_multi",
-      "prompt": "Which angles θ with 0° ≤ θ < 360° satisfy sin θ = 1/2? Select all that apply.",
-      "options": [
-        "30°",
-        "150°",
-        "210°",
-        "330°"
-      ],
-      "answer": [
-        0,
-        1
-      ],
-      "explanationMm": "sin အပေါင်းဖြစ်တဲ့ quadrant I နဲ့ II မှာ 30° နဲ့ 180−30=150° ရပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-021",
-      "chapterId": "trigonometry",
-      "topic": "cosine rule",
-      "difficulty": 3,
-      "type": "numeric",
-      "prompt": "Two sides of a triangle are 5 and 7 with included angle 60°. Find the square of the opposite side.",
-      "answer": 39.0,
-      "tolerance": 0.001,
-      "explanationMm": "cosine rule: c²=25+49−2(5)(7)(1/2)=74−35=39 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-022",
-      "chapterId": "trigonometry",
-      "topic": "height problem",
-      "difficulty": 3,
-      "type": "written",
-      "prompt": "From a point 40 m from the base of a tower, the angle of elevation of the top is 35°. Estimate the tower's height, showing your working. (tan 35° ≈ 0.70)",
-      "modelAnswer": "tan(35°) = height/40, so height = 40 × tan35° ≈ 40 × 0.70 = 28 m (approximately).",
-      "rubric": [
-        "Draws/labels right triangle with 40 m adjacent (1 mark)",
-        "Uses tan = opposite/adjacent correctly (1 mark)",
-        "Substitutes height = 40 tan35° (1 mark)",
-        "Gives ≈28 m with unit and approximation noted (1 mark)"
-      ],
-      "explanationMm": "မျှော်စင်အမြင့်ကို opposite၊ 40 m ကို adjacent ထားပြီး tan35°=အမြင့်/40 ရေးပါ။ အမြင့်=40×0.70≈28 m ရပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-023",
-      "chapterId": "calculus",
-      "topic": "derivative power rule",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "Differentiate y = x³.",
-      "options": [
-        "3x²",
-        "x²",
-        "3x",
-        "x⁴/4"
-      ],
-      "answer": 0,
-      "explanationMm": "power rule: exponent 3 ကို ရှေ့ချပြီး 1 လျှော့ရင် 3x² ရပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-024",
-      "chapterId": "calculus",
-      "topic": "gradient at a point",
-      "difficulty": 2,
-      "type": "numeric",
-      "prompt": "For y = x² − 4x, find dy/dx at x = 3.",
-      "answer": 2.0,
-      "tolerance": 0.001,
-      "explanationMm": "dy/dx=2x−4 ဖြစ်ပြီး x=3 ထည့်ရင် 6−4=2 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-025",
-      "chapterId": "calculus",
-      "topic": "integration",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "∫ 6x² dx = ?",
-      "options": [
-        "6x³ + c",
-        "2x³ + c",
-        "12x + c",
-        "2x² + c"
-      ],
-      "answer": 1,
-      "explanationMm": "exponent ကို 1 တိုးပြီး အသစ် exponent 3 နဲ့ စားရင် 6x³/3=2x³၊ +c မမေ့ပါနဲ့။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-026",
-      "chapterId": "calculus",
-      "topic": "stationary points",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "True or false: at a stationary point, dy/dx = 0.",
-      "answer": true,
-      "explanationMm": "stationary point ဆိုတာ gradient သုညဖြစ်တဲ့ အမှတ်မို့ မှန်ပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-027",
-      "chapterId": "calculus",
-      "topic": "chain rule",
-      "difficulty": 3,
-      "type": "fill_blank",
-      "prompt": "If y = (2x+1)³ then dy/dx = ____(2x+1)². (Give the coefficient.)",
-      "answer": "6",
-      "acceptedVariants": [
-        "six"
-      ],
-      "explanationMm": "chain rule: 3(2x+1)² × အတွင်း derivative 2 = 6(2x+1)² ဖြစ်လို့ coefficient က 6 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-028",
-      "chapterId": "calculus",
-      "topic": "definite integral",
-      "difficulty": 2,
-      "type": "numeric",
-      "prompt": "Evaluate ∫₀² 3x² dx.",
-      "answer": 8.0,
-      "tolerance": 0.001,
-      "explanationMm": "∫3x²dx=x³ ဖြစ်လို့ 0 ကနေ 2 အထိ 8−0=8 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-029",
-      "chapterId": "calculus",
-      "topic": "product rule",
-      "difficulty": 3,
-      "type": "mcq_single",
-      "prompt": "Differentiate y = x·sin x.",
-      "options": [
-        "x cos x",
-        "cos x",
-        "sin x + x cos x",
-        "sin x − x cos x"
-      ],
-      "answer": 2,
-      "explanationMm": "product rule: 1·sinx + x·cosx = sinx + xcosx ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-030",
-      "chapterId": "calculus",
-      "topic": "second derivative",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "If y = x⁴, what is d²y/dx²?",
-      "options": [
-        "4x³",
-        "12x",
-        "24x",
-        "12x²"
-      ],
-      "answer": 3,
-      "explanationMm": "dy/dx=4x³၊ ထပ်ခွဲရင် 12x² ရပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-031",
-      "chapterId": "calculus",
-      "topic": "area under curve",
-      "difficulty": 3,
-      "type": "numeric",
-      "prompt": "Find the area under y = x from x=0 to x=4.",
-      "answer": 8.0,
-      "tolerance": 0.001,
-      "explanationMm": "ဧရိယာ=∫₀⁴x dx=[x²/2]₀⁴=16/2=8 စတုရန်း unit ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-032",
-      "chapterId": "calculus",
-      "topic": "derivatives matching",
-      "difficulty": 2,
-      "type": "matching",
-      "prompt": "Match each function with its derivative.",
-      "pairs": [
-        [
-          "x⁵",
-          "5x⁴"
-        ],
-        [
-          "sin x",
-          "cos x"
-        ],
-        [
-          "eˣ",
-          "eˣ"
-        ],
-        [
-          "ln x",
-          "1/x"
-        ]
-      ],
-      "explanationMm": "power rule အရ x⁵→5x⁴၊ sinx→cosx၊ eˣ က မပြောင်းဘဲ၊ lnx→1/x ဖြစ်ပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-033",
-      "chapterId": "calculus",
-      "topic": "optimisation",
-      "difficulty": 3,
-      "type": "written",
-      "prompt": "A farmer has 60 m of fence for three sides of a rectangular pen against a wall. If the side parallel to the wall is x m, show the area is A = x(30 − x/2) and find the maximum area.",
-      "modelAnswer": "The two sides perpendicular to the wall total 60−x, so each is (60−x)/2 = 30−x/2. Area A = x(30−x/2)=30x−x²/2. dA/dx=30−x=0 gives x=30. d²A/dx²=−1<0 so maximum. Each perpendicular side is 15 m, maximum area = 30×15=450 m².",
-      "rubric": [
-        "Finds perpendicular side (60−x)/2 (1 mark)",
-        "Forms A=30x−x²/2 (1 mark)",
-        "Differentiates and sets dA/dx=0 to get x=30 (1 mark)",
-        "Justifies maximum (second derivative or sign change) (1 mark)",
-        "States maximum area 450 m² (1 mark)"
-      ],
-      "explanationMm": "နံရံနဲ့ ထောင့်မှန်ဘက်နှစ်ဖက် စုစုပေါင်း 60−x ဖြစ်လို့ တစ်ဖက်စီ 30−x/2 ပါ။ A=30x−x²/2 ကို differentiate လုပ်ပြီး သုညထားရင် x=30၊ အများဆုံးဧရိယာ 450 m² ရပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-034",
-      "chapterId": "calculus",
-      "topic": "differentiation steps",
-      "difficulty": 2,
-      "type": "ordering",
-      "prompt": "Put these steps for finding a tangent's equation in the correct order.",
-      "options": [
-        "Substitute x into dy/dx to get gradient m",
-        "Differentiate y to get dy/dx",
-        "Use y − y₁ = m(x − x₁)",
-        "Find the point (x₁, y₁) on the curve"
-      ],
-      "answer": [
-        1,
-        3,
-        0,
-        2
-      ],
-      "explanationMm": "အရင် differentiate လုပ်ပါ၊ ပြီးရင် အမှတ်ရှာ၊ gradient ထည့်၊ နောက်ဆုံး tangent ညီမျှခြင်းပုံစံ သုံးရပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-035",
-      "chapterId": "vectors-matrices",
-      "topic": "vector magnitude",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "Find |v| for v = (3, 4).",
-      "options": [
-        "5",
-        "7",
-        "25",
-        "12"
-      ],
-      "answer": 0,
-      "explanationMm": "|v|=√(3²+4²)=√25=5 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-036",
-      "chapterId": "vectors-matrices",
-      "topic": "dot product",
-      "difficulty": 2,
-      "type": "numeric",
-      "prompt": "Find (2, −1) · (3, 4).",
-      "answer": 2.0,
-      "tolerance": 0.001,
-      "explanationMm": "dot product = 2×3 + (−1)×4 = 6−4 = 2 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-037",
-      "chapterId": "vectors-matrices",
-      "topic": "matrix determinant",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "Find the determinant of [[2,1],[3,4]].",
-      "options": [
-        "11",
-        "5",
-        "8",
-        "−5"
-      ],
-      "answer": 1,
-      "explanationMm": "det=2×4−1×3=8−3=5 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-038",
-      "chapterId": "vectors-matrices",
-      "topic": "perpendicular vectors",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "True or false: if a·b = 0 (a, b non-zero), then a and b are perpendicular.",
-      "answer": true,
-      "explanationMm": "dot product သုညဖြစ်ရင် ကြားထောင့် 90° ဖြစ်လို့ ထောင့်မှန်ကျပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-039",
-      "chapterId": "vectors-matrices",
-      "topic": "matrix order",
-      "difficulty": 1,
-      "type": "fill_blank",
-      "prompt": "A matrix with 2 rows and 3 columns has order ____. (Write as e.g. 2x3)",
-      "answer": "2x3",
-      "acceptedVariants": [
-        "2×3",
-        "2 by 3"
-      ],
-      "explanationMm": "order ကို row × column ပုံစံ ရေးရလို့ 2x3 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-040",
-      "chapterId": "vectors-matrices",
-      "topic": "vector addition",
-      "difficulty": 1,
-      "type": "numeric",
-      "prompt": "If a=(1,5) and b=(4,−2), find the y-component of a+b.",
-      "answer": 3.0,
-      "tolerance": 0.001,
-      "explanationMm": "y component တွေ ပေါင်းရင် 5+(−2)=3 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-041",
-      "chapterId": "vectors-matrices",
-      "topic": "inverse matrix",
-      "difficulty": 3,
-      "type": "mcq_single",
-      "prompt": "Which matrix is the inverse of [[1,0],[0,2]]?",
-      "options": [
-        "[[1,0],[0,−2]]",
-        "[[-1,0],[0,2]]",
-        "[[1,0],[0,1/2]]",
-        "[[2,0],[0,1]]"
-      ],
-      "answer": 2,
-      "explanationMm": "diagonal matrix ရဲ့ inverse က diagonal တန်ဖိုးတွေရဲ့ reciprocal ဖြစ်လို့ 1 နဲ့ 1/2 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-042",
-      "chapterId": "vectors-matrices",
-      "topic": "unit vectors",
-      "difficulty": 2,
-      "type": "mcq_multi",
-      "prompt": "Which of the following are unit vectors? Select all that apply.",
-      "options": [
-        "(1, 0)",
-        "(3/5, 4/5)",
-        "(1, 1)",
-        "(0, −1)"
-      ],
-      "answer": [
-        0,
-        1,
-        3
-      ],
-      "explanationMm": "magnitude 1 ဖြစ်တာတွေက (1,0)၊ (3/5,4/5) (√(9/25+16/25)=1) နဲ့ (0,−1) ပါ။ (1,1) က √2 ဖြစ်ပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-043",
-      "chapterId": "vectors-matrices",
-      "topic": "scalar multiple",
-      "difficulty": 2,
-      "type": "numeric",
-      "prompt": "If v=(−2,6), find the x-component of −3v.",
-      "answer": 6.0,
-      "tolerance": 0.001,
-      "explanationMm": "−3×(−2)=6 ဖြစ်လို့ x-component က 6 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-044",
-      "chapterId": "vectors-matrices",
-      "topic": "vector geometry",
-      "difficulty": 3,
-      "type": "written",
-      "prompt": "Points A(1,2) and B(7,10). Find the midpoint of AB and the distance AB, showing working.",
-      "modelAnswer": "Midpoint = ((1+7)/2, (2+10)/2) = (4, 6). AB vector = (6, 8), so distance = √(36+64)=√100=10 units.",
-      "rubric": [
-        "Uses midpoint formula correctly (1 mark)",
-        "Midpoint (4,6) (1 mark)",
-        "Finds differences 6 and 8 (1 mark)",
-        "Distance 10 units (1 mark)"
-      ],
-      "explanationMm": "midpoint က coordinate ပျမ်းမျှ (4,6) ပါ။ အကွာအဝေးအတွက် ကွာခြားချက် 6 နဲ့ 8 ကို Pythagoras သုံးရင် √(36+64)=10 ရပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-045",
-      "chapterId": "probability-statistics",
-      "topic": "simple probability",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "A fair coin is tossed. What is P(heads)?",
-      "options": [
-        "1/4",
-        "1",
-        "0",
-        "1/2"
-      ],
-      "answer": 3,
-      "explanationMm": "ရလဒ် 2 မျိုးထဲက heads 1 မျိုးမို့ 1/2 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-046",
-      "chapterId": "probability-statistics",
-      "topic": "mean",
-      "difficulty": 1,
-      "type": "numeric",
-      "prompt": "Find the mean of 4, 7, 9, 10, 10.",
-      "answer": 8.0,
-      "tolerance": 0.001,
-      "explanationMm": "ပေါင်းလဒ် 40 ကို အရေအတွက် 5 နဲ့စားရင် mean=8 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-047",
-      "chapterId": "probability-statistics",
-      "topic": "median",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "Find the median of 3, 8, 5, 12, 7.",
-      "options": [
-        "7",
-        "5",
-        "8",
-        "12"
-      ],
-      "answer": 0,
-      "explanationMm": "အစဉ်လိုက်စီရင် 3,5,7,8,12 ဖြစ်ပြီး အလယ်တန်ဖိုး 7 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-048",
-      "chapterId": "probability-statistics",
-      "topic": "probability range",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "True or false: a probability can be 1.2.",
-      "answer": false,
-      "explanationMm": "probability က 0 နဲ့ 1 ကြားမှာပဲ ရှိရလို့ 1.2 မဖြစ်နိုင်ပါဘူး။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-049",
-      "chapterId": "probability-statistics",
-      "topic": "combined events",
-      "difficulty": 2,
-      "type": "numeric",
-      "prompt": "A bag has 3 red and 5 blue balls. One ball is drawn at random. Find P(red) as a decimal.",
-      "answer": 0.375,
-      "tolerance": 0.001,
-      "explanationMm": "စုစုပေါင်း 8 လုံးထဲက အနီ 3 လုံးမို့ 3/8=0.375 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-050",
-      "chapterId": "probability-statistics",
-      "topic": "mode",
-      "difficulty": 1,
-      "type": "fill_blank",
-      "prompt": "The most frequent value in a data set is called the ____.",
-      "answer": "mode",
-      "acceptedVariants": [
-        "Mode"
-      ],
-      "explanationMm": "အကြိမ်အများဆုံးပေါ်တဲ့ တန်ဖိုးကို mode လို့ ခေါ်ပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-051",
-      "chapterId": "probability-statistics",
-      "topic": "independent events",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "Two fair dice are rolled. What is P(both show 6)?",
-      "options": [
-        "1/6",
-        "1/36",
-        "1/12",
-        "2/6"
-      ],
-      "answer": 1,
-      "explanationMm": "independent ဖြစ်လို့ (1/6)×(1/6)=1/36 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-052",
-      "chapterId": "probability-statistics",
-      "topic": "range",
-      "difficulty": 1,
-      "type": "numeric",
-      "prompt": "Find the range of 15, 22, 9, 30, 18.",
-      "answer": 21.0,
-      "tolerance": 0.001,
-      "explanationMm": "range=အကြီးဆုံး−အငယ်ဆုံး=30−9=21 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-053",
-      "chapterId": "probability-statistics",
-      "topic": "data measures",
-      "difficulty": 2,
-      "type": "mcq_multi",
-      "prompt": "Which measures are measures of central tendency? Select all that apply.",
-      "options": [
-        "mean",
-        "median",
-        "range",
-        "mode"
-      ],
-      "answer": [
-        0,
-        1,
-        3
-      ],
-      "explanationMm": "mean၊ median၊ mode က အလယ်ဗဟိုတိုင်းတာမှုတွေပါ။ range က ပြန့်ကျဲမှု တိုင်းတာမှုဖြစ်ပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-054",
-      "chapterId": "probability-statistics",
-      "topic": "expected value",
-      "difficulty": 3,
-      "type": "written",
-      "prompt": "A game pays 100 kyat with probability 0.2, 50 kyat with probability 0.3, and nothing otherwise. Find the expected payout and explain what it means.",
-      "modelAnswer": "E = 100(0.2)+50(0.3)+0(0.5)=20+15=35 kyat. Over many games, the average payout per game tends towards 35 kyat; a single game pays 0, 50 or 100, never exactly 35.",
-      "rubric": [
-        "Multiplies each payout by its probability (1 mark)",
-        "Sums to 35 kyat (1 mark)",
-        "Explains long-run average meaning (1 mark)",
-        "Notes single game cannot pay 35 (1 mark)"
-      ],
-      "explanationMm": "expected value = တန်ဖိုး×probability ပေါင်းလဒ်ပါ။ 100(0.2)+50(0.3)=35 kyat ရပြီး ဒါက ရေရှည်ပျမ်းမျှဖြစ်ပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-055",
-      "chapterId": "geometry",
-      "topic": "circle area",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "Find the area of a circle of radius 7 cm. (π ≈ 22/7)",
-      "options": [
-        "44 cm²",
-        "49 cm²",
-        "154 cm²",
-        "308 cm²"
-      ],
-      "answer": 2,
-      "explanationMm": "A=πr²=(22/7)×49=154 cm² ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-056",
-      "chapterId": "geometry",
-      "topic": "triangle angles",
-      "difficulty": 1,
-      "type": "numeric",
-      "prompt": "Two angles of a triangle are 55° and 65°. Find the third angle in degrees.",
-      "answer": 60.0,
-      "tolerance": 0.001,
-      "explanationMm": "တြိဂံထောင့်ပေါင်းလဒ် 180° ဖြစ်လို့ 180−55−65=60° ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-057",
-      "chapterId": "geometry",
-      "topic": "similar triangles",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "Two similar triangles have sides in ratio 2:3. What is the ratio of their areas?",
-      "options": [
-        "2:3",
-        "8:27",
-        "6:9",
-        "4:9"
-      ],
-      "answer": 3,
-      "explanationMm": "ဧရိယာအချိုးက ဘက်အချိုးရဲ့ စတုရန်းဖြစ်လို့ 4:9 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-058",
-      "chapterId": "geometry",
-      "topic": "parallel lines",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "True or false: alternate angles formed by parallel lines are equal.",
-      "answer": true,
-      "explanationMm": "parallel line တွေမှာ alternate angle တွေ တူညီပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-059",
-      "chapterId": "geometry",
-      "topic": "rectangle perimeter",
-      "difficulty": 1,
-      "type": "numeric",
-      "prompt": "A rectangle is 9 cm by 4 cm. Find its perimeter in cm.",
-      "answer": 26.0,
-      "tolerance": 0.001,
-      "explanationMm": "perimeter=2(9+4)=26 cm ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-060",
-      "chapterId": "geometry",
-      "topic": "circle theorem",
-      "difficulty": 2,
-      "type": "fill_blank",
-      "prompt": "The angle in a semicircle is ____ degrees.",
-      "answer": "90",
-      "acceptedVariants": [
-        "90°",
-        "ninety"
-      ],
-      "explanationMm": "semicircle ထဲက ထောင့်က ထောင့်မှန် 90° ဖြစ်ပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-061",
-      "chapterId": "geometry",
-      "topic": "coordinate gradient",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "Find the gradient of the line through (1,2) and (4,11).",
-      "options": [
-        "3",
-        "1/3",
-        "9",
-        "13/5"
-      ],
-      "answer": 0,
-      "explanationMm": "gradient=(11−2)/(4−1)=9/3=3 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-062",
-      "chapterId": "geometry",
-      "topic": "passage geometry",
-      "difficulty": 2,
-      "type": "passage_set",
-      "prompt": "How many litres of water does the tank hold when full? (1 m³ = 1000 litres)",
-      "options": [
-        "600 litres",
-        "6000 litres",
-        "12000 litres",
-        "60 litres"
-      ],
-      "answer": 1,
-      "passage": "A school water tank is a cuboid 2 m long, 1.5 m wide and 2 m high.",
-      "explanationMm": "volume=2×1.5×2=6 m³ ဖြစ်ပြီး 6×1000=6000 litres ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-063",
-      "chapterId": "geometry",
-      "topic": "cylinder volume",
-      "difficulty": 3,
-      "type": "numeric",
-      "prompt": "A cylinder has radius 3 cm and height 10 cm. Find its volume in cm³ using π≈3.14.",
-      "answer": 282.6,
-      "tolerance": 0.1,
-      "explanationMm": "V=πr²h=3.14×9×10=282.6 cm³ ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-math-064",
-      "chapterId": "geometry",
-      "topic": "circle theorem proof",
-      "difficulty": 3,
-      "type": "written",
-      "prompt": "Prove that the angle at the centre of a circle is twice the angle at the circumference subtended by the same arc. You may describe a diagram in words.",
-      "modelAnswer": "Let O be centre, A and B on circle, C on circumference. Join CO and extend to D. OA=OC so triangle OAC is isosceles: angle OAC=OCA, so exterior angle AOD=2×OCA. Similarly BOD=2×OCB. Adding: angle AOB=AOD+BOD=2(OCA+OCB)=2×ACB. (Subtraction case similar.)",
-      "rubric": [
-        "States OA=OC=OB radii, isosceles triangles (1 mark)",
-        "Uses exterior angle = sum of opposite interiors (1 mark)",
-        "Derives AOD=2·OCA and BOD=2·OCB (1 mark)",
-        "Adds to conclude centre angle = 2 × circumference angle (1 mark)"
-      ],
-      "explanationMm": "အချင်းဝက်တွေ တူလို့ isosceles တြိဂံတွေ ဖြစ်ပါတယ်။ exterior angle စည်းမျဉ်းသုံးပြီး နှစ်ခုပေါင်းရင် ဗဟိုထောင့်က circumference ထောင့်ရဲ့ နှစ်ဆဖြစ်ကြောင်း ရပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    }
-  ],
-  "mocks": [
-    {
-      "id": "g12-math-mock-1",
-      "title": "Grade 12 Mathematics — Exam-Style Mock 1 (own-written)",
-      "durationMinutes": 180,
-      "questionIds": [
-        "g12-math-001",
-        "g12-math-002",
-        "g12-math-003",
-        "g12-math-004",
-        "g12-math-005",
-        "g12-math-006",
-        "g12-math-007",
-        "g12-math-008",
-        "g12-math-009",
-        "g12-math-010",
-        "g12-math-012",
-        "g12-math-013",
-        "g12-math-014",
-        "g12-math-015",
-        "g12-math-016",
-        "g12-math-017",
-        "g12-math-018",
-        "g12-math-019",
-        "g12-math-020",
-        "g12-math-021",
-        "g12-math-023",
-        "g12-math-024",
-        "g12-math-025",
-        "g12-math-026",
-        "g12-math-027",
-        "g12-math-028",
-        "g12-math-029",
-        "g12-math-030",
-        "g12-math-031",
-        "g12-math-032",
-        "g12-math-034",
-        "g12-math-035",
-        "g12-math-036",
-        "g12-math-037",
-        "g12-math-011",
-        "g12-math-022",
-        "g12-math-033",
-        "g12-math-044",
-        "g12-math-054",
-        "g12-math-064"
-      ]
-    }
-  ]
+ "packId": "grade12-mathematics",
+ "track": "grade12",
+ "subject": "Mathematics",
+ "subjectMm": "သင်္ချာ",
+ "version": 2,
+ "chapters": [
+  {
+   "id": "algebra-functions",
+   "title": "Algebra and Functions",
+   "titleMm": "အက္ခရာသင်္ချာနှင့် function များ"
+  },
+  {
+   "id": "trigonometry",
+   "title": "Trigonometry",
+   "titleMm": "တြိဂံမီတာ"
+  },
+  {
+   "id": "calculus",
+   "title": "Introduction to Calculus",
+   "titleMm": "calculus အခြေခံ"
+  },
+  {
+   "id": "vectors-matrices",
+   "title": "Vectors and Matrices",
+   "titleMm": "vector နှင့် matrix များ"
+  },
+  {
+   "id": "probability-statistics",
+   "title": "Probability and Statistics",
+   "titleMm": "ဖြစ်နိုင်ခြေနှင့် စာရင်းအင်း"
+  },
+  {
+   "id": "geometry",
+   "title": "Geometry",
+   "titleMm": "ဂျီဩမေတြီ"
+  }
+ ],
+ "questions": [
+  {
+   "id": "g12-math-001",
+   "chapterId": "algebra-functions",
+   "topic": "quadratic roots",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "If x² − 7x + 12 = 0, what is the larger root?",
+   "options": [
+    "4",
+    "3",
+    "6",
+    "12"
+   ],
+   "answer": 0,
+   "explanationMm": "အချက်ခွဲရင် (x−3)(x−4)=0 ဖြစ်လို့ root တွေက 3 နဲ့ 4 ပါ။ ကြီးတာက 4 ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-002",
+   "chapterId": "algebra-functions",
+   "topic": "logarithms",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Evaluate log₂ 96 − log₂ 3.",
+   "answer": 5.0,
+   "tolerance": 0.001,
+   "explanationMm": "log စည်းမျဉ်းအရ log₂(96/3)=log₂32=5 ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-003",
+   "chapterId": "algebra-functions",
+   "topic": "function value",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "For f(x)=2x²−3x+1, find f(−2).",
+   "options": [
+    "3",
+    "15",
+    "5",
+    "11"
+   ],
+   "answer": 1,
+   "explanationMm": "x=−2 ထည့်ရင် 2(4)−3(−2)+1=8+6+1=15 ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-004",
+   "chapterId": "algebra-functions",
+   "topic": "exponent laws",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: (a³)² = a⁵ for all real a.",
+   "answer": false,
+   "explanationMm": "power ကို power တင်ရင် exponent တွေ မြှောက်ရပါတယ်။ 3×2=6 ဖြစ်လို့ a⁶ ပါ၊ a⁵ မဟုတ်ပါဘူး။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-005",
+   "chapterId": "algebra-functions",
+   "topic": "sequences",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "The arithmetic sequence 5, 9, 13, … has common difference ____.",
+   "answer": "4",
+   "acceptedVariants": [
+    "four"
+   ],
+   "explanationMm": "နောက်အပုဒ်ကနေ ရှေ့အပုဒ်နှုတ်ရင် 9−5=4 ဖြစ်ပြီး common difference က 4 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-006",
+   "chapterId": "algebra-functions",
+   "topic": "inequalities",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Solve 3x − 5 > 10.",
+   "options": [
+    "x > 15",
+    "x < 5",
+    "x > 5",
+    "x > 3"
+   ],
+   "answer": 2,
+   "explanationMm": "နှစ်ဖက်လုံး 5 ပေါင်းရင် 3x>15၊ 3 နဲ့စားရင် x>5 ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-007",
+   "chapterId": "algebra-functions",
+   "topic": "geometric series",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Find the sum of the first 5 terms of 3, 6, 12, 24, …",
+   "answer": 93.0,
+   "tolerance": 0.001,
+   "explanationMm": "r=2 ဖြစ်လို့ S₅=3(2⁵−1)/(2−1)=3×31=93 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-008",
+   "chapterId": "algebra-functions",
+   "topic": "factorisation",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which of the following are factors of x² − x − 6? Select all that apply.",
+   "options": [
+    "x − 3",
+    "x + 2",
+    "x − 2",
+    "x + 3"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanationMm": "x²−x−6=(x−3)(x+2) ဖြစ်လို့ factor တွေက x−3 နဲ့ x+2 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-009",
+   "chapterId": "algebra-functions",
+   "topic": "domain",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "What is the domain of f(x)=√(x−4)?",
+   "options": [
+    "x > 4",
+    "x ≤ 4",
+    "all real x",
+    "x ≥ 4"
+   ],
+   "answer": 3,
+   "explanationMm": "sqrt အောက်က တန်ဖိုး အနှုတ်မဖြစ်ရလို့ x−4≥0၊ ဒါကြောင့် x≥4 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-010",
+   "chapterId": "algebra-functions",
+   "topic": "simultaneous equations",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "If 2x + y = 11 and x − y = 1, find x.",
+   "answer": 4.0,
+   "tolerance": 0.001,
+   "explanationMm": "ညီမျှခြင်းနှစ်ခု ပေါင်းရင် 3x=12 ဖြစ်လို့ x=4 ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-011",
+   "chapterId": "algebra-functions",
+   "topic": "quadratic modelling",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "A rectangle's length is 3 cm more than its width. Its area is 40 cm². Find its dimensions, showing your working.",
+   "modelAnswer": "Let width = w cm, so length = w+3. Area: w(w+3)=40, so w²+3w−40=0, (w+8)(w−5)=0. Width must be positive, so w=5 cm and length = 8 cm. Check: 5×8=40 cm².",
+   "rubric": [
+    "Sets up width w and length w+3 (1 mark)",
+    "Forms w(w+3)=40 and rearranges to w²+3w−40=0 (1 mark)",
+    "Factorises or uses quadratic formula correctly (1 mark)",
+    "Rejects negative root with reason (1 mark)",
+    "States width 5 cm and length 8 cm with units (1 mark)"
+   ],
+   "explanationMm": "အကျယ်ကို w လို့ထားပြီး အလျား w+3၊ ဧရိယာ w(w+3)=40 ညီမျှခြင်းချပါ။ အချက်ခွဲရင် w=5 သို့မဟုတ် w=−8 ရပြီး အနှုတ်ကို ပယ်ရပါတယ်။ ဒါကြောင့် 5 cm × 8 cm ပါ။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-012",
+   "chapterId": "algebra-functions",
+   "topic": "inverse function",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "If f(x) = (x+1)/2, what is f⁻¹(x)?",
+   "options": [
+    "2x − 1",
+    "(x−1)/2",
+    "2x + 1",
+    "1/(2x+2)"
+   ],
+   "answer": 0,
+   "explanationMm": "y=(x+1)/2 ဆိုရင် 2y=x+1၊ x=2y−1 ဖြစ်လို့ inverse က 2x−1 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-013",
+   "chapterId": "trigonometry",
+   "topic": "exact values",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "What is sin 30°?",
+   "options": [
+    "√3/2",
+    "1/2",
+    "1/√2",
+    "√3"
+   ],
+   "answer": 1,
+   "explanationMm": "30-60-90 တြိဂံမှာ sin30°=မျက်နှာချင်းဆိုင်/ထောင့်မှန်ခံ=1/2 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-014",
+   "chapterId": "trigonometry",
+   "topic": "right triangle",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "In a right triangle, the hypotenuse is 13 cm and one leg is 5 cm. Find the other leg in cm.",
+   "answer": 12.0,
+   "tolerance": 0.001,
+   "explanationMm": "Pythagoras အရ အခြားဘက်=√(13²−5²)=√144=12 cm ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-015",
+   "chapterId": "trigonometry",
+   "topic": "identity",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Simplify sin²θ + cos²θ.",
+   "options": [
+    "0",
+    "2sinθcosθ",
+    "1",
+    "tanθ"
+   ],
+   "answer": 2,
+   "explanationMm": "အခြေခံ identity အရ sin²θ+cos²θ အမြဲ 1 ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-016",
+   "chapterId": "trigonometry",
+   "topic": "trig signs",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: cos 120° is positive.",
+   "answer": false,
+   "explanationMm": "120° က ဒုတိယ quadrant မှာရှိပြီး အဲဒီမှာ cos အနှုတ်ဖြစ်လို့ မှားပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-017",
+   "chapterId": "trigonometry",
+   "topic": "angle of elevation",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A ladder leans so its top is 6 m high and its foot is 8 m from the wall. Find tan of the angle at the foot.",
+   "answer": 0.75,
+   "tolerance": 0.001,
+   "explanationMm": "tan = မျက်နှာချင်းဆိုင်/ကပ်လျက် = 6/8 = 0.75 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-018",
+   "chapterId": "trigonometry",
+   "topic": "radians",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "180 degrees equals ____ radians. (Give the symbol form.)",
+   "answer": "π",
+   "acceptedVariants": [
+    "pi",
+    "3.14159"
+   ],
+   "explanationMm": "π radians = 180° ဆိုတဲ့ အဓိပ္ပါယ်ဖွင့်ဆိုချက်အရ အဖြေက π ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-019",
+   "chapterId": "trigonometry",
+   "topic": "sine rule",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "In triangle ABC, a=10, A=30°, B=90°. Using the sine rule, find b.",
+   "options": [
+    "5",
+    "10√3",
+    "15",
+    "20"
+   ],
+   "answer": 3,
+   "explanationMm": "b/sin90°=10/sin30°=10/(1/2)=20 ဖြစ်လို့ b=20 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-020",
+   "chapterId": "trigonometry",
+   "topic": "trig equations",
+   "difficulty": 3,
+   "type": "mcq_multi",
+   "prompt": "Which angles θ with 0° ≤ θ < 360° satisfy sin θ = 1/2? Select all that apply.",
+   "options": [
+    "30°",
+    "150°",
+    "210°",
+    "330°"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanationMm": "sin အပေါင်းဖြစ်တဲ့ quadrant I နဲ့ II မှာ 30° နဲ့ 180−30=150° ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-021",
+   "chapterId": "trigonometry",
+   "topic": "cosine rule",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "Two sides of a triangle are 5 and 7 with included angle 60°. Find the square of the opposite side.",
+   "answer": 39.0,
+   "tolerance": 0.001,
+   "explanationMm": "cosine rule: c²=25+49−2(5)(7)(1/2)=74−35=39 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-022",
+   "chapterId": "trigonometry",
+   "topic": "height problem",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "From a point 40 m from the base of a tower, the angle of elevation of the top is 35°. Estimate the tower's height, showing your working. (tan 35° ≈ 0.70)",
+   "modelAnswer": "tan(35°) = height/40, so height = 40 × tan35° ≈ 40 × 0.70 = 28 m (approximately).",
+   "rubric": [
+    "Draws/labels right triangle with 40 m adjacent (1 mark)",
+    "Uses tan = opposite/adjacent correctly (1 mark)",
+    "Substitutes height = 40 tan35° (1 mark)",
+    "Gives ≈28 m with unit and approximation noted (1 mark)"
+   ],
+   "explanationMm": "မျှော်စင်အမြင့်ကို opposite၊ 40 m ကို adjacent ထားပြီး tan35°=အမြင့်/40 ရေးပါ။ အမြင့်=40×0.70≈28 m ရပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-023",
+   "chapterId": "calculus",
+   "topic": "derivative power rule",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Differentiate y = x³.",
+   "options": [
+    "3x²",
+    "x²",
+    "3x",
+    "x⁴/4"
+   ],
+   "answer": 0,
+   "explanationMm": "power rule: exponent 3 ကို ရှေ့ချပြီး 1 လျှော့ရင် 3x² ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-024",
+   "chapterId": "calculus",
+   "topic": "gradient at a point",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "For y = x² − 4x, find dy/dx at x = 3.",
+   "answer": 2.0,
+   "tolerance": 0.001,
+   "explanationMm": "dy/dx=2x−4 ဖြစ်ပြီး x=3 ထည့်ရင် 6−4=2 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-025",
+   "chapterId": "calculus",
+   "topic": "integration",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "∫ 6x² dx = ?",
+   "options": [
+    "6x³ + c",
+    "2x³ + c",
+    "12x + c",
+    "2x² + c"
+   ],
+   "answer": 1,
+   "explanationMm": "exponent ကို 1 တိုးပြီး အသစ် exponent 3 နဲ့ စားရင် 6x³/3=2x³၊ +c မမေ့ပါနဲ့။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-026",
+   "chapterId": "calculus",
+   "topic": "stationary points",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: at a stationary point, dy/dx = 0.",
+   "answer": true,
+   "explanationMm": "stationary point ဆိုတာ gradient သုညဖြစ်တဲ့ အမှတ်မို့ မှန်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-027",
+   "chapterId": "calculus",
+   "topic": "chain rule",
+   "difficulty": 3,
+   "type": "fill_blank",
+   "prompt": "If y = (2x+1)³ then dy/dx = ____(2x+1)². (Give the coefficient.)",
+   "answer": "6",
+   "acceptedVariants": [
+    "six"
+   ],
+   "explanationMm": "chain rule: 3(2x+1)² × အတွင်း derivative 2 = 6(2x+1)² ဖြစ်လို့ coefficient က 6 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-028",
+   "chapterId": "calculus",
+   "topic": "definite integral",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Evaluate ∫₀² 3x² dx.",
+   "answer": 8.0,
+   "tolerance": 0.001,
+   "explanationMm": "∫3x²dx=x³ ဖြစ်လို့ 0 ကနေ 2 အထိ 8−0=8 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-029",
+   "chapterId": "calculus",
+   "topic": "product rule",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Differentiate y = x·sin x.",
+   "options": [
+    "x cos x",
+    "cos x",
+    "sin x + x cos x",
+    "sin x − x cos x"
+   ],
+   "answer": 2,
+   "explanationMm": "product rule: 1·sinx + x·cosx = sinx + xcosx ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-030",
+   "chapterId": "calculus",
+   "topic": "second derivative",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "If y = x⁴, what is d²y/dx²?",
+   "options": [
+    "4x³",
+    "12x",
+    "24x",
+    "12x²"
+   ],
+   "answer": 3,
+   "explanationMm": "dy/dx=4x³၊ ထပ်ခွဲရင် 12x² ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-031",
+   "chapterId": "calculus",
+   "topic": "area under curve",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "Find the area under y = x from x=0 to x=4.",
+   "answer": 8.0,
+   "tolerance": 0.001,
+   "explanationMm": "ဧရိယာ=∫₀⁴x dx=[x²/2]₀⁴=16/2=8 စတုရန်း unit ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-032",
+   "chapterId": "calculus",
+   "topic": "derivatives matching",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each function with its derivative.",
+   "pairs": [
+    [
+     "x⁵",
+     "5x⁴"
+    ],
+    [
+     "sin x",
+     "cos x"
+    ],
+    [
+     "eˣ",
+     "eˣ"
+    ],
+    [
+     "ln x",
+     "1/x"
+    ]
+   ],
+   "explanationMm": "power rule အရ x⁵→5x⁴၊ sinx→cosx၊ eˣ က မပြောင်းဘဲ၊ lnx→1/x ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-033",
+   "chapterId": "calculus",
+   "topic": "optimisation",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "A farmer has 60 m of fence for three sides of a rectangular pen against a wall. If the side parallel to the wall is x m, show the area is A = x(30 − x/2) and find the maximum area.",
+   "modelAnswer": "The two sides perpendicular to the wall total 60−x, so each is (60−x)/2 = 30−x/2. Area A = x(30−x/2)=30x−x²/2. dA/dx=30−x=0 gives x=30. d²A/dx²=−1<0 so maximum. Each perpendicular side is 15 m, maximum area = 30×15=450 m².",
+   "rubric": [
+    "Finds perpendicular side (60−x)/2 (1 mark)",
+    "Forms A=30x−x²/2 (1 mark)",
+    "Differentiates and sets dA/dx=0 to get x=30 (1 mark)",
+    "Justifies maximum (second derivative or sign change) (1 mark)",
+    "States maximum area 450 m² (1 mark)"
+   ],
+   "explanationMm": "နံရံနဲ့ ထောင့်မှန်ဘက်နှစ်ဖက် စုစုပေါင်း 60−x ဖြစ်လို့ တစ်ဖက်စီ 30−x/2 ပါ။ A=30x−x²/2 ကို differentiate လုပ်ပြီး သုညထားရင် x=30၊ အများဆုံးဧရိယာ 450 m² ရပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-034",
+   "chapterId": "calculus",
+   "topic": "differentiation steps",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "Put these steps for finding a tangent's equation in the correct order.",
+   "options": [
+    "Substitute x into dy/dx to get gradient m",
+    "Differentiate y to get dy/dx",
+    "Use y − y₁ = m(x − x₁)",
+    "Find the point (x₁, y₁) on the curve"
+   ],
+   "answer": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "explanationMm": "အရင် differentiate လုပ်ပါ၊ ပြီးရင် အမှတ်ရှာ၊ gradient ထည့်၊ နောက်ဆုံး tangent ညီမျှခြင်းပုံစံ သုံးရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-035",
+   "chapterId": "vectors-matrices",
+   "topic": "vector magnitude",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Find |v| for v = (3, 4).",
+   "options": [
+    "5",
+    "7",
+    "25",
+    "12"
+   ],
+   "answer": 0,
+   "explanationMm": "|v|=√(3²+4²)=√25=5 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-036",
+   "chapterId": "vectors-matrices",
+   "topic": "dot product",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Find (2, −1) · (3, 4).",
+   "answer": 2.0,
+   "tolerance": 0.001,
+   "explanationMm": "dot product = 2×3 + (−1)×4 = 6−4 = 2 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-037",
+   "chapterId": "vectors-matrices",
+   "topic": "matrix determinant",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Find the determinant of [[2,1],[3,4]].",
+   "options": [
+    "11",
+    "5",
+    "8",
+    "−5"
+   ],
+   "answer": 1,
+   "explanationMm": "det=2×4−1×3=8−3=5 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-038",
+   "chapterId": "vectors-matrices",
+   "topic": "perpendicular vectors",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: if a·b = 0 (a, b non-zero), then a and b are perpendicular.",
+   "answer": true,
+   "explanationMm": "dot product သုညဖြစ်ရင် ကြားထောင့် 90° ဖြစ်လို့ ထောင့်မှန်ကျပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-039",
+   "chapterId": "vectors-matrices",
+   "topic": "matrix order",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "A matrix with 2 rows and 3 columns has order ____. (Write as e.g. 2x3)",
+   "answer": "2x3",
+   "acceptedVariants": [
+    "2×3",
+    "2 by 3"
+   ],
+   "explanationMm": "order ကို row × column ပုံစံ ရေးရလို့ 2x3 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-040",
+   "chapterId": "vectors-matrices",
+   "topic": "vector addition",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "If a=(1,5) and b=(4,−2), find the y-component of a+b.",
+   "answer": 3.0,
+   "tolerance": 0.001,
+   "explanationMm": "y component တွေ ပေါင်းရင် 5+(−2)=3 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-041",
+   "chapterId": "vectors-matrices",
+   "topic": "inverse matrix",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Which matrix is the inverse of [[1,0],[0,2]]?",
+   "options": [
+    "[[1,0],[0,−2]]",
+    "[[-1,0],[0,2]]",
+    "[[1,0],[0,1/2]]",
+    "[[2,0],[0,1]]"
+   ],
+   "answer": 2,
+   "explanationMm": "diagonal matrix ရဲ့ inverse က diagonal တန်ဖိုးတွေရဲ့ reciprocal ဖြစ်လို့ 1 နဲ့ 1/2 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-042",
+   "chapterId": "vectors-matrices",
+   "topic": "unit vectors",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which of the following are unit vectors? Select all that apply.",
+   "options": [
+    "(1, 0)",
+    "(3/5, 4/5)",
+    "(1, 1)",
+    "(0, −1)"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "explanationMm": "magnitude 1 ဖြစ်တာတွေက (1,0)၊ (3/5,4/5) (√(9/25+16/25)=1) နဲ့ (0,−1) ပါ။ (1,1) က √2 ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-043",
+   "chapterId": "vectors-matrices",
+   "topic": "scalar multiple",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "If v=(−2,6), find the x-component of −3v.",
+   "answer": 6.0,
+   "tolerance": 0.001,
+   "explanationMm": "−3×(−2)=6 ဖြစ်လို့ x-component က 6 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-044",
+   "chapterId": "vectors-matrices",
+   "topic": "vector geometry",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Points A(1,2) and B(7,10). Find the midpoint of AB and the distance AB, showing working.",
+   "modelAnswer": "Midpoint = ((1+7)/2, (2+10)/2) = (4, 6). AB vector = (6, 8), so distance = √(36+64)=√100=10 units.",
+   "rubric": [
+    "Uses midpoint formula correctly (1 mark)",
+    "Midpoint (4,6) (1 mark)",
+    "Finds differences 6 and 8 (1 mark)",
+    "Distance 10 units (1 mark)"
+   ],
+   "explanationMm": "midpoint က coordinate ပျမ်းမျှ (4,6) ပါ။ အကွာအဝေးအတွက် ကွာခြားချက် 6 နဲ့ 8 ကို Pythagoras သုံးရင် √(36+64)=10 ရပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-045",
+   "chapterId": "probability-statistics",
+   "topic": "simple probability",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "A fair coin is tossed. What is P(heads)?",
+   "options": [
+    "1/4",
+    "1",
+    "0",
+    "1/2"
+   ],
+   "answer": 3,
+   "explanationMm": "ရလဒ် 2 မျိုးထဲက heads 1 မျိုးမို့ 1/2 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-046",
+   "chapterId": "probability-statistics",
+   "topic": "mean",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "Find the mean of 4, 7, 9, 10, 10.",
+   "answer": 8.0,
+   "tolerance": 0.001,
+   "explanationMm": "ပေါင်းလဒ် 40 ကို အရေအတွက် 5 နဲ့စားရင် mean=8 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-047",
+   "chapterId": "probability-statistics",
+   "topic": "median",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Find the median of 3, 8, 5, 12, 7.",
+   "options": [
+    "7",
+    "5",
+    "8",
+    "12"
+   ],
+   "answer": 0,
+   "explanationMm": "အစဉ်လိုက်စီရင် 3,5,7,8,12 ဖြစ်ပြီး အလယ်တန်ဖိုး 7 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-048",
+   "chapterId": "probability-statistics",
+   "topic": "probability range",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: a probability can be 1.2.",
+   "answer": false,
+   "explanationMm": "probability က 0 နဲ့ 1 ကြားမှာပဲ ရှိရလို့ 1.2 မဖြစ်နိုင်ပါဘူး။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-049",
+   "chapterId": "probability-statistics",
+   "topic": "combined events",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A bag has 3 red and 5 blue balls. One ball is drawn at random. Find P(red) as a decimal.",
+   "answer": 0.375,
+   "tolerance": 0.001,
+   "explanationMm": "စုစုပေါင်း 8 လုံးထဲက အနီ 3 လုံးမို့ 3/8=0.375 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-050",
+   "chapterId": "probability-statistics",
+   "topic": "mode",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "The most frequent value in a data set is called the ____.",
+   "answer": "mode",
+   "acceptedVariants": [
+    "Mode"
+   ],
+   "explanationMm": "အကြိမ်အများဆုံးပေါ်တဲ့ တန်ဖိုးကို mode လို့ ခေါ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-051",
+   "chapterId": "probability-statistics",
+   "topic": "independent events",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Two fair dice are rolled. What is P(both show 6)?",
+   "options": [
+    "1/6",
+    "1/36",
+    "1/12",
+    "2/6"
+   ],
+   "answer": 1,
+   "explanationMm": "independent ဖြစ်လို့ (1/6)×(1/6)=1/36 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-052",
+   "chapterId": "probability-statistics",
+   "topic": "range",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "Find the range of 15, 22, 9, 30, 18.",
+   "answer": 21.0,
+   "tolerance": 0.001,
+   "explanationMm": "range=အကြီးဆုံး−အငယ်ဆုံး=30−9=21 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-053",
+   "chapterId": "probability-statistics",
+   "topic": "data measures",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which measures are measures of central tendency? Select all that apply.",
+   "options": [
+    "mean",
+    "median",
+    "range",
+    "mode"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "explanationMm": "mean၊ median၊ mode က အလယ်ဗဟိုတိုင်းတာမှုတွေပါ။ range က ပြန့်ကျဲမှု တိုင်းတာမှုဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-054",
+   "chapterId": "probability-statistics",
+   "topic": "expected value",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "A game pays 100 kyat with probability 0.2, 50 kyat with probability 0.3, and nothing otherwise. Find the expected payout and explain what it means.",
+   "modelAnswer": "E = 100(0.2)+50(0.3)+0(0.5)=20+15=35 kyat. Over many games, the average payout per game tends towards 35 kyat; a single game pays 0, 50 or 100, never exactly 35.",
+   "rubric": [
+    "Multiplies each payout by its probability (1 mark)",
+    "Sums to 35 kyat (1 mark)",
+    "Explains long-run average meaning (1 mark)",
+    "Notes single game cannot pay 35 (1 mark)"
+   ],
+   "explanationMm": "expected value = တန်ဖိုး×probability ပေါင်းလဒ်ပါ။ 100(0.2)+50(0.3)=35 kyat ရပြီး ဒါက ရေရှည်ပျမ်းမျှဖြစ်ပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-055",
+   "chapterId": "geometry",
+   "topic": "circle area",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Find the area of a circle of radius 7 cm. (π ≈ 22/7)",
+   "options": [
+    "44 cm²",
+    "49 cm²",
+    "154 cm²",
+    "308 cm²"
+   ],
+   "answer": 2,
+   "explanationMm": "A=πr²=(22/7)×49=154 cm² ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-056",
+   "chapterId": "geometry",
+   "topic": "triangle angles",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "Two angles of a triangle are 55° and 65°. Find the third angle in degrees.",
+   "answer": 60.0,
+   "tolerance": 0.001,
+   "explanationMm": "တြိဂံထောင့်ပေါင်းလဒ် 180° ဖြစ်လို့ 180−55−65=60° ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-057",
+   "chapterId": "geometry",
+   "topic": "similar triangles",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Two similar triangles have sides in ratio 2:3. What is the ratio of their areas?",
+   "options": [
+    "2:3",
+    "8:27",
+    "6:9",
+    "4:9"
+   ],
+   "answer": 3,
+   "explanationMm": "ဧရိယာအချိုးက ဘက်အချိုးရဲ့ စတုရန်းဖြစ်လို့ 4:9 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-058",
+   "chapterId": "geometry",
+   "topic": "parallel lines",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: alternate angles formed by parallel lines are equal.",
+   "answer": true,
+   "explanationMm": "parallel line တွေမှာ alternate angle တွေ တူညီပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-059",
+   "chapterId": "geometry",
+   "topic": "rectangle perimeter",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "A rectangle is 9 cm by 4 cm. Find its perimeter in cm.",
+   "answer": 26.0,
+   "tolerance": 0.001,
+   "explanationMm": "perimeter=2(9+4)=26 cm ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-060",
+   "chapterId": "geometry",
+   "topic": "circle theorem",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "The angle in a semicircle is ____ degrees.",
+   "answer": "90",
+   "acceptedVariants": [
+    "90°",
+    "ninety"
+   ],
+   "explanationMm": "semicircle ထဲက ထောင့်က ထောင့်မှန် 90° ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-061",
+   "chapterId": "geometry",
+   "topic": "coordinate gradient",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Find the gradient of the line through (1,2) and (4,11).",
+   "options": [
+    "3",
+    "1/3",
+    "9",
+    "13/5"
+   ],
+   "answer": 0,
+   "explanationMm": "gradient=(11−2)/(4−1)=9/3=3 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-062",
+   "chapterId": "geometry",
+   "topic": "passage geometry",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "How many litres of water does the tank hold when full? (1 m³ = 1000 litres)",
+   "options": [
+    "600 litres",
+    "6000 litres",
+    "12000 litres",
+    "60 litres"
+   ],
+   "answer": 1,
+   "passage": "A school water tank is a cuboid 2 m long, 1.5 m wide and 2 m high.",
+   "explanationMm": "volume=2×1.5×2=6 m³ ဖြစ်ပြီး 6×1000=6000 litres ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-063",
+   "chapterId": "geometry",
+   "topic": "cylinder volume",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "A cylinder has radius 3 cm and height 10 cm. Find its volume in cm³ using π≈3.14.",
+   "answer": 282.6,
+   "tolerance": 0.1,
+   "explanationMm": "V=πr²h=3.14×9×10=282.6 cm³ ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-064",
+   "chapterId": "geometry",
+   "topic": "circle theorem proof",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Prove that the angle at the centre of a circle is twice the angle at the circumference subtended by the same arc. You may describe a diagram in words.",
+   "modelAnswer": "Let O be centre, A and B on circle, C on circumference. Join CO and extend to D. OA=OC so triangle OAC is isosceles: angle OAC=OCA, so exterior angle AOD=2×OCA. Similarly BOD=2×OCB. Adding: angle AOB=AOD+BOD=2(OCA+OCB)=2×ACB. (Subtraction case similar.)",
+   "rubric": [
+    "States OA=OC=OB radii, isosceles triangles (1 mark)",
+    "Uses exterior angle = sum of opposite interiors (1 mark)",
+    "Derives AOD=2·OCA and BOD=2·OCB (1 mark)",
+    "Adds to conclude centre angle = 2 × circumference angle (1 mark)"
+   ],
+   "explanationMm": "အချင်းဝက်တွေ တူလို့ isosceles တြိဂံတွေ ဖြစ်ပါတယ်။ exterior angle စည်းမျဉ်းသုံးပြီး နှစ်ခုပေါင်းရင် ဗဟိုထောင့်က circumference ထောင့်ရဲ့ နှစ်ဆဖြစ်ကြောင်း ရပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-065",
+   "chapterId": "algebra-functions",
+   "topic": "quadratic roots",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "If x² − 9x + 20 = 0, what is the smaller root?",
+   "options": [
+    "4",
+    "5",
+    "20",
+    "−4"
+   ],
+   "answer": 0,
+   "explanationMm": "အချက်ခွဲရင် (x−4)(x−5)=0 ဖြစ်လို့ root တွေက 4 နဲ့ 5 ပါ။ ငယ်တာက 4 ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-066",
+   "chapterId": "algebra-functions",
+   "topic": "logarithms",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Evaluate log₃ 81 − log₃ 3.",
+   "answer": 3.0,
+   "tolerance": 0.01,
+   "explanationMm": "log₃81=4 ဖြစ်ပြီး log₃3=1 ပါ။ ဒါကြောင့် 4−1=3 ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-067",
+   "chapterId": "algebra-functions",
+   "topic": "function value",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "For f(x) = x³ − 2x, find f(−2).",
+   "answer": -4.0,
+   "tolerance": 0.01,
+   "explanationMm": "x=−2 ထည့်ရင် (−2)³−2(−2)=−8+4=−4 ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-068",
+   "chapterId": "algebra-functions",
+   "topic": "inequalities",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Solve 2x − 3 > 7.",
+   "options": [
+    "x > 2",
+    "x > 5",
+    "x < 5",
+    "x > 10"
+   ],
+   "answer": 1,
+   "explanationMm": "နှစ်ဖက်လုံး 3 ပေါင်းရင် 2x>10 ရပြီး 2 နဲ့စားရင် x>5 ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-069",
+   "chapterId": "algebra-functions",
+   "topic": "exponent laws",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: (x + 2)² = x² + 4 for all real x.",
+   "answer": false,
+   "explanationMm": "(x+2)² ကို ဖြန့်ရင် x²+4x+4 ရပါတယ်။ အလယ် term 4x ကျန်သေးလို့ မှားပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-070",
+   "chapterId": "algebra-functions",
+   "topic": "geometric sequence",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "The geometric sequence 2, 6, 18, 54, … has common ratio ____.",
+   "answer": "3",
+   "acceptedVariants": [
+    "three"
+   ],
+   "explanationMm": "နောက်အပုဒ်ကို ရှေ့အပုဒ်နဲ့စားရင် 6/2=3 ဖြစ်ပြီး common ratio က 3 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-071",
+   "chapterId": "algebra-functions",
+   "topic": "arithmetic series",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Find the sum of the first 10 terms of 4, 7, 10, 13, …",
+   "answer": 175.0,
+   "tolerance": 0.01,
+   "explanationMm": "a=4၊ d=3၊ n=10 ဖြစ်လို့ S=10/2×(8+27)=5×35=175 ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-072",
+   "chapterId": "algebra-functions",
+   "topic": "factorisation",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which of the following are factors of x² + 5x + 6? Select all that apply.",
+   "options": [
+    "x + 2",
+    "x − 2",
+    "x + 3",
+    "x − 3"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanationMm": "x²+5x+6=(x+2)(x+3) ဖြစ်လို့ factor တွေက x+2 နဲ့ x+3 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-073",
+   "chapterId": "algebra-functions",
+   "topic": "simultaneous equations",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "If 3x + y = 17 and x + y = 9, find x.",
+   "answer": 4.0,
+   "tolerance": 0.01,
+   "explanationMm": "ညီမျှခြင်းနှစ်ခု နှုတ်ရင် 2x=8 ရပြီး x=4 ဖြစ်ပါတယ်။ စစ်ရင် y=5 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-074",
+   "chapterId": "algebra-functions",
+   "topic": "quadratic modelling",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Two positive numbers differ by 4 and their product is 45. Find the numbers, showing your working.",
+   "modelAnswer": "Let the smaller number be x; the larger is x+4. Then x(x+4)=45, so x²+4x−45=0, (x+9)(x−5)=0. x is positive, so x=5 and the larger number is 9. Check: 9−5=4 and 5×9=45.",
+   "rubric": [
+    "Sets up x and x+4 (1 mark)",
+    "Forms x(x+4)=45 and rearranges (1 mark)",
+    "Factorises correctly (1 mark)",
+    "Rejects x=−9 as not positive (1 mark)",
+    "States 5 and 9 with a check (1 mark)"
+   ],
+   "explanationMm": "ငယ်တဲ့ကိန်းကို x လို့ထားပြီး ကြီးတာက x+4 ပါ။ x(x+4)=45 ကနေ x=5 ရပြီး ကိန်းနှစ်ခုက 5 နဲ့ 9 ဖြစ်ပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-075",
+   "chapterId": "trigonometry",
+   "topic": "exact values",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "What is sin 60°?",
+   "options": [
+    "1/2",
+    "1/√2",
+    "√3/2",
+    "√3"
+   ],
+   "answer": 2,
+   "explanationMm": "အထူး triangle တန်ဖိုးအရ sin60°=√3/2 ဖြစ်ပါတယ်။ cos30° နဲ့လည်း တူပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-076",
+   "chapterId": "trigonometry",
+   "topic": "exact values",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "Find cos 180°.",
+   "answer": -1.0,
+   "tolerance": 0.01,
+   "explanationMm": "unit circle ပေါ်မှာ 180° အမှတ်ရဲ့ x-coordinate က −1 ဖြစ်လို့ cos180°=−1 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-077",
+   "chapterId": "trigonometry",
+   "topic": "right triangle",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A right triangle has opposite side 9 cm and adjacent side 12 cm to angle θ. Find tan θ.",
+   "options": [
+    "1.33",
+    "0.60",
+    "15.00",
+    "0.75"
+   ],
+   "answer": 3,
+   "explanationMm": "tanθ=opposite/adjacent=9/12=0.75 ဖြစ်ပါတယ်။ hypotenuse က 15 cm ဖြစ်တာ သတိပြုပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-078",
+   "chapterId": "trigonometry",
+   "topic": "pythagoras",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A right triangle has legs 9 cm and 12 cm. Find the hypotenuse in cm.",
+   "answer": 15.0,
+   "tolerance": 0.01,
+   "explanationMm": "Pythagoras အရ hypotenuse²=9²+12²=81+144=225 ဖြစ်လို့ hypotenuse=15 cm ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-079",
+   "chapterId": "trigonometry",
+   "topic": "angle of elevation",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "From a point 30 m from a building, the angle of elevation of its top is 45°. Find the building height in m. (tan 45° = 1)",
+   "answer": 30.0,
+   "tolerance": 0.01,
+   "explanationMm": "height/30=tan45°=1 ဖြစ်လို့ height=30×1=30 m ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-080",
+   "chapterId": "trigonometry",
+   "topic": "sine rule",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "In triangle ABC, a=8 cm, A=30° and B=90°. Using the sine rule, find b in cm.",
+   "options": [
+    "16 cm",
+    "4 cm",
+    "8 cm",
+    "13.9 cm"
+   ],
+   "answer": 0,
+   "explanationMm": "sine rule အရ b/sin90°=8/sin30°=8/0.5=16 ဖြစ်လို့ b=16 cm ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-081",
+   "chapterId": "trigonometry",
+   "topic": "cosine rule",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "Two sides of a triangle are 6 cm and 8 cm with included angle 90°. Find the square of the opposite side in cm².",
+   "answer": 100.0,
+   "tolerance": 0.01,
+   "explanationMm": "cosine rule အရ c²=6²+8²−2(6)(8)cos90°=36+64−0=100 cm² ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-082",
+   "chapterId": "trigonometry",
+   "topic": "trig signs",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: sin 150° is positive.",
+   "answer": true,
+   "explanationMm": "150° က second quadrant မှာရှိပြီး အဲဒီမှာ sine က အပေါင်းဖြစ်လို့ မှန်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-083",
+   "chapterId": "trigonometry",
+   "topic": "radians",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "90 degrees equals ____ radians. (Give the symbol form, e.g. π/4.)",
+   "answer": "π/2",
+   "acceptedVariants": [
+    "pi/2",
+    "π/2 radians"
+   ],
+   "explanationMm": "180°=π radians ဖြစ်လို့ 90° က တစ်ဝက်ဖြစ်တဲ့ π/2 radians ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-084",
+   "chapterId": "trigonometry",
+   "topic": "trig identity",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Prove that (sin θ)/(1 − cos θ) = (1 + cos θ)/(sin θ), stating where the identity is undefined.",
+   "modelAnswer": "Cross-multiplying, it is enough to show sin²θ=(1−cosθ)(1+cosθ)=1−cos²θ, which is true since sin²θ+cos²θ=1. Alternatively multiply numerator and denominator of the left side by (1+cosθ): sinθ(1+cosθ)/(1−cos²θ)=sinθ(1+cosθ)/sin²θ=(1+cosθ)/sinθ. Undefined when sinθ=0 or cosθ=1, i.e. θ is a multiple of 180°.",
+   "rubric": [
+    "Uses sin²θ+cos²θ=1 (1 mark)",
+    "Shows (1−cosθ)(1+cosθ)=1−cos²θ (1 mark)",
+    "Completes a valid algebraic route (1 mark)",
+    "States undefined when sinθ=0 / θ multiple of 180° (1 mark)"
+   ],
+   "explanationMm": "sin²θ+cos²θ=1 ကို သုံးပြီး (1−cosθ)(1+cosθ)=1−cos²θ=sin²θ လို့ ပြရပါတယ်။ sinθ=0 ဖြစ်တဲ့နေရာမှာ undefined ပါ။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-085",
+   "chapterId": "calculus",
+   "topic": "derivative power rule",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Differentiate y = 4x³ − 5x.",
+   "options": [
+    "12x² − 5x",
+    "12x² − 5",
+    "4x² − 5",
+    "12x³ − 5"
+   ],
+   "answer": 1,
+   "explanationMm": "power rule အရ 4x³→12x² ဖြစ်ပြီး −5x→−5 ပါ။ ဒါကြောင့် 12x²−5 ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-086",
+   "chapterId": "calculus",
+   "topic": "gradient at a point",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "For y = x³ − 3x, find dy/dx at x = 2.",
+   "answer": 9.0,
+   "tolerance": 0.01,
+   "explanationMm": "dy/dx=3x²−3 ဖြစ်ပြီး x=2 ထည့်ရင် 3(4)−3=9 ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-087",
+   "chapterId": "calculus",
+   "topic": "integration",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "∫ 8x³ dx = ?",
+   "options": [
+    "8x⁴ + c",
+    "24x² + c",
+    "2x⁴ + c",
+    "2x³ + c"
+   ],
+   "answer": 2,
+   "explanationMm": "power ကို 1 တိုးပြီး power အသစ်နဲ့စားရင် 8x⁴/4=2x⁴ ဖြစ်ပြီး +c ထည့်ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-088",
+   "chapterId": "calculus",
+   "topic": "stationary points",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: every stationary point of a curve is a maximum point.",
+   "answer": false,
+   "explanationMm": "stationary point က maximum၊ minimum သို့မဟုတ် point of inflexion ဖြစ်နိုင်လို့ မှားပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-089",
+   "chapterId": "calculus",
+   "topic": "chain rule",
+   "difficulty": 3,
+   "type": "fill_blank",
+   "prompt": "If y = (3x − 1)⁴ then dy/dx = ____(3x − 1)³. (Give the coefficient.)",
+   "answer": "12",
+   "acceptedVariants": [
+    "twelve"
+   ],
+   "explanationMm": "chain rule အရ 4(3x−1)³×3=12(3x−1)³ ဖြစ်လို့ coefficient က 12 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-090",
+   "chapterId": "calculus",
+   "topic": "definite integral",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Evaluate ∫₁³ 2x dx.",
+   "answer": 8.0,
+   "tolerance": 0.01,
+   "explanationMm": "∫2x dx=x² ဖြစ်လို့ [x²]₁³=9−1=8 ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-091",
+   "chapterId": "calculus",
+   "topic": "product rule",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Differentiate y = x²·cos x.",
+   "options": [
+    "2x cos x + x² sin x",
+    "−2x sin x",
+    "2x − sin x",
+    "2x cos x − x² sin x"
+   ],
+   "answer": 3,
+   "explanationMm": "product rule အရ 2x·cosx+x²·(−sinx)=2x cosx−x² sinx ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-092",
+   "chapterId": "calculus",
+   "topic": "second derivative",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "If y = 2x⁴, find d²y/dx² at x = 1.",
+   "answer": 48.0,
+   "tolerance": 0.01,
+   "explanationMm": "dy/dx=8x³၊ d²y/dx²=24x² ဖြစ်ပြီး x=1 မှာ 24 ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-093",
+   "chapterId": "calculus",
+   "topic": "integrals matching",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each function with an integral of it (ignoring +c).",
+   "pairs": [
+    [
+     "x⁴",
+     "x⁵/5"
+    ],
+    [
+     "cos x",
+     "sin x"
+    ],
+    [
+     "eˣ",
+     "eˣ"
+    ],
+    [
+     "1/x",
+     "ln|x|"
+    ]
+   ],
+   "explanationMm": "power rule ပြောင်းပြန်အရ x⁴→x⁵/5၊ cosx→sinx၊ eˣ က မပြောင်းဘဲ၊ 1/x→ln|x| ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-094",
+   "chapterId": "calculus",
+   "topic": "optimisation",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "A rectangle has perimeter 40 cm. If its length is x cm, show its area is A = x(20 − x) and find the maximum area.",
+   "modelAnswer": "Width = (40−2x)/2 = 20−x cm, so A=x(20−x)=20x−x². dA/dx=20−2x=0 gives x=10 cm; d²A/dx²=−2<0 so this is a maximum. Width is also 10 cm (a square) and maximum area =10×10=100 cm².",
+   "rubric": [
+    "Finds width 20−x cm (1 mark)",
+    "Forms A=x(20−x) (1 mark)",
+    "Differentiates and sets dA/dx=0 to get x=10 (1 mark)",
+    "Confirms maximum (second derivative or sign) (1 mark)",
+    "Maximum area 100 cm² with units (1 mark)"
+   ],
+   "explanationMm": "အနံက 20−x cm ဖြစ်လို့ A=x(20−x) ပါ။ dA/dx=20−2x=0 ကနေ x=10 ရပြီး အများဆုံးဧရိယာက 100 cm² ဖြစ်ပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-095",
+   "chapterId": "vectors-matrices",
+   "topic": "vector magnitude",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Find |v| for v = (6, 8).",
+   "options": [
+    "10",
+    "14",
+    "48",
+    "100"
+   ],
+   "answer": 0,
+   "explanationMm": "|v|=√(6²+8²)=√100=10 ဖြစ်ပါတယ်။ 100 က square တန်ဖိုးပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-096",
+   "chapterId": "vectors-matrices",
+   "topic": "dot product",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Find (3, −2) · (4, 5).",
+   "answer": 2.0,
+   "tolerance": 0.01,
+   "explanationMm": "component ချင်း မြှောက်ပေါင်းရင် 3(4)+(−2)(5)=12−10=2 ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-097",
+   "chapterId": "vectors-matrices",
+   "topic": "matrix determinant",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Find the determinant of [[3,2],[1,4]].",
+   "options": [
+    "14",
+    "10",
+    "−10",
+    "12"
+   ],
+   "answer": 1,
+   "explanationMm": "determinant=3×4−2×1=12−2=10 ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-098",
+   "chapterId": "vectors-matrices",
+   "topic": "perpendicular vectors",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: (1, 2) and (2, −1) are perpendicular.",
+   "answer": true,
+   "explanationMm": "dot product=1(2)+2(−1)=0 ဖြစ်လို့ vector နှစ်ခု ထောင့်မှန်ကျပြီး မှန်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-099",
+   "chapterId": "vectors-matrices",
+   "topic": "matrix order",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "A matrix with 3 rows and 2 columns has order ____. (Write as e.g. 2x3.)",
+   "answer": "3x2",
+   "acceptedVariants": [
+    "3×2",
+    "3 by 2"
+   ],
+   "explanationMm": "order ကို rows×columns လို့ ရေးလို့ 3 rows၊ 2 columns ဆိုရင် 3x2 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-100",
+   "chapterId": "vectors-matrices",
+   "topic": "matrix multiplication",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "If A = [[1,2],[3,4]] and B = [[5,6],[7,8]], find the entry in row 1, column 2 of AB.",
+   "answer": 22.0,
+   "tolerance": 0.01,
+   "explanationMm": "row 1 နဲ့ column 2 ကို မြှောက်ပေါင်းရင် 1(6)+2(8)=6+16=22 ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-101",
+   "chapterId": "vectors-matrices",
+   "topic": "unit vectors",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which of these vectors have magnitude 1? Select all that apply.",
+   "options": [
+    "(1, 0)",
+    "(3, 4)",
+    "(0, −1)",
+    "(1, 1)"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanationMm": "(1,0) နဲ့ (0,−1) တို့ရဲ့ magnitude က 1 ပါ။ (3,4) က 5၊ (1,1) က √2 ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-102",
+   "chapterId": "vectors-matrices",
+   "topic": "scalar multiple",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "If v = (5, −3), find the y-component of 2v.",
+   "answer": -6.0,
+   "tolerance": 0.01,
+   "explanationMm": "2v=(10,−6) ဖြစ်လို့ y-component က −6 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-103",
+   "chapterId": "vectors-matrices",
+   "topic": "inverse matrix steps",
+   "difficulty": 3,
+   "type": "ordering",
+   "prompt": "Put these steps for finding the inverse of a 2×2 matrix in the correct order.",
+   "options": [
+    "Divide every entry by the determinant",
+    "Swap the diagonal entries a and d",
+    "Check the determinant ad − bc is not zero",
+    "Change the signs of b and c"
+   ],
+   "answer": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "explanationMm": "အရင် determinant သုည မဟုတ်တာ စစ်ပါ၊ diagonal လဲ၊ b နဲ့ c sign ပြောင်း၊ နောက်ဆုံး determinant နဲ့ စားရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-104",
+   "chapterId": "vectors-matrices",
+   "topic": "vector geometry",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Points A(2, 3) and B(8, 11). Find the midpoint of AB and the distance AB, showing working.",
+   "modelAnswer": "Midpoint = ((2+8)/2, (3+11)/2) = (5, 7). Differences: Δx=6, Δy=8, so AB=√(6²+8²)=√100=10 units.",
+   "rubric": [
+    "Averages x-coordinates (1 mark)",
+    "Averages y-coordinates, midpoint (5,7) (1 mark)",
+    "Finds Δx=6 and Δy=8 (1 mark)",
+    "Uses Pythagoras to get AB=10 units (1 mark)"
+   ],
+   "explanationMm": "midpoint က ((2+8)/2,(3+11)/2)=(5,7) ပါ။ ကွာခြားချက် 6 နဲ့ 8 ကနေ အကွာအဝေး √(36+64)=10 ရပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-105",
+   "chapterId": "probability-statistics",
+   "topic": "mean",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Find the mean of 6, 8, 10, 12, 14.",
+   "options": [
+    "7.5",
+    "50",
+    "10",
+    "18"
+   ],
+   "answer": 2,
+   "explanationMm": "ပေါင်းလဒ် 50 ကို 5 နဲ့စားရင် mean=10 ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-106",
+   "chapterId": "probability-statistics",
+   "topic": "median",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "Find the median of 9, 3, 7, 15, 11, 5.",
+   "answer": 8.0,
+   "tolerance": 0.01,
+   "explanationMm": "အစဉ်လိုက်စီရင် 3,5,7,9,11,15 ဖြစ်ပြီး အလယ်နှစ်ခု 7 နဲ့ 9 ရဲ့ ပျမ်းမျှ 8 က median ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-107",
+   "chapterId": "probability-statistics",
+   "topic": "dice probability",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Two fair dice are rolled. What is P(the total is 7)?",
+   "options": [
+    "11/36",
+    "7/36",
+    "6/12",
+    "6/36"
+   ],
+   "answer": 3,
+   "explanationMm": "ပေါင်းလဒ် 7 ရတဲ့နည်း 6 နည်းရှိပြီး စုစုပေါင်း 36 နည်းဖြစ်လို့ 6/36 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-108",
+   "chapterId": "probability-statistics",
+   "topic": "probability range",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: P(A) + P(not A) = 1 for any event A.",
+   "answer": true,
+   "explanationMm": "A ဖြစ်တာ ဒါမှမဟုတ် မဖြစ်တာ တစ်ခုခု သေချာဖြစ်လို့ ပေါင်းလဒ်က 1 ဖြစ်ပြီး မှန်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-109",
+   "chapterId": "probability-statistics",
+   "topic": "without replacement",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "A bag has 4 red and 6 blue balls. Two balls are drawn without replacement. Find P(both red) as a decimal.",
+   "answer": 0.133333,
+   "tolerance": 0.001,
+   "explanationMm": "ပထမ red က 4/10၊ ဒုတိယ red က 3/9 ပါ။ မြှောက်ရင် 12/90≈0.133 ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-110",
+   "chapterId": "probability-statistics",
+   "topic": "mode",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "In the data 2, 5, 5, 7, 9, 5, the mode is ____.",
+   "answer": "5",
+   "acceptedVariants": [
+    "five"
+   ],
+   "explanationMm": "5 က သုံးကြိမ်ပေါ်ပြီး အများဆုံးဖြစ်လို့ mode က 5 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-111",
+   "chapterId": "probability-statistics",
+   "topic": "dispersion measures",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which measures describe spread (dispersion)? Select all that apply.",
+   "options": [
+    "range",
+    "mean",
+    "standard deviation",
+    "interquartile range"
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "explanationMm": "range၊ standard deviation နဲ့ interquartile range က spread ကို ပြပါတယ်။ mean က central tendency ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-112",
+   "chapterId": "probability-statistics",
+   "topic": "range",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "Find the range of 18, 25, 11, 40, 29.",
+   "answer": 29.0,
+   "tolerance": 0.01,
+   "explanationMm": "range=အကြီးဆုံး−အငယ်ဆုံး=40−11=29 ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-113",
+   "chapterId": "probability-statistics",
+   "topic": "independent events",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A fair coin is tossed twice. What is P(two heads)?",
+   "options": [
+    "0.25",
+    "0.50",
+    "0.75",
+    "0.125"
+   ],
+   "answer": 0,
+   "explanationMm": "တစ်ကြိမ်စီ P(heads)=0.5 ဖြစ်ပြီး လွတ်လပ်လို့ 0.5×0.5=0.25 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-114",
+   "chapterId": "probability-statistics",
+   "topic": "expected value",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "A spinner game costs 200 kyat to play. You win 500 kyat with probability 0.3 and nothing otherwise. Find the expected net gain and say whether the game favours the player.",
+   "modelAnswer": "Expected winnings = 0.3×500 + 0.7×0 = 150 kyat. Expected net gain = 150 − 200 = −50 kyat per game on average, so the game favours the organiser, not the player.",
+   "rubric": [
+    "Expected winnings 0.3×500=150 kyat (1 mark)",
+    "Subtracts the 200 kyat cost (1 mark)",
+    "Expected net gain −50 kyat (1 mark)",
+    "Interprets: favours organiser over many games (1 mark)"
+   ],
+   "explanationMm": "မျှော်လင့်ရတဲ့ အနိုင်က 0.3×500=150 kyat ပါ။ ကုန်ကျစရိတ် 200 နှုတ်ရင် ပျမ်းမျှ −50 kyat ဖြစ်လို့ ကစားသူကို မသာပါဘူး။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-115",
+   "chapterId": "geometry",
+   "topic": "circle circumference",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Find the circumference of a circle of radius 7 cm. (π ≈ 22/7)",
+   "options": [
+    "154 cm",
+    "44 cm",
+    "22 cm",
+    "49 cm"
+   ],
+   "answer": 1,
+   "explanationMm": "circumference=2πr=2×(22/7)×7=44 cm ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-116",
+   "chapterId": "geometry",
+   "topic": "exterior angle",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "An exterior angle of a triangle equals 110° and one opposite interior angle is 45°. Find the other opposite interior angle in degrees.",
+   "answer": 65.0,
+   "tolerance": 0.01,
+   "explanationMm": "exterior angle က opposite interior နှစ်ခု ပေါင်းလဒ်ဖြစ်လို့ 110−45=65° ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-117",
+   "chapterId": "geometry",
+   "topic": "similar solids",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Two similar solids have lengths in ratio 1:3. What is the ratio of their volumes?",
+   "options": [
+    "1:3",
+    "1:81",
+    "1:27",
+    "1:12"
+   ],
+   "answer": 2,
+   "explanationMm": "volume ratio က length ratio ရဲ့ cube ဖြစ်လို့ 1³:3³=1:27 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-118",
+   "chapterId": "geometry",
+   "topic": "parallel lines",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: co-interior angles formed by parallel lines add to 180°.",
+   "answer": true,
+   "explanationMm": "parallel line တွေမှာ co-interior angle နှစ်ခု ပေါင်းရင် 180° ဖြစ်လို့ မှန်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-119",
+   "chapterId": "geometry",
+   "topic": "cone volume",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "A cone has radius 3 cm and height 7 cm. Find its volume in cm³ using π≈22/7.",
+   "answer": 66.0,
+   "tolerance": 0.01,
+   "explanationMm": "volume=(1/3)πr²h=(1/3)(22/7)(9)(7)=66 cm³ ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-120",
+   "chapterId": "geometry",
+   "topic": "circle theorem",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "The angle between a tangent and a radius at the point of contact is ____ degrees.",
+   "answer": "90",
+   "acceptedVariants": [
+    "ninety",
+    "90°"
+   ],
+   "explanationMm": "tangent က ထိတဲ့နေရာမှာ radius နဲ့ ထောင့်မှန်ကျလို့ 90 degrees ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-121",
+   "chapterId": "geometry",
+   "topic": "coordinate gradient",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Find the gradient of the line through (2, 3) and (6, 15).",
+   "answer": 3.0,
+   "tolerance": 0.01,
+   "explanationMm": "gradient=(15−3)/(6−2)=12/4=3 ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-122",
+   "chapterId": "geometry",
+   "topic": "cylinder surface area",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "A closed cylinder has radius 2 cm and height 5 cm. Find its total surface area in cm² using π≈3.14.",
+   "options": [
+    "62.80 cm²",
+    "125.60 cm²",
+    "75.36 cm²",
+    "87.92 cm²"
+   ],
+   "answer": 3,
+   "explanationMm": "surface area=2πr²+2πrh=2(3.14)(4)+2(3.14)(2)(5)=25.12+62.80=87.92 cm² ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-123",
+   "chapterId": "geometry",
+   "topic": "passage surface area",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What is the total surface area of the box in cm²?",
+   "options": [
+    "158 cm²",
+    "96 cm²",
+    "120 cm²",
+    "200.0 cm²"
+   ],
+   "answer": 0,
+   "passage": "A closed storage box is a cuboid 8 cm long, 5 cm wide and 3 cm high.",
+   "explanationMm": "surface area=2(8×5+8×3+5×3)=2(40+24+15)=158 cm² ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-math-124",
+   "chapterId": "geometry",
+   "topic": "pythagoras proof",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "State Pythagoras' theorem and use it to find the diagonal of a rectangle 5 cm by 12 cm, showing working.",
+   "modelAnswer": "Pythagoras' theorem: in a right-angled triangle, the square of the hypotenuse equals the sum of the squares of the other two sides. The rectangle's diagonal is the hypotenuse of a right triangle with legs 5 cm and 12 cm, so d²=5²+12²=25+144=169, giving d=13 cm.",
+   "rubric": [
+    "States theorem correctly (1 mark)",
+    "Identifies diagonal as hypotenuse (1 mark)",
+    "Writes d²=25+144=169 (1 mark)",
+    "d=13 cm with units (1 mark)"
+   ],
+   "explanationMm": "Pythagoras အရ d²=5²+12²=169 ဖြစ်လို့ diagonal က 13 cm ပါ။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  }
+ ],
+ "mocks": [
+  {
+   "id": "g12-math-mock-1",
+   "title": "Grade 12 Mathematics — Exam-Style Mock 1 (own-written)",
+   "durationMinutes": 180,
+   "questionIds": [
+    "g12-math-001",
+    "g12-math-002",
+    "g12-math-003",
+    "g12-math-004",
+    "g12-math-005",
+    "g12-math-006",
+    "g12-math-007",
+    "g12-math-008",
+    "g12-math-009",
+    "g12-math-010",
+    "g12-math-012",
+    "g12-math-013",
+    "g12-math-014",
+    "g12-math-015",
+    "g12-math-016",
+    "g12-math-017",
+    "g12-math-018",
+    "g12-math-019",
+    "g12-math-020",
+    "g12-math-021",
+    "g12-math-023",
+    "g12-math-024",
+    "g12-math-025",
+    "g12-math-026",
+    "g12-math-027",
+    "g12-math-028",
+    "g12-math-029",
+    "g12-math-030",
+    "g12-math-031",
+    "g12-math-032",
+    "g12-math-034",
+    "g12-math-035",
+    "g12-math-036",
+    "g12-math-037",
+    "g12-math-011",
+    "g12-math-022",
+    "g12-math-033",
+    "g12-math-044",
+    "g12-math-054",
+    "g12-math-064"
+   ]
+  },
+  {
+   "id": "g12-math-mock-2",
+   "title": "Grade 12 Mathematics Mock Exam 2 (own-written) — Exam-Style (own-written)",
+   "durationMinutes": 180,
+   "questionIds": [
+    "g12-math-108",
+    "g12-math-084",
+    "g12-math-116",
+    "g12-math-092",
+    "g12-math-070",
+    "g12-math-098",
+    "g12-math-114",
+    "g12-math-077",
+    "g12-math-123",
+    "g12-math-089",
+    "g12-math-069",
+    "g12-math-101",
+    "g12-math-109",
+    "g12-math-081",
+    "g12-math-124",
+    "g12-math-085",
+    "g12-math-071",
+    "g12-math-100",
+    "g12-math-111",
+    "g12-math-078",
+    "g12-math-115",
+    "g12-math-086",
+    "g12-math-073",
+    "g12-math-102",
+    "g12-math-107",
+    "g12-math-082",
+    "g12-math-117",
+    "g12-math-088",
+    "g12-math-072",
+    "g12-math-096",
+    "g12-math-112",
+    "g12-math-076",
+    "g12-math-119",
+    "g12-math-093",
+    "g12-math-066",
+    "g12-math-099",
+    "g12-math-113",
+    "g12-math-075",
+    "g12-math-122",
+    "g12-math-091"
+   ]
+  },
+  {
+   "id": "g12-math-mock-3",
+   "title": "Grade 12 Mathematics Mock Exam 3 (own-written) — Exam-Style (own-written)",
+   "durationMinutes": 180,
+   "questionIds": [
+    "g12-math-074",
+    "g12-math-043",
+    "g12-math-121",
+    "g12-math-080",
+    "g12-math-087",
+    "g12-math-052",
+    "g12-math-065",
+    "g12-math-103",
+    "g12-math-120",
+    "g12-math-083",
+    "g12-math-090",
+    "g12-math-049",
+    "g12-math-067",
+    "g12-math-040",
+    "g12-math-055",
+    "g12-math-079",
+    "g12-math-094",
+    "g12-math-110",
+    "g12-math-068",
+    "g12-math-041",
+    "g12-math-056",
+    "g12-math-050",
+    "g12-math-042",
+    "g12-math-063",
+    "g12-math-045",
+    "g12-math-097",
+    "g12-math-062",
+    "g12-math-048",
+    "g12-math-104",
+    "g12-math-057",
+    "g12-math-106",
+    "g12-math-039",
+    "g12-math-118",
+    "g12-math-051",
+    "g12-math-095",
+    "g12-math-058",
+    "g12-math-047",
+    "g12-math-038",
+    "g12-math-061",
+    "g12-math-105"
+   ]
+  }
+ ]
 }

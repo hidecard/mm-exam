@@ -1,930 +1,2031 @@
 {
-  "packId": "ged-science",
-  "track": "ged",
-  "subject": "Science",
-  "subjectMm": "သိပ္ပံ",
-  "version": 1,
-  "chapters": [
-    {
-      "id": "sci-life",
-      "title": "Life Science",
-      "titleMm": "သက်ရှိသိပ္ပံ"
-    },
-    {
-      "id": "sci-physical",
-      "title": "Physical Science",
-      "titleMm": "ရူပသိပ္ပံ"
-    },
-    {
-      "id": "sci-earth",
-      "title": "Earth and Space Science",
-      "titleMm": "ကမ္ဘာနှင့် အာကာသသိပ္ပံ"
-    },
-    {
-      "id": "sci-method",
-      "title": "Scientific Method and Data",
-      "titleMm": "သိပ္ပံနည်းလမ်းနှင့် ဒေတာ"
-    }
-  ],
-  "questions": [
-    {
-      "id": "ged-sci-001",
-      "chapterId": "sci-life",
-      "topic": "plant growth experiment",
-      "difficulty": 2,
-      "type": "passage_set",
-      "prompt": "Which conclusion is best supported by the results?",
-      "explanationMm": "A အိုးတွင်သာ ရေနှင့် နေရောင်ခြည် နှစ်မျိုးလုံး ရပြီး ကောင်းစွာ ကြီးထွားသည်။ ထို့ကြောင့် နှစ်မျိုးလုံး လိုအပ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "A student planted bean seeds in four pots. Pot A received water and sunlight, Pot B received water but no sunlight, Pot C received sunlight but no water, and Pot D received neither. After two weeks, only the seedlings in Pot A were tall and green; Pot B seedlings were pale and short, and Pots C and D did not sprout.",
-      "options": [
-        "Both water and sunlight are needed for healthy growth",
-        "Water alone is enough for healthy growth",
-        "Sunlight alone is enough for healthy growth",
-        "Seeds do not need water at all in order to sprout and grow"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "ged-sci-002",
-      "chapterId": "sci-life",
-      "topic": "enzyme data",
-      "difficulty": 3,
-      "type": "passage_set",
-      "prompt": "Why did activity nearly stop at 60°C?",
-      "explanationMm": "အပူချိန်မြင့်လွန်းသောအခါ အင်ဇိုင်းပုံသဏ္ဍာန် ပျက်စီးသွားပြီး အလုပ်မလုပ်နိုင်တော့ပါ။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "A researcher measured how fast an enzyme broke down starch at different temperatures: 10°C — slow, 25°C — medium, 37°C — fastest, 60°C — almost no activity. The enzyme came from the human body.",
-      "options": [
-        "The starch froze",
-        "The enzyme changed shape and stopped working",
-        "There was too much starch",
-        "The reaction became too fast for the researcher to measure accurately"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "ged-sci-003",
-      "chapterId": "sci-physical",
-      "topic": "insulation experiment",
-      "difficulty": 2,
-      "type": "passage_set",
-      "prompt": "Which material was the best insulator?",
-      "explanationMm": "အပူချိန် အနည်းဆုံး ကျဆင်းသော foam သည် အပူကို အကောင်းဆုံး ထိန်းထားနိုင်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "Four identical cups of hot water were wrapped in different materials. After 20 minutes, temperature drops were: no wrap 18°C, paper 14°C, cotton cloth 9°C, foam 5°C.",
-      "options": [
-        "No wrap",
-        "Paper",
-        "Foam",
-        "Cotton cloth"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "ged-sci-004",
-      "chapterId": "sci-physical",
-      "topic": "pendulum",
-      "difficulty": 3,
-      "type": "passage_set",
-      "prompt": "What relationship do the data show?",
-      "explanationMm": "ကြိုးရှည်လာသည်နှင့်အမျှ လှုပ်ရှားချိန် ကြာလာသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "A student timed a pendulum. With a 20 cm string, 10 swings took 9 seconds. With a 40 cm string, 10 swings took 13 seconds. With an 80 cm string, 10 swings took 18 seconds. The bob mass stayed the same.",
-      "options": [
-        "Longer strings swing faster",
-        "Heavier bobs always swing much more slowly than lighter bobs",
-        "String length has no effect",
-        "Longer strings take longer per swing"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "ged-sci-005",
-      "chapterId": "sci-earth",
-      "topic": "rainfall data",
-      "difficulty": 2,
-      "type": "passage_set",
-      "prompt": "In which month did the rainy season appear to peak?",
-      "explanationMm": "ဇွန်လတွင် မိုးရေချိန် 210 mm ဖြင့် အများဆုံး ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "Monthly rainfall (mm) in a town was: Jan 20, Feb 25, Mar 40, Apr 85, May 160, Jun 210, Jul 190, Aug 150. Temperatures stayed warm all year.",
-      "options": [
-        "June",
-        "April",
-        "March",
-        "August"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "ged-sci-006",
-      "chapterId": "sci-method",
-      "topic": "fertilizer trial",
-      "difficulty": 3,
-      "type": "passage_set",
-      "prompt": "What is a weakness of this test?",
-      "explanationMm": "မိုးရေချိန် ကွာခြားမှုကလည်း ရိတ်သိမ်းမှုကို သက်ရောက်နိုင်သောကြောင့် မြေဩဇာကြောင့်ဟု သေချာမပြောနိုင်ပါ။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "A farmer tested a new fertilizer on one field and compared the harvest with last year's harvest from the same field. Rainfall this year was much higher than last year.",
-      "options": [
-        "The field was too large",
-        "Rainfall was not controlled, so it could explain the difference",
-        "The farmer used exactly the same field as in the previous year",
-        "Harvests cannot be measured"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "ged-sci-007",
-      "chapterId": "sci-life",
-      "topic": "population graph in text",
-      "difficulty": 2,
-      "type": "passage_set",
-      "prompt": "Which statement best describes the population after 2022?",
-      "explanationMm": "2022 နောက်ပိုင်း ကိန်းဂဏန်းများ 590-610 အတွင်း တည်ငြိမ်နေသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "A pond's fish population was counted each year: 2020 — 400, 2021 — 520, 2022 — 610, 2023 — 590, 2024 — 600. No fish were added or removed by people.",
-      "options": [
-        "It kept growing rapidly",
-        "It fell to zero",
-        "It stayed roughly stable",
-        "It doubled each year"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "ged-sci-008",
-      "chapterId": "sci-physical",
-      "topic": "circuit test",
-      "difficulty": 2,
-      "type": "passage_set",
-      "prompt": "Which conclusion is supported?",
-      "explanationMm": "ကြေးနီနှင့် သံတို့တွင် မီးလင်းပြီး ပလတ်စတစ်နှင့် ရာဘာတွင် မလင်းသောကြောင့် သတ္တုများ လျှပ်စစ် စီးဆင်းစေသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "A student connected a battery to a bulb with different wires. Copper wire: bulb bright. Plastic string: bulb off. Iron wire: bulb dim. Rubber band: bulb off.",
-      "options": [
-        "All materials conduct electricity equally well in a circuit",
-        "Batteries work without wires",
-        "Iron is the best conductor",
-        "Metals conduct electricity, but plastic and rubber do not"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "ged-sci-009",
-      "chapterId": "sci-earth",
-      "topic": "rock layers",
-      "difficulty": 3,
-      "type": "passage_set",
-      "prompt": "What does the bottom layer suggest about the area's past?",
-      "explanationMm": "ပင်လယ်ခရုခွံ ရုပ်ကြွင်းများပါသော ထုံးကျောက်သည် တစ်ချိန်က ပင်လယ်အောက်တွင် ရှိခဲ့သည်ကို ပြသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "In a cliff, layers from bottom to top are: limestone with sea-shell fossils, sandstone, then clay with leaf fossils. No layer is overturned.",
-      "options": [
-        "It was once under the sea",
-        "It was once a desert only",
-        "It was covered by ice",
-        "Leaves grew under the sea"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "ged-sci-010",
-      "chapterId": "sci-method",
-      "topic": "handwashing study",
-      "difficulty": 2,
-      "type": "passage_set",
-      "prompt": "Why was Ward B included in the study?",
-      "explanationMm": "နှိုင်းယှဉ်ရန် ထိန်းချုပ်အုပ်စုအဖြစ် ထားခြင်းဖြစ်ပြီး ပြောင်းလဲမှုသည် ပုံမှန်အတက်အကျ မဟုတ်ကြောင်း စစ်ဆေးနိုင်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "Two hospital wards were compared. Ward A staff used a new hand-cleaning routine; Ward B kept the old routine. After three months, infections fell 40% in Ward A and 5% in Ward B. Patient numbers were similar.",
-      "options": [
-        "To increase infections",
-        "As a comparison (control) group",
-        "To test a second new routine at the same time as the first",
-        "Because Ward A was too small"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "ged-sci-011",
-      "chapterId": "sci-life",
-      "topic": "food web",
-      "difficulty": 2,
-      "type": "passage_set",
-      "prompt": "What is the most likely immediate effect?",
-      "explanationMm": "ဖားများ နည်းသွားလျှင် နှံကောင်များကို စားသူ နည်းသွားပြီး နှံကောင်ဦးရေ တိုးလာနိုင်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "In a meadow, grass is eaten by grasshoppers, grasshoppers are eaten by frogs, and frogs are eaten by snakes. A disease greatly reduces the frog population.",
-      "options": [
-        "Snake numbers increase",
-        "Grass disappears at once",
-        "Grasshopper numbers increase",
-        "Grasshoppers start eating frogs"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "ged-sci-012",
-      "chapterId": "sci-physical",
-      "topic": "dissolving experiment",
-      "difficulty": 2,
-      "type": "passage_set",
-      "prompt": "What conclusion follows from the data?",
-      "explanationMm": "အပူချိန် မြင့်လာသည်နှင့်အမျှ ပျော်ဝင်ချိန် တိုလာသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "Equal amounts of sugar were stirred into water at 10°C, 30°C and 60°C. Dissolving times were 90 seconds, 45 seconds and 15 seconds.",
-      "options": [
-        "Stirring stops dissolving",
-        "Sugar dissolves faster in colder water",
-        "Temperature has no effect",
-        "Sugar dissolves faster in hotter water"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "ged-sci-013",
-      "chapterId": "sci-earth",
-      "topic": "day length",
-      "difficulty": 3,
-      "type": "passage_set",
-      "prompt": "What causes this yearly pattern?",
-      "explanationMm": "ကမ္ဘာဝင်ရိုး တိမ်းစောင်းနေပြီး နေကို လှည့်ပတ်သောကြောင့် နေ့အလျား ရာသီအလိုက် ပြောင်းလဲသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "A city recorded daylight hours: December 9.5 hours, March 12 hours, June 14.5 hours, September 12 hours.",
-      "options": [
-        "Earth's tilted axis as it orbits the Sun",
-        "The Sun moves closer in June",
-        "The Moon blocks a large part of the sunlight during winter",
-        "Earth spins faster in summer"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "ged-sci-014",
-      "chapterId": "sci-method",
-      "topic": "sample size",
-      "difficulty": 3,
-      "type": "passage_set",
-      "prompt": "Why is the claim unreliable?",
-      "explanationMm": "နမူနာ အလွန်နည်းပြီး ကျောင်းတစ်ကျောင်းတည်းမှ ဖြစ်သောကြောင့် တစ်နိုင်ငံလုံးကို ကိုယ်စားမပြုပါ။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "A survey asked 12 students at one school whether they liked a new lunch menu; 10 said yes. A newspaper claimed 'Most students in the country like the menu.'",
-      "options": [
-        "Students cannot answer surveys",
-        "The sample was small and from only one school",
-        "10 out of 12 is less than half",
-        "Newspapers never report the results of student surveys accurately"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "ged-sci-015",
-      "chapterId": "sci-life",
-      "topic": "antibiotic resistance",
-      "difficulty": 3,
-      "type": "passage_set",
-      "prompt": "What best explains this?",
-      "explanationMm": "ရှင်ကျန်သော ဘက်တီးရီးယားများသည် ဆေးကို ခံနိုင်ရည်ရှိပြီး ထိုလက္ခဏာကို နောက်မျိုးဆက်သို့ လက်ဆင့်ကမ်းသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "A bacterial infection was treated with an antibiotic. Most bacteria died, but a few survived and multiplied. When the same antibiotic was used again, it no longer worked well.",
-      "options": [
-        "The antibiotic turned into a food source for the bacteria",
-        "Bacteria learned to read labels",
-        "Surviving resistant bacteria reproduced",
-        "The patient stopped producing bacteria"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "ged-sci-016",
-      "chapterId": "sci-physical",
-      "topic": "friction surfaces",
-      "difficulty": 2,
-      "type": "passage_set",
-      "prompt": "Which surface had the most friction?",
-      "explanationMm": "ဆွဲရန် အားအများဆုံး လိုအပ်သော သဲစက္ကူတွင် ပွတ်တိုက်အား အများဆုံး ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "A block was pulled across surfaces with a spring scale. Force needed: ice 2 N, wood 6 N, sandpaper 11 N. The block's mass did not change.",
-      "options": [
-        "Ice",
-        "Wood",
-        "All were equal",
-        "Sandpaper"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "ged-sci-017",
-      "chapterId": "sci-earth",
-      "topic": "river pollution",
-      "difficulty": 2,
-      "type": "passage_set",
-      "prompt": "Where are fish most at risk?",
-      "explanationMm": "စက်ရုံအောက်ဘက် ကပ်လျက်နေရာတွင် အောက်ဆီဂျင် 4 mg/L သာ ရှိပြီး လိုအပ်ချက်ထက် နည်းသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "Scientists measured dissolved oxygen in a river. Upstream of a factory: 9 mg/L. Just downstream: 4 mg/L. Far downstream: 8 mg/L. Fish need at least 6 mg/L.",
-      "options": [
-        "Just downstream of the factory",
-        "Upstream of the factory, before the water reaches it",
-        "Far downstream, after the river has flowed several kilometres",
-        "Nowhere"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "ged-sci-018",
-      "chapterId": "sci-method",
-      "topic": "plant light colour",
-      "difficulty": 3,
-      "type": "passage_set",
-      "prompt": "Which variable was kept the same (controlled)?",
-      "explanationMm": "ရေပမာဏနှင့် အလင်းတောက်ပမှုကို တူညီအောင် ထိန်းထားပြီး အရောင်ကိုသာ ပြောင်းလဲသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "passage": "Seedlings were grown under red, blue and green light of equal brightness, with equal water. Heights after 3 weeks: red 14 cm, blue 12 cm, green 6 cm.",
-      "options": [
-        "Light colour",
-        "Water amount",
-        "Final height",
-        "Growth rate"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "ged-sci-019",
-      "chapterId": "sci-life",
-      "topic": "cells",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "Which structure controls what enters and leaves a cell?",
-      "explanationMm": "ဆဲလ်အမြှေးပါးသည် ပစ္စည်းများ ဝင်ထွက်မှုကို ထိန်းချုပ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Ribosome",
-        "Nucleus",
-        "Cell membrane",
-        "Cell wall in animals"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "ged-sci-020",
-      "chapterId": "sci-life",
-      "topic": "photosynthesis",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "Which gas do plants release during photosynthesis?",
-      "explanationMm": "အလင်းမှီစုဖွဲ့မှုတွင် အောက်ဆီဂျင်ကို ထုတ်လွှတ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Carbon dioxide",
-        "Nitrogen",
-        "Hydrogen",
-        "Oxygen"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "ged-sci-021",
-      "chapterId": "sci-life",
-      "topic": "genetics",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "A child inherits one copy of each gene from...",
-      "explanationMm": "ဗီဇတစ်ခုစီ၏ မိတ္တူတစ်ခုကို မိဘတစ်ဦးစီထံမှ ရရှိသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Each parent",
-        "Only the father",
-        "Only the mother",
-        "Neither parent"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "ged-sci-022",
-      "chapterId": "sci-life",
-      "topic": "human body",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "Which organ pumps blood around the body?",
-      "explanationMm": "နှလုံးသည် သွေးကို ခန္ဓာကိုယ်အနှံ့ ညှစ်ထုတ်ပေးသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Liver",
-        "Heart",
-        "Lung",
-        "Kidney"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "ged-sci-023",
-      "chapterId": "sci-life",
-      "topic": "ecosystems",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "Which organism is a producer?",
-      "explanationMm": "အပင်များသည် ကိုယ်ပိုင်အစာ ပြုလုပ်နိုင်သော ထုတ်လုပ်သူများ ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Rabbit",
-        "Fox",
-        "Grass",
-        "Mushroom"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "ged-sci-024",
-      "chapterId": "sci-physical",
-      "topic": "states of matter",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "When water vapour cools and becomes liquid water, this is called...",
-      "explanationMm": "ငွေ့ရည်ဖွဲ့ခြင်းသည် ဓာတ်ငွေ့မှ အရည်သို့ ပြောင်းလဲခြင်း ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Evaporation",
-        "Freezing",
-        "Melting",
-        "Condensation"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "ged-sci-025",
-      "chapterId": "sci-physical",
-      "topic": "forces",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "A 2 kg object accelerates at 3 m/s². What net force acts on it? (F = ma)",
-      "explanationMm": "F=2×3=6 N ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "6 N",
-        "5 N",
-        "1.5 N",
-        "12 N"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "ged-sci-026",
-      "chapterId": "sci-physical",
-      "topic": "energy",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "Which energy change happens in a battery-powered torch?",
-      "explanationMm": "ဓာတုစွမ်းအင်သည် လျှပ်စစ်မှတစ်ဆင့် အလင်းနှင့် အပူစွမ်းအင် ဖြစ်လာသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Light to chemical",
-        "Chemical to electrical to light",
-        "Sound to light",
-        "Kinetic energy to chemical energy"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "ged-sci-027",
-      "chapterId": "sci-physical",
-      "topic": "atoms",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "Which particle has a negative charge?",
-      "explanationMm": "အီလက်ထရွန်တွင် အနှုတ်ဓာတ် ရှိသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Proton",
-        "Neutron",
-        "Electron",
-        "Nucleus"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "ged-sci-028",
-      "chapterId": "sci-physical",
-      "topic": "acids and bases",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "A solution with pH 2 is...",
-      "explanationMm": "pH 7 အောက် နည်းလျှင် အက်ဆစ် ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Strongly alkaline",
-        "Neutral",
-        "Pure water",
-        "Acidic"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "ged-sci-029",
-      "chapterId": "sci-earth",
-      "topic": "solar system",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "Which planet is known for its large visible rings?",
-      "explanationMm": "စနေဂြိုဟ်တွင် ထင်ရှားသော ကွင်းများ ရှိသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Saturn",
-        "Venus",
-        "Mars",
-        "Mercury"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "ged-sci-030",
-      "chapterId": "sci-earth",
-      "topic": "water cycle",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "What drives the water cycle mainly?",
-      "explanationMm": "နေစွမ်းအင်သည် ရေငွေ့ပျံမှုကို ဖြစ်စေပြီး ရေသံသရာကို မောင်းနှင်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Wind only",
-        "Energy from the Sun",
-        "The Moon's gravity only",
-        "Earth's magnetism"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "ged-sci-031",
-      "chapterId": "sci-earth",
-      "topic": "plate tectonics",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "Earthquakes most often occur...",
-      "explanationMm": "ကျောက်လွှာပြားများ ထိစပ်ရာနေရာများတွင် ငလျင် အများဆုံး လှုပ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "In the middle of large oceans, far from any land at all",
-        "Only near the equator",
-        "At boundaries between tectonic plates",
-        "Only in deserts"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "ged-sci-032",
-      "chapterId": "sci-earth",
-      "topic": "atmosphere",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "Which gas makes up most of Earth's atmosphere?",
-      "explanationMm": "လေထု၏ 78% ခန့်မှာ နိုက်ထရိုဂျင် ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Oxygen",
-        "Carbon dioxide",
-        "Argon",
-        "Nitrogen"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "ged-sci-033",
-      "chapterId": "sci-method",
-      "topic": "variables",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "In an experiment, the variable you deliberately change is the...",
-      "explanationMm": "ကိုယ်တိုင် ပြောင်းလဲသော အချက်မှာ လွတ်လပ်သော ကိန်းရှင် ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Independent variable",
-        "Dependent variable",
-        "Control",
-        "Controlled constant variable"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "ged-sci-034",
-      "chapterId": "sci-method",
-      "topic": "hypothesis",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "A good scientific hypothesis must be...",
-      "explanationMm": "စမ်းသပ်မှုဖြင့် စစ်ဆေးနိုင်ရမည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Proven true forever",
-        "Testable",
-        "Based on opinion only",
-        "Very long"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "ged-sci-035",
-      "chapterId": "sci-life",
-      "topic": "evolution",
-      "difficulty": 3,
-      "type": "mcq_single",
-      "prompt": "Fossils of the same species found in rock layers on two continents now far apart suggest...",
-      "explanationMm": "တိုက်ကြီးများ တစ်ချိန်က ဆက်နေခဲ့ပြီး နောက်ပိုင်း ရွေ့လျားသွားသည်ကို ပြသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Fossils move by themselves",
-        "Animals swam across oceans easily",
-        "The continents were once joined",
-        "Continents never move"
-      ],
-      "answer": 2
-    },
-    {
-      "id": "ged-sci-036",
-      "chapterId": "sci-physical",
-      "topic": "waves",
-      "difficulty": 3,
-      "type": "mcq_single",
-      "prompt": "A sound wave travels fastest through which material?",
-      "explanationMm": "အသံသည် အစိုင်အခဲတွင် အမြန်ဆုံး သွားသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Vacuum",
-        "Air",
-        "Water",
-        "Steel"
-      ],
-      "answer": 3
-    },
-    {
-      "id": "ged-sci-037",
-      "chapterId": "sci-earth",
-      "topic": "moon phases",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "The Moon shines at night because it...",
-      "explanationMm": "လက နေရောင်ခြည်ကို ရောင်ပြန်ဟပ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Reflects sunlight",
-        "Produces its own light",
-        "Reflects Earth's city lights",
-        "Burns like a star"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "ged-sci-038",
-      "chapterId": "sci-method",
-      "topic": "graphs",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "A line graph shows temperature rising steadily, then staying level. The level part means temperature...",
-      "explanationMm": "မျဉ်းပြားနေသောအပိုင်းတွင် အပူချိန် မပြောင်းလဲပါ။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "options": [
-        "Fell to zero",
-        "Stayed constant",
-        "Rose faster",
-        "Was not measured"
-      ],
-      "answer": 1
-    },
-    {
-      "id": "ged-sci-039",
-      "chapterId": "sci-life",
-      "topic": "cells",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "True or false: All living things are made of one or more cells.",
-      "explanationMm": "သက်ရှိအားလုံးသည် ဆဲလ်တစ်ခု သို့မဟုတ် တစ်ခုထက်ပိုသော ဆဲလ်များဖြင့် ဖွဲ့စည်းထားသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": true
-    },
-    {
-      "id": "ged-sci-040",
-      "chapterId": "sci-physical",
-      "topic": "energy",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "True or false: Energy can be created from nothing in a machine.",
-      "explanationMm": "စွမ်းအင်ကို ဖန်တီး၍ မရပါ၊ ပုံစံပြောင်းလဲခြင်းသာ ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": false
-    },
-    {
-      "id": "ged-sci-041",
-      "chapterId": "sci-earth",
-      "topic": "seasons",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "True or false: Seasons are caused mainly by Earth being closer to the Sun in summer.",
-      "explanationMm": "ရာသီများသည် ကမ္ဘာဝင်ရိုး တိမ်းစောင်းမှုကြောင့် ဖြစ်ပြီး အကွာအဝေးကြောင့် အဓိက မဟုတ်ပါ။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": false
-    },
-    {
-      "id": "ged-sci-042",
-      "chapterId": "sci-life",
-      "topic": "DNA",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "True or false: DNA carries inherited instructions in cells.",
-      "explanationMm": "DNA သည် မျိုးရိုးလိုက်သော ညွှန်ကြားချက်များကို သယ်ဆောင်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": true
-    },
-    {
-      "id": "ged-sci-043",
-      "chapterId": "sci-physical",
-      "topic": "magnetism",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "True or false: Like magnetic poles attract each other.",
-      "explanationMm": "တူညီသော သံလိုက်ဝင်ရိုးစွန်းများသည် တွန်းကန်ကြသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": false
-    },
-    {
-      "id": "ged-sci-044",
-      "chapterId": "sci-method",
-      "topic": "repeatability",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "True or false: Repeating an experiment and getting similar results increases confidence in the conclusion.",
-      "explanationMm": "ထပ်ခါထပ်ခါ စမ်းသပ်၍ တူညီသောရလဒ် ရလျှင် ယုံကြည်မှု တိုးလာသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": true
-    },
-    {
-      "id": "ged-sci-045",
-      "chapterId": "sci-life",
-      "topic": "photosynthesis",
-      "difficulty": 1,
-      "type": "fill_blank",
-      "prompt": "Plants make food using sunlight, water and carbon ____.",
-      "explanationMm": "ကာဗွန်ဒိုင်အောက်ဆိုဒ်ကို အသုံးပြုသည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": "dioxide",
-      "acceptedVariants": [
-        "carbon dioxide",
-        "Dioxide"
-      ]
-    },
-    {
-      "id": "ged-sci-046",
-      "chapterId": "sci-physical",
-      "topic": "units",
-      "difficulty": 1,
-      "type": "fill_blank",
-      "prompt": "The SI unit of force is the ____.",
-      "explanationMm": "အားယူနစ်မှာ နယူတန် ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": "newton",
-      "acceptedVariants": [
-        "Newton",
-        "N"
-      ]
-    },
-    {
-      "id": "ged-sci-047",
-      "chapterId": "sci-earth",
-      "topic": "earth structure",
-      "difficulty": 2,
-      "type": "fill_blank",
-      "prompt": "The layer of Earth we live on is called the ____.",
-      "explanationMm": "ကမ္ဘာ့အပေါ်ယံလွှာကို crust ဟု ခေါ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": "crust",
-      "acceptedVariants": [
-        "Crust",
-        "Earth's crust"
-      ]
-    },
-    {
-      "id": "ged-sci-048",
-      "chapterId": "sci-life",
-      "topic": "human body",
-      "difficulty": 1,
-      "type": "fill_blank",
-      "prompt": "The gas humans need to breathe in for respiration is ____.",
-      "explanationMm": "အသက်ရှူရန်အတွက် အောက်ဆီဂျင် လိုအပ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": "oxygen",
-      "acceptedVariants": [
-        "Oxygen",
-        "O2"
-      ]
-    },
-    {
-      "id": "ged-sci-049",
-      "chapterId": "sci-physical",
-      "topic": "electricity",
-      "difficulty": 2,
-      "type": "fill_blank",
-      "prompt": "Materials that allow electricity to flow easily are called ____.",
-      "explanationMm": "လျှပ်စစ် စီးဆင်းစေသော ပစ္စည်းများကို လျှပ်ကူးပစ္စည်း ဟု ခေါ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": "conductors",
-      "acceptedVariants": [
-        "conductor",
-        "Conductors"
-      ]
-    },
-    {
-      "id": "ged-sci-050",
-      "chapterId": "sci-physical",
-      "topic": "speed calculation",
-      "difficulty": 2,
-      "type": "numeric",
-      "prompt": "A car travels 150 km in 3 hours. What is its average speed in km/h?",
-      "explanationMm": "150÷3=50 km/h ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": 50,
-      "tolerance": 0.01
-    },
-    {
-      "id": "ged-sci-051",
-      "chapterId": "sci-physical",
-      "topic": "density",
-      "difficulty": 3,
-      "type": "numeric",
-      "prompt": "A block has mass 40 g and volume 8 cm³. What is its density in g/cm³?",
-      "explanationMm": "သိပ်သည်းဆ=ဒြပ်ထု÷ထုထည်=40÷8=5 g/cm³ ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": 5,
-      "tolerance": 0.01
-    },
-    {
-      "id": "ged-sci-052",
-      "chapterId": "sci-life",
-      "topic": "population change",
-      "difficulty": 2,
-      "type": "numeric",
-      "prompt": "A population grows from 800 to 1000. By how many individuals did it increase?",
-      "explanationMm": "1000-800=200 ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": 200,
-      "tolerance": 0
-    },
-    {
-      "id": "ged-sci-053",
-      "chapterId": "sci-earth",
-      "topic": "temperature range",
-      "difficulty": 1,
-      "type": "numeric",
-      "prompt": "A city's temperature ranged from 18°C to 33°C in one day. What was the temperature range in °C?",
-      "explanationMm": "33-18=15°C ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": 15,
-      "tolerance": 0
-    },
-    {
-      "id": "ged-sci-054",
-      "chapterId": "sci-method",
-      "topic": "average measurement",
-      "difficulty": 2,
-      "type": "numeric",
-      "prompt": "Three measurements of a length are 10 cm, 12 cm and 14 cm. What is the mean length in cm?",
-      "explanationMm": "(10+12+14)÷3=36÷3=12 cm ဖြစ်သည်။",
-      "lessonUrl": "https://www.atuthin.com/",
-      "answer": 12,
-      "tolerance": 0.01
-    }
-  ],
-  "mocks": [
-    {
-      "id": "ged-sci-mock-1",
-      "title": "GED Science Mock Test 1 — Exam-Style (own-written)",
-      "durationMinutes": 90,
-      "questionIds": [
-        "ged-sci-001",
-        "ged-sci-002",
-        "ged-sci-003",
-        "ged-sci-004",
-        "ged-sci-005",
-        "ged-sci-006",
-        "ged-sci-007",
-        "ged-sci-008",
-        "ged-sci-009",
-        "ged-sci-010",
-        "ged-sci-011",
-        "ged-sci-012",
-        "ged-sci-019",
-        "ged-sci-020",
-        "ged-sci-021",
-        "ged-sci-022",
-        "ged-sci-023",
-        "ged-sci-024",
-        "ged-sci-025",
-        "ged-sci-026",
-        "ged-sci-027",
-        "ged-sci-028",
-        "ged-sci-029",
-        "ged-sci-030",
-        "ged-sci-031"
-      ]
-    }
-  ]
+ "packId": "ged-science",
+ "track": "ged",
+ "subject": "Science",
+ "subjectMm": "သိပ္ပံ",
+ "version": 2,
+ "chapters": [
+  {
+   "id": "sci-life",
+   "title": "Life Science",
+   "titleMm": "သက်ရှိသိပ္ပံ"
+  },
+  {
+   "id": "sci-physical",
+   "title": "Physical Science",
+   "titleMm": "ရူပသိပ္ပံ"
+  },
+  {
+   "id": "sci-earth",
+   "title": "Earth and Space Science",
+   "titleMm": "ကမ္ဘာနှင့် အာကာသသိပ္ပံ"
+  },
+  {
+   "id": "sci-method",
+   "title": "Scientific Method and Data",
+   "titleMm": "သိပ္ပံနည်းလမ်းနှင့် ဒေတာ"
+  }
+ ],
+ "questions": [
+  {
+   "id": "ged-sci-001",
+   "chapterId": "sci-life",
+   "topic": "plant growth experiment",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "Which conclusion is best supported by the results?",
+   "explanationMm": "A အိုးတွင်သာ ရေနှင့် နေရောင်ခြည် နှစ်မျိုးလုံး ရပြီး ကောင်းစွာ ကြီးထွားသည်။ ထို့ကြောင့် နှစ်မျိုးလုံး လိုအပ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A student planted bean seeds in four pots. Pot A received water and sunlight, Pot B received water but no sunlight, Pot C received sunlight but no water, and Pot D received neither. After two weeks, only the seedlings in Pot A were tall and green; Pot B seedlings were pale and short, and Pots C and D did not sprout.",
+   "options": [
+    "Both water and sunlight are needed for healthy growth",
+    "Water alone is enough for healthy growth",
+    "Sunlight alone is enough for healthy growth",
+    "Seeds do not need water at all in order to sprout and grow"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-002",
+   "chapterId": "sci-life",
+   "topic": "enzyme data",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Why did activity nearly stop at 60°C?",
+   "explanationMm": "အပူချိန်မြင့်လွန်းသောအခါ အင်ဇိုင်းပုံသဏ္ဍာန် ပျက်စီးသွားပြီး အလုပ်မလုပ်နိုင်တော့ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A researcher measured how fast an enzyme broke down starch at different temperatures: 10°C — slow, 25°C — medium, 37°C — fastest, 60°C — almost no activity. The enzyme came from the human body.",
+   "options": [
+    "The starch froze",
+    "The enzyme changed shape and stopped working",
+    "There was too much starch",
+    "The reaction became too fast for the researcher to measure accurately"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-003",
+   "chapterId": "sci-physical",
+   "topic": "insulation experiment",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "Which material was the best insulator?",
+   "explanationMm": "အပူချိန် အနည်းဆုံး ကျဆင်းသော foam သည် အပူကို အကောင်းဆုံး ထိန်းထားနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Four identical cups of hot water were wrapped in different materials. After 20 minutes, temperature drops were: no wrap 18°C, paper 14°C, cotton cloth 9°C, foam 5°C.",
+   "options": [
+    "No wrap",
+    "Paper",
+    "Foam",
+    "Cotton cloth"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-004",
+   "chapterId": "sci-physical",
+   "topic": "pendulum",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "What relationship do the data show?",
+   "explanationMm": "ကြိုးရှည်လာသည်နှင့်အမျှ လှုပ်ရှားချိန် ကြာလာသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A student timed a pendulum. With a 20 cm string, 10 swings took 9 seconds. With a 40 cm string, 10 swings took 13 seconds. With an 80 cm string, 10 swings took 18 seconds. The bob mass stayed the same.",
+   "options": [
+    "Longer strings swing faster",
+    "Heavier bobs always swing much more slowly than lighter bobs",
+    "String length has no effect",
+    "Longer strings take longer per swing"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-005",
+   "chapterId": "sci-earth",
+   "topic": "rainfall data",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "In which month did the rainy season appear to peak?",
+   "explanationMm": "ဇွန်လတွင် မိုးရေချိန် 210 mm ဖြင့် အများဆုံး ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Monthly rainfall (mm) in a town was: Jan 20, Feb 25, Mar 40, Apr 85, May 160, Jun 210, Jul 190, Aug 150. Temperatures stayed warm all year.",
+   "options": [
+    "June",
+    "April",
+    "March",
+    "August"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-006",
+   "chapterId": "sci-method",
+   "topic": "fertilizer trial",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "What is a weakness of this test?",
+   "explanationMm": "မိုးရေချိန် ကွာခြားမှုကလည်း ရိတ်သိမ်းမှုကို သက်ရောက်နိုင်သောကြောင့် မြေဩဇာကြောင့်ဟု သေချာမပြောနိုင်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A farmer tested a new fertilizer on one field and compared the harvest with last year's harvest from the same field. Rainfall this year was much higher than last year.",
+   "options": [
+    "The field was too large",
+    "Rainfall was not controlled, so it could explain the difference",
+    "The farmer used exactly the same field as in the previous year",
+    "Harvests cannot be measured"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-007",
+   "chapterId": "sci-life",
+   "topic": "population graph in text",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "Which statement best describes the population after 2022?",
+   "explanationMm": "2022 နောက်ပိုင်း ကိန်းဂဏန်းများ 590-610 အတွင်း တည်ငြိမ်နေသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A pond's fish population was counted each year: 2020 — 400, 2021 — 520, 2022 — 610, 2023 — 590, 2024 — 600. No fish were added or removed by people.",
+   "options": [
+    "It kept growing rapidly",
+    "It fell to zero",
+    "It stayed roughly stable",
+    "It doubled each year"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-008",
+   "chapterId": "sci-physical",
+   "topic": "circuit test",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "Which conclusion is supported?",
+   "explanationMm": "ကြေးနီနှင့် သံတို့တွင် မီးလင်းပြီး ပလတ်စတစ်နှင့် ရာဘာတွင် မလင်းသောကြောင့် သတ္တုများ လျှပ်စစ် စီးဆင်းစေသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A student connected a battery to a bulb with different wires. Copper wire: bulb bright. Plastic string: bulb off. Iron wire: bulb dim. Rubber band: bulb off.",
+   "options": [
+    "All materials conduct electricity equally well in a circuit",
+    "Batteries work without wires",
+    "Iron is the best conductor",
+    "Metals conduct electricity, but plastic and rubber do not"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-009",
+   "chapterId": "sci-earth",
+   "topic": "rock layers",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "What does the bottom layer suggest about the area's past?",
+   "explanationMm": "ပင်လယ်ခရုခွံ ရုပ်ကြွင်းများပါသော ထုံးကျောက်သည် တစ်ချိန်က ပင်လယ်အောက်တွင် ရှိခဲ့သည်ကို ပြသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "In a cliff, layers from bottom to top are: limestone with sea-shell fossils, sandstone, then clay with leaf fossils. No layer is overturned.",
+   "options": [
+    "It was once under the sea",
+    "It was once a desert only",
+    "It was covered by ice",
+    "Leaves grew under the sea"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-010",
+   "chapterId": "sci-method",
+   "topic": "handwashing study",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "Why was Ward B included in the study?",
+   "explanationMm": "နှိုင်းယှဉ်ရန် ထိန်းချုပ်အုပ်စုအဖြစ် ထားခြင်းဖြစ်ပြီး ပြောင်းလဲမှုသည် ပုံမှန်အတက်အကျ မဟုတ်ကြောင်း စစ်ဆေးနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Two hospital wards were compared. Ward A staff used a new hand-cleaning routine; Ward B kept the old routine. After three months, infections fell 40% in Ward A and 5% in Ward B. Patient numbers were similar.",
+   "options": [
+    "To increase infections",
+    "As a comparison (control) group",
+    "To test a second new routine at the same time as the first",
+    "Because Ward A was too small"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-011",
+   "chapterId": "sci-life",
+   "topic": "food web",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What is the most likely immediate effect?",
+   "explanationMm": "ဖားများ နည်းသွားလျှင် နှံကောင်များကို စားသူ နည်းသွားပြီး နှံကောင်ဦးရေ တိုးလာနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "In a meadow, grass is eaten by grasshoppers, grasshoppers are eaten by frogs, and frogs are eaten by snakes. A disease greatly reduces the frog population.",
+   "options": [
+    "Snake numbers increase",
+    "Grass disappears at once",
+    "Grasshopper numbers increase",
+    "Grasshoppers start eating frogs"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-012",
+   "chapterId": "sci-physical",
+   "topic": "dissolving experiment",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What conclusion follows from the data?",
+   "explanationMm": "အပူချိန် မြင့်လာသည်နှင့်အမျှ ပျော်ဝင်ချိန် တိုလာသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Equal amounts of sugar were stirred into water at 10°C, 30°C and 60°C. Dissolving times were 90 seconds, 45 seconds and 15 seconds.",
+   "options": [
+    "Stirring stops dissolving",
+    "Sugar dissolves faster in colder water",
+    "Temperature has no effect",
+    "Sugar dissolves faster in hotter water"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-013",
+   "chapterId": "sci-earth",
+   "topic": "day length",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "What causes this yearly pattern?",
+   "explanationMm": "ကမ္ဘာဝင်ရိုး တိမ်းစောင်းနေပြီး နေကို လှည့်ပတ်သောကြောင့် နေ့အလျား ရာသီအလိုက် ပြောင်းလဲသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A city recorded daylight hours: December 9.5 hours, March 12 hours, June 14.5 hours, September 12 hours.",
+   "options": [
+    "Earth's tilted axis as it orbits the Sun",
+    "The Sun moves closer in June",
+    "The Moon blocks a large part of the sunlight during winter",
+    "Earth spins faster in summer"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-014",
+   "chapterId": "sci-method",
+   "topic": "sample size",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Why is the claim unreliable?",
+   "explanationMm": "နမူနာ အလွန်နည်းပြီး ကျောင်းတစ်ကျောင်းတည်းမှ ဖြစ်သောကြောင့် တစ်နိုင်ငံလုံးကို ကိုယ်စားမပြုပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A survey asked 12 students at one school whether they liked a new lunch menu; 10 said yes. A newspaper claimed 'Most students in the country like the menu.'",
+   "options": [
+    "Students cannot answer surveys",
+    "The sample was small and from only one school",
+    "10 out of 12 is less than half",
+    "Newspapers never report the results of student surveys accurately"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-015",
+   "chapterId": "sci-life",
+   "topic": "antibiotic resistance",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "What best explains this?",
+   "explanationMm": "ရှင်ကျန်သော ဘက်တီးရီးယားများသည် ဆေးကို ခံနိုင်ရည်ရှိပြီး ထိုလက္ခဏာကို နောက်မျိုးဆက်သို့ လက်ဆင့်ကမ်းသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A bacterial infection was treated with an antibiotic. Most bacteria died, but a few survived and multiplied. When the same antibiotic was used again, it no longer worked well.",
+   "options": [
+    "The antibiotic turned into a food source for the bacteria",
+    "Bacteria learned to read labels",
+    "Surviving resistant bacteria reproduced",
+    "The patient stopped producing bacteria"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-016",
+   "chapterId": "sci-physical",
+   "topic": "friction surfaces",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "Which surface had the most friction?",
+   "explanationMm": "ဆွဲရန် အားအများဆုံး လိုအပ်သော သဲစက္ကူတွင် ပွတ်တိုက်အား အများဆုံး ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "A block was pulled across surfaces with a spring scale. Force needed: ice 2 N, wood 6 N, sandpaper 11 N. The block's mass did not change.",
+   "options": [
+    "Ice",
+    "Wood",
+    "All were equal",
+    "Sandpaper"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-017",
+   "chapterId": "sci-earth",
+   "topic": "river pollution",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "Where are fish most at risk?",
+   "explanationMm": "စက်ရုံအောက်ဘက် ကပ်လျက်နေရာတွင် အောက်ဆီဂျင် 4 mg/L သာ ရှိပြီး လိုအပ်ချက်ထက် နည်းသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Scientists measured dissolved oxygen in a river. Upstream of a factory: 9 mg/L. Just downstream: 4 mg/L. Far downstream: 8 mg/L. Fish need at least 6 mg/L.",
+   "options": [
+    "Just downstream of the factory",
+    "Upstream of the factory, before the water reaches it",
+    "Far downstream, after the river has flowed several kilometres",
+    "Nowhere"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-018",
+   "chapterId": "sci-method",
+   "topic": "plant light colour",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Which variable was kept the same (controlled)?",
+   "explanationMm": "ရေပမာဏနှင့် အလင်းတောက်ပမှုကို တူညီအောင် ထိန်းထားပြီး အရောင်ကိုသာ ပြောင်းလဲသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "passage": "Seedlings were grown under red, blue and green light of equal brightness, with equal water. Heights after 3 weeks: red 14 cm, blue 12 cm, green 6 cm.",
+   "options": [
+    "Light colour",
+    "Water amount",
+    "Final height",
+    "Growth rate"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-019",
+   "chapterId": "sci-life",
+   "topic": "cells",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Which structure controls what enters and leaves a cell?",
+   "explanationMm": "ဆဲလ်အမြှေးပါးသည် ပစ္စည်းများ ဝင်ထွက်မှုကို ထိန်းချုပ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Ribosome",
+    "Nucleus",
+    "Cell membrane",
+    "Cell wall in animals"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-020",
+   "chapterId": "sci-life",
+   "topic": "photosynthesis",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Which gas do plants release during photosynthesis?",
+   "explanationMm": "အလင်းမှီစုဖွဲ့မှုတွင် အောက်ဆီဂျင်ကို ထုတ်လွှတ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Carbon dioxide",
+    "Nitrogen",
+    "Hydrogen",
+    "Oxygen"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-021",
+   "chapterId": "sci-life",
+   "topic": "genetics",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A child inherits one copy of each gene from...",
+   "explanationMm": "ဗီဇတစ်ခုစီ၏ မိတ္တူတစ်ခုကို မိဘတစ်ဦးစီထံမှ ရရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Each parent",
+    "Only the father",
+    "Only the mother",
+    "Neither parent"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-022",
+   "chapterId": "sci-life",
+   "topic": "human body",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Which organ pumps blood around the body?",
+   "explanationMm": "နှလုံးသည် သွေးကို ခန္ဓာကိုယ်အနှံ့ ညှစ်ထုတ်ပေးသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Liver",
+    "Heart",
+    "Lung",
+    "Kidney"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-023",
+   "chapterId": "sci-life",
+   "topic": "ecosystems",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Which organism is a producer?",
+   "explanationMm": "အပင်များသည် ကိုယ်ပိုင်အစာ ပြုလုပ်နိုင်သော ထုတ်လုပ်သူများ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Rabbit",
+    "Fox",
+    "Grass",
+    "Mushroom"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-024",
+   "chapterId": "sci-physical",
+   "topic": "states of matter",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "When water vapour cools and becomes liquid water, this is called...",
+   "explanationMm": "ငွေ့ရည်ဖွဲ့ခြင်းသည် ဓာတ်ငွေ့မှ အရည်သို့ ပြောင်းလဲခြင်း ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Evaporation",
+    "Freezing",
+    "Melting",
+    "Condensation"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-025",
+   "chapterId": "sci-physical",
+   "topic": "forces",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A 2 kg object accelerates at 3 m/s². What net force acts on it? (F = ma)",
+   "explanationMm": "F=2×3=6 N ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "6 N",
+    "5 N",
+    "1.5 N",
+    "12 N"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-026",
+   "chapterId": "sci-physical",
+   "topic": "energy",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Which energy change happens in a battery-powered torch?",
+   "explanationMm": "ဓာတုစွမ်းအင်သည် လျှပ်စစ်မှတစ်ဆင့် အလင်းနှင့် အပူစွမ်းအင် ဖြစ်လာသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Light to chemical",
+    "Chemical to electrical to light",
+    "Sound to light",
+    "Kinetic energy to chemical energy"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-027",
+   "chapterId": "sci-physical",
+   "topic": "atoms",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Which particle has a negative charge?",
+   "explanationMm": "အီလက်ထရွန်တွင် အနှုတ်ဓာတ် ရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Proton",
+    "Neutron",
+    "Electron",
+    "Nucleus"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-028",
+   "chapterId": "sci-physical",
+   "topic": "acids and bases",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A solution with pH 2 is...",
+   "explanationMm": "pH 7 အောက် နည်းလျှင် အက်ဆစ် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Strongly alkaline",
+    "Neutral",
+    "Pure water",
+    "Acidic"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-029",
+   "chapterId": "sci-earth",
+   "topic": "solar system",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Which planet is known for its large visible rings?",
+   "explanationMm": "စနေဂြိုဟ်တွင် ထင်ရှားသော ကွင်းများ ရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Saturn",
+    "Venus",
+    "Mars",
+    "Mercury"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-030",
+   "chapterId": "sci-earth",
+   "topic": "water cycle",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "What drives the water cycle mainly?",
+   "explanationMm": "နေစွမ်းအင်သည် ရေငွေ့ပျံမှုကို ဖြစ်စေပြီး ရေသံသရာကို မောင်းနှင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Wind only",
+    "Energy from the Sun",
+    "The Moon's gravity only",
+    "Earth's magnetism"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-031",
+   "chapterId": "sci-earth",
+   "topic": "plate tectonics",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Earthquakes most often occur...",
+   "explanationMm": "ကျောက်လွှာပြားများ ထိစပ်ရာနေရာများတွင် ငလျင် အများဆုံး လှုပ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "In the middle of large oceans, far from any land at all",
+    "Only near the equator",
+    "At boundaries between tectonic plates",
+    "Only in deserts"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-032",
+   "chapterId": "sci-earth",
+   "topic": "atmosphere",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Which gas makes up most of Earth's atmosphere?",
+   "explanationMm": "လေထု၏ 78% ခန့်မှာ နိုက်ထရိုဂျင် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Oxygen",
+    "Carbon dioxide",
+    "Argon",
+    "Nitrogen"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-033",
+   "chapterId": "sci-method",
+   "topic": "variables",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "In an experiment, the variable you deliberately change is the...",
+   "explanationMm": "ကိုယ်တိုင် ပြောင်းလဲသော အချက်မှာ လွတ်လပ်သော ကိန်းရှင် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Independent variable",
+    "Dependent variable",
+    "Control",
+    "Controlled constant variable"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-034",
+   "chapterId": "sci-method",
+   "topic": "hypothesis",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "A good scientific hypothesis must be...",
+   "explanationMm": "စမ်းသပ်မှုဖြင့် စစ်ဆေးနိုင်ရမည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Proven true forever",
+    "Testable",
+    "Based on opinion only",
+    "Very long"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-035",
+   "chapterId": "sci-life",
+   "topic": "evolution",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Fossils of the same species found in rock layers on two continents now far apart suggest...",
+   "explanationMm": "တိုက်ကြီးများ တစ်ချိန်က ဆက်နေခဲ့ပြီး နောက်ပိုင်း ရွေ့လျားသွားသည်ကို ပြသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Fossils move by themselves",
+    "Animals swam across oceans easily",
+    "The continents were once joined",
+    "Continents never move"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-036",
+   "chapterId": "sci-physical",
+   "topic": "waves",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "A sound wave travels fastest through which material?",
+   "explanationMm": "အသံသည် အစိုင်အခဲတွင် အမြန်ဆုံး သွားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Vacuum",
+    "Air",
+    "Water",
+    "Steel"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-037",
+   "chapterId": "sci-earth",
+   "topic": "moon phases",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "The Moon shines at night because it...",
+   "explanationMm": "လက နေရောင်ခြည်ကို ရောင်ပြန်ဟပ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Reflects sunlight",
+    "Produces its own light",
+    "Reflects Earth's city lights",
+    "Burns like a star"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-038",
+   "chapterId": "sci-method",
+   "topic": "graphs",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A line graph shows temperature rising steadily, then staying level. The level part means temperature...",
+   "explanationMm": "မျဉ်းပြားနေသောအပိုင်းတွင် အပူချိန် မပြောင်းလဲပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Fell to zero",
+    "Stayed constant",
+    "Rose faster",
+    "Was not measured"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-039",
+   "chapterId": "sci-life",
+   "topic": "cells",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: All living things are made of one or more cells.",
+   "explanationMm": "သက်ရှိအားလုံးသည် ဆဲလ်တစ်ခု သို့မဟုတ် တစ်ခုထက်ပိုသော ဆဲလ်များဖြင့် ဖွဲ့စည်းထားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "ged-sci-040",
+   "chapterId": "sci-physical",
+   "topic": "energy",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: Energy can be created from nothing in a machine.",
+   "explanationMm": "စွမ်းအင်ကို ဖန်တီး၍ မရပါ၊ ပုံစံပြောင်းလဲခြင်းသာ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": false
+  },
+  {
+   "id": "ged-sci-041",
+   "chapterId": "sci-earth",
+   "topic": "seasons",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: Seasons are caused mainly by Earth being closer to the Sun in summer.",
+   "explanationMm": "ရာသီများသည် ကမ္ဘာဝင်ရိုး တိမ်းစောင်းမှုကြောင့် ဖြစ်ပြီး အကွာအဝေးကြောင့် အဓိက မဟုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": false
+  },
+  {
+   "id": "ged-sci-042",
+   "chapterId": "sci-life",
+   "topic": "DNA",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: DNA carries inherited instructions in cells.",
+   "explanationMm": "DNA သည် မျိုးရိုးလိုက်သော ညွှန်ကြားချက်များကို သယ်ဆောင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "ged-sci-043",
+   "chapterId": "sci-physical",
+   "topic": "magnetism",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: Like magnetic poles attract each other.",
+   "explanationMm": "တူညီသော သံလိုက်ဝင်ရိုးစွန်းများသည် တွန်းကန်ကြသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": false
+  },
+  {
+   "id": "ged-sci-044",
+   "chapterId": "sci-method",
+   "topic": "repeatability",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: Repeating an experiment and getting similar results increases confidence in the conclusion.",
+   "explanationMm": "ထပ်ခါထပ်ခါ စမ်းသပ်၍ တူညီသောရလဒ် ရလျှင် ယုံကြည်မှု တိုးလာသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "ged-sci-045",
+   "chapterId": "sci-life",
+   "topic": "photosynthesis",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "Plants make food using sunlight, water and carbon ____.",
+   "explanationMm": "ကာဗွန်ဒိုင်အောက်ဆိုဒ်ကို အသုံးပြုသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "dioxide",
+   "acceptedVariants": [
+    "carbon dioxide",
+    "Dioxide"
+   ]
+  },
+  {
+   "id": "ged-sci-046",
+   "chapterId": "sci-physical",
+   "topic": "units",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "The SI unit of force is the ____.",
+   "explanationMm": "အားယူနစ်မှာ နယူတန် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "newton",
+   "acceptedVariants": [
+    "Newton",
+    "N"
+   ]
+  },
+  {
+   "id": "ged-sci-047",
+   "chapterId": "sci-earth",
+   "topic": "earth structure",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "The layer of Earth we live on is called the ____.",
+   "explanationMm": "ကမ္ဘာ့အပေါ်ယံလွှာကို crust ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "crust",
+   "acceptedVariants": [
+    "Crust",
+    "Earth's crust"
+   ]
+  },
+  {
+   "id": "ged-sci-048",
+   "chapterId": "sci-life",
+   "topic": "human body",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "The gas humans need to breathe in for respiration is ____.",
+   "explanationMm": "အသက်ရှူရန်အတွက် အောက်ဆီဂျင် လိုအပ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "oxygen",
+   "acceptedVariants": [
+    "Oxygen",
+    "O2"
+   ]
+  },
+  {
+   "id": "ged-sci-049",
+   "chapterId": "sci-physical",
+   "topic": "electricity",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "Materials that allow electricity to flow easily are called ____.",
+   "explanationMm": "လျှပ်စစ် စီးဆင်းစေသော ပစ္စည်းများကို လျှပ်ကူးပစ္စည်း ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "conductors",
+   "acceptedVariants": [
+    "conductor",
+    "Conductors"
+   ]
+  },
+  {
+   "id": "ged-sci-050",
+   "chapterId": "sci-physical",
+   "topic": "speed calculation",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A car travels 150 km in 3 hours. What is its average speed in km/h?",
+   "explanationMm": "150÷3=50 km/h ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 50,
+   "tolerance": 0.01
+  },
+  {
+   "id": "ged-sci-051",
+   "chapterId": "sci-physical",
+   "topic": "density",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "A block has mass 40 g and volume 8 cm³. What is its density in g/cm³?",
+   "explanationMm": "သိပ်သည်းဆ=ဒြပ်ထု÷ထုထည်=40÷8=5 g/cm³ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 5,
+   "tolerance": 0.01
+  },
+  {
+   "id": "ged-sci-052",
+   "chapterId": "sci-life",
+   "topic": "population change",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A population grows from 800 to 1000. By how many individuals did it increase?",
+   "explanationMm": "1000-800=200 ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 200,
+   "tolerance": 0
+  },
+  {
+   "id": "ged-sci-053",
+   "chapterId": "sci-earth",
+   "topic": "temperature range",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "A city's temperature ranged from 18°C to 33°C in one day. What was the temperature range in °C?",
+   "explanationMm": "33-18=15°C ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 15,
+   "tolerance": 0
+  },
+  {
+   "id": "ged-sci-054",
+   "chapterId": "sci-method",
+   "topic": "average measurement",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Three measurements of a length are 10 cm, 12 cm and 14 cm. What is the mean length in cm?",
+   "explanationMm": "(10+12+14)÷3=36÷3=12 cm ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 12,
+   "tolerance": 0.01
+  },
+  {
+   "id": "ged-sci-055",
+   "chapterId": "sci-life",
+   "topic": "heart rate and exercise",
+   "difficulty": 1,
+   "type": "passage_set",
+   "prompt": "Which conclusion is best supported by the data?",
+   "explanationMm": "လှုပ်ရှားမှု ပြင်းထန်လာသည်နှင့်အမျှ နှလုံးခုန်နှုန်း တက်လာပြီး အနားယူပြီးနောက် ပြန်ကျသွားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Heart rate stays the same during all activities",
+    "Heart rate rises as activity becomes harder",
+    "Heart rate falls most during the hardest activity",
+    "Resting after exercise raises heart rate the most"
+   ],
+   "answer": 1,
+   "passage": "A student measured her pulse in four situations. Sitting quietly: 70 beats per minute. Walking slowly: 95 beats per minute. Running fast: 140 beats per minute. After sitting and resting for five minutes: 75 beats per minute."
+  },
+  {
+   "id": "ged-sci-056",
+   "chapterId": "sci-life",
+   "topic": "bacteria growth temperature",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "At which temperature did the bacteria grow best in this test?",
+   "explanationMm": "37°C တွင် ကိုလိုနီ အများဆုံး 85 ခု ပေါက်သောကြောင့် ထိုအပူချိန်တွင် အကောင်းဆုံး ကြီးထွားသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "At 5 degrees Celsius in the coldest dish",
+    "At 20 degrees Celsius at room temperature",
+    "At 60 degrees Celsius in the hottest dish",
+    "At 37 degrees Celsius"
+   ],
+   "answer": 3,
+   "passage": "Equal amounts of the same bacteria were placed on four dishes for one day. Colonies counted afterwards: at 5°C, 2 colonies; at 20°C, 12 colonies; at 37°C, 85 colonies; at 60°C, 3 colonies."
+  },
+  {
+   "id": "ged-sci-057",
+   "chapterId": "sci-life",
+   "topic": "inheritance probability",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "What is the chance that a child of these two parents shows the recessive trait?",
+   "explanationMm": "Bb × Bb တွင် bb ရနိုင်ခြေသည် လေးခုတွင် တစ်ခုဖြစ်သောကြောင့် 25% ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "About 1 in 4, or 25 percent",
+    "About 1 in 2, or 50 percent of children",
+    "About 3 in 4, or 75 percent of children",
+    "None of the children could show it at all"
+   ],
+   "answer": 0,
+   "passage": "A trait is controlled by one gene with two forms: B (dominant) and b (recessive). The recessive trait appears only in a person with two b copies (bb). Both parents have the genotype Bb, so each parent passes either B or b to a child."
+  },
+  {
+   "id": "ged-sci-058",
+   "chapterId": "sci-life",
+   "topic": "decomposers",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What is the main role of the fungi and bacteria described?",
+   "explanationMm": "မှိုနှင့် ဘက်တီးရီးယားများသည် သေဆုံးပစ္စည်းများကို ချေဖျက်ပြီး အာဟာရဓာတ်များ ပြန်လည်ရရှိစေသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "They make new sunlight for the forest plants to use each day",
+    "They hunt small animals for food in the soil",
+    "They break down dead matter and recycle nutrients",
+    "They stop all plants from growing in the forest"
+   ],
+   "answer": 2,
+   "passage": "On a forest floor, fallen leaves slowly disappear over a season. Fungi and bacteria grow through the dead leaves, digesting them. Minerals from the leaves return to the soil, where tree roots can absorb them again."
+  },
+  {
+   "id": "ged-sci-059",
+   "chapterId": "sci-physical",
+   "topic": "heating different masses",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "Why did the water in Beaker B warm up more slowly?",
+   "explanationMm": "ပမာဏပိုများသော ရေကို အပူပေးရန် စွမ်းအင်ပိုလိုသောကြောင့် အပူချိန် တက်နှုန်း နှေးသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "It started at a much lower temperature than A",
+    "The heater gave Beaker B no heat at all",
+    "It had more water to heat with the same heater",
+    "Larger amounts of water always cool themselves"
+   ],
+   "answer": 2,
+   "passage": "Two beakers were heated with identical heaters. Beaker A held 100 mL of water and Beaker B held 200 mL. Both started at 20°C. After five minutes, A reached 45°C while B reached only 32°C."
+  },
+  {
+   "id": "ged-sci-060",
+   "chapterId": "sci-physical",
+   "topic": "ramp height and distance",
+   "difficulty": 1,
+   "type": "passage_set",
+   "prompt": "What pattern do the results show?",
+   "explanationMm": "စောင်းတန်း မြင့်လာသည်နှင့်အမျှ ဘောလုံး လိမ့်သွားသော အကွာအဝေး ပိုများလာသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "A higher ramp made the ball roll farther",
+    "A higher ramp made the ball roll less far",
+    "Ramp height had no effect on the distance",
+    "The ball rolled farthest from the lowest ramp"
+   ],
+   "answer": 0,
+   "passage": "A ball was released from the top of a ramp onto a flat floor. Ramp height 10 cm: ball rolled 40 cm. Height 20 cm: ball rolled 75 cm. Height 30 cm: ball rolled 110 cm. The same ball and floor were used each time."
+  },
+  {
+   "id": "ged-sci-061",
+   "chapterId": "sci-physical",
+   "topic": "solubility and temperature",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "Which statement matches the sugar data?",
+   "explanationMm": "အပူချိန် တက်လာသည်နှင့်အမျှ ပျော်ဝင်နိုင်သော သကြားပမာဏ ပိုများလာသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Less sugar dissolves as water gets hotter",
+    "Temperature never changes how much dissolves",
+    "Sugar dissolves only in cold water, not hot",
+    "More sugar dissolves in hotter water"
+   ],
+   "answer": 3,
+   "passage": "The greatest mass of sugar that can dissolve in 100 mL of water was measured. At 20°C: 200 g. At 50°C: 260 g. At 80°C: 360 g."
+  },
+  {
+   "id": "ged-sci-062",
+   "chapterId": "sci-physical",
+   "topic": "voltage and current",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "What is the resistance of this circuit part? (Resistance = voltage divided by current.)",
+   "explanationMm": "3÷0.5=6၊ 6÷1=6၊ 9÷1.5=6 ဖြစ်သောကြောင့် ခုခံမှုသည် 6 ohms ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "0.5 ohms, found by dividing current by voltage",
+    "6 ohms",
+    "3 ohms, the smallest voltage in the table",
+    "18 ohms, found by adding all the voltages"
+   ],
+   "answer": 1,
+   "passage": "A student changed the voltage across a resistor and measured the current each time. 3 volts gave 0.5 amperes. 6 volts gave 1.0 ampere. 9 volts gave 1.5 amperes."
+  },
+  {
+   "id": "ged-sci-063",
+   "chapterId": "sci-earth",
+   "topic": "air pressure and weather",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What weather change is most likely coming to this town?",
+   "explanationMm": "လေဖိအား ကျဆင်းခြင်းသည် မိုးတိမ်နှင့် မိုးရွာနိုင်ခြေ ပိုများလာခြင်းကို ပြသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Clouds and rain are likely approaching",
+    "A long dry spell with clear skies is certain",
+    "Snow is certain because pressure is falling",
+    "The weather cannot change when pressure falls"
+   ],
+   "answer": 0,
+   "passage": "A weather station recorded air pressure over one day. Morning: 1020 units. Midday: 1012 units. Evening: 1004 units. At the same time, clouds thickened and the wind picked up."
+  },
+  {
+   "id": "ged-sci-064",
+   "chapterId": "sci-earth",
+   "topic": "fossils and past climate",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What do these fossils suggest about the region long ago?",
+   "explanationMm": "ဖန်းပင်များသည် နွေးပြီး စိုစွတ်သော နေရာတွင် ပေါက်သောကြောင့် အတိတ်တွင် ရာသီဥတု ပိုနွေးစိုခဲ့သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "It was always covered by thick ice sheets",
+    "Ferns grew there without any water at all",
+    "It was once warmer and wetter than today",
+    "The rocks formed only in the last few years"
+   ],
+   "answer": 2,
+   "passage": "In a cold, dry region, scientists found fossil leaves of large ferns in old rock layers. Living ferns of this kind grow only in warm, wet forests. No such forest exists in the region today."
+  },
+  {
+   "id": "ged-sci-065",
+   "chapterId": "sci-earth",
+   "topic": "carbon dioxide trend",
+   "difficulty": 1,
+   "type": "passage_set",
+   "prompt": "Which statement best describes the measurements?",
+   "explanationMm": "1960 တွင် 315 မှ 2023 တွင် 420 သို့ တိုးလာသောကြောင့် ကာဗွန်ဒိုင်အောက်ဆိုဒ် တိုးနေသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Carbon dioxide has stayed exactly the same",
+    "Carbon dioxide in the air has been increasing",
+    "Carbon dioxide fell sharply after the year 2000",
+    "Carbon dioxide was highest in the year 1960"
+   ],
+   "answer": 1,
+   "passage": "Scientists measured carbon dioxide in the air at the same mountain station for many years. In 1960 the value was about 315 parts per million. In 2000 it was about 370. In 2023 it was about 420."
+  },
+  {
+   "id": "ged-sci-066",
+   "chapterId": "sci-earth",
+   "topic": "groundwater use",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "What is the best explanation for the falling water levels?",
+   "explanationMm": "စုပ်ထုတ်နှုန်းသည် မိုးရေဖြင့် ပြန်ဖြည့်နှုန်းထက် ပိုမြန်သောကြောင့် ရေမျက်နှာပြင် ကျဆင်းသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Rainfall has stopped everywhere on Earth in every season",
+    "Wells make new water whenever they are drilled",
+    "The water table rises when more water is pumped",
+    "Water is being pumped out faster than rain replaces it"
+   ],
+   "answer": 3,
+   "passage": "Farms in a valley drilled many wells and pumped groundwater for irrigation. Rainfall stayed about the same each year, yet the water level in the wells fell by about one metre every year for ten years."
+  },
+  {
+   "id": "ged-sci-067",
+   "chapterId": "sci-method",
+   "topic": "sleep and memory study",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "Why did researchers keep the word lists the same difficulty for both groups?",
+   "explanationMm": "စာလုံးစာရင်း ခက်ခဲမှုကို တူညီစေခြင်းဖြင့် ရမှတ်ကွာခြားမှုသည် အိပ်စက်မှုကြောင့်သာ ဖြစ်ကြောင်း သိနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "To make sure both groups slept exactly the same hours",
+    "So that the tired group would always score higher",
+    "To avoid having to measure memory scores at all",
+    "So list difficulty would not explain the score difference"
+   ],
+   "answer": 3,
+   "passage": "Researchers tested memory in two groups of students. One group slept eight hours; the other slept four hours. Both groups studied word lists of the same length and difficulty, then took the same memory test. The eight-hour group remembered more words."
+  },
+  {
+   "id": "ged-sci-068",
+   "chapterId": "sci-method",
+   "topic": "fertilizer yield plateau",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "Which conclusion is best supported by these results?",
+   "explanationMm": "20 kg နောက်ပိုင်းတွင် အထွက် 40 မှ 42 သို့ အနည်းငယ်သာ တိုးသောကြောင့် အကျိုးနည်းလာသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Each extra 10 kg always adds the same large yield",
+    "Extra fertilizer beyond 20 kg adds very little yield",
+    "Fertilizer reduces yield at every amount tested",
+    "The highest yield came from using no fertilizer"
+   ],
+   "answer": 1,
+   "passage": "Wheat plots received different amounts of fertilizer. Yield per plot: 0 kg gave 20 units; 10 kg gave 32 units; 20 kg gave 40 units; 30 kg gave 42 units. All plots had the same soil, seed, and rainfall."
+  },
+  {
+   "id": "ged-sci-069",
+   "chapterId": "sci-method",
+   "topic": "biased sample",
+   "difficulty": 1,
+   "type": "passage_set",
+   "prompt": "What is the main weakness of this survey?",
+   "explanationMm": "အားကစားခန်းမ အဖွဲ့ဝင်များသာ မေးထားသောကြောင့် မြို့လူကြီးအားလုံးကို ကိုယ်စားမပြုနိုင်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "The survey asked far too many different questions",
+    "Exercise habits can never be studied by a survey of any kind",
+    "Gym members do not represent all adults in the town",
+    "One hundred people is always too many to survey"
+   ],
+   "answer": 2,
+   "passage": "To learn how much adults in a town exercise, a student surveyed 100 people leaving a gym. She found that 90 of them exercised at least three times a week and concluded that most adults in the town exercise often."
+  },
+  {
+   "id": "ged-sci-070",
+   "chapterId": "sci-life",
+   "topic": "insulin and blood sugar",
+   "difficulty": 3,
+   "type": "passage_set",
+   "prompt": "In this system, what does insulin do after a meal?",
+   "explanationMm": "အင်ဆူလင်သည် သွေးထဲမှ သကြားကို ဆဲလ်များထဲ ဝင်ရောက်စေပြီး သွေးသကြားပမာဏ ကျစေသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "It helps body cells take in sugar from the blood",
+    "It raises blood sugar by releasing stored sugar",
+    "It stops the body from digesting food entirely",
+    "It turns sugar directly into bone in the body"
+   ],
+   "answer": 0,
+   "passage": "After a meal, sugar from food enters the blood and blood sugar rises. The pancreas then releases insulin. With insulin present, muscle and other cells absorb sugar from the blood, and blood sugar returns toward its normal level."
+  },
+  {
+   "id": "ged-sci-071",
+   "chapterId": "sci-physical",
+   "topic": "string length and pitch",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "What relationship do the data show?",
+   "explanationMm": "ကြိုး တိုလာသည်နှင့်အမျှ အသံအမြင့် ပိုမြင့်လာကြောင်း ဒေတာက ပြသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Longer strings produce higher-pitched sounds",
+    "Shorter strings produce higher-pitched sounds",
+    "String length has no effect on the pitch",
+    "Pitch depends only on the colour of the string"
+   ],
+   "answer": 1,
+   "passage": "A guitar string was pressed to make its vibrating part shorter or longer. Vibrating length 60 cm gave a low note. Length 40 cm gave a medium note. Length 20 cm gave a high note. The string was plucked the same way each time."
+  },
+  {
+   "id": "ged-sci-072",
+   "chapterId": "sci-earth",
+   "topic": "solar eclipse",
+   "difficulty": 1,
+   "type": "passage_set",
+   "prompt": "What event do people in the shadow see?",
+   "explanationMm": "လသည် နေ�နှင့် ကမ္ဘာကြားတွင် ရောက်သောအခါ နေကို ကွယ်ပြီး နေကြတ်ခြင်း ဖြစ်ပေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "A lunar eclipse, with the Moon blocked by Earth",
+    "A full moon rising in the middle of the day",
+    "The Sun passing in front of the Moon itself",
+    "A solar eclipse, with the Sun blocked by the Moon"
+   ],
+   "answer": 3,
+   "passage": "Sometimes the Moon passes directly between the Sun and Earth. The Moon's shadow falls on a small part of Earth's surface. People inside that shadow see the Sun's bright disc covered for a few minutes."
+  },
+  {
+   "id": "ged-sci-073",
+   "chapterId": "sci-life",
+   "topic": "mitochondria",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Which cell structure releases most of the energy from food?",
+   "explanationMm": "မိုက်တိုကွန်ဒရီးယားသည် အစာမှ စွမ်းအင် ထုတ်ပေးသော ဆဲလ်အစိတ်အပိုင်း ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Mitochondrion",
+    "Ribosome that builds proteins",
+    "Vacuole that stores water",
+    "Cell wall that gives shape"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-074",
+   "chapterId": "sci-life",
+   "topic": "dna base pairing",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "In DNA, the base adenine (A) normally pairs with which base?",
+   "explanationMm": "DNA တွင် A သည် T နှင့်၊ C သည် G နှင့် အမြဲ တွဲဖက်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Cytosine (C) in every case",
+    "Guanine (G) in every case",
+    "Thymine (T)",
+    "Another adenine (A) always"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-075",
+   "chapterId": "sci-life",
+   "topic": "dominant trait",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "A person with one dominant and one recessive copy of a gene will usually show:",
+   "explanationMm": "အသာစီးရသော မျိုးဗီဇ တစ်ခု ရှိရုံဖြင့် ထိုလက္ခဏာ ပေါ်လာသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "The recessive trait only",
+    "Neither trait at any time",
+    "The dominant trait",
+    "Both traits mixed equally"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-076",
+   "chapterId": "sci-life",
+   "topic": "decomposer example",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Which organism is a decomposer in a forest?",
+   "explanationMm": "သေဆုံးသစ်တုံးပေါ်မှ မှိုသည် သေဆုံးပစ္စည်းကို ချေဖျက်သော ချေဖျက်သူ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "A fungus growing on a dead log",
+    "A deer eating young leaves",
+    "An oak tree making its food",
+    "A hawk hunting small birds"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-077",
+   "chapterId": "sci-life",
+   "topic": "alveoli gas exchange",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Gas exchange in human lungs happens mainly in tiny air sacs called:",
+   "explanationMm": "အယ်ဗီအိုလိုင်ဟု ခေါ်သော လေအိတ်ငယ်များတွင် အောက်ဆီဂျင်နှင့် ကာဗွန်ဒိုင်အောက်ဆိုဒ် လဲလှယ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Bronchi, the large air tubes",
+    "The windpipe in the throat",
+    "Ribs that protect the lungs",
+    "Alveoli"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-078",
+   "chapterId": "sci-life",
+   "topic": "vaccines",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "How does a vaccine mainly protect a person?",
+   "explanationMm": "ကာကွယ်ဆေးသည် ကိုယ်ခံအားစနစ်ကို ကြိုတင် လေ့ကျင့်ပေးသောကြောင့် နောက်ပိုင်းတွင် မြန်မြန် တုံ့ပြန်နိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "It kills every germ in the air around the person at all times",
+    "It trains the immune system to respond faster later",
+    "It replaces the need for food and clean water",
+    "It makes the blood unable to carry any germs"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-079",
+   "chapterId": "sci-physical",
+   "topic": "density and floating",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Oil floats on water mainly because oil is:",
+   "explanationMm": "ဆီသည် ရေထက် သိပ်သည်းဆ နည်းသောကြောင့် ရေပေါ်တွင် ပေါ်နေသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Less dense than water",
+    "Heavier than the same volume of water",
+    "Always hotter than the water below",
+    "Attracted upward by magnets in the air"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-080",
+   "chapterId": "sci-physical",
+   "topic": "inertia",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A book resting on a table stays still until pushed. This best shows:",
+   "explanationMm": "တွန်းအားမရှိလျှင် အရာဝတ္ထု ရပ်နေမြဲ ရပ်နေခြင်းသည် အင်နာရှာ သဘော ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Friction creating new energy",
+    "Gravity switching off indoors",
+    "Inertia",
+    "Magnetism pulling the book down"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-081",
+   "chapterId": "sci-physical",
+   "topic": "kinetic energy",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Which object has kinetic energy because it is moving?",
+   "explanationMm": "ရွေ့လျားနေသော အရာဝတ္ထုတွင် အရွေ့စွမ်းအင် ရှိသည်။ လိမ့်နေသော ဘောလုံးတွင် ထိုစွမ်းအင် ရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "A stretched rubber band held still",
+    "A rolling ball",
+    "A book sitting on a high shelf",
+    "Water stored behind a closed dam"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-082",
+   "chapterId": "sci-physical",
+   "topic": "chemical change",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Which of these is a chemical change?",
+   "explanationMm": "သံချေးတက်ခြင်းတွင် ပစ္စည်းအသစ် ဖြစ်ပေါ်သောကြောင့် ဓာတုပြောင်းလဲမှု ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Ice melting into liquid water",
+    "Paper being cut into small pieces",
+    "Salt dissolving and later recovered",
+    "Iron rusting in damp air"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-083",
+   "chapterId": "sci-physical",
+   "topic": "atomic number",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "The atomic number of an element equals the number of which particles in its atoms?",
+   "explanationMm": "အက်တမ်နံပါတ်သည် အက်တမ်တစ်ခုရှိ ပရိုတွန် အရေအတွက်နှင့် တူညီသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Neutrons in the nucleus only",
+    "Electrons shared with other atoms",
+    "Molecules in a sample of the element",
+    "Protons"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-084",
+   "chapterId": "sci-physical",
+   "topic": "reflection",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Seeing your face in a mirror is an example of light:",
+   "explanationMm": "မှန်တွင် မျက်နှာ မြင်ရခြင်းသည် အလင်း ပြန်ဟပ်ခြင်းကြောင့် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Bending through a glass lens",
+    "Reflecting",
+    "Being absorbed completely",
+    "Turning into sound energy"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-085",
+   "chapterId": "sci-physical",
+   "topic": "neutralisation",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "When an acid is mixed with a base in the right amounts, the products are usually:",
+   "explanationMm": "အက်စစ်နှင့် ဘေ့စ် ဓာတ်ပြုသောအခါ ဆားနှင့် ရေ ဖြစ်ပေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Only a stronger acid mixture",
+    "Only hydrogen gas and oxygen",
+    "A salt and water",
+    "A metal and a new strong base"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-086",
+   "chapterId": "sci-physical",
+   "topic": "conduction",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "A metal spoon in hot soup becomes hot at the handle end mainly by:",
+   "explanationMm": "အပူသည် သတ္တုတစ်လျှောက် ကူးစက်သွားခြင်းကို အပူကူးခြင်း ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Conduction",
+    "Radiation through empty space",
+    "Evaporation of the metal spoon",
+    "Magnetism from the hot soup"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-087",
+   "chapterId": "sci-earth",
+   "topic": "igneous rock",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Igneous rock forms when:",
+   "explanationMm": "ချော်ရည် အေးပြီး မာလာသောအခါ မီးသင့်ကျောက် ဖြစ်ပေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Layers of sand are pressed for ages",
+    "Molten rock cools and hardens",
+    "Old rock is changed by heat and pressure",
+    "Plants decay and turn into coal seams"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ged-sci-088",
+   "chapterId": "sci-earth",
+   "topic": "renewable energy",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Which energy source is renewable?",
+   "explanationMm": "နေရောင်ခြည် စွမ်းအင်သည် ကုန်ဆုံးမသွားဘဲ ပြန်လည် ရရှိနိုင်သော စွမ်းအင် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Coal dug from deep mines",
+    "Natural gas from underground",
+    "Oil pumped from oil fields",
+    "Solar energy"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ged-sci-089",
+   "chapterId": "sci-earth",
+   "topic": "latitude and climate",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Places near the equator are generally warm because they receive:",
+   "explanationMm": "အီကွေတာအနီးတွင် နေရောင်ခြည် တိုက်ရိုက် ပိုရသောကြောင့် တစ်နှစ်ပတ်လုံး နွေးသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "More direct sunlight through the year",
+    "Less sunlight than the polar regions",
+    "Heat only from ocean volcanoes",
+    "Warmth from being closer to the Moon"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-090",
+   "chapterId": "sci-earth",
+   "topic": "gravity and orbit",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "The Moon stays in orbit around Earth mainly because of:",
+   "explanationMm": "ကမ္ဘာ့ ဆွဲငင်အားက လကို ဆွဲထားသောကြောင့် လသည် ကမ္ဘာကို လှည့်ပတ်နေသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Magnets buried under Earth's surface",
+    "Air pressure pushing the Moon in circles",
+    "Earth's gravity pulling on the Moon",
+    "Sunlight pushing the Moon around Earth"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-091",
+   "chapterId": "sci-method",
+   "topic": "dependent variable",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "In an experiment, the result you measure is called the:",
+   "explanationMm": "တိုင်းတာရသော ရလဒ်ကို မှီခိုကိန်းရှင် ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Independent variable you change",
+    "Constant kept the same throughout",
+    "Dependent variable",
+    "Hypothesis written before the test"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ged-sci-092",
+   "chapterId": "sci-method",
+   "topic": "correlation and causation",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Ice-cream sales and swimming accidents both rise in summer. This alone does not prove ice cream causes accidents because:",
+   "explanationMm": "ပူသောရာသီဥတုက နှစ်မျိုးလုံး တိုးစေနိုင်သောကြောင့် ဆက်စပ်မှုသည် အကြောင်းရင်း ဖြစ်ကြောင်း မပြပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Hot weather could explain both increases",
+    "Numbers can never be used in science at all",
+    "Accidents only happen in the winter season",
+    "Ice cream is always eaten indoors in summer"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ged-sci-093",
+   "chapterId": "sci-life",
+   "topic": "photosynthesis needs",
+   "difficulty": 1,
+   "type": "mcq_multi",
+   "prompt": "Which things do green plants need for photosynthesis? Select all that apply.",
+   "explanationMm": "အလင်းမှီအစာချက်ရန် နေရောင်ခြည်၊ ရေနှင့် ကာဗွန်ဒိုင်အောက်ဆိုဒ် လိုအပ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Sunlight",
+    "Water",
+    "Carbon dioxide",
+    "Complete darkness"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "ged-sci-094",
+   "chapterId": "sci-physical",
+   "topic": "forms of energy",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which are forms of energy? Select all that apply.",
+   "explanationMm": "အလင်း၊ အပူနှင့် အသံတို့သည် စွမ်းအင်ပုံစံများ ဖြစ်သည်။ ထုထည်သည် စွမ်းအင် မဟုတ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Light energy",
+    "Mass of an object",
+    "Heat energy",
+    "Sound energy"
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "ged-sci-095",
+   "chapterId": "sci-earth",
+   "topic": "water cycle processes",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which processes are part of the water cycle? Select all that apply.",
+   "explanationMm": "အငွေ့ပျံခြင်း၊ ငွေ့ရည်ဖွဲ့ခြင်းနှင့် မိုးရွာခြင်းတို့သည် ရေသံသရာ၏ အစိတ်အပိုင်းများ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Evaporation",
+    "Photosynthesis in leaves",
+    "Condensation",
+    "Precipitation"
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "ged-sci-096",
+   "chapterId": "sci-method",
+   "topic": "good experiment features",
+   "difficulty": 3,
+   "type": "mcq_multi",
+   "prompt": "Which features make an experiment's conclusion more trustworthy? Select all that apply.",
+   "explanationMm": "ကြီးမားသော နမူနာ၊ ထိန်းချုပ်အုပ်စုနှင့် ထပ်ခါစမ်းသပ်ခြင်းတို့က ကောက်ချက်ကို ပိုယုံကြည်စေသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Changing many variables at once",
+    "A large sample size",
+    "A control group for comparison",
+    "Repeating the test several times"
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "ged-sci-097",
+   "chapterId": "sci-life",
+   "topic": "viruses and cells",
+   "difficulty": 3,
+   "type": "true_false",
+   "prompt": "True or false: Viruses are made of cells, just like bacteria.",
+   "explanationMm": "ဗိုင်းရပ်စ်များသည် ဆဲလ်များဖြင့် ဖွဲ့စည်းထားခြင်း မရှိဘဲ သက်ရှိဆဲလ်ထဲတွင်သာ ပွားများနိုင်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": false
+  },
+  {
+   "id": "ged-sci-098",
+   "chapterId": "sci-physical",
+   "topic": "mass and weight",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: An object's mass stays the same on the Moon, but its weight is less there.",
+   "explanationMm": "ထုထည်သည် နေရာမရွေး တူညီပြီး အလေးချိန်သည် ဆွဲငင်အားနည်းသော လပေါ်တွင် ပိုနည်းသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "ged-sci-099",
+   "chapterId": "sci-earth",
+   "topic": "earth rotation",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: Day and night are caused by Earth rotating on its axis.",
+   "explanationMm": "ကမ္ဘာသည် မိမိဝင်ရိုးပေါ်တွင် လည်ပတ်သောကြောင့် နေ့နှင့် ည ဖြစ်ပေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "ged-sci-100",
+   "chapterId": "sci-method",
+   "topic": "scientific theory",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: In science, a theory is just a guess with no evidence behind it.",
+   "explanationMm": "သိပ္ပံတွင် သီအိုရီသည် သက်သေအထောက်အထား များစွာဖြင့် ထောက်ခံထားသော ရှင်းလင်းချက် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": false
+  },
+  {
+   "id": "ged-sci-101",
+   "chapterId": "sci-life",
+   "topic": "human chromosomes",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: Most human body cells contain 46 chromosomes.",
+   "explanationMm": "လူ့ခန္ဓာကိုယ် ဆဲလ်အများစုတွင် ခရိုမိုဆုန်း 46 ခု ရှိသည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": true
+  },
+  {
+   "id": "ged-sci-102",
+   "chapterId": "sci-life",
+   "topic": "producer term",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "Organisms that make their own food, such as green plants, are called ____.",
+   "explanationMm": "ကိုယ်ပိုင်အစာ ချက်လုပ်နိုင်သော သက်ရှိများကို ထုတ်လုပ်သူ (producer) ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "producers",
+   "acceptedVariants": [
+    "producer",
+    "Producers",
+    "Producer"
+   ]
+  },
+  {
+   "id": "ged-sci-103",
+   "chapterId": "sci-physical",
+   "topic": "unit of energy",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "Energy is measured in ____ in the SI system.",
+   "explanationMm": "စွမ်းအင်၏ SI ယူနစ်သည် ဂျိုး (joule) ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "joule",
+   "acceptedVariants": [
+    "joules",
+    "Joule",
+    "Joules"
+   ]
+  },
+  {
+   "id": "ged-sci-104",
+   "chapterId": "sci-earth",
+   "topic": "earth layer",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "The hot, mostly solid layer of Earth below the crust is called the ____.",
+   "explanationMm": "အပေါ်ယံလွှာအောက်ရှိ ပူပြီး အများအားဖြင့် အစိုင်အခဲဖြစ်သော လွှာကို မန်တယ် (mantle) ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "mantle",
+   "acceptedVariants": [
+    "Mantle"
+   ]
+  },
+  {
+   "id": "ged-sci-105",
+   "chapterId": "sci-method",
+   "topic": "control group term",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "In an experiment, the group that does not receive the treatment being tested is the ____ group.",
+   "explanationMm": "စမ်းသပ်ကုသမှု မခံရသော အုပ်စုကို ထိန်းချုပ်အုပ်စု (control group) ဟု ခေါ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": "control",
+   "acceptedVariants": [
+    "Control"
+   ]
+  },
+  {
+   "id": "ged-sci-106",
+   "chapterId": "sci-physical",
+   "topic": "power calculation",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A machine does 600 joules of work in 30 seconds. What is its power in watts? (Power = work divided by time.)",
+   "explanationMm": "600÷30=20 ဖြစ်သောကြောင့် စွမ်းအားသည် 20 watts ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 20.0,
+   "tolerance": 0.01
+  },
+  {
+   "id": "ged-sci-107",
+   "chapterId": "sci-life",
+   "topic": "percent survival",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "Of 200 seedlings planted, 150 survived. What percentage survived?",
+   "explanationMm": "150÷200×100=75 ဖြစ်သောကြောင့် 75% ရှင်သန်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 75.0,
+   "tolerance": 0.01
+  },
+  {
+   "id": "ged-sci-108",
+   "chapterId": "sci-earth",
+   "topic": "rainfall total",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "Rainfall was 12 mm on Monday, 8 mm on Tuesday, and 20 mm on Wednesday. What was the total rainfall in mm?",
+   "explanationMm": "12+8+20=40 ဖြစ်သောကြောင့် စုစုပေါင်း မိုးရေချိန်သည် 40 mm ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 40,
+   "tolerance": 0.01
+  },
+  {
+   "id": "ged-sci-109",
+   "chapterId": "sci-method",
+   "topic": "mean of trials",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Four trial times are 6 s, 8 s, 10 s, and 12 s. What is the mean time in seconds?",
+   "explanationMm": "(6+8+10+12)÷4=36÷4=9 ဖြစ်သောကြောင့် ပျမ်းမျှအချိန်သည် 9 seconds ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 9.0,
+   "tolerance": 0.01
+  },
+  {
+   "id": "ged-sci-110",
+   "chapterId": "sci-physical",
+   "topic": "distance from speed",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "A cyclist rides at 15 km/h for 2.5 hours. How far does she travel, in km?",
+   "explanationMm": "15×2.5=37.5 ဖြစ်သောကြောင့် အကွာအဝေးသည် 37.5 km ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "answer": 37.5,
+   "tolerance": 0.01
+  },
+  {
+   "id": "ged-sci-111",
+   "chapterId": "sci-life",
+   "topic": "organ systems matching",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each human organ with its main job.",
+   "explanationMm": "နှလုံးက သွေးညှစ်၊ အဆုတ်က လေရှူ၊ အစာအိမ်က အစာချေ၊ ဦးနှောက်က ထိန်းချုပ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "heart",
+     "pumps blood"
+    ],
+    [
+     "lungs",
+     "take in oxygen"
+    ],
+    [
+     "stomach",
+     "digests food"
+    ],
+    [
+     "brain",
+     "controls the body"
+    ]
+   ]
+  },
+  {
+   "id": "ged-sci-112",
+   "chapterId": "sci-earth",
+   "topic": "earth spheres matching",
+   "difficulty": 3,
+   "type": "matching",
+   "prompt": "Match each term with what it describes.",
+   "explanationMm": "လေထုသည် လေ၊ ရေထုသည် ရေ၊ ကျောက်ထုသည် ကျောက်နှင့် သက်ရှိထုသည် သက်ရှိများ ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "pairs": [
+    [
+     "atmosphere",
+     "layer of gases"
+    ],
+    [
+     "hydrosphere",
+     "Earth's water"
+    ],
+    [
+     "lithosphere",
+     "rock and soil"
+    ],
+    [
+     "biosphere",
+     "all living things"
+    ]
+   ]
+  },
+  {
+   "id": "ged-sci-113",
+   "chapterId": "sci-earth",
+   "topic": "planet order",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "Put these planets in order of distance from the Sun, nearest first.",
+   "explanationMm": "နေ�နှင့် အနီးဆုံးမှ အစဉ်မှာ Mercury၊ Venus၊ Earth၊ Mars ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Earth",
+    "Mercury",
+    "Mars",
+    "Venus"
+   ],
+   "answer": [
+    1,
+    3,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "ged-sci-114",
+   "chapterId": "sci-method",
+   "topic": "method steps order",
+   "difficulty": 1,
+   "type": "ordering",
+   "prompt": "Put these steps of a fair test in a sensible order, first step first.",
+   "explanationMm": "အစဉ်မှာ မေးခွန်းမေး၊ ခန့်မှန်းချက်၊ စမ်းသပ်မှု၊ ကောက်ချက် ဖြစ်သည်။",
+   "lessonUrl": "https://www.atuthin.com/",
+   "options": [
+    "Draw a conclusion",
+    "Ask a question",
+    "Carry out the test",
+    "Make a hypothesis"
+   ],
+   "answer": [
+    1,
+    3,
+    2,
+    0
+   ]
+  }
+ ],
+ "mocks": [
+  {
+   "id": "ged-sci-mock-1",
+   "title": "GED Science Mock Test 1 — Exam-Style (own-written)",
+   "durationMinutes": 90,
+   "questionIds": [
+    "ged-sci-001",
+    "ged-sci-002",
+    "ged-sci-003",
+    "ged-sci-004",
+    "ged-sci-005",
+    "ged-sci-006",
+    "ged-sci-007",
+    "ged-sci-008",
+    "ged-sci-009",
+    "ged-sci-010",
+    "ged-sci-011",
+    "ged-sci-012",
+    "ged-sci-019",
+    "ged-sci-020",
+    "ged-sci-021",
+    "ged-sci-022",
+    "ged-sci-023",
+    "ged-sci-024",
+    "ged-sci-025",
+    "ged-sci-026",
+    "ged-sci-027",
+    "ged-sci-028",
+    "ged-sci-029",
+    "ged-sci-030",
+    "ged-sci-031"
+   ]
+  },
+  {
+   "id": "ged-sci-mock-2",
+   "title": "GED Science Mock Exam 2 (own-written) — Exam-Style (own-written)",
+   "durationMinutes": 90,
+   "questionIds": [
+    "ged-sci-110",
+    "ged-sci-089",
+    "ged-sci-068",
+    "ged-sci-073",
+    "ged-sci-086",
+    "ged-sci-072",
+    "ged-sci-092",
+    "ged-sci-075",
+    "ged-sci-106",
+    "ged-sci-095",
+    "ged-sci-100",
+    "ged-sci-078",
+    "ged-sci-080",
+    "ged-sci-088",
+    "ged-sci-114",
+    "ged-sci-111",
+    "ged-sci-085",
+    "ged-sci-063",
+    "ged-sci-096",
+    "ged-sci-056",
+    "ged-sci-094",
+    "ged-sci-090",
+    "ged-sci-109",
+    "ged-sci-076",
+    "ged-sci-082",
+    "ged-sci-066",
+    "ged-sci-105",
+    "ged-sci-055",
+    "ged-sci-103",
+    "ged-sci-064",
+    "ged-sci-067",
+    "ged-sci-074"
+   ]
+  },
+  {
+   "id": "ged-sci-mock-3",
+   "title": "GED Science Mock Exam 3 (own-written) — Exam-Style (own-written)",
+   "durationMinutes": 90,
+   "questionIds": [
+    "ged-sci-107",
+    "ged-sci-091",
+    "ged-sci-053",
+    "ged-sci-079",
+    "ged-sci-101",
+    "ged-sci-038",
+    "ged-sci-032",
+    "ged-sci-062",
+    "ged-sci-039",
+    "ged-sci-054",
+    "ged-sci-108",
+    "ged-sci-016",
+    "ged-sci-045",
+    "ged-sci-018",
+    "ged-sci-113",
+    "ged-sci-046",
+    "ged-sci-070",
+    "ged-sci-044",
+    "ged-sci-112",
+    "ged-sci-051",
+    "ged-sci-035",
+    "ged-sci-033",
+    "ged-sci-099",
+    "ged-sci-060",
+    "ged-sci-015",
+    "ged-sci-034",
+    "ged-sci-037",
+    "ged-sci-083",
+    "ged-sci-093",
+    "ged-sci-069",
+    "ged-sci-017",
+    "ged-sci-098"
+   ]
+  }
+ ]
 }

@@ -1,613 +1,1652 @@
 {
-  "packId": "grade12-chemistry",
-  "track": "grade12",
-  "subject": "Chemistry",
-  "subjectMm": "ဓာတုဗေဒ",
-  "version": 1,
-  "chapters": [
-    {
-      "id": "atomic-periodic",
-      "title": "Atomic Structure and Periodic Table",
-      "titleMm": "အက်တမ်ဖွဲ့စည်းပုံနှင့် periodic table"
-    },
-    {
-      "id": "bonding",
-      "title": "Chemical Bonding",
-      "titleMm": "ဓာတုနှောင်ကြိုးများ"
-    },
-    {
-      "id": "mole-stoichiometry",
-      "title": "Mole and Stoichiometry",
-      "titleMm": "mole နှင့် stoichiometry"
-    },
-    {
-      "id": "acids-bases-equilibrium",
-      "title": "Acids, Bases and Equilibrium",
-      "titleMm": "အက်စစ်၊ ဘေ့စ်နှင့် ဟန်ချက်"
-    },
-    {
-      "id": "organic-intro",
-      "title": "Introduction to Organic Chemistry",
-      "titleMm": "အော်ဂဲနစ်ဓာတုဗေဒ အခြေခံ"
-    },
-    {
-      "id": "electrochemistry",
-      "title": "Electrochemistry",
-      "titleMm": "လျှပ်စစ်ဓာတုဗေဒ"
-    }
-  ],
-  "questions": [
-    {
-      "id": "g12-chem-001",
-      "chapterId": "atomic-periodic",
-      "topic": "atomic number",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "An atom has 11 protons. Its atomic number is:",
-      "options": [
-        "11",
-        "22",
-        "23",
-        "12"
-      ],
-      "answer": 0,
-      "explanationMm": "atomic number က proton အရေအတွက်ဖြစ်လို့ 11 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-002",
-      "chapterId": "atomic-periodic",
-      "topic": "neutrons",
-      "difficulty": 2,
-      "type": "numeric",
-      "prompt": "An atom has mass number 23 and atomic number 11. How many neutrons?",
-      "answer": 12.0,
-      "tolerance": 0.001,
-      "explanationMm": "neutron=23−11=12 လုံးပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-003",
-      "chapterId": "atomic-periodic",
-      "topic": "electron shells",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "True or false: the first electron shell holds a maximum of 2 electrons.",
-      "answer": true,
-      "explanationMm": "ပထမ shell က electron အများဆုံး 2 လုံး ဆန့်ပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-004",
-      "chapterId": "atomic-periodic",
-      "topic": "periodic groups",
-      "difficulty": 2,
-      "type": "fill_blank",
-      "prompt": "Elements in the same vertical column of the periodic table form a ____.",
-      "answer": "group",
-      "acceptedVariants": [
-        "Group"
-      ],
-      "explanationMm": "ဒေါင်လိုက် ကော်လံကို group လို့ ခေါ်ပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-005",
-      "chapterId": "atomic-periodic",
-      "topic": "noble gases",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "Which element is a noble gas?",
-      "options": [
-        "oxygen",
-        "argon",
-        "chlorine",
-        "sodium"
-      ],
-      "answer": 1,
-      "explanationMm": "argon က noble gas ဖြစ်ပြီး အပြင် shell ပြည့်နေပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-006",
-      "chapterId": "atomic-periodic",
-      "topic": "subatomic particles",
-      "difficulty": 2,
-      "type": "mcq_multi",
-      "prompt": "Which particles are found in the nucleus? Select all that apply.",
-      "options": [
-        "proton",
-        "neutron",
-        "electron",
-        "photon"
-      ],
-      "answer": [
-        0,
-        1
-      ],
-      "explanationMm": "nucleus ထဲမှာ proton နဲ့ neutron ရှိပြီး electron က အပြင်မှာ လှည့်နေပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-007",
-      "chapterId": "bonding",
-      "topic": "ionic bonding",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "Sodium chloride forms by:",
-      "options": [
-        "sharing of electrons equally between the two atoms",
-        "transfer of protons",
-        "transfer of electrons from sodium to chlorine",
-        "sharing of neutrons"
-      ],
-      "answer": 2,
-      "explanationMm": "sodium က electron တစ်လုံး chlorine ကို လွှဲပေးပြီး ion တွေ ဖြစ်လာပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-008",
-      "chapterId": "bonding",
-      "topic": "covalent bonding",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "True or false: covalent bonds involve sharing pairs of electrons.",
-      "answer": true,
-      "explanationMm": "covalent bond က electron အတွဲ မျှဝေခြင်းဖြစ်ပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-009",
-      "chapterId": "bonding",
-      "topic": "water formula",
-      "difficulty": 1,
-      "type": "fill_blank",
-      "prompt": "The chemical formula of water is ____.",
-      "answer": "H2O",
-      "acceptedVariants": [
-        "H₂O"
-      ],
-      "explanationMm": "ရေမှာ hydrogen 2 လုံး၊ oxygen 1 လုံး ပါလို့ H2O ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-010",
-      "chapterId": "bonding",
-      "topic": "metallic bonding",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "Metals conduct electricity because they have:",
-      "options": [
-        "free protons",
-        "no electrons",
-        "fixed positive ions locked in the lattice",
-        "delocalised electrons that can move"
-      ],
-      "answer": 3,
-      "explanationMm": "metal တွေမှာ လွတ်လပ်စွာ ရွေ့နိုင်တဲ့ delocalised electron တွေ ရှိပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-011",
-      "chapterId": "bonding",
-      "topic": "bonding matching",
-      "difficulty": 2,
-      "type": "matching",
-      "prompt": "Match each substance with its main bond type.",
-      "pairs": [
-        [
-          "NaCl",
-          "ionic"
-        ],
-        [
-          "H2O",
-          "covalent"
-        ],
-        [
-          "copper",
-          "metallic"
-        ],
-        [
-          "diamond",
-          "covalent (giant)"
-        ]
-      ],
-      "explanationMm": "NaCl က ionic၊ ရေက covalent၊ copper က metallic၊ diamond က giant covalent ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-012",
-      "chapterId": "bonding",
-      "topic": "explaining properties",
-      "difficulty": 3,
-      "type": "written",
-      "prompt": "Explain why sodium chloride has a high melting point but conducts electricity when molten, not when solid.",
-      "modelAnswer": "NaCl is a giant ionic lattice; strong electrostatic attractions between oppositely charged ions need much energy to break, so melting point is high. In solid, ions are fixed in lattice and cannot move to carry charge. When molten, ions are free to move, so it conducts.",
-      "rubric": [
-        "Giant ionic lattice, strong attractions (1 mark)",
-        "High energy needed → high melting point (1 mark)",
-        "Solid: ions fixed, cannot carry charge (1 mark)",
-        "Molten: ions mobile, conducts (1 mark)"
-      ],
-      "explanationMm": "ion တွေကြား ဆွဲငင်အား ပြင်းလို့ အရည်ပျော်မှတ် မြင့်ပါတယ်။ အစိုင်အခဲမှာ ion တွေ မရွေ့နိုင်ဘဲ အရည်ပျော်မှ ရွေ့နိုင်လို့ လျှပ်စစ် စီးပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-013",
-      "chapterId": "mole-stoichiometry",
-      "topic": "moles from mass",
-      "difficulty": 2,
-      "type": "numeric",
-      "prompt": "How many moles are in 8 g of oxygen gas O₂? (Mr = 32)",
-      "answer": 0.25,
-      "tolerance": 0.001,
-      "explanationMm": "mole=ဒြပ်ထု/Mr=8/32=0.25 mol ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-014",
-      "chapterId": "mole-stoichiometry",
-      "topic": "relative molecular mass",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "What is Mr of CO₂? (C=12, O=16)",
-      "options": [
-        "44",
-        "28",
-        "32",
-        "60"
-      ],
-      "answer": 0,
-      "explanationMm": "Mr=12+2×16=44 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-015",
-      "chapterId": "mole-stoichiometry",
-      "topic": "concentration",
-      "difficulty": 3,
-      "type": "numeric",
-      "prompt": "0.5 mol of solute is dissolved to make 250 cm³ of solution. Find concentration in mol/dm³.",
-      "answer": 2.0,
-      "tolerance": 0.001,
-      "explanationMm": "250 cm³=0.25 dm³ ဖြစ်လို့ concentration=0.5/0.25=2 mol/dm³ ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-016",
-      "chapterId": "mole-stoichiometry",
-      "topic": "Avogadro",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "True or false: one mole of any substance contains about 6.02×10²³ particles.",
-      "answer": true,
-      "explanationMm": "Avogadro ကိန်းက 6.02×10²³ ခန့်ဖြစ်ပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-017",
-      "chapterId": "mole-stoichiometry",
-      "topic": "balancing",
-      "difficulty": 2,
-      "type": "fill_blank",
-      "prompt": "Balance: ____ H₂ + O₂ → 2 H₂O. (Give the coefficient.)",
-      "answer": "2",
-      "acceptedVariants": [
-        "two"
-      ],
-      "explanationMm": "hydrogen 4 လုံး နှစ်ဖက်လုံး တူအောင် H₂ ရှေ့မှာ 2 ထားရပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-018",
-      "chapterId": "mole-stoichiometry",
-      "topic": "gas volume",
-      "difficulty": 3,
-      "type": "mcq_single",
-      "prompt": "At room conditions, 1 mole of gas occupies about:",
-      "options": [
-        "1 dm³",
-        "24 dm³",
-        "100 dm³",
-        "22.4 cm³"
-      ],
-      "answer": 1,
-      "explanationMm": "အခန်းအခြေအနေမှာ gas 1 mole က 24 dm³ ခန့် ရှိပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-019",
-      "chapterId": "mole-stoichiometry",
-      "topic": "stoichiometry calculation",
-      "difficulty": 3,
-      "type": "written",
-      "prompt": "How many grams of CO₂ form when 6 g of carbon burns completely in oxygen? (C=12, O=16) C + O₂ → CO₂",
-      "modelAnswer": "Moles of C = 6/12 = 0.5 mol. Equation ratio C:CO₂ = 1:1, so 0.5 mol CO₂ forms. Mass = 0.5 × 44 = 22 g.",
-      "rubric": [
-        "Moles of carbon = 0.5 mol (1 mark)",
-        "Uses 1:1 ratio (1 mark)",
-        "Mr CO₂ = 44 (1 mark)",
-        "Mass 22 g (1 mark)"
-      ],
-      "explanationMm": "carbon 6 g က 0.5 mol ဖြစ်ပြီး အချိုး 1:1 မို့ CO₂ 0.5 mol၊ ဒြပ်ထု 0.5×44=22 g ပါ။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-020",
-      "chapterId": "acids-bases-equilibrium",
-      "topic": "pH scale",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "A solution with pH 2 is:",
-      "options": [
-        "strongly alkaline",
-        "neutral",
-        "strongly acidic",
-        "weakly alkaline"
-      ],
-      "answer": 2,
-      "explanationMm": "pH 7 အောက် နိမ့်လေ အက်စစ်ပြင်းလေဖြစ်လို့ pH 2 က ပြင်းတဲ့ အက်စစ်ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-021",
-      "chapterId": "acids-bases-equilibrium",
-      "topic": "neutralisation",
-      "difficulty": 1,
-      "type": "true_false",
-      "prompt": "True or false: acid + alkali → salt + water.",
-      "answer": true,
-      "explanationMm": "neutralisation ရဲ့ အထွေထွေ ညီမျှခြင်းက acid+alkali→salt+water ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-022",
-      "chapterId": "acids-bases-equilibrium",
-      "topic": "indicator",
-      "difficulty": 1,
-      "type": "fill_blank",
-      "prompt": "Litmus turns ____ in acid.",
-      "answer": "red",
-      "acceptedVariants": [
-        "Red"
-      ],
-      "explanationMm": "အက်စစ်ထဲမှာ litmus အနီရောင် ပြောင်းပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-023",
-      "chapterId": "acids-bases-equilibrium",
-      "topic": "titration moles",
-      "difficulty": 3,
-      "type": "numeric",
-      "prompt": "25 cm³ of 0.1 mol/dm³ NaOH contains how many moles of NaOH?",
-      "answer": 0.0025,
-      "tolerance": 0.0001,
-      "explanationMm": "mole=concentration×volume(dm³)=0.1×0.025=0.0025 mol ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-024",
-      "chapterId": "acids-bases-equilibrium",
-      "topic": "equilibrium",
-      "difficulty": 3,
-      "type": "mcq_single",
-      "prompt": "For a reversible reaction at equilibrium:",
-      "options": [
-        "reaction has stopped",
-        "concentrations of reactants and products are always equal",
-        "only forward reaction occurs",
-        "rates of forward and backward reactions are equal"
-      ],
-      "answer": 3,
-      "explanationMm": "equilibrium မှာ ရှေ့နဲ့နောက် rate တူပြီး concentration တွေ မပြောင်းတော့ပါဘူး။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-025",
-      "chapterId": "acids-bases-equilibrium",
-      "topic": "salt preparation",
-      "difficulty": 3,
-      "type": "written",
-      "prompt": "Describe how to prepare pure, dry crystals of copper(II) sulfate from copper(II) oxide and dilute sulfuric acid.",
-      "modelAnswer": "Warm dilute sulfuric acid, add excess copper(II) oxide stirring until no more reacts (excess ensures all acid used). Filter to remove unreacted oxide. Heat filtrate to crystallisation point, cool to form crystals, filter and dry between filter papers / in warm place.",
-      "rubric": [
-        "Add excess CuO to warm acid (1 mark)",
-        "Filter off unreacted solid (1 mark)",
-        "Evaporate to crystallisation point and cool (1 mark)",
-        "Filter and dry crystals (1 mark)"
-      ],
-      "explanationMm": "အက်စစ်ကို နွေးအောင်လုပ်ပြီး CuO ပိုထည့်ပါ၊ စစ်ထုတ်ပြီး crystallisation point အထိ အငွေ့ပျံစေကာ အအေးခံပြီး crystal တွေ စစ်ခြောက်အောင် လုပ်ရပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-026",
-      "chapterId": "organic-intro",
-      "topic": "alkanes",
-      "difficulty": 1,
-      "type": "mcq_single",
-      "prompt": "Which is the general formula of alkanes?",
-      "options": [
-        "CₙH₂ₙ₊₂",
-        "CₙH₂ₙ",
-        "CₙH₂ₙ₋₂",
-        "CₙHₙ"
-      ],
-      "answer": 0,
-      "explanationMm": "alkane တွေရဲ့ အထွေထွေ ပုံသေနည်းက CₙH₂ₙ₊₂ ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-027",
-      "chapterId": "organic-intro",
-      "topic": "methane",
-      "difficulty": 1,
-      "type": "fill_blank",
-      "prompt": "The simplest alkane, CH₄, is called ____.",
-      "answer": "methane",
-      "acceptedVariants": [
-        "Methane"
-      ],
-      "explanationMm": "CH₄ ကို methane လို့ ခေါ်ပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-028",
-      "chapterId": "organic-intro",
-      "topic": "alkenes",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "True or false: ethene decolourises bromine water.",
-      "answer": true,
-      "explanationMm": "ethene ရဲ့ C=C double bond က bromine နဲ့ ဓာတ်ပြုပြီး အရောင် ပျောက်စေပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-029",
-      "chapterId": "organic-intro",
-      "topic": "functional group",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "The functional group of alcohols is:",
-      "options": [
-        "–COOH",
-        "–OH",
-        "C=C",
-        "–NH₂"
-      ],
-      "answer": 1,
-      "explanationMm": "alcohol တွေမှာ –OH group ပါပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-030",
-      "chapterId": "organic-intro",
-      "topic": "molecular mass organic",
-      "difficulty": 2,
-      "type": "numeric",
-      "prompt": "Find Mr of ethanol C₂H₆O. (C=12, H=1, O=16)",
-      "answer": 46.0,
-      "tolerance": 0.001,
-      "explanationMm": "Mr=24+6+16=46 ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-031",
-      "chapterId": "organic-intro",
-      "topic": "combustion",
-      "difficulty": 2,
-      "type": "written",
-      "prompt": "Write a balanced equation for complete combustion of methane and state one environmental concern from burning fossil fuels.",
-      "modelAnswer": "CH₄ + 2O₂ → CO₂ + 2H₂O. Concern: CO₂ is a greenhouse gas contributing to climate change (or incomplete combustion produces toxic CO).",
-      "rubric": [
-        "Correct reactants/products (1 mark)",
-        "Balanced equation (1 mark)",
-        "Valid environmental concern explained (1 mark)"
-      ],
-      "explanationMm": "CH₄+2O₂→CO₂+2H₂O ဖြစ်ပြီး CO₂ က greenhouse gas ဖြစ်လို့ ရာသီဥတု ပြောင်းလဲမှုကို ဖြစ်စေပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-032",
-      "chapterId": "electrochemistry",
-      "topic": "electrolysis electrodes",
-      "difficulty": 2,
-      "type": "mcq_single",
-      "prompt": "In electrolysis, positive ions move to the:",
-      "options": [
-        "anode (positive electrode)",
-        "both equally",
-        "cathode (negative electrode)",
-        "neither"
-      ],
-      "answer": 2,
-      "explanationMm": "positive ion တွေက အနှုတ် electrode cathode ဆီ သွားပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-033",
-      "chapterId": "electrochemistry",
-      "topic": "oxidation",
-      "difficulty": 2,
-      "type": "true_false",
-      "prompt": "True or false: oxidation is loss of electrons.",
-      "answer": true,
-      "explanationMm": "OIL RIG: oxidation က electron ဆုံးရှုံးခြင်း ဖြစ်ပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-034",
-      "chapterId": "electrochemistry",
-      "topic": "reactivity",
-      "difficulty": 2,
-      "type": "fill_blank",
-      "prompt": "In the reactivity series, ____ is more reactive than copper and displaces it from copper sulfate. (zinc/lead/silver — choose the most reactive of these)",
-      "answer": "zinc",
-      "acceptedVariants": [
-        "Zinc"
-      ],
-      "explanationMm": "zinc က copper ထက် ဓာတ်ပြုအားပြင်းလို့ displacement ဖြစ်ပါတယ်။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-035",
-      "chapterId": "electrochemistry",
-      "topic": "charge passed",
-      "difficulty": 3,
-      "type": "numeric",
-      "prompt": "A current of 2 A flows for 100 s during electrolysis. Find charge passed in coulombs.",
-      "answer": 200.0,
-      "tolerance": 0.001,
-      "explanationMm": "Q=It=2×100=200 C ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    },
-    {
-      "id": "g12-chem-036",
-      "chapterId": "electrochemistry",
-      "topic": "electrolysis explanation",
-      "difficulty": 3,
-      "type": "written",
-      "prompt": "Explain what happens at each electrode during electrolysis of molten lead(II) bromide.",
-      "modelAnswer": "Pb²⁺ ions move to cathode, gain 2 electrons (reduction): Pb²⁺+2e⁻→Pb, molten lead forms. Br⁻ ions move to anode, lose electrons (oxidation): 2Br⁻→Br₂+2e⁻, bromine gas forms.",
-      "rubric": [
-        "Pb²⁺ to cathode, reduction equation (1 mark)",
-        "Lead product stated (1 mark)",
-        "Br⁻ to anode, oxidation equation (1 mark)",
-        "Bromine product stated (1 mark)"
-      ],
-      "explanationMm": "Pb²⁺ က cathode မှာ electron ရပြီး ခဲဖြစ်လာကာ Br⁻ က anode မှာ electron ဆုံးပြီး bromine gas ထွက်ပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
-      "lessonUrl": "https://www.atuthin.com/"
-    }
-  ],
-  "mocks": [
-    {
-      "id": "g12-chem-mock-1",
-      "title": "Grade 12 Chemistry — Exam-Style Mock 1 (own-written)",
-      "durationMinutes": 180,
-      "questionIds": [
-        "g12-chem-001",
-        "g12-chem-002",
-        "g12-chem-003",
-        "g12-chem-004",
-        "g12-chem-005",
-        "g12-chem-006",
-        "g12-chem-007",
-        "g12-chem-008",
-        "g12-chem-009",
-        "g12-chem-010",
-        "g12-chem-011",
-        "g12-chem-013",
-        "g12-chem-014",
-        "g12-chem-015",
-        "g12-chem-016",
-        "g12-chem-017",
-        "g12-chem-018",
-        "g12-chem-012",
-        "g12-chem-019",
-        "g12-chem-025",
-        "g12-chem-031",
-        "g12-chem-036"
-      ]
-    }
-  ]
+ "packId": "grade12-chemistry",
+ "track": "grade12",
+ "subject": "Chemistry",
+ "subjectMm": "ဓာတုဗေဒ",
+ "version": 2,
+ "chapters": [
+  {
+   "id": "atomic-periodic",
+   "title": "Atomic Structure and Periodic Table",
+   "titleMm": "အက်တမ်ဖွဲ့စည်းပုံနှင့် periodic table"
+  },
+  {
+   "id": "bonding",
+   "title": "Chemical Bonding",
+   "titleMm": "ဓာတုနှောင်ကြိုးများ"
+  },
+  {
+   "id": "mole-stoichiometry",
+   "title": "Mole and Stoichiometry",
+   "titleMm": "mole နှင့် stoichiometry"
+  },
+  {
+   "id": "acids-bases-equilibrium",
+   "title": "Acids, Bases and Equilibrium",
+   "titleMm": "အက်စစ်၊ ဘေ့စ်နှင့် ဟန်ချက်"
+  },
+  {
+   "id": "organic-intro",
+   "title": "Introduction to Organic Chemistry",
+   "titleMm": "အော်ဂဲနစ်ဓာတုဗေဒ အခြေခံ"
+  },
+  {
+   "id": "electrochemistry",
+   "title": "Electrochemistry",
+   "titleMm": "လျှပ်စစ်ဓာတုဗေဒ"
+  }
+ ],
+ "questions": [
+  {
+   "id": "g12-chem-001",
+   "chapterId": "atomic-periodic",
+   "topic": "atomic number",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "An atom has 11 protons. Its atomic number is:",
+   "options": [
+    "11",
+    "22",
+    "23",
+    "12"
+   ],
+   "answer": 0,
+   "explanationMm": "atomic number က proton အရေအတွက်ဖြစ်လို့ 11 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-002",
+   "chapterId": "atomic-periodic",
+   "topic": "neutrons",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "An atom has mass number 23 and atomic number 11. How many neutrons?",
+   "answer": 12.0,
+   "tolerance": 0.001,
+   "explanationMm": "neutron=23−11=12 လုံးပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-003",
+   "chapterId": "atomic-periodic",
+   "topic": "electron shells",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: the first electron shell holds a maximum of 2 electrons.",
+   "answer": true,
+   "explanationMm": "ပထမ shell က electron အများဆုံး 2 လုံး ဆန့်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-004",
+   "chapterId": "atomic-periodic",
+   "topic": "periodic groups",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "Elements in the same vertical column of the periodic table form a ____.",
+   "answer": "group",
+   "acceptedVariants": [
+    "Group"
+   ],
+   "explanationMm": "ဒေါင်လိုက် ကော်လံကို group လို့ ခေါ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-005",
+   "chapterId": "atomic-periodic",
+   "topic": "noble gases",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Which element is a noble gas?",
+   "options": [
+    "oxygen",
+    "argon",
+    "chlorine",
+    "sodium"
+   ],
+   "answer": 1,
+   "explanationMm": "argon က noble gas ဖြစ်ပြီး အပြင် shell ပြည့်နေပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-006",
+   "chapterId": "atomic-periodic",
+   "topic": "subatomic particles",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which particles are found in the nucleus? Select all that apply.",
+   "options": [
+    "proton",
+    "neutron",
+    "electron",
+    "photon"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanationMm": "nucleus ထဲမှာ proton နဲ့ neutron ရှိပြီး electron က အပြင်မှာ လှည့်နေပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-007",
+   "chapterId": "bonding",
+   "topic": "ionic bonding",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Sodium chloride forms by:",
+   "options": [
+    "sharing of electrons equally between the two atoms",
+    "transfer of protons",
+    "transfer of electrons from sodium to chlorine",
+    "sharing of neutrons"
+   ],
+   "answer": 2,
+   "explanationMm": "sodium က electron တစ်လုံး chlorine ကို လွှဲပေးပြီး ion တွေ ဖြစ်လာပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-008",
+   "chapterId": "bonding",
+   "topic": "covalent bonding",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: covalent bonds involve sharing pairs of electrons.",
+   "answer": true,
+   "explanationMm": "covalent bond က electron အတွဲ မျှဝေခြင်းဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-009",
+   "chapterId": "bonding",
+   "topic": "water formula",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "The chemical formula of water is ____.",
+   "answer": "H2O",
+   "acceptedVariants": [
+    "H₂O"
+   ],
+   "explanationMm": "ရေမှာ hydrogen 2 လုံး၊ oxygen 1 လုံး ပါလို့ H2O ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-010",
+   "chapterId": "bonding",
+   "topic": "metallic bonding",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Metals conduct electricity because they have:",
+   "options": [
+    "free protons",
+    "no electrons",
+    "fixed positive ions locked in the lattice",
+    "delocalised electrons that can move"
+   ],
+   "answer": 3,
+   "explanationMm": "metal တွေမှာ လွတ်လပ်စွာ ရွေ့နိုင်တဲ့ delocalised electron တွေ ရှိပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-011",
+   "chapterId": "bonding",
+   "topic": "bonding matching",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each substance with its main bond type.",
+   "pairs": [
+    [
+     "NaCl",
+     "ionic"
+    ],
+    [
+     "H2O",
+     "covalent"
+    ],
+    [
+     "copper",
+     "metallic"
+    ],
+    [
+     "diamond",
+     "covalent (giant)"
+    ]
+   ],
+   "explanationMm": "NaCl က ionic၊ ရေက covalent၊ copper က metallic၊ diamond က giant covalent ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-012",
+   "chapterId": "bonding",
+   "topic": "explaining properties",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Explain why sodium chloride has a high melting point but conducts electricity when molten, not when solid.",
+   "modelAnswer": "NaCl is a giant ionic lattice; strong electrostatic attractions between oppositely charged ions need much energy to break, so melting point is high. In solid, ions are fixed in lattice and cannot move to carry charge. When molten, ions are free to move, so it conducts.",
+   "rubric": [
+    "Giant ionic lattice, strong attractions (1 mark)",
+    "High energy needed → high melting point (1 mark)",
+    "Solid: ions fixed, cannot carry charge (1 mark)",
+    "Molten: ions mobile, conducts (1 mark)"
+   ],
+   "explanationMm": "ion တွေကြား ဆွဲငင်အား ပြင်းလို့ အရည်ပျော်မှတ် မြင့်ပါတယ်။ အစိုင်အခဲမှာ ion တွေ မရွေ့နိုင်ဘဲ အရည်ပျော်မှ ရွေ့နိုင်လို့ လျှပ်စစ် စီးပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-013",
+   "chapterId": "mole-stoichiometry",
+   "topic": "moles from mass",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "How many moles are in 8 g of oxygen gas O₂? (Mr = 32)",
+   "answer": 0.25,
+   "tolerance": 0.001,
+   "explanationMm": "mole=ဒြပ်ထု/Mr=8/32=0.25 mol ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-014",
+   "chapterId": "mole-stoichiometry",
+   "topic": "relative molecular mass",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "What is Mr of CO₂? (C=12, O=16)",
+   "options": [
+    "44",
+    "28",
+    "32",
+    "60"
+   ],
+   "answer": 0,
+   "explanationMm": "Mr=12+2×16=44 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-015",
+   "chapterId": "mole-stoichiometry",
+   "topic": "concentration",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "0.5 mol of solute is dissolved to make 250 cm³ of solution. Find concentration in mol/dm³.",
+   "answer": 2.0,
+   "tolerance": 0.001,
+   "explanationMm": "250 cm³=0.25 dm³ ဖြစ်လို့ concentration=0.5/0.25=2 mol/dm³ ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-016",
+   "chapterId": "mole-stoichiometry",
+   "topic": "Avogadro",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: one mole of any substance contains about 6.02×10²³ particles.",
+   "answer": true,
+   "explanationMm": "Avogadro ကိန်းက 6.02×10²³ ခန့်ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-017",
+   "chapterId": "mole-stoichiometry",
+   "topic": "balancing",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "Balance: ____ H₂ + O₂ → 2 H₂O. (Give the coefficient.)",
+   "answer": "2",
+   "acceptedVariants": [
+    "two"
+   ],
+   "explanationMm": "hydrogen 4 လုံး နှစ်ဖက်လုံး တူအောင် H₂ ရှေ့မှာ 2 ထားရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-018",
+   "chapterId": "mole-stoichiometry",
+   "topic": "gas volume",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "At room conditions, 1 mole of gas occupies about:",
+   "options": [
+    "1 dm³",
+    "24 dm³",
+    "100 dm³",
+    "22.4 cm³"
+   ],
+   "answer": 1,
+   "explanationMm": "အခန်းအခြေအနေမှာ gas 1 mole က 24 dm³ ခန့် ရှိပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-019",
+   "chapterId": "mole-stoichiometry",
+   "topic": "stoichiometry calculation",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "How many grams of CO₂ form when 6 g of carbon burns completely in oxygen? (C=12, O=16) C + O₂ → CO₂",
+   "modelAnswer": "Moles of C = 6/12 = 0.5 mol. Equation ratio C:CO₂ = 1:1, so 0.5 mol CO₂ forms. Mass = 0.5 × 44 = 22 g.",
+   "rubric": [
+    "Moles of carbon = 0.5 mol (1 mark)",
+    "Uses 1:1 ratio (1 mark)",
+    "Mr CO₂ = 44 (1 mark)",
+    "Mass 22 g (1 mark)"
+   ],
+   "explanationMm": "carbon 6 g က 0.5 mol ဖြစ်ပြီး အချိုး 1:1 မို့ CO₂ 0.5 mol၊ ဒြပ်ထု 0.5×44=22 g ပါ။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-020",
+   "chapterId": "acids-bases-equilibrium",
+   "topic": "pH scale",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "A solution with pH 2 is:",
+   "options": [
+    "strongly alkaline",
+    "neutral",
+    "strongly acidic",
+    "weakly alkaline"
+   ],
+   "answer": 2,
+   "explanationMm": "pH 7 အောက် နိမ့်လေ အက်စစ်ပြင်းလေဖြစ်လို့ pH 2 က ပြင်းတဲ့ အက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-021",
+   "chapterId": "acids-bases-equilibrium",
+   "topic": "neutralisation",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: acid + alkali → salt + water.",
+   "answer": true,
+   "explanationMm": "neutralisation ရဲ့ အထွေထွေ ညီမျှခြင်းက acid+alkali→salt+water ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-022",
+   "chapterId": "acids-bases-equilibrium",
+   "topic": "indicator",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "Litmus turns ____ in acid.",
+   "answer": "red",
+   "acceptedVariants": [
+    "Red"
+   ],
+   "explanationMm": "အက်စစ်ထဲမှာ litmus အနီရောင် ပြောင်းပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-023",
+   "chapterId": "acids-bases-equilibrium",
+   "topic": "titration moles",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "25 cm³ of 0.1 mol/dm³ NaOH contains how many moles of NaOH?",
+   "answer": 0.0025,
+   "tolerance": 0.0001,
+   "explanationMm": "mole=concentration×volume(dm³)=0.1×0.025=0.0025 mol ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-024",
+   "chapterId": "acids-bases-equilibrium",
+   "topic": "equilibrium",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "For a reversible reaction at equilibrium:",
+   "options": [
+    "reaction has stopped",
+    "concentrations of reactants and products are always equal",
+    "only forward reaction occurs",
+    "rates of forward and backward reactions are equal"
+   ],
+   "answer": 3,
+   "explanationMm": "equilibrium မှာ ရှေ့နဲ့နောက် rate တူပြီး concentration တွေ မပြောင်းတော့ပါဘူး။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-025",
+   "chapterId": "acids-bases-equilibrium",
+   "topic": "salt preparation",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Describe how to prepare pure, dry crystals of copper(II) sulfate from copper(II) oxide and dilute sulfuric acid.",
+   "modelAnswer": "Warm dilute sulfuric acid, add excess copper(II) oxide stirring until no more reacts (excess ensures all acid used). Filter to remove unreacted oxide. Heat filtrate to crystallisation point, cool to form crystals, filter and dry between filter papers / in warm place.",
+   "rubric": [
+    "Add excess CuO to warm acid (1 mark)",
+    "Filter off unreacted solid (1 mark)",
+    "Evaporate to crystallisation point and cool (1 mark)",
+    "Filter and dry crystals (1 mark)"
+   ],
+   "explanationMm": "အက်စစ်ကို နွေးအောင်လုပ်ပြီး CuO ပိုထည့်ပါ၊ စစ်ထုတ်ပြီး crystallisation point အထိ အငွေ့ပျံစေကာ အအေးခံပြီး crystal တွေ စစ်ခြောက်အောင် လုပ်ရပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-026",
+   "chapterId": "organic-intro",
+   "topic": "alkanes",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Which is the general formula of alkanes?",
+   "options": [
+    "CₙH₂ₙ₊₂",
+    "CₙH₂ₙ",
+    "CₙH₂ₙ₋₂",
+    "CₙHₙ"
+   ],
+   "answer": 0,
+   "explanationMm": "alkane တွေရဲ့ အထွေထွေ ပုံသေနည်းက CₙH₂ₙ₊₂ ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-027",
+   "chapterId": "organic-intro",
+   "topic": "methane",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "The simplest alkane, CH₄, is called ____.",
+   "answer": "methane",
+   "acceptedVariants": [
+    "Methane"
+   ],
+   "explanationMm": "CH₄ ကို methane လို့ ခေါ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-028",
+   "chapterId": "organic-intro",
+   "topic": "alkenes",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: ethene decolourises bromine water.",
+   "answer": true,
+   "explanationMm": "ethene ရဲ့ C=C double bond က bromine နဲ့ ဓာတ်ပြုပြီး အရောင် ပျောက်စေပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-029",
+   "chapterId": "organic-intro",
+   "topic": "functional group",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "The functional group of alcohols is:",
+   "options": [
+    "–COOH",
+    "–OH",
+    "C=C",
+    "–NH₂"
+   ],
+   "answer": 1,
+   "explanationMm": "alcohol တွေမှာ –OH group ပါပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-030",
+   "chapterId": "organic-intro",
+   "topic": "molecular mass organic",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Find Mr of ethanol C₂H₆O. (C=12, H=1, O=16)",
+   "answer": 46.0,
+   "tolerance": 0.001,
+   "explanationMm": "Mr=24+6+16=46 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-031",
+   "chapterId": "organic-intro",
+   "topic": "combustion",
+   "difficulty": 2,
+   "type": "written",
+   "prompt": "Write a balanced equation for complete combustion of methane and state one environmental concern from burning fossil fuels.",
+   "modelAnswer": "CH₄ + 2O₂ → CO₂ + 2H₂O. Concern: CO₂ is a greenhouse gas contributing to climate change (or incomplete combustion produces toxic CO).",
+   "rubric": [
+    "Correct reactants/products (1 mark)",
+    "Balanced equation (1 mark)",
+    "Valid environmental concern explained (1 mark)"
+   ],
+   "explanationMm": "CH₄+2O₂→CO₂+2H₂O ဖြစ်ပြီး CO₂ က greenhouse gas ဖြစ်လို့ ရာသီဥတု ပြောင်းလဲမှုကို ဖြစ်စေပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-032",
+   "chapterId": "electrochemistry",
+   "topic": "electrolysis electrodes",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "In electrolysis, positive ions move to the:",
+   "options": [
+    "anode (positive electrode)",
+    "both equally",
+    "cathode (negative electrode)",
+    "neither"
+   ],
+   "answer": 2,
+   "explanationMm": "positive ion တွေက အနှုတ် electrode cathode ဆီ သွားပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-033",
+   "chapterId": "electrochemistry",
+   "topic": "oxidation",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: oxidation is loss of electrons.",
+   "answer": true,
+   "explanationMm": "OIL RIG: oxidation က electron ဆုံးရှုံးခြင်း ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-034",
+   "chapterId": "electrochemistry",
+   "topic": "reactivity",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "In the reactivity series, ____ is more reactive than copper and displaces it from copper sulfate. (zinc/lead/silver — choose the most reactive of these)",
+   "answer": "zinc",
+   "acceptedVariants": [
+    "Zinc"
+   ],
+   "explanationMm": "zinc က copper ထက် ဓာတ်ပြုအားပြင်းလို့ displacement ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-035",
+   "chapterId": "electrochemistry",
+   "topic": "charge passed",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "A current of 2 A flows for 100 s during electrolysis. Find charge passed in coulombs.",
+   "answer": 200.0,
+   "tolerance": 0.001,
+   "explanationMm": "Q=It=2×100=200 C ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-036",
+   "chapterId": "electrochemistry",
+   "topic": "electrolysis explanation",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Explain what happens at each electrode during electrolysis of molten lead(II) bromide.",
+   "modelAnswer": "Pb²⁺ ions move to cathode, gain 2 electrons (reduction): Pb²⁺+2e⁻→Pb, molten lead forms. Br⁻ ions move to anode, lose electrons (oxidation): 2Br⁻→Br₂+2e⁻, bromine gas forms.",
+   "rubric": [
+    "Pb²⁺ to cathode, reduction equation (1 mark)",
+    "Lead product stated (1 mark)",
+    "Br⁻ to anode, oxidation equation (1 mark)",
+    "Bromine product stated (1 mark)"
+   ],
+   "explanationMm": "Pb²⁺ က cathode မှာ electron ရပြီး ခဲဖြစ်လာကာ Br⁻ က anode မှာ electron ဆုံးပြီး bromine gas ထွက်ပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-037",
+   "chapterId": "atomic-periodic",
+   "topic": "ion electrons",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "A sodium atom (atomic number 11) forms a Na⁺ ion. How many electrons does the ion have?",
+   "answer": 10.0,
+   "tolerance": 0.01,
+   "explanationMm": "Na⁺ က electron 1 လုံး ဆုံးရှုံးလို့ 11−1=10 လုံး ကျန်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-038",
+   "chapterId": "atomic-periodic",
+   "topic": "electron configuration",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "The electron configuration of chlorine (atomic number 17) is:",
+   "options": [
+    "2,8,7",
+    "2,8,8",
+    "2,7,8",
+    "8,8,1"
+   ],
+   "answer": 0,
+   "explanationMm": "shell တွေမှာ 2၊ 8၊ 7 ဖြည့်ရင် စုစုပေါင်း 17 လုံး ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-039",
+   "chapterId": "atomic-periodic",
+   "topic": "neutrons isotope",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "Carbon-14 has atomic number 6. How many neutrons does it have?",
+   "answer": 8.0,
+   "tolerance": 0.01,
+   "explanationMm": "neutron=mass number−atomic number=14−6=8 လုံးပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-040",
+   "chapterId": "atomic-periodic",
+   "topic": "periodic trends",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: reactivity of Group 1 metals increases down the group.",
+   "answer": true,
+   "explanationMm": "အောက်ဆင်းလေ outer electron ဆုံးရှုံးလွယ်လေ ဖြစ်လို့ Group 1 reactivity တိုးပြီး မှန်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-041",
+   "chapterId": "atomic-periodic",
+   "topic": "halogens",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "Group 17 elements such as chlorine and bromine are called the ____.",
+   "answer": "halogens",
+   "acceptedVariants": [
+    "halogen",
+    "Halogens"
+   ],
+   "explanationMm": "Group 17 ကို halogens လို့ ခေါ်ပြီး non-metal တွေ ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-042",
+   "chapterId": "atomic-periodic",
+   "topic": "relative atomic mass",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "An element has isotopes of mass 35 (75% abundance) and 37 (25% abundance). Its relative atomic mass is:",
+   "options": [
+    "36.0",
+    "35.5",
+    "35.0",
+    "36.5"
+   ],
+   "answer": 1,
+   "explanationMm": "weighted average=(35×75+37×25)/100=(2625+925)/100=35.5 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-043",
+   "chapterId": "atomic-periodic",
+   "topic": "metals properties",
+   "difficulty": 1,
+   "type": "mcq_multi",
+   "prompt": "Which properties are typical of metals? Select all that apply.",
+   "options": [
+    "conduct electricity",
+    "brittle when solid",
+    "malleable",
+    "low melting points always"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanationMm": "metal တွေက လျှပ်စစ် စီးပြီး malleable ဖြစ်ပါတယ်။ brittle ဖြစ်တာက non-metal လက္ခဏာပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-044",
+   "chapterId": "atomic-periodic",
+   "topic": "protons neutrons",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "An atom has 26 protons and 30 neutrons. Find its mass number.",
+   "answer": 56.0,
+   "tolerance": 0.01,
+   "explanationMm": "mass number=26+30=56 ဖြစ်ပါတယ်။ atomic number က 26 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-045",
+   "chapterId": "atomic-periodic",
+   "topic": "atomic size trend",
+   "difficulty": 3,
+   "type": "ordering",
+   "prompt": "Put these Group 1 atoms in order of increasing atomic radius (smallest first).",
+   "options": [
+    "potassium",
+    "lithium",
+    "sodium"
+   ],
+   "answer": [
+    1,
+    2,
+    0
+   ],
+   "explanationMm": "group အောက်ဆင်းရင် shell တိုးလို့ lithium အငယ်ဆုံး၊ ပြီးရင် sodium၊ potassium အကြီးဆုံးပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-046",
+   "chapterId": "atomic-periodic",
+   "topic": "group reactivity",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Explain why potassium reacts more vigorously with water than lithium.",
+   "modelAnswer": "Both are Group 1 metals with one outer electron, which is lost to form a +1 ion. In potassium the outer electron is in a shell further from the nucleus and is shielded by more inner shells, so the attraction to the nucleus is weaker and the electron is lost more easily. Hence potassium reacts faster/more vigorously with water than lithium.",
+   "rubric": [
+    "One outer electron, lost to form +1 ion (1 mark)",
+    "Outer shell further from nucleus in K (1 mark)",
+    "More shielding, weaker attraction (1 mark)",
+    "Electron lost more easily → more vigorous (1 mark)"
+   ],
+   "explanationMm": "potassium ရဲ့ outer electron က nucleus နဲ့ ပိုဝေးပြီး shielding ပိုများလို့ ဆုံးရှုံးလွယ်ပါတယ်။ ဒါကြောင့် ပိုပြင်းထန်စွာ ဓာတ်ပြုပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-047",
+   "chapterId": "bonding",
+   "topic": "ionic formula",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Magnesium (Group 2) and chlorine (Group 17) form an ionic compound. Its formula is:",
+   "options": [
+    "Mg₂Cl₂",
+    "Mg₂Cl",
+    "MgCl₂",
+    "MgCl₃"
+   ],
+   "answer": 2,
+   "explanationMm": "Mg²⁺ နဲ့ Cl⁻ နှစ်လုံး လိုလို့ charge ညီအောင် MgCl₂ ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-048",
+   "chapterId": "bonding",
+   "topic": "covalent molecules",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: simple covalent molecules usually have low melting points because intermolecular forces are weak.",
+   "answer": true,
+   "explanationMm": "molecule ကြားက အားနည်းလို့ ခွဲရလွယ်ပြီး melting point နိမ့်ပါတယ်။ ဒါကြောင့် မှန်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-049",
+   "chapterId": "bonding",
+   "topic": "shared pair",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "A covalent bond is a shared pair of ____.",
+   "answer": "electrons",
+   "acceptedVariants": [
+    "electron",
+    "Electrons"
+   ],
+   "explanationMm": "covalent bond ဆိုတာ atom နှစ်ခု electron တစ်စုံ မျှဝေထားတာပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-050",
+   "chapterId": "bonding",
+   "topic": "electrons transferred",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "In forming calcium oxide, a calcium atom (2,8,8,2) loses its outer electrons. How many electrons does it lose?",
+   "answer": 2.0,
+   "tolerance": 0.01,
+   "explanationMm": "calcium ရဲ့ outer shell မှာ electron 2 လုံးရှိလို့ Ca²⁺ ဖြစ်အောင် 2 လုံး ဆုံးရှုံးပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-051",
+   "chapterId": "bonding",
+   "topic": "giant covalent",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Which substance has a giant covalent structure?",
+   "options": [
+    "methane",
+    "sodium chloride",
+    "copper",
+    "diamond"
+   ],
+   "answer": 3,
+   "explanationMm": "diamond မှာ carbon atom တွေ covalent bond နဲ့ အဆက်မပြတ် ချိတ်ဆက်ထားလို့ giant covalent ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-052",
+   "chapterId": "bonding",
+   "topic": "bonding matching",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each substance below with the type of bonding it contains.",
+   "pairs": [
+    [
+     "magnesium oxide",
+     "ionic"
+    ],
+    [
+     "methane",
+     "covalent (simple)"
+    ],
+    [
+     "iron",
+     "metallic"
+    ],
+    [
+     "silicon dioxide",
+     "covalent (giant)"
+    ]
+   ],
+   "explanationMm": "magnesium oxide က ionic၊ methane က simple covalent၊ iron က metallic၊ silicon dioxide က giant covalent ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-053",
+   "chapterId": "bonding",
+   "topic": "ionic properties",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which properties are typical of ionic compounds? Select all that apply.",
+   "options": [
+    "high melting point",
+    "conduct when molten",
+    "conduct as solids",
+    "often soluble in water"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "explanationMm": "ionic compound က melting point မြင့်ပြီး အရည်ပျော်မှ လျှပ်စစ်စီးပါတယ်။ အစိုင်အခဲမှာ ion မရွေ့နိုင်ပါဘူး။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-054",
+   "chapterId": "bonding",
+   "topic": "metallic bonding",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Metallic bonding is the attraction between:",
+   "options": [
+    "positive metal ions and delocalised electrons",
+    "neutral atoms sharing one or more pairs of electrons",
+    "positive and negative ions",
+    "molecules and weak forces"
+   ],
+   "answer": 0,
+   "explanationMm": "metallic bond က positive ion တွေနဲ့ delocalised electron တွေကြား ဆွဲငင်အားပါ။ ဒါကြောင့် metal က လျှပ်စစ် စီးပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-055",
+   "chapterId": "bonding",
+   "topic": "formula charge balance",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "An ionic compound contains Al³⁺ and O²⁻ ions. In the formula Al₂O₃, what is the total positive charge?",
+   "answer": 6.0,
+   "tolerance": 0.01,
+   "explanationMm": "Al³⁺ နှစ်လုံးရဲ့ စုစုပေါင်း charge က 2×(+3)=+6 ဖြစ်ပြီး O²⁻ သုံးလုံးရဲ့ −6 နဲ့ ညီပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-056",
+   "chapterId": "bonding",
+   "topic": "graphite diamond",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Explain why graphite conducts electricity but diamond does not, although both are forms of carbon.",
+   "modelAnswer": "In graphite each carbon forms three covalent bonds in layers, leaving one delocalised electron per atom that can move along the layers and carry charge. In diamond each carbon forms four covalent bonds in a rigid tetrahedral network, so all outer electrons are held in bonds and none are free to move, so diamond does not conduct.",
+   "rubric": [
+    "Graphite: 3 bonds per C, layers (1 mark)",
+    "Delocalised electron per atom, mobile (1 mark)",
+    "Diamond: 4 bonds, tetrahedral network (1 mark)",
+    "No free electrons in diamond (1 mark)"
+   ],
+   "explanationMm": "graphite မှာ carbon တစ်လုံးစီ delocalised electron တစ်လုံး ရွေ့နိုင်လို့ လျှပ်စစ်စီးပါတယ်။ diamond မှာ electron အားလုံး bond ထဲမှာပါ။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-057",
+   "chapterId": "mole-stoichiometry",
+   "topic": "relative molecular mass",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "Find Mr of CaCO₃. (Ca=40, C=12, O=16)",
+   "answer": 100.0,
+   "tolerance": 0.01,
+   "explanationMm": "Mr=40+12+3(16)=100 ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-058",
+   "chapterId": "mole-stoichiometry",
+   "topic": "moles from mass",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "How many moles are in 11 g of carbon dioxide CO₂? (Mr = 44)",
+   "answer": 0.25,
+   "tolerance": 0.01,
+   "explanationMm": "moles=mass/Mr=11/44=0.25 mol ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-059",
+   "chapterId": "mole-stoichiometry",
+   "topic": "mass from moles",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "What is the mass of 0.2 mol of sodium hydroxide NaOH? (Mr = 40)",
+   "options": [
+    "200 g",
+    "8 g",
+    "0.8 g",
+    "40 g"
+   ],
+   "answer": 1,
+   "explanationMm": "mass=moles×Mr=0.2×40=8 g ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-060",
+   "chapterId": "mole-stoichiometry",
+   "topic": "gas volume",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "What volume in dm³ does 0.5 mol of gas occupy at room temperature and pressure? (1 mol of gas = 24 dm³)",
+   "answer": 12.0,
+   "tolerance": 0.01,
+   "explanationMm": "volume=0.5×24=12 dm³ ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-061",
+   "chapterId": "mole-stoichiometry",
+   "topic": "concentration",
+   "difficulty": 1,
+   "type": "numeric",
+   "prompt": "0.4 mol of solute is dissolved to make 200 cm³ of solution. Find the concentration in mol/dm³.",
+   "answer": 2.0,
+   "tolerance": 0.01,
+   "explanationMm": "200 cm³=0.2 dm³ ဖြစ်လို့ concentration=0.4/0.2=2 mol/dm³ ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-062",
+   "chapterId": "mole-stoichiometry",
+   "topic": "Avogadro",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: 1 mol of hydrogen molecules H₂ contains about 6.02×10²³ molecules.",
+   "answer": true,
+   "explanationMm": "မည်သည့် substance 1 mol မှာမဆို particle 6.02×10²³ လောက် ပါလို့ မှန်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-063",
+   "chapterId": "mole-stoichiometry",
+   "topic": "balancing",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "Balance: ____ Al + 3 Cl₂ → 2 AlCl₃. (Give the coefficient.)",
+   "answer": "2",
+   "acceptedVariants": [
+    "two"
+   ],
+   "explanationMm": "Al နှစ်ဖက်ညီအောင် ဘယ်ဘက်မှာ 2 Al လိုပြီး Cl က 6 လုံး နှစ်ဖက်ညီပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-064",
+   "chapterId": "mole-stoichiometry",
+   "topic": "percentage yield",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "A reaction has theoretical yield 50 g but only 40 g is obtained. The percentage yield is:",
+   "options": [
+    "125%",
+    "40%",
+    "80%",
+    "90%"
+   ],
+   "answer": 2,
+   "explanationMm": "percentage yield=40/50×100=80% ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-065",
+   "chapterId": "mole-stoichiometry",
+   "topic": "empirical formula ratio",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "A compound contains 0.5 mol of carbon atoms and 1.0 mol of hydrogen atoms in a sample ratio. In its empirical formula CHₓ, find x.",
+   "answer": 2.0,
+   "tolerance": 0.01,
+   "explanationMm": "အချိုးက C:H=0.5:1.0=1:2 ဖြစ်လို့ x=2 ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-066",
+   "chapterId": "mole-stoichiometry",
+   "topic": "limiting reactant",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "6 g of magnesium reacts with excess dilute hydrochloric acid: Mg + 2HCl → MgCl₂ + H₂. Find the mass of hydrogen formed. (Mg=24, H=1)",
+   "modelAnswer": "Moles of Mg = 6/24 = 0.25 mol. From the equation, 1 mol Mg forms 1 mol H₂, so 0.25 mol H₂ forms. Mass of H₂ = 0.25 × 2 = 0.5 g.",
+   "rubric": [
+    "Moles Mg = 6/24 = 0.25 mol (1 mark)",
+    "Mole ratio Mg:H₂ = 1:1 (1 mark)",
+    "0.25 mol H₂ (1 mark)",
+    "Mass = 0.25×2 = 0.5 g (1 mark)"
+   ],
+   "explanationMm": "Mg က 6/24=0.25 mol ဖြစ်ပြီး H₂ လည်း 0.25 mol ရပါတယ်။ mass က 0.25×2=0.5 g ပါ။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-067",
+   "chapterId": "acids-bases-equilibrium",
+   "topic": "pH scale",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "A solution with pH 9 is:",
+   "options": [
+    "acidic",
+    "neutral",
+    "a strong acid",
+    "alkaline"
+   ],
+   "answer": 3,
+   "explanationMm": "pH 7 ထက် ကြီးရင် alkaline ဖြစ်လို့ pH 9 က alkaline ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-068",
+   "chapterId": "acids-bases-equilibrium",
+   "topic": "neutralisation moles",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "25 cm³ of 0.2 mol/dm³ hydrochloric acid is neutralised by sodium hydroxide. How many moles of HCl were present?",
+   "answer": 0.005,
+   "tolerance": 0.0001,
+   "explanationMm": "moles=concentration×volume(dm³)=0.2×0.025=0.005 mol ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-069",
+   "chapterId": "acids-bases-equilibrium",
+   "topic": "strong weak acids",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: a strong acid is completely ionised in aqueous solution.",
+   "answer": true,
+   "explanationMm": "strong acid က ရေထဲမှာ အကုန် ion ဖြစ်လို့ မှန်ပါတယ်။ weak acid က တစ်စိတ်တစ်ပိုင်းပဲ ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-070",
+   "chapterId": "acids-bases-equilibrium",
+   "topic": "indicator",
+   "difficulty": 1,
+   "type": "fill_blank",
+   "prompt": "Universal indicator turns ____ in a strongly acidic solution.",
+   "answer": "red",
+   "acceptedVariants": [
+    "Red"
+   ],
+   "explanationMm": "အက်စစ် ပြင်းရင် universal indicator က အနီရောင် ပြောင်းပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-071",
+   "chapterId": "acids-bases-equilibrium",
+   "topic": "salt formation",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Hydrochloric acid reacting with copper(II) oxide forms which salt?",
+   "options": [
+    "copper(II) chloride",
+    "copper(II) sulfate",
+    "copper(II) nitrate",
+    "copper(II) carbonate"
+   ],
+   "answer": 0,
+   "explanationMm": "hydrochloric acid က chloride salt ဖြစ်စေလို့ copper(II) chloride ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-072",
+   "chapterId": "acids-bases-equilibrium",
+   "topic": "titration concentration",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "20 cm³ of NaOH neutralises 25 cm³ of 0.1 mol/dm³ HCl (1:1 reaction). Find the concentration of NaOH in mol/dm³.",
+   "answer": 0.125,
+   "tolerance": 0.001,
+   "explanationMm": "moles HCl=0.1×0.025=0.0025 mol ဖြစ်ပြီး NaOH လည်း အတူတူပါ။ concentration=0.0025/0.020=0.125 mol/dm³ ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-073",
+   "chapterId": "acids-bases-equilibrium",
+   "topic": "oxides",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which oxides are acidic? Select all that apply.",
+   "options": [
+    "carbon dioxide",
+    "calcium oxide",
+    "sulfur dioxide",
+    "sodium oxide"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanationMm": "CO₂ နဲ့ SO₂ က acidic oxide ပါ။ calcium oxide နဲ့ sodium oxide က basic oxide ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-074",
+   "chapterId": "acids-bases-equilibrium",
+   "topic": "equilibrium shift",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "For N₂ + 3H₂ ⇌ 2NH₃ (forward reaction exothermic), increasing the pressure shifts equilibrium:",
+   "options": [
+    "to the left, making more N₂",
+    "to the right, making more NH₃",
+    "nowhere at all",
+    "to make more gas molecules overall"
+   ],
+   "answer": 1,
+   "explanationMm": "ဘယ်ဘက်မှာ gas molecule 4 လုံး၊ ညာဘက်မှာ 2 လုံးဖြစ်လို့ pressure တိုးရင် ညာဘက်ကို ရွေ့ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-075",
+   "chapterId": "acids-bases-equilibrium",
+   "topic": "titration steps",
+   "difficulty": 2,
+   "type": "ordering",
+   "prompt": "Put these titration steps in the correct order.",
+   "options": [
+    "Add indicator to the alkali in the flask",
+    "Fill the burette with acid and record the start reading",
+    "Add acid slowly until the indicator just changes colour",
+    "Pipette a measured volume of alkali into a flask"
+   ],
+   "answer": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "explanationMm": "အရင် alkali ကို pipette နဲ့ ထည့်၊ indicator ထည့်၊ burette ပြင်ဆင်၊ နောက်ဆုံး အရောင်ပြောင်းတဲ့အထိ acid ဖြည်းဖြည်း ထည့်ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-076",
+   "chapterId": "acids-bases-equilibrium",
+   "topic": "equilibrium explanation",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Explain what is meant by dynamic equilibrium in a reversible reaction in a closed system.",
+   "modelAnswer": "In a closed system the forward and reverse reactions both continue at the same rate, so the concentrations of reactants and products stay constant even though molecules keep reacting. Nothing escapes the system. Changing temperature, pressure or concentration can shift the position of equilibrium.",
+   "rubric": [
+    "Closed system, nothing escapes (1 mark)",
+    "Forward and reverse reactions both continue (1 mark)",
+    "Rates equal (1 mark)",
+    "Concentrations constant overall (1 mark)"
+   ],
+   "explanationMm": "closed system မှာ forward နဲ့ reverse reaction နှစ်ခုလုံး အလျင်တူတူ ဆက်ဖြစ်နေလို့ concentration မပြောင်းပါဘူး။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-077",
+   "chapterId": "organic-intro",
+   "topic": "alkene formula",
+   "difficulty": 1,
+   "type": "mcq_single",
+   "prompt": "Which is the general formula of alkenes?",
+   "options": [
+    "CₙH₂ₙ₊₂",
+    "CₙH₂ₙ₋₂",
+    "CₙH₂ₙ",
+    "CₙHₙ"
+   ],
+   "answer": 2,
+   "explanationMm": "alkene မှာ C=C double bond တစ်ခုပါလို့ general formula က CₙH₂ₙ ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-078",
+   "chapterId": "organic-intro",
+   "topic": "functional group",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "The functional group of carboxylic acids is ____. (Write e.g. -OH.)",
+   "answer": "-COOH",
+   "acceptedVariants": [
+    "COOH",
+    "–COOH"
+   ],
+   "explanationMm": "carboxylic acid ရဲ့ functional group က −COOH ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-079",
+   "chapterId": "organic-intro",
+   "topic": "cracking",
+   "difficulty": 2,
+   "type": "true_false",
+   "prompt": "True or false: cracking breaks long-chain alkanes into shorter, more useful molecules.",
+   "answer": true,
+   "explanationMm": "cracking က ရှည်တဲ့ alkane ကို တိုတဲ့ alkane နဲ့ alkene အဖြစ် ခွဲလို့ မှန်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-080",
+   "chapterId": "organic-intro",
+   "topic": "molecular mass organic",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Find Mr of propene C₃H₆. (C=12, H=1)",
+   "answer": 42.0,
+   "tolerance": 0.01,
+   "explanationMm": "Mr=3(12)+6(1)=42 ဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-081",
+   "chapterId": "organic-intro",
+   "topic": "addition polymer",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Ethene forms poly(ethene) by addition polymerisation. In this reaction:",
+   "options": [
+    "small molecules such as water or HCl are lost",
+    "monomers split into atoms",
+    "oxygen is added",
+    "C=C double bonds open and monomers join"
+   ],
+   "answer": 3,
+   "explanationMm": "addition polymerisation မှာ C=C bond ပွင့်ပြီး monomer တွေ ဆက်သွားပါတယ်။ molecule အသေး မထွက်ပါဘူး။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-082",
+   "chapterId": "organic-intro",
+   "topic": "organic families",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each compound with its family.",
+   "pairs": [
+    [
+     "methane",
+     "alkane"
+    ],
+    [
+     "ethene",
+     "alkene"
+    ],
+    [
+     "ethanol",
+     "alcohol"
+    ],
+    [
+     "ethanoic acid",
+     "carboxylic acid"
+    ]
+   ],
+   "explanationMm": "methane က alkane၊ ethene က alkene၊ ethanol က alcohol၊ ethanoic acid က carboxylic acid ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-083",
+   "chapterId": "organic-intro",
+   "topic": "combustion stoichiometry",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "Complete combustion: CH₄ + 2O₂ → CO₂ + 2H₂O. How many moles of oxygen are needed to burn 3 mol of methane?",
+   "answer": 6.0,
+   "tolerance": 0.01,
+   "explanationMm": "CH₄ 1 mol အတွက် O₂ 2 mol လိုလို့ 3 mol အတွက် 6 mol လိုပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-084",
+   "chapterId": "organic-intro",
+   "topic": "isomers",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Butane and methylpropane are isomers because they have:",
+   "options": [
+    "the same molecular formula but different structures",
+    "different molecular formulae",
+    "the same structure",
+    "different numbers of carbon and hydrogen atoms in total"
+   ],
+   "answer": 0,
+   "explanationMm": "isomer တွေမှာ molecular formula တူပြီး structure ကွာပါတယ်။ နှစ်ခုလုံး C₄H₁₀ ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-085",
+   "chapterId": "organic-intro",
+   "topic": "passage crude oil",
+   "difficulty": 2,
+   "type": "passage_set",
+   "prompt": "Which fraction has the highest boiling point?",
+   "options": [
+    "refinery gas",
+    "bitumen",
+    "petrol",
+    "kerosene"
+   ],
+   "answer": 1,
+   "passage": "Crude oil is separated by fractional distillation into fractions including refinery gas, petrol, kerosene, diesel and bitumen. Larger molecules have higher boiling points.",
+   "explanationMm": "bitumen က molecule အကြီးဆုံးဖြစ်ပြီး boiling point အမြင့်ဆုံးပါ။ refinery gas က အနိမ့်ဆုံးဖြစ်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-086",
+   "chapterId": "organic-intro",
+   "topic": "polymer disposal",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Give two problems caused by disposing of addition polymers such as poly(ethene), and one way to reduce them.",
+   "modelAnswer": "Addition polymers are non-biodegradable, so they persist in landfill and in oceans for very long times and can harm wildlife. Burning them can release toxic gases (and CO₂). Problems can be reduced by recycling/reusing plastics, using biodegradable alternatives, or reducing single-use plastic.",
+   "rubric": [
+    "Non-biodegradable / persists in landfill or oceans (1 mark)",
+    "Harm to wildlife or toxic gases/CO₂ when burnt (1 mark)",
+    "Sensible reduction: recycle, reuse, alternatives (1 mark)",
+    "Explanation linked to polymer properties (1 mark)"
+   ],
+   "explanationMm": "addition polymer က မဆွေးမြည့်လို့ အမှိုက်ပုံနဲ့ ပင်လယ်မှာ ကြာကြာ ကျန်ပါတယ်။ recycle လုပ်တာ၊ ပြန်သုံးတာနဲ့ လျှော့ချနိုင်ပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-087",
+   "chapterId": "electrochemistry",
+   "topic": "electrolysis electrodes",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "In electrolysis, negative ions move to the:",
+   "options": [
+    "cathode (negative electrode)",
+    "battery terminal only",
+    "anode (positive electrode)",
+    "solution surface"
+   ],
+   "answer": 2,
+   "explanationMm": "negative ion က positive electrode ဖြစ်တဲ့ anode ဆီ ရွေ့ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-088",
+   "chapterId": "electrochemistry",
+   "topic": "oxidation reduction",
+   "difficulty": 1,
+   "type": "true_false",
+   "prompt": "True or false: reduction is gain of electrons.",
+   "answer": true,
+   "explanationMm": "reduction ဆိုတာ electron ရယူတာဖြစ်လို့ မှန်ပါတယ်။ oxidation က electron ဆုံးရှုံးတာပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-089",
+   "chapterId": "electrochemistry",
+   "topic": "reactivity series",
+   "difficulty": 2,
+   "type": "fill_blank",
+   "prompt": "In the reactivity series, ____ is the most reactive metal commonly listed. (potassium/iron/copper)",
+   "answer": "potassium",
+   "acceptedVariants": [
+    "Potassium"
+   ],
+   "explanationMm": "potassium က reactivity series ထိပ်မှာရှိပြီး အပြင်းဆုံး ဓာတ်ပြုပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-090",
+   "chapterId": "electrochemistry",
+   "topic": "charge passed",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "A current of 3 A flows for 200 s during electrolysis. Find the charge passed in coulombs.",
+   "answer": 600.0,
+   "tolerance": 0.01,
+   "explanationMm": "Q=It=3×200=600 C ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-091",
+   "chapterId": "electrochemistry",
+   "topic": "displacement",
+   "difficulty": 2,
+   "type": "mcq_single",
+   "prompt": "Zinc is added to copper(II) sulfate solution. What happens?",
+   "options": [
+    "nothing happens",
+    "zinc sulfate turns blue",
+    "hydrogen gas is produced rapidly and the solution heats up",
+    "copper is displaced and the blue colour fades"
+   ],
+   "answer": 3,
+   "explanationMm": "zinc က copper ထက် ပိုဓာတ်ပြုလို့ copper ကို နေရာလုပြီး အပြာရောင် မှိန်သွားပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-092",
+   "chapterId": "electrochemistry",
+   "topic": "moles of electrons",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "How many moles of electrons carry a charge of 193000 C? (1 mol of electrons = 96500 C)",
+   "answer": 2.0,
+   "tolerance": 0.01,
+   "explanationMm": "moles=193000/96500=2 mol ရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-093",
+   "chapterId": "electrochemistry",
+   "topic": "rust prevention",
+   "difficulty": 2,
+   "type": "mcq_multi",
+   "prompt": "Which methods help prevent iron from rusting? Select all that apply.",
+   "options": [
+    "painting",
+    "galvanising with zinc",
+    "leaving in salt water",
+    "oiling"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "explanationMm": "paint၊ zinc galvanising နဲ့ oil က လေနဲ့ရေကို တားလို့ သံချေး မတက်ပါဘူး။ ဆားရေက ပိုမြန်စေပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-094",
+   "chapterId": "electrochemistry",
+   "topic": "aluminium extraction",
+   "difficulty": 3,
+   "type": "mcq_single",
+   "prompt": "Aluminium is extracted from aluminium oxide by electrolysis rather than carbon reduction because:",
+   "options": [
+    "aluminium is more reactive than carbon",
+    "aluminium oxide is a gas",
+    "carbon cannot be burned hot enough in a furnace",
+    "aluminium melts too easily"
+   ],
+   "answer": 0,
+   "explanationMm": "aluminium က carbon ထက် ပိုဓာတ်ပြုလို့ carbon က reduce မလုပ်နိုင်ပါဘူး။ electrolysis သုံးရပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-095",
+   "chapterId": "electrochemistry",
+   "topic": "electrolysis products",
+   "difficulty": 2,
+   "type": "matching",
+   "prompt": "Match each electrolyte with the product at the cathode.",
+   "pairs": [
+    [
+     "molten lead(II) bromide",
+     "lead"
+    ],
+    [
+     "dilute sulfuric acid (inert electrodes)",
+     "hydrogen"
+    ],
+    [
+     "copper(II) sulfate (inert electrodes)",
+     "copper"
+    ],
+    [
+     "molten sodium chloride",
+     "sodium"
+    ]
+   ],
+   "explanationMm": "cathode မှာ positive ion က electron ရပြီး metal သို့မဟုတ် hydrogen ထွက်ပါတယ်။",
+   "lessonUrl": "https://www.atuthin.com/"
+  },
+  {
+   "id": "g12-chem-096",
+   "chapterId": "electrochemistry",
+   "topic": "electrolysis explanation",
+   "difficulty": 3,
+   "type": "written",
+   "prompt": "Explain what happens at each electrode during electrolysis of copper(II) sulfate solution with inert electrodes.",
+   "modelAnswer": "Cu²⁺ ions move to the cathode (negative electrode), gain electrons (reduction) and form copper metal: Cu²⁺ + 2e⁻ → Cu. OH⁻ ions (from water) move to the anode (positive electrode), lose electrons (oxidation) and form oxygen gas and water: 4OH⁻ → O₂ + 2H₂O + 4e⁻. The blue colour fades as Cu²⁺ ions are removed.",
+   "rubric": [
+    "Cu²⁺ to cathode, gains electrons (1 mark)",
+    "Copper formed, equation or description (1 mark)",
+    "OH⁻ to anode, loses electrons (1 mark)",
+    "Oxygen formed; blue colour fades (1 mark)"
+   ],
+   "explanationMm": "cathode မှာ Cu²⁺ က electron ရပြီး copper ဖြစ်ပါတယ်။ anode မှာ OH⁻ က electron ဆုံးရှုံးပြီး oxygen ထွက်ပါတယ်။ ကိုယ့်အဖြေကို model answer နဲ့ တိုက်စစ်ပါ။",
+   "lessonUrl": "https://www.atuthin.com/"
+  }
+ ],
+ "mocks": [
+  {
+   "id": "g12-chem-mock-1",
+   "title": "Grade 12 Chemistry — Exam-Style Mock 1 (own-written)",
+   "durationMinutes": 180,
+   "questionIds": [
+    "g12-chem-001",
+    "g12-chem-002",
+    "g12-chem-003",
+    "g12-chem-004",
+    "g12-chem-005",
+    "g12-chem-006",
+    "g12-chem-007",
+    "g12-chem-008",
+    "g12-chem-009",
+    "g12-chem-010",
+    "g12-chem-011",
+    "g12-chem-013",
+    "g12-chem-014",
+    "g12-chem-015",
+    "g12-chem-016",
+    "g12-chem-017",
+    "g12-chem-018",
+    "g12-chem-012",
+    "g12-chem-019",
+    "g12-chem-025",
+    "g12-chem-031",
+    "g12-chem-036"
+   ]
+  },
+  {
+   "id": "g12-chem-mock-2",
+   "title": "Grade 12 Chemistry Mock Exam 2 (own-written) — Exam-Style (own-written)",
+   "durationMinutes": 180,
+   "questionIds": [
+    "g12-chem-070",
+    "g12-chem-058",
+    "g12-chem-095",
+    "g12-chem-055",
+    "g12-chem-084",
+    "g12-chem-046",
+    "g12-chem-068",
+    "g12-chem-063",
+    "g12-chem-092",
+    "g12-chem-050",
+    "g12-chem-082",
+    "g12-chem-039",
+    "g12-chem-074",
+    "g12-chem-065",
+    "g12-chem-090",
+    "g12-chem-052",
+    "g12-chem-080",
+    "g12-chem-038",
+    "g12-chem-069",
+    "g12-chem-060",
+    "g12-chem-087",
+    "g12-chem-049",
+    "g12-chem-085",
+    "g12-chem-042",
+    "g12-chem-073",
+    "g12-chem-066",
+    "g12-chem-089",
+    "g12-chem-054",
+    "g12-chem-077",
+    "g12-chem-045",
+    "g12-chem-075",
+    "g12-chem-059",
+    "g12-chem-094",
+    "g12-chem-053",
+    "g12-chem-086",
+    "g12-chem-040",
+    "g12-chem-076",
+    "g12-chem-062",
+    "g12-chem-088",
+    "g12-chem-051"
+   ]
+  },
+  {
+   "id": "g12-chem-mock-3",
+   "title": "Grade 12 Chemistry Mock Exam 3 (own-written) — Exam-Style (own-written)",
+   "durationMinutes": 180,
+   "questionIds": [
+    "g12-chem-044",
+    "g12-chem-061",
+    "g12-chem-026",
+    "g12-chem-048",
+    "g12-chem-024",
+    "g12-chem-093",
+    "g12-chem-041",
+    "g12-chem-057",
+    "g12-chem-078",
+    "g12-chem-047",
+    "g12-chem-022",
+    "g12-chem-096",
+    "g12-chem-043",
+    "g12-chem-064",
+    "g12-chem-027",
+    "g12-chem-056",
+    "g12-chem-023",
+    "g12-chem-035",
+    "g12-chem-037",
+    "g12-chem-081",
+    "g12-chem-067",
+    "g12-chem-034",
+    "g12-chem-030",
+    "g12-chem-072",
+    "g12-chem-033",
+    "g12-chem-028",
+    "g12-chem-021",
+    "g12-chem-091",
+    "g12-chem-029",
+    "g12-chem-020",
+    "g12-chem-032",
+    "g12-chem-079",
+    "g12-chem-071",
+    "g12-chem-083",
+    "g12-chem-080",
+    "g12-chem-074",
+    "g12-chem-006",
+    "g12-chem-094",
+    "g12-chem-016",
+    "g12-chem-010"
+   ]
+  }
+ ]
 }
