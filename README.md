@@ -16,6 +16,8 @@
 - **Offline first** — no account, no API, no internet. Progress is stored locally (JSON) with copy/paste backup export/import. UI-first startup: the app shows its screen immediately and loads data behind it.
 - **Burmese UI by default** with English toggle; dark mode follows the system.
 - **Free core forever** (1 mock per subject + 10 practice questions per subject) with optional **Lifetime unlock**: 29,000 MMK per track, 49,000 MMK for both — pay once, no subscription.
+- **Pro (Lifetime)** — all questions/mocks plus weak-topic drill (auto-built from your weakest topics), custom mock builder (chapters / count / time), mock history with score-trend chart, per-subject readiness estimate, bookmark review, and a copyable progress report for a teacher/parent.
+- **Licence keys are Ed25519-signed** and verified fully offline (public key in app, private seed held by the author — see [docs/LICENCE.md](docs/LICENCE.md)).
 
 Content: 13 question packs, 615 own-written questions (GED 216, Grade 12 399), every question with a Burmese explanation. Mocks are exam-style subsets, not full official papers. See [docs/CONTENT_SCHEMA.md](docs/CONTENT_SCHEMA.md) to add packs.
 
@@ -37,7 +39,7 @@ flutter run            # or: flutter build apk / windows / macos
 - Written/essay answers are self-marked against a rubric — the app does not auto-mark essays.
 - Score predictions are estimates from mock results, not a guarantee of passing.
 - Question volume is below the long-term launch target (300+ per subject); packs grow by update.
-- The licence-key verifier in V1 is a documented placeholder — production keys must use Ed25519 signed licences (see `lib/src/logic.dart` TODO) before selling.
+- Offline licence keys are not device-bound and cannot be revoked per buyer; each key carries a serial the author logs at sale.
 - Grade 12 combination details should be re-checked against the official announcement each year.
 
 ## Licence
