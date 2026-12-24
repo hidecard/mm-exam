@@ -6,7 +6,7 @@ on:
       tag:
         description: Release tag
         required: true
-        default: v1.3.0
+        default: v1.4.0
 
 permissions:
   contents: write
@@ -90,10 +90,14 @@ jobs:
             Offline GED + Grade 12 mock exam app with Burmese explanations.
             No account, no internet needed. Android, Windows, macOS.
 
-            ### What's new in v1.3.0
-            - 1,300 in-app lessons: 100 lessons per subject across 13 subjects
+            ### What's new in v1.4.0
+            - 3,250 in-app lessons: 250 lessons per subject across 13 subjects
               (GED + Grade 12), Burmese step-by-step
-            - 50 free lessons per subject, remaining 50 per subject are Pro
+            - 50 free lessons per subject, remaining 200 per subject are Pro
+            - Old Question Style year sets (2025 / 2024 / 2023 / pilot):
+              own-written questions arranged in each year's paper structure
+              (not copied past papers)
+            - Weak-topic drill tap fix
             - Combination dropdown design for subject/theme selection
             - Pro contact: Telegram @hidecard1 (https://t.me/hidecard1)
             - Spacing, bottom-nav and theme fixes, light/dark theme toggle
