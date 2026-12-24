@@ -5,6 +5,7 @@ library;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show Clipboard, ClipboardData;
 
+import 'design.dart';
 import 'lessons.dart';
 import 'models.dart';
 import 'screens.dart' show LicenceScreen, page;
@@ -22,15 +23,21 @@ class LessonsEntryCard extends StatelessWidget {
     final lp = subject == null ? null : state.lessonPackForSubject(subject!.id);
     return Card(
       child: ListTile(
-        leading: const CircleAvatar(child: Icon(Icons.menu_book_outlined)),
-        title: Text(s.lessons),
+        leading: Medallion(
+          icon: subject == null
+              ? Icons.menu_book_rounded
+              : subjectIcon(subject!.id),
+          color: subjectColor(subject?.id ?? ''),
+          size: 52,
+        ),
+        title: Text(s.lessons, style: Theme.of(context).textTheme.titleMedium),
         subtitle: Text(
           lp == null
               ? s.lessonsDesc
               : '${lp.lessons.length} ${s.lessons} · '
                     '${s.lessonsProgress(state.lessonsDone(lp), lp.lessons.length)}',
         ),
-        trailing: const Icon(Icons.chevron_right),
+        trailing: const Icon(Icons.chevron_right_rounded),
         onTap: () => Navigator.push(
           context,
           MaterialPageRoute(
@@ -46,7 +53,7 @@ class LessonsEntryCard extends StatelessWidget {
 
 class LessonsHomeScreen extends StatelessWidget {
   final AppState state;
-  final bool embedded; // true when shown as a bottom tab (shell has AppBar)
+  final bool embedded;
   const LessonsHomeScreen({
     super.key,
     required this.state,
@@ -62,14 +69,44 @@ class LessonsHomeScreen extends StatelessWidget {
         animation: state,
         builder: (context, _) => page(
           ListView(
-            padding: const EdgeInsets.all(16),
+            padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
             children: [
-              Text(s.lessonsDesc),
-              const SizedBox(height: 4),
-              Text(s.freeLessonsNote),
-              const SizedBox(height: 12),
-              for (final subject in state.currentSubjects)
-                _subjectTile(context, subject),
+              SectionHeader(title: s.lessons, subtitle: s.lessonsDesc),
+              const SizedBox(height: 6),
+              Row(
+                children: [
+                  const Icon(
+                    Icons.lock_open_rounded,
+                    size: 17,
+                    color: Brand.primary,
+                  ),
+                  const SizedBox(width: 6),
+                  Expanded(
+                    child: Text(
+                      s.freeLessonsNote,
+                      style: Theme.of(context).textTheme.bodySmall,
+                    ),
+                  ),
+                ],
+              ),
+              const SizedBox(height: Space.md),
+              LayoutBuilder(
+                builder: (context, c) {
+                  final cols = c.maxWidth > 760 ? 3 : 2;
+                  return GridView.count(
+                    crossAxisCount: cols,
+                    shrinkWrap: true,
+                    physics: const NeverScrollableScrollPhysics(),
+                    mainAxisSpacing: 14,
+                    crossAxisSpacing: 14,
+                    childAspectRatio: cols == 3 ? 1.02 : 0.92,
+                    children: [
+                      for (final sub in state.currentSubjects)
+                        _tile(context, sub),
+                    ],
+                  );
+                },
+              ),
             ],
           ),
         ),
@@ -77,29 +114,70 @@ class LessonsHomeScreen extends StatelessWidget {
     );
   }
 
-  Widget _subjectTile(BuildContext context, SubjectInfo subject) {
+  Widget _tile(BuildContext context, SubjectInfo subject) {
     final s = state.s;
+    final theme = Theme.of(context);
     final lp = state.lessonPackForSubject(subject.id);
+    final color = subjectColor(subject.id);
+    final done = lp == null ? 0 : state.lessonsDone(lp);
+    final total = lp?.lessons.length ?? 0;
     return Card(
-      child: ListTile(
-        leading: CircleAvatar(
-          child: Icon(
-            lp == null ? Icons.hourglass_empty : Icons.menu_book_outlined,
-          ),
-        ),
-        title: Text(subject.name(state.langMm)),
-        subtitle: Text(
-          lp == null
-              ? s.lessonsComing
-              : '${lp.lessons.length} ${s.lessons} · '
-                    '${s.lessonsProgress(state.lessonsDone(lp), lp.lessons.length)}',
-        ),
-        trailing: const Icon(Icons.chevron_right),
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
         onTap: () => Navigator.push(
           context,
           MaterialPageRoute(
             builder: (_) =>
                 SubjectLessonsScreen(state: state, subject: subject),
+          ),
+        ),
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Medallion(
+                icon: lp == null
+                    ? Icons.hourglass_empty_rounded
+                    : subjectIcon(subject.id),
+                color: color,
+                size: 54,
+              ),
+              const SizedBox(height: 12),
+              Text(
+                subject.name(state.langMm),
+                style: theme.textTheme.titleMedium,
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+              ),
+              const SizedBox(height: 3),
+              Text(
+                lp == null ? s.lessonsComing : '$total ${s.lessons}',
+                style: theme.textTheme.bodySmall,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+              ),
+              const Spacer(),
+              Row(
+                children: [
+                  Expanded(
+                    child: ThickBar(
+                      value: total == 0 ? 0 : done / total,
+                      color: color,
+                    ),
+                  ),
+                  const SizedBox(width: 8),
+                  Text(
+                    '$done/$total',
+                    style: TextStyle(
+                      fontSize: 12.5,
+                      fontWeight: FontWeight.w800,
+                      color: color,
+                    ),
+                  ),
+                ],
+              ),
+            ],
           ),
         ),
       ),
@@ -167,9 +245,12 @@ class _SubjectLessonsScreenState extends State<SubjectLessonsScreen> {
           }
           return page(
             ListView(
-              padding: const EdgeInsets.all(16),
+              padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
               children: [
-                LinearProgressIndicator(
+                _headerBanner(context, lp),
+                const SizedBox(height: Space.md),
+                ThickBar(
+                  color: subjectColor(widget.subject.id),
                   value: lp.lessons.isEmpty
                       ? 0
                       : state.lessonsDone(lp) / lp.lessons.length,
@@ -195,11 +276,41 @@ class _SubjectLessonsScreenState extends State<SubjectLessonsScreen> {
                 if (visible.isEmpty) Text(s.noLessonResults),
                 for (final entry in groups.entries) ...[
                   if ((chapterTitle[entry.key] ?? '').isNotEmpty)
-                    Padding(
-                      padding: const EdgeInsets.only(top: 12, bottom: 4),
-                      child: Text(
-                        chapterTitle[entry.key]!,
-                        style: Theme.of(context).textTheme.titleMedium,
+                    Container(
+                      margin: const EdgeInsets.only(top: 20, bottom: 14),
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 18,
+                        vertical: 14,
+                      ),
+                      decoration: BoxDecoration(
+                        color: subjectColor(widget.subject.id),
+                        borderRadius: BorderRadius.circular(Radii.tile),
+                        boxShadow: [
+                          BoxShadow(
+                            color: deepOf(subjectColor(widget.subject.id)),
+                            offset: const Offset(0, 4),
+                          ),
+                        ],
+                      ),
+                      child: Row(
+                        children: [
+                          const Icon(
+                            Icons.flag_rounded,
+                            color: Colors.white,
+                            size: 20,
+                          ),
+                          const SizedBox(width: 10),
+                          Expanded(
+                            child: Text(
+                              chapterTitle[entry.key]!,
+                              style: const TextStyle(
+                                color: Colors.white,
+                                fontSize: 16,
+                                fontWeight: FontWeight.w800,
+                              ),
+                            ),
+                          ),
+                        ],
                       ),
                     ),
                   for (final (index, lesson) in entry.value)
@@ -239,6 +350,77 @@ class _SubjectLessonsScreenState extends State<SubjectLessonsScreen> {
     );
   }
 
+  Widget _headerBanner(BuildContext context, LessonPack lp) {
+    final s = widget.state.s;
+    final color = subjectColor(widget.subject.id);
+    return Container(
+      padding: const EdgeInsets.all(20),
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(Radii.hero),
+        gradient: LinearGradient(
+          colors: [color, deepOf(color)],
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+        ),
+        boxShadow: [
+          BoxShadow(
+            color: deepOf(color).withValues(alpha: 0.5),
+            offset: const Offset(0, 6),
+          ),
+        ],
+      ),
+      child: Row(
+        children: [
+          Medallion(
+            icon: subjectIcon(widget.subject.id),
+            color: Colors.white.withValues(alpha: 0.25),
+            size: 60,
+          ),
+          const SizedBox(width: Space.md),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  widget.subject.name(widget.state.langMm),
+                  style: const TextStyle(
+                    color: Colors.white,
+                    fontSize: 21,
+                    fontWeight: FontWeight.w800,
+                  ),
+                ),
+                Text(
+                  s.lessonsProgress(
+                    widget.state.lessonsDone(lp),
+                    lp.lessons.length,
+                  ),
+                  style: const TextStyle(
+                    color: Colors.white70,
+                    fontWeight: FontWeight.w600,
+                  ),
+                ),
+              ],
+            ),
+          ),
+          ProgressRing(
+            value: lp.lessons.isEmpty
+                ? 0
+                : widget.state.lessonsDone(lp) / lp.lessons.length,
+            size: 64,
+            child: Text(
+              '${lp.lessons.isEmpty ? 0 : (widget.state.lessonsDone(lp) / lp.lessons.length * 100).round()}%',
+              style: const TextStyle(
+                color: Colors.white,
+                fontWeight: FontWeight.w800,
+                fontSize: 14,
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
   Widget _lessonTile(
     BuildContext context,
     LessonPack lp,
@@ -248,46 +430,141 @@ class _SubjectLessonsScreenState extends State<SubjectLessonsScreen> {
   ) {
     final state = widget.state;
     final s = state.s;
+    final theme = Theme.of(context);
     final open = lessonUnlocked(
       lesson: lesson,
       index: index,
       trackUnlocked: unlocked,
     );
     final done = state.isLessonDone(lp, lesson);
-    return Card(
-      child: ListTile(
-        leading: CircleAvatar(
-          child: Icon(
-            done
-                ? Icons.check_circle
-                : open
-                ? Icons.play_lesson_outlined
-                : Icons.lock_outline,
+    final color = subjectColor(widget.subject.id);
+    // Current = first open, not-done lesson (Brilliant: clear position).
+    final isCurrent =
+        open &&
+        !done &&
+        lp.lessons
+            .take(index)
+            .every(
+              (l) =>
+                  state.isLessonDone(lp, l) ||
+                  !lessonUnlocked(
+                    lesson: l,
+                    index: lp.lessons.indexOf(l),
+                    trackUnlocked: unlocked,
+                  ),
+            );
+    final nodeColor = done
+        ? Brand.primary
+        : open
+        ? color
+        : theme.colorScheme.surfaceContainerHigh;
+    // Duolingo winding path: node column offsets in a gentle wave.
+    const wave = [0.0, 14.0, 20.0, 14.0, 0.0, -14.0, -20.0, -14.0];
+    final offset = wave[index % wave.length];
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.center,
+        children: [
+          SizedBox(
+            width: 96,
+            child: Center(
+              child: Transform.translate(
+                offset: Offset(offset, 0),
+                child: GestureDetector(
+                  onTap: () => _openLesson(context, lp, index, open),
+                  child: Container(
+                    width: isCurrent ? 76 : 68,
+                    height: isCurrent ? 76 : 68,
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      color: nodeColor,
+                      border: isCurrent
+                          ? Border.all(color: Brand.gold, width: 4)
+                          : null,
+                      boxShadow: [
+                        BoxShadow(
+                          color: open || done
+                              ? deepOf(nodeColor)
+                              : theme.colorScheme.outline,
+                          offset: const Offset(0, 5),
+                        ),
+                      ],
+                    ),
+                    child: Icon(
+                      done
+                          ? Icons.check_rounded
+                          : open
+                          ? Icons.play_arrow_rounded
+                          : Icons.lock_rounded,
+                      color: open || done
+                          ? Colors.white
+                          : theme.colorScheme.onSurfaceVariant,
+                      size: 32,
+                    ),
+                  ),
+                ),
+              ),
+            ),
           ),
-        ),
-        title: Text(lesson.titleFor(state.langMm)),
-        subtitle: Text(
-          [
-            if (lesson.minutes != null) '${lesson.minutes} ${s.minutes}',
-            if (!unlocked && open) s.lessonFree,
-            if (!open) s.locked,
-            if (done) s.completed,
-          ].join(' · '),
-        ),
-        trailing: const Icon(Icons.chevron_right),
-        onTap: () => Navigator.push(
-          context,
-          MaterialPageRoute(
-            builder: (_) => open
-                ? LessonReaderScreen(
-                    state: state,
-                    subject: widget.subject,
-                    pack: lp,
-                    index: index,
-                  )
-                : LicenceScreen(state: state),
+          const SizedBox(width: 6),
+          Expanded(
+            child: Card(
+              color: isCurrent
+                  ? color.withValues(
+                      alpha: theme.brightness == Brightness.dark ? 0.22 : 0.10,
+                    )
+                  : null,
+              child: InkWell(
+                borderRadius: BorderRadius.circular(Radii.card),
+                onTap: () => _openLesson(context, lp, index, open),
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 16,
+                    vertical: 14,
+                  ),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        lesson.titleFor(state.langMm),
+                        style: theme.textTheme.titleSmall,
+                      ),
+                      const SizedBox(height: 3),
+                      Text(
+                        [
+                          if (lesson.minutes != null)
+                            '${lesson.minutes} ${s.minutes}',
+                          if (!unlocked && open) s.lessonFree,
+                          if (!open) s.locked,
+                          if (done) s.completed,
+                          if (isCurrent) s.t('အခု လေ့လာရန်', 'Up next'),
+                        ].join(' · '),
+                        style: theme.textTheme.bodySmall,
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
           ),
-        ),
+        ],
+      ),
+    );
+  }
+
+  void _openLesson(BuildContext context, LessonPack lp, int index, bool open) {
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (_) => open
+            ? LessonReaderScreen(
+                state: widget.state,
+                subject: widget.subject,
+                pack: lp,
+                index: index,
+              )
+            : LicenceScreen(state: widget.state),
       ),
     );
   }

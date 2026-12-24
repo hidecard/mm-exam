@@ -58,6 +58,7 @@ class AppState extends ChangeNotifier {
 
   // Settings
   bool langMm = true;
+  String themeMode = 'system'; // 'system' | 'light' | 'dark'
   String track = 'grade12';
   String combination = 'STEAMS 1';
   DateTime? examDate;
@@ -111,7 +112,10 @@ class AppState extends ChangeNotifier {
 
   LessonPack? lessonPackForSubject(String subjectId) {
     for (final lp in lessonPacks) {
-      if (lp.subjectId == subjectId) return lp;
+      if (lp.subjectId == subjectId ||
+          normalizeSubjectId(lp.track, lp.packId, lp.subjectId) == subjectId) {
+        return lp;
+      }
     }
     return null;
   }
@@ -228,7 +232,9 @@ class AppState extends ChangeNotifier {
         for (final e in ((index['packs'] as List?) ?? const []))
           if (e is Map && e['file'] != null) e['file'].toString(),
       ];
-      if (listed.isNotEmpty) files = listed;
+      // Union index + built-in names: a stale/partial index must never
+      // hide real lesson files that are bundled in the app.
+      files = {...files, ...listed}.toList();
     } catch (_) {
       // No lessons index yet; per-pack filenames are tried below.
     }
@@ -284,6 +290,7 @@ class AppState extends ChangeNotifier {
     'app': 'mm-exam',
     'version': 1,
     'langMm': langMm,
+    'themeMode': themeMode,
     'track': track,
     'combination': combination,
     'examDate': examDate?.toIso8601String(),
@@ -303,6 +310,11 @@ class AppState extends ChangeNotifier {
       final j = jsonDecode(raw) as Map<String, dynamic>;
       if (j['app'] != 'mm-exam') return false;
       langMm = j['langMm'] as bool? ?? true;
+      themeMode = switch (j['themeMode']) {
+        'light' => 'light',
+        'dark' => 'dark',
+        _ => 'system',
+      };
       track = j['track'] as String? ?? 'grade12';
       combination = j['combination'] as String? ?? 'STEAMS 1';
       examDate = j['examDate'] == null

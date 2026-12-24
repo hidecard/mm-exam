@@ -4,6 +4,7 @@ library;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show Clipboard, ClipboardData;
 
+import 'design.dart';
 import 'exam_screen.dart';
 import 'lessons_screens.dart';
 import 'logic.dart';
@@ -27,123 +28,397 @@ class HomeScreen extends StatelessWidget {
   final AppState state;
   const HomeScreen({super.key, required this.state});
 
+  int get _doneLessons =>
+      state.lessonPacks.fold(0, (a, lp) => a + state.lessonsDone(lp));
+  int get _totalLessons =>
+      state.lessonPacks.fold(0, (a, lp) => a + lp.lessons.length);
+  int get _xp {
+    final correct = state.questionStats.values.fold<int>(
+      0,
+      (a, q) => a + q.seen,
+    );
+    return _doneLessons * 20 + correct * 2 + state.attempts.length * 50;
+  }
+
   @override
   Widget build(BuildContext context) {
     final s = state.s;
     final subjects = state.currentSubjects;
     return page(
       ListView(
-        padding: const EdgeInsets.all(16),
+        padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
         children: [
-          if (!state.studiedToday && state.examDate != null)
-            Card(
-              color: Colors.orange.withValues(alpha: 0.15),
-              child: ListTile(
-                leading: const Icon(Icons.notifications_active_outlined),
-                title: Text(s.reminderBanner),
-                subtitle: Text(s.inAppReminderNote),
-              ),
-            ),
-          SegmentedButton<String>(
-            segments: const [
-              ButtonSegment(
-                value: 'grade12',
-                label: Text('Grade 12'),
-                icon: Icon(Icons.school),
-              ),
-              ButtonSegment(
-                value: 'ged',
-                label: Text('GED'),
-                icon: Icon(Icons.public),
-              ),
-            ],
-            selected: {state.track},
-            onSelectionChanged: (v) {
-              state.track = v.first;
-              state.save();
-            },
-          ),
-          const SizedBox(height: 12),
-          if (state.track == 'grade12')
-            Wrap(
-              crossAxisAlignment: WrapCrossAlignment.center,
-              spacing: 8,
-              runSpacing: 8,
-              children: [
-                Text('${s.combination}: '),
-                DropdownButton<String>(
-                  value: state.combination,
-                  items: g12Combinations.keys
-                      .map((c) => DropdownMenuItem(value: c, child: Text(c)))
-                      .toList(),
-                  onChanged: (v) {
-                    if (v == null) return;
-                    state.combination = v;
-                    state.save();
-                  },
-                ),
-                if (_g12TotalEstimate() != null)
-                  Chip(
-                    avatar: const Icon(Icons.emoji_events_outlined, size: 18),
-                    label: Text(
-                      '${s.totalEstimate}: ${_g12TotalEstimate()} / 600',
-                    ),
-                  ),
-              ],
-            ),
-          if (state.streak > 0)
-            Padding(
-              padding: const EdgeInsets.only(top: 8),
-              child: Row(
-                children: [
-                  const Icon(Icons.local_fire_department, color: Colors.orange),
-                  const SizedBox(width: 6),
-                  Text('${state.streak} ${s.streak}'),
-                ],
-              ),
-            ),
-          const SizedBox(height: 12),
-          Card(
-            child: ListTile(
-              leading: CircleAvatar(
-                child: Icon(
-                  state.unlocked(state.track)
-                      ? Icons.workspace_premium
-                      : Icons.lock_outline,
-                ),
-              ),
-              title: Text(s.proTitle),
-              subtitle: Text(
-                state.unlocked(state.track) ? s.proDesc : s.locked,
-              ),
-              trailing: const Icon(Icons.chevron_right),
-              onTap: () => Navigator.push(
-                context,
-                MaterialPageRoute(builder: (_) => ProHubScreen(state: state)),
-              ),
-            ),
-          ),
-          const SizedBox(height: 12),
-          LessonsEntryCard(state: state),
-          const SizedBox(height: 12),
+          _hud(context),
+          const SizedBox(height: Space.md),
+          _continueCard(context),
+          const SizedBox(height: Space.md),
+          _weeklyGoal(context),
+          if (!state.studiedToday && state.examDate != null) ...[
+            const SizedBox(height: Space.md),
+            _reminder(context),
+          ],
+          const SizedBox(height: Space.lg),
+          _trackPills(context),
+          if (state.track == 'grade12') ...[
+            const SizedBox(height: Space.sm),
+            _combinationRow(context),
+          ],
+          const SizedBox(height: Space.lg),
+          SectionHeader(title: s.subjects),
+          const SizedBox(height: Space.md),
           LayoutBuilder(
             builder: (context, constraints) {
-              final columns = constraints.maxWidth > 700 ? 2 : 1;
+              final columns = constraints.maxWidth > 760 ? 3 : 2;
               return GridView.count(
                 crossAxisCount: columns,
                 shrinkWrap: true,
                 physics: const NeverScrollableScrollPhysics(),
-                mainAxisSpacing: 8,
-                crossAxisSpacing: 8,
-                childAspectRatio: columns == 2 ? 3.4 : 4.2,
+                mainAxisSpacing: 14,
+                crossAxisSpacing: 14,
+                childAspectRatio: columns == 3 ? 1.02 : 0.92,
                 children: [
                   for (final subject in subjects)
-                    _subjectCard(context, subject),
+                    _subjectTile(context, subject),
                 ],
               );
             },
           ),
+          const SizedBox(height: Space.lg),
+          _proCard(context),
         ],
+      ),
+    );
+  }
+
+  Widget _hud(BuildContext context) {
+    final s = state.s;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Row(
+          mainAxisAlignment: MainAxisAlignment.end,
+          children: [
+            HudChip(
+              icon: Icons.local_fire_department_rounded,
+              value: '${state.streak}',
+              color: Brand.streak,
+            ),
+            const SizedBox(width: Space.sm),
+            HudChip(
+              icon: Icons.bolt_rounded,
+              value: '$_xp XP',
+              color: Brand.xp,
+            ),
+          ],
+        ),
+        const SizedBox(height: Space.sm),
+        Text(s.greeting, style: Theme.of(context).textTheme.headlineSmall),
+      ],
+    );
+  }
+
+  Widget _continueCard(BuildContext context) {
+    final s = state.s;
+    final progress = _totalLessons == 0 ? 0.0 : _doneLessons / _totalLessons;
+    return Container(
+      padding: const EdgeInsets.all(22),
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(Radii.hero),
+        gradient: const LinearGradient(
+          colors: [Color(0xFF0E9F6E), Color(0xFF0B7A8C), Color(0xFF3D5AFE)],
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+        ),
+        boxShadow: [
+          BoxShadow(
+            color: Brand.primaryDeep.withValues(alpha: 0.45),
+            offset: const Offset(0, 6),
+          ),
+        ],
+      ),
+      child: Row(
+        children: [
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  s.continueLearning,
+                  style: const TextStyle(
+                    color: Colors.white,
+                    fontSize: 22,
+                    fontWeight: FontWeight.w800,
+                    height: 1.3,
+                  ),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  s.lessonsProgress(_doneLessons, _totalLessons),
+                  style: const TextStyle(
+                    color: Colors.white70,
+                    fontSize: 14,
+                    fontWeight: FontWeight.w600,
+                  ),
+                ),
+                const SizedBox(height: Space.md),
+                ChunkyButton(
+                  label: s.start,
+                  icon: Icons.play_arrow_rounded,
+                  color: Colors.white,
+                  foreground: Brand.primaryDeep,
+                  onPressed: () => Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => LessonsHomeScreen(state: state),
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(width: Space.md),
+          ProgressRing(
+            value: progress,
+            size: 92,
+            child: Text(
+              '${(progress * 100).round()}%',
+              style: const TextStyle(
+                color: Colors.white,
+                fontSize: 19,
+                fontWeight: FontWeight.w800,
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _weeklyGoal(BuildContext context) {
+    final s = state.s;
+    final theme = Theme.of(context);
+    final now = DateTime.now();
+    final days = [for (var i = 6; i >= 0; i--) now.subtract(Duration(days: i))];
+    final active = days
+        .where((d) => state.activityDays.contains(dayKey(d)))
+        .length;
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(18),
+        child: Row(
+          children: [
+            ProgressRing(
+              value: active / 7,
+              size: 64,
+              color: Brand.streak,
+              trackColor: theme.colorScheme.surfaceContainerHigh,
+              child: Text(
+                '$active/7',
+                style: const TextStyle(
+                  fontSize: 14,
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
+            ),
+            const SizedBox(width: Space.md),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    s.t('ဒီအပတ် ပန်းတိုင်', 'Weekly goal'),
+                    style: theme.textTheme.titleMedium,
+                  ),
+                  const SizedBox(height: 8),
+                  Row(
+                    children: [
+                      for (final d in days) ...[
+                        Container(
+                          width: 26,
+                          height: 26,
+                          decoration: BoxDecoration(
+                            shape: BoxShape.circle,
+                            color: state.activityDays.contains(dayKey(d))
+                                ? Brand.streak
+                                : theme.colorScheme.surfaceContainerHigh,
+                          ),
+                          child: state.activityDays.contains(dayKey(d))
+                              ? const Icon(
+                                  Icons.check_rounded,
+                                  size: 16,
+                                  color: Colors.white,
+                                )
+                              : null,
+                        ),
+                        if (d != days.last) const SizedBox(width: 6),
+                      ],
+                    ],
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _reminder(BuildContext context) {
+    final s = state.s;
+    return Card(
+      color: Brand.xp.withValues(alpha: 0.14),
+      child: ListTile(
+        leading: const Icon(
+          Icons.notifications_active_rounded,
+          color: Brand.streak,
+        ),
+        title: Text(s.reminderBanner),
+        subtitle: Text(s.inAppReminderNote),
+      ),
+    );
+  }
+
+  Widget _trackPills(BuildContext context) {
+    final theme = Theme.of(context);
+    Widget pill(String value, String label, IconData icon) {
+      final selected = state.track == value;
+      return Expanded(
+        child: GestureDetector(
+          onTap: () {
+            state.track = value;
+            state.save();
+          },
+          child: AnimatedContainer(
+            duration: const Duration(milliseconds: 180),
+            padding: const EdgeInsets.symmetric(vertical: 14),
+            decoration: BoxDecoration(
+              color: selected ? Brand.indigo : theme.colorScheme.surface,
+              borderRadius: BorderRadius.circular(Radii.pill),
+              border: Border.all(
+                color: selected ? Brand.indigo : theme.colorScheme.outline,
+                width: 2,
+              ),
+              boxShadow: selected
+                  ? [
+                      const BoxShadow(
+                        color: Brand.indigoDeep,
+                        offset: Offset(0, 4),
+                      ),
+                    ]
+                  : null,
+            ),
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Icon(
+                  icon,
+                  size: 20,
+                  color: selected
+                      ? Colors.white
+                      : theme.colorScheme.onSurfaceVariant,
+                ),
+                const SizedBox(width: 8),
+                Text(
+                  label,
+                  style: TextStyle(
+                    fontSize: 16,
+                    fontWeight: FontWeight.w800,
+                    color: selected
+                        ? Colors.white
+                        : theme.colorScheme.onSurfaceVariant,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      );
+    }
+
+    return Row(
+      children: [
+        pill('grade12', 'Grade 12', Icons.school_rounded),
+        const SizedBox(width: 12),
+        pill('ged', 'GED', Icons.public_rounded),
+      ],
+    );
+  }
+
+  Widget _combinationRow(BuildContext context) {
+    final s = state.s;
+    final estimate = _g12TotalEstimate();
+    return Wrap(
+      crossAxisAlignment: WrapCrossAlignment.center,
+      spacing: 10,
+      runSpacing: 8,
+      children: [
+        Text(
+          '${s.combination}:',
+          style: Theme.of(context).textTheme.titleSmall,
+        ),
+        DropdownButton<String>(
+          value: state.combination,
+          items: g12Combinations.keys
+              .map((c) => DropdownMenuItem(value: c, child: Text(c)))
+              .toList(),
+          onChanged: (v) {
+            if (v == null) return;
+            state.combination = v;
+            state.save();
+          },
+        ),
+        if (estimate != null)
+          HudChip(
+            icon: Icons.emoji_events_rounded,
+            value: '$estimate / 600',
+            color: Brand.xp,
+          ),
+      ],
+    );
+  }
+
+  Widget _proCard(BuildContext context) {
+    final s = state.s;
+    final unlocked = state.unlocked(state.track);
+    return Card(
+      child: InkWell(
+        borderRadius: BorderRadius.circular(Radii.card),
+        onTap: () => Navigator.push(
+          context,
+          MaterialPageRoute(builder: (_) => ProHubScreen(state: state)),
+        ),
+        child: Padding(
+          padding: const EdgeInsets.all(18),
+          child: Row(
+            children: [
+              Medallion(
+                icon: unlocked
+                    ? Icons.workspace_premium_rounded
+                    : Icons.lock_rounded,
+                color: Brand.xp,
+                size: 52,
+              ),
+              const SizedBox(width: Space.md),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      s.proTitle,
+                      style: Theme.of(context).textTheme.titleMedium,
+                    ),
+                    const SizedBox(height: 2),
+                    Text(
+                      unlocked ? s.proDesc : s.locked,
+                      style: Theme.of(context).textTheme.bodySmall,
+                    ),
+                  ],
+                ),
+              ),
+              const Icon(Icons.chevron_right_rounded),
+            ],
+          ),
+        ),
       ),
     );
   }
@@ -161,24 +436,19 @@ class HomeScreen extends StatelessWidget {
     return any ? total : null;
   }
 
-  Widget _subjectCard(BuildContext context, SubjectInfo subject) {
+  Widget _subjectTile(BuildContext context, SubjectInfo subject) {
     final s = state.s;
+    final theme = Theme.of(context);
     final pack = state.packForSubject(subject.id);
     final best = state.bestFraction(subject.id);
+    final lp = state.lessonPackForSubject(subject.id);
+    final color = subjectColor(subject.id);
+    final done = lp == null ? 0 : state.lessonsDone(lp);
+    final total = lp?.lessons.length ?? 0;
+    final progress = total == 0 ? 0.0 : done / total;
     return Card(
-      child: ListTile(
-        leading: CircleAvatar(
-          child: Icon(pack == null ? Icons.hourglass_empty : Icons.menu_book),
-        ),
-        title: Text(subject.name(state.langMm)),
-        subtitle: Text(
-          pack == null
-              ? s.contentComing
-              : '${pack.questions.length} ${s.questions} · ${subject.examMinutes} ${s.minutes}'
-                    '${best != null ? '\n${s.bestScore}: ${state.track == 'ged' ? '${gedScaledScore(best)}/200' : '${g12SubjectMarks(best)}/100'} · ${state.attemptCount(subject.id)} ${s.attempts}' : ''}',
-        ),
-        isThreeLine: best != null,
-        trailing: const Icon(Icons.chevron_right),
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
         onTap: pack == null
             ? null
             : () => Navigator.push(
@@ -188,6 +458,67 @@ class HomeScreen extends StatelessWidget {
                       SubjectScreen(state: state, subject: subject, pack: pack),
                 ),
               ),
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                children: [
+                  Medallion(
+                    icon: pack == null
+                        ? Icons.hourglass_empty_rounded
+                        : subjectIcon(subject.id),
+                    color: color,
+                    size: 54,
+                  ),
+                  const Spacer(),
+                  if (best != null)
+                    HudChip(
+                      icon: Icons.emoji_events_rounded,
+                      value: state.track == 'ged'
+                          ? '${gedScaledScore(best)}'
+                          : '${g12SubjectMarks(best)}',
+                      color: Brand.xp,
+                    ),
+                ],
+              ),
+              const SizedBox(height: 12),
+              Text(
+                subject.name(state.langMm),
+                style: theme.textTheme.titleMedium,
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+              ),
+              const SizedBox(height: 3),
+              Text(
+                pack == null
+                    ? s.contentComing
+                    : '${pack.questions.length} ${s.questions} · $total ${s.lessons}',
+                style: theme.textTheme.bodySmall,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+              ),
+              const Spacer(),
+              Row(
+                children: [
+                  Expanded(
+                    child: ThickBar(value: progress, color: color),
+                  ),
+                  const SizedBox(width: 8),
+                  Text(
+                    '$done/$total',
+                    style: TextStyle(
+                      fontSize: 12.5,
+                      fontWeight: FontWeight.w800,
+                      color: color,
+                    ),
+                  ),
+                ],
+              ),
+            ],
+          ),
+        ),
       ),
     );
   }
@@ -244,15 +575,73 @@ class _SubjectScreenState extends State<SubjectScreen> {
         ListView(
           padding: const EdgeInsets.all(16),
           children: [
+            Container(
+              padding: const EdgeInsets.all(20),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(24),
+                gradient: LinearGradient(
+                  colors: [
+                    subjectColor(widget.subject.id),
+                    deepOf(subjectColor(widget.subject.id)),
+                  ],
+                  begin: Alignment.topLeft,
+                  end: Alignment.bottomRight,
+                ),
+                boxShadow: [
+                  BoxShadow(
+                    color: deepOf(
+                      subjectColor(widget.subject.id),
+                    ).withValues(alpha: 0.5),
+                    offset: const Offset(0, 6),
+                  ),
+                ],
+              ),
+              child: Row(
+                children: [
+                  Medallion(
+                    icon: subjectIcon(widget.subject.id),
+                    color: Colors.white.withValues(alpha: 0.25),
+                    size: 62,
+                  ),
+                  const SizedBox(width: 16),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          widget.subject.name(state.langMm),
+                          style: Theme.of(context).textTheme.headlineSmall
+                              ?.copyWith(
+                                color: Colors.white,
+                                fontWeight: FontWeight.bold,
+                              ),
+                        ),
+                        Text(
+                          '${pack.questions.length} ${s.questions} · '
+                          '${state.lessonPackForSubject(widget.subject.id)?.lessons.length ?? 0} ${s.lessons} · '
+                          '${widget.subject.examMinutes} ${s.minutes}',
+                          style: const TextStyle(color: Colors.white),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 16),
             LessonsEntryCard(state: state, subject: widget.subject),
             const SizedBox(height: 20),
-            Text(s.mockExam, style: Theme.of(context).textTheme.titleMedium),
+            SectionHeader(title: s.mockExam),
             const SizedBox(height: 8),
             for (var i = 0; i < mocks.length; i++)
               Card(
                 child: ListTile(
-                  leading: Icon(
-                    i < freeMockLimit || unlocked ? Icons.timer : Icons.lock,
+                  leading: Medallion(
+                    icon: i < freeMockLimit || unlocked
+                        ? Icons.timer_rounded
+                        : Icons.lock_rounded,
+                    color: subjectColor(widget.subject.id),
+                    size: 46,
                   ),
                   title: Text(mocks[i].title),
                   subtitle: Text(
@@ -286,7 +675,7 @@ class _SubjectScreenState extends State<SubjectScreen> {
                 ),
               ),
             const SizedBox(height: 20),
-            Text(s.practice, style: Theme.of(context).textTheme.titleMedium),
+            SectionHeader(title: s.practice),
             const SizedBox(height: 8),
             Wrap(
               spacing: 8,
@@ -347,7 +736,7 @@ class _SubjectScreenState extends State<SubjectScreen> {
               ),
             ),
             const SizedBox(height: 20),
-            Text(s.proTitle, style: Theme.of(context).textTheme.titleMedium),
+            SectionHeader(title: s.proTitle),
             const SizedBox(height: 8),
             if (!unlocked) proLockedCard(context, state, s.proTitle),
             Card(

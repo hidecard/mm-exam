@@ -119,6 +119,13 @@ class S {
     'ဘာသာတိုင်း ပထမ သင်ခန်းစာ ၃ ခု အခမဲ့ပါ။ ကျန်တာက Lifetime ဖွင့်မှ ရပါမယ်။',
     'First 3 lessons of every subject are free. The rest need Lifetime.',
   );
+  String get greeting => t('မင်္ဂလာပါ၊ ဆက်လေ့လာကြမယ်', 'Welcome back, keep learning');
+  String get continueLearning => t('ဆက်လေ့လာရန်', 'Continue learning');
+  String get subjects => t('ဘာသာရပ်များ', 'Subjects');
+  String get theme => t('အရောင်', 'Theme');
+  String get themeSystem => t('System အတိုင်း', 'System');
+  String get themeLight => t('အလင်း (Light)', 'Light');
+  String get themeDark => t('အမှောင် (Dark)', 'Dark');
   String get language => t('English', 'မြန်မာ');
   String get combination => t('ဘာသာတွဲ', 'Combination');
   String get palette => t('မေးခွန်းစာရင်း', 'Question palette');
