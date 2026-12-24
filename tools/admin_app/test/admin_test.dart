@@ -1,12 +1,23 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mm_exam_admin/main.dart';
 import 'package:mm_exam_admin/src/ed25519.dart';
 import 'package:mm_exam_admin/src/licence.dart';
+import 'package:mm_exam_admin/src/pin.dart';
 import 'package:mm_exam_admin/src/sha512.dart';
+import 'dart:io';
 import 'dart:convert' show utf8;
 
 void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+  setUpAll(() {
+    TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
+        .setMockMethodCallHandler(
+      const MethodChannel('plugins.flutter.io/path_provider'),
+      (call) async => Directory.systemTemp.path,
+    );
+  });
   test('SHA-512 abc FIPS vector', () {
     expect(hexEncode(sha512(utf8.encode('abc'))),
         'ddaf35a193617abacc417349ae20413112e6fa4e89a97ea20a9eeee64b55d39a2192992a274fc1a836ba3c23a3feebbd454d4423643ce80e2a9ac94fa54ca49f');
@@ -49,13 +60,79 @@ void main() {
     expect(csv, contains('"A ""B"""'));
     expect(csv.split('\n').length, 2);
   });
-  testWidgets('admin UI renders issue page', (tester) async {
-    tester.view.physicalSize = const Size(400, 900);
+  test('PIN hash verify / wrong / salt / format / lockout', () {
+    final rec = createPinRecord('1234', salt: List.filled(16, 7));
+    expect(rec.verify('1234'), isTrue);
+    expect(rec.verify('1235'), isFalse);
+    expect(rec.verify('123'), isFalse);
+    expect(rec.hashHex, isNot(contains('1234')));
+    final rec2 = createPinRecord('1234', salt: List.filled(16, 9));
+    expect(rec2.hashHex, isNot(rec.hashHex)); // salt changes hash
+    final restored = PinRecord.fromJson(rec.toJson());
+    expect(restored.verify('1234'), isTrue);
+    expect(isValidPin('1234'), isTrue);
+    expect(isValidPin('123456'), isTrue);
+    expect(isValidPin('123'), isFalse);
+    expect(isValidPin('1234567'), isFalse);
+    expect(isValidPin('12a4'), isFalse);
+    expect(pinLockoutSeconds(2), 0);
+    expect(pinLockoutSeconds(3), 1);
+    expect(pinLockoutSeconds(5), 4);
+    expect(pinLockoutSeconds(99), 30);
+  });
+  test('CSV parse roundtrip + filename + file write/read', () async {
+    final sales = [
+      Sale(date: '2026-12-24T10:00:00', serial: 'ABC12345', scope: 'ALL',
+          deviceCode: 'K7XF-H5CO-KCUW-UIQP', buyer: 'A, "B"', note: '49k\npaid',
+          key: 'MMEXAM-ALL-ABC12345-X-Y'),
+      Sale(date: '2026-12-24T11:00:00', serial: 'DEF67890', scope: 'GED',
+          deviceCode: 'AAAA-BBBB-CCCC-DDDD', buyer: 'မောင်', note: '',
+          key: 'MMEXAM-GED-DEF67890-X-Y'),
+    ];
+    final parsed = parseSalesCsv(salesCsv(sales));
+    expect(parsed.length, 2);
+    expect(parsed[0].buyer, 'A, "B"');
+    expect(parsed[0].note, '49k\npaid');
+    expect(parsed[1].buyer, 'မောင်');
+    expect(csvFilename(DateTime(2026, 12, 24)), 'mm-exam-sales-20261224.csv');
+    final dir = await Directory.systemTemp.createTemp('admin_csv_test');
+    addTearDown(() => dir.delete(recursive: true));
+    final file = await writeSalesCsvFile(dir.path, sales,
+        now: DateTime(2026, 12, 24));
+    expect(file.path, endsWith('mm-exam-sales-20261224.csv'));
+    final back = parseSalesCsv(await file.readAsString());
+    expect(back.map((e) => e.serial), ['ABC12345', 'DEF67890']);
+  });
+  testWidgets('first launch shows PIN setup, locked hides seed/sales',
+      (tester) async {
+    tester.view.physicalSize = const Size(400, 1200);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
     await tester.pumpWidget(const AdminApp());
+    await tester.runAsync(() =>
+        Future<void>.delayed(const Duration(seconds: 2)));
     await tester.pump();
-    expect(find.textContaining('Mm Exam Admin'), findsWidgets);
+    await tester.pump();
+    expect(find.textContaining('PIN အသစ်'), findsWidgets);
+    expect(find.byIcon(Icons.vpn_key_outlined), findsNothing);
+  });
+  testWidgets('correct PIN unlocks to issue page', (tester) async {
+    tester.view.physicalSize = const Size(400, 1200);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    final rec = createPinRecord('2468', salt: List.filled(16, 3));
+    await tester.pumpWidget(AdminApp(initialPinRecord: rec));
+    await tester.runAsync(() =>
+        Future<void>.delayed(const Duration(milliseconds: 300)));
+    await tester.pump();
+    expect(find.textContaining('PIN ထည့်ပါ'), findsWidgets);
+    await tester.enterText(find.byType(TextField).first, '0000');
+    await tester.tap(find.byIcon(Icons.lock_open));
+    await tester.pump();
+    expect(find.textContaining('PIN မှားနေတယ်'), findsWidgets);
+    await tester.enterText(find.byType(TextField).first, '2468');
+    await tester.tap(find.byIcon(Icons.lock_open));
+    await tester.pump();
     expect(find.byIcon(Icons.vpn_key_outlined), findsWidgets);
   });
 }
