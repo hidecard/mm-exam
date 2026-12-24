@@ -40,7 +40,8 @@
     ],
     "answer": 0,
     "explanationMm": "D=4-20=-16<0 ဖြစ်လို့ real root မရှိပါဘူး။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-mathematics-lesson-02",
@@ -80,7 +81,8 @@
     ],
     "answer": 1,
     "explanationMm": "g(4)=8 ဖြစ်ပြီး f(8)=11 ဖြစ်ပါတယ်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-mathematics-lesson-03",
@@ -120,7 +122,8 @@
     ],
     "answer": 2,
     "explanationMm": "အထူးထောင့်တန်ဖိုးအရ cos60°=1/2 ဖြစ်ပါတယ်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-mathematics-lesson-04",
@@ -160,7 +163,8 @@
     ],
     "answer": 3,
     "explanationMm": "180°=π radian ဖြစ်လို့ 90°=π/2 radian ပါ။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-mathematics-lesson-05",
@@ -200,7 +204,8 @@
     ],
     "answer": 0,
     "explanationMm": "power rule အရ 6×2x=12x ဖြစ်ပါတယ်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-mathematics-lesson-06",
@@ -240,7 +245,8 @@
     ],
     "answer": 1,
     "explanationMm": "integral က 2x² ဖြစ်ပြီး 0 ကနေ 1 အထိ 2-0=2 ရပါတယ်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-mathematics-lesson-07",
@@ -280,7 +286,8 @@
     ],
     "answer": 2,
     "explanationMm": "1×3+2×4=3+8=11 ဖြစ်ပါတယ်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-mathematics-lesson-08",
@@ -320,7 +327,8 @@
     ],
     "answer": 3,
     "explanationMm": "3×4-1×2=12-2=10 ဖြစ်ပါတယ်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-mathematics-lesson-09",
@@ -360,7 +368,8 @@
     ],
     "answer": 0,
     "explanationMm": "200×0.5=100 kyat ဖြစ်ပါတယ်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-mathematics-lesson-10",
@@ -400,7 +409,8 @@
     ],
     "answer": 1,
     "explanationMm": "IQR=13-5=8 ဖြစ်ပါတယ်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-mathematics-lesson-11",
@@ -440,7 +450,8 @@
     ],
     "answer": 2,
     "explanationMm": "ပတ်လည်ထောင့်က အလယ်ထောင့်ရဲ့ တစ်ဝက်ဖြစ်လို့ 50° ပါ။"
-   }
+   },
+   "free": true
   },
   {
    "id": "grade12-mathematics-lesson-12",
@@ -480,6 +491,3175 @@
     ],
     "answer": 3,
     "explanationMm": "ထုထည်အချိုးက အလျားအချိုးရဲ့ ကုဗဖြစ်လို့ 1:8 ပါ။"
+   },
+   "free": true
+  },
+  {
+   "id": "grade12-mathematics-lesson-13",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "Completing the square နှင့် vertex ပုံစံ",
+   "titleEn": "Completing the Square and Vertex Form",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "နည်းလမ်း အဆင့်ဆင့်",
+     "bodyMm": "x²+bx ကို completing the square လုပ်ရန် b ကို ၂ နှင့်စား၍ နှစ်ထပ်တင်ပြီး ထိုတန်ဖိုးကို ပေါင်းလိုက် နှုတ်လိုက် လုပ်ပါ။ (x+b/2)² ထဲမှာ x²+bx+(b/2)² ပါဝင်ပြီးသားဖြစ်ကြောင်း သတိရပါ။ a≠1 ဖြစ်လျှင် a ကို အရင် အချက်ထုတ်ပါ။",
+     "exampleMm": "ဥပမာ- x²-6x+5 = (x-3)²-9+5 = (x-3)²-4 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Vertex နှင့် အနိမ့်ဆုံး/အမြင့်ဆုံး တန်ဖိုး",
+     "bodyMm": "y=a(x-h)²+k ပုံစံမှာ vertex က (h,k) ဖြစ်ပါတယ်။ a>0 ဆိုရင် parabola အပေါ်ဖွင့်လို့ k က အနိမ့်ဆုံးတန်ဖိုး၊ a<0 ဆိုရင် k က အမြင့်ဆုံးတန်ဖိုး ဖြစ်ပါတယ်။ (x-h)² သည် အမြဲ ≥0 ဖြစ်တာကြောင့်ပါ။",
+     "exampleMm": "ဥပမာ- y=(x-3)²-4 ရဲ့ vertex က (3,-4) ဖြစ်ပြီး အနိမ့်ဆုံးတန်ဖိုးက -4 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "(x+b/2)² မှာ (b/2)² ပါပြီးသား ဖြစ်သည်",
+    "y=a(x-h)²+k ၏ vertex က (h,k)",
+    "a>0 ဆိုရင် k က minimum တန်ဖိုး"
+   ],
+   "checkQuestion": {
+    "prompt": "What is the vertex of y = x² + 4x + 7?",
+    "options": [
+     "(-2, 3)",
+     "(-2, 7)",
+     "(2, 7)",
+     "(2, 3)"
+    ],
+    "answer": 0,
+    "explanationMm": "x²+4x+7=(x+2)²+3 ဖြစ်လို့ vertex က (-2,3) ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-14",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "Quadratic formula နှင့် surd root များ",
+   "titleEn": "The Quadratic Formula and Surd Roots",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Formula ကို မှန်မှန်သုံးခြင်း",
+     "bodyMm": "ax²+bx+c=0 အတွက် x=[-b±√(b²-4ac)]/(2a) ဖြစ်ပါတယ်။ a၊ b၊ c ကို လက္ခဏာအပါအဝင် ရေးချပြီးမှ ထည့်ပါ။ အချက်မခွဲနိုင်တဲ့ ညီမျှခြင်းတွေမှာ ဒီနည်းက အမြဲအလုပ်လုပ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- 2x²-4x-3=0 ဆိုရင် x=[4±√(16+24)]/4=[4±√40]/4 ပါ။"
+    },
+    {
+     "headingMm": "Surd ကို ရိုးရှင်းအောင်လုပ်ခြင်း",
+     "bodyMm": "√40=√(4×10)=2√10 လို့ ခွဲရေးနိုင်ပါတယ်။ ထို့ကြောင့် x=[4±2√10]/4=[2±√10]/2 ဖြစ်ပါတယ်။ numerator တစ်ခုလုံးကို ဘုံအချက်ဖြင့် စားရပြီး တစ်ပိုင်းတည်းကို စားလို့ မရပါဘူး။",
+     "exampleMm": "ဥပမာ- အထက်ပါ root တွေက (2+√10)/2 နှင့် (2-√10)/2 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "x=[-b±√(b²-4ac)]/(2a)",
+    "လက္ခဏာများ ဂရုစိုက် ထည့်ပါ",
+    "surd ကို နှစ်ထပ်အချက်ထုတ်၍ ရိုးရှင်းပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Solve x² - 5x + 3 = 0.",
+    "options": [
+     "x = 5 ± √13",
+     "x = (5 ± √13)/2",
+     "x = (-5 ± √13)/2",
+     "x = (5 ± √37)/2"
+    ],
+    "answer": 1,
+    "explanationMm": "x=[5±√(25-12)]/2=[5±√13]/2 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-15",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "Linear နှင့် quadratic simultaneous equation များ",
+   "titleEn": "Simultaneous Linear and Quadratic Equations",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အစားထိုး နည်းလမ်း",
+     "bodyMm": "linear ညီမျှခြင်းကနေ y ကို x ဖြင့် ဖော်ပြပြီး quadratic ညီမျှခြင်းထဲ အစားထိုးပါ။ ရလာတဲ့ quadratic ကို ဖြေရှင်း၍ x တန်ဖိုးတစ်ခုချင်းစီအတွက် y ကို ပြန်ရှာပါ။ အဖြေက မျဉ်းနဲ့ ကွေးမျဉ်း ဆုံတဲ့မှတ်တွေ ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- y=x+1 နှင့် x²+y²=5 ဆိုရင် x²+(x+1)²=5၊ 2x²+2x-4=0၊ x²+x-2=0 ဖြစ်လို့ x=1 သို့မဟုတ် x=-2 ပါ။"
+    },
+    {
+     "headingMm": "အဖြေကို စုံတွဲလိုက် ရေးခြင်း",
+     "bodyMm": "x=1 ဆိုရင် y=2၊ x=-2 ဆိုရင် y=-1 ဖြစ်လို့ ဆုံမှတ်တွေက (1,2) နှင့် (-2,-1) ပါ။ x နဲ့ y ကို သီးခြားစာရင်းမရေးဘဲ စုံတွဲလိုက် ရေးရပါမယ်။ မူလညီမျှခြင်းနှစ်ခုလုံးမှာ ပြန်ထည့်စစ်နိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ- (1,2) အတွက် 1+4=5 မှန်ပြီး (-2,-1) အတွက် 4+1=5 မှန်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "linear ကနေ y ကို ဖော်ပြ၍ အစားထိုးပါ",
+    "x တစ်ခုချင်းစီအတွက် y ပြန်ရှာပါ",
+    "အဖြေကို (x,y) စုံတွဲလိုက် ရေးပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Solve y = 2x and x² + y² = 20.",
+    "options": [
+     "(2,4) only",
+     "(4,2) and (-4,-2)",
+     "(2,4) and (-2,-4)",
+     "No solutions"
+    ],
+    "answer": 2,
+    "explanationMm": "x²+4x²=20 ဆိုတော့ x²=4၊ x=±2 ဖြစ်ပြီး y=2x ကြောင့် (2,4) နှင့် (-2,-4) ရပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-16",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "Polynomial long division",
+   "titleEn": "Polynomial Long Division",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အဆင့်ဆင့် စားခြင်း",
+     "bodyMm": "polynomial ကို စားတဲ့အခါ ပထမအဆင့်တိုင်းမှာ ဦးဆောင်အဆင့် (leading term) ကိုပဲ ကြည့်ပြီး စားကိန်း၏ ဦးဆောင်အဆင့်နှင့် မြှောက်၊ နှုတ်၊ နောက်အဆင့်ကို ချရေးပါ။ အကြွင်းရဲ့ degree က စားကိန်းရဲ့ degree ထက် ငယ်တဲ့အခါ ရပ်ပါ။",
+     "exampleMm": "ဥပမာ- (2x³-3x²+4x-5)÷(x-1) မှာ quotient က 2x²-x+3၊ အကြွင်းက -2 ပါ။"
+    },
+    {
+     "headingMm": "စစ်ဆေးခြင်း",
+     "bodyMm": "စားကိန်း × quotient + အကြွင်း = မူလ polynomial ဖြစ်ရပါမယ်။ (x-1)(2x²-x+3)-2 ကို ချဲ့ရင် 2x³-3x²+4x-5 ပြန်ရပါတယ်။ synthetic division သုံးရင်လည်း အဆင့်ကိန်းတွေကိုသာ ရေးပြီး တူညီတဲ့အဖြေ ရပါတယ်။",
+     "exampleMm": "ဥပမာ- (x-1)(2x²-x+3)=2x³-3x²+4x-3 ဖြစ်ပြီး -2 ပေါင်းရင် မူလပုံစံ ရပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "leading term ကို ကြည့်၍ တစ်ဆင့်ချင်း စားပါ",
+    "အကြွင်း degree < စားကိန်း degree",
+    "စားကိန်း×quotient+အကြွင်း ဖြင့် စစ်ပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Divide x³ + 2x² - 5x + 1 by (x + 1). What is the remainder?",
+    "options": [
+     "1",
+     "-1",
+     "-7",
+     "7"
+    ],
+    "answer": 3,
+    "explanationMm": "x=-1 ထည့်ရင် -1+2+5+1=7 ဖြစ်လို့ အကြွင်းက 7 ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-17",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "Remainder theorem",
+   "titleEn": "The Remainder Theorem",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "သီအိုရီ",
+     "bodyMm": "P(x) ကို (x-a) ဖြင့် စားလျှင် အကြွင်းက P(a) ဖြစ်ပါတယ်။ long division မလုပ်ဘဲ a ကို တိုက်ရိုက်အစားထိုးရုံပါပဲ။ စားကိန်း (x+a) ဆိုရင် a အစား -a ကို ထည့်ရမှာ သတိထားပါ။",
+     "exampleMm": "ဥပမာ- P(x)=x³-4x+1 ကို (x-2) ဖြင့်စားရင် အကြွင်းက P(2)=8-8+1=1 ပါ။"
+    },
+    {
+     "headingMm": "မသိကိန်း ရှာခြင်း",
+     "bodyMm": "အကြွင်းကို ပေးထားရင် P(a)=ပေးထားတန်ဖိုး လို့ ညီမျှခြင်းချ၍ မသိကိန်းကို ဖြေရှင်းပါ။ လက္ခဏာမှားတာက အဖြစ်အများဆုံး အမှားဖြစ်လို့ a တန်ဖိုးကို ကွင်းခတ်ပြီး ထည့်ပါ။",
+     "exampleMm": "ဥပမာ- P(x)=x²+kx-3 ကို (x-1) ဖြင့်စားရာ အကြွင်း 2 ဆိုရင် 1+k-3=2 ဖြစ်လို့ k=4 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "(x-a) ဖြင့်စားလျှင် အကြွင်း = P(a)",
+    "(x+a) ဆိုရင် -a ကို ထည့်ပါ",
+    "အကြွင်းပေးထားလျှင် ညီမျှခြင်းချ ဖြေပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Find the remainder when x² + 3x - 4 is divided by (x + 2).",
+    "options": [
+     "-6",
+     "2",
+     "-2",
+     "6"
+    ],
+    "answer": 0,
+    "explanationMm": "x=-2 ထည့်ရင် 4-6-4=-6 ဖြစ်လို့ အကြွင်းက -6 ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-18",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "Factor theorem",
+   "titleEn": "The Factor Theorem",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "သီအိုရီ",
+     "bodyMm": "P(a)=0 ဖြစ်လျှင် (x-a) က P(x) ရဲ့ အချက်တစ်ခု ဖြစ်ပါတယ်။ ဒါက remainder theorem ရဲ့ အထူးအခြေအနေပါ။ စမ်းသပ်တန်ဖိုးတွေက ကိန်းသေအဆင့်ရဲ့ အချက်တွေ ဖြစ်တတ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- P(x)=x³-6x²+11x-6 မှာ P(1)=1-6+11-6=0 ဖြစ်လို့ (x-1) က အချက်တစ်ခုပါ။"
+    },
+    {
+     "headingMm": "ကျန်အချက်များ ရှာခြင်း",
+     "bodyMm": "(x-1) ဖြင့် စားလိုက်ရင် quotient x²-5x+6 ရပြီး (x-2)(x-3) လို့ ဆက်ခွဲနိုင်ပါတယ်။ ဒါကြောင့် P(x)=(x-1)(x-2)(x-3) ဖြစ်ပါတယ်။ quotient ရဲ့ degree က တစ်ခု လျော့သွားပါတယ်။",
+     "exampleMm": "ဥပမာ- အချက်သုံးခုလုံး မြှောက်ချဲ့ရင် x³-6x²+11x-6 ပြန်ရပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "P(a)=0 ဆိုရင် (x-a) က အချက်",
+    "ကိန်းသေရဲ့ အချက်များကို စမ်းပါ",
+    "စား၍ quotient ကို ဆက်ခွဲပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Which is a factor of x³ + 2x² - x - 2?",
+    "options": [
+     "(x + 1)",
+     "(x + 2)",
+     "(x - 1)",
+     "(x - 2)"
+    ],
+    "answer": 1,
+    "explanationMm": "x=-2 ထည့်ရင် -8+8+2-2=0 ဖြစ်လို့ (x+2) က အချက်ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-19",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "Cubic ညီမျှခြင်းများ ဖြေရှင်းခြင်း",
+   "titleEn": "Solving Cubic Equations",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ပထမအချက် ရှာခြင်း",
+     "bodyMm": "cubic ညီမျှခြင်းဖြေဖို့ factor theorem ဖြင့် အချက်တစ်ခုကို အရင်ရှာပါ။ ကိန်းသေရဲ့ အချက်တွေကို ± ဖြင့် စမ်းသပ်ပါ။ အချက်ရရင် စား၍ quadratic quotient ရပြီး ၎င်းကို အချက်ခွဲ သို့မဟုတ် formula ဖြင့် ဖြေပါ။",
+     "exampleMm": "ဥပမာ- 2x³-3x²-11x+6=0 မှာ x=3 ထည့်ရင် 54-27-33+6=0 ဖြစ်လို့ (x-3) က အချက်ပါ။"
+    },
+    {
+     "headingMm": "Root အားလုံး ရေးခြင်း",
+     "bodyMm": "(x-3) ဖြင့်စားရင် 2x²+3x-2=(2x-1)(x+2) ရပါတယ်။ ဒါကြောင့် root တွေက x=3၊ x=1/2၊ x=-2 ပါ။ cubic တစ်ခုမှာ real root အများဆုံး သုံးခုရှိပြီး တစ်ခုချင်းစီကို မူလညီမျှခြင်းမှာ စစ်နိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ- x=-2 ထည့်ရင် -16-12+22+6=0 မှန်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "factor theorem ဖြင့် ပထမအချက် ရှာပါ",
+    "quotient quadratic ကို ဆက်ဖြေပါ",
+    "root သုံးခုအထိ ရှိနိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Solve x³ - 7x + 6 = 0.",
+    "options": [
+     "x = -1, 2, 3",
+     "x = 1, 2, 3",
+     "x = 1, 2, -3",
+     "x = 1, -2, 3"
+    ],
+    "answer": 2,
+    "explanationMm": "x=1 က root ဖြစ်ပြီး စားရင် x²+x-6=(x+3)(x-2) ရလို့ root တွေက 1, 2, -3 ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-20",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "Partial fractions",
+   "titleEn": "Partial Fractions",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ပုံစံ ခွဲရေးခြင်း",
+     "bodyMm": "(5x-1)/((x-1)(x+2)) ကို A/(x-1)+B/(x+2) လို့ ခွဲရေးပါ။ နှစ်ဖက်လုံးကို (x-1)(x+2) ဖြင့် မြှောက်ရင် 5x-1=A(x+2)+B(x-1) ရပါတယ်။ A၊ B ရှာဖို့ x တန်ဖိုး သင့်တော်တာ ထည့်ပါ။",
+     "exampleMm": "ဥပမာ- x=1 ထည့်ရင် 4=3A ဖြစ်လို့ A=4/3၊ x=-2 ထည့်ရင် -11=-3B ဖြစ်လို့ B=11/3 ပါ။"
+    },
+    {
+     "headingMm": "အခြားပုံစံများ",
+     "bodyMm": "ထပ်နေတဲ့ အချက် (x-a)² ပါရင် A/(x-a)+B/(x-a)² နှစ်ပိုင်းလုံး လိုပါတယ်။ numerator degree က denominator ထက် ကြီးရင် အရင် polynomial division လုပ်ပါ။ အဖြေကို ပြန်ပေါင်းပြီး စစ်နိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ- 1/(x-1)² ကို ခွဲရေးရာမှာ A/(x-1) အပိုင်းကိုပါ ထည့်ရပါမယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အချက်တစ်ခုစီအတွက် အပိုင်းတစ်ခု",
+    "x တန်ဖိုးထည့်၍ A၊ B ရှာပါ",
+    "ထပ်အချက်ဆိုရင် အပိုင်းနှစ်ခု လိုသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Write (3x + 5)/((x + 1)(x - 2)) in partial fractions. What is the coefficient of 1/(x - 2)?",
+    "options": [
+     "3",
+     "5/3",
+     "-2/3",
+     "11/3"
+    ],
+    "answer": 3,
+    "explanationMm": "3x+5=A(x-2)+B(x+1) မှာ x=2 ထည့်ရင် 11=3B ဖြစ်လို့ B=11/3 ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-21",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "Indices စည်းမျဉ်းများ",
+   "titleEn": "Laws of Indices",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အခြေခံ စည်းမျဉ်းများ",
+     "bodyMm": "အောက်ခံ တူရင် မြှောက်ရာမှာ ထပ်ကိန်းပေါင်း၊ စားရာမှာ ထပ်ကိန်းနှုတ်၊ ထပ်ကိန်းအပေါ် ထပ်ကိန်းတင်ရင် မြှောက်ရပါတယ်။ a⁰=1 (a≠0) ဖြစ်ပြီး a⁻ⁿ=1/aⁿ ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- 2³×2⁴=2⁷=128၊ 5⁶÷5²=5⁴=625၊ (3²)³=3⁶=729 ပါ။"
+    },
+    {
+     "headingMm": "အပိုင်းကိန်း ထပ်ကိန်း",
+     "bodyMm": "a^(1/n) က n-th root ဖြစ်ပြီး a^(m/n)=(ⁿ√a)ᵐ ဖြစ်ပါတယ်။ အရင် root ယူပြီးမှ ထပ်တင်ရင် ကိန်းတွေ သေးနေပါတယ်။ အနှုတ်ထပ်ကိန်းက reciprocal ကို ဆိုလိုပါတယ်။",
+     "exampleMm": "ဥပမာ- 27^(2/3)=(³√27)²=3²=9၊ 16^(-1/2)=1/√16=1/4 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "မြှောက်-ထပ်ကိန်းပေါင်း၊ စား-ထပ်ကိန်းနှုတ်",
+    "a⁻ⁿ=1/aⁿ၊ a⁰=1",
+    "a^(m/n)=(ⁿ√a)ᵐ"
+   ],
+   "checkQuestion": {
+    "prompt": "Evaluate 32^(3/5).",
+    "options": [
+     "8",
+     "12",
+     "16",
+     "6"
+    ],
+    "answer": 0,
+    "explanationMm": "32^(3/5)=(⁵√32)³=2³=8 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-22",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "Exponential ညီမျှခြင်းများ",
+   "titleEn": "Exponential Equations",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အောက်ခံ တူအောင်လုပ်ခြင်း",
+     "bodyMm": "နှစ်ဖက်လုံးကို အောက်ခံတူတဲ့ ထပ်ကိန်းပုံစံ ရေးနိုင်ရင် ထပ်ကိန်းချင်း တူညီတယ်လို့ ချနိုင်ပါတယ်။ 27=3³၊ 125=5³ စတဲ့ ထပ်ကိန်းတန်ဖိုးတွေကို မှတ်ထားပါ။",
+     "exampleMm": "ဥပမာ- 3^(2x-1)=27=3³ ဆိုရင် 2x-1=3 ဖြစ်လို့ x=2 ပါ။"
+    },
+    {
+     "headingMm": "Log သုံးရတဲ့ အခြေအနေ",
+     "bodyMm": "အောက်ခံတူအောင် မလုပ်နိုင်ရင် နှစ်ဖက်လုံးကို log ယူပါ။ 2ˣ=10 ဆိုရင် x=log10/log2≈3.32 ဖြစ်ပါတယ်။ exponential တန်ဖိုးက အမြဲအပေါင်းဖြစ်လို့ အနှုတ်နဲ့ တူတဲ့ ညီမျှခြင်းမှာ အဖြေမရှိပါဘူး။",
+     "exampleMm": "ဥပမာ- 2ˣ=-8 မှာ real အဖြေ မရှိပါဘူး၊ 2ˣ>0 အမြဲဖြစ်လို့ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "အောက်ခံတူရင် ထပ်ကိန်းချင်း တူညီသည်",
+    "မတူရင် log ယူပါ",
+    "exponential တန်ဖိုး အမြဲ >0"
+   ],
+   "checkQuestion": {
+    "prompt": "Solve 5^(x + 1) = 125.",
+    "options": [
+     "x = 1",
+     "x = 2",
+     "x = 3",
+     "x = 25"
+    ],
+    "answer": 1,
+    "explanationMm": "125=5³ ဖြစ်လို့ x+1=3၊ x=2 ရပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-23",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "Logarithm စည်းမျဉ်းများ",
+   "titleEn": "Laws of Logarithms",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "မြှောက်၊ စား၊ ထပ်ကိန်း",
+     "bodyMm": "log(AB)=logA+logB၊ log(A/B)=logA-logB၊ log(Aⁿ)=n·logA ဖြစ်ပါတယ်။ log(A+B) ကို ခွဲလို့ မရပါဘူး။ ဒီစည်းမျဉ်းတွေက indices စည်းမျဉ်းတွေကနေ လာတာပါ။",
+     "exampleMm": "ဥပမာ- log₂8+log₂4=log₂32=5 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "အောက်ခံ ပြောင်းခြင်း",
+     "bodyMm": "logₐb=ln b/ln a လို့ အောက်ခံပြောင်းနိုင်ပါတယ်။ logₐa=1၊ logₐ1=0 ဖြစ်ပါတယ်။ calculator မှာ log က အောက်ခံ 10၊ ln က အောက်ခံ e ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- log₂10=ln10/ln2≈3.32 ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "log(AB)=logA+logB",
+    "log(Aⁿ)=n logA",
+    "log(A+B) ကို ခွဲ၍ မရ"
+   ],
+   "checkQuestion": {
+    "prompt": "Evaluate log₁₀200 - log₁₀2.",
+    "options": [
+     "100",
+     "1",
+     "2",
+     "10"
+    ],
+    "answer": 2,
+    "explanationMm": "log₁₀(200/2)=log₁₀100=2 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-24",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "Logarithmic ညီမျှခြင်းများ ဖြေရှင်းခြင်း",
+   "titleEn": "Solving Logarithmic Equations",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "တစ်ခုတည်း log ဖြစ်အောင် စုခြင်း",
+     "bodyMm": "log နှစ်ခုကို စည်းမျဉ်းသုံးပြီး တစ်ခုတည်းဖြစ်အောင် စုပြီးမှ exponential ပုံစံ ပြောင်းပါ။ log₂(x)+log₂(x-2)=3 ဆိုရင် log₂[x(x-2)]=3 ဖြစ်လို့ x(x-2)=8 ရပါတယ်။",
+     "exampleMm": "ဥပမာ- x²-2x-8=0 ဆိုတော့ (x-4)(x+2)=0၊ x=4 သို့မဟုတ် x=-2 ပါ။"
+    },
+    {
+     "headingMm": "Domain စစ်ခြင်း",
+     "bodyMm": "log ရဲ့ အထဲက တန်ဖိုးက အပေါင်းဖြစ်ရပါမယ်။ x=-2 ဆိုရင် log₂(-2) မရှိလို့ ပယ်ရပြီး အဖြေက x=4 သာ ဖြစ်ပါတယ်။ ဒီစစ်ဆေးမှုကို အမြဲ လုပ်ပါ။",
+     "exampleMm": "ဥပမာ- x=4 ထည့်ရင် log₂4+log₂2=2+1=3 မှန်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "log များကို တစ်ခုတည်း စုပါ",
+    "exponential ပုံစံ ပြောင်း၍ ဖြေပါ",
+    "log အထဲတန်ဖိုး >0 ဖြစ်ရမည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Solve log₃(x - 1) = 2.",
+    "options": [
+     "x = 5",
+     "x = 7",
+     "x = 9",
+     "x = 10"
+    ],
+    "answer": 3,
+    "explanationMm": "x-1=3²=9 ဖြစ်လို့ x=10 ရပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-25",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "Arithmetic progression: n-th term",
+   "titleEn": "Arithmetic Progressions: The nth Term",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ဘုံကွာခြားချက်",
+     "bodyMm": "AP မှာ ဆက်တိုက်အဆင့်တွေရဲ့ ကွာခြားချက် d က ကိန်းသေ ဖြစ်ပါတယ်။ n-th term က uₙ=a+(n-1)d ဖြစ်ပြီး a က ပထမအဆင့်ပါ။ (n-1) ဖြစ်ရတာက ပထမအဆင့်ကနေ n-th အထိ ခုန်ရတဲ့ အကြိမ်က n-1 ကြိမ်မို့ပါ။",
+     "exampleMm": "ဥပမာ- 7,11,15,... မှာ a=7၊ d=4 ဖြစ်လို့ u₂₀=7+19×4=83 ပါ။"
+    },
+    {
+     "headingMm": "အဆင့်နံပါတ် ရှာခြင်း",
+     "bodyMm": "တန်ဖိုးတစ်ခုက အဆင့်ဘယ်လောက်မြောက်လဲ သိချင်ရင် uₙ=တန်ဖိုး လို့ ချ၍ n ကို ဖြေပါ။ n က အပေါင်းကိန်းပြည့် မဟုတ်ရင် ထိုတန်ဖိုးက sequence ထဲမှာ မရှိပါဘူး။",
+     "exampleMm": "ဥပမာ- 7,11,15,... မှာ 43 က 7+(n-1)4=43 ဆိုတော့ n=10၊ ဒသမအဆင့် ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "uₙ=a+(n-1)d",
+    "d က ကိန်းသေ ကွာခြားချက်",
+    "n က အပေါင်းကိန်းပြည့် ဖြစ်ရမည်"
+   ],
+   "checkQuestion": {
+    "prompt": "An AP has first term 5 and common difference 3. Find the 12th term.",
+    "options": [
+     "38",
+     "41",
+     "35",
+     "36"
+    ],
+    "answer": 0,
+    "explanationMm": "u₁₂=5+11×3=5+33=38 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-26",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "Arithmetic series: ပေါင်းလဒ်",
+   "titleEn": "Arithmetic Series: Sum of Terms",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ပေါင်းလဒ် formula",
+     "bodyMm": "AP ရဲ့ ပထမ n ခု ပေါင်းလဒ်က Sₙ=n/2[2a+(n-1)d] ဖြစ်ပါတယ်။ နောက်ဆုံးအဆင့် l သိရင် Sₙ=n/2(a+l) လို့လည်း ရေးနိုင်ပါတယ်။ ပထမနဲ့ နောက်ဆုံး ပျမ်းမျှကို n ဖြင့် မြှောက်တာပါ။",
+     "exampleMm": "ဥပမာ- a=3၊ d=4၊ n=10 ဆိုရင် S₁₀=5[6+36]=210 ပါ။"
+    },
+    {
+     "headingMm": "အသုံးချ ပုစ္ဆာ",
+     "bodyMm": "နေ့တိုင်း စုငွေတိုးလာတဲ့ ပုစ္ဆာတွေမှာ a၊ d၊ n ကို အရင် ခွဲခြားပါ။ ပေါင်းလဒ်ပေးထားပြီး n ရှာရရင် quadratic ညီမျှခြင်း ရလာပြီး အပေါင်းအဖြေကိုသာ ယူပါ။",
+     "exampleMm": "ဥပမာ- 1+2+...+100=50×101=5050 ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Sₙ=n/2[2a+(n-1)d]",
+    "Sₙ=n/2(a+l) လည်း ဖြစ်သည်",
+    "n ရှာရာတွင် အပေါင်းအဖြေသာ ယူပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Find the sum of the first 8 terms of the AP 2, 7, 12, ...",
+    "options": [
+     "148",
+     "156",
+     "164",
+     "140"
+    ],
+    "answer": 1,
+    "explanationMm": "S₈=4[4+7×5]=4×39=156 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-27",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "Geometric progression",
+   "titleEn": "Geometric Progressions",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "n-th term နှင့် ပေါင်းလဒ်",
+     "bodyMm": "GP မှာ ဆက်တိုက်အဆင့်တွေရဲ့ အချိုး r က ကိန်းသေ ဖြစ်ပါတယ်။ uₙ=arⁿ⁻¹ ဖြစ်ပြီး Sₙ=a(rⁿ-1)/(r-1) (r≠1) ဖြစ်ပါတယ်။ r ကို ရှာရာမှာ နောက်အဆင့်ကို ရှေ့အဆင့်ဖြင့် စားပါ။",
+     "exampleMm": "ဥပမာ- 3,6,12,... မှာ r=2၊ u₈=3×2⁷=384၊ S₈=3(2⁸-1)/(2-1)=765 ပါ။"
+    },
+    {
+     "headingMm": "တိုးပွားမှု ပုစ္ဆာ",
+     "bodyMm": "အတိုး၊ လူဦးရေ တိုးပွားမှုတွေမှာ r=1+နှုန်း ဖြစ်ပါတယ်။ နှစ်စဉ် 5% တိုးရင် r=1.05 ဖြစ်ပြီး n နှစ်ကြာရင် a×1.05ⁿ ဖြစ်ပါတယ်။ အဆင့်နံပါတ်နဲ့ နှစ်အရေအတွက် မရောထွေးပါစေနဲ့။",
+     "exampleMm": "ဥပမာ- 1000 ကို နှစ်စဉ် 10% တိုးရင် ၂ နှစ်ကြာ 1000×1.1²=1210 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "uₙ=arⁿ⁻¹",
+    "Sₙ=a(rⁿ-1)/(r-1)",
+    "တိုးနှုန်းအတွက် r=1+နှုန်း"
+   ],
+   "checkQuestion": {
+    "prompt": "A GP has first term 5 and common ratio 3. Find the 5th term.",
+    "options": [
+     "80",
+     "135",
+     "405",
+     "243"
+    ],
+    "answer": 2,
+    "explanationMm": "u₅=5×3⁴=5×81=405 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-28",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "အဆုံးမရှိ geometric series",
+   "titleEn": "Infinite Geometric Series",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "စုစည်းမှု အခြေအနေ",
+     "bodyMm": "|r|<1 ဖြစ်မှ အဆုံးမရှိ GP က စုစည်းပြီး S∞=a/(1-r) ဖြစ်ပါတယ်။ |r|≥1 ဆိုရင် အဆင့်တွေက သေးမသွားလို့ ပေါင်းလဒ်က အဆုံးမရှိ ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- a=12၊ r=1/3 ဆိုရင် S∞=12/(1-1/3)=12/(2/3)=18 ပါ။"
+    },
+    {
+     "headingMm": "ထပ်ခါဒသမ",
+     "bodyMm": "0.333... ကို 0.3+0.03+0.003+... လို့ GP အဖြစ် ရေးနိုင်ပါတယ်။ a=0.3၊ r=0.1 ဖြစ်လို့ ပေါင်းလဒ်က 0.3/0.9=1/3 ဖြစ်ပါတယ်။ ဒါက ထပ်ခါဒသမကို အပိုင်းကိန်းပြောင်းတဲ့ နည်းပါ။",
+     "exampleMm": "ဥပမာ- 0.272727...=27/99=3/11 ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "|r|<1 မှ စုစည်းသည်",
+    "S∞=a/(1-r)",
+    "ထပ်ခါဒသမကို GP အဖြစ် ရေးနိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Find the sum to infinity of 20 + 5 + 5/4 + ...",
+    "options": [
+     "100/3",
+     "24",
+     "25",
+     "80/3"
+    ],
+    "answer": 3,
+    "explanationMm": "r=5/20=1/4 ဖြစ်လို့ S∞=20/(3/4)=80/3 ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-29",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "Binomial theorem",
+   "titleEn": "The Binomial Theorem",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ချဲ့ထွင်ခြင်း",
+     "bodyMm": "(a+b)ⁿ ကို ချဲ့ရာမှာ အဆင့်တိုင်းရဲ့ coefficient က nCr ဖြစ်ပါတယ်။ (1+x)ⁿ=1+nx+n(n-1)/2·x²+... ဖြစ်ပါတယ်။ x ရဲ့ ထပ်ကိန်းက တစ်ဆင့်ချင်း တိုးသွားပါတယ်။",
+     "exampleMm": "ဥပမာ- (1+2x)⁴=1+4(2x)+6(2x)²+4(2x)³+(2x)⁴=1+8x+24x²+32x³+16x⁴ ပါ။"
+    },
+    {
+     "headingMm": "သီးသန့် အဆင့် ရှာခြင်း",
+     "bodyMm": "xᵏ အဆင့်ရဲ့ coefficient က nCk·(အခြားအပိုင်း)ᵏ ဖြစ်ပါတယ်။ (2x)²=4x² လို့ ထပ်ကိန်းကို အပိုင်းတစ်ခုလုံးအပေါ် တင်ရမှာ မမေ့ပါနဲ့။ လက္ခဏာအလှည့်အပြောင်းကိုလည်း ဂရုစိုက်ပါ။",
+     "exampleMm": "ဥပမာ- (1+2x)⁴ မှာ x² coefficient က 6×4=24 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "coefficient များက nCr",
+    "(1+x)ⁿ=1+nx+n(n-1)/2·x²+...",
+    "ထပ်ကိန်းကို အပိုင်းတစ်ခုလုံးပေါ် တင်ပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Find the coefficient of x³ in (1 - x)⁵.",
+    "options": [
+     "-10",
+     "5",
+     "-5",
+     "10"
+    ],
+    "answer": 0,
+    "explanationMm": "coefficient က 5C3×(-1)³=10×(-1)=-10 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-30",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "Function များ: domain နှင့် range",
+   "titleEn": "Functions: Domain and Range",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Domain ရှာခြင်း",
+     "bodyMm": "domain က ထည့်သွင်းနိုင်တဲ့ x တန်ဖိုးအားလုံး ဖြစ်ပါတယ်။ အပိုင်းကိန်းမှာ denominator သုညမဖြစ်ရဘူး၊ နှစ်ထပ်ရင်းမှာ အထဲတန်ဖိုး အနှုတ်မဖြစ်ရဘူး၊ log မှာ အထဲတန်ဖိုး အပေါင်းဖြစ်ရပါတယ်။",
+     "exampleMm": "ဥပမာ- f(x)=√(x-2) ရဲ့ domain က x≥2၊ g(x)=1/(x-3) ရဲ့ domain က x≠3 ပါ။"
+    },
+    {
+     "headingMm": "Range ရှာခြင်း",
+     "bodyMm": "range က ရရှိနိုင်တဲ့ y တန်ဖိုးအားလုံး ဖြစ်ပါတယ်။ ဂရပ်ကို ကြည့်ပြီး အနိမ့်ဆုံး/အမြင့်ဆုံး တန်ဖိုး ရှိမရှိ စစ်ပါ။ √(x-2)≥0 ဖြစ်လို့ range က y≥0 ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- f(x)=x²+1 ရဲ့ range က y≥1 ဖြစ်ပါတယ်၊ x²≥0 မို့ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "denominator ≠ 0 ဖြစ်ရမည်",
+    "√ အထဲ ≥0၊ log အထဲ >0",
+    "range က ထွက်လာတဲ့ y တန်ဖိုးများ"
+   ],
+   "checkQuestion": {
+    "prompt": "What is the range of f(x) = x² + 1?",
+    "options": [
+     "y ≥ 0",
+     "y ≥ 1",
+     "all real y",
+     "y > 1"
+    ],
+    "answer": 1,
+    "explanationMm": "x²≥0 ဖြစ်လို့ x²+1≥1၊ range က y≥1 ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-31",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "Composite နှင့် inverse function များ",
+   "titleEn": "Composite and Inverse Functions",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Composite function",
+     "bodyMm": "fg(x) ဆိုတာ အရင် g ကို လုပ်ပြီးမှ f ကို လုပ်တာပါ၊ အတွင်းကနေ အပြင်ကို ဖတ်ရပါတယ်။ fg နဲ့ gf က ယေဘုယျအားဖြင့် မတူပါဘူး။ အစားထိုးရာမှာ ကွင်းခတ်ရေးပါ။",
+     "exampleMm": "ဥပမာ- f(x)=2x+3၊ g(x)=x² ဆိုရင် fg(x)=2x²+3၊ gf(x)=(2x+3)² ပါ။"
+    },
+    {
+     "headingMm": "Inverse function",
+     "bodyMm": "inverse ရှာဖို့ y=f(x) လို့ရေးပြီး x နဲ့ y လဲကာ y အတွက် ပြန်ဖြေပါ။ f⁻¹ က 1/f မဟုတ်ပါဘူး။ ဂရပ်အနေနဲ့ y=x မျဉ်းမှာ ရောင်ပြန်ဟပ်ထားတာ ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- f(x)=2x+3 ရဲ့ inverse က f⁻¹(x)=(x-3)/2 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "fg(x): အရင် g၊ ပြီးမှ f",
+    "inverse: x,y လဲ၍ ပြန်ဖြေပါ",
+    "f⁻¹ ≠ 1/f"
+   ],
+   "checkQuestion": {
+    "prompt": "If f(x) = 3x - 1, what is f⁻¹(x)?",
+    "options": [
+     "1/(3x - 1)",
+     "3x + 1",
+     "(x + 1)/3",
+     "(x - 1)/3"
+    ],
+    "answer": 2,
+    "explanationMm": "y=3x-1 ဆိုတော့ x=(y+1)/3 ဖြစ်လို့ f⁻¹(x)=(x+1)/3 ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-32",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "မညီမျှခြင်းနှင့် absolute value",
+   "titleEn": "Inequalities and Absolute Value",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "လက္ခဏာ ပြောင်းခြင်း",
+     "bodyMm": "မညီမျှခြင်းကို အနှုတ်ကိန်းဖြင့် မြှောက်/စားရင် လက္ခဏာ ပြောင်းရပါတယ်။ အပေါင်းကိန်းဆိုရင် မပြောင်းပါဘူး။ ဒါက ညီမျှခြင်းနဲ့ အဓိကကွာခြားချက် ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- -2x≤6 ကို -2 ဖြင့် စားရင် x≥-3 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Absolute value",
+     "bodyMm": "|x-a|<b ဆိုတာ x က a ကနေ b ထက် နီးတာဖြစ်လို့ a-b<x<a+b ဖြစ်ပါတယ်။ |x-a|>b ဆိုရင် x<a-b သို့မဟုတ် x>a+b ဆိုတဲ့ အပိုင်းနှစ်ခု ရပါတယ်။ ကိန်းတန်းပေါ်မှာ ပုံဖော်ကြည့်ပါ။",
+     "exampleMm": "ဥပမာ- |x-2|<5 ဆိုရင် -3<x<7 ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အနှုတ်ဖြင့် စားလျှင် လက္ခဏာ ပြောင်းပါ",
+    "|x-a|<b ⇒ a-b<x<a+b",
+    "|x-a|>b ⇒ အပိုင်းနှစ်ခု"
+   ],
+   "checkQuestion": {
+    "prompt": "Solve |x + 1| ≥ 3.",
+    "options": [
+     "x ≥ 2 only",
+     "-2 ≤ x ≤ 4",
+     "-4 ≤ x ≤ 2",
+     "x ≥ 2 or x ≤ -4"
+    ],
+    "answer": 3,
+    "explanationMm": "x+1≥3 သို့မဟုတ် x+1≤-3 ဖြစ်လို့ x≥2 သို့မဟုတ် x≤-4 ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-33",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "trigonometry",
+   "titleMm": "Radian နှင့် arc အလျား",
+   "titleEn": "Radians and Arc Length",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Radian ဆိုတာ",
+     "bodyMm": "radian က ထောင့်တိုင်းတာမှုဖြစ်ပြီး 180°=π radian ဖြစ်ပါတယ်။ ဒီဂရီကနေ radian ပြောင်းဖို့ π/180 ဖြင့် မြှောက်ပါ။ အထူးထောင့်တွေ: 30°=π/6၊ 45°=π/4၊ 60°=π/3၊ 90°=π/2 ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- 120°=120×π/180=2π/3 radian ပါ။"
+    },
+    {
+     "headingMm": "Arc အလျား",
+     "bodyMm": "အချင်းဝက် r၊ ထောင့် θ radian ဆိုရင် arc အလျား s=rθ ဖြစ်ပါတယ်။ θ ကို radian ဖြင့်သာ သုံးရပါမယ်၊ ဒီဂရီထည့်ရင် မှားပါမယ်။ စက်ဝိုင်းတစ်ခုလုံးအတွက် θ=2π ဖြစ်ပြီး s=2πr ပြန်ရပါတယ်။",
+     "exampleMm": "ဥပမာ- r=6 cm၊ θ=π/3 ဆိုရင် s=6×π/3=2π≈6.28 cm ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "180°=π radian",
+    "s=rθ (θ က radian)",
+    "ဒီဂရီမှ π/180 ဖြင့် မြှောက်၍ ပြောင်းပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "An arc of a circle of radius 10 cm subtends an angle of 0.6 radians at the centre. Find its length.",
+    "options": [
+     "6 cm",
+     "16.7 cm",
+     "60 cm",
+     "3 cm"
+    ],
+    "answer": 0,
+    "explanationMm": "s=rθ=10×0.6=6 cm ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-34",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "trigonometry",
+   "titleMm": "Sector ဧရိယာ",
+   "titleEn": "Area of a Sector",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Formula",
+     "bodyMm": "sector ဧရိယာက A=½r²θ ဖြစ်ပြီး θ က radian ဖြစ်ရပါမယ်။ စက်ဝိုင်းတစ်ခုလုံးရဲ့ အပိုင်းအစိတ်အပိုင်းအနေနဲ့ θ/(2π)×πr² လို့လည်း စဉ်းစားနိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ- r=4 cm၊ θ=π/2 ဆိုရင် A=½×16×π/2=4π≈12.57 cm² ပါ။"
+    },
+    {
+     "headingMm": "Segment ဧရိယာ",
+     "bodyMm": "segment က sector ထဲက တြိဂံဧရိယာ ½r²sinθ ကို နှုတ်ထားတာ ဖြစ်ပါတယ်။ A_segment=½r²(θ-sinθ) ဖြစ်ပါတယ်။ sinθ ကိုလည်း radian ထောင့်ဖြင့် တွက်ရပါမယ်။",
+     "exampleMm": "ဥပမာ- r=4၊ θ=π/2 ဆိုရင် segment=½×16×(π/2-1)=8×0.5708≈4.57 cm² ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "A_sector=½r²θ",
+    "θ က radian ဖြစ်ရမည်",
+    "segment=½r²(θ-sinθ)"
+   ],
+   "checkQuestion": {
+    "prompt": "Find the area of a sector of radius 6 cm with angle 2 radians.",
+    "options": [
+     "12 cm²",
+     "36 cm²",
+     "72 cm²",
+     "18 cm²"
+    ],
+    "answer": 1,
+    "explanationMm": "A=½×36×2=36 cm² ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-35",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "trigonometry",
+   "titleMm": "Sine နှင့် cosine ဂရပ်များ ပြောင်းလဲမှု",
+   "titleEn": "Sine and Cosine Graphs and Transformations",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အခြေခံ ဂရပ်",
+     "bodyMm": "y=sinx က 0 ကနေ စပြီး 90° မှာ 1၊ 180° မှာ 0၊ 270° မှာ -1 ဖြစ်ကာ period 360° ရှိပါတယ်။ y=cosx က 1 ကနေ စပြီး 90° မှာ 0၊ 180° မှာ -1 ဖြစ်ပါတယ်။ နှစ်ခုလုံးရဲ့ amplitude က 1 ပါ။",
+     "exampleMm": "ဥပမာ- sin0°=0၊ sin90°=1၊ cos0°=1၊ cos180°=-1 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "ပြောင်းလဲမှုများ",
+     "bodyMm": "y=A sin(Bx)+C မှာ amplitude က |A|၊ period က 360°/B၊ C က ဂရပ်ကို အပေါ်/အောက် ရွှေ့ပါတယ်။ y=sin(x-30°) က ဂရပ်ကို ညာဘက် 30° ရွှေ့တာပါ။",
+     "exampleMm": "ဥပမာ- y=3sin(2x) ရဲ့ amplitude က 3၊ period က 180° ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "sin/cos period က 360°",
+    "amplitude=|A|၊ period=360°/B",
+    "C က ဒေါင်လိုက် ရွှေ့သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "What is the period of y = cos(3x)?",
+    "options": [
+     "360°",
+     "180°",
+     "120°",
+     "90°"
+    ],
+    "answer": 2,
+    "explanationMm": "period=360°/3=120° ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-36",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "trigonometry",
+   "titleMm": "Tangent ဂရပ်နှင့် symmetry",
+   "titleEn": "The Tangent Graph and Symmetry",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Tangent ဂရပ်",
+     "bodyMm": "y=tanx ရဲ့ period က 180° ဖြစ်ပြီး 90°၊ 270° စတဲ့နေရာတွေမှာ asymptote ရှိပါတယ်၊ cosx=0 ဖြစ်လို့ပါ။ tanx က -∞ ကနေ +∞ အထိ တက်သွားပါတယ်။",
+     "exampleMm": "ဥပမာ- tan0°=0၊ tan45°=1၊ tan135°=-1 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Symmetry စည်းမျဉ်းများ",
+     "bodyMm": "sin(180°-x)=sinx၊ cos(180°-x)=-cosx၊ sin(-x)=-sinx၊ cos(-x)=cosx ဖြစ်ပါတယ်။ ဒါတွေက ညီမျှခြင်းဖြေရာမှာ အခြားအဖြေတွေ ရှာဖို့ အသုံးဝင်ပါတယ်။ CAST diagram ဖြင့် လက္ခဏာတွေ မှတ်နိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ- sin150°=sin30°=1/2၊ cos150°=-cos30°=-√3/2 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "tan period က 180°",
+    "90° မှာ asymptote ရှိသည်",
+    "sin(180°-x)=sinx"
+   ],
+   "checkQuestion": {
+    "prompt": "Find the value of tan 225°.",
+    "options": [
+     "√3",
+     "-1",
+     "0",
+     "1"
+    ],
+    "answer": 3,
+    "explanationMm": "tan225°=tan(225°-180°)=tan45°=1 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-37",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "trigonometry",
+   "titleMm": "Pythagorean identity များ",
+   "titleEn": "Pythagorean Identities",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အဓိက identity",
+     "bodyMm": "sin²x+cos²x=1 က အခြေခံအကျဆုံး identity ဖြစ်ပါတယ်။ sinx သိရင် cosx ကို ဒီကနေ ရှာနိုင်ပြီး လက္ခဏာကိုတော့ quadrant ကြည့်ပြီး ရွေးရပါမယ်။",
+     "exampleMm": "ဥပမာ- sinx=3/5၊ x က acute ဆိုရင် cos²x=1-9/25=16/25 ဖြစ်လို့ cosx=4/5၊ tanx=3/4 ပါ။"
+    },
+    {
+     "headingMm": "အခြား identity များ",
+     "bodyMm": "sin²x+cos²x=1 ကို cos²x ဖြင့် စားရင် tan²x+1=sec²x ရပြီး sin²x ဖြင့် စားရင် 1+cot²x=cosec²x ရပါတယ်။ identity သက်သေပြရာမှာ တစ်ဖက်ကို ရိုးရှင်းအောင်လုပ်ပြီး အခြားဖက်ရအောင် လုပ်ပါ။",
+     "exampleMm": "ဥပမာ- tanx=√3 ဆိုရင် sec²x=3+1=4 ဖြစ်လို့ secx=±2 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "sin²x+cos²x=1",
+    "1+tan²x=sec²x",
+    "လက္ခဏာကို quadrant ဖြင့် ရွေးပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "If sin x = 5/13 and x is acute, find cos x.",
+    "options": [
+     "12/13",
+     "5/12",
+     "13/12",
+     "8/13"
+    ],
+    "answer": 0,
+    "explanationMm": "cos²x=1-25/169=144/169 ဖြစ်လို့ cosx=12/13 ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-38",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "trigonometry",
+   "titleMm": "Compound angle formula များ",
+   "titleEn": "Compound Angle Formulae",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Sin နှင့် cos",
+     "bodyMm": "sin(A+B)=sinAcosB+cosAsinB၊ cos(A+B)=cosAcosB-sinAsinB ဖြစ်ပါတယ်။ sin(A-B) မှာ အလယ်လက္ခဏာ ပြောင်းပြီး cos(A-B) မှာ ပေါင်းဖြစ်သွားပါတယ်။ sin(A+B)≠sinA+sinB ဖြစ်ကြောင်း သတိထားပါ။",
+     "exampleMm": "ဥပမာ- sin75°=sin(45°+30°)=(√2/2)(√3/2)+(√2/2)(1/2)=(√6+√2)/4 ပါ။"
+    },
+    {
+     "headingMm": "Tan compound",
+     "bodyMm": "tan(A+B)=(tanA+tanB)/(1-tanAtanB) ဖြစ်ပါတယ်။ denominator သုညဖြစ်ရင် tan က မသတ်မှတ်နိုင်ပါ။ ဒီ formula ကို ထောင့်နှစ်ခုပေါင်းရဲ့ tan ရှာရာမှာ သုံးပါတယ်။",
+     "exampleMm": "ဥပမာ- tanA=1/2၊ tanB=1/3 ဆိုရင် tan(A+B)=(5/6)/(1-1/6)=1 ဖြစ်လို့ A+B=45° ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "sin(A+B)=sinAcosB+cosAsinB",
+    "cos(A+B)=cosAcosB-sinAsinB",
+    "sin(A+B)≠sinA+sinB"
+   ],
+   "checkQuestion": {
+    "prompt": "Find the exact value of cos 15°.",
+    "options": [
+     "(√6 - √2)/4",
+     "(√6 + √2)/4",
+     "√3/2",
+     "1/2"
+    ],
+    "answer": 1,
+    "explanationMm": "cos15°=cos(45°-30°)=cos45°cos30°+sin45°sin30°=(√6+√2)/4 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-39",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "trigonometry",
+   "titleMm": "Double angle formula များ",
+   "titleEn": "Double Angle Formulae",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Sin နှင့် cos double",
+     "bodyMm": "sin2x=2sinxcosx ဖြစ်ပါတယ်။ cos2x ကို cos²x-sin²x၊ 2cos²x-1၊ 1-2sin²x ဆိုပြီး သုံးပုံစံ ရေးနိုင်ပါတယ်။ ပုစ္ဆာအလိုက် သင့်တော်တဲ့ပုံစံ ရွေးပါ။",
+     "exampleMm": "ဥပမာ- sinx=3/5၊ cosx=4/5 ဆိုရင် sin2x=2×(3/5)×(4/5)=24/25၊ cos2x=16/25-9/25=7/25 ပါ။"
+    },
+    {
+     "headingMm": "Half-angle အသုံးချမှု",
+     "bodyMm": "cos2x=1-2sin²x ကနေ sin²x=(1-cos2x)/2 ရပါတယ်။ ဒါက integration မှာ sin²x ကို ချဲ့ဖို့ အသုံးဝင်ပါတယ်။ tan2x=2tanx/(1-tan²x) လည်း ရှိပါတယ်။",
+     "exampleMm": "ဥပမာ- tanx=1/2 ဆိုရင် tan2x=1/(1-1/4)=4/3 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "sin2x=2sinxcosx",
+    "cos2x=2cos²x-1=1-2sin²x",
+    "sin²x=(1-cos2x)/2"
+   ],
+   "checkQuestion": {
+    "prompt": "If tan x = 1/3, find tan 2x.",
+    "options": [
+     "6/7",
+     "2/3",
+     "3/4",
+     "1/2"
+    ],
+    "answer": 2,
+    "explanationMm": "tan2x=2(1/3)/(1-1/9)=(2/3)/(8/9)=3/4 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-40",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "trigonometry",
+   "titleMm": "Trigonometric ညီမျှခြင်းများ",
+   "titleEn": "Solving Trigonometric Equations",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အခြေခံ အဖြေရှာခြင်း",
+     "bodyMm": "sinx=k ဖြေရာမှာ ပထမအဖြေကို calculator ဖြင့် ရှာပြီး symmetry ဖြင့် အခြားအဖြေတွေ ရှာပါ။ 0°≤x<360° အတွင်းမှာ sin ညီမျှခြင်းမှာ ယေဘုယျအားဖြင့် အဖြေနှစ်ခု ရှိပါတယ်။",
+     "exampleMm": "ဥပမာ- sinx=1/2 ဆိုရင် x=30° သို့မဟုတ် x=180°-30°=150° ပါ။"
+    },
+    {
+     "headingMm": "Cos နှင့် tan",
+     "bodyMm": "cosx=k ဆိုရင် အဖြေတွေက ±ပထမအဖြေ ပုံစံဖြစ်ပြီး tanx=k ဆိုရင် 180° ခြား၍ ထပ်ပါတယ်။ ပေးထားတဲ့ range အတွင်းက အဖြေအားလုံး ရေးပါ။",
+     "exampleMm": "ဥပမာ- cosx=1/2 (0°≤x<360°) ဆိုရင် x=60° သို့မဟုတ် 300°၊ tanx=1 ဆိုရင် x=45° သို့မဟုတ် 225° ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "ပထမအဖြေမှ symmetry ဖြင့် ဆက်ရှာပါ",
+    "sin: 180°-x လည်း အဖြေ",
+    "tan: 180° ခြား၍ ထပ်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Solve cos x = -1/2 for 0° ≤ x < 360°.",
+    "options": [
+     "x = 120° only",
+     "x = 150°, 210°",
+     "x = 60°, 300°",
+     "x = 120°, 240°"
+    ],
+    "answer": 3,
+    "explanationMm": "cos120°=-1/2 ဖြစ်ပြီး symmetry အရ x=240° လည်း ရလို့ အဖြေတွေက 120° နှင့် 240° ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-41",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "trigonometry",
+   "titleMm": "Quadratic ပုံစံ trig ညီမျှခြင်းများ",
+   "titleEn": "Trigonometric Equations in Quadratic Form",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "အစားထိုး ဖြေရှင်းခြင်း",
+     "bodyMm": "2sin²x-sinx-1=0 လို ညီမျှခြင်းကို u=sinx လို့ ထားပြီး quadratic အဖြစ် အချက်ခွဲပါ။ (2u+1)(u-1)=0 ဆိုတော့ sinx=1 သို့မဟုတ် sinx=-1/2 ရပါတယ်။",
+     "exampleMm": "ဥပမာ- sinx=1 ဆိုရင် x=90°၊ sinx=-1/2 ဆိုရင် x=210° သို့မဟုတ် 330° (0°≤x<360°) ပါ။"
+    },
+    {
+     "headingMm": "မဖြစ်နိုင်တဲ့ အဖြေ ပယ်ခြင်း",
+     "bodyMm": "sinx သို့မဟုတ် cosx က -1 နဲ့ 1 ကြားမှာသာ ရှိရပါမယ်။ sinx=2 လို အဖြေရရင် ပယ်ရပါမယ်။ identity သုံးပြီး sin တစ်ခုတည်း သို့မဟုတ် cos တစ်ခုတည်း ဖြစ်အောင် အရင် ပြောင်းပါ။",
+     "exampleMm": "ဥပမာ- 2cos²x+cosx-1=0 ဆိုရင် cosx=1/2 သို့မဟုတ် cosx=-1 ဖြစ်လို့ x=60°,180°,300° ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "u=sinx ထား၍ အချက်ခွဲပါ",
+    "sinx၊ cosx ∈ [-1,1] ဖြစ်ရမည်",
+    "identity ဖြင့် တစ်မျိုးတည်း ဖြစ်အောင်လုပ်ပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Solve 2sin²x - sin x = 0 for 0° ≤ x < 360°. How many solutions are there?",
+    "options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "answer": 0,
+    "explanationMm": "sinx(2sinx-1)=0 ဆိုတော့ sinx=0 (x=0°,180°) သို့မဟုတ် sinx=1/2 (x=30°,150°) ဖြစ်လို့ အဖြေ ၄ ခု ရှိပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-42",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "trigonometry",
+   "titleMm": "Sine rule: ambiguous case",
+   "titleEn": "The Sine Rule and the Ambiguous Case",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Sine rule အသုံးချမှု",
+     "bodyMm": "a/sinA=b/sinB=c/sinC ဖြစ်ပါတယ်။ ဘက်တစ်ဖက်နဲ့ ဆန့်ကျင်ထောင့် စုံတွဲ သိရင် သုံးနိုင်ပါတယ်။ ထောင့်ရှာရာမှာ sin တန်ဖိုးတစ်ခုက ထောင့်နှစ်ခု ပေးနိုင်တာကို သတိထားပါ။",
+     "exampleMm": "ဥပမာ- a=8၊ A=30°၊ b=6 ဆိုရင် sinB=6×sin30°/8=3/8=0.375 ဖြစ်လို့ B≈22.0° သို့မဟုတ် 158.0° ပါ။"
+    },
+    {
+     "headingMm": "Ambiguous case စစ်ခြင်း",
+     "bodyMm": "ထောင့်နှစ်ခုလုံးက တြိဂံထောင့်ပေါင်း 180° နဲ့ ကိုက်မကိုက် စစ်ပါ။ အထက်ဥပမာမှာ B=158° ဆိုရင် A+B=188°>180° ဖြစ်လို့ မဖြစ်နိုင်ဘဲ B≈22.0° သာ ယူရပါမယ်။ ပုံဆွဲပြီး စစ်တာက အကောင်းဆုံးပါ။",
+     "exampleMm": "ဥပမာ- A=30°၊ B=158° ဆိုရင် ကျန်ထောင့် အနှုတ်ဖြစ်လို့ ပယ်ရပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "a/sinA=b/sinB=c/sinC",
+    "sin တန်ဖိုးတစ်ခုမှ ထောင့်နှစ်ခု ရနိုင်သည်",
+    "ထောင့်ပေါင်း 180° ဖြင့် စစ်ပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "In triangle ABC, a = 10, b = 8 and A = 30°. Find sin B.",
+    "options": [
+     "0.625",
+     "0.4",
+     "0.8",
+     "0.25"
+    ],
+    "answer": 1,
+    "explanationMm": "sinB=b·sinA/a=8×0.5/10=0.4 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-43",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "trigonometry",
+   "titleMm": "Cosine rule နှင့် တြိဂံဧရိယာ",
+   "titleEn": "The Cosine Rule and Area of a Triangle",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Cosine rule",
+     "bodyMm": "a²=b²+c²-2bccosA ဖြစ်ပါတယ်။ ဘက်နှစ်ဖက်နဲ့ ကြားထောင့် သိရင် တတိယဘက် ရှာနိုင်ပြီး ဘက်သုံးဖက်လုံး သိရင် ထောင့် ရှာနိုင်ပါတယ်။ ထောင့်က 90° ဆိုရင် Pythagoras ပြန်ရပါတယ်။",
+     "exampleMm": "ဥပမာ- b=5၊ c=7၊ A=60° ဆိုရင် a²=25+49-2×5×7×0.5=39 ဖြစ်လို့ a≈6.24 ပါ။"
+    },
+    {
+     "headingMm": "ဧရိယာ formula",
+     "bodyMm": "တြိဂံဧရိယာက ½ab sinC ဖြစ်ပြီး ဘက်နှစ်ဖက်နဲ့ ကြားထောင့် သိရင် သုံးနိုင်ပါတယ်။ အမြင့် မသိတဲ့အခါ အထူးအသုံးဝင်ပါတယ်။",
+     "exampleMm": "ဥပမာ- ဘက်တွေ 6 နဲ့ 8၊ ကြားထောင့် 30° ဆိုရင် ဧရိယာ=½×6×8×0.5=12 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "a²=b²+c²-2bccosA",
+    "ဧရိယာ=½ab sinC",
+    "ကြားထောင့်ကို သုံးပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Two sides of a triangle are 9 cm and 10 cm with included angle 30°. Find its area.",
+    "options": [
+     "39 cm²",
+     "45 cm²",
+     "22.5 cm²",
+     "90 cm²"
+    ],
+    "answer": 2,
+    "explanationMm": "ဧရိယာ=½×9×10×sin30°=45×0.5=22.5 cm² ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-44",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "trigonometry",
+   "titleMm": "အမြင့်ထောင့်၊ နိမ့်ထောင့်နှင့် bearing",
+   "titleEn": "Elevation, Depression and Bearings",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Elevation နှင့် depression",
+     "bodyMm": "elevation ထောင့်က ရေပြင်ညီမျဉ်းကနေ အပေါ်ကို တိုင်းပြီး depression ထောင့်က ရေပြင်ညီမျဉ်းကနေ အောက်ကို တိုင်းပါတယ်။ နှစ်ခုက alternate ထောင့်တွေအဖြစ် တူညီတတ်ပါတယ်။ ပုံမှာ ရေပြင်ညီမျဉ်း အရင် ဆွဲပါ။",
+     "exampleMm": "ဥပမာ- မျှော်စင်ခြေကနေ 30 m အကွာမှာ elevation 45° ဆိုရင် အမြင့်က 30×tan45°=30 m ပါ။"
+    },
+    {
+     "headingMm": "Bearing",
+     "bodyMm": "bearing က မြောက်ဘက်ကနေ နာရီလက်တံအတိုင်း တိုင်းပြီး ဂဏန်းသုံးလုံးဖြင့် ရေးပါတယ်။ အရှေ့က 090°၊ တောင်က 180°၊ အနောက်က 270° ဖြစ်ပါတယ်။ ပုံမှာ မြောက်မြှား အမြဲ ဆွဲပါ။",
+     "exampleMm": "ဥပမာ- မြောက်အရှေ့မြောက်အရပ်က bearing 045° ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ရေပြင်ညီမျဉ်းကနေ တိုင်းပါ",
+    "bearing: မြောက်မှ နာရီလက်တံအတိုင်း",
+    "ဂဏန်းသုံးလုံးဖြင့် ရေးပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "A ship sails 10 km on a bearing of 090°, then 10 km on a bearing of 180°. How far is it from its start?",
+    "options": [
+     "10 km",
+     "14 km exactly",
+     "20 km",
+     "10√2 km"
+    ],
+    "answer": 3,
+    "explanationMm": "အရှေ့ 10 km၊ တောင် 10 km သွားလို့ အကွာအဝေး=√(100+100)=10√2 km ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-45",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "trigonometry",
+   "titleMm": "R sin(x+α) ပုံစံ",
+   "titleEn": "The Form R sin(x + α)",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "ပေါင်းစပ်ခြင်း",
+     "bodyMm": "a sinx+b cosx ကို R sin(x+α) လို့ ရေးနိုင်ပြီး R=√(a²+b²)၊ tanα=b/a ဖြစ်ပါတယ်။ ဒါက အမြင့်ဆုံး/အနိမ့်ဆုံး တန်ဖိုး ရှာရာမှာ အသုံးဝင်ပါတယ်။",
+     "exampleMm": "ဥပမာ- 3sinx+4cosx မှာ R=5၊ tanα=4/3 ဖြစ်လို့ α≈53.1°၊ ပုံစံက 5sin(x+53.1°) ပါ။"
+    },
+    {
+     "headingMm": "အမြင့်ဆုံးတန်ဖိုး",
+     "bodyMm": "sin(x+α) ရဲ့ အမြင့်ဆုံးက 1 ဖြစ်လို့ 3sinx+4cosx ရဲ့ အမြင့်ဆုံးက 5၊ အနိမ့်ဆုံးက -5 ဖြစ်ပါတယ်။ ညီမျှခြင်းဖြေရာမှာလည်း ဒီပုံစံက ကူညီပါတယ်။",
+     "exampleMm": "ဥပမာ- 5sin(x+53.1°)=5 ဆိုရင် x+53.1°=90° ဖြစ်လို့ x≈36.9° မှာ အမြင့်ဆုံး ရပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "R=√(a²+b²)",
+    "tanα=b/a",
+    "အမြင့်ဆုံးတန်ဖိုး = R"
+   ],
+   "checkQuestion": {
+    "prompt": "What is the maximum value of 5 sin x + 12 cos x?",
+    "options": [
+     "13",
+     "12",
+     "7",
+     "17"
+    ],
+    "answer": 0,
+    "explanationMm": "R=√(25+144)=√169=13 ဖြစ်လို့ အမြင့်ဆုံးတန်ဖိုးက 13 ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-46",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "trigonometry",
+   "titleMm": "Identity များ သက်သေပြခြင်း",
+   "titleEn": "Proving Trigonometric Identities",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "သက်သေပြ နည်းလမ်း",
+     "bodyMm": "ပိုရှုပ်တဲ့ဖက်ကနေ စပြီး identity တွေသုံးကာ ရိုးရှင်းအောင် လုပ်ပါ။ tanx=sinx/cosx လို့ ပြောင်းတာက မကြာခဏ အစဖြစ်ပါတယ်။ နှစ်ဖက်လုံးကို တစ်ပြိုင်နက် မကိုင်တွယ်ပါနဲ့။",
+     "exampleMm": "ဥပမာ- tanx·cosx=(sinx/cosx)·cosx=sinx ဖြစ်ကြောင်း ပြနိုင်ပါတယ်။"
+    },
+    {
+     "headingMm": "ဘုံပိုင်းခြေ စုခြင်း",
+     "bodyMm": "အပိုင်းကိန်းတွေ ပေါင်းရာမှာ ဘုံပိုင်းခြေ ယူပြီး sin²x+cos²x=1 ကို သုံးပါ။ 1/(1-sinx)+1/(1+sinx) ကို စုရင် 2/(1-sin²x)=2/cos²x=2sec²x ရပါတယ်။",
+     "exampleMm": "ဥပမာ- (1-cos²x)/sinx=sin²x/sinx=sinx ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ရှုပ်တဲ့ဖက်ကနေ စပါ",
+    "tanx=sinx/cosx သုံးပါ",
+    "sin²x+cos²x=1 ကို အသုံးချပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Simplify (1 - cos²x)/sin x.",
+    "options": [
+     "cos x",
+     "sin x",
+     "tan x",
+     "1"
+    ],
+    "answer": 1,
+    "explanationMm": "1-cos²x=sin²x ဖြစ်လို့ sin²x/sinx=sinx ရပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-47",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "calculus",
+   "titleMm": "Limit များ မိတ်ဆက်",
+   "titleEn": "Introduction to Limits",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Limit ဆိုတာ",
+     "bodyMm": "x က တန်ဖိုးတစ်ခုဆီ နီးကပ်လာတဲ့အခါ f(x) က ဘယ်တန်ဖိုးဆီ နီးကပ်သလဲဆိုတာ limit ဖြစ်ပါတယ်။ x က ထိုတန်ဖိုးအတိအကျ ဖြစ်စရာ မလိုပါဘူး။ အရင် တိုက်ရိုက်အစားထိုးကြည့်ပြီး 0/0 ပုံစံရရင် အချက်ခွဲပြီး ရိုးရှင်းပါ။",
+     "exampleMm": "ဥပမာ- lim(x→3) (x²-9)/(x-3)=lim(x→3)(x+3)=6 ပါ။"
+    },
+    {
+     "headingMm": "ဘယ်ညာ နီးကပ်မှု",
+     "bodyMm": "limit ရှိဖို့ ဘယ်ဘက်နဲ့ ညာဘက်က နီးကပ်တဲ့တန်ဖိုး တူရပါမယ်။ 1/x က x→0 မှာ ဘယ်ဘက် -∞၊ ညာဘက် +∞ ဖြစ်လို့ limit မရှိပါဘူး။ ဂရပ်ပေါ်မှာ အပေါက်ရှိပေမယ့် limit ရှိနိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ- lim(x→2) (x²-4)/(x-2)=lim(x→2)(x+2)=4 ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "0/0 ရရင် အချက်ခွဲ ရိုးရှင်းပါ",
+    "ဘယ်ညာ တန်ဖိုး တူမှ limit ရှိသည်",
+    "x အတိအကျ ဖြစ်စရာ မလို"
+   ],
+   "checkQuestion": {
+    "prompt": "Evaluate lim(x→5) (x² - 25)/(x - 5).",
+    "options": [
+     "25",
+     "5",
+     "10",
+     "0"
+    ],
+    "answer": 2,
+    "explanationMm": "(x²-25)/(x-5)=x+5 ဖြစ်လို့ x→5 မှာ limit က 10 ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-48",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "calculus",
+   "titleMm": "First principles ဖြင့် derivative",
+   "titleEn": "Differentiation from First Principles",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "Gradient function",
+     "bodyMm": "ကွေးမျဉ်းပေါ်က မှတ်တစ်ခုမှာ gradient က ထိုမှတ်မှာ ထိတဲ့ tangent ရဲ့ gradient ဖြစ်ပါတယ်။ f'(x)=lim(h→0)[f(x+h)-f(x)]/h လို့ သတ်မှတ်ပါတယ်။ h က မှတ်နှစ်ခုကြား အကွာအဝေးပါ။",
+     "exampleMm": "ဥပမာ- f(x)=x² ဆိုရင် [(x+h)²-x²]/h=(2xh+h²)/h=2x+h ဖြစ်ပြီး h→0 မှာ f'(x)=2x ပါ။"
+    },
+    {
+     "headingMm": "အဓိပ္ပာယ်",
+     "bodyMm": "f'(x) က x နေရာမှာ ပြောင်းလဲနှုန်း ဖြစ်ပါတယ်။ f'(3)=6 ဆိုတာ x=3 မှာ function က တစ်ယူနစ်လျှင် 6 နှုန်းဖြင့် တက်နေတာပါ။ derivative ကိုယ်တိုင်လည်း function တစ်ခု ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- y=x² ရဲ့ gradient က x=3 မှာ 6၊ x=-1 မှာ -2 ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "f'(x)=lim(h→0)[f(x+h)-f(x)]/h",
+    "derivative က tangent gradient",
+    "ပြောင်းလဲနှုန်းကို တိုင်းသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "For y = x², what is the gradient at x = -1?",
+    "options": [
+     "1",
+     "-1",
+     "2",
+     "-2"
+    ],
+    "answer": 3,
+    "explanationMm": "dy/dx=2x ဖြစ်လို့ x=-1 မှာ gradient က -2 ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-49",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "calculus",
+   "titleMm": "Power rule ဖြင့် differentiation",
+   "titleEn": "The Power Rule for Differentiation",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "စည်းမျဉ်း",
+     "bodyMm": "y=xⁿ ဆိုရင် dy/dx=nxⁿ⁻¹ ဖြစ်ပါတယ်။ ထပ်ကိန်းကို ရှေ့ချ၍ ထပ်ကိန်းတစ်ခု လျှော့ပါ။ ကိန်းသေရဲ့ derivative က သုည ဖြစ်ပါတယ်။ အဆင့်တစ်ခုချင်းစီကို သီးခြား differentiate လုပ်နိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ- y=3x⁴-5x²+7x-2 ဆိုရင် dy/dx=12x³-10x+7 ပါ။"
+    },
+    {
+     "headingMm": "အနှုတ်နှင့် အပိုင်းကိန်း ထပ်ကိန်း",
+     "bodyMm": "1/x ကို x⁻¹၊ √x ကို x^(1/2) လို့ အရင် ပြောင်းရေးပါ။ y=1/x ဆိုရင် dy/dx=-x⁻²=-1/x² ဖြစ်ပါတယ်။ y=√x ဆိုရင် dy/dx=(1/2)x^(-1/2)=1/(2√x) ပါ။",
+     "exampleMm": "ဥပမာ- y=4√x ဆိုရင် dy/dx=4×1/(2√x)=2/√x ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "d/dx(xⁿ)=nxⁿ⁻¹",
+    "ကိန်းသေ derivative = 0",
+    "1/x=x⁻¹၊ √x=x^(1/2) ပြောင်းပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Differentiate y = x⁵ - 2x.",
+    "options": [
+     "5x⁴ - 2",
+     "5x⁴",
+     "x⁴ - 2",
+     "5x⁶ - 2x²"
+    ],
+    "answer": 0,
+    "explanationMm": "x⁵ ရဲ့ derivative က 5x⁴၊ -2x ရဲ့ derivative က -2 ဖြစ်လို့ dy/dx=5x⁴-2 ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-50",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "calculus",
+   "titleMm": "Product rule",
+   "titleEn": "The Product Rule",
+   "free": true,
+   "sections": [
+    {
+     "headingMm": "စည်းမျဉ်း",
+     "bodyMm": "y=uv ဆိုရင် dy/dx=u(dv/dx)+v(du/dx) ဖြစ်ပါတယ်။ တစ်ခုချင်းစီကို differentiate လုပ်ပြီး အခြားတစ်ခုနဲ့ မြှောက်၍ ပေါင်းတာပါ။ (uv)'≠u'v' ဖြစ်ကြောင်း သတိထားပါ။",
+     "exampleMm": "ဥပမာ- y=x²sinx ဆိုရင် dy/dx=x²cosx+2x·sinx ပါ။"
+    },
+    {
+     "headingMm": "ရွေးချယ်မှု",
+     "bodyMm": "function နှစ်ခု မြှောက်ထားပြီး ချဲ့လို့ မလွယ်ရင် product rule သုံးပါ။ ချဲ့လို့ရရင် ချဲ့ပြီးမှ power rule သုံးတာက ပိုလွယ်တတ်ပါတယ်။ u နဲ့ v ကို ရှင်းရှင်း သတ်မှတ်ရေးပါ။",
+     "exampleMm": "ဥပမာ- y=(x²+1)(x³)=x⁵+x³ ဆိုရင် dy/dx=5x⁴+3x² ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "(uv)'=u·v'+v·u'",
+    "(uv)'≠u'v'",
+    "u၊ v ကို သတ်မှတ်ရေးပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Differentiate y = x·eˣ.",
+    "options": [
+     "x·eˣ",
+     "eˣ(x + 1)",
+     "eˣ(x - 1)",
+     "eˣ"
+    ],
+    "answer": 1,
+    "explanationMm": "product rule အရ dy/dx=x·eˣ+1·eˣ=eˣ(x+1) ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-51",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "calculus",
+   "titleMm": "Quotient rule",
+   "titleEn": "The Quotient Rule",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "စည်းမျဉ်း",
+     "bodyMm": "y=u/v ဆိုရင် dy/dx=(v·u'-u·v')/v² ဖြစ်ပါတယ်။ အစဉ်အလာ အရေးကြီးပါတယ်၊ ပြောင်းပြန်လုပ်ရင် လက္ခဏာ မှားပါမယ်။ 'အောက်� × အပေါ် derivative နှုတ် အပေါ် × အောက် derivative' လို့ မှတ်ပါ။",
+     "exampleMm": "ဥပမာ- y=(x+1)/(x-2) ဆိုရင် dy/dx=[(x-2)-(x+1)]/(x-2)²=-3/(x-2)² ပါ။"
+    },
+    {
+     "headingMm": "ရိုးရှင်းအောင် လုပ်ခြင်း",
+     "bodyMm": "numerator ကို ချဲ့ပြီး စုပါ၊ ဘုံအချက်ရှိရင် ချေဖျက်ပါ။ quotient ကို product အဖြစ် v⁻¹ လို့ ရေးပြီးလည်း differentiate လုပ်နိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ- y=x/(x+1) ဆိုရင် dy/dx=[(x+1)-x]/(x+1)²=1/(x+1)² ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "(u/v)'=(v·u'-u·v')/v²",
+    "အစဉ်အလာ မမှားပါစေနဲ့",
+    "numerator ကို ရိုးရှင်းပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Differentiate y = (2x)/(x + 3).",
+    "options": [
+     "2/(x + 3)²",
+     "6/(x + 3)",
+     "6/(x + 3)²",
+     "-6/(x + 3)²"
+    ],
+    "answer": 2,
+    "explanationMm": "dy/dx=[2(x+3)-2x]/(x+3)²=6/(x+3)² ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-52",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "calculus",
+   "titleMm": "Chain rule",
+   "titleEn": "The Chain Rule",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "စည်းမျဉ်း",
+     "bodyMm": "y=f(g(x)) ဆိုရင် dy/dx=f'(g(x))·g'(x) ဖြစ်ပါတယ်။ အပြင် function ကို differentiate လုပ်ပြီး အတွင်း function ရဲ့ derivative ဖြင့် မြှောက်ပါ။ ကွင်းထဲက အပိုင်းကို မမေ့ပါနဲ့။",
+     "exampleMm": "ဥပမာ- y=(2x+3)⁵ ဆိုရင် dy/dx=5(2x+3)⁴×2=10(2x+3)⁴ ပါ။"
+    },
+    {
+     "headingMm": "အလွှာများ",
+     "bodyMm": "y=sin(3x) ဆိုရင် dy/dx=3cos(3x) ဖြစ်ပါတယ်။ အလွှာသုံးခု ရှိရင် derivative သုံးခုလုံး မြှောက်ရပါတယ်။ အတွင်းဆုံး derivative ကို မြှောက်ဖို့ မေ့တာက အဖြစ်အများဆုံး အမှားပါ။",
+     "exampleMm": "ဥပမာ- y=e^(x²) ဆိုရင် dy/dx=2x·e^(x²) ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "dy/dx=f'(g(x))·g'(x)",
+    "အတွင်း derivative ဖြင့် မြှောက်ပါ",
+    "အလွှာတိုင်းကို differentiate လုပ်ပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Differentiate y = (x² + 1)³.",
+    "options": [
+     "6x(x² + 1)",
+     "3x²(x² + 1)²",
+     "3(x² + 1)²",
+     "6x(x² + 1)²"
+    ],
+    "answer": 3,
+    "explanationMm": "dy/dx=3(x²+1)²×2x=6x(x²+1)² ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-53",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "calculus",
+   "titleMm": "Trig၊ exponential နှင့် log derivative များ",
+   "titleEn": "Derivatives of Trig, Exponential and Log Functions",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အခြေခံ derivative များ",
+     "bodyMm": "d/dx(sinx)=cosx၊ d/dx(cosx)=-sinx၊ d/dx(eˣ)=eˣ၊ d/dx(lnx)=1/x ဖြစ်ပါတယ်။ sin/cos derivative တွေက x ကို radian ဖြင့် တိုင်းမှ မှန်ပါတယ်။ eˣ က ကိုယ်တိုင် derivative ဖြစ်တာ ထူးခြားပါတယ်။",
+     "exampleMm": "ဥပမာ- y=e^(2x)+lnx+sinx ဆိုရင် dy/dx=2e^(2x)+1/x+cosx ပါ။"
+    },
+    {
+     "headingMm": "Chain rule နှင့် ပေါင်းသုံးခြင်း",
+     "bodyMm": "y=sin(5x) ဆိုရင် dy/dx=5cos(5x)၊ y=ln(3x) ဆိုရင် dy/dx=3/(3x)=1/x ဖြစ်ပါတယ်။ y=aˣ ဆိုရင် dy/dx=aˣ·ln a ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- y=2ˣ ဆိုရင် dy/dx=2ˣ·ln2 ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "d/dx(sinx)=cosx (radian)",
+    "d/dx(eˣ)=eˣ၊ d/dx(lnx)=1/x",
+    "chain rule နှင့် ပေါင်းသုံးပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Differentiate y = cos(2x).",
+    "options": [
+     "-2sin(2x)",
+     "2sin(2x)",
+     "-sin(2x)",
+     "2cos(2x)"
+    ],
+    "answer": 0,
+    "explanationMm": "dy/dx=-sin(2x)×2=-2sin(2x) ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-54",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "calculus",
+   "titleMm": "Tangent နှင့် normal မျဉ်းများ",
+   "titleEn": "Tangents and Normals",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Tangent ညီမျှခြင်း",
+     "bodyMm": "မှတ် (x₁,y₁) မှာ tangent gradient က f'(x₁) ဖြစ်ပြီး ညီမျှခြင်းက y-y₁=m(x-x₁) ဖြစ်ပါတယ်။ အရင် y₁ ကို မူလ function မှာ x₁ ထည့်ပြီး ရှာပါ။",
+     "exampleMm": "ဥပမာ- y=x²-4x၊ x=1 မှာ y=-3၊ dy/dx=2x-4=-2 ဖြစ်လို့ tangent က y+3=-2(x-1)၊ y=-2x-1 ပါ။"
+    },
+    {
+     "headingMm": "Normal မျဉ်း",
+     "bodyMm": "normal က tangent နဲ့ ထောင့်မှန်ကျပြီး gradient တွေရဲ့ မြှောက်လဒ်က -1 ဖြစ်ပါတယ်။ tangent gradient -2 ဆိုရင် normal gradient က 1/2 ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- အထက်မှတ်မှာ normal က y+3=(1/2)(x-1)၊ y=(1/2)x-7/2 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "tangent gradient = f'(x₁)",
+    "y-y₁=m(x-x₁)",
+    "normal gradient မြှောက်လဒ် = -1"
+   ],
+   "checkQuestion": {
+    "prompt": "Find the equation of the tangent to y = x² at x = 2.",
+    "options": [
+     "y = 2x",
+     "y = 4x - 4",
+     "y = 4x + 4",
+     "y = x + 2"
+    ],
+    "answer": 1,
+    "explanationMm": "x=2 မှာ y=4၊ gradient=4 ဖြစ်လို့ y-4=4(x-2)၊ y=4x-4 ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-55",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "calculus",
+   "titleMm": "တက်ခြင်း၊ ကျခြင်းနှင့် stationary point",
+   "titleEn": "Increasing, Decreasing and Stationary Points",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "လက္ခဏာ စစ်ခြင်း",
+     "bodyMm": "f'(x)>0 ဆိုရင် function တက်နေပြီး f'(x)<0 ဆိုရင် ကျနေပါတယ်။ f'(x)=0 ဖြစ်တဲ့နေရာက stationary point ဖြစ်ပါတယ်။ derivative ကို အချက်ခွဲပြီး လက္ခဏာဇယား ဆွဲပါ။",
+     "exampleMm": "ဥပမာ- y=x³-3x ဆိုရင် dy/dx=3x²-3=3(x-1)(x+1) ဖြစ်လို့ stationary point တွေက x=±1 ပါ။"
+    },
+    {
+     "headingMm": "အပိုင်းအခြား ဖော်ပြခြင်း",
+     "bodyMm": "အထက်ဥပမာမှာ x<-1 နှင့် x>1 မှာ တက်ပြီး -1<x<1 မှာ ကျပါတယ်။ စမ်းသပ်တန်ဖိုး ထည့်ပြီး လက္ခဏာ စစ်နိုင်ပါတယ်။ x=0 မှာ dy/dx=-3 ဖြစ်လို့ ကျနေတာ သေချာပါတယ်။",
+     "exampleMm": "ဥပမာ- y=x²-6x ဆိုရင် dy/dx=2x-6 ဖြစ်လို့ x<3 မှာ ကျပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "f'>0 တက်၊ f'<0 ကျ",
+    "f'=0 က stationary point",
+    "လက္ခဏာဇယား ဆွဲပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "For y = x² - 6x, the function is decreasing when:",
+    "options": [
+     "x < 0",
+     "x > 3",
+     "x < 3",
+     "x > 6"
+    ],
+    "answer": 2,
+    "explanationMm": "dy/dx=2x-6<0 ဆိုရင် x<3 ဖြစ်လို့ ထိုအပိုင်းမှာ ကျပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-56",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "calculus",
+   "titleMm": "Maximum၊ minimum နှင့် second derivative",
+   "titleEn": "Maxima, Minima and the Second Derivative",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Stationary point သဘာဝ",
+     "bodyMm": "f'(x)=0 ဖြေပြီး stationary point တွေ ရှာပါ။ f''(x)>0 ဆိုရင် minimum၊ f''(x)<0 ဆိုရင် maximum ဖြစ်ပါတယ်။ f''=0 ဆိုရင် လက္ခဏာပြောင်းမှု စစ်ရပါမယ်။",
+     "exampleMm": "ဥပမာ- y=2x³-9x²+12x ဆိုရင် dy/dx=6x²-18x+12=6(x-1)(x-2) ဖြစ်လို့ x=1,2 မှာ stationary ပါ။"
+    },
+    {
+     "headingMm": "တန်ဖိုး တွက်ခြင်း",
+     "bodyMm": "d²y/dx²=12x-18 ဖြစ်လို့ x=1 မှာ -6 (maximum၊ y=5)၊ x=2 မှာ 6 (minimum၊ y=4) ဖြစ်ပါတယ်။ မှတ်အပြည့်အစုံ (1,5) နှင့် (2,4) လို့ ရေးပါ။",
+     "exampleMm": "ဥပမာ- y=x²-4x+3 ရဲ့ minimum က x=2 မှာ y=-1 ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "f'=0 ဖြေ၍ stationary ရှာပါ",
+    "f''>0 minimum၊ f''<0 maximum",
+    "မှတ်ကို (x,y) အပြည့်ရေးပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Find the minimum value of y = x² - 4x + 3.",
+    "options": [
+     "2",
+     "0",
+     "3",
+     "-1"
+    ],
+    "answer": 3,
+    "explanationMm": "dy/dx=2x-4=0 ဆိုတော့ x=2၊ y=4-8+3=-1 ဖြစ်လို့ minimum တန်ဖိုးက -1 ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-57",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "calculus",
+   "titleMm": "Optimisation အသုံးချ ပုစ္ဆာများ",
+   "titleEn": "Optimisation Problems",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ပုံစံချ နည်းလမ်း",
+     "bodyMm": "အများဆုံးဖြစ်စေချင်တဲ့ ပမာဏကို variable တစ်ခုတည်းဖြင့် ဖော်ပြပါ။ အခြေအနေညီမျှခြင်းဖြင့် အခြား variable ကို ဖယ်ရှားပါ။ ပြီးရင် derivative သုညချ၍ ဖြေပြီး maximum ဖြစ်ကြောင်း စစ်ပါ။",
+     "exampleMm": "ဥပမာ- perimeter 40 m စတုဂံမှာ ဘက်တွေ x နဲ့ 20-x၊ ဧရိယာ A=x(20-x)=20x-x² ပါ။"
+    },
+    {
+     "headingMm": "အဖြေ စစ်ခြင်း",
+     "bodyMm": "dA/dx=20-2x=0 ဆိုတော့ x=10၊ ဘက်နှစ်ဖက်လုံး 10 m ဖြစ်တဲ့ စတုရန်းက ဧရိယာ 100 m² အများဆုံး ပေးပါတယ်။ d²A/dx²=-2<0 ဖြစ်လို့ maximum သေချာပါတယ်။",
+     "exampleMm": "ဥပမာ- ပေါင်းလဒ် 20 ဖြစ်တဲ့ ကိန်းနှစ်ခု မြှောက်လဒ် အများဆုံးက 10×10=100 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "variable တစ်ခုတည်းဖြင့် ဖော်ပြပါ",
+    "derivative သုညချ ဖြေပါ",
+    "maximum ဖြစ်ကြောင်း စစ်ပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "A rectangle has perimeter 24 cm. What is its maximum area?",
+    "options": [
+     "36 cm²",
+     "48 cm²",
+     "144 cm²",
+     "24 cm²"
+    ],
+    "answer": 0,
+    "explanationMm": "ဘက်တွေ x နဲ့ 12-x၊ A=x(12-x)၊ dA/dx=12-2x=0 ဆိုတော့ x=6၊ ဧရိယာ=36 cm² ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-58",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "calculus",
+   "titleMm": "ပြောင်းလဲနှုန်းနှင့် kinematics",
+   "titleEn": "Rates of Change and Kinematics",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အကွာအဝေး၊ အလျင်၊ အရှိန်",
+     "bodyMm": "s က အကွာအဝေးဆိုရင် v=ds/dt က အလျင်၊ a=dv/dt=d²s/dt² က အရှိန် ဖြစ်ပါတယ်။ ယူနစ်တွေကို ဂရုစိုက်ပါ။ v=0 ဖြစ်တဲ့အချိန်က ခဏရပ်နေတဲ့ အချိန်ပါ။",
+     "exampleMm": "ဥပမာ- s=t³-6t²+9t ဆိုရင် v=3t²-12t+9၊ t=1 မှာ v=0၊ a=6t-12=-6 ပါ။"
+    },
+    {
+     "headingMm": "ဦးတည်ရာ",
+     "bodyMm": "v အပေါင်းဆိုရင် ရှေ့သို့၊ အနှုတ်ဆိုရင် နောက်သို့ ရွေ့နေပါတယ်။ အမြန်နှုန်း (speed) က |v| ဖြစ်ပါတယ်။ a နဲ့ v လက္ခဏာတူရင် အမြန်နှုန်း တိုးနေပါတယ်။",
+     "exampleMm": "ဥပမာ- s=2t² ဆိုရင် v=4t ဖြစ်ပြီး t=3 မှာ v=12 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "v=ds/dt၊ a=dv/dt",
+    "v=0 ဆိုရင် ခဏရပ်နေသည်",
+    "speed=|v|"
+   ],
+   "checkQuestion": {
+    "prompt": "A particle moves with s = 2t² + 3t. Find its velocity when t = 2.",
+    "options": [
+     "7",
+     "11",
+     "8",
+     "14"
+    ],
+    "answer": 1,
+    "explanationMm": "v=ds/dt=4t+3 ဖြစ်လို့ t=2 မှာ v=11 ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-59",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "calculus",
+   "titleMm": "Connected rates of change",
+   "titleEn": "Connected Rates of Change",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Chain rule အသုံးချမှု",
+     "bodyMm": "ပမာဏနှစ်ခု ဆက်နွယ်နေရင် dA/dt=(dA/dr)(dr/dt) လို့ chain rule သုံးပါ။ ဆက်နွယ်မှုညီမျှခြင်းကို အရင် ရေးပြီး differentiate လုပ်ပါ။",
+     "exampleMm": "ဥပမာ- စက်ဝိုင်း A=πr²၊ r=5 cm၊ dr/dt=2 cm/s ဆိုရင် dA/dt=2πr·dr/dt=2π×5×2=20π cm²/s ပါ။"
+    },
+    {
+     "headingMm": "ယူနစ် စစ်ခြင်း",
+     "bodyMm": "နှုန်းတစ်ခုချင်းစီရဲ့ ယူနစ် ကိုက်ညီမှု စစ်ပါ။ အလျားနှုန်း cm/s၊ ဧရိယာနှုန်း cm²/s၊ ထုထည်နှုန်း cm³/s ဖြစ်ရပါမယ်။ တန်ဖိုးတွေကို နောက်ဆုံးမှ ထည့်ပါ။",
+     "exampleMm": "ဥပမာ- လုံးဝိုင်း V=(4/3)πr³၊ r=3၊ dr/dt=0.5 ဆိုရင် dV/dt=4πr²×0.5=18π cm³/s ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "dA/dt=(dA/dr)(dr/dt)",
+    "ဆက်နွယ်မှုညီမျှခြင်း အရင်ရေးပါ",
+    "ယူနစ် ကိုက်ညီမှု စစ်ပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "A circle's radius increases at 3 cm/s. How fast is its area increasing when r = 4 cm?",
+    "options": [
+     "16π cm²/s",
+     "12π cm²/s",
+     "24π cm²/s",
+     "48π cm²/s"
+    ],
+    "answer": 2,
+    "explanationMm": "dA/dt=2πr·dr/dt=2π×4×3=24π cm²/s ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-60",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "calculus",
+   "titleMm": "Integration အခြေခံ",
+   "titleEn": "Integration Basics",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Differentiation ရဲ့ ပြောင်းပြန်",
+     "bodyMm": "∫xⁿdx=xⁿ⁺¹/(n+1)+C (n≠-1) ဖြစ်ပါတယ်။ ထပ်ကိန်းတစ်ခု တိုး၍ ထိုထပ်ကိန်းဖြင့် စားပါ။ +C ကို မမေ့ပါနဲ့၊ derivative ယူရင် ကိန်းသေ ပျောက်သွားလို့ပါ။",
+     "exampleMm": "ဥပမာ- ∫(6x²-4x+5)dx=2x³-2x²+5x+C ပါ။"
+    },
+    {
+     "headingMm": "အထူးပုံစံများ",
+     "bodyMm": "∫1/x dx=ln|x|+C၊ ∫eˣdx=eˣ+C၊ ∫sinx dx=-cosx+C၊ ∫cosx dx=sinx+C ဖြစ်ပါတယ်။ အဖြေကို differentiate ပြန်လုပ်ပြီး စစ်နိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ- ∫4x³dx=x⁴+C ဖြစ်ပြီး differentiate ရင် 4x³ ပြန်ရပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "∫xⁿdx=xⁿ⁺¹/(n+1)+C",
+    "+C မမေ့ပါနဲ့",
+    "∫1/x dx=ln|x|+C"
+   ],
+   "checkQuestion": {
+    "prompt": "Find ∫(3x² + 2)dx.",
+    "options": [
+     "6x + C",
+     "x³ + C",
+     "3x³ + 2x + C",
+     "x³ + 2x + C"
+    ],
+    "answer": 3,
+    "explanationMm": "∫3x²dx=x³၊ ∫2dx=2x ဖြစ်လို့ အဖြေက x³+2x+C ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-61",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "calculus",
+   "titleMm": "Definite integral များ",
+   "titleEn": "Definite Integrals",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အခြေခံ သီအိုရီ",
+     "bodyMm": "∫ₐᵇ f(x)dx=F(b)-F(a) ဖြစ်ပြီး F က antiderivative ပါ။ အပေါ်ကန့်သတ်တန်ဖိုးကနေ အောက်ကန့်သတ်တန်ဖိုး နှုတ်ရပါမယ်။ definite integral မှာ +C မလိုပါဘူး၊ ချေဖျက်သွားလို့ပါ။",
+     "exampleMm": "ဥပမာ- ∫₁³2x dx=[x²]₁³=9-1=8 ပါ။"
+    },
+    {
+     "headingMm": "လက္ခဏာ အဓိပ္ပာယ်",
+     "bodyMm": "ဂရပ်က x-ဝင်ရိုးအောက်မှာ ရှိရင် integral က အနှုတ် ဖြစ်နိုင်ပါတယ်။ ဧရိယာလိုချင်ရင် အပိုင်းခွဲပြီး absolute တန်ဖိုး ယူရပါမယ်။ ကန့်သတ်လဲရင် လက္ခဏာ ပြောင်းပါတယ်။",
+     "exampleMm": "ဥပမာ- ∫₀²3x²dx=[x³]₀²=8 ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "∫ₐᵇf=F(b)-F(a)",
+    "+C မလိုပါ",
+    "ဝင်ရိုးအောက်ဆိုရင် အနှုတ် ရနိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Evaluate ∫₀² (x + 1) dx.",
+    "options": [
+     "4",
+     "6",
+     "3",
+     "2"
+    ],
+    "answer": 0,
+    "explanationMm": "[x²/2+x]₀²=2+2=4 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-62",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "calculus",
+   "titleMm": "ကွေးမျဉ်းအောက် ဧရိယာ",
+   "titleEn": "Area Under a Curve",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ဝင်ရိုးအထက် ဧရိယာ",
+     "bodyMm": "y=f(x)၊ x=a ကနေ x=b အထိ၊ x-ဝင်ရိုးနဲ့ ကြားက ဧရိယာက ∫ₐᵇf(x)dx ဖြစ်ပါတယ် (f≥0 ဖြစ်ရင်)။ ပုံဆွဲပြီး ဧရိယာနေရာကို အရင် မြင်အောင် ကြည့်ပါ။",
+     "exampleMm": "ဥပမာ- y=x²၊ x=0 ကနေ 3 အထိ ဧရိယာ=∫₀³x²dx=[x³/3]₀³=9 ပါ။"
+    },
+    {
+     "headingMm": "ကွေးမျဉ်းနှစ်ခုကြား ဧရိယာ",
+     "bodyMm": "အပေါ်ကွေးမျဉ်းကနေ အောက်ကွေးမျဉ်း နှုတ်၍ integrate လုပ်ပါ။ ဆုံမှတ်တွေက ကန့်သတ်တွေ ဖြစ်တတ်ပါတယ်။ y=x နဲ့ y=x² က x=0,1 မှာ ဆုံပါတယ်။",
+     "exampleMm": "ဥပမာ- ကြားဧရိယာ=∫₀¹(x-x²)dx=1/2-1/3=1/6 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဧရိယာ=∫ₐᵇf(x)dx (f≥0)",
+    "အပေါ်−အောက် integrate လုပ်ပါ",
+    "ဆုံမှတ်က ကန့်သတ် ဖြစ်တတ်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Find the area under y = 2x from x = 0 to x = 2.",
+    "options": [
+     "2",
+     "4",
+     "8",
+     "1"
+    ],
+    "answer": 1,
+    "explanationMm": "∫₀²2x dx=[x²]₀²=4 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-63",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "calculus",
+   "titleMm": "Substitution ဖြင့် integration",
+   "titleEn": "Integration by Substitution",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "နည်းလမ်း",
+     "bodyMm": "အတွင်း function ရဲ့ derivative က အပြင်မှာ ပါနေရင် u=အတွင်းfunction လို့ ထားပါ။ du ကို ရှာပြီး integral တစ်ခုလုံးကို u ဖြင့် ပြောင်းရေးပါ။ ∫2x(x²+1)³dx မှာ u=x²+1 ဆိုရင် du=2x dx ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- ∫2x(x²+1)³dx=∫u³du=u⁴/4+C=(x²+1)⁴/4+C ပါ။"
+    },
+    {
+     "headingMm": "Definite integral မှာ ကန့်သတ် ပြောင်းခြင်း",
+     "bodyMm": "u ပြောင်းရင် ကန့်သတ်တွေကိုလည်း u တန်ဖိုးအဖြစ် ပြောင်းပါ၊ သို့မဟုတ် အရင် indefinite ဖြေပြီးမှ x ကန့်သတ် ထည့်ပါ။ နှစ်နည်းလုံး အဖြေတူပါတယ်။",
+     "exampleMm": "ဥပမာ- ∫₀¹2x(x²+1)³dx=[(x²+1)⁴/4]₀¹=(16-1)/4=15/4 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "u=အတွင်း function ထားပါ",
+    "du ရှာ၍ ပြောင်းရေးပါ",
+    "ကန့်သတ်များလည်း ပြောင်းပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Find ∫2x·e^(x²) dx.",
+    "options": [
+     "x²e^(x²) + C",
+     "(1/2)e^(x²) + C",
+     "e^(x²) + C",
+     "2e^(x²) + C"
+    ],
+    "answer": 2,
+    "explanationMm": "u=x² ဆိုရင် du=2x dx ဖြစ်လို့ integral က ∫eᵘdu=eᵘ+C=e^(x²)+C ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-64",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "calculus",
+   "titleMm": "Differential equation မိတ်ဆက်",
+   "titleEn": "Introduction to Differential Equations",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Separable equation",
+     "bodyMm": "dy/dx=f(x)g(y) ပုံစံဆိုရင် y အပိုင်းကို တစ်ဖက်၊ x အပိုင်းကို တစ်ဖက် ခွဲ၍ နှစ်ဖက်လုံး integrate လုပ်ပါ။ dy/dx=3y ဆိုရင် dy/y=3dx ဖြစ်ပြီး ln|y|=3x+C ရပါတယ်။",
+     "exampleMm": "ဥပမာ- y=Ae^(3x) ဖြစ်ပြီး y(0)=2 ဆိုရင် A=2၊ y=2e^(3x) ပါ။"
+    },
+    {
+     "headingMm": "တိုးပွားမှုနှင့် လျော့နည်းမှု",
+     "bodyMm": "dy/dx=ky က exponential တိုးပွားမှု (k>0) သို့မဟုတ် လျော့နည်းမှု (k<0) ကို ဖော်ပြပါတယ်။ ရေဒီယိုသတ္တိကြွ ပျက်စီးမှုက လျော့နည်းမှု ဥပမာပါ။ ကနဦးအခြေအနေဖြင့် A ကို ရှာပါ။",
+     "exampleMm": "ဥပမာ- dy/dx=-2y၊ y(0)=5 ဆိုရင် y=5e^(-2x) ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "y နှင့် x အပိုင်း ခွဲပါ",
+    "dy/dx=ky ⇒ y=Ae^(kx)",
+    "ကနဦးအခြေအနေဖြင့် A ရှာပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Solve dy/dx = -2y with y(0) = 5.",
+    "options": [
+     "y = e^(-2x) + 5",
+     "y = 5 - 2x",
+     "y = 5e^(2x)",
+     "y = 5e^(-2x)"
+    ],
+    "answer": 3,
+    "explanationMm": "ယေဘုယျအဖြေက y=Ae^(-2x) ဖြစ်ပြီး y(0)=5 ဆိုတော့ A=5၊ y=5e^(-2x) ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-65",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "vectors-matrices",
+   "titleMm": "Vector ပမာဏ၊ ဦးတည်ရာနှင့် unit vector",
+   "titleEn": "Magnitude, Direction and Unit Vectors",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ပမာဏ ရှာခြင်း",
+     "bodyMm": "vector (a,b) ရဲ့ ပမာဏက √(a²+b²) ဖြစ်ပါတယ်၊ Pythagoras ကနေ လာတာပါ။ ဦးတည်ရာထောင့် θ အတွက် tanθ=b/a ဖြစ်ပြီး quadrant ကို ကြည့်ပြီး ထောင့်မှန် ရွေးရပါမယ်။",
+     "exampleMm": "ဥပမာ- (3,4) ရဲ့ ပမာဏက √(9+16)=5၊ ထောင့်က tan⁻¹(4/3)≈53.1° ပါ။"
+    },
+    {
+     "headingMm": "Unit vector",
+     "bodyMm": "unit vector က ပမာဏ 1 ရှိပြီး မူလ vector ကို ၎င်းရဲ့ ပမာဏဖြင့် စားရင် ရပါတယ်။ ဦးတည်ရာ သက်သက်ကို ဖော်ပြရာမှာ သုံးပါတယ်။ i=(1,0)၊ j=(0,1) က အခြေခံ unit vector တွေ ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- (3,4) ရဲ့ unit vector က (3/5,4/5) ဖြစ်ပြီး ပမာဏ √(9/25+16/25)=1 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "ပမာဏ=√(a²+b²)",
+    "unit vector = vector/ပမာဏ",
+    "ထောင့်အတွက် quadrant စစ်ပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Find the magnitude of the vector (6, 8).",
+    "options": [
+     "10",
+     "48",
+     "7",
+     "14"
+    ],
+    "answer": 0,
+    "explanationMm": "√(36+64)=√100=10 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-66",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "vectors-matrices",
+   "titleMm": "Vector ပေါင်းခြင်းနှင့် position vector",
+   "titleEn": "Vector Addition and Position Vectors",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အစိတ်အပိုင်းချင်း ပေါင်းခြင်း",
+     "bodyMm": "vector တွေ ပေါင်းရာမှာ သက်ဆိုင်ရာ အစိတ်အပိုင်းချင်း ပေါင်းပါ။ ဂရပ်အနေနဲ့ တစ်ခုရဲ့ အဆုံးမှာ နောက်တစ်ခု ဆက်ထားတဲ့ တြိဂံစည်းမျဉ်း ဖြစ်ပါတယ်။ နှုတ်ရာမှာလည်း အစိတ်အပိုင်းချင်း နှုတ်ပါ။",
+     "exampleMm": "ဥပမာ- (2,-1)+(-3,5)=(-1,4) ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Position vector",
+     "bodyMm": "A ရဲ့ position vector က a၊ B ရဲ့က b ဆိုရင် AB vector က b-a ဖြစ်ပါတယ်။ 'အဆုံးမှတ် နှုတ် အစမှတ်' လို့ မှတ်ပါ။ အစဉ်ပြောင်းရင် ဦးတည်ရာ ပြောင်းပြန် ဖြစ်သွားပါတယ်။",
+     "exampleMm": "ဥပမာ- A(1,2)၊ B(4,6) ဆိုရင် AB=(4-1,6-2)=(3,4)၊ ပမာဏ 5 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "အစိတ်အပိုင်းချင်း ပေါင်း/နှုတ်ပါ",
+    "AB = b - a",
+    "အစဉ်ပြောင်းရင် ဦးတည်ရာ ပြောင်းသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "If a = (3, -2) and b = (-1, 5), find a + b.",
+    "options": [
+     "(-2, 3)",
+     "(2, 3)",
+     "(4, -7)",
+     "(2, -3)"
+    ],
+    "answer": 1,
+    "explanationMm": "(3-1, -2+5)=(2,3) ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-67",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "vectors-matrices",
+   "titleMm": "Dot product နှင့် ထောင့်",
+   "titleEn": "The Dot Product and Angle Between Vectors",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Dot product တွက်ခြင်း",
+     "bodyMm": "a·b=a₁b₁+a₂b₂ ဖြစ်ပြီး အဖြေက scalar (ကိန်းတစ်ခု) ဖြစ်ပါတယ်။ a·b=|a||b|cosθ လည်း ဖြစ်လို့ ထောင့် ရှာနိုင်ပါတယ်။ dot product သုညဆိုရင် vector နှစ်ခု ထောင့်မှန် ကျပါတယ်။",
+     "exampleMm": "ဥပမာ- a=(1,2)၊ b=(3,-1) ဆိုရင် a·b=3-2=1၊ |a|=√5၊ |b|=√10 ဖြစ်လို့ cosθ=1/√50၊ θ≈81.9° ပါ။"
+    },
+    {
+     "headingMm": "ထောင့်မှန် စစ်ခြင်း",
+     "bodyMm": "a=(2,1)၊ b=(1,-2) ဆိုရင် a·b=2-2=0 ဖြစ်လို့ ထောင့်မှန် ကျပါတယ်။ မသိကိန်းပါရင် dot product သုညချ၍ ဖြေပါ။",
+     "exampleMm": "ဥပမာ- a=(k,3)၊ b=(2,-4) ထောင့်မှန်ကျရင် 2k-12=0 ဖြစ်လို့ k=6 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "a·b=a₁b₁+a₂b₂",
+    "a·b=|a||b|cosθ",
+    "dot=0 ဆိုရင် ထောင့်မှန်"
+   ],
+   "checkQuestion": {
+    "prompt": "Find (2, 3) · (4, -1).",
+    "options": [
+     "8",
+     "-5",
+     "5",
+     "11"
+    ],
+    "answer": 2,
+    "explanationMm": "2×4+3×(-1)=8-3=5 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-68",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "vectors-matrices",
+   "titleMm": "Vector ပုံစံ မျဉ်းညီမျှခြင်း",
+   "titleEn": "Vector Equation of a Line",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ပုံစံ",
+     "bodyMm": "မျဉ်းရဲ့ vector ညီမျှခြင်းက r=a+td ဖြစ်ပြီး a က မျဉ်းပေါ်က မှတ်တစ်ခုရဲ့ position vector၊ d က ဦးတည်ရာ vector၊ t က parameter ဖြစ်ပါတယ်။ t တန်ဖိုးတစ်ခုချင်းစီက မှတ်တစ်ခု ပေးပါတယ်။",
+     "exampleMm": "ဥပမာ- r=(1,2)+t(3,-1) မှာ t=2 ဆိုရင် r=(7,0) ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "မှတ် မျဉ်းပေါ်ရှိမရှိ စစ်ခြင်း",
+     "bodyMm": "မှတ်တစ်ခုက မျဉ်းပေါ်ရှိမရှိ စစ်ဖို့ အစိတ်အပိုင်းနှစ်ခုလုံးကနေ t တူညီတဲ့တန်ဖိုး ရမရ ကြည့်ပါ။ t မတူရင် မှတ်က မျဉ်းပေါ်မှာ မရှိပါဘူး။",
+     "exampleMm": "ဥပမာ- r=(0,1)+t(2,3) မှာ t=3 ဆိုရင် (6,10) ရလို့ ထိုမှတ်က မျဉ်းပေါ်မှာ ရှိပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "r=a+td",
+    "d က ဦးတည်ရာ vector",
+    "t တူညီမှုဖြင့် မှတ် စစ်ပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "The line r = (2, 1) + t(1, 4). Which point lies on it?",
+    "options": [
+     "(3, 4)",
+     "(2, 5)",
+     "(4, 9)",
+     "(3, 5)"
+    ],
+    "answer": 3,
+    "explanationMm": "t=1 ဆိုရင် r=(3,5) ရလို့ (3,5) က မျဉ်းပေါ်မှာ ရှိပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-69",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "vectors-matrices",
+   "titleMm": "အချိုးခွဲမှတ်နှင့် collinearity",
+   "titleEn": "Section Formula and Collinearity",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အလယ်မှတ်နှင့် အချိုး",
+     "bodyMm": "A နဲ့ B ရဲ့ အလယ်မှတ်က ((x₁+x₂)/2,(y₁+y₂)/2) ဖြစ်ပါတယ်။ A ကနေ B သို့ m:n အချိုးခွဲတဲ့မှတ်က (na+mb)/(m+n) ဖြစ်ပါတယ်၊ အလေးချိန် ပြောင်းပြန် ဖြစ်တာကို သတိထားပါ။",
+     "exampleMm": "ဥပမာ- A(0,0)၊ B(6,3) ကို 2:1 ခွဲတဲ့မှတ်က (2×(6,3)+1×(0,0))/3=(4,2) ပါ။"
+    },
+    {
+     "headingMm": "Collinear စစ်ခြင်း",
+     "bodyMm": "မှတ်သုံးခု တစ်မျဉ်းတည်းပေါ် ရှိမရှိ စစ်ဖို့ AB က BC ရဲ့ ကိန်းမြှောက်လဒ် ဖြစ်မဖြစ် ကြည့်ပါ။ ဘုံမှတ်တစ်ခုလည်း ပါရပါမယ်။",
+     "exampleMm": "ဥပမာ- A(0,0)၊ B(2,1)၊ C(6,3) မှာ AB=(2,1)၊ AC=(6,3)=3AB ဖြစ်လို့ collinear ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "အလယ်မှတ်=ပျမ်းမျှ",
+    "အချိုးခွဲမှတ်=(na+mb)/(m+n)",
+    "ကိန်းမြှောက်လဒ်+ဘုံမှတ် စစ်ပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Find the midpoint of (2, 4) and (6, 10).",
+    "options": [
+     "(4, 7)",
+     "(8, 14)",
+     "(2, 3)",
+     "(4, 6)"
+    ],
+    "answer": 0,
+    "explanationMm": "((2+6)/2,(4+10)/2)=(4,7) ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-70",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "vectors-matrices",
+   "titleMm": "Matrix ပေါင်းခြင်းနှင့် scalar မြှောက်ခြင်း",
+   "titleEn": "Matrix Addition and Scalar Multiplication",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ပေါင်းခြင်း",
+     "bodyMm": "အရွယ်အစား တူတဲ့ matrix တွေကိုသာ ပေါင်းနိုင်ပြီး သက်ဆိုင်ရာ နေရာချင်း ပေါင်းရပါတယ်။ အရွယ်မတူရင် ပေါင်းလို့ မရပါဘူး။ နှုတ်ရာမှာလည်း အတူတူပါပဲ။",
+     "exampleMm": "ဥပမာ- [[2,0],[1,3]]+[[1,5],[2,2]]=[[3,5],[3,5]] ပါ။"
+    },
+    {
+     "headingMm": "Scalar မြှောက်ခြင်း",
+     "bodyMm": "ကိန်းတစ်ခုဖြင့် မြှောက်ရင် matrix ရဲ့ အဆင့်တိုင်းကို မြှောက်ရပါတယ်။ 2A ဆိုရင် အဆင့်တိုင်း နှစ်ဆဖြစ်ပါတယ်။ တစ်ပိုင်းတည်း မြှောက်ဖို့ မေ့တာ အဖြစ်များပါတယ်။",
+     "exampleMm": "ဥပမာ- A=[[1,2],[3,4]] ဆိုရင် 2A=[[2,4],[6,8]]၊ -A=[[-1,-2],[-3,-4]] ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "အရွယ်တူမှ ပေါင်းနိုင်သည်",
+    "နေရာချင်း ပေါင်းပါ",
+    "scalar က အဆင့်တိုင်းကို မြှောက်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "If A = [[1, -2], [0, 3]], find 3A.",
+    "options": [
+     "[[4, 1], [3, 6]]",
+     "[[3, -6], [0, 9]]",
+     "[[3, -2], [0, 3]]",
+     "[[1, -6], [0, 9]]"
+    ],
+    "answer": 1,
+    "explanationMm": "အဆင့်တိုင်းကို 3 ဖြင့် မြှောက်ရင် [[3,-6],[0,9]] ရပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-71",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "vectors-matrices",
+   "titleMm": "Matrix မြှောက်ခြင်း",
+   "titleEn": "Matrix Multiplication",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "စည်းမျဉ်း",
+     "bodyMm": "AB မြှောက်ရာမှာ A ရဲ့ အတန်းနဲ့ B ရဲ့ ကော်လံကို dot product ယူပါ။ A က m×n၊ B က n×p ဖြစ်မှ မြှောက်နိုင်ပြီး အဖြေက m×p ဖြစ်ပါတယ်။ ယေဘုယျအားဖြင့် AB≠BA ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- [[1,2],[3,4]]×[[5,6],[7,8]]=[[5+14,6+16],[15+28,18+32]]=[[19,22],[43,50]] ပါ။"
+    },
+    {
+     "headingMm": "အစဉ် အရေးကြီးခြင်း",
+     "bodyMm": "matrix မြှောက်ခြင်းမှာ အစဉ်ပြောင်းလို့ မရပါဘူး။ ပြောင်းလဲမှုတွေ ဆက်လုပ်ရာမှာ နောက်ဆုံးပြောင်းလဲမှုက ဘယ်ဘက်မှာ ရှိပါတယ်။ အရွယ်အစား ကိုက်ညီမှု အရင် စစ်ပါ။",
+     "exampleMm": "ဥပမာ- [[2,0],[1,1]]×[[3,4],[5,6]]=[[6,8],[8,10]] ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အတန်း×ကော်လံ dot product",
+    "AB≠BA ယေဘုယျအားဖြင့်",
+    "အတွင်းအရွယ် တူရမည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Find [[1, 0], [2, 1]] × [[3, 4], [5, 6]].",
+    "options": [
+     "[[8, 10], [11, 14]]",
+     "[[3, 0], [11, 14]]",
+     "[[3, 4], [11, 14]]",
+     "[[3, 4], [10, 6]]"
+    ],
+    "answer": 2,
+    "explanationMm": "ပထမအတန်း (3,4)၊ ဒုတိယအတန်း (6+5,8+6)=(11,14) ဖြစ်လို့ [[3,4],[11,14]] ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-72",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "vectors-matrices",
+   "titleMm": "Determinant နှင့် inverse matrix",
+   "titleEn": "Determinants and Inverse Matrices",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Determinant",
+     "bodyMm": "2×2 matrix [[a,b],[c,d]] ရဲ့ determinant က ad-bc ဖြစ်ပါတယ်။ determinant သုညဆိုရင် inverse မရှိဘဲ singular လို့ ခေါ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- [[3,2],[1,4]] ရဲ့ determinant က 12-2=10 ပါ။"
+    },
+    {
+     "headingMm": "Inverse",
+     "bodyMm": "inverse က 1/(ad-bc)·[[d,-b],[-c,a]] ဖြစ်ပါတယ်။ ထောင့်ဖြတ်အဆင့်တွေ လဲ၍ ကျန်နှစ်ခုရဲ့ လက္ခဏာ ပြောင်းပါ။ A·A⁻¹=I (identity matrix) ဖြစ်ကြောင်း စစ်နိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ- [[2,1],[1,1]] ရဲ့ det=1 ဖြစ်လို့ inverse က [[1,-1],[-1,2]] ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "det=ad-bc",
+    "det=0 ဆိုရင် inverse မရှိ",
+    "A⁻¹=1/det·[[d,-b],[-c,a]]"
+   ],
+   "checkQuestion": {
+    "prompt": "Find the determinant of [[4, 3], [2, 5]].",
+    "options": [
+     "26",
+     "7",
+     "20",
+     "14"
+    ],
+    "answer": 3,
+    "explanationMm": "det=4×5-3×2=20-6=14 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-73",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "vectors-matrices",
+   "titleMm": "Matrix ဖြင့် simultaneous equation ဖြေခြင်း",
+   "titleEn": "Solving Simultaneous Equations with Matrices",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Matrix ပုံစံ ရေးခြင်း",
+     "bodyMm": "2x+y=5၊ x+y=3 ကို [[2,1],[1,1]][x,y]=[5,3] လို့ ရေးပါ။ နှစ်ဖက်လုံးကို ဘယ်ဘက်က inverse ဖြင့် မြှောက်ရင် [x,y]=A⁻¹[5,3] ရပါတယ်။",
+     "exampleMm": "ဥပမာ- A⁻¹=[[1,-1],[-1,2]] ဖြစ်လို့ [x,y]=[5-3,-5+6]=[2,1]၊ x=2၊ y=1 ပါ။"
+    },
+    {
+     "headingMm": "အဖြေ မရှိတဲ့ အခြေအနေ",
+     "bodyMm": "det=0 ဆိုရင် မျဉ်းနှစ်ခု ပြိုင်နေပြီး အဖြေမရှိ သို့မဟုတ် အဆုံးမရှိ အဖြေ ရှိပါတယ်။ ဂရပ်အနေနဲ့ မျဉ်းတွေ မဆုံ သို့မဟုတ် ထပ်နေတာ ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- x+y=4၊ x-y=2 ဆိုရင် ပေါင်းလိုက်ရင် 2x=6၊ x=3၊ y=1 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "AX=B ⇒ X=A⁻¹B",
+    "ဘယ်ဘက်က inverse မြှောက်ပါ",
+    "det=0 ဆိုရင် မျဉ်းများ ပြိုင်သည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Solve x + y = 7 and x - y = 3.",
+    "options": [
+     "x = 5, y = 2",
+     "x = 2, y = 5",
+     "x = 4, y = 3",
+     "x = 7, y = 0"
+    ],
+    "answer": 0,
+    "explanationMm": "ပေါင်းလိုက်ရင် 2x=10၊ x=5 ဖြစ်ပြီး y=7-5=2 ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-74",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "vectors-matrices",
+   "titleMm": "Matrix ဖြင့် ပြောင်းလဲမှုများ",
+   "titleEn": "Transformations with Matrices",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အခြေခံ ပြောင်းလဲမှုများ",
+     "bodyMm": "x-ဝင်ရိုးမှာ ရောင်ပြန်ဟပ်တဲ့ matrix က [[1,0],[0,-1]]၊ y-ဝင်ရိုးမှာ [[-1,0],[0,1]]၊ မူလမှတ်အကြောင်း 90° နာရီလက်တံဆန့်ကျင် လှည့်တာက [[0,-1],[1,0]] ဖြစ်ပါတယ်။ မှတ်ကို ကော်လံ vector အဖြစ် မြှောက်ပါ။",
+     "exampleMm": "ဥပမာ- (3,2) ကို x-ဝင်ရိုး ရောင်ပြန်ဟပ်ရင် (3,-2) ရပါတယ်။"
+    },
+    {
+     "headingMm": "Enlargement",
+     "bodyMm": "မူလမှတ်ကနေ scale factor k ဖြင့် ကြီးချဲ့တဲ့ matrix က [[k,0],[0,k]] ဖြစ်ပါတယ်။ determinant ရဲ့ absolute တန်ဖိုးက ဧရိယာ scale factor ဖြစ်ပါတယ်။ k=2 ဆိုရင် ဧရိယာ ၄ ဆ ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- (3,-1) ကို scale 2 ကြီးချဲ့ရင် (6,-2) ရပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ရောင်ပြန်ဟပ် matrix များ မှတ်ပါ",
+    "enlargement: [[k,0],[0,k]]",
+    "|det| က ဧရိယာ scale factor"
+   ],
+   "checkQuestion": {
+    "prompt": "The point (1, 0) is rotated 90° anticlockwise about the origin. Where does it go?",
+    "options": [
+     "(1, 1)",
+     "(0, 1)",
+     "(0, -1)",
+     "(-1, 0)"
+    ],
+    "answer": 1,
+    "explanationMm": "[[0,-1],[1,0]]×(1,0)=(0,1) ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-75",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "vectors-matrices",
+   "titleMm": "Identity၊ zero နှင့် singular matrix",
+   "titleEn": "Identity, Zero and Singular Matrices",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Identity နှင့် zero",
+     "bodyMm": "identity matrix I က [[1,0],[0,1]] ဖြစ်ပြီး AI=IA=A ဖြစ်ပါတယ်။ zero matrix က အဆင့်အားလုံး သုညဖြစ်ပြီး ပေါင်းရာမှာ ဘာမှ မပြောင်းပါဘူး။",
+     "exampleMm": "ဥပမာ- [[2,3],[1,4]]×[[1,0],[0,1]]=[[2,3],[1,4]] ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Singular matrix",
+     "bodyMm": "det=0 ဖြစ်တဲ့ matrix က singular ဖြစ်ပြီး inverse မရှိပါဘူး။ အတန်းတစ်ခုက အခြားအတန်းရဲ့ ကိန်းမြှောက်လဒ် ဖြစ်နေတတ်ပါတယ်။ [[2,4],[1,2]] မှာ ပထမအတန်းက ဒုတိယရဲ့ နှစ်ဆဖြစ်လို့ det=4-4=0 ပါ။",
+     "exampleMm": "ဥပမာ- [[1,2],[2,4]] ရဲ့ det=4-4=0 ဖြစ်လို့ singular ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "AI=IA=A",
+    "zero matrix ပေါင်းလျှင် မပြောင်း",
+    "det=0 ⇒ singular၊ inverse မရှိ"
+   ],
+   "checkQuestion": {
+    "prompt": "Which matrix is singular?",
+    "options": [
+     "[[1, 0], [0, 1]]",
+     "[[2, 1], [1, 1]]",
+     "[[1, 2], [2, 4]]",
+     "[[3, 0], [0, 2]]"
+    ],
+    "answer": 2,
+    "explanationMm": "[[1,2],[2,4]] ရဲ့ det=4-4=0 ဖြစ်လို့ singular ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-76",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "vectors-matrices",
+   "titleMm": "3D vector များ",
+   "titleEn": "Vectors in Three Dimensions",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ပမာဏနှင့် အကွာအဝေး",
+     "bodyMm": "3D vector (a,b,c) ရဲ့ ပမာဏက √(a²+b²+c²) ဖြစ်ပါတယ်။ မှတ်နှစ်ခုကြား အကွာအဝေးကိုလည်း အစိတ်အပိုင်းကွာခြားချက်တွေဖြင့် တွက်နိုင်ပါတယ်။ dot product မှာလည်း အစိတ်အပိုင်းသုံးခု ပေါင်းရပါတယ်။",
+     "exampleMm": "ဥပမာ- (2,3,6) ရဲ့ ပမာဏက √(4+9+36)=√49=7 ပါ။"
+    },
+    {
+     "headingMm": "အလယ်မှတ်နှင့် မျဉ်း",
+     "bodyMm": "3D မှာ အလယ်မှတ်က အစိတ်အပိုင်းချင်း ပျမ်းမျှဖြစ်ပြီး မျဉ်းညီမျှခြင်းက r=a+td ပုံစံ အတူတူပဲ ဖြစ်ပါတယ်။ အစိတ်အပိုင်း သုံးခုလုံး ပါဝင်ပါတယ်။",
+     "exampleMm": "ဥပမာ- (1,2,3) နဲ့ (3,4,5) ရဲ့ အလယ်မှတ်က (2,3,4) ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "ပမာဏ=√(a²+b²+c²)",
+    "dot product အစိတ်အပိုင်းသုံးခု",
+    "r=a+td ပုံစံ အတူတူ"
+   ],
+   "checkQuestion": {
+    "prompt": "Find the magnitude of the vector (1, 2, 2).",
+    "options": [
+     "√5",
+     "9",
+     "5",
+     "3"
+    ],
+    "answer": 3,
+    "explanationMm": "√(1+4+4)=√9=3 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-77",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "probability-statistics",
+   "titleMm": "Permutation များ",
+   "titleEn": "Permutations",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အစဉ်အလာ အရေးကြီးခြင်း",
+     "bodyMm": "permutation မှာ အစဉ်အလာက အရေးကြီးပါတယ်။ n ခုထဲက r ခုကို အစဉ်လိုက် ရွေးတာက nPr=n!/(n-r)! ဖြစ်ပါတယ်။ ပထမနေရာအတွက် ရွေးချယ်မှု n ခု၊ ဒုတိယအတွက် n-1 ခု စသဖြင့် မြှောက်သွားတာပါ။",
+     "exampleMm": "ဥပမာ- လူ ၅ ယောက်ထဲက ပထမ၊ ဒုတိယ ရွေးတာက 5P2=5×4=20 နည်းပါ။"
+    },
+    {
+     "headingMm": "Factorial",
+     "bodyMm": "n!=n×(n-1)×...×1 ဖြစ်ပြီး 0!=1 လို့ သတ်မှတ်ပါတယ်။ လူ ၆ ယောက် တန်းစီတာက 6!=720 နည်း ရှိပါတယ်။ ထပ်နေတဲ့ အက္ခရာတွေပါရင် ထပ်အရေအတွက် factorial ဖြင့် စားရပါတယ်။",
+     "exampleMm": "ဥပမာ- 'LEVEL' အက္ခရာစီတာက 5!/(2!2!)=30 နည်းပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "nPr=n!/(n-r)!",
+    "အစဉ်အလာ အရေးကြီးသည်",
+    "ထပ်အက္ခရာဆိုရင် factorial ဖြင့် စားပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Evaluate 4P3.",
+    "options": [
+     "24",
+     "64",
+     "4",
+     "12"
+    ],
+    "answer": 0,
+    "explanationMm": "4P3=4×3×2=24 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-78",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "probability-statistics",
+   "titleMm": "Combination များ",
+   "titleEn": "Combinations",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အစဉ်အလာ မရေးကြီးခြင်း",
+     "bodyMm": "combination မှာ ရွေးချယ်မှုအစဉ်က အရေးမကြီးပါဘူး။ nCr=n!/(r!(n-r)!) ဖြစ်ပါတယ်။ ကော်မတီရွေးတာ၊ လက်တွဲကတ်ရွေးတာတွေက combination ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- လူ ၆ ယောက်ထဲက ၂ ယောက် ရွေးတာက 6C2=15 နည်းပါ။"
+    },
+    {
+     "headingMm": "Symmetry",
+     "bodyMm": "nCr=nC(n-r) ဖြစ်ပါတယ်၊ r ခုရွေးတာနဲ့ n-r ခု ချန်တာက တူညီလို့ပါ။ 10C8=10C2=45 လို့ လွယ်တဲ့ဖက်က တွက်နိုင်ပါတယ်။ permutation နဲ့ မရောထွေးပါစေနဲ့။",
+     "exampleMm": "ဥပမာ- 8C3=56 ဖြစ်ပြီး 8C5 လည်း 56 ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "nCr=n!/(r!(n-r)!)",
+    "အစဉ်အလာ အရေးမကြီး",
+    "nCr=nC(n-r)"
+   ],
+   "checkQuestion": {
+    "prompt": "Evaluate 7C2.",
+    "options": [
+     "14",
+     "21",
+     "42",
+     "49"
+    ],
+    "answer": 1,
+    "explanationMm": "7C2=(7×6)/2=21 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-79",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "probability-statistics",
+   "titleMm": "ဖြစ်နိုင်ခြေ ပေါင်းခြင်း စည်းမျဉ်း",
+   "titleEn": "The Addition Rule for Probability",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ယေဘုယျ စည်းမျဉ်း",
+     "bodyMm": "P(A or B)=P(A)+P(B)-P(A and B) ဖြစ်ပါတယ်။ ထပ်နေတဲ့အပိုင်းကို နှစ်ခါရေတွက်မိလို့ တစ်ခါ ပြန်နှုတ်ရတာပါ။ Venn diagram ဆွဲရင် မြင်သာပါတယ်။",
+     "exampleMm": "ဥပမာ- P(A)=0.5၊ P(B)=0.3၊ P(A and B)=0.1 ဆိုရင် P(A or B)=0.7 ပါ။"
+    },
+    {
+     "headingMm": "Mutually exclusive",
+     "bodyMm": "A နဲ့ B တစ်ပြိုင်နက် မဖြစ်နိုင်ရင် P(A and B)=0 ဖြစ်ပြီး ရိုးရိုး ပေါင်းရုံပါပဲ။ အန်စာတုံးမှာ 2 ရတာနဲ့ 5 ရတာက mutually exclusive ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- အန်စာတုံးမှာ စုံကိန်း သို့မဟုတ် 4 ထက်ကြီးတာ: {2,4,5,6} ဖြစ်လို့ 4/6=2/3 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "P(A or B)=P(A)+P(B)-P(A and B)",
+    "mutually exclusive ဆိုရင် ရိုးရိုးပေါင်း",
+    "Venn diagram ဆွဲပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "P(A) = 0.6, P(B) = 0.4 and P(A and B) = 0.25. Find P(A or B).",
+    "options": [
+     "0.35",
+     "1.0",
+     "0.75",
+     "0.85"
+    ],
+    "answer": 2,
+    "explanationMm": "0.6+0.4-0.25=0.75 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-80",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "probability-statistics",
+   "titleMm": "Conditional probability",
+   "titleEn": "Conditional Probability",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Formula",
+     "bodyMm": "B ဖြစ်ပြီးသားဆိုတဲ့ အခြေအနေအောက်မှာ A ဖြစ်နိုင်ခြေက P(A|B)=P(A and B)/P(B) ဖြစ်ပါတယ်။ နမူနာနေရာက B အတွင်းကိုသာ ကျဉ်းသွားတာပါ။",
+     "exampleMm": "ဥပမာ- P(A and B)=0.12၊ P(B)=0.3 ဆိုရင် P(A|B)=0.12/0.3=0.4 ပါ။"
+    },
+    {
+     "headingMm": "ဇယားမှ ဖတ်ခြင်း",
+     "bodyMm": "နှစ်လမ်းသွား ဇယားမှာ အခြေအနေက ကော်လံ သို့မဟုတ် အတန်း စုစုပေါင်းကို ပိုင်းခြေအဖြစ် သုံးရပါတယ်။ စုစုပေါင်းတစ်ခုလုံးကို ပိုင်းခြေလုပ်မိတာ အဖြစ်များတဲ့ အမှားပါ။",
+     "exampleMm": "ဥပမာ- ကတ်ထုပ်မှာ face card 12 ခု၊ အနီ face card 6 ခုဆိုရင် face card ဖြစ်ရင် အနီဖြစ်နိုင်ခြေက 6/12=1/2 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "P(A|B)=P(A and B)/P(B)",
+    "နမူနာနေရာ ကျဉ်းသွားသည်",
+    "ပိုင်းခြေက အခြေအနေစုစုပေါင်း"
+   ],
+   "checkQuestion": {
+    "prompt": "P(A and B) = 0.2 and P(B) = 0.5. Find P(A|B).",
+    "options": [
+     "0.7",
+     "2.5",
+     "0.1",
+     "0.4"
+    ],
+    "answer": 3,
+    "explanationMm": "P(A|B)=0.2/0.5=0.4 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-81",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "probability-statistics",
+   "titleMm": "Independent event များ",
+   "titleEn": "Independent Events",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "မြှောက်ခြင်း စည်းမျဉ်း",
+     "bodyMm": "A နဲ့ B က independent ဆိုရင် P(A and B)=P(A)×P(B) ဖြစ်ပါတယ်။ တစ်ခုဖြစ်တာက အခြားတစ်ခုရဲ့ ဖြစ်နိုင်ခြေကို မပြောင်းပါဘူး။ အကြွေစေ့နဲ့ အန်စာတုံးက independent ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- အကြွေစေ့ နှစ်ခါလှန်ရာ နှစ်ခါလုံး ခေါင်းရနိုင်ခြေက (1/2)²=1/4 ပါ။"
+    },
+    {
+     "headingMm": "အနည်းဆုံး တစ်ခု",
+     "bodyMm": "'အနည်းဆုံး တစ်ခု' ပုစ္ဆာတွေမှာ 1-P(တစ်ခုမှ မဖြစ်) လို့ တွက်တာက ပိုလွယ်ပါတယ်။ အကြွေစေ့ သုံးခါလှန်ရာ အနည်းဆုံး ခေါင်းတစ်ခု ရနိုင်ခြေက 1-(1/2)³=7/8 ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- အန်စာတုံးနဲ့ အကြွေစေ့: 6 နဲ့ ခေါင်း ရနိုင်ခြေက (1/6)(1/2)=1/12 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "independent: P(A and B)=P(A)P(B)",
+    "အနည်းဆုံး တစ်ခု = 1-P(တစ်ခုမှ မဖြစ်)",
+    "တစ်ခုက အခြားကို မသက်ရောက်"
+   ],
+   "checkQuestion": {
+    "prompt": "A coin is tossed 3 times. What is the probability of at least one head?",
+    "options": [
+     "7/8",
+     "3/4",
+     "1/8",
+     "1/2"
+    ],
+    "answer": 0,
+    "explanationMm": "1-P(ခေါင်းတစ်ခုမှ မရ)=1-(1/2)³=7/8 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-82",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "probability-statistics",
+   "titleMm": "Tree diagram များ",
+   "titleEn": "Tree Diagrams",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အကိုင်းအခက် မြှောက်ခြင်း",
+     "bodyMm": "tree diagram မှာ အကိုင်းတစ်လျှောက် ဖြစ်နိုင်ခြေတွေကို မြှောက်ပြီး မတူတဲ့လမ်းကြောင်းတွေကို ပေါင်းရပါတယ်။ အဆင့်တစ်ခုစီမှာ အကိုင်းဖြစ်နိုင်ခြေ ပေါင်းလဒ်က 1 ဖြစ်ရပါမယ်။",
+     "exampleMm": "ဥပမာ- အိတ်ထဲ အနီ ၃ လုံး၊ အပြာ ၂ လုံး၊ ပြန်မထည့်ဘဲ နှစ်လုံးထုတ်ရင် နှစ်လုံးလုံး အနီရနိုင်ခြေက (3/5)(2/4)=3/10 ပါ။"
+    },
+    {
+     "headingMm": "ပြန်ထည့်/မထည့်",
+     "bodyMm": "ပြန်ထည့်ရင် ဖြစ်နိုင်ခြေ မပြောင်းဘဲ ပြန်မထည့်ရင် ဒုတိယအဆင့်မှာ ပြောင်းပါတယ်။ ပုစ္ဆာစာသားကို သေချာ ဖတ်ပါ။",
+     "exampleMm": "ဥပမာ- ပြန်ထည့်ရင် နှစ်လုံးလုံး အနီရနိုင်ခြေက (3/5)²=9/25 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "အကိုင်းတစ်လျှောက် မြှောက်၊ လမ်းကြောင်း ပေါင်း",
+    "အဆင့်တိုင်း ပေါင်းလဒ် = 1",
+    "ပြန်ထည့်/မထည့် ဂရုစိုက်ပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "A bag has 4 red and 1 blue ball. Two balls are drawn with replacement. P(both red) = ?",
+    "options": [
+     "4/5",
+     "16/25",
+     "3/5",
+     "8/25"
+    ],
+    "answer": 1,
+    "explanationMm": "(4/5)²=16/25 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-83",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "probability-statistics",
+   "titleMm": "Random variable နှင့် expected value",
+   "titleEn": "Random Variables and Expected Value",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Expected value",
+     "bodyMm": "E(X)=Σx·P(X=x) ဖြစ်ပြီး ရေရှည်ပျမ်းမျှတန်ဖိုး ဖြစ်ပါတယ်။ ဖြစ်နိုင်ခြေပေါင်းလဒ်က 1 ဖြစ်မဖြစ် အရင် စစ်ပါ။",
+     "exampleMm": "ဥပမာ- X က 0,1,2 တန်ဖိုးတွေ ဖြစ်နိုင်ခြေ 0.2,0.5,0.3 ဖြင့် ရရင် E(X)=0+0.5+0.6=1.1 ပါ။"
+    },
+    {
+     "headingMm": "Variance of X",
+     "bodyMm": "Var(X)=E(X²)-[E(X)]² ဖြစ်ပါတယ်။ အထက်ဥပမာမှာ E(X²)=0+0.5+4×0.3=1.7 ဖြစ်လို့ Var=1.7-1.21=0.49 ဖြစ်ပါတယ်။ SD က variance ရဲ့ နှစ်ထပ်ရင်း ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- အန်စာတုံး E(X)=(1+2+3+4+5+6)/6=3.5 ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "E(X)=Σx·P(X=x)",
+    "Var(X)=E(X²)-[E(X)]²",
+    "ဖြစ်နိုင်ခြေပေါင်း = 1 စစ်ပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "X takes values 1 and 3 with probabilities 0.25 and 0.75. Find E(X).",
+    "options": [
+     "3",
+     "2",
+     "2.5",
+     "1.5"
+    ],
+    "answer": 2,
+    "explanationMm": "E(X)=1×0.25+3×0.75=0.25+2.25=2.5 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-84",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "probability-statistics",
+   "titleMm": "Mean၊ median၊ mode (grouped data)",
+   "titleEn": "Mean, Median and Mode from Grouped Data",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Grouped mean ခန့်မှန်းခြင်း",
+     "bodyMm": "grouped data မှာ အတန်းအလယ်မှတ် (midpoint) ကို သုံးပြီး mean≈Σfx/Σf လို့ ခန့်မှန်းပါတယ်။ ဒါက ခန့်မှန်းချက်သာ ဖြစ်ပြီး တိကျတဲ့တန်ဖိုး မဟုတ်ပါဘူး။",
+     "exampleMm": "ဥပမာ- data 2,3,3,5,7 ရဲ့ mean က 20/5=4၊ median က 3၊ mode က 3 ပါ။"
+    },
+    {
+     "headingMm": "Median နှင့် mode class",
+     "bodyMm": "median class က cumulative frequency က စုစုပေါင်းရဲ့ တစ်ဝက်ကို ကျော်တဲ့အတန်း ဖြစ်ပါတယ်။ modal class က frequency အများဆုံးအတန်း ဖြစ်ပါတယ်။ outlier ရှိရင် median က mean ထက် ပိုကိုယ်စားပြုပါတယ်။",
+     "exampleMm": "ဥပမာ- 4,6,8,10 ရဲ့ mean က 28/4=7၊ median က (6+8)/2=7 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "grouped mean: midpoint သုံးပါ",
+    "median class: cumulative တစ်ဝက်",
+    "outlier ရှိရင် median ပိုကောင်း"
+   ],
+   "checkQuestion": {
+    "prompt": "Find the mean of 5, 8, 12, 15.",
+    "options": [
+     "11",
+     "9",
+     "12",
+     "10"
+    ],
+    "answer": 3,
+    "explanationMm": "(5+8+12+15)/4=40/4=10 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-85",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "probability-statistics",
+   "titleMm": "Quartile များနှင့် IQR",
+   "titleEn": "Quartiles and the Interquartile Range",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Quartile ရှာခြင်း",
+     "bodyMm": "data ကို အစဉ်လိုက်စီပြီး median က Q2၊ အောက်တစ်ဝက်ရဲ့ median က Q1၊ အပေါ်တစ်ဝက်ရဲ့ median က Q3 ဖြစ်ပါတယ်။ IQR=Q3-Q1 က အလယ် 50% ရဲ့ ပြန့်ကျဲမှု ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- 3,5,7,9,11,13,15 မှာ median=9၊ Q1=5၊ Q3=13 ဖြစ်လို့ IQR=8 ပါ။"
+    },
+    {
+     "headingMm": "Box plot",
+     "bodyMm": "box plot က အနိမ့်ဆုံး၊ Q1၊ median၊ Q3၊ အမြင့်ဆုံး ဆိုတဲ့ ငါးချက်ကို ပြပါတယ်။ data နှစ်စု နှိုင်းယှဉ်ရာမှာ median နဲ့ IQR နှစ်ခုလုံး ပြောရပါမယ်။ outlier က Q1-1.5IQR အောက် သို့မဟုတ် Q3+1.5IQR အထက် ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- Q1=5၊ Q3=13 ဆိုရင် outlier ကန့်သတ်က 5-12=-7 နှင့် 13+12=25 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "IQR=Q3-Q1",
+    "box plot: ငါးချက် အကျဉ်း",
+    "outlier: 1.5×IQR ကျော်လျှင်"
+   ],
+   "checkQuestion": {
+    "prompt": "A data set has Q1 = 10 and Q3 = 18. What is the IQR?",
+    "options": [
+     "8",
+     "14",
+     "4",
+     "28"
+    ],
+    "answer": 0,
+    "explanationMm": "IQR=18-10=8 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-86",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "probability-statistics",
+   "titleMm": "Variance နှင့် standard deviation",
+   "titleEn": "Variance and Standard Deviation",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "တွက်ချက်ခြင်း",
+     "bodyMm": "variance က mean ကနေ ကွာခြားချက်နှစ်ထပ်တွေရဲ့ ပျမ်းမျှ ဖြစ်ပါတယ်။ SD က variance ရဲ့ နှစ်ထပ်ရင်းဖြစ်ပြီး မူလယူနစ်နဲ့ ပြန်ရပါတယ်။ SD ကြီးရင် data ပိုပြန့်ကျဲပါတယ်။",
+     "exampleMm": "ဥပမာ- 2,4,4,6 ရဲ့ mean က 4၊ variance က (4+0+0+4)/4=2၊ SD=√2≈1.41 ပါ။"
+    },
+    {
+     "headingMm": "နှိုင်းယှဉ်ခြင်း",
+     "bodyMm": "data နှစ်စု နှိုင်းယှဉ်ရာမှာ ပျမ်းမျှနဲ့ ပြန့်ကျဲမှု နှစ်ခုလုံး ပြောပါ။ mean တူပေမယ့် SD သေးတဲ့စုက ပိုတသမတ်တည်း ဖြစ်ပါတယ်။ တန်ဖိုးအားလုံး တူရင် SD က သုည ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- 1,3 ရဲ့ mean က 2၊ variance က (1+1)/2=1၊ SD က 1 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "variance=ကွာခြားချက်နှစ်ထပ် ပျမ်းမျှ",
+    "SD=√variance",
+    "SD သေးရင် ပိုတသမတ်တည်း"
+   ],
+   "checkQuestion": {
+    "prompt": "Find the standard deviation of 5, 5, 5, 5.",
+    "options": [
+     "1",
+     "0",
+     "25",
+     "5"
+    ],
+    "answer": 1,
+    "explanationMm": "တန်ဖိုးအားလုံး mean နဲ့ တူလို့ ကွာခြားချက် သုညဖြစ်ပြီး SD=0 ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-87",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "probability-statistics",
+   "titleMm": "Cumulative frequency နှင့် percentile",
+   "titleEn": "Cumulative Frequency and Percentiles",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Cumulative frequency ဂရပ်",
+     "bodyMm": "cumulative frequency က အတန်းတစ်ခုအထိ စုစုပေါင်း frequency ဖြစ်ပါတယ်။ ဂရပ်ကနေ median (စုစုပေါင်းရဲ့ 50%)၊ quartile တွေ ဖတ်နိုင်ပါတယ်။ အမှတ်တွေက အတန်းအပေါ်ကန့်သတ်မှာ ရှိပါတယ်။",
+     "exampleMm": "ဥပမာ- ကျောင်းသား ၄၀ ဦးမှာ median က 20th တန်ဖိုး၊ Q1 က 10th၊ Q3 က 30th တန်ဖိုး ပါ။"
+    },
+    {
+     "headingMm": "Percentile",
+     "bodyMm": "p-th percentile က data ရဲ့ p% က အောက်မှာရှိတဲ့ တန်ဖိုး ဖြစ်ပါတယ်။ 75th percentile က Q3 နဲ့ တူပါတယ်။ ရာခိုင်နှုန်းအဖြစ် ပြောင်းရာမှာ cumulative ကို စုစုပေါင်းဖြင့် စားပါ။",
+     "exampleMm": "ဥပမာ- 30 ဦးမှာ 18 ဦးက 20 အောက်ဆိုရင် 18/30=60% ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "median = 50th percentile",
+    "Q3 = 75th percentile",
+    "အမှတ်က အပေါ်ကန့်သတ်မှာ"
+   ],
+   "checkQuestion": {
+    "prompt": "In a class of 40 students, the median mark is the value at cumulative frequency:",
+    "options": [
+     "40",
+     "10",
+     "20",
+     "30"
+    ],
+    "answer": 2,
+    "explanationMm": "median က စုစုပေါင်းရဲ့ တစ်ဝက် 40/2=20th တန်ဖိုး ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-88",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "probability-statistics",
+   "titleMm": "Normal distribution မိတ်ဆက်",
+   "titleEn": "Introduction to the Normal Distribution",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ခေါင်းလောင်းပုံ ကွေးမျဉ်း",
+     "bodyMm": "normal distribution က mean အကြောင်း symmetric ဖြစ်တဲ့ ခေါင်းလောင်းပုံ ဖြစ်ပါတယ်။ data ရဲ့ 68% က mean±1SD အတွင်း၊ 95% က mean±2SD အတွင်း၊ 99.7% က mean±3SD အတွင်း ရှိပါတယ်။",
+     "exampleMm": "ဥပမာ- mean 70၊ SD 10 ဆိုရင် 60-80 အတွင်း data ရဲ့ 68% ခန့် ရှိပါတယ်။"
+    },
+    {
+     "headingMm": "Z-score",
+     "bodyMm": "z=(x-mean)/SD က တန်ဖိုးတစ်ခုက mean ကနေ SD ဘယ်နှစ်ခု ကွာသလဲ ပြပါတယ်။ z အပေါင်းဆိုရင် mean အထက်၊ အနှုတ်ဆိုရင် အောက် ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- x=85၊ mean=70၊ SD=10 ဆိုရင် z=(85-70)/10=1.5 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "68-95-99.7 စည်းမျဉ်း",
+    "z=(x-mean)/SD",
+    "mean အကြောင်း symmetric"
+   ],
+   "checkQuestion": {
+    "prompt": "A test has mean 50 and SD 5. What is the z-score of a mark of 60?",
+    "options": [
+     "10",
+     "0.5",
+     "1",
+     "2"
+    ],
+    "answer": 3,
+    "explanationMm": "z=(60-50)/5=2 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-89",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "geometry",
+   "titleMm": "စက်ဝိုင်းထောင့်များ အနက်ရှိုင်း",
+   "titleEn": "Circle Angles in Depth",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ဗဟိုထောင့်နှင့် စက်ဝိုင်းပတ်ထောင့်",
+     "bodyMm": "arc တစ်ခုတည်းအပေါ် ဗဟိုမှာရှိတဲ့ ထောင့်က စက်ဝိုင်းပတ်ပေါ်မှာ ရှိတဲ့ ထောင့်ရဲ့ နှစ်ဆ ဖြစ်ပါတယ်။ တစ်ဝက်စက်ဝိုင်းထဲက ထောင့်က 90° ဖြစ်တာက ဒီသီအိုရီရဲ့ အထူးအခြေအနေပါ။ arc တူရင် စက်ဝိုင်းပတ်ထောင့်တွေ တူပါတယ်။",
+     "exampleMm": "ဥပမာ- ဗဟိုထောင့် 110° ဆိုရင် တူညီတဲ့ arc အပေါ် စက်ဝိုင်းပတ်ထောင့်က 55° ပါ။"
+    },
+    {
+     "headingMm": "Cyclic quadrilateral",
+     "bodyMm": "ထောင့်လေးခုလုံး စက်ဝိုင်းပတ်ပေါ်မှာ ရှိတဲ့ စတုဂံမှာ ဆန့်ကျင်ထောင့်တွေ ပေါင်းလဒ်က 180° ဖြစ်ပါတယ်။ အပြင်ထောင့်က ဆန့်ကျင်ဘက် အတွင်းထောင့်နဲ့ တူပါတယ်။",
+     "exampleMm": "ဥပမာ- cyclic စတုဂံမှာ ထောင့်တစ်ခု 85° ဆိုရင် ဆန့်ကျင်ထောင့်က 95° ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဗဟိုထောင့် = 2 × စက်ဝိုင်းပတ်ထောင့်",
+    "တစ်ဝက်စက်ဝိုင်းထောင့် = 90°",
+    "cyclic စတုဂံ ဆန့်ကျင်ထောင့်ပေါင်း 180°"
+   ],
+   "checkQuestion": {
+    "prompt": "A cyclic quadrilateral has one angle of 72°. What is the opposite angle?",
+    "options": [
+     "108°",
+     "18°",
+     "144°",
+     "72°"
+    ],
+    "answer": 0,
+    "explanationMm": "ဆန့်ကျင်ထောင့်ပေါင်း 180° ဖြစ်လို့ 180°-72°=108° ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-90",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "geometry",
+   "titleMm": "Tangent နှင့် alternate segment",
+   "titleEn": "Tangents and the Alternate Segment Theorem",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Tangent-radius ထောင့်မှန်",
+     "bodyMm": "ထိမှတ်မှာ tangent က radius နဲ့ ထောင့်မှန် ကျပါတယ်။ အပြင်မှတ်တစ်ခုကနေ ဆွဲတဲ့ tangent နှစ်ခုရဲ့ အလျား တူညီပါတယ်။ ဒါတွေက ပုစ္ဆာများစွာရဲ့ အစ ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- အပြင်မှတ် P ကနေ tangent နှစ်ခု PA=PB ဖြစ်ပြီး OA⊥PA ပါ။"
+    },
+    {
+     "headingMm": "Alternate segment theorem",
+     "bodyMm": "tangent နဲ့ chord ကြားထောင့်က ဆန့်ကျင်ဘက် segment ထဲက ထောင့်နဲ့ တူပါတယ်။ ပုံမှာ chord ရဲ့ နှစ်ဖက်ကို ခွဲခြားမြင်ပါ။",
+     "exampleMm": "ဥပမာ- tangent-chord ထောင့် 40° ဆိုရင် alternate segment ထဲက ထောင့်လည်း 40° ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "tangent ⊥ radius (ထိမှတ်မှာ)",
+    "အပြင်မှတ်မှ tangent နှစ်ခု တူညီသည်",
+    "alternate segment ထောင့်များ တူညီသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "From an external point, one tangent to a circle is 9 cm. The other tangent is:",
+    "options": [
+     "4.5 cm",
+     "9 cm",
+     "18 cm",
+     "Cannot tell"
+    ],
+    "answer": 1,
+    "explanationMm": "အပြင်မှတ်တစ်ခုကနေ ဆွဲတဲ့ tangent နှစ်ခု အလျား တူညီလို့ 9 cm ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-91",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "geometry",
+   "titleMm": "Intersecting chords နှင့် power of a point",
+   "titleEn": "Intersecting Chords and Power of a Point",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Chord နှစ်ခု ဆုံခြင်း",
+     "bodyMm": "စက်ဝိုင်းအတွင်း chord နှစ်ခု ဆုံရင် အပိုင်းတွေရဲ့ မြှောက်လဒ် တူညီပါတယ်။ အပိုင်းတွေ a,b နဲ့ c,d ဆိုရင် ab=cd ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- အပိုင်းတွေ 3 နဲ့ 8၊ အခြား chord အပိုင်းတစ်ခု 4 ဆိုရင် ကျန်အပိုင်းက 24/4=6 ပါ။"
+    },
+    {
+     "headingMm": "Tangent-secant",
+     "bodyMm": "အပြင်မှတ်ကနေ tangent အလျား t၊ secant အပြင်အပိုင်း a၊ စုစုပေါင်း b ဆိုရင် t²=ab ဖြစ်ပါတယ်။ ဒါက power of a point ရဲ့ ပုံစံတစ်ခု ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- အပြင်အပိုင်း 4၊ စုစုပေါင်း 9 ဆိုရင် t²=36 ဖြစ်လို့ tangent အလျား 6 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "အတွင်း: ab=cd",
+    "tangent-secant: t²=ab",
+    "မြှောက်လဒ်များ တူညီသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "Two chords intersect inside a circle with segments 2 and 6 on one chord, and 3 and x on the other. Find x.",
+    "options": [
+     "9",
+     "1",
+     "4",
+     "5"
+    ],
+    "answer": 2,
+    "explanationMm": "2×6=3x ဆိုတော့ 12=3x၊ x=4 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-92",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "geometry",
+   "titleMm": "Coordinate geometry: အကွာအဝေး၊ အလယ်မှတ်၊ gradient",
+   "titleEn": "Coordinate Geometry: Distance, Midpoint and Gradient",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အကွာအဝေးနှင့် အလယ်မှတ်",
+     "bodyMm": "မှတ် (x₁,y₁) နဲ့ (x₂,y₂) ကြား အကွာအဝေးက √[(x₂-x₁)²+(y₂-y₁)²] ဖြစ်ပါတယ်။ အလယ်မှတ်က အစိတ်အပိုင်းချင်း ပျမ်းမျှ ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- (1,2) နဲ့ (4,6) ကြား အကွာအဝေးက √(9+16)=5၊ အလယ်မှတ်က (2.5,4) ပါ။"
+    },
+    {
+     "headingMm": "Gradient",
+     "bodyMm": "gradient=(y₂-y₁)/(x₂-x₁) ဖြစ်ပြီး အပေါ်တက်မှုကို ဘေးရွေ့မှုဖြင့် စားတာပါ။ အပေါင်းဆိုရင် ညာဘက်သို့ တက်၊ အနှုတ်ဆိုရင် ကျပါတယ်။ ဒေါင်လိုက်မျဉ်းမှာ gradient မသတ်မှတ်နိုင်ပါ။",
+     "exampleMm": "ဥပမာ- (1,2) ကနေ (4,6) gradient က (6-2)/(4-1)=4/3 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "အကွာအဝေး=√[(Δx)²+(Δy)²]",
+    "အလယ်မှတ်=ပျမ်းမျှ",
+    "gradient=Δy/Δx"
+   ],
+   "checkQuestion": {
+    "prompt": "Find the distance between (0, 0) and (6, 8).",
+    "options": [
+     "48",
+     "7",
+     "14",
+     "10"
+    ],
+    "answer": 3,
+    "explanationMm": "√(36+64)=√100=10 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-93",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "geometry",
+   "titleMm": "မျဉ်းညီမျှခြင်း: parallel နှင့် perpendicular",
+   "titleEn": "Equations of Lines: Parallel and Perpendicular",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "မျဉ်းညီမျှခြင်း ပုံစံများ",
+     "bodyMm": "y=mx+c မှာ m က gradient၊ c က y-intercept ဖြစ်ပါတယ်။ မှတ်နဲ့ gradient သိရင် y-y₁=m(x-x₁) သုံးပါ။ ax+by=c ပုံစံကို y အတွက် ပြန်စီပြီး gradient ဖတ်နိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ- (2,3) ဖြတ်ပြီး gradient 2 ရှိတဲ့မျဉ်းက y-3=2(x-2)၊ y=2x-1 ပါ။"
+    },
+    {
+     "headingMm": "Parallel နှင့် perpendicular",
+     "bodyMm": "parallel မျဉ်းတွေ gradient တူညီပြီး perpendicular မျဉ်းတွေ gradient မြှောက်လဒ်က -1 ဖြစ်ပါတယ်။ gradient 2 ရဲ့ perpendicular က -1/2 ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- y=-2x+5 နဲ့ perpendicular မျဉ်းရဲ့ gradient က 1/2 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "y=mx+c: m=gradient၊ c=intercept",
+    "parallel: gradient တူ",
+    "perpendicular: မြှောက်လဒ် -1"
+   ],
+   "checkQuestion": {
+    "prompt": "What is the gradient of a line perpendicular to y = 3x + 1?",
+    "options": [
+     "-1/3",
+     "3",
+     "-3",
+     "1/3"
+    ],
+    "answer": 0,
+    "explanationMm": "gradient မြှောက်လဒ် -1 ဖြစ်ရလို့ perpendicular gradient က -1/3 ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-94",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "geometry",
+   "titleMm": "စက်ဝိုင်း ညီမျှခြင်း",
+   "titleEn": "Equation of a Circle",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ဗဟိုနှင့် အချင်းဝက်",
+     "bodyMm": "(x-a)²+(y-b)²=r² က ဗဟို (a,b)၊ အချင်းဝက် r ရှိတဲ့ စက်ဝိုင်း ဖြစ်ပါတယ်။ လက္ခဏာတွေကို သတိထားပါ၊ (x+1)² ဆိုရင် a=-1 ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- (x-3)²+(y+2)²=25 ရဲ့ ဗဟိုက (3,-2)၊ အချင်းဝက် 5 ပါ။"
+    },
+    {
+     "headingMm": "ချဲ့ထားတဲ့ ပုံစံ",
+     "bodyMm": "x²+y²+2gx+2fy+c=0 ပုံစံမှာ ဗဟိုက (-g,-f)၊ အချင်းဝက်က √(g²+f²-c) ဖြစ်ပါတယ်။ completing the square လုပ်ပြီးလည်း ဖတ်နိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ- x²+y²-6x+4y-12=0 က (x-3)²+(y+2)²=25 ဖြစ်လို့ ဗဟို (3,-2)၊ r=5 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "(x-a)²+(y-b)²=r²",
+    "ဗဟို (a,b)၊ အချင်းဝက် r",
+    "လက္ခဏာ ပြောင်းပြန် သတိထားပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Find the centre of the circle (x + 1)² + (y - 4)² = 9.",
+    "options": [
+     "(1, -4)",
+     "(-1, 4)",
+     "(1, 4)",
+     "(-1, -4)"
+    ],
+    "answer": 1,
+    "explanationMm": "(x-(-1))²+(y-4)²=3² ပုံစံဖြစ်လို့ ဗဟိုက (-1,4) ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-95",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "geometry",
+   "titleMm": "စက်ဝိုင်းအပေါ် tangent ညီမျှခြင်း",
+   "titleEn": "Tangent to a Circle at a Point",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Radius gradient မှ tangent",
+     "bodyMm": "ထိမှတ်မှာ tangent က radius နဲ့ ထောင့်မှန်ကျလို့ gradient တွေ မြှောက်လဒ် -1 ဖြစ်ပါတယ်။ ဗဟိုကနေ ထိမှတ်အထိ radius gradient အရင် ရှာပါ။",
+     "exampleMm": "ဥပမာ- x²+y²=25၊ ထိမှတ် (3,4) မှာ radius gradient က 4/3 ဖြစ်လို့ tangent gradient က -3/4 ပါ။"
+    },
+    {
+     "headingMm": "ညီမျှခြင်း ရေးခြင်း",
+     "bodyMm": "y-4=(-3/4)(x-3) ကို စီရင် 3x+4y=25 ရပါတယ်။ x²+y²=r² အတွက် ထိမှတ် (x₁,y₁) မှာ tangent က xx₁+yy₁=r² လို့ တိုက်ရိုက် ရေးနိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ- (5,0) မှာ tangent က 5x=25၊ x=5 ဆိုတဲ့ ဒေါင်လိုက်မျဉ်း ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "tangent ⊥ radius",
+    "gradient မြှောက်လဒ် -1",
+    "xx₁+yy₁=r² (ဗဟို မူလမှတ်)"
+   ],
+   "checkQuestion": {
+    "prompt": "Find the tangent to x² + y² = 25 at the point (5, 0).",
+    "options": [
+     "x + y = 5",
+     "y = 5",
+     "x = 5",
+     "y = 0"
+    ],
+    "answer": 2,
+    "explanationMm": "radius က ရေပြင်ညီဖြစ်လို့ tangent က ဒေါင်လိုက် x=5 ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-96",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "geometry",
+   "titleMm": "ဆင်တူတြိဂံများနှင့် အချိုးများ",
+   "titleEn": "Similar Triangles and Ratios",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "အလျား အချိုး",
+     "bodyMm": "ဆင်တူပုံတွေမှာ ထောင့်တွေ တူညီပြီး သက်ဆိုင်ရာဘက်တွေ အချိုးတူ ဖြစ်ပါတယ်။ scale factor k ဆိုရင် အလျားအားလုံး k ဆ ဖြစ်ပါတယ်။ သက်ဆိုင်ရာဘက်တွေကို မှန်မှန် တွဲပါ။",
+     "exampleMm": "ဥပမာ- 3-4-5 တြိဂံကို scale 2 ကြီးချဲ့ရင် 6-8-10 တြိဂံ ရပါတယ်။"
+    },
+    {
+     "headingMm": "ဧရိယာနှင့် ထုထည် အချိုး",
+     "bodyMm": "ဧရိယာက k² ဆ၊ ထုထည်က k³ ဆ ဖြစ်ပါတယ်။ အလျားအချိုး 2:3 ဆိုရင် ဧရိယာအချိုး 4:9၊ ထုထည်အချိုး 8:27 ဖြစ်ပါတယ်။ ဒါက မကြာခဏ လွဲမှားတဲ့နေရာ ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- scale factor 3 ဆိုရင် ဧရိယာ ၉ ဆ၊ ထုထည် ၂၇ ဆ ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အလျား အချိုး k",
+    "ဧရိယာ အချိုး k²",
+    "ထုထည် အချိုး k³"
+   ],
+   "checkQuestion": {
+    "prompt": "Two similar solids have lengths in ratio 1:2. What is the ratio of their volumes?",
+    "options": [
+     "1:6",
+     "1:2",
+     "1:4",
+     "1:8"
+    ],
+    "answer": 3,
+    "explanationMm": "ထုထည်အချိုးက အလျားအချိုးရဲ့ သုံးထပ်ကိန်း 1:8 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-97",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "geometry",
+   "titleMm": "Pythagoras နှင့် ထောင့်မှန်တြိဂံ trig",
+   "titleEn": "Pythagoras and Right-Angled Trigonometry",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Pythagoras theorem",
+     "bodyMm": "ထောင့်မှန်တြိဂံမှာ hypotenuse²=အခြားဘက်နှစ်ဖက် နှစ်ထပ်ပေါင်းလဒ် ဖြစ်ပါတယ်။ hypotenuse က အရှည်ဆုံးဘက် ဖြစ်ပြီး ထောင့်မှန်ရဲ့ ဆန့်ကျင်ဘက်မှာ ရှိပါတယ်။",
+     "exampleMm": "ဥပမာ- ဘက်တွေ 9 နဲ့ 12 ဆိုရင် hypotenuse က √(81+144)=√225=15 ပါ။"
+    },
+    {
+     "headingMm": "SOHCAHTOA",
+     "bodyMm": "sin=ဆန့်ကျင်/hypotenuse၊ cos=ကပ်လျက်/hypotenuse၊ tan=ဆန့်ကျင်/ကပ်လျက် ဖြစ်ပါတယ်။ သိတဲ့ဘက်နဲ့ ရှာချင်တဲ့ဘက်အလိုက် အချိုး ရွေးပါ။",
+     "exampleMm": "ဥပမာ- hypotenuse 10၊ ထောင့် 30° ဆိုရင် ဆန့်ကျင်ဘက်က 10sin30°=5 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "hypotenuse² = ဘက်နှစ်ဖက် နှစ်ထပ်ပေါင်း",
+    "SOHCAHTOA မှတ်ပါ",
+    "hypotenuse က အရှည်ဆုံးဘက်"
+   ],
+   "checkQuestion": {
+    "prompt": "A right-angled triangle has legs 6 cm and 8 cm. Find the hypotenuse.",
+    "options": [
+     "10 cm",
+     "12 cm",
+     "7 cm",
+     "14 cm"
+    ],
+    "answer": 0,
+    "explanationMm": "√(36+64)=√100=10 cm ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-98",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "geometry",
+   "titleMm": "မျက်နှာပြင်ဧရိယာနှင့် ထုထည်",
+   "titleEn": "Surface Area and Volume",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Prism နှင့် cylinder",
+     "bodyMm": "prism ထုထည်က ဖြတ်ပိုင်းဧရိယာ×အလျား ဖြစ်ပါတယ်။ cylinder အတွက် V=πr²h၊ မျက်နှာပြင်ဧရိယာ 2πr²+2πrh=2πr(r+h) ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- r=3၊ h=5 cylinder ရဲ့ V=π×9×5=45π၊ မျက်နှာပြင်ဧရိယာ=2π×3×8=48π ပါ။"
+    },
+    {
+     "headingMm": "Cone နှင့် sphere",
+     "bodyMm": "cone ထုထည်က (1/3)πr²h၊ sphere ထုထည်က (4/3)πr³၊ sphere မျက်နှာပြင်ဧရိယာ 4πr² ဖြစ်ပါတယ်။ cone မှာ slant height l=√(r²+h²) ကို မျက်နှာပြင်အတွက် သုံးပါတယ်။",
+     "exampleMm": "ဥပမာ- r=3 sphere ရဲ့ ထုထည်က (4/3)π×27=36π ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "cylinder V=πr²h",
+    "cone V=(1/3)πr²h",
+    "sphere V=(4/3)πr³"
+   ],
+   "checkQuestion": {
+    "prompt": "Find the volume of a cone with radius 3 cm and height 4 cm.",
+    "options": [
+     "24π cm³",
+     "12π cm³",
+     "36π cm³",
+     "48π cm³"
+    ],
+    "answer": 1,
+    "explanationMm": "V=(1/3)π×9×4=12π cm³ ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-99",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "geometry",
+   "titleMm": "ပြောင်းလဲမှုများ: ရွှေ့ခြင်း၊ ရောင်ပြန်၊ လှည့်ခြင်း၊ ကြီးချဲ့ခြင်း",
+   "titleEn": "Transformations: Translation, Reflection, Rotation, Enlargement",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "ပြောင်းလဲမှု ဖော်ပြခြင်း",
+     "bodyMm": "translation ကို vector ဖြင့်၊ reflection ကို ရောင်ပြန်မျဉ်းဖြင့်၊ rotation ကို ဗဟို၊ ထောင့်၊ ဦးတည်ရာဖြင့်၊ enlargement ကို ဗဟိုနဲ့ scale factor ဖြင့် ဖော်ပြရပါတယ်။ အချက်အလက် အပြည့်အစုံ ပေးရပါမယ်။",
+     "exampleMm": "ဥပမာ- (2,3) ကို y-ဝင်ရိုးမှာ ရောင်ပြန်ဟပ်ရင် (-2,3)၊ x-ဝင်ရိုးမှာ ဆိုရင် (2,-3) ရပါတယ်။"
+    },
+    {
+     "headingMm": "ဂုဏ်သတ္တိများ",
+     "bodyMm": "translation၊ reflection၊ rotation က အလျားနဲ့ ထောင့်တွေ ထိန်းသိမ်းပြီး enlargement က ထောင့်တွေ ထိန်းသိမ်းပေမယ့် အလျားတွေ scale factor အတိုင်း ပြောင်းပါတယ်။ reflection က ဦးတည်ရာအစဉ် ပြောင်းပြန် ဖြစ်စေပါတယ်။",
+     "exampleMm": "ဥပမာ- (1,2) ကို မူလမှတ်အကြောင်း 180° လှည့်ရင် (-1,-2) ရပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "rotation: ဗဟို+ထောင့်+ဦးတည်ရာ",
+    "enlargement: ဗဟို+scale factor",
+    "reflection က အစဉ် ပြောင်းပြန်ဖြစ်စေသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "The point (4, -1) is translated by the vector (-2, 3). Where does it go?",
+    "options": [
+     "(2, -4)",
+     "(-2, 2)",
+     "(2, 2)",
+     "(6, -4)"
+    ],
+    "answer": 2,
+    "explanationMm": "(4-2,-1+3)=(2,2) ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-100",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "geometry",
+   "titleMm": "Bearing၊ scale drawing နှင့် loci",
+   "titleEn": "Bearings, Scale Drawings and Loci",
+   "free": false,
+   "sections": [
+    {
+     "headingMm": "Bearing ပြန်လမ်းကြောင်း",
+     "bodyMm": "bearing က မြောက်ဘက်ကနေ နာရီလက်တံအတိုင်း တိုင်းပြီး ဂဏန်းသုံးလုံး ရေးပါတယ်။ ပြန်လမ်းကြောင်း bearing က 180° ပေါင်း သို့မဟုတ် နှုတ်ရပြီး 360° ကျော်ရင် ပြန်ချိန်ရပါတယ်။",
+     "exampleMm": "ဥပမာ- bearing 045° ရဲ့ ပြန်လမ်းကြောင်းက 045°+180°=225° ပါ။"
+    },
+    {
+     "headingMm": "Scale နှင့် loci",
+     "bodyMm": "scale 1 cm : 5 km ဆိုရင် မြေပုံပေါ် 4 cm က တကယ် 20 km ဖြစ်ပါတယ်။ မှတ်နှစ်ခုကနေ အကွာအဝေး တူညီတဲ့ loci က perpendicular bisector ဖြစ်ပြီး မျဉ်းတစ်ခုကနေ အကွာအဝေး ကိန်းသေရှိတဲ့ loci က ပြိုင်မျဉ်းတွေ ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- scale 1:50000 မှာ မြေပုံ 2 cm က တကယ် 100000 cm=1 km ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "ပြန်လမ်းကြောင်း bearing: ±180°",
+    "scale မြှောက်၍ တကယ့်အကွာအဝေး",
+    "အကွာအဝေးတူ loci = perpendicular bisector"
+   ],
+   "checkQuestion": {
+    "prompt": "On a map with scale 1 cm : 5 km, two towns are 7 cm apart. What is the real distance?",
+    "options": [
+     "7 km",
+     "25 km",
+     "12 km",
+     "35 km"
+    ],
+    "answer": 3,
+    "explanationMm": "7×5=35 km ဖြစ်ပါတယ်။"
    }
   }
  ]
