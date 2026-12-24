@@ -63,8 +63,8 @@ class S {
   );
   String get freeCore => t('Free core (ထာဝရ)', 'Free core (forever)');
   String get freeCoreDesc => t(
-    'ဘာသာတိုင်း mock ၁ စုံ + practice ၁၀ ခု + သင်ခန်းစာ ပထမ ၃ ခု + အမှားစာအုပ် အခြေခံ',
-    '1 mock + 10 practice + first 3 lessons per subject + basic wrong book',
+    'ဘာသာတိုင်း mock ၁ စုံ + practice ၁၀ ခု + သင်ခန်းစာ ပထမ ၅၀ ခု + အမှားစာအုပ် အခြေခံ',
+    '1 mock + 10 practice + first 50 lessons per subject + basic wrong book',
   );
   String get lifetimeDesc => t(
     'တစ်ခါဝယ် ထာဝရ — လစဉ်ကြေး မရှိ၊ internet မလို',
@@ -116,10 +116,11 @@ class S {
   String lessonsProgress(int done, int total) =>
       t('$done / $total ပြီးပြီ', '$done / $total completed');
   String get freeLessonsNote => t(
-    'ဘာသာတိုင်း ပထမ သင်ခန်းစာ ၃ ခု အခမဲ့ပါ။ ကျန်တာက Lifetime ဖွင့်မှ ရပါမယ်။',
-    'First 3 lessons of every subject are free. The rest need Lifetime.',
+    'ဘာသာတိုင်း ပထမ သင်ခန်းစာ ၅၀ ခု အခမဲ့ပါ။ ကျန်တာက Lifetime (Pro) ဖွင့်မှ ရပါမယ်။',
+    'First 50 lessons of every subject are free. The rest need Lifetime (Pro).',
   );
-  String get greeting => t('မင်္ဂလာပါ၊ ဆက်လေ့လာကြမယ်', 'Welcome back, keep learning');
+  String get greeting =>
+      t('မင်္ဂလာပါ၊ ဆက်လေ့လာကြမယ်', 'Welcome back, keep learning');
   String get continueLearning => t('ဆက်လေ့လာရန်', 'Continue learning');
   String get subjects => t('ဘာသာရပ်များ', 'Subjects');
   String get theme => t('အရောင်', 'Theme');

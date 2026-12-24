@@ -834,3 +834,139 @@ Future<void> showThemeSheet(
     },
   );
 }
+
+/// One Grade 12 combination option for [showCombinationSheet].
+class CombinationOption {
+  final String value;
+  final String subjectsLabel;
+  final Color color;
+  const CombinationOption(this.value, this.subjectsLabel, this.color);
+}
+
+/// Designed Grade 12 combination selector (Smith 2026-12-25): bottom
+/// sheet with rounded cards, each showing its 6 subjects, filled
+/// selected state + check. Replaces the plain dropdown menu.
+Future<void> showCombinationSheet(
+  BuildContext context, {
+  required String current,
+  required String title,
+  required List<CombinationOption> options,
+  required ValueChanged<String> onSelected,
+}) {
+  return showModalBottomSheet<void>(
+    context: context,
+    backgroundColor: Colors.transparent,
+    isScrollControlled: true,
+    builder: (sheetContext) {
+      final scheme = Theme.of(sheetContext).colorScheme;
+      return SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+          child: Container(
+            padding: const EdgeInsets.fromLTRB(20, 14, 20, 6),
+            decoration: BoxDecoration(
+              color: scheme.surfaceContainerLowest,
+              borderRadius: BorderRadius.circular(Radii.hero),
+              border: Border.all(color: scheme.outline, width: 1.5),
+            ),
+            child: SingleChildScrollView(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Center(
+                    child: Container(
+                      width: 44,
+                      height: 5,
+                      decoration: BoxDecoration(
+                        color: scheme.outline,
+                        borderRadius: BorderRadius.circular(99),
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: 16),
+                  Text(
+                    title,
+                    style: Theme.of(sheetContext).textTheme.titleLarge,
+                  ),
+                  const SizedBox(height: 16),
+                  for (final o in options)
+                    GestureDetector(
+                      behavior: HitTestBehavior.opaque,
+                      onTap: () {
+                        onSelected(o.value);
+                        Navigator.pop(sheetContext);
+                      },
+                      child: AnimatedContainer(
+                        duration: const Duration(milliseconds: 200),
+                        margin: const EdgeInsets.only(bottom: Space.listGap),
+                        padding: const EdgeInsets.all(12),
+                        decoration: BoxDecoration(
+                          color: o.value == current
+                              ? scheme.primaryContainer
+                              : scheme.surface,
+                          borderRadius: BorderRadius.circular(Radii.card),
+                          border: Border.all(
+                            color: o.value == current
+                                ? Brand.primary
+                                : scheme.outline,
+                            width: o.value == current ? 2.5 : 1.5,
+                          ),
+                        ),
+                        child: Row(
+                          children: [
+                            Medallion(
+                              icon: Icons.school_rounded,
+                              color: o.color,
+                              size: 52,
+                            ),
+                            const SizedBox(width: 14),
+                            Expanded(
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Text(
+                                    o.value,
+                                    style: Theme.of(
+                                      sheetContext,
+                                    ).textTheme.titleMedium,
+                                  ),
+                                  const SizedBox(height: 4),
+                                  Text(
+                                    o.subjectsLabel,
+                                    style: Theme.of(sheetContext)
+                                        .textTheme
+                                        .bodySmall
+                                        ?.copyWith(
+                                          color: scheme.onSurfaceVariant,
+                                        ),
+                                  ),
+                                ],
+                              ),
+                            ),
+                            const SizedBox(width: 12),
+                            if (o.value == current)
+                              const Icon(
+                                Icons.check_circle_rounded,
+                                color: Brand.primary,
+                                size: 30,
+                              )
+                            else
+                              Icon(
+                                Icons.circle_outlined,
+                                color: scheme.onSurfaceVariant,
+                                size: 30,
+                              ),
+                          ],
+                        ),
+                      ),
+                    ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      );
+    },
+  );
+}

@@ -356,16 +356,28 @@ class HomeScreen extends StatelessWidget {
           '${s.combination}:',
           style: Theme.of(context).textTheme.titleSmall,
         ),
-        DropdownButton<String>(
-          value: state.combination,
-          items: g12Combinations.keys
-              .map((c) => DropdownMenuItem(value: c, child: Text(c)))
-              .toList(),
-          onChanged: (v) {
-            if (v == null) return;
-            state.combination = v;
-            state.save();
-          },
+        OutlinedButton.icon(
+          onPressed: () => showCombinationSheet(
+            context,
+            current: state.combination,
+            title: s.combination,
+            options: [
+              for (final e in g12Combinations.entries)
+                CombinationOption(
+                  e.key,
+                  e.value
+                      .map((id) => g12Subjects[id]?.name(state.langMm) ?? id)
+                      .join(' · '),
+                  subjectColor(e.value.last),
+                ),
+            ],
+            onSelected: (v) {
+              state.combination = v;
+              state.save();
+            },
+          ),
+          icon: const Icon(Icons.school_rounded),
+          label: Text(state.combination),
         ),
         if (estimate != null)
           HudChip(

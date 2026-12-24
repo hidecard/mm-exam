@@ -51,7 +51,7 @@ library;
 
 import 'models.dart';
 
-const freeLessonLimit = 3; // free lessons per subject
+const freeLessonLimit = 50; // free lessons per subject
 
 class LessonSection {
   final String heading, headingMm, body, bodyMm;
