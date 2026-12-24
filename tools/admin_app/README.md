@@ -4,6 +4,19 @@ Smith's offline admin app for issuing **1 device = 1 key** Mm Exam Pro
 licence keys. Android / Windows / macOS / Linux / Web (Flutter).
 No server, no account, no internet needed.
 
+## PIN lock (v1.1.0)
+
+- First launch: set a **4-6 digit PIN** (entered twice). Only a salted,
+  iterated SHA-512 hash is stored (`mm_exam_admin_pin.json`) — never the PIN.
+- The app locks on every launch, after **2 minutes in the background**, and
+  with the **Lock** button (app bar / Settings). Locking also clears the
+  loaded seed from memory. Seed and sales screens are unreachable while locked.
+- Wrong PINs add a growing wait (1s, 2s, 4s … max 30s after 3 failures).
+- Change the PIN in **ဆက်တင် (Settings)** with the current PIN.
+- **Forgotten PIN cannot be recovered.** The only way back is clearing app
+  data / uninstalling, which **deletes the stored seed and the sales log**.
+  Keep the seed offline backup and export CSV regularly (below).
+
 ## Workflow
 
 1. Buyer opens Mm Exam -> **Lifetime ဖွင့်ရန်**, copies their **Device code**
@@ -12,8 +25,11 @@ No server, no account, no internet needed.
    (GED / Grade 12 / ALL), pastes the Device code, buyer name + note,
    taps **Key ထုတ်ပါ**, copies the key and sends it back.
 3. Buyer pastes the key into Mm Exam. It unlocks **only on that device**.
-4. Every issued key is saved in the **မှတ်တမ်း (Sales)** tab with search;
-   export the log as CSV (copy) for backup.
+4. Every issued key is saved in the **မှတ်တမ်း (Sales)** tab with search.
+   **CSV file သိမ်း** writes `mm-exam-sales-YYYYMMDD.csv` into the app
+   documents folder and shows the full path; **CSV copy** copies the same
+   CSV; **CSV import** restores a log by pasting CSV content (duplicates
+   by serial+key are skipped).
 
 Reinstalling Mm Exam or clearing its data creates a **new Device code** —
 check the sales log, then issue a fresh key for the new code.
@@ -47,7 +63,10 @@ CI builds can be added later (same Flutter 3.35.7 pin as the main app).
 
 ## Honest limits
 
-- Sales log + stored seed live in app-private storage; uninstalling the
-  admin app deletes them — export CSV regularly and keep the seed backup.
+- Sales log + stored seed + PIN hash live in app-private storage;
+  uninstalling / clearing data deletes them — export the CSV file after
+  every sale day and keep the seed backup offline.
+- CSV export saves into app documents (path shown in-app); there is no
+  share-sheet plugin — copy the file/path or use CSV copy to move it.
 - Offline keys cannot be revoked per-buyer; the sales log is the record
   for re-issues.
