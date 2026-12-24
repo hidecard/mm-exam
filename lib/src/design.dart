@@ -18,6 +18,9 @@ import 'package:flutter/material.dart';
 
 abstract final class Space {
   static const xs = 4.0, sm = 8.0, md = 16.0, lg = 24.0, xl = 32.0;
+
+  /// Vertical gap between stacked cards (Smith 2026-12-24: cards touching).
+  static const listGap = 14.0;
 }
 
 abstract final class Radii {
@@ -187,7 +190,7 @@ ThemeData mmTheme(Brightness brightness) {
     cardTheme: CardThemeData(
       elevation: 0,
       color: scheme.surface,
-      margin: EdgeInsets.zero,
+      margin: const EdgeInsets.only(bottom: Space.listGap),
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(Radii.card),
         side: BorderSide(color: scheme.outline, width: 1.5),
@@ -542,4 +545,292 @@ class SectionHeader extends StatelessWidget {
       ],
     );
   }
+}
+
+/// Floating rounded pill bottom navigation (Smith 2026-12-24).
+/// Selected item = filled pill (icon+label), unselected = icon+small
+/// label, badge dot supported, safe-area aware, light/dark via scheme.
+class FloatingNavItem {
+  final IconData icon;
+  final IconData selectedIcon;
+  final String label;
+  final int badge;
+  const FloatingNavItem({
+    required this.icon,
+    required this.selectedIcon,
+    required this.label,
+    this.badge = 0,
+  });
+}
+
+class FloatingNav extends StatelessWidget {
+  final int selectedIndex;
+  final ValueChanged<int> onSelected;
+  final List<FloatingNavItem> items;
+  const FloatingNav({
+    super.key,
+    required this.selectedIndex,
+    required this.onSelected,
+    required this.items,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    return SafeArea(
+      top: false,
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
+        child: Container(
+          padding: const EdgeInsets.all(6),
+          decoration: BoxDecoration(
+            color: scheme.surface,
+            borderRadius: BorderRadius.circular(Radii.pill),
+            border: Border.all(color: scheme.outline, width: 1.5),
+            boxShadow: [
+              BoxShadow(
+                color: Colors.black.withValues(alpha: dark ? 0.45 : 0.14),
+                blurRadius: 24,
+                offset: const Offset(0, 10),
+              ),
+            ],
+          ),
+          child: Row(
+            children: [
+              for (var i = 0; i < items.length; i++)
+                Expanded(child: _item(context, i)),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _item(BuildContext context, int i) {
+    final scheme = Theme.of(context).colorScheme;
+    final item = items[i];
+    final selected = i == selectedIndex;
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTap: () => onSelected(i),
+      child: AnimatedContainer(
+        duration: const Duration(milliseconds: 220),
+        curve: Curves.easeOutCubic,
+        padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 4),
+        decoration: BoxDecoration(
+          color: selected ? Brand.primary : Colors.transparent,
+          borderRadius: BorderRadius.circular(Radii.pill),
+          boxShadow: selected
+              ? [
+                  BoxShadow(
+                    color: Brand.primaryDeep,
+                    offset: const Offset(0, 3),
+                  ),
+                ]
+              : null,
+        ),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Badge(
+              isLabelVisible: item.badge > 0,
+              label: Text('${item.badge}'),
+              child: Icon(
+                selected ? item.selectedIcon : item.icon,
+                size: 24,
+                color: selected ? Colors.white : scheme.onSurfaceVariant,
+              ),
+            ),
+            const SizedBox(height: 2),
+            Text(
+              item.label,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: TextStyle(
+                fontFamily: 'NotoSansMyanmar',
+                fontSize: selected ? 12.5 : 11.5,
+                fontWeight: FontWeight.w800,
+                color: selected ? Colors.white : scheme.onSurfaceVariant,
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Designed theme selector bottom sheet (Smith 2026-12-24): rounded card
+/// options with icon medallions, mini preview swatches, filled selected
+/// state + check. Values: system/light/dark.
+Future<void> showThemeSheet(
+  BuildContext context, {
+  required String current,
+  required String title,
+  required String systemLabel,
+  required String lightLabel,
+  required String darkLabel,
+  required ValueChanged<String> onSelected,
+}) {
+  return showModalBottomSheet<void>(
+    context: context,
+    backgroundColor: Colors.transparent,
+    builder: (sheetContext) {
+      final scheme = Theme.of(sheetContext).colorScheme;
+      Widget option(
+        String value,
+        String label,
+        IconData icon,
+        Color color,
+        Color bg,
+        Color surface,
+        Color ink,
+      ) {
+        final selected = value == current;
+        return GestureDetector(
+          behavior: HitTestBehavior.opaque,
+          onTap: () {
+            onSelected(value);
+            Navigator.pop(sheetContext);
+          },
+          child: AnimatedContainer(
+            duration: const Duration(milliseconds: 200),
+            margin: const EdgeInsets.only(bottom: Space.listGap),
+            padding: const EdgeInsets.all(12),
+            decoration: BoxDecoration(
+              color: selected ? scheme.primaryContainer : scheme.surface,
+              borderRadius: BorderRadius.circular(Radii.card),
+              border: Border.all(
+                color: selected ? Brand.primary : scheme.outline,
+                width: selected ? 2.5 : 1.5,
+              ),
+            ),
+            child: Row(
+              children: [
+                Medallion(icon: icon, color: color, size: 52),
+                const SizedBox(width: 14),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        label,
+                        style: Theme.of(sheetContext).textTheme.titleMedium,
+                      ),
+                      const SizedBox(height: 8),
+                      // Mini preview swatch: bg + surface card + ink line.
+                      Container(
+                        height: 26,
+                        padding: const EdgeInsets.all(5),
+                        decoration: BoxDecoration(
+                          color: bg,
+                          borderRadius: BorderRadius.circular(10),
+                          border: Border.all(color: scheme.outline),
+                        ),
+                        child: Container(
+                          decoration: BoxDecoration(
+                            color: surface,
+                            borderRadius: BorderRadius.circular(7),
+                          ),
+                          alignment: Alignment.centerLeft,
+                          padding: const EdgeInsets.symmetric(horizontal: 8),
+                          child: Container(
+                            width: 44,
+                            height: 6,
+                            decoration: BoxDecoration(
+                              color: ink,
+                              borderRadius: BorderRadius.circular(99),
+                            ),
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(width: 12),
+                if (selected)
+                  const Icon(
+                    Icons.check_circle_rounded,
+                    color: Brand.primary,
+                    size: 30,
+                  )
+                else
+                  Icon(
+                    Icons.circle_outlined,
+                    color: scheme.onSurfaceVariant,
+                    size: 30,
+                  ),
+              ],
+            ),
+          ),
+        );
+      }
+
+      return SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+          child: Container(
+            padding: const EdgeInsets.fromLTRB(20, 14, 20, 6),
+            decoration: BoxDecoration(
+              color: scheme.surfaceContainerLowest,
+              borderRadius: BorderRadius.circular(Radii.hero),
+              border: Border.all(color: scheme.outline, width: 1.5),
+            ),
+            child: SingleChildScrollView(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Center(
+                    child: Container(
+                      width: 44,
+                      height: 5,
+                      decoration: BoxDecoration(
+                        color: scheme.outline,
+                        borderRadius: BorderRadius.circular(99),
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: 16),
+                  Text(
+                    title,
+                    style: Theme.of(sheetContext).textTheme.titleLarge,
+                  ),
+                  const SizedBox(height: 16),
+                  option(
+                    'system',
+                    systemLabel,
+                    Icons.brightness_auto_rounded,
+                    Brand.indigo,
+                    Brand.lightBg,
+                    Brand.darkSurface,
+                    Brand.gold,
+                  ),
+                  option(
+                    'light',
+                    lightLabel,
+                    Icons.light_mode_rounded,
+                    Brand.xp,
+                    Brand.lightBg,
+                    Brand.lightSurface,
+                    Brand.lightInk,
+                  ),
+                  option(
+                    'dark',
+                    darkLabel,
+                    Icons.dark_mode_rounded,
+                    Brand.indigo,
+                    Brand.darkBg,
+                    Brand.darkSurface,
+                    Brand.darkInk,
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      );
+    },
+  );
 }

@@ -172,6 +172,15 @@ class S {
     'Copy as text to send to a teacher or parent',
   );
   String get copyReport => t('Report ကူးရန်', 'Copy report');
+  String get buyProContact => t(
+    'Pro ဝယ်ရန် ဆက်သွယ်ပါ — Telegram @hidecard1',
+    'Buy Pro — contact on Telegram @hidecard1',
+  );
+  String get buyProSteps => t(
+    '1) Device code ကို @hidecard1 သို့ ပို့ပါ\n2) ငွေလွှဲပါ\n3) Key ရပြီး ဒီနေရာမှာ ထည့်ဖွင့်ပါ',
+    '1) Send your Device code to @hidecard1\n2) Make payment\n3) Receive your key and enter it here',
+  );
+  String get copyTelegram => t('Telegram ကူးရန်', 'Copy Telegram');
   String get proLockedDesc => t(
     'ဒီ feature က Lifetime ဖွင့်မှ ရပါမယ်။ Free core က အမြဲ အခမဲ့ပါ။',
     'This feature needs Lifetime. Free core stays free forever.',

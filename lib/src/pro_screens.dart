@@ -20,7 +20,7 @@ Widget proLockedCard(BuildContext context, AppState state, String title) {
     child: ListTile(
       leading: const Icon(Icons.lock_outline),
       title: Text(title),
-      subtitle: Text(s.proLockedDesc),
+      subtitle: Text('${s.proLockedDesc}\n${s.buyProContact}'),
       trailing: FilledButton(
         onPressed: () => Navigator.push(
           context,
