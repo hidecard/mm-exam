@@ -1,0 +1,201 @@
+/// Ed25519 signed, DEVICE-BOUND licence keys (1 device = 1 key, v2).
+///
+/// Key format:
+///   `MMEXAM-<GED|G12|ALL>-<SERIAL8>-<DEV8>-<base32 signature, grouped by 4>`
+/// DEV8 is the first 8 base32 chars of SHA-512(device code); the signature
+/// is Ed25519 over the UTF-8 message
+///   `"MMEXAM|v2|<GED|G12|ALL>|<SERIAL8>|<sha512(device code) hex, 32 chars>"`
+/// made with Smith's private seed (offline only, never in this repo/app).
+/// The app shows a stable Device code (persisted random ID — reinstalling
+/// the app generates a NEW code, so a key must be re-issued after reinstall;
+/// no hardware fingerprinting). Buyer sends the Device code to Smith, who
+/// issues a key bound to it; the key verifies only on that device.
+///
+/// Old unbound v1 keys (incl. the one ALL test key issued 2026-12-24, none
+/// sold) no longer verify. An invalid / tampered / wrong-device key keeps
+/// the user on free core, data untouched. See docs/LICENCE.md.
+library;
+
+import 'dart:convert' show utf8;
+
+import 'ed25519.dart';
+import 'sha512.dart';
+
+enum LicenceScope { none, ged, grade12, all }
+
+/// Mm Exam licence public key (Ed25519, 32 bytes hex).
+/// Generated 2026-12-24; private seed held by Smith outside this repo.
+const licencePublicKeyHex =
+    '67a908226ecd4f0dfac1996e89cd24d7a95be8c3b527bafbb3f86306e88cb044';
+
+const _base32Alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ234567';
+
+String _scopeTag(LicenceScope scope) => switch (scope) {
+  LicenceScope.ged => 'GED',
+  LicenceScope.grade12 => 'G12',
+  LicenceScope.all => 'ALL',
+  LicenceScope.none => 'NON',
+};
+
+LicenceScope _scopeFromTag(String tag) => switch (tag) {
+  'GED' => LicenceScope.ged,
+  'G12' => LicenceScope.grade12,
+  'ALL' => LicenceScope.all,
+  _ => LicenceScope.none,
+};
+
+/// Normalizes a Device code for hashing: uppercase, alphanumerics only,
+/// so dashes/spaces/case typed by the buyer do not matter.
+String normalizeDeviceCode(String code) =>
+    code.toUpperCase().replaceAll(RegExp(r'[^A-Z0-9]'), '');
+
+/// Formats raw device bytes as a copyable Device code, e.g.
+/// `K7XF-H5CO-KCUW-UIQP` (10 bytes -> 16 base32 chars, grouped by 4).
+String formatDeviceCode(List<int> bytes) {
+  final encoded = base32Encode(bytes);
+  return [
+    for (var i = 0; i < encoded.length; i += 4)
+      encoded.substring(i, i + 4 > encoded.length ? encoded.length : i + 4),
+  ].join('-');
+}
+
+bool isValidDeviceCode(String code) {
+  final clean = normalizeDeviceCode(code);
+  return clean.length >= 12 &&
+      clean.length <= 32 &&
+      base32Decode(clean) != null;
+}
+
+/// First 16 bytes of SHA-512(device code), hex — bound into the signature.
+String deviceCodeHash(String deviceCode) => hexEncode(
+  sha512(utf8.encode(normalizeDeviceCode(deviceCode))).sublist(0, 16),
+);
+
+/// Short device tag embedded in the key text (first 8 base32 chars of
+/// SHA-512(device code)) so a wrong-device key can be reported clearly.
+String deviceTag(String deviceCode) => base32Encode(
+  sha512(utf8.encode(normalizeDeviceCode(deviceCode))),
+).substring(0, 8);
+
+List<int> _licenceMessage(String tag, String serial, String deviceCode) =>
+    utf8.encode('MMEXAM|v2|$tag|$serial|${deviceCodeHash(deviceCode)}');
+
+String base32Encode(List<int> bytes) {
+  final out = StringBuffer();
+  var buffer = 0, bits = 0;
+  for (final byte in bytes) {
+    buffer = (buffer << 8) | byte;
+    bits += 8;
+    while (bits >= 5) {
+      bits -= 5;
+      out.write(_base32Alphabet[(buffer >> bits) & 31]);
+    }
+  }
+  if (bits > 0) out.write(_base32Alphabet[(buffer << (5 - bits)) & 31]);
+  return out.toString();
+}
+
+/// Returns null on any invalid character / impossible length.
+List<int>? base32Decode(String text) {
+  final out = <int>[];
+  var buffer = 0, bits = 0;
+  for (final unit in text.codeUnits) {
+    final value = _base32Alphabet.indexOf(String.fromCharCode(unit));
+    if (value < 0) return null;
+    buffer = (buffer << 5) | value;
+    bits += 5;
+    if (bits >= 8) {
+      bits -= 8;
+      out.add((buffer >> bits) & 0xff);
+    }
+  }
+  return out;
+}
+
+List<int> hexDecode(String hex) => [
+  for (var i = 0; i + 1 < hex.length; i += 2)
+    int.parse(hex.substring(i, i + 2), radix: 16),
+];
+
+String hexEncode(List<int> bytes) =>
+    bytes.map((b) => b.toRadixString(16).padLeft(2, '0')).join();
+
+/// Builds a signed, device-bound licence key. [seed] is Smith's private
+/// 32-byte seed — this runs in the offline issuing tool (and tests),
+/// never in the app UI.
+String buildLicenceKey(
+  LicenceScope scope,
+  String serial,
+  List<int> seed, {
+  required String deviceCode,
+}) {
+  final tag = _scopeTag(scope);
+  final cleanSerial = serial.trim().toUpperCase();
+  final signature = ed25519Sign(
+    seed,
+    _licenceMessage(tag, cleanSerial, deviceCode),
+  );
+  final encoded = base32Encode(signature);
+  final groups = <String>[
+    for (var i = 0; i < encoded.length; i += 4)
+      encoded.substring(i, i + 4 > encoded.length ? encoded.length : i + 4),
+  ];
+  return 'MMEXAM-$tag-$cleanSerial-${deviceTag(deviceCode)}-${groups.join('-')}';
+}
+
+enum LicenceVerdict { valid, invalid, wrongDevice }
+
+class LicenceCheck {
+  final LicenceScope scope;
+  final LicenceVerdict verdict;
+  const LicenceCheck(this.scope, this.verdict);
+  bool get ok => verdict == LicenceVerdict.valid;
+}
+
+/// Verify against an explicit public key (tests / key rotation) for the
+/// device identified by [deviceCode].
+LicenceCheck checkLicenceKeyWith(
+  String key,
+  List<int> publicKey, {
+  required String deviceCode,
+}) {
+  const invalid = LicenceCheck(LicenceScope.none, LicenceVerdict.invalid);
+  final cleaned = key.trim().toUpperCase().replaceAll(RegExp(r'\s+'), '');
+  final parts = cleaned.split('-');
+  if (parts.length < 5 || parts[0] != 'MMEXAM') return invalid;
+  final scope = _scopeFromTag(parts[1]);
+  if (scope == LicenceScope.none) return invalid;
+  final serial = parts[2];
+  if (!RegExp(r'^[A-Z0-9]{4,16}$').hasMatch(serial)) return invalid;
+  final tag = parts[3];
+  // Old unbound v1 keys have a 4-char signature group here, not DEV8.
+  if (tag.length != 8) return invalid;
+  if (tag != deviceTag(deviceCode)) {
+    return const LicenceCheck(LicenceScope.none, LicenceVerdict.wrongDevice);
+  }
+  final signature = base32Decode(parts.sublist(4).join());
+  if (signature == null || signature.length != 64) return invalid;
+  final ok = ed25519Verify(
+    publicKey,
+    _licenceMessage(parts[1], serial, deviceCode),
+    signature,
+  );
+  return ok ? LicenceCheck(scope, LicenceVerdict.valid) : invalid;
+}
+
+/// Verify against the embedded Mm Exam public key for this device.
+LicenceCheck checkLicenceKey(String key, {required String deviceCode}) =>
+    checkLicenceKeyWith(
+      key,
+      hexDecode(licencePublicKeyHex),
+      deviceCode: deviceCode,
+    );
+
+/// Convenience scope-only verify (none unless valid for this device).
+LicenceScope verifyLicenceKey(String key, {required String deviceCode}) =>
+    checkLicenceKey(key, deviceCode: deviceCode).scope;
+
+bool scopeUnlocks(LicenceScope scope, String track) =>
+    scope == LicenceScope.all ||
+    (scope == LicenceScope.ged && track == 'ged') ||
+    (scope == LicenceScope.grade12 && track == 'grade12');
