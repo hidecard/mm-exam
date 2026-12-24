@@ -7,6 +7,7 @@ library;
 
 import 'package:flutter/material.dart';
 
+import 'src/lessons_screens.dart';
 import 'src/screens.dart';
 import 'src/store.dart';
 
@@ -26,10 +27,13 @@ class MmExamApp extends StatelessWidget {
   Widget build(BuildContext context) {
     const seed = Color(0xFF1565C0);
     ThemeData theme(Brightness brightness) => ThemeData(
-          colorScheme: ColorScheme.fromSeed(seedColor: seed, brightness: brightness),
-          fontFamily: 'NotoSansMyanmar',
-          useMaterial3: true,
-        );
+      colorScheme: ColorScheme.fromSeed(
+        seedColor: seed,
+        brightness: brightness,
+      ),
+      fontFamily: 'NotoSansMyanmar',
+      useMaterial3: true,
+    );
     return MaterialApp(
       title: 'Mm Exam',
       debugShowCheckedModeBanner: false,
@@ -48,7 +52,10 @@ class MmExamApp extends StatelessWidget {
                     children: [
                       const Icon(Icons.school, size: 64, color: seed),
                       const SizedBox(height: 16),
-                      Text('Mm Exam', style: Theme.of(context).textTheme.headlineMedium),
+                      Text(
+                        'Mm Exam',
+                        style: Theme.of(context).textTheme.headlineMedium,
+                      ),
                       const SizedBox(height: 16),
                       const CircularProgressIndicator(),
                     ],
@@ -76,6 +83,7 @@ class _ShellScreenState extends State<ShellScreen> {
     final s = state.s;
     final tabs = <Widget>[
       HomeScreen(state: state),
+      LessonsHomeScreen(state: state, embedded: true),
       WrongBookScreen(state: state),
       StudyPlanScreen(state: state),
     ];
@@ -95,13 +103,9 @@ class _ShellScreenState extends State<ShellScreen> {
             visualDensity: VisualDensity.compact,
             tooltip: s.licence,
             onPressed: () => Navigator.push(
-                context, MaterialPageRoute(builder: (_) => LicenceScreen(state: state))),
-          ),
-          IconButton(
-            icon: const Icon(Icons.backup_outlined),
-            visualDensity: VisualDensity.compact,
-            tooltip: s.backup,
-            onPressed: () => showBackupDialog(context, state),
+              context,
+              MaterialPageRoute(builder: (_) => LicenceScreen(state: state)),
+            ),
           ),
         ],
       ),
@@ -113,7 +117,14 @@ class _ShellScreenState extends State<ShellScreen> {
         selectedIndex: _tab,
         onDestinationSelected: (i) => setState(() => _tab = i),
         destinations: [
-          NavigationDestination(icon: const Icon(Icons.home_outlined), label: s.home),
+          NavigationDestination(
+            icon: const Icon(Icons.home_outlined),
+            label: s.home,
+          ),
+          NavigationDestination(
+            icon: const Icon(Icons.menu_book_outlined),
+            label: s.lessons,
+          ),
           NavigationDestination(
             icon: Badge(
               isLabelVisible: state.dueWrong.isNotEmpty,
@@ -123,7 +134,9 @@ class _ShellScreenState extends State<ShellScreen> {
             label: s.t('အမှား', 'Wrong'),
           ),
           NavigationDestination(
-              icon: const Icon(Icons.calendar_month_outlined), label: s.t('အစီအစဉ်', 'Plan')),
+            icon: const Icon(Icons.calendar_month_outlined),
+            label: s.t('အစီအစဉ်', 'Plan'),
+          ),
         ],
       ),
     );
