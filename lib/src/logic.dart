@@ -1,9 +1,12 @@
-/// Pure logic: answer checking, scoring, spaced repetition, licence
-/// placeholder verification, calculator. All unit-tested in test/.
+/// Pure logic: answer checking, scoring, spaced repetition, calculator.
+/// Licence (Ed25519) lives in licence.dart and is re-exported here.
+/// All unit-tested in test/.
 library;
 
 import 'dart:math' as math;
 import 'models.dart';
+
+export 'licence.dart';
 
 // ---------------------------------------------------------------------------
 // Answer checking. Returns a fraction 0..1 (partial credit where sensible).
@@ -36,7 +39,9 @@ bool fillBlankMatches(Question q, String user) {
 bool numericMatches(Question q, dynamic user) {
   final expected = (q.answer as num?)?.toDouble();
   if (expected == null) return false;
-  final got = user is num ? user.toDouble() : double.tryParse(user.toString().replaceAll(',', ''));
+  final got = user is num
+      ? user.toDouble()
+      : double.tryParse(user.toString().replaceAll(',', ''));
   if (got == null) return false;
   final tol = q.tolerance ?? 0.001;
   return (got - expected).abs() <= tol;
@@ -50,10 +55,18 @@ double checkAnswer(Question q, dynamic user) {
     case 'true_false':
       var expected = q.answer;
       if (expected is bool) expected = expected ? 0 : 1;
-      return (user is num && expected is num && user.toInt() == expected.toInt()) ? 1 : 0;
+      return (user is num &&
+              expected is num &&
+              user.toInt() == expected.toInt())
+          ? 1
+          : 0;
     case 'mcq_multi':
-      final expected = ((q.answer as List?) ?? const []).map((e) => (e as num).toInt()).toSet();
-      final got = (user is List) ? user.map((e) => (e as num).toInt()).toSet() : <int>{};
+      final expected = ((q.answer as List?) ?? const [])
+          .map((e) => (e as num).toInt())
+          .toSet();
+      final got = (user is List)
+          ? user.map((e) => (e as num).toInt()).toSet()
+          : <int>{};
       if (expected.isEmpty) return 0;
       final hits = got.intersection(expected).length;
       final misses = got.difference(expected).length;
@@ -70,8 +83,12 @@ double checkAnswer(Question q, dynamic user) {
       }
       return correct / q.pairs.length;
     case 'ordering':
-      final expected = ((q.answer as List?) ?? const []).map((e) => (e as num).toInt()).toList();
-      final got = (user is List) ? user.map((e) => (e as num).toInt()).toList() : <int>[];
+      final expected = ((q.answer as List?) ?? const [])
+          .map((e) => (e as num).toInt())
+          .toList();
+      final got = (user is List)
+          ? user.map((e) => (e as num).toInt()).toList()
+          : <int>[];
       if (expected.isEmpty || got.length != expected.length) return 0;
       var correct = 0;
       for (var i = 0; i < expected.length; i++) {
@@ -94,7 +111,8 @@ bool isAnswered(Question q, dynamic user) {
   if (user is String) return user.trim().isNotEmpty;
   if (user is List) return user.isNotEmpty;
   if (user is Map) {
-    if (q.type == 'written') return (user['text']?.toString().trim().isNotEmpty ?? false);
+    if (q.type == 'written')
+      return (user['text']?.toString().trim().isNotEmpty ?? false);
     return user.isNotEmpty;
   }
   return true;
@@ -111,14 +129,20 @@ class ScoreResult {
   double get fraction => total == 0 ? 0 : earned / total;
 }
 
-ScoreResult scoreQuestions(List<Question> questions, Map<String, dynamic> answers) {
+ScoreResult scoreQuestions(
+  List<Question> questions,
+  Map<String, dynamic> answers,
+) {
   var earned = 0.0, total = 0.0;
   final byTopic = <String, List<double>>{};
   for (final q in questions) {
     final e = checkAnswer(q, answers[q.id]) * q.marks;
     earned += e;
     total += q.marks;
-    final t = byTopic.putIfAbsent(q.topic.isEmpty ? q.chapterId : q.topic, () => [0, 0]);
+    final t = byTopic.putIfAbsent(
+      q.topic.isEmpty ? q.chapterId : q.topic,
+      () => [0, 0],
+    );
     t[0] += e;
     t[1] += q.marks;
   }
@@ -138,11 +162,17 @@ int g12SubjectMarks(double fraction) => (fraction.clamp(0, 1) * 100).round();
 
 /// Weakest topics first (accuracy ascending), at most [count].
 List<MapEntry<String, double>> weakTopics(ScoreResult r, {int count = 3}) {
-  final entries = r.byTopic.entries
-      .map((e) => MapEntry(e.key, e.value[1] == 0 ? 1.0 : e.value[0] / e.value[1]))
-      .where((e) => e.value < 1.0)
-      .toList()
-    ..sort((a, b) => a.value.compareTo(b.value));
+  final entries =
+      r.byTopic.entries
+          .map(
+            (e) => MapEntry(
+              e.key,
+              e.value[1] == 0 ? 1.0 : e.value[0] / e.value[1],
+            ),
+          )
+          .where((e) => e.value < 1.0)
+          .toList()
+        ..sort((a, b) => a.value.compareTo(b.value));
   return entries.take(count).toList();
 }
 
@@ -157,32 +187,53 @@ class WrongEntry {
   int stage; // index into srsIntervalsDays; >= length means mastered
   int wrongCount;
   DateTime due;
-  WrongEntry(this.packId, this.questionId, this.stage, this.wrongCount, this.due);
+  WrongEntry(
+    this.packId,
+    this.questionId,
+    this.stage,
+    this.wrongCount,
+    this.due,
+  );
 
   bool get mastered => stage >= srsIntervalsDays.length;
   bool dueOn(DateTime day) =>
-      !mastered && !DateTime(due.year, due.month, due.day).isAfter(DateTime(day.year, day.month, day.day));
+      !mastered &&
+      !DateTime(
+        due.year,
+        due.month,
+        due.day,
+      ).isAfter(DateTime(day.year, day.month, day.day));
 
   Map<String, dynamic> toJson() => {
-        'packId': packId,
-        'questionId': questionId,
-        'stage': stage,
-        'wrongCount': wrongCount,
-        'due': due.toIso8601String(),
-      };
+    'packId': packId,
+    'questionId': questionId,
+    'stage': stage,
+    'wrongCount': wrongCount,
+    'due': due.toIso8601String(),
+  };
   factory WrongEntry.fromJson(Map<String, dynamic> j) => WrongEntry(
-        j['packId'] as String,
-        j['questionId'] as String,
-        (j['stage'] as num).toInt(),
-        (j['wrongCount'] as num).toInt(),
-        DateTime.parse(j['due'] as String),
-      );
+    j['packId'] as String,
+    j['questionId'] as String,
+    (j['stage'] as num).toInt(),
+    (j['wrongCount'] as num).toInt(),
+    DateTime.parse(j['due'] as String),
+  );
 }
 
 /// A question answered wrong (re)enters at stage 0, due tomorrow.
-WrongEntry srsOnWrong(String packId, String questionId, DateTime now, {WrongEntry? existing}) {
-  return WrongEntry(packId, questionId, 0, (existing?.wrongCount ?? 0) + 1,
-      now.add(Duration(days: srsIntervalsDays[0])));
+WrongEntry srsOnWrong(
+  String packId,
+  String questionId,
+  DateTime now, {
+  WrongEntry? existing,
+}) {
+  return WrongEntry(
+    packId,
+    questionId,
+    0,
+    (existing?.wrongCount ?? 0) + 1,
+    now.add(Duration(days: srsIntervalsDays[0])),
+  );
 }
 
 /// A correct review advances one stage; after the 14-day stage it is mastered.
@@ -194,58 +245,6 @@ WrongEntry srsOnCorrect(WrongEntry e, DateTime now) {
   return WrongEntry(e.packId, e.questionId, next, e.wrongCount, due);
 }
 
-// ---------------------------------------------------------------------------
-// Licence — PLACEHOLDER verifier.
-// TODO(production): replace with Ed25519 signed licence keys (same approach
-// as DB Studio: private key held offline by Smith, public key in app,
-// no phone-home). The checksum below is NOT secure and must not be sold
-// against. Key format: MMEXAM-<GED|G12|ALL>-<6 chars>-<check char>
-// Invalid key => free core, user data untouched.
-// ---------------------------------------------------------------------------
-
-enum LicenceScope { none, ged, grade12, all }
-
-const _keyAlphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
-
-String _licenceCheckChar(String body) {
-  var sum = 0;
-  for (final c in body.codeUnits) {
-    sum = (sum * 31 + c) % 9973;
-  }
-  return _keyAlphabet[sum % _keyAlphabet.length];
-}
-
-/// Builds a placeholder key (for tests / manual issuing until Ed25519 lands).
-String makePlaceholderLicenceKey(LicenceScope scope, String serial) {
-  final tag = switch (scope) {
-    LicenceScope.ged => 'GED',
-    LicenceScope.grade12 => 'G12',
-    LicenceScope.all => 'ALL',
-    LicenceScope.none => 'NON',
-  };
-  final body = 'MMEXAM-$tag-${serial.toUpperCase()}';
-  return '$body-${_licenceCheckChar(body)}';
-}
-
-LicenceScope verifyLicenceKey(String key) {
-  final k = key.trim().toUpperCase();
-  final parts = k.split('-');
-  if (parts.length != 4 || parts[0] != 'MMEXAM') return LicenceScope.none;
-  final body = parts.sublist(0, 3).join('-');
-  if (parts[3] != _licenceCheckChar(body)) return LicenceScope.none;
-  return switch (parts[1]) {
-    'GED' => LicenceScope.ged,
-    'G12' => LicenceScope.grade12,
-    'ALL' => LicenceScope.all,
-    _ => LicenceScope.none,
-  };
-}
-
-bool scopeUnlocks(LicenceScope scope, String track) =>
-    scope == LicenceScope.all ||
-    (scope == LicenceScope.ged && track == 'ged') ||
-    (scope == LicenceScope.grade12 && track == 'grade12');
-
 /// Free-core limits.
 const freePracticeLimit = 10; // practice questions per subject
 const freeMockLimit = 1; // mock sets per subject
@@ -256,7 +255,9 @@ const freeMockLimit = 1; // mock sets per subject
 
 double? evaluateExpression(String input) {
   try {
-    final p = _CalcParser(input.replaceAll('×', '*').replaceAll('÷', '/').replaceAll('−', '-'));
+    final p = _CalcParser(
+      input.replaceAll('×', '*').replaceAll('÷', '/').replaceAll('−', '-'),
+    );
     final v = p.parseExpr();
     p.skipSpaces();
     if (!p.atEnd) return null;
@@ -360,7 +361,9 @@ int currentStreak(Set<String> activityDays, DateTime today) {
   var streak = 0;
   var day = DateTime(today.year, today.month, today.day);
   if (!activityDays.contains(dayKey(day))) {
-    day = day.subtract(const Duration(days: 1)); // streak still alive until end of today
+    day = day.subtract(
+      const Duration(days: 1),
+    ); // streak still alive until end of today
     if (!activityDays.contains(dayKey(day))) return 0;
   }
   while (activityDays.contains(dayKey(day))) {

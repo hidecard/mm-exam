@@ -1,0 +1,204 @@
+/// Pro (Lifetime) feature logic — pure functions, unit-tested.
+///
+/// Free core stays: 1 mock/subject + 10 practice/subject + basic wrong book.
+/// Pro adds, per unlocked track: weak-topic drill, custom mock builder,
+/// mock history + score trend, readiness estimate, bookmark review and an
+/// exportable progress report. Gating is by licence scope per track; the UI
+/// shows a locked upsell card instead of a broken screen for free users.
+library;
+
+import 'dart:math' as math;
+
+import 'logic.dart';
+import 'models.dart';
+
+/// Per-question practice/mock history, keyed `packId/questionId`.
+/// [seen] counts graded answers, [scoreSum] sums answer fractions (0..1).
+class QuestionStat {
+  int seen;
+  double scoreSum;
+  QuestionStat(this.seen, this.scoreSum);
+  double get accuracy => seen == 0 ? 1 : scoreSum / seen;
+  Map<String, dynamic> toJson() => {'seen': seen, 'scoreSum': scoreSum};
+  factory QuestionStat.fromJson(Map<String, dynamic> j) => QuestionStat(
+    (j['seen'] as num?)?.toInt() ?? 0,
+    (j['scoreSum'] as num?)?.toDouble() ?? 0,
+  );
+}
+
+/// Topic accuracy for one pack from question stats.
+/// Returns topic -> [earned, seen] for topics with at least one graded answer.
+Map<String, List<double>> topicAccuracy(
+  ContentPack pack,
+  Map<String, QuestionStat> stats,
+) {
+  final out = <String, List<double>>{};
+  for (final q in pack.questions) {
+    final stat = stats['${pack.packId}/${q.id}'];
+    if (stat == null || stat.seen == 0) continue;
+    final topic = q.topic.isEmpty ? q.chapterId : q.topic;
+    final entry = out.putIfAbsent(topic, () => [0, 0]);
+    entry[0] += stat.scoreSum;
+    entry[1] += stat.seen;
+  }
+  return out;
+}
+
+/// Weakest topics first (accuracy ascending, more evidence breaks ties).
+List<MapEntry<String, double>> weakestTopics(
+  ContentPack pack,
+  Map<String, QuestionStat> stats, {
+  int count = 5,
+}) {
+  final entries =
+      topicAccuracy(pack, stats).entries
+          .map(
+            (e) => MapEntry(
+              e.key,
+              e.value[1] == 0 ? 1.0 : e.value[0] / e.value[1],
+            ),
+          )
+          .toList()
+        ..sort((a, b) => a.value.compareTo(b.value));
+  return entries.take(count).toList();
+}
+
+/// Weak-topic drill set: questions from the weakest topics first, preferring
+/// questions the student has actually got wrong, then unseen ones in those
+/// topics. Deterministic for a given [seed] (stable within a day/session).
+/// Falls back to wrong-book questions, then to a plain sample, so the drill
+/// is never empty when the pack has questions.
+List<Question> weakTopicDrill(
+  ContentPack pack,
+  Map<String, QuestionStat> stats, {
+  int count = 15,
+  int seed = 0,
+}) {
+  if (pack.questions.isEmpty) return const [];
+  final random = math.Random(seed);
+  final weak = weakestTopics(pack, stats, count: 5).map((e) => e.key).toList();
+  final rank = {for (var i = 0; i < weak.length; i++) weak[i]: i};
+
+  double questionScore(Question q) {
+    final stat = stats['${pack.packId}/${q.id}'];
+    final topic = q.topic.isEmpty ? q.chapterId : q.topic;
+    final topicRank = rank[topic] ?? 99;
+    // Lower is drilled earlier: weak topic, then low personal accuracy,
+    // unseen questions sit in the middle of their topic.
+    final accuracy = (stat == null || stat.seen == 0) ? 0.5 : stat.accuracy;
+    return topicRank * 10 + accuracy + random.nextDouble() * 0.01;
+  }
+
+  final sorted = List<Question>.of(pack.questions)
+    ..sort((a, b) => questionScore(a).compareTo(questionScore(b)));
+  return sorted.take(math.min(count, sorted.length)).toList();
+}
+
+/// Custom mock builder: sample [count] questions from chosen chapters
+/// (empty [chapterIds] = whole pack), deterministic for [seed].
+List<Question> customMockQuestions(
+  ContentPack pack, {
+  Set<String> chapterIds = const {},
+  int count = 20,
+  int seed = 0,
+}) {
+  final pool = chapterIds.isEmpty
+      ? List<Question>.of(pack.questions)
+      : pack.questions.where((q) => chapterIds.contains(q.chapterId)).toList();
+  pool.shuffle(math.Random(seed));
+  return pool.take(math.min(count, pool.length)).toList();
+}
+
+/// Readiness estimate for one subject from mock attempt fractions
+/// (chronological). Recent attempts weigh more. Null = no attempts yet.
+/// Always present as an estimate, never a pass guarantee.
+class Readiness {
+  final double fraction; // weighted recent performance 0..1
+  final int attempts;
+  final double trend; // last minus first-half average, -1..1
+  const Readiness(this.fraction, this.attempts, this.trend);
+
+  /// Coarse band for UI: 0 not ready, 1 building, 2 near pass, 3 ready-ish.
+  int get band => fraction < 0.35
+      ? 0
+      : fraction < 0.45
+      ? 1
+      : fraction < 0.6
+      ? 2
+      : 3;
+}
+
+Readiness? readinessEstimate(List<double> attemptFractions) {
+  if (attemptFractions.isEmpty) return null;
+  var weightSum = 0.0, weighted = 0.0;
+  for (var i = 0; i < attemptFractions.length; i++) {
+    final weight = math.pow(1.5, i).toDouble(); // newest weighs most
+    weighted += attemptFractions[i].clamp(0, 1) * weight;
+    weightSum += weight;
+  }
+  final fraction = weighted / weightSum;
+  double trend = 0;
+  if (attemptFractions.length >= 2) {
+    final half = attemptFractions.length ~/ 2;
+    final firstAvg = attemptFractions.take(half).reduce((a, b) => a + b) / half;
+    final lastAvg =
+        attemptFractions.skip(half).reduce((a, b) => a + b) /
+        (attemptFractions.length - half);
+    trend = lastAvg - firstAvg;
+  }
+  return Readiness(fraction, attemptFractions.length, trend);
+}
+
+/// Bookmarked questions for packs of one track, grouped by pack.
+/// Returns pack -> questions, only packs with at least one bookmark.
+Map<ContentPack, List<Question>> bookmarkedQuestions(
+  List<ContentPack> packs,
+  Set<String> bookmarks,
+  String track,
+) {
+  final out = <ContentPack, List<Question>>{};
+  for (final pack in packs.where((p) => p.track == track)) {
+    final questions = pack.questions
+        .where((q) => bookmarks.contains('${pack.packId}/${q.id}'))
+        .toList();
+    if (questions.isNotEmpty) out[pack] = questions;
+  }
+  return out;
+}
+
+/// Plain-text progress report the student can copy/share (teacher/parent).
+/// [subjectLines] are pre-formatted by the caller (needs subject names).
+String progressReportText({
+  required bool mm,
+  required String trackLabel,
+  required int streakDays,
+  required int totalAttempts,
+  required int wrongDue,
+  required int wrongTotal,
+  required List<String> subjectLines,
+  required DateTime date,
+}) {
+  final b = StringBuffer();
+  b.writeln(mm ? 'Mm Exam တိုးတက်မှု အစီရင်ခံစာ' : 'Mm Exam progress report');
+  b.writeln('${dayKey(date)} · $trackLabel');
+  b.writeln(
+    mm
+        ? 'ဆက်တိုက်လေ့လာရက်: $streakDays ရက် · Mock ဖြေပြီး: $totalAttempts ကြိမ်'
+        : 'Streak: $streakDays days · Mocks finished: $totalAttempts',
+  );
+  b.writeln(
+    mm
+        ? 'အမှားစာအုပ်: ဒီနေ့ ပြန်လေ့ကျင့်ရမည် $wrongDue ခု / စုစုပေါင်း $wrongTotal ခု'
+        : 'Wrong book: $wrongDue due today / $wrongTotal total',
+  );
+  for (final line in subjectLines) {
+    b.writeln('- $line');
+  }
+  b.writeln(
+    mm
+        ? '(ရမှတ်များသည် mock ကနေ ခန့်မှန်းထားခြင်းသာ ဖြစ်ပြီး အောင်မယ်လို့ အာမခံချက် မဟုတ်ပါ)'
+        : '(Scores are estimates from mocks, not a guarantee of passing)',
+  );
+  b.write('https://www.atuthin.com/');
+  return b.toString();
+}

@@ -21,70 +21,138 @@ class S {
   String get explanation => t('ရှင်းလင်းချက်', 'Explanation');
   String get correct => t('မှန်ပါတယ်', 'Correct');
   String get incorrect => t('မှားပါတယ်', 'Not correct');
-  String get contentComing => t('မေးခွန်းထုပ် မကြာမီ လာမည်', 'Question pack coming soon');
+  String get contentComing =>
+      t('မေးခွန်းထုပ် မကြာမီ လာမည်', 'Question pack coming soon');
   String get questions => t('မေးခွန်း', 'questions');
   String get minutes => t('မိနစ်', 'min');
   String get bestScore => t('အကောင်းဆုံးရမှတ်', 'Best score');
   String get attempts => t('ကြိုးစားမှု', 'attempts');
   String get estimateNote => t(
-      'ဒါက mock ရမှတ်ကနေ ခန့်မှန်းထားတာပါ — အောင်မယ်လို့ အာမခံချက် မဟုတ်ပါဘူး။',
-      'This is an estimate from your mock score — not a guarantee of passing.');
+    'ဒါက mock ရမှတ်ကနေ ခန့်မှန်းထားတာပါ — အောင်မယ်လို့ အာမခံချက် မဟုတ်ပါဘူး။',
+    'This is an estimate from your mock score — not a guarantee of passing.',
+  );
   String get writtenSelfMark => t(
-      'Written မေးခွန်းကို app က auto-mark မလုပ်ပါဘူး။ Model answer နဲ့ တိုက်ပြီး rubric အတိုင်း ကိုယ်တိုင် အမှန်ခြစ်ပါ။',
-      'Written answers are not auto-marked. Compare with the model answer and tick the rubric honestly yourself.');
+    'Written မေးခွန်းကို app က auto-mark မလုပ်ပါဘူး။ Model answer နဲ့ တိုက်ပြီး rubric အတိုင်း ကိုယ်တိုင် အမှန်ခြစ်ပါ။',
+    'Written answers are not auto-marked. Compare with the model answer and tick the rubric honestly yourself.',
+  );
   String get modelAnswer => t('Model အဖြေ', 'Model answer');
-  String get weakTopics => t('အရင်ပြင်ရမယ့် အားနည်းချက်', 'Weak topics to fix first');
+  String get weakTopics =>
+      t('အရင်ပြင်ရမယ့် အားနည်းချက်', 'Weak topics to fix first');
   String get reviewAnswers => t('အဖြေများ ပြန်ကြည့်ရန်', 'Review answers');
   String get lessonLink => t('AtuThin သင်ခန်းစာ', 'AtuThin lesson');
   String get calculator => t('ဂဏန်းတွက်စက်', 'Calculator');
   String get formulaSheet => t('Formula စာရွက်', 'Formula sheet');
   String get allChapters => t('အခန်းအားလုံး', 'All chapters');
   String get dueToday => t('ဒီနေ့ ပြန်လေ့ကျင့်ရမည်', 'Due for review today');
-  String get noWrongYet => t('အမှားစာရင်း မရှိသေးပါ။ Mock ဖြေလိုက်ရင် မှားတာတွေ ဒီမှာ စုပေးပါမယ်။',
-      'No wrong questions yet. Finish a mock and your mistakes will collect here.');
+  String get noWrongYet => t(
+    'အမှားစာရင်း မရှိသေးပါ။ Mock ဖြေလိုက်ရင် မှားတာတွေ ဒီမှာ စုပေးပါမယ်။',
+    'No wrong questions yet. Finish a mock and your mistakes will collect here.',
+  );
   String get examDate => t('စာမေးပွဲနေ့', 'Exam date');
   String get pickExamDate => t('စာမေးပွဲနေ့ ရွေးပါ', 'Pick your exam date');
   String get daysLeft => t('ရက်ကျန်သေးသည်', 'days left');
   String get streak => t('ဆက်တိုက်လေ့လာရက်', 'day streak');
   String get dailyTarget => t('တစ်နေ့ လေ့ကျင့်ရန်', 'Daily target');
-  String get reminderBanner => t('ဒီနေ့ မလေ့ကျင့်ရသေးပါ — မေးခွန်း အနည်းငယ်က စလိုက်ပါ။',
-      'You have not studied today yet — start with a few questions.');
+  String get reminderBanner => t(
+    'ဒီနေ့ မလေ့ကျင့်ရသေးပါ — မေးခွန်း အနည်းငယ်က စလိုက်ပါ။',
+    'You have not studied today yet — start with a few questions.',
+  );
   String get inAppReminderNote => t(
-      'သတိပေးချက်က app ထဲမှာပဲ ပြတာပါ (notification မဟုတ်ပါ)။',
-      'Reminder is shown in-app only (not a system notification).');
+    'သတိပေးချက်က app ထဲမှာပဲ ပြတာပါ (notification မဟုတ်ပါ)။',
+    'Reminder is shown in-app only (not a system notification).',
+  );
   String get freeCore => t('Free core (ထာဝရ)', 'Free core (forever)');
   String get freeCoreDesc => t(
-      'ဘာသာတိုင်း mock ၁ စုံ + practice မေးခွန်း ၁၀ ခု + အမှားစာအုပ် အခြေခံ',
-      '1 mock per subject + 10 practice questions + basic wrong book');
-  String get lifetimeDesc => t('တစ်ခါဝယ် ထာဝရ — လစဉ်ကြေး မရှိ၊ internet မလို',
-      'Pay once, use forever — no subscription, no internet needed');
+    'ဘာသာတိုင်း mock ၁ စုံ + practice မေးခွန်း ၁၀ ခု + အမှားစာအုပ် အခြေခံ',
+    '1 mock per subject + 10 practice questions + basic wrong book',
+  );
+  String get lifetimeDesc => t(
+    'တစ်ခါဝယ် ထာဝရ — လစဉ်ကြေး မရှိ၊ internet မလို',
+    'Pay once, use forever — no subscription, no internet needed',
+  );
   String get enterKey => t('Licence key ထည့်ပါ', 'Enter licence key');
   String get unlock => t('ဖွင့်ရန်', 'Unlock');
-  String get keyInvalid => t('Key မမှန်ပါ — free core အတိုင်း ဆက်သုံးနိုင်ပါတယ်၊ data မပျောက်ပါ။',
-      'Key not valid — you stay on free core and your data is untouched.');
-  String get keyValid => t('ဖွင့်ပြီးပါပြီ — ကျေးဇူးတင်ပါတယ်။', 'Unlocked — thank you.');
+  String get keyInvalid => t(
+    'Key မမှန်ပါ — free core အတိုင်း ဆက်သုံးနိုင်ပါတယ်၊ data မပျောက်ပါ။',
+    'Key not valid — you stay on free core and your data is untouched.',
+  );
+  String get keyValid =>
+      t('ဖွင့်ပြီးပါပြီ — ကျေးဇူးတင်ပါတယ်။', 'Unlocked — thank you.');
   String get locked => t('Lifetime ဖွင့်မှ ရပါမယ်', 'Needs Lifetime unlock');
   String get bookmark => t('မှတ်သားရန်', 'Bookmark');
   String get note => t('မှတ်စု', 'Note');
-  String get backup => t('Backup (export / import)', 'Backup (export / import)');
+  String get backup =>
+      t('Backup (export / import)', 'Backup (export / import)');
   String get exportCopy => t('Backup ကူးရန်', 'Copy backup');
   String get importPaste => t('Backup ပြန်ထည့်ရန်', 'Restore backup');
   String get copied => t('ကူးပြီးပါပြီ', 'Copied');
   String get restored => t('ပြန်ထည့်ပြီးပါပြီ', 'Restored');
-  String get restoreFailed => t('Backup စာသား မမှန်ပါ', 'Backup text is not valid');
+  String get restoreFailed =>
+      t('Backup စာသား မမှန်ပါ', 'Backup text is not valid');
   String get language => t('English', 'မြန်မာ');
   String get combination => t('ဘာသာတွဲ', 'Combination');
   String get palette => t('မေးခွန်းစာရင်း', 'Question palette');
   String get answered => t('ဖြေပြီး', 'Answered');
   String get skipped => t('ကျော်', 'Skipped');
   String get flagged => t('မှတ်ထား', 'Flagged');
-  String get timeUp => t('အချိန်ပြည့်ပါပြီ — အဖြေ အလိုအလျောက် တင်လိုက်ပါပြီ။',
-      'Time is up — your answers were submitted automatically.');
-  String get confirmSubmit => t('အဖြေ တင်မှာ သေချာလား။', 'Submit your answers?');
+  String get timeUp => t(
+    'အချိန်ပြည့်ပါပြီ — အဖြေ အလိုအလျောက် တင်လိုက်ပါပြီ။',
+    'Time is up — your answers were submitted automatically.',
+  );
+  String get confirmSubmit =>
+      t('အဖြေ တင်မှာ သေချာလား။', 'Submit your answers?');
   String get cancel => t('မလုပ်တော့ပါ', 'Cancel');
   String get passLine => t('အောင်မှတ်', 'Pass line');
   String get totalEstimate => t('စုစုပေါင်း ခန့်မှန်း', 'Estimated total');
   String get scratchNote => t('မှတ်စုကြမ်း', 'Scratch note');
   String get yourAnswer => t('သင့်အဖြေ', 'Your answer');
   String get correctAnswer => t('အဖြေမှန်', 'Correct answer');
+
+  // --- Pro (Lifetime) ---
+  String get proTitle => t('Pro လေ့ကျင့်ခန်းများ', 'Pro training');
+  String get proDesc => t(
+    'Lifetime ဖွင့်ထားသူများအတွက် အားနည်းချက် drill, custom mock, ရမှတ် trend နှင့် report',
+    'Weak-topic drill, custom mock, score trend and report for Lifetime',
+  );
+  String get weakDrill => t('အားနည်းချက် Drill', 'Weak-topic drill');
+  String get weakDrillDesc => t(
+    'အမှားများဆုံး topic တွေကနေ အလိုအလျောက် ထုတ်ပေးသော လေ့ကျင့်ခန်း',
+    'Auto-built practice from your weakest topics',
+  );
+  String get customMock => t('Custom Mock ဆောက်ရန်', 'Custom mock builder');
+  String get customMockDesc => t(
+    'အခန်း၊ မေးခွန်းအရေအတွက်နှင့် အချိန် ကိုယ်တိုင် ရွေးပါ',
+    'Choose chapters, question count and time yourself',
+  );
+  String get historyTrend =>
+      t('Mock မှတ်တမ်းနှင့် Trend', 'Mock history & trend');
+  String get readiness => t('အဆင်သင့် ခန့်မှန်းချက်', 'Readiness estimate');
+  String get bookmarkReview =>
+      t('မှတ်သားထားသည်များ ပြန်လေ့ကျင့်ရန်', 'Bookmark review');
+  String get progressReport => t('တိုးတက်မှု Report', 'Progress report');
+  String get progressReportDesc => t(
+    'ဆရာ/မိဘကို ပို့ရန် စာသားအဖြစ် ကူးယူပါ',
+    'Copy as text to send to a teacher or parent',
+  );
+  String get copyReport => t('Report ကူးရန်', 'Copy report');
+  String get proLockedDesc => t(
+    'ဒီ feature က Lifetime ဖွင့်မှ ရပါမယ်။ Free core က အမြဲ အခမဲ့ပါ။',
+    'This feature needs Lifetime. Free core stays free forever.',
+  );
+  String get noAttemptsYet => t(
+    'Mock မဖြေရသေးပါ — အရင် mock တစ်ခု ဖြေပါ။',
+    'No mocks yet — finish a mock first.',
+  );
+  String get noBookmarksYet =>
+      t('မှတ်သားထားသော မေးခွန်း မရှိသေးပါ။', 'No bookmarked questions yet.');
+  String get questionCount => t('မေးခွန်းအရေအတွက်', 'Question count');
+  String get timeMinutes => t('အချိန် (မိနစ်)', 'Time (minutes)');
+  String get chooseChapters =>
+      t('အခန်းများ ရွေးပါ (မရွေးရင် အားလုံး)', 'Choose chapters (none = all)');
+  String readinessBand(int band) => switch (band) {
+    0 => t('အခြေခံ ပြန်တည်ဆောက်ရန် လိုသည်', 'Rebuild the basics'),
+    1 => t('တိုးတက်လာနေသည်', 'Building up'),
+    2 => t('အောင်မှတ်နား ရောက်နေပြီ', 'Near the pass line'),
+    _ => t('အဆင်သင့် ဖြစ်နေပြီ (ခန့်မှန်း)', 'Looking ready (estimate)'),
+  };
 }

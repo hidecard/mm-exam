@@ -19,11 +19,11 @@ String _fmtTime(int seconds) {
 }
 
 Widget _page(BuildContext context, Widget child) => Center(
-      child: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: 900),
-        child: child,
-      ),
-    );
+  child: ConstrainedBox(
+    constraints: const BoxConstraints(maxWidth: 900),
+    child: child,
+  ),
+);
 
 // ---------------------------------------------------------------------------
 // Mock exam
@@ -33,7 +33,12 @@ class MockExamScreen extends StatefulWidget {
   final AppState state;
   final ContentPack pack;
   final MockSet mock;
-  const MockExamScreen({super.key, required this.state, required this.pack, required this.mock});
+  const MockExamScreen({
+    super.key,
+    required this.state,
+    required this.pack,
+    required this.mock,
+  });
   @override
   State<MockExamScreen> createState() => _MockExamScreenState();
 }
@@ -75,7 +80,13 @@ class _MockExamScreenState extends State<MockExamScreen> {
     _submitted = true;
     _timer?.cancel();
     final result = scoreQuestions(_questions, _answers);
-    widget.state.recordMock(widget.pack, widget.mock, _questions, _answers, result);
+    widget.state.recordMock(
+      widget.pack,
+      widget.mock,
+      _questions,
+      _answers,
+      result,
+    );
     Navigator.pushReplacement(
       context,
       MaterialPageRoute(
@@ -93,15 +104,23 @@ class _MockExamScreenState extends State<MockExamScreen> {
 
   Future<void> _confirmSubmit() async {
     final s = widget.state.s;
-    final unanswered = _questions.where((q) => !isAnswered(q, _answers[q.id])).length;
+    final unanswered = _questions
+        .where((q) => !isAnswered(q, _answers[q.id]))
+        .length;
     final ok = await showDialog<bool>(
       context: context,
       builder: (_) => AlertDialog(
         title: Text(s.confirmSubmit),
         content: Text('${s.skipped}: $unanswered / ${_questions.length}'),
         actions: [
-          TextButton(onPressed: () => Navigator.pop(context, false), child: Text(s.cancel)),
-          FilledButton(onPressed: () => Navigator.pop(context, true), child: Text(s.submit)),
+          TextButton(
+            onPressed: () => Navigator.pop(context, false),
+            child: Text(s.cancel),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(context, true),
+            child: Text(s.submit),
+          ),
         ],
       ),
     );
@@ -132,11 +151,14 @@ class _MockExamScreenState extends State<MockExamScreen> {
               ],
             ),
             const SizedBox(height: 12),
-            Wrap(spacing: 16, children: [
-              _legend(ctx, Colors.green, s.answered),
-              _legend(ctx, Colors.grey, s.skipped),
-              _legend(ctx, Colors.orange, s.flagged),
-            ]),
+            Wrap(
+              spacing: 16,
+              children: [
+                _legend(ctx, Colors.green, s.answered),
+                _legend(ctx, Colors.grey, s.skipped),
+                _legend(ctx, Colors.orange, s.flagged),
+              ],
+            ),
           ],
         ),
       ),
@@ -144,19 +166,25 @@ class _MockExamScreenState extends State<MockExamScreen> {
   }
 
   Widget _legend(BuildContext ctx, Color c, String label) => Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Container(width: 14, height: 14, decoration: BoxDecoration(color: c, shape: BoxShape.circle)),
-          const SizedBox(width: 6),
-          Text(label),
-        ],
-      );
+    mainAxisSize: MainAxisSize.min,
+    children: [
+      Container(
+        width: 14,
+        height: 14,
+        decoration: BoxDecoration(color: c, shape: BoxShape.circle),
+      ),
+      const SizedBox(width: 6),
+      Text(label),
+    ],
+  );
 
   Widget _paletteChip(int i, VoidCallback onTap) {
     final q = _questions[i];
     final answered = isAnswered(q, _answers[q.id]);
     final flagged = _flagged.contains(q.id);
-    final color = flagged ? Colors.orange : (answered ? Colors.green : Colors.grey);
+    final color = flagged
+        ? Colors.orange
+        : (answered ? Colors.green : Colors.grey);
     return InkWell(
       onTap: onTap,
       child: Container(
@@ -168,7 +196,10 @@ class _MockExamScreenState extends State<MockExamScreen> {
           borderRadius: BorderRadius.circular(8),
           border: i == _index ? Border.all(width: 2) : null,
         ),
-        child: Text('${i + 1}', style: const TextStyle(fontWeight: FontWeight.bold)),
+        child: Text(
+          '${i + 1}',
+          style: const TextStyle(fontWeight: FontWeight.bold),
+        ),
       ),
     );
   }
@@ -185,7 +216,9 @@ class _MockExamScreenState extends State<MockExamScreen> {
           Chip(
             avatar: const Icon(Icons.timer, size: 18),
             label: Text(_fmtTime(_secondsLeft < 0 ? 0 : _secondsLeft)),
-            backgroundColor: _secondsLeft < 300 ? Colors.red.withValues(alpha: 0.2) : null,
+            backgroundColor: _secondsLeft < 300
+                ? Colors.red.withValues(alpha: 0.2)
+                : null,
           ),
           if (showCalc)
             IconButton(
@@ -199,7 +232,11 @@ class _MockExamScreenState extends State<MockExamScreen> {
               tooltip: s.formulaSheet,
               onPressed: () => showFormulaSheet(context, s),
             ),
-          IconButton(icon: const Icon(Icons.grid_view), tooltip: s.palette, onPressed: _showPalette),
+          IconButton(
+            icon: const Icon(Icons.grid_view),
+            tooltip: s.palette,
+            onPressed: _showPalette,
+          ),
         ],
       ),
       body: _page(
@@ -214,19 +251,31 @@ class _MockExamScreenState extends State<MockExamScreen> {
                 Text('${_index + 1} / ${_questions.length} · ${q.topic}'),
                 const Spacer(),
                 IconButton(
-                  icon: Icon(_flagged.contains(q.id) ? Icons.flag : Icons.outlined_flag,
-                      color: _flagged.contains(q.id) ? Colors.orange : null),
+                  icon: Icon(
+                    _flagged.contains(q.id) ? Icons.flag : Icons.outlined_flag,
+                    color: _flagged.contains(q.id) ? Colors.orange : null,
+                  ),
                   tooltip: s.flag,
-                  onPressed: () => setState(() =>
-                      _flagged.contains(q.id) ? _flagged.remove(q.id) : _flagged.add(q.id)),
+                  onPressed: () => setState(
+                    () => _flagged.contains(q.id)
+                        ? _flagged.remove(q.id)
+                        : _flagged.add(q.id),
+                  ),
                 ),
                 IconButton(
-                  icon: Icon(widget.state.bookmarks.contains('${widget.pack.packId}/${q.id}')
-                      ? Icons.bookmark
-                      : Icons.bookmark_border),
+                  icon: Icon(
+                    widget.state.bookmarks.contains(
+                          '${widget.pack.packId}/${q.id}',
+                        )
+                        ? Icons.bookmark
+                        : Icons.bookmark_border,
+                  ),
                   tooltip: s.bookmark,
                   onPressed: () => setState(
-                      () => widget.state.toggleBookmark('${widget.pack.packId}/${q.id}')),
+                    () => widget.state.toggleBookmark(
+                      '${widget.pack.packId}/${q.id}',
+                    ),
+                  ),
                 ),
               ],
             ),
@@ -247,7 +296,9 @@ class _MockExamScreenState extends State<MockExamScreen> {
                   initialValue: _scratch,
                   minLines: 2,
                   maxLines: 5,
-                  decoration: const InputDecoration(border: OutlineInputBorder()),
+                  decoration: const InputDecoration(
+                    border: OutlineInputBorder(),
+                  ),
                   onChanged: (v) => _scratch = v,
                 ),
               ],
@@ -332,17 +383,24 @@ class _PracticeScreenState extends State<PracticeScreen> {
   Widget build(BuildContext context) {
     final s = widget.state.s;
     if (widget.questions.isEmpty) {
-      return Scaffold(appBar: AppBar(title: Text(widget.title)), body: Center(child: Text(s.contentComing)));
+      return Scaffold(
+        appBar: AppBar(title: Text(widget.title)),
+        body: Center(child: Text(s.contentComing)),
+      );
     }
     final fraction = _checked ? checkAnswer(_q, _value) : null;
     return Scaffold(
-      appBar: AppBar(title: Text(widget.title, overflow: TextOverflow.ellipsis)),
+      appBar: AppBar(
+        title: Text(widget.title, overflow: TextOverflow.ellipsis),
+      ),
       body: _page(
         context,
         ListView(
           padding: const EdgeInsets.all(16),
           children: [
-            LinearProgressIndicator(value: (_index + 1) / widget.questions.length),
+            LinearProgressIndicator(
+              value: (_index + 1) / widget.questions.length,
+            ),
             const SizedBox(height: 8),
             Text('${_index + 1} / ${widget.questions.length} · ${_q.topic}'),
             const SizedBox(height: 12),
@@ -357,30 +415,44 @@ class _PracticeScreenState extends State<PracticeScreen> {
             if (_checked) ...[
               const SizedBox(height: 16),
               Card(
-                color: (fraction! >= 0.999 ? Colors.green : Colors.red).withValues(alpha: 0.12),
+                color: (fraction! >= 0.999 ? Colors.green : Colors.red)
+                    .withValues(alpha: 0.12),
                 child: Padding(
                   padding: const EdgeInsets.all(12),
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Row(children: [
-                        Icon(fraction >= 0.999 ? Icons.check_circle : Icons.cancel,
-                            color: fraction >= 0.999 ? Colors.green : Colors.red),
-                        const SizedBox(width: 8),
-                        Text(_q.isWritten
-                            ? s.writtenSelfMark
-                            : (fraction >= 0.999 ? s.correct : s.incorrect)),
-                      ]),
+                      Row(
+                        children: [
+                          Icon(
+                            fraction >= 0.999
+                                ? Icons.check_circle
+                                : Icons.cancel,
+                            color: fraction >= 0.999
+                                ? Colors.green
+                                : Colors.red,
+                          ),
+                          const SizedBox(width: 8),
+                          Text(
+                            _q.isWritten
+                                ? s.writtenSelfMark
+                                : (fraction >= 0.999 ? s.correct : s.incorrect),
+                          ),
+                        ],
+                      ),
                       if (!_q.isWritten) ...[
                         const SizedBox(height: 8),
                         Text('${s.correctAnswer}: ${correctAnswerText(_q)}'),
                       ],
                       if (_q.explanationMm.isNotEmpty) ...[
                         const SizedBox(height: 8),
-                        Text(s.explanation, style: Theme.of(context).textTheme.titleSmall),
+                        Text(
+                          s.explanation,
+                          style: Theme.of(context).textTheme.titleSmall,
+                        ),
                         Text(_q.explanationMm),
                       ],
-                      if (_q.lessonUrl != null) _lessonLink(context, _q.lessonUrl!),
+                      _lessonLink(context, effectiveLessonUrl(widget.pack, _q)),
                     ],
                   ),
                 ),
@@ -390,17 +462,27 @@ class _PracticeScreenState extends State<PracticeScreen> {
             Row(
               children: [
                 IconButton(
-                  icon: Icon(widget.state.bookmarks.contains('${widget.pack.packId}/${_q.id}')
-                      ? Icons.bookmark
-                      : Icons.bookmark_border),
+                  icon: Icon(
+                    widget.state.bookmarks.contains(
+                          '${widget.pack.packId}/${_q.id}',
+                        )
+                        ? Icons.bookmark
+                        : Icons.bookmark_border,
+                  ),
                   tooltip: s.bookmark,
-                  onPressed: () =>
-                      setState(() => widget.state.toggleBookmark('${widget.pack.packId}/${_q.id}')),
+                  onPressed: () => setState(
+                    () => widget.state.toggleBookmark(
+                      '${widget.pack.packId}/${_q.id}',
+                    ),
+                  ),
                 ),
                 const Spacer(),
                 if (!_checked)
                   FilledButton.icon(
-                      onPressed: _check, icon: const Icon(Icons.fact_check), label: Text(s.check))
+                    onPressed: _check,
+                    icon: const Icon(Icons.fact_check),
+                    label: Text(s.check),
+                  )
                 else if (_index < widget.questions.length - 1)
                   FilledButton.icon(
                     onPressed: () => setState(() {
@@ -415,7 +497,9 @@ class _PracticeScreenState extends State<PracticeScreen> {
                   FilledButton.icon(
                     onPressed: () => Navigator.pop(context),
                     icon: const Icon(Icons.done_all),
-                    label: Text('${s.correct}: $_correctCount / ${widget.questions.length}'),
+                    label: Text(
+                      '${s.correct}: $_correctCount / ${widget.questions.length}',
+                    ),
                   ),
               ],
             ),
@@ -480,7 +564,10 @@ class ResultsScreen extends StatelessWidget {
             if (timeUp)
               Card(
                 color: Colors.orange.withValues(alpha: 0.15),
-                child: ListTile(leading: const Icon(Icons.timer_off), title: Text(s.timeUp)),
+                child: ListTile(
+                  leading: const Icon(Icons.timer_off),
+                  title: Text(s.timeUp),
+                ),
               ),
             Card(
               child: Padding(
@@ -494,16 +581,27 @@ class ResultsScreen extends StatelessWidget {
                       style: theme.textTheme.displaySmall,
                     ),
                     const SizedBox(height: 4),
-                    Text(isGed
-                        ? '${s.passLine}: 145 · ${gedPassEstimate(result.fraction) ? s.correct : s.incorrect}'
-                        : '${s.passLine}: 40 / 100 · ${s.totalEstimate}: / 600'),
-                    Text('${result.earned.toStringAsFixed(1)} / ${result.total.toStringAsFixed(0)} ${s.questions}'),
+                    Text(
+                      isGed
+                          ? '${s.passLine}: 145 · ${gedPassEstimate(result.fraction) ? s.correct : s.incorrect}'
+                          : '${s.passLine}: 40 / 100 · ${s.totalEstimate}: / 600',
+                    ),
+                    Text(
+                      '${result.earned.toStringAsFixed(1)} / ${result.total.toStringAsFixed(0)} ${s.questions}',
+                    ),
                     const SizedBox(height: 8),
-                    Row(children: [
-                      const Icon(Icons.info_outline, size: 18),
-                      const SizedBox(width: 6),
-                      Expanded(child: Text(s.estimateNote, style: theme.textTheme.bodySmall)),
-                    ]),
+                    Row(
+                      children: [
+                        const Icon(Icons.info_outline, size: 18),
+                        const SizedBox(width: 6),
+                        Expanded(
+                          child: Text(
+                            s.estimateNote,
+                            style: theme.textTheme.bodySmall,
+                          ),
+                        ),
+                      ],
+                    ),
                   ],
                 ),
               ),
@@ -521,9 +619,7 @@ class ResultsScreen extends StatelessWidget {
                   trailing: Text('${(w.value * 100).round()}%'),
                 ),
               ),
-            for (final w in weak)
-              for (final q in questions.where((q) => q.topic == w.key && q.lessonUrl != null).take(1))
-                _lessonLink(context, q.lessonUrl!),
+            _lessonLink(context, subjectLessonUrl(pack.subject)),
             const SizedBox(height: 16),
             Text(s.reviewAnswers, style: theme.textTheme.titleMedium),
             const SizedBox(height: 8),
@@ -548,10 +644,18 @@ class ResultsScreen extends StatelessWidget {
     return Card(
       child: ExpansionTile(
         leading: Icon(
-          fraction >= 0.999 ? Icons.check_circle : (fraction > 0 ? Icons.remove_circle : Icons.cancel),
-          color: fraction >= 0.999 ? Colors.green : (fraction > 0 ? Colors.orange : Colors.red),
+          fraction >= 0.999
+              ? Icons.check_circle
+              : (fraction > 0 ? Icons.remove_circle : Icons.cancel),
+          color: fraction >= 0.999
+              ? Colors.green
+              : (fraction > 0 ? Colors.orange : Colors.red),
         ),
-        title: Text('${i + 1}. ${q.prompt}', maxLines: 2, overflow: TextOverflow.ellipsis),
+        title: Text(
+          '${i + 1}. ${q.prompt}',
+          maxLines: 2,
+          overflow: TextOverflow.ellipsis,
+        ),
         subtitle: Text(q.topic),
         childrenPadding: const EdgeInsets.all(16),
         children: [
@@ -572,11 +676,17 @@ class ResultsScreen extends StatelessWidget {
             const SizedBox(height: 8),
             Align(
               alignment: Alignment.centerLeft,
-              child: Text(s.explanation, style: Theme.of(context).textTheme.titleSmall),
+              child: Text(
+                s.explanation,
+                style: Theme.of(context).textTheme.titleSmall,
+              ),
             ),
-            Align(alignment: Alignment.centerLeft, child: Text(q.explanationMm)),
+            Align(
+              alignment: Alignment.centerLeft,
+              child: Text(q.explanationMm),
+            ),
           ],
-          if (q.lessonUrl != null) _lessonLink(context, q.lessonUrl!),
+          _lessonLink(context, effectiveLessonUrl(pack, q)),
           const SizedBox(height: 8),
           _NoteField(state: state, noteKey: key),
         ],

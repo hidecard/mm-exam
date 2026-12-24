@@ -13,6 +13,7 @@ import 'package:flutter/services.dart' show rootBundle;
 import 'package:path_provider/path_provider.dart';
 
 import 'logic.dart';
+import 'pro.dart';
 import 'models.dart';
 import 'strings.dart';
 
@@ -20,23 +21,30 @@ class Attempt {
   final String packId, subject, track, mockId;
   final double fraction;
   final DateTime at;
-  const Attempt(this.packId, this.subject, this.track, this.mockId, this.fraction, this.at);
+  const Attempt(
+    this.packId,
+    this.subject,
+    this.track,
+    this.mockId,
+    this.fraction,
+    this.at,
+  );
   Map<String, dynamic> toJson() => {
-        'packId': packId,
-        'subject': subject,
-        'track': track,
-        'mockId': mockId,
-        'fraction': fraction,
-        'at': at.toIso8601String(),
-      };
+    'packId': packId,
+    'subject': subject,
+    'track': track,
+    'mockId': mockId,
+    'fraction': fraction,
+    'at': at.toIso8601String(),
+  };
   factory Attempt.fromJson(Map<String, dynamic> j) => Attempt(
-        j['packId'] as String,
-        j['subject'] as String,
-        j['track'] as String,
-        j['mockId'] as String,
-        (j['fraction'] as num).toDouble(),
-        DateTime.parse(j['at'] as String),
-      );
+    j['packId'] as String,
+    j['subject'] as String,
+    j['track'] as String,
+    j['mockId'] as String,
+    (j['fraction'] as num).toDouble(),
+    DateTime.parse(j['at'] as String),
+  );
 }
 
 class AppState extends ChangeNotifier {
@@ -56,6 +64,7 @@ class AppState extends ChangeNotifier {
   Set<String> bookmarks = {};
   Map<String, String> notes = {};
   Set<String> activityDays = {};
+  Map<String, QuestionStat> questionStats = {}; // packId/questionId
   LicenceScope licence = LicenceScope.none;
   String? licenceKey;
 
@@ -78,7 +87,9 @@ class AppState extends ChangeNotifier {
 
   List<SubjectInfo> get currentSubjects => track == 'ged'
       ? gedSubjects
-      : (g12Combinations[combination] ?? const []).map((id) => g12Subjects[id]!).toList();
+      : (g12Combinations[combination] ?? const [])
+            .map((id) => g12Subjects[id]!)
+            .toList();
 
   double? bestFraction(String subjectId) {
     double? best;
@@ -88,7 +99,8 @@ class AppState extends ChangeNotifier {
     return best;
   }
 
-  int attemptCount(String subjectId) => attempts.where((a) => a.subject == subjectId).length;
+  int attemptCount(String subjectId) =>
+      attempts.where((a) => a.subject == subjectId).length;
 
   List<WrongEntry> get dueWrong =>
       wrongBook.values.where((e) => e.dueOn(DateTime.now())).toList();
@@ -110,16 +122,26 @@ class AppState extends ChangeNotifier {
 
   Future<void> _loadContent() async {
     var files = <String>[
-      'ged-mathematical-reasoning.json', 'ged-rla.json', 'ged-science.json',
-      'ged-social-studies.json', 'grade12-biology.json', 'grade12-chemistry.json',
-      'grade12-economics.json', 'grade12-english.json', 'grade12-geography.json',
-      'grade12-history.json', 'grade12-mathematics.json', 'grade12-myanmar.json',
+      'ged-mathematical-reasoning.json',
+      'ged-rla.json',
+      'ged-science.json',
+      'ged-social-studies.json',
+      'grade12-biology.json',
+      'grade12-chemistry.json',
+      'grade12-economics.json',
+      'grade12-english.json',
+      'grade12-geography.json',
+      'grade12-history.json',
+      'grade12-mathematics.json',
+      'grade12-myanmar.json',
       'grade12-physics.json',
     ];
     try {
       final indexRaw = await rootBundle.loadString('assets/content/index.json');
       final index = jsonDecode(indexRaw) as Map<String, dynamic>;
-      final listed = ((index['packs'] as List?) ?? const []).map((e) => e.toString()).toList();
+      final listed = ((index['packs'] as List?) ?? const [])
+          .map((e) => e.toString())
+          .toList();
       if (listed.isNotEmpty) files = listed;
     } catch (_) {
       // index.json optional; fall back to the built-in pack list.
@@ -128,7 +150,9 @@ class AppState extends ChangeNotifier {
     for (final f in files) {
       try {
         final raw = await rootBundle.loadString('assets/content/$f');
-        loadedPacks.add(ContentPack.fromJson(jsonDecode(raw) as Map<String, dynamic>));
+        loadedPacks.add(
+          ContentPack.fromJson(jsonDecode(raw) as Map<String, dynamic>),
+        );
       } catch (_) {
         // Skip a broken pack rather than failing the whole app.
       }
@@ -166,19 +190,20 @@ class AppState extends ChangeNotifier {
 
   // --- backup --------------------------------------------------------------
   String exportBackupJson() => jsonEncode({
-        'app': 'mm-exam',
-        'version': 1,
-        'langMm': langMm,
-        'track': track,
-        'combination': combination,
-        'examDate': examDate?.toIso8601String(),
-        'attempts': attempts.map((a) => a.toJson()).toList(),
-        'wrongBook': wrongBook.values.map((e) => e.toJson()).toList(),
-        'bookmarks': bookmarks.toList(),
-        'notes': notes,
-        'activityDays': activityDays.toList(),
-        'licenceKey': licenceKey,
-      });
+    'app': 'mm-exam',
+    'version': 1,
+    'langMm': langMm,
+    'track': track,
+    'combination': combination,
+    'examDate': examDate?.toIso8601String(),
+    'attempts': attempts.map((a) => a.toJson()).toList(),
+    'wrongBook': wrongBook.values.map((e) => e.toJson()).toList(),
+    'bookmarks': bookmarks.toList(),
+    'notes': notes,
+    'activityDays': activityDays.toList(),
+    'questionStats': questionStats.map((k, v) => MapEntry(k, v.toJson())),
+    'licenceKey': licenceKey,
+  });
 
   bool applyBackupJson(String raw, {bool notify = true}) {
     try {
@@ -187,7 +212,9 @@ class AppState extends ChangeNotifier {
       langMm = j['langMm'] as bool? ?? true;
       track = j['track'] as String? ?? 'grade12';
       combination = j['combination'] as String? ?? 'STEAMS 1';
-      examDate = j['examDate'] == null ? null : DateTime.tryParse(j['examDate'] as String);
+      examDate = j['examDate'] == null
+          ? null
+          : DateTime.tryParse(j['examDate'] as String);
       attempts = ((j['attempts'] as List?) ?? const [])
           .map((e) => Attempt.fromJson(Map<String, dynamic>.from(e as Map)))
           .toList();
@@ -196,13 +223,25 @@ class AppState extends ChangeNotifier {
         final entry = WrongEntry.fromJson(Map<String, dynamic>.from(e as Map));
         wrongBook['${entry.packId}/${entry.questionId}'] = entry;
       }
-      bookmarks = ((j['bookmarks'] as List?) ?? const []).map((e) => e.toString()).toSet();
-      notes = ((j['notes'] as Map?) ?? const {})
-          .map((k, v) => MapEntry(k.toString(), v.toString()));
-      activityDays =
-          ((j['activityDays'] as List?) ?? const []).map((e) => e.toString()).toSet();
+      bookmarks = ((j['bookmarks'] as List?) ?? const [])
+          .map((e) => e.toString())
+          .toSet();
+      notes = ((j['notes'] as Map?) ?? const {}).map(
+        (k, v) => MapEntry(k.toString(), v.toString()),
+      );
+      activityDays = ((j['activityDays'] as List?) ?? const [])
+          .map((e) => e.toString())
+          .toSet();
+      questionStats = ((j['questionStats'] as Map?) ?? const {}).map(
+        (k, v) => MapEntry(
+          k.toString(),
+          QuestionStat.fromJson(Map<String, dynamic>.from(v as Map)),
+        ),
+      );
       licenceKey = j['licenceKey'] as String?;
-      licence = licenceKey == null ? LicenceScope.none : verifyLicenceKey(licenceKey!);
+      licence = licenceKey == null
+          ? LicenceScope.none
+          : verifyLicenceKey(licenceKey!);
       if (notify) notifyListeners();
       return true;
     } catch (_) {
@@ -215,15 +254,42 @@ class AppState extends ChangeNotifier {
     activityDays.add(dayKey(DateTime.now()));
   }
 
+  void _recordStat(ContentPack pack, Question q, double fraction) {
+    final key = '${pack.packId}/${q.id}';
+    final stat = questionStats.putIfAbsent(key, () => QuestionStat(0, 0));
+    stat.seen += 1;
+    stat.scoreSum += fraction;
+  }
+
   /// Records a finished mock: attempt, wrong-book updates, streak.
-  void recordMock(ContentPack pack, MockSet mock, List<Question> questions,
-      Map<String, dynamic> answers, ScoreResult result) {
-    attempts.add(Attempt(pack.packId, pack.subject, pack.track, mock.id, result.fraction, DateTime.now()));
+  void recordMock(
+    ContentPack pack,
+    MockSet mock,
+    List<Question> questions,
+    Map<String, dynamic> answers,
+    ScoreResult result,
+  ) {
+    attempts.add(
+      Attempt(
+        pack.packId,
+        pack.subject,
+        pack.track,
+        mock.id,
+        result.fraction,
+        DateTime.now(),
+      ),
+    );
     for (final q in questions) {
       final key = '${pack.packId}/${q.id}';
       final fraction = checkAnswer(q, answers[q.id]);
+      _recordStat(pack, q, fraction);
       if (fraction < 0.999) {
-        wrongBook[key] = srsOnWrong(pack.packId, q.id, DateTime.now(), existing: wrongBook[key]);
+        wrongBook[key] = srsOnWrong(
+          pack.packId,
+          q.id,
+          DateTime.now(),
+          existing: wrongBook[key],
+        );
       } else if (wrongBook.containsKey(key)) {
         wrongBook[key] = srsOnCorrect(wrongBook[key]!, DateTime.now());
       }
@@ -236,8 +302,14 @@ class AppState extends ChangeNotifier {
   void recordPracticeAnswer(ContentPack pack, Question q, dynamic answer) {
     final key = '${pack.packId}/${q.id}';
     final fraction = checkAnswer(q, answer);
+    _recordStat(pack, q, fraction);
     if (fraction < 0.999) {
-      wrongBook[key] = srsOnWrong(pack.packId, q.id, DateTime.now(), existing: wrongBook[key]);
+      wrongBook[key] = srsOnWrong(
+        pack.packId,
+        q.id,
+        DateTime.now(),
+        existing: wrongBook[key],
+      );
     } else if (wrongBook.containsKey(key)) {
       wrongBook[key] = srsOnCorrect(wrongBook[key]!, DateTime.now());
     }
