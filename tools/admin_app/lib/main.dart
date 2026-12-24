@@ -13,6 +13,7 @@ import 'package:path_provider/path_provider.dart';
 
 import 'src/ed25519.dart';
 import 'src/licence.dart';
+import 'src/pin.dart';
 
 void main() => runApp(const AdminApp());
 
@@ -47,13 +48,61 @@ String salesCsv(List<Sale> sales) {
   return rows.join('\n');
 }
 
+String csvFilename(DateTime now) =>
+    'mm-exam-sales-${now.year.toString().padLeft(4, '0')}'
+    '${now.month.toString().padLeft(2, '0')}'
+    '${now.day.toString().padLeft(2, '0')}.csv';
+
+/// Parse CSV produced by [salesCsv] (quoted fields, embedded commas/quotes).
+List<Sale> parseSalesCsv(String text) {
+  final rows = <List<String>>[];
+  var row = <String>[], field = StringBuffer(), inQuotes = false;
+  final chars = text.replaceAll('\r\n', '\n').split('');
+  for (var i = 0; i < chars.length; i++) {
+    final c = chars[i];
+    if (inQuotes) {
+      if (c == '"') {
+        if (i + 1 < chars.length && chars[i + 1] == '"') {
+          field.write('"'); i++;
+        } else { inQuotes = false; }
+      } else { field.write(c); }
+    } else if (c == '"') { inQuotes = true; }
+    else if (c == ',') { row.add(field.toString()); field = StringBuffer(); }
+    else if (c == '\n') {
+      row.add(field.toString()); field = StringBuffer();
+      if (row.any((f) => f.isNotEmpty)) rows.add(row);
+      row = <String>[];
+    } else { field.write(c); }
+  }
+  row.add(field.toString());
+  if (row.any((f) => f.isNotEmpty)) rows.add(row);
+  if (rows.isEmpty) return [];
+  final start = rows.first.first == 'date' ? 1 : 0;
+  return [
+    for (final r in rows.skip(start))
+      if (r.length >= 7)
+        Sale(date: r[0], serial: r[1], scope: r[2], deviceCode: r[3],
+            buyer: r[4], note: r[5], key: r[6]),
+  ];
+}
+
+/// Write sales CSV into [dirPath]; returns the written file.
+Future<File> writeSalesCsvFile(String dirPath, List<Sale> sales,
+    {DateTime? now}) async {
+  final file = File('$dirPath/${csvFilename(now ?? DateTime.now())}');
+  await file.writeAsString(salesCsv(sales));
+  return file;
+}
+
 class AdminApp extends StatefulWidget {
-  const AdminApp({super.key});
+  const AdminApp({super.key, this.initialPinRecord});
+  /// Test hook: pretend this PIN record is already stored.
+  final PinRecord? initialPinRecord;
   @override
   State<AdminApp> createState() => _AdminAppState();
 }
 
-class _AdminAppState extends State<AdminApp> {
+class _AdminAppState extends State<AdminApp> with WidgetsBindingObserver {
   bool mm = true;
   int tab = 0;
   List<int>? seed;
@@ -69,13 +118,25 @@ class _AdminAppState extends State<AdminApp> {
   final searchCtrl = TextEditingController();
   String scope = 'ALL';
   String? issuedKey, message, verifyResult;
+  PinRecord? pinRecord;
+  bool pinLoaded = false;
+  bool locked = true;
+  int failedPinAttempts = 0;
+  int pinWaitSeconds = 0;
+  DateTime? backgroundedAt;
+  final pinCtrl = TextEditingController();
+  final pinConfirmCtrl = TextEditingController();
+  final currentPinCtrl = TextEditingController();
+  final newPinCtrl = TextEditingController();
+  final newPinConfirmCtrl = TextEditingController();
 
   String t(String my, String en) => mm ? my : en;
 
   Future<File?> _file(String name) async {
     if (kIsWeb) return null;
     try {
-      final dir = await getApplicationDocumentsDirectory();
+      final dir = await getApplicationDocumentsDirectory()
+          .timeout(const Duration(seconds: 3));
       return File('${dir.path}/$name');
     } catch (_) {
       return null;
@@ -85,10 +146,54 @@ class _AdminAppState extends State<AdminApp> {
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
+    pinRecord = widget.initialPinRecord;
     _load();
   }
 
+  @override
+  void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    super.dispose();
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.paused ||
+        state == AppLifecycleState.inactive ||
+        state == AppLifecycleState.hidden) {
+      backgroundedAt ??= DateTime.now();
+    } else if (state == AppLifecycleState.resumed) {
+      final at = backgroundedAt;
+      backgroundedAt = null;
+      if (at != null &&
+          DateTime.now().difference(at) >= const Duration(minutes: 2)) {
+        _lockApp();
+      }
+    }
+  }
+
+  void _lockApp() {
+    if (!mounted || pinRecord == null) return;
+    setState(() {
+      locked = true;
+      seed = null; // seed must be re-unlocked after PIN entry
+      pinCtrl.clear();
+    });
+  }
+
   Future<void> _load() async {
+    if (pinRecord == null) {
+      final pf = await _file('mm_exam_admin_pin.json');
+      if (pf != null && await pf.exists()) {
+        try {
+          pinRecord = PinRecord.fromJson(
+              jsonDecode(await pf.readAsString()) as Map<String, dynamic>);
+        } catch (_) {}
+      }
+    }
+    pinLoaded = true;
+    if (mounted) setState(() {});
     final sf = await _file('mm_exam_admin_seed.txt');
     if (sf != null && await sf.exists()) {
       seedStored = (await sf.readAsString()).trim().isNotEmpty;
@@ -209,6 +314,141 @@ class _AdminAppState extends State<AdminApp> {
         });
   }
 
+  Future<void> _savePinRecord() async {
+    final pf = await _file('mm_exam_admin_pin.json');
+    if (pf != null && pinRecord != null) {
+      await pf.writeAsString(jsonEncode(pinRecord!.toJson()));
+    }
+  }
+
+  Future<void> _setPin() async {
+    final pin = pinCtrl.text.trim();
+    if (!isValidPin(pin)) {
+      setState(() => message =
+          t('PIN က ဂဏန်း 4-6 လုံး ဖြစ်ရမယ်', 'PIN must be 4-6 digits'));
+      return;
+    }
+    if (pin != pinConfirmCtrl.text.trim()) {
+      setState(() => message = t('PIN နှစ်ခု မတူဘူး', 'PINs do not match'));
+      return;
+    }
+    pinRecord = createPinRecord(pin);
+    await _savePinRecord();
+    setState(() {
+      locked = false;
+      failedPinAttempts = 0;
+      pinCtrl.clear(); pinConfirmCtrl.clear();
+      message = t('PIN သတ်မှတ်ပြီးပြီ', 'PIN set');
+    });
+  }
+
+  Future<void> _unlockPin() async {
+    if (pinWaitSeconds > 0) return;
+    if (pinRecord != null && pinRecord!.verify(pinCtrl.text.trim())) {
+      setState(() {
+        locked = false;
+        failedPinAttempts = 0;
+        pinCtrl.clear();
+        message = null;
+      });
+      return;
+    }
+    failedPinAttempts++;
+    final wait = pinLockoutSeconds(failedPinAttempts);
+    setState(() {
+      pinWaitSeconds = wait;
+      pinCtrl.clear();
+      message = t('PIN မှားနေတယ် ($failedPinAttempts ကြိမ်)'
+          '${wait > 0 ? ' — $wait စက္ကန့် စောင့်ပါ' : ''}',
+          'Wrong PIN ($failedPinAttempts)'
+          '${wait > 0 ? ' — wait ${wait}s' : ''}');
+    });
+    if (wait > 0) {
+      await Future<void>.delayed(Duration(seconds: wait));
+      if (mounted) setState(() => pinWaitSeconds = 0);
+    }
+  }
+
+  Future<void> _changePin() async {
+    if (pinRecord == null ||
+        !pinRecord!.verify(currentPinCtrl.text.trim())) {
+      setState(() => message =
+          t('လက်ရှိ PIN မှားနေတယ်', 'Current PIN is wrong'));
+      return;
+    }
+    final pin = newPinCtrl.text.trim();
+    if (!isValidPin(pin) || pin != newPinConfirmCtrl.text.trim()) {
+      setState(() => message = t('PIN အသစ် ဂဏန်း 4-6 လုံး၊ နှစ်ခု တူရမယ်',
+          'New PIN: 4-6 digits, entered twice the same'));
+      return;
+    }
+    pinRecord = createPinRecord(pin);
+    await _savePinRecord();
+    setState(() {
+      currentPinCtrl.clear(); newPinCtrl.clear(); newPinConfirmCtrl.clear();
+      message = t('PIN ပြောင်းပြီးပြီ', 'PIN changed');
+    });
+  }
+
+  Future<void> _exportCsvFile() async {
+    if (kIsWeb) {
+      await _copy(salesCsv(sales),
+          t('Web မှာ file သိမ်းမရလို့ CSV copy ပြီး', 'Web: CSV copied instead'));
+      return;
+    }
+    try {
+      final dir = await getApplicationDocumentsDirectory();
+      final file = await writeSalesCsvFile(dir.path, sales);
+      if (mounted) {
+        setState(() => message =
+            t('CSV file သိမ်းပြီး:\n${file.path}', 'CSV saved:\n${file.path}'));
+      }
+    } catch (e) {
+      if (mounted) {
+        setState(() => message = t('CSV သိမ်းမရဘူး: $e', 'CSV save failed: $e'));
+      }
+    }
+  }
+
+  Future<void> _importCsvDialog(BuildContext context) async {
+    final ctrl = TextEditingController();
+    final text = await showDialog<String>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: Text(t('CSV import', 'Import CSV')),
+        content: TextField(
+          controller: ctrl, maxLines: 8,
+          decoration: InputDecoration(
+            hintText: t('CSV အကြောင်းအရာ paste လုပ်ပါ', 'Paste CSV content'),
+            border: const OutlineInputBorder()),
+        ),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(context),
+              child: Text(t('မလုပ်တော့', 'Cancel'))),
+          FilledButton(
+              onPressed: () => Navigator.pop(context, ctrl.text),
+              child: const Text('Import')),
+        ],
+      ),
+    );
+    if (text == null || text.trim().isEmpty) return;
+    final imported = parseSalesCsv(text);
+    var added = 0;
+    for (final sale in imported) {
+      if (!sales.any((s) => s.serial == sale.serial && s.key == sale.key)) {
+        sales.add(sale);
+        added++;
+      }
+    }
+    sales.sort((a, b) => b.date.compareTo(a.date));
+    await _saveSales();
+    if (mounted) {
+      setState(() => message = t('CSV import: $added ခု ထည့်ပြီး '
+          '(${imported.length - added} ခု ထပ်နေလို့ ကျော်)',
+          'Imported $added (${imported.length - added} duplicates skipped)'));
+    }
+  }
+
   Future<void> _copy(String text, String done) async {
     await Clipboard.setData(ClipboardData(text: text));
     if (mounted) setState(() => message = done);
@@ -224,17 +464,28 @@ class _AdminAppState extends State<AdminApp> {
           brightness: Brightness.dark, useMaterial3: true),
       themeMode: ThemeMode.system,
       home: Builder(builder: (context) {
+        if (!pinLoaded) {
+          return const Scaffold(
+              body: Center(child: CircularProgressIndicator()));
+        }
+        if (pinRecord == null || locked) return _lockScreen(context);
         final wide = MediaQuery.sizeOf(context).width >= 760;
-        final pages = [_issuePage(), _verifyPage(), _logPage()];
+        final pages = [_issuePage(), _verifyPage(), _logPage(), _settingsPage()];
         final dests = [
           (Icons.vpn_key_outlined, t('Key ထုတ်', 'Issue')),
           (Icons.verified_outlined, t('စစ်', 'Verify')),
           (Icons.receipt_long_outlined, t('မှတ်တမ်း', 'Sales')),
+          (Icons.settings_outlined, t('ဆက်တင်', 'Settings')),
         ];
         return Scaffold(
           appBar: AppBar(
             title: Text(t('Mm Exam Admin — Key ထုတ်ရန်', 'Mm Exam Admin')),
             actions: [
+              IconButton(
+                tooltip: t('အခု Lock လုပ်', 'Lock now'),
+                onPressed: _lockApp,
+                icon: const Icon(Icons.lock_outline),
+              ),
               TextButton(onPressed: () => setState(() => mm = !mm),
                   child: Text(mm ? 'English' : 'မြန်မာ')),
               Icon(seed == null ? Icons.lock_outline : Icons.lock_open,
@@ -283,6 +534,125 @@ class _AdminAppState extends State<AdminApp> {
       }),
     );
   }
+
+  Widget _pinField(TextEditingController ctrl, String label,
+          {VoidCallback? onSubmit}) =>
+      TextField(
+        controller: ctrl,
+        obscureText: true,
+        keyboardType: TextInputType.number,
+        maxLength: 6,
+        inputFormatters: [FilteringTextInputFormatter.digitsOnly],
+        onSubmitted: (_) => onSubmit?.call(),
+        decoration: InputDecoration(
+            labelText: label, border: const OutlineInputBorder()),
+      );
+
+  Widget _lockScreen(BuildContext context) {
+    final settingUp = pinRecord == null;
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Mm Exam Admin'),
+        actions: [
+          TextButton(onPressed: () => setState(() => mm = !mm),
+              child: Text(mm ? 'English' : 'မြန်မာ')),
+        ],
+      ),
+      body: Center(child: ConstrainedBox(
+        constraints: const BoxConstraints(maxWidth: 420),
+        child: ListView(padding: const EdgeInsets.all(16), children: [
+          const Icon(Icons.lock_outline, size: 56),
+          const SizedBox(height: 12),
+          Text(
+            settingUp
+                ? t('PIN အသစ် သတ်မှတ်ပါ', 'Set your PIN')
+                : t('PIN ထည့်ပါ', 'Enter PIN'),
+            textAlign: TextAlign.center,
+            style: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+          ),
+          const SizedBox(height: 8),
+          Text(
+            settingUp
+                ? t('ဂဏန်း 4-6 လုံး။ App ဖွင့်တိုင်း၊ background 2 မိနစ် ကျော်တိုင်း PIN တောင်းမယ်။',
+                    '4-6 digits. Required on launch and after 2 min in background.')
+                : t('Seed နဲ့ ရောင်းမှတ်တမ်းက PIN မှန်မှ ပွင့်မယ်။',
+                    'Seed and sales log unlock only with the correct PIN.'),
+            textAlign: TextAlign.center,
+          ),
+          if (message != null) ...[
+            const SizedBox(height: 12),
+            Card(
+              color: Theme.of(context).colorScheme.errorContainer,
+              child: Padding(padding: const EdgeInsets.all(12),
+                  child: Text(message!)),
+            ),
+          ],
+          const SizedBox(height: 16),
+          _pinField(pinCtrl, 'PIN',
+              onSubmit: settingUp ? null : _unlockPin),
+          if (settingUp) ...[
+            const SizedBox(height: 12),
+            _pinField(pinConfirmCtrl, t('PIN ထပ်ထည့်ပါ', 'Confirm PIN')),
+          ],
+          const SizedBox(height: 16),
+          FilledButton.icon(
+            onPressed: pinWaitSeconds > 0
+                ? null
+                : (settingUp ? _setPin : _unlockPin),
+            icon: const Icon(Icons.lock_open),
+            label: Text(settingUp
+                ? t('PIN သတ်မှတ်', 'Set PIN')
+                : t('ဖွင့်ပါ', 'Unlock')),
+          ),
+          const SizedBox(height: 16),
+          Text(
+            t('သတိ: PIN မေ့ရင် ပြန်ရအောင် လုပ်မရဘူး — app data clear / uninstall လုပ်မှ ရမယ်၊ အဲ့ဒါဆို သိမ်းထားတဲ့ seed နဲ့ ရောင်းမှတ်တမ်း ပျောက်မယ်။ Seed offline backup + CSV export ပုံမှန် လုပ်ထားပါ။',
+                'WARNING: a forgotten PIN cannot be recovered — clearing app data / uninstalling is the only way back, and that deletes the stored seed and sales log. Keep the seed offline backup and export CSV regularly.'),
+            style: TextStyle(color: Theme.of(context).colorScheme.error),
+          ),
+        ]),
+      )),
+    );
+  }
+
+  Widget _settingsPage() => Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Card(child: Padding(
+            padding: const EdgeInsets.all(16),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+              Text(t('PIN ပြောင်းရန်', 'Change PIN'),
+                  style: const TextStyle(
+                      fontSize: 17, fontWeight: FontWeight.bold)),
+              const SizedBox(height: 12),
+              _pinField(currentPinCtrl, t('လက်ရှိ PIN', 'Current PIN')),
+              const SizedBox(height: 12),
+              _pinField(newPinCtrl, t('PIN အသစ် (ဂဏန်း 4-6)', 'New PIN (4-6 digits)')),
+              const SizedBox(height: 12),
+              _pinField(newPinConfirmCtrl,
+                  t('PIN အသစ် ထပ်ထည့်', 'Confirm new PIN')),
+              const SizedBox(height: 16),
+              Wrap(spacing: 10, children: [
+                FilledButton.icon(
+                  onPressed: _changePin,
+                  icon: const Icon(Icons.pin_outlined),
+                  label: Text(t('PIN ပြောင်း', 'Change PIN')),
+                ),
+                OutlinedButton.icon(
+                  onPressed: _lockApp,
+                  icon: const Icon(Icons.lock_outline),
+                  label: Text(t('အခု Lock လုပ်', 'Lock now')),
+                ),
+              ]),
+              const SizedBox(height: 12),
+              Text(t(
+                  'PIN မေ့ရင် app data clear လုပ်မှ ရမယ် — seed + ရောင်းမှတ်တမ်း ပျောက်မယ်။',
+                  'Forgotten PIN = clear app data, losing stored seed + sales log.')),
+            ]),
+          )),
+        ],
+      );
 
   Widget _seedCard() => Card(
         child: Padding(
@@ -498,11 +868,9 @@ class _AdminAppState extends State<AdminApp> {
             '${t('ရောင်းမှတ်တမ်း', 'Sales log')} (${sales.length})',
             style: const TextStyle(fontSize: 17, fontWeight: FontWeight.bold))),
         OutlinedButton.icon(
-          onPressed: sales.isEmpty
-              ? null
-              : () => _copy(salesCsv(sales), t('CSV copy ပြီး', 'CSV copied')),
-          icon: const Icon(Icons.download_outlined),
-          label: const Text('CSV'),
+          onPressed: sales.isEmpty ? null : _exportCsvFile,
+          icon: const Icon(Icons.save_alt_outlined),
+          label: Text(t('CSV file သိမ်း', 'Save CSV file')),
         ),
       ]),
       const SizedBox(height: 12),
@@ -515,6 +883,21 @@ class _AdminAppState extends State<AdminApp> {
           border: const OutlineInputBorder(),
         ),
       ),
+      const SizedBox(height: 12),
+      Wrap(spacing: 10, children: [
+        OutlinedButton.icon(
+          onPressed: sales.isEmpty
+              ? null
+              : () => _copy(salesCsv(sales), t('CSV copy ပြီး', 'CSV copied')),
+          icon: const Icon(Icons.copy),
+          label: Text(t('CSV copy', 'Copy CSV')),
+        ),
+        Builder(builder: (context) => OutlinedButton.icon(
+              onPressed: () => _importCsvDialog(context),
+              icon: const Icon(Icons.upload_file_outlined),
+              label: Text(t('CSV import', 'Import CSV')),
+            )),
+      ]),
       const SizedBox(height: 12),
       if (shown.isEmpty)
         Text(t('မှတ်တမ်း မရှိသေးပါ', 'No sales yet'))
