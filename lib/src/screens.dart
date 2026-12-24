@@ -9,6 +9,7 @@ import 'exam_screen.dart';
 import 'lessons_screens.dart';
 import 'logic.dart';
 import 'models.dart';
+import 'old_questions.dart';
 import 'pro.dart';
 import 'pro_screens.dart';
 import 'store.dart';
@@ -688,6 +689,37 @@ class _SubjectScreenState extends State<SubjectScreen> {
                   ),
                 ),
               ),
+            const SizedBox(height: 20),
+            SectionHeader(title: s.oldQuestions),
+            const SizedBox(height: 12),
+            Card(
+              child: ListTile(
+                leading: Medallion(
+                  icon: Icons.history_edu_rounded,
+                  color: subjectColor(widget.subject.id),
+                  size: 46,
+                ),
+                title: Text(s.oldQuestions),
+                subtitle: Text(
+                  '${s.oldQuestionsDesc}\n${s.oldQuestionsHonestNote}',
+                ),
+                isThreeLine: true,
+                trailing: const Icon(Icons.chevron_right_rounded),
+                onTap: () => showOldQuestionSheet(
+                  context,
+                  state: state,
+                  subject: widget.subject,
+                  pack: pack,
+                  unlocked: unlocked,
+                  onLocked: () => Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => LicenceScreen(state: state),
+                    ),
+                  ),
+                ),
+              ),
+            ),
             const SizedBox(height: 20),
             SectionHeader(title: s.practice),
             const SizedBox(height: 8),
