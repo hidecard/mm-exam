@@ -66,51 +66,122 @@ void main() {
     });
   });
 
-  group('signed licence keys', () {
+  group('signed device-bound licence keys', () {
     // Throwaway test seed (RFC vector) — NOT the production seed.
     final testSeed = hexDecode(
       '9d61b19deffd5a60ba844af492ec2cc44449c5697b326919703bac031cae7f60',
     );
     final testPub = ed25519PublicKey(testSeed);
+    const deviceA = 'K7XF-H5CO-KCUW-UIQP';
+    const deviceB = 'ABCD-EFGH-IJKL-MNOP';
 
-    test('roundtrip per scope, case/space tolerant', () {
+    test('roundtrip per scope on same device, case/space tolerant', () {
       for (final scope in [
         LicenceScope.ged,
         LicenceScope.grade12,
         LicenceScope.all,
       ]) {
-        final key = buildLicenceKey(scope, 'ABC12345', testSeed);
-        expect(verifyLicenceKeyWith(key, testPub), scope);
-        expect(verifyLicenceKeyWith('  ${key.toLowerCase()} ', testPub), scope);
+        final key = buildLicenceKey(
+          scope,
+          'ABC12345',
+          testSeed,
+          deviceCode: deviceA,
+        );
+        final check = checkLicenceKeyWith(key, testPub, deviceCode: deviceA);
+        expect(check.verdict, LicenceVerdict.valid);
+        expect(check.scope, scope);
+        // Lowercase / spaces / device code without dashes all tolerated.
+        expect(
+          checkLicenceKeyWith(
+            '  ${key.toLowerCase()} ',
+            testPub,
+            deviceCode: 'k7xfh5cokcuwuiqp',
+          ).scope,
+          scope,
+        );
       }
     });
 
-    test('scope or serial tampering rejected', () {
-      final key = buildLicenceKey(LicenceScope.ged, 'ABC12345', testSeed);
-      expect(
-        verifyLicenceKeyWith(key.replaceFirst('GED', 'ALL'), testPub),
-        LicenceScope.none,
+    test('key for another device rejected as wrongDevice', () {
+      final key = buildLicenceKey(
+        LicenceScope.all,
+        'ABC12345',
+        testSeed,
+        deviceCode: deviceA,
       );
+      final check = checkLicenceKeyWith(key, testPub, deviceCode: deviceB);
+      expect(check.verdict, LicenceVerdict.wrongDevice);
+      expect(check.scope, LicenceScope.none);
+    });
+
+    test('scope, serial, device tag or signature tampering rejected', () {
+      final key = buildLicenceKey(
+        LicenceScope.ged,
+        'ABC12345',
+        testSeed,
+        deviceCode: deviceA,
+      );
+      LicenceScope scopeOf(String k) =>
+          checkLicenceKeyWith(k, testPub, deviceCode: deviceA).scope;
+      expect(scopeOf(key.replaceFirst('GED', 'ALL')), LicenceScope.none);
       expect(
-        verifyLicenceKeyWith(key.replaceFirst('ABC12345', 'ABC12346'), testPub),
+        scopeOf(key.replaceFirst('ABC12345', 'ABC12346')),
         LicenceScope.none,
       );
       final chars = key.split('');
       final last = chars.length - 1;
       chars[last] = chars[last] == 'A' ? 'B' : 'A';
-      expect(verifyLicenceKeyWith(chars.join(), testPub), LicenceScope.none);
+      expect(scopeOf(chars.join()), LicenceScope.none);
+      // Forging the device tag to match this device still fails signature:
+      final other = buildLicenceKey(
+        LicenceScope.all,
+        'ABC12345',
+        testSeed,
+        deviceCode: deviceB,
+      );
+      final forged = other.replaceFirst(deviceTag(deviceB), deviceTag(deviceA));
+      expect(scopeOf(forged), LicenceScope.none);
     });
 
-    test('wrong public key, garbage and old placeholder rejected', () {
-      final key = buildLicenceKey(LicenceScope.all, 'XYZ98765', testSeed);
+    test('wrong public key, garbage, placeholder and old v1 rejected', () {
+      final key = buildLicenceKey(
+        LicenceScope.all,
+        'XYZ98765',
+        testSeed,
+        deviceCode: deviceA,
+      );
       final otherPub = ed25519PublicKey(List<int>.filled(32, 7));
-      expect(verifyLicenceKeyWith(key, otherPub), LicenceScope.none);
-      expect(verifyLicenceKey(''), LicenceScope.none);
-      expect(verifyLicenceKey('hello'), LicenceScope.none);
+      expect(
+        checkLicenceKeyWith(key, otherPub, deviceCode: deviceA).scope,
+        LicenceScope.none,
+      );
+      expect(verifyLicenceKey('', deviceCode: deviceA), LicenceScope.none);
+      expect(verifyLicenceKey('hello', deviceCode: deviceA), LicenceScope.none);
       // v0.1.0 checksum placeholder format must no longer verify.
-      expect(verifyLicenceKey('MMEXAM-ALL-ABC123-X'), LicenceScope.none);
+      expect(
+        verifyLicenceKey('MMEXAM-ALL-ABC123-X', deviceCode: deviceA),
+        LicenceScope.none,
+      );
+      // Old unbound v1 format (no DEV8 segment) no longer verifies.
+      expect(
+        verifyLicenceKey(
+          'MMEXAM-ALL-ABC12345-AAAA-BBBB-CCCC-DDDD-EEEE-FFFF-GGGG-HHHH-'
+          'IIII-JJJJ-KKKK-LLLL-MMMM-NNNN-OOOO-PPPP-QQQQ-RRRR-SSSS-TTT',
+          deviceCode: deviceA,
+        ),
+        LicenceScope.none,
+      );
       // A key signed by the test seed must not verify against production.
-      expect(verifyLicenceKey(key), LicenceScope.none);
+      expect(verifyLicenceKey(key, deviceCode: deviceA), LicenceScope.none);
+    });
+
+    test('device code format/validation', () {
+      final code = formatDeviceCode(List<int>.generate(10, (i) => i * 17));
+      expect(code.split('-').map((g) => g.length), [4, 4, 4, 4]);
+      expect(isValidDeviceCode(code), isTrue);
+      expect(isValidDeviceCode('nope'), isFalse);
+      expect(deviceTag(deviceA).length, 8);
+      expect(deviceTag(deviceA), isNot(deviceTag(deviceB)));
     });
 
     test('base32 roundtrip', () {

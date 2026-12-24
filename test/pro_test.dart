@@ -160,7 +160,7 @@ void main() {
   });
 
   group('store stats + gating', () {
-    test('practice answers feed question stats and survive backup', () {
+    test('practice answers feed question stats and survive persistence', () {
       final pack = _pack();
       final state = AppState.test(testPacks: [pack]);
       state.recordPracticeAnswer(pack, pack.questions.first, 1); // wrong
@@ -170,14 +170,14 @@ void main() {
       expect(stat.accuracy, 0.5);
 
       final restored = AppState.test(testPacks: [pack]);
-      expect(restored.applyBackupJson(state.exportBackupJson()), isTrue);
+      expect(restored.decodeStateJson(state.encodeStateJson()), isTrue);
       expect(restored.questionStats['ged-math-pack/a0']!.seen, 2);
     });
 
     test('invalid licence key keeps free core and data', () {
       final state = AppState.test(testPacks: [_pack()]);
       state.bookmarks.add('ged-math-pack/a1');
-      expect(state.applyLicenceKey('MMEXAM-ALL-FAKEFAKE-AAAA'), isFalse);
+      expect(state.applyLicenceKey('MMEXAM-ALL-FAKEFAKE-AAAA').ok, isFalse);
       expect(state.licence, LicenceScope.none);
       expect(state.unlocked('ged'), isFalse);
       expect(state.bookmarks, contains('ged-math-pack/a1'));

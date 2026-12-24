@@ -26,11 +26,11 @@ List<ContentPack> samplePacks() {
 }
 
 void main() {
-  test('all 13 real content packs parse: 1395 questions, mocks resolve', () {
+  test('all 13 real content packs parse: 2175 questions, mocks resolve', () {
     final packs = samplePacks();
     expect(packs.length, greaterThanOrEqualTo(13));
     final all = packs.expand((p) => p.questions).toList();
-    expect(all.length, 1395);
+    expect(all.length, 2175);
     final types = all.map((q) => q.type).toSet();
     for (final t in [
       'mcq_single',
