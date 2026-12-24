@@ -1,0 +1,486 @@
+{
+ "packId": "grade12-mathematics",
+ "subjectId": "grade12-mathematics",
+ "lessons": [
+  {
+   "id": "grade12-mathematics-lesson-01",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "နှစ်ထပ်ကိန်း ညီမျှခြင်းနှင့် discriminant",
+   "titleEn": "Quadratic Equations and the Discriminant",
+   "sections": [
+    {
+     "headingMm": "အချက်ခွဲခြင်းဖြင့် ဖြေရှင်းခြင်း",
+     "bodyMm": "နှစ်ထပ်ကိန်း ညီမျှခြင်းကို ax²+bx+c=0 ပုံစံ ရေးပြီး အချက်ခွဲဖို့ ကြိုးစားပါ။ မြှောက်ရင် c၊ ပေါင်းရင် b ရတဲ့ ကိန်းနှစ်ခု ရှာတာက a=1 ဖြစ်တဲ့အခါ အသုံးဝင်ပါတယ်။ အချက်နှစ်ခု မြှောက်လဒ် သုညဆိုရင် တစ်ခုခုက သုည ဖြစ်ရလို့ root နှစ်ခု ရပါတယ်။ root တွေက ဂရပ်က x-ဝင်ရိုးကို ဖြတ်တဲ့နေရာတွေ ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- x²-7x+10=0 က (x-2)(x-5)=0 ဖြစ်လို့ x=2 သို့မဟုတ် x=5 ပါ။"
+    },
+    {
+     "headingMm": "Discriminant (ခွဲခြားကိန်း)",
+     "bodyMm": "discriminant D=b²-4ac က root တွေရဲ့ သဘာဝကို ပြောပြပါတယ်။ D>0 ဆိုရင် မတူညီတဲ့ real root နှစ်ခု၊ D=0 ဆိုရင် ထပ်တဲ့ root တစ်ခု၊ D<0 ဆိုရင် real root မရှိပါဘူး။ ဂရပ်အနေနဲ့ D<0 ဆိုရင် parabola က x-ဝင်ရိုးကို မဖြတ်ပါဘူး။ a၊ b၊ c ရဲ့ လက္ခဏာတွေကို ဂရုတစိုက် ထည့်ပါ။",
+     "exampleMm": "ဥပမာ- x²+4x+4 မှာ D=16-16=0 ဖြစ်လို့ ထပ်တဲ့ root x=-2 တစ်ခု ရှိပါတယ်။"
+    },
+    {
+     "headingMm": "နှစ်ထပ်ကိန်း မညီမျှခြင်း",
+     "bodyMm": "မညီမျှခြင်းဖြေရှင်းဖို့ သက်ဆိုင်ရာ ညီမျှခြင်းရဲ့ root တွေကို အရင် ရှာပါ။ root တွေက ကိန်းတန်းကို အပိုင်းတွေ ခွဲပြီး အပိုင်းတစ်ခုချင်းစီမှာ စမ်းသပ်တန်ဖိုး ထည့်စစ်နိုင်ပါတယ်။ အပေါ်သို့ ဖွင့်တဲ့ parabola က root နှစ်ခုကြားမှာ အနှုတ်၊ အပြင်မှာ အပေါင်း ဖြစ်ပါတယ်။ အဆုံးမှတ် ပါဝင်မှု ရှိမရှိ လက္ခဏာကို ကြည့်ပါ။",
+     "exampleMm": "ဥပမာ- x²-9<0 ဆိုရင် root တွေက -3 နဲ့ 3 ဖြစ်ပြီး -3<x<3 မှာ မှန်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "D=b²-4ac က root သဘာဝကို ပြောပြသည်",
+    "D>0 ဆိုရင် real root နှစ်ခု ရှိသည်",
+    "မညီမျှခြင်းမှာ root ကြားအပိုင်းတွေ စစ်ပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "How many real roots does x² + 2x + 5 = 0 have?",
+    "options": [
+     "No real roots",
+     "One repeated real root",
+     "Infinitely many roots",
+     "Two distinct real roots"
+    ],
+    "answer": 0,
+    "explanationMm": "D=4-20=-16<0 ဖြစ်လို့ real root မရှိပါဘူး။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-02",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "algebra-functions",
+   "titleMm": "function၊ log နှင့် sequence များ",
+   "titleEn": "Functions, Logarithms and Sequences",
+   "sections": [
+    {
+     "headingMm": "composite နှင့် inverse function",
+     "bodyMm": "f(g(x)) မှာ အတွင်း function g ကို အရင် တွက်ပြီး ရလဒ်ကို f ထဲ ထည့်ပါတယ်။ အစဉ်ပြောင်းရင် အဖြေ ပြောင်းနိုင်ပါတယ်။ inverse function f⁻¹ က f ရဲ့ လုပ်ဆောင်ချက်ကို ပြောင်းပြန်လုပ်ပြီး ဂရပ်တွေက y=x မျဉ်းအပေါ် မှန်ရိပ်လို ဖြစ်ပါတယ်။ inverse ရှာဖို့ y=f(x) မှာ x နဲ့ y လဲပြီး y အတွက် ဖြေရှင်းပါ။",
+     "exampleMm": "ဥပမာ- f(x)=2x+1 ဆိုရင် f⁻¹(x)=(x-1)/2 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "log စည်းမျဉ်းများ",
+     "bodyMm": "log က ထပ်ကိန်းရဲ့ ပြောင်းပြန် ဖြစ်ပါတယ်။ logₐ(x)=y ဆိုတာ aʸ=x နဲ့ တူပါတယ်။ မြှောက်လဒ်ရဲ့ log က log တွေ ပေါင်းလဒ်၊ စားလဒ်ရဲ့ log က log တွေ ကွာခြားချက် ဖြစ်ပါတယ်။ ထပ်ကိန်းက log ရဲ့ ရှေ့ကို မြှောက်ကိန်းအဖြစ် ထွက်လာပါတယ်။ log ရဲ့ အတွင်းတန်ဖိုးက အပေါင်း ဖြစ်ရပါမယ်။",
+     "exampleMm": "ဥပမာ- log₂32=5 ဖြစ်ပြီး log₃9+log₃3=2+1=3 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "arithmetic နှင့် geometric sequence",
+     "bodyMm": "arithmetic sequence မှာ ကွာခြားချက် d က အမြဲ တူပြီး n-ခုမြောက် အပုဒ်က a+(n-1)d ဖြစ်ပါတယ်။ geometric sequence မှာ အချိုး r က အမြဲ တူပြီး n-ခုမြောက် အပုဒ်က arⁿ⁻¹ ဖြစ်ပါတယ်။ arithmetic ပေါင်းလဒ်ပုံသေနည်းက n/2[2a+(n-1)d] ပါ။ |r|<1 ဆိုရင် အဆုံးမရှိ geometric ပေါင်းလဒ်က a/(1-r) ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- 4, 7, 10, … ရဲ့ 10-ခုမြောက် အပုဒ်က 4+9×3=31 ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "composite မှာ အတွင်း function အရင် တွက်ပါ",
+    "logₐ(x)=y ဆိုတာ aʸ=x ဖြစ်သည်",
+    "arithmetic မှာ d တူ၊ geometric မှာ r တူသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "If f(x) = x + 3 and g(x) = 2x, what is f(g(4))?",
+    "options": [
+     "14 exactly in value",
+     "11",
+     "10 as the output",
+     "24 in total value"
+    ],
+    "answer": 1,
+    "explanationMm": "g(4)=8 ဖြစ်ပြီး f(8)=11 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-03",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "trigonometry",
+   "titleMm": "တိကျတန်ဖိုးများနှင့် identity များ",
+   "titleEn": "Exact Values and Identities",
+   "sections": [
+    {
+     "headingMm": "အထူးထောင့်များ",
+     "bodyMm": "30°၊ 45°၊ 60° ထောင့်တွေရဲ့ sin၊ cos၊ tan တန်ဖိုးတွေကို တိကျစွာ သိထားရပါမယ်။ sin30°=1/2၊ cos30°=√3/2၊ tan45°=1 ဖြစ်ပါတယ်။ ဒီတန်ဖိုးတွေကို အထူးတြိဂံနှစ်ခုကနေ ရနိုင်ပါတယ်။ ဒသမကိန်းအဖြစ် ပြောင်းတာထက် တိကျပုံစံ ထားတာ ပိုကောင်းပါတယ်။",
+     "exampleMm": "ဥပမာ- sin60°=√3/2 ဖြစ်ပြီး cos60°=1/2 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "အခြေခံ identity",
+     "bodyMm": "sin²θ+cos²θ=1 က အရေးကြီးဆုံး identity ဖြစ်ပြီး Pythagoras ကနေ ရပါတယ်။ tanθ=sinθ/cosθ ဖြစ်ပြီး cosθ=0 မှာ undefined ပါ။ identity သက်သေပြရင် တစ်ဖက်ကို စပြီး အခြေခံ identity တွေသုံးကာ နောက်တစ်ဖက်ရောက်အောင် ပြောင်းပါ။ နှစ်ဖက်လုံးကို တစ်ပြိုင်နက် မပြောင်းရပါဘူး။",
+     "exampleMm": "ဥပမာ- 1-cos²θ=sin²θ ဖြစ်လို့ (1-cos²θ)/sinθ=sinθ ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "quadrant များတွင် လက္ခဏာ",
+     "bodyMm": "ပထမ quadrant မှာ sin၊ cos၊ tan အားလုံး အပေါင်းပါ။ ဒုတိယမှာ sin ပဲ အပေါင်း၊ တတိယမှာ tan ပဲ အပေါင်း၊ စတုတ္ထမှာ cos ပဲ အပေါင်း ဖြစ်ပါတယ်။ ဒါကြောင့် trig ညီမျှခြင်းတစ်ခုမှာ အဖြေ နှစ်ခု ရှိနိုင်ပါတယ်။ ထောင့်က ဘယ် quadrant မှာ ရှိလဲ အရင် စဉ်းစားပါ။",
+     "exampleMm": "ဥပမာ- sin150° က ဒုတိယ quadrant မှာ ရှိလို့ အပေါင်းဖြစ်ပြီး တန်ဖိုးက 1/2 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဖော်မြူလာ: sin²θ+cos²θ=1",
+    "ဖော်မြူလာ: tanθ=sinθ/cosθ",
+    "quadrant အလိုက် လက္ခဏာ ပြောင်းသည်"
+   ],
+   "checkQuestion": {
+    "prompt": "What is cos 60°?",
+    "options": [
+     "0 in total value",
+     "√3/2 exactly",
+     "1/2",
+     "1 as the value"
+    ],
+    "answer": 2,
+    "explanationMm": "အထူးထောင့်တန်ဖိုးအရ cos60°=1/2 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-04",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "trigonometry",
+   "titleMm": "sine rule၊ cosine rule နှင့် radian",
+   "titleEn": "Sine Rule, Cosine Rule and Radians",
+   "sections": [
+    {
+     "headingMm": "Sine rule (sine စည်းမျဉ်း)",
+     "bodyMm": "sine rule က a/sinA = b/sinB = c/sinC ဖြစ်ပါတယ်။ အနားတစ်ခု နဲ့ ဆန့်ကျင်ဘက်ထောင့် အတွဲသိရင် သုံးနိုင်ပါတယ်။ ထောင့်ရှာတဲ့အခါ အဖြေနှစ်ခု ဖြစ်နိုင်တာကို သတိထားပါ၊ ဘာလို့လဲဆိုတော့ sinθ=sin(180°-θ) ဖြစ်လို့ပါ။ တြိဂံထောင့်ပေါင်းလဒ် 180° နဲ့ ကိုက်ညီမှု စစ်ပါ။",
+     "exampleMm": "ဥပမာ- a=10၊ A=30°၊ B=90° ဆိုရင် b=10×sin90°/sin30°=20 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Cosine rule (cosine စည်းမျဉ်း)",
+     "bodyMm": "အနားနှစ်ခုနဲ့ ကြားထောင့်သိရင် သို့မဟုတ် အနားသုံးခုလုံး သိရင် cosine rule သုံးပါ။ a²=b²+c²-2bc cosA ဖြစ်ပါတယ်။ ထောင့်မှန်ဆိုရင် cos90°=0 ဖြစ်လို့ Pythagoras ပုံစံ ပြန်ရပါတယ်။ ထောင့်ရှာဖို့ cosA=(b²+c²-a²)/(2bc) လို့ ပြန်စီနိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ- b=5၊ c=8၊ A=60° ဆိုရင် a²=25+64-40=49၊ a=7 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "radian နှင့် sector",
+     "bodyMm": "180° = π radian ဖြစ်ပြီး radian က စက်ဝိုင်းအလျားတိုင်းတာမှုမှာ သဘာဝကျပါတယ်။ arc length က rθ၊ sector ဧရိယာက (1/2)r²θ ဖြစ်ပြီး θ ကို radian နဲ့ ထားရပါမယ်။ ဒီဂရီကနေ radian ပြောင်းဖို့ π/180 နဲ့ မြှောက်ပါ။ ပြောင်းပြန်ပြောင်းဖို့ 180/π နဲ့ မြှောက်ပါ။",
+     "exampleMm": "ဥပမာ- r=6၊ θ=π/3 ဆိုရင် arc length က 6×π/3=2π ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "sine rule မှာ အနားနဲ့ ဆန့်ကျင်ထောင့် အတွဲလိုသည်",
+    "cosine rule က Pythagoras ရဲ့ ယေဘုယျပုံစံ",
+    "arc length rθ မှာ θ က radian ဖြစ်ရမည်"
+   ],
+   "checkQuestion": {
+    "prompt": "90 degrees equals how many radians?",
+    "options": [
+     "π/4 as the angle",
+     "2π in total value",
+     "π exactly in value",
+     "π/2"
+    ],
+    "answer": 3,
+    "explanationMm": "180°=π radian ဖြစ်လို့ 90°=π/2 radian ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-05",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "calculus",
+   "titleMm": "differentiation စည်းမျဉ်းများနှင့် tangent",
+   "titleEn": "Differentiation Rules and Tangents",
+   "sections": [
+    {
+     "headingMm": "power rule နှင့် အခြေခံ derivative",
+     "bodyMm": "xⁿ ရဲ့ derivative က nxⁿ⁻¹ ဖြစ်ပါတယ်။ ကိန်းသေရဲ့ derivative က သုညဖြစ်ပြီး ပေါင်းနှုတ်ထားတဲ့ အပိုင်းတွေကို တစ်ခုချင်း differentiate လုပ်နိုင်ပါတယ်။ sinx ရဲ့ derivative က cosx၊ cosx ရဲ့ derivative က -sinx ဖြစ်ပါတယ်။ eˣ က မပြောင်းဘဲ lnx ရဲ့ derivative က 1/x ပါ။ ဒီ derivative တွေမှာ ထောင့်ကို radian နဲ့ တိုင်းပါတယ်။",
+     "exampleMm": "ဥပမာ- y=3x⁴-5x+2 ဆိုရင် dy/dx=12x³-5 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "chain၊ product၊ quotient rule",
+     "bodyMm": "ပေါင်းစပ် function ဆိုရင် chain rule သုံးပြီး အပြင် derivative ကို အတွင်း derivative နဲ့ မြှောက်ပါ။ မြှောက်လဒ်ဆိုရင် product rule က ပထမ×ဒုတိယ derivative + ဒုတိယ×ပထမ derivative ဖြစ်ပါတယ်။ စားလဒ်မှာလည်း quotient rule ရှိပြီး ပိုင်းခြေနှစ်ထပ် ပါပါတယ်။ ဘယ် rule သုံးရမလဲ ပုံစံကြည့်ပြီး ရွေးပါ။",
+     "exampleMm": "ဥပမာ- y=(3x+1)⁴ ဆိုရင် dy/dx=4(3x+1)³×3=12(3x+1)³ ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "tangent နှင့် stationary point",
+     "bodyMm": "အမှတ်တစ်ခုမှာ derivative က အဲဒီအမှတ်က tangent ရဲ့ gradient ဖြစ်ပါတယ်။ tangent ညီမျှခြင်းကို y-y₁=m(x-x₁) ပုံစံနဲ့ ရေးနိုင်ပါတယ်။ stationary point မှာ dy/dx=0 ဖြစ်ပြီး ဒုတိယ derivative လက္ခဏာနဲ့ maximum သို့မဟုတ် minimum ခွဲနိုင်ပါတယ်။ ဒုတိယ derivative အပေါင်းဆိုရင် minimum၊ အနှုတ်ဆိုရင် maximum ပါ။",
+     "exampleMm": "ဥပမာ- y=x² မှာ x=3 မှာ gradient 6 ဖြစ်ပြီး tangent က y-9=6(x-3) ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "xⁿ ရဲ့ derivative က nxⁿ⁻¹",
+    "chain rule မှာ အတွင်း derivative နဲ့ မြှောက်ပါ",
+    "stationary point မှာ dy/dx=0"
+   ],
+   "checkQuestion": {
+    "prompt": "Differentiate y = 6x².",
+    "options": [
+     "12x",
+     "3x² as written",
+     "12x² completely",
+     "6x exactly as result"
+    ],
+    "answer": 0,
+    "explanationMm": "power rule အရ 6×2x=12x ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-06",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "calculus",
+   "titleMm": "integration၊ ဧရိယာနှင့် optimisation",
+   "titleEn": "Integration, Area and Optimisation",
+   "sections": [
+    {
+     "headingMm": "integration အခြေခံ",
+     "bodyMm": "integration က differentiation ရဲ့ ပြောင်းပြန် ဖြစ်ပါတယ်။ xⁿ ကို integrate လုပ်ရင် ထပ်ကိန်းတစ်တိုးပြီး ထပ်ကိန်းအသစ်နဲ့ စားကာ +c ထည့်ရပါတယ်။ +c က ကိန်းသေအမျိုးမျိုး ဖြစ်နိုင်တာကို ပြပါတယ်။ အဖြေကို differentiate လုပ်ပြီး မူလ function ပြန်ရမရ စစ်နိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ- ∫9x²dx=3x³+c ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "definite integral နှင့် ဧရိယာ",
+     "bodyMm": "definite integral ∫ₐᵇ f(x)dx က အပေါ်ကန့်သတ်တန်ဖိုးထဲက အောက်ကန့်သတ်တန်ဖိုးကို နှုတ်တာပါ။ ဂရပ်က x-ဝင်ရိုးအပေါ်မှာ ရှိရင် ဒါက ဧရိယာ ဖြစ်ပါတယ်။ ဝင်ရိုးအောက်က အပိုင်းတွေက အနှုတ်တန်ဖိုး ပေးလို့ ဧရိယာရှာရင် အပိုင်းခွဲပြီး သတိထားရပါတယ်။ ယူနစ်ကို စတုရန်းယူနစ်နဲ့ ဖော်ပြပါ။",
+     "exampleMm": "ဥပမာ- ∫₀²3x²dx=[x³]₀²=8-0=8 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Optimisation (အကောင်းဆုံးတန်ဖိုးရှာခြင်း)",
+     "bodyMm": "အမြင့်ဆုံး သို့မဟုတ် အနိမ့်ဆုံး တန်ဖိုးရှာဖို့ ပမာဏကို variable တစ်ခုတည်းနဲ့ ဖော်ပြပါ။ ပြီးရင် differentiate လုပ်ပြီး သုညနဲ့ တူညီထားကာ ဖြေရှင်းပါ။ ဒုတိယ derivative သို့မဟုတ် လက္ခဏာပြောင်းလဲမှုနဲ့ maximum/minimum ဟုတ် မဟုတ် စစ်ပါ။ နောက်ဆုံးမှာ မေးထားတဲ့ ပမာဏကို ပြန်တွက်ပြီး ယူနစ်နဲ့ ဖြေပါ။",
+     "exampleMm": "ဥပမာ- A=x(20-x) ဆိုရင် dA/dx=20-2x=0 ကနေ x=10 ရပြီး အမြင့်ဆုံးဧရိယာ 100 ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "integrate ရင် +c မမေ့ပါနဲ့",
+    "definite integral မှာ အပေါ်ထဲက အောက်နှုတ်ပါ",
+    "optimisation မှာ derivative ကို သုညထားပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Evaluate ∫₀¹ 4x dx.",
+    "options": [
+     "4 exactly in value",
+     "2",
+     "1 as the integral",
+     "8 in total value"
+    ],
+    "answer": 1,
+    "explanationMm": "integral က 2x² ဖြစ်ပြီး 0 ကနေ 1 အထိ 2-0=2 ရပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-07",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "vectors-matrices",
+   "titleMm": "vector များနှင့် dot product",
+   "titleEn": "Vectors and the Dot Product",
+   "sections": [
+    {
+     "headingMm": "vector အစိတ်အပိုင်းများ",
+     "bodyMm": "vector ကို (x,y) အစိတ်အပိုင်းတွေနဲ့ ဖော်ပြပြီး အရွယ်အစားနဲ့ ဦးတည်ရာ နှစ်ခုလုံး ရှိပါတယ်။ vector တွေ ပေါင်းရင် အစိတ်အပိုင်းချင်း ပေါင်းပြီး scalar နဲ့ မြှောက်ရင် အစိတ်အပိုင်းတိုင်း မြှောက်ပါတယ်။ magnitude က √(x²+y²) ဖြစ်ပြီး Pythagoras ကနေ ရပါတယ်။ unit vector က magnitude 1 ရှိပြီး vector ကို သူ့ magnitude နဲ့ စားပြီး ရပါတယ်။",
+     "exampleMm": "ဥပမာ- v=(6,8) ရဲ့ magnitude က √(36+64)=10 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Dot product (အစက်မြှောက်ခြင်း)",
+     "bodyMm": "dot product a·b က အစိတ်အပိုင်းချင်း မြှောက်ပြီး ပေါင်းတာပါ။ တခြားပုံစံက |a||b|cosθ ဖြစ်ပြီး θ က vector နှစ်ခုကြား ထောင့် ဖြစ်ပါတယ်။ dot product သုညဆိုရင် vector တွေ perpendicular ဖြစ်ပါတယ်။ အပေါင်းဆိုရင် ထောင့်က 90° ထက် ငယ်ပြီး အနှုတ်ဆိုရင် ကြီးပါတယ်။",
+     "exampleMm": "ဥပမာ- (2,3)·(4,-1)=8-3=5 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "နေရာနှင့် midpoint",
+     "bodyMm": "အမှတ် A ကနေ B အထိ displacement က B ရဲ့ coordinate ထဲက A ရဲ့ coordinate ကို နှုတ်တာပါ။ midpoint က coordinate တွေရဲ့ ပျမ်းမျှ ဖြစ်ပါတယ်။ အကွာအဝေးက displacement ရဲ့ magnitude ဖြစ်ပါတယ်။ ပုံဆွဲပြီး ဦးတည်ရာကို စစ်တာ အမှားနည်းပါတယ်။",
+     "exampleMm": "ဥပမာ- A(1,2)၊ B(7,10) ရဲ့ midpoint က (4,6) ဖြစ်ပြီး အကွာအဝေး 10 ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "magnitude က √(x²+y²)",
+    "dot product သုညဆိုရင် perpendicular",
+    "midpoint က coordinate ပျမ်းမျှ"
+   ],
+   "checkQuestion": {
+    "prompt": "Find (1, 2) · (3, 4).",
+    "options": [
+     "14 in total value",
+     "7 exactly in value",
+     "11",
+     "5 as the product"
+    ],
+    "answer": 2,
+    "explanationMm": "1×3+2×4=3+8=11 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-08",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "vectors-matrices",
+   "titleMm": "matrix များ",
+   "titleEn": "Matrices",
+   "sections": [
+    {
+     "headingMm": "matrix အရွယ်အစားနှင့် ပေါင်းခြင်း",
+     "bodyMm": "matrix ရဲ့ order က row အရေအတွက် × column အရေအတွက် ဖြစ်ပါတယ်။ order တူတဲ့ matrix တွေကိုပဲ ပေါင်းနှုတ်နိုင်ပြီး အစိတ်အပိုင်းချင်း လုပ်ပါတယ်။ scalar နဲ့ မြှောက်ရင် အစိတ်အပိုင်းတိုင်း မြှောက်ပါတယ်။ identity matrix က မြှောက်ခြင်းမှာ 1 လို အလုပ်လုပ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- 2 row၊ 3 column ရှိတဲ့ matrix ရဲ့ order က 2×3 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "matrix မြှောက်ခြင်း",
+     "bodyMm": "matrix မြှောက်ဖို့ ပထမ matrix ရဲ့ column အရေအတွက်က ဒုတိယရဲ့ row အရေအတွက်နဲ့ တူရပါမယ်။ ရလဒ်ရဲ့ အစိတ်အပိုင်းတစ်ခုစီက row နဲ့ column ကို မြှောက်ပေါင်းတာပါ။ မြှောက်ခြင်းအစဉ်က အရေးကြီးပြီး AB နဲ့ BA က ယေဘုယျအားဖြင့် မတူပါဘူး။ အရွယ်အစားကို အရင် စစ်ပါ။",
+     "exampleMm": "ဥပမာ- [[1,2],[3,4]] × [[5],[6]] ရဲ့ ပထမအစိတ်အပိုင်းက 1×5+2×6=17 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "determinant နှင့် inverse",
+     "bodyMm": "2×2 matrix [[a,b],[c,d]] ရဲ့ determinant က ad-bc ဖြစ်ပါတယ်။ determinant သုညမဟုတ်ရင် inverse ရှိပြီး ပုံစံက 1/(ad-bc) × [[d,-b],[-c,a]] ဖြစ်ပါတယ်။ determinant သုညဆိုရင် inverse မရှိပါဘူး။ inverse ကို မူလ matrix နဲ့ မြှောက်ရင် identity matrix ရမရ စစ်နိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ- [[2,1],[3,4]] ရဲ့ determinant က 8-3=5 ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "order က row × column",
+    "AB နဲ့ BA ယေဘုယျအားဖြင့် မတူပါ",
+    "determinant သုညဆိုရင် inverse မရှိပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "Find the determinant of [[3, 1], [2, 4]].",
+    "options": [
+     "5 as the value",
+     "-10 in total value",
+     "14 exactly in value",
+     "10"
+    ],
+    "answer": 3,
+    "explanationMm": "3×4-1×2=12-2=10 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-09",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "probability-statistics",
+   "titleMm": "ဖြစ်နိုင်ခြေ၊ expected value နှင့် ရွေးချယ်မှု",
+   "titleEn": "Probability, Expected Value and Counting",
+   "sections": [
+    {
+     "headingMm": "မပြန်ထည့်ဘဲ ရွေးခြင်း",
+     "bodyMm": "ပစ္စည်းတစ်ခုကို ထုတ်ပြီး ပြန်မထည့်ရင် နောက်အကြိမ်အတွက် စုစုပေါင်းရော အမျိုးအစားအရေအတွက်ပါ ပြောင်းပါတယ်။ အဆင့်တိုင်းရဲ့ ဖြစ်နိုင်ခြေကို မြှောက်ပြီး ပေါင်းစပ်ဖြစ်နိုင်ခြေ ရှာပါ။ သစ်ပင်ပုံက အဆင့်တွေကို ရှင်းလင်းစေပါတယ်။ ပြန်ထည့်ရင်တော့ ဖြစ်နိုင်ခြေတွေ မပြောင်းပါဘူး။",
+     "exampleMm": "ဥပမာ- အနီ 3၊ အပြာ 2 ရှိတဲ့ အိတ်က အနီနှစ်လုံး ဆက်တိုက်ရဖို့ 3/5×2/4=3/10 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Expected value (မျှော်လင့်တန်ဖိုး)",
+     "bodyMm": "expected value က ရလဒ်တစ်ခုချင်းစီရဲ့ တန်ဖိုးကို သူ့ဖြစ်နိုင်ခြေနဲ့ မြှောက်ပြီး ပေါင်းတာပါ။ ဒါက ရေရှည်ပျမ်းမျှ ဖြစ်ပြီး တစ်ကြိမ်တည်းရဲ့ ရလဒ် မဟုတ်ပါဘူး။ ကစားပွဲတစ်ခုမှာ expected net gain က အပေါင်းဆိုရင် ကစားသူကို သာပြီး အနှုတ်ဆိုရင် မသာပါဘူး။ ဝင်ကြေးကို နှုတ်ဖို့ မမေ့ပါနဲ့။",
+     "exampleMm": "ဥပမာ- 500 ကို ဖြစ်နိုင်ခြေ 0.1 နဲ့ ရရင် expected payout က 50 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "permutation နှင့် combination",
+     "bodyMm": "အစဉ်အရေးကြီးရင် permutation၊ မရေးကြီးရင် combination သုံးပါတယ်။ n ခုထဲက r ခု ရွေးတဲ့ combination အရေအတွက်က n!/(r!(n-r)!) ဖြစ်ပါတယ်။ factorial ဆိုတာ ကိန်းကနေ 1 အထိ မြှောက်လဒ်ပါ။ မေးခွန်းမှာ အစဉ်အရေးကြီးမှု ရှိမရှိ အရင် ဆုံးဖြတ်ပါ။",
+     "exampleMm": "ဥပမာ- 5 ယောက်ထဲက 2 ယောက် ရွေးတဲ့နည်း 5!/(2!3!)=10 နည်း ရှိပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ပြန်မထည့်ရင် ဖြစ်နိုင်ခြေ ပြောင်းသည်",
+    "expected value က ရေရှည်ပျမ်းမျှ",
+    "အစဉ်မရေးကြီးရင် combination သုံးပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "A game pays 200 kyat with probability 0.5 and nothing otherwise. What is the expected payout?",
+    "options": [
+     "100 kyat",
+     "50 kyat as payout",
+     "0 kyat in total",
+     "200 kyat exactly"
+    ],
+    "answer": 0,
+    "explanationMm": "200×0.5=100 kyat ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-10",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "probability-statistics",
+   "titleMm": "စာရင်းအင်း တိုင်းတာမှုများ",
+   "titleEn": "Statistical Measures",
+   "sections": [
+    {
+     "headingMm": "အလယ်တန်ဖိုး တိုင်းတာမှုများ",
+     "bodyMm": "mean က တန်ဖိုးအားလုံး ပေါင်းပြီး အရေအတွက်နဲ့ စားတာပါ။ median က အစဉ်လိုက်စီပြီးနောက် အလယ်တန်ဖိုး ဖြစ်ပြီး mode က အများဆုံး ထပ်တဲ့တန်ဖိုးပါ။ အစွန်းတန်ဖိုးတွေက mean ကို အများကြီး သက်ရောက်နိုင်ပေမယ့် median ကို သိပ်မသက်ရောက်ပါဘူး။ ဒေတာအမျိုးအစားအလိုက် သင့်တော်တဲ့ တိုင်းတာမှု ရွေးပါ။",
+     "exampleMm": "ဥပမာ- 3, 5, 5, 100 မှာ median က 5 ဖြစ်ပေမယ့် mean က 28.25 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "quartile နှင့် IQR",
+     "bodyMm": "lower quartile Q1 က အောက်ပိုင်း အလယ်တန်ဖိုး၊ upper quartile Q3 က အပေါ်ပိုင်း အလယ်တန်ဖိုး ဖြစ်ပါတယ်။ interquartile range က Q3-Q1 ဖြစ်ပြီး အလယ် 50% ဒေတာရဲ့ ပျံ့နှံ့မှုကို ပြပါတယ်။ IQR က အစွန်းတန်ဖိုးတွေကြောင့် သိပ်မပြောင်းပါဘူး။ box plot မှာ ဒီတန်ဖိုးတွေကို သုံးပါတယ်။",
+     "exampleMm": "ဥပမာ- Q1=10၊ Q3=22 ဆိုရင် IQR က 12 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "variance နှင့် standard deviation",
+     "bodyMm": "variance က mean ကနေ ကွာခြားချက်နှစ်ထပ်တွေရဲ့ ပျမ်းမျှ ဖြစ်ပါတယ်။ standard deviation က variance ရဲ့ နှစ်ထပ်ကိန်းရင်းဖြစ်ပြီး မူလယူနစ်နဲ့ ပြန်ရပါတယ်။ ပျံ့နှံ့မှု များလေ standard deviation ကြီးလေ ဖြစ်ပါတယ်။ တွက်တဲ့အခါ mean ကို အရင် ရှာပြီး အဆင့်လိုက် လုပ်ပါ။",
+     "exampleMm": "ဥပမာ- 2, 4, 6 ရဲ့ mean က 4၊ variance က (4+0+4)/3≈2.67၊ standard deviation က ≈1.63 ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "median က အစွန်းတန်ဖိုးကြောင့် သိပ်မပြောင်းပါ",
+    "ဖော်မြူလာ: IQR = Q3 - Q1",
+    "standard deviation က variance ရဲ့ နှစ်ထပ်ကိန်းရင်း"
+   ],
+   "checkQuestion": {
+    "prompt": "A data set has Q1 = 5 and Q3 = 13. What is the IQR?",
+    "options": [
+     "18 exactly in value",
+     "8",
+     "9 as the range value",
+     "5 in total value"
+    ],
+    "answer": 1,
+    "explanationMm": "IQR=13-5=8 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-11",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "geometry",
+   "titleMm": "စက်ဝိုင်း သီအိုရီများ",
+   "titleEn": "Circle Theorems",
+   "sections": [
+    {
+     "headingMm": "အလယ်ထောင့်နှင့် ပတ်လည်ထောင့်",
+     "bodyMm": "arc တစ်ခုတည်းကနေ အလယ်မှာ ဖြစ်တဲ့ထောင့်က ပတ်လည်မှာ ဖြစ်တဲ့ထောင့်ရဲ့ နှစ်ဆ ဖြစ်ပါတယ်။ ဒီကနေ segment တစ်ခုတည်းထဲက ထောင့်တွေ တူတယ်ဆိုတာ ရပါတယ်။ ပုံမှာ arc ကို အရင် ခွဲခြားပြီး ထောင့်နှစ်ခု တူညီတဲ့ arc ကို ကြည့်နေလား စစ်ပါ။ သက်သေပြရင် isosceles တြိဂံတွေ သုံးနိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ- အလယ်ထောင့် 80° ဆိုရင် တူညီတဲ့ arc ပေါ်က ပတ်လည်ထောင့်က 40° ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "semicircle နှင့် cyclic quadrilateral",
+     "bodyMm": "semicircle ထဲက ထောင့်က ထောင့်မှန် 90° ဖြစ်ပါတယ်။ စက်ဝိုင်းပေါ်မှာ ထောင့်လေးခုလုံး ရှိတဲ့ cyclic quadrilateral မှာ ဆန့်ကျင်ဘက်ထောင့်တွေ ပေါင်းရင် 180° ဖြစ်ပါတယ်။ ဒီသီအိုရီတွေကို သုံးရင် အမှတ်တွေ စက်ဝိုင်းပေါ်မှာ ရှိတာ သေချာရပါမယ်။ ပုံဆွဲပြီး အမှတ်တွေ မှတ်ထားပါ။",
+     "exampleMm": "ဥပမာ- cyclic quadrilateral ရဲ့ ထောင့်တစ်ခု 110° ဆိုရင် ဆန့်ကျင်ဘက်ထောင့်က 70° ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "tangent များ",
+     "bodyMm": "tangent က ထိတွေ့အမှတ်မှာ အချင်းဝက်နဲ့ ထောင့်မှန် ဖြစ်ပါတယ်။ ပြင်ပအမှတ်တစ်ခုကနေ ဆွဲတဲ့ tangent နှစ်ခုရဲ့ အလျား တူပါတယ်။ alternate segment theorem အရ tangent နဲ့ chord ကြားထောင့်က alternate segment ထဲက ထောင့်နဲ့ တူပါတယ်။ အချင်းဝက်ဆွဲရင် ထောင့်မှန်တြိဂံ ရနိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ- အချင်းဝက် 5၊ အလယ်ကနေ ပြင်ပအမှတ်အကွာအဝေး 13 ဆိုရင် tangent အလျားက 12 ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အလယ်ထောင့်က ပတ်လည်ထောင့်ရဲ့ နှစ်ဆ",
+    "semicircle ထဲက ထောင့်က 90°",
+    "tangent က အချင်းဝက်နဲ့ ထောင့်မှန်"
+   ],
+   "checkQuestion": {
+    "prompt": "The angle at the centre of a circle is 100°. What is the angle at the circumference on the same arc?",
+    "options": [
+     "80° in total value",
+     "100° exactly in value",
+     "50°",
+     "200° as the angle"
+    ],
+    "answer": 2,
+    "explanationMm": "ပတ်လည်ထောင့်က အလယ်ထောင့်ရဲ့ တစ်ဝက်ဖြစ်လို့ 50° ပါ။"
+   }
+  },
+  {
+   "id": "grade12-mathematics-lesson-12",
+   "subjectId": "grade12-mathematics",
+   "chapterId": "geometry",
+   "titleMm": "တိုင်းတာမှုနှင့် coordinate geometry",
+   "titleEn": "Mensuration and Coordinate Geometry",
+   "sections": [
+    {
+     "headingMm": "မျက်နှာပြင်ဧရိယာနှင့် ထုထည်",
+     "bodyMm": "cuboid ရဲ့ မျက်နှာပြင်ဧရိယာက 2(lw+lh+wh)၊ ထုထည်က lwh ဖြစ်ပါတယ်။ cylinder ထုထည်က πr²h၊ cone က (1/3)πr²h၊ sphere က (4/3)πr³ ဖြစ်ပါတယ်။ မျက်နှာပြင်ဧရိယာက စတုရန်းယူနစ်၊ ထုထည်က ကုဗယူနစ်နဲ့ တိုင်းပါတယ်။ အချင်းပေးထားရင် အချင်းဝက်အဖြစ် ပြောင်းပါ။",
+     "exampleMm": "ဥပမာ- r=3၊ h=4 cone ထုထည်က (1/3)π×9×4=12π ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "တူညီပုံများ",
+     "bodyMm": "အလျားအချိုး k ဆိုရင် ဧရိယာအချိုးက k²၊ ထုထည်အချိုးက k³ ဖြစ်ပါတယ်။ ဒါက မျက်နှာပြင်ဧရိယာနဲ့ ထုထည်မှာလည်း သက်ရောက်ပါတယ်။ အချိုးကို ဘယ်ပုံကနေ ဘယ်ပုံသို့ ဆိုတာ ဦးတည်ရာ သတိထားပါ။ ပြောင်းပြန်အချိုး ရေးမိရင် အဖြေ မှားပါတယ်။",
+     "exampleMm": "ဥပမာ- အလျားအချိုး 1:3 ဆိုရင် ထုထည်အချိုး 1:27 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Coordinate geometry (ကိုဩဒိနိတ်ဂျီဩမေတြီ)",
+     "bodyMm": "အမှတ်နှစ်ခုကြား gradient က (y₂-y₁)/(x₂-x₁) ဖြစ်ပါတယ်။ midpoint က coordinate ပျမ်းမျှ၊ အကွာအဝေးက √(Δx²+Δy²) ဖြစ်ပါတယ်။ မျဉ်းဖြောင့်ညီမျှခြင်းကို y=mx+c ပုံစံ ရေးနိုင်ပြီး m က gradient၊ c က y-intercept ပါ။ perpendicular မျဉ်းတွေရဲ့ gradient မြှောက်လဒ်က -1 ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ- (0,0) နဲ့ (3,4) ကြား အကွာအဝေးက 5၊ gradient က 4/3 ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "cone ထုထည်က cylinder ရဲ့ သုံးပုံတစ်ပုံ",
+    "ထုထည်အချိုးက အလျားအချိုး ကုဗ",
+    "perpendicular gradient မြှောက်လဒ်က -1"
+   ],
+   "checkQuestion": {
+    "prompt": "Two similar solids have lengths in ratio 1:2. What is the ratio of their volumes?",
+    "options": [
+     "1 : 4 as the ratio",
+     "2 : 1 in total order",
+     "1 : 2 exactly",
+     "1 : 8"
+    ],
+    "answer": 3,
+    "explanationMm": "ထုထည်အချိုးက အလျားအချိုးရဲ့ ကုဗဖြစ်လို့ 1:8 ပါ။"
+   }
+  }
+ ]
+}

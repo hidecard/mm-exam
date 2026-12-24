@@ -1,0 +1,486 @@
+{
+ "packId": "grade12-chemistry",
+ "subjectId": "grade12-chemistry",
+ "lessons": [
+  {
+   "id": "g12-chem-lesson-01",
+   "subjectId": "grade12-chemistry",
+   "chapterId": "atomic-periodic",
+   "titleMm": "အက်တမ်ဖွဲ့စည်းပုံနှင့် isotope များ",
+   "titleEn": "Atomic Structure and Isotopes",
+   "sections": [
+    {
+     "headingMm": "အမှုန်သုံးမျိုး",
+     "bodyMm": "atom တစ်ခုမှာ nucleus ထဲမှာ proton နဲ့ neutron ရှိပြီး electron များက shell များမှာ လှည့်နေပါတယ်။ proton charge +1၊ electron charge −1၊ neutron charge မရှိပါ။ atomic number က proton အရေအတွက် ဖြစ်ပြီး element ကို ဆုံးဖြတ်ပါတယ်။ mass number က proton နဲ့ neutron ပေါင်းလဒ် ဖြစ်ပါတယ်။ neutral atom မှာ proton နဲ့ electron အရေအတွက် တူညီပါတယ်။",
+     "exampleMm": "ဥပမာ: sodium atomic number 11၊ mass number 23 ဆိုရင် neutron = 23 − 11 = 12 လုံး ရှိပါတယ်။"
+    },
+    {
+     "headingMm": "Electron shell များ",
+     "bodyMm": "ပထမ shell က electron 2 လုံး၊ ဒုတိယနဲ့ တတိယ shell က 8 လုံးစီ ဆန့်ပါတယ်။ electron configuration ကို 2, 8, 1 လို ရေးပါတယ်။ အပြင်ဆုံး shell ထဲက electron အရေအတွက်က group နံပါတ်နဲ့ ဆက်စပ်ပြီး ဓာတုဂုဏ်သတ္တိကို ဆုံးဖြတ်ပါတယ်။ shell အရေအတွက်က period နံပါတ်နဲ့ တူညီပါတယ်။",
+     "exampleMm": "ဥပမာ: chlorine atomic number 17 ဆိုရင် configuration က 2, 8, 7 ဖြစ်ပြီး Group 17၊ Period 3 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Isotope များ",
+     "bodyMm": "isotope ဆိုတာ proton အရေအတွက် တူညီပြီး neutron အရေအတွက် ကွာခြားတဲ့ atom များ ဖြစ်ပါတယ်။ electron အစီအစဉ် တူညီလို့ ဓာတုဂုဏ်သတ္တိ အတူတူပဲ ဖြစ်ပေမဲ့ mass ကွာခြားပါတယ်။ relative atomic mass က isotope များ၏ အလေးချိန်ပါ ပျမ်းမျှ ဖြစ်ပါတယ်။ အချို့ isotope များက radioactive ဖြစ်ပြီး ဆေးဘက်မှာ အသုံးဝင်ပါတယ်။",
+     "exampleMm": "ဥပမာ: chlorine isotope 35 (75%) နဲ့ 37 (25%) ဆိုရင် Ar = (35×75 + 37×25)/100 = 35.5 ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "atomic number = proton အရေအတွက်",
+    "ဖော်မြူလာ: mass number = proton + neutron",
+    "isotope များ ဓာတုဂုဏ်သတ္တိ တူညီပါတယ်"
+   ],
+   "checkQuestion": {
+    "prompt": "An atom has 15 protons and 16 neutrons. Its mass number is:",
+    "options": [
+     "31",
+     "15 exactly",
+     "16 exactly",
+     "1 exactly"
+    ],
+    "answer": 0,
+    "explanationMm": "mass number = 15 + 16 = 31 ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "g12-chem-lesson-02",
+   "subjectId": "grade12-chemistry",
+   "chapterId": "atomic-periodic",
+   "titleMm": "Periodic table လမ်းကြောင်းများ",
+   "titleEn": "Periodic Table Trends",
+   "sections": [
+    {
+     "headingMm": "Group နှင့် period",
+     "bodyMm": "periodic table မှာ ဒေါင်လိုက် ကော်လံကို group၊ အလျားလိုက် အတန်းကို period လို့ ခေါ်ပါတယ်။ group တစ်ခုတည်းက element များမှာ အပြင်ဆုံး electron အရေအတွက် တူညီလို့ ဓာတုဂုဏ်သတ္တိ ဆင်တူပါတယ်။ period တစ်ခုတည်းမှာ shell အရေအတွက် တူညီပါတယ်။ noble gas များက အပြင် shell ပြည့်လို့ ဓာတ်ပြုမှု အလွန်နည်းပါတယ်။",
+     "exampleMm": "ဥပမာ: potassium configuration 2, 8, 8, 1 ဖြစ်လို့ Group 1၊ Period 4 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Group 1 နှင့် Group 17",
+     "bodyMm": "Group 1 metal များက အပြင် electron တစ်လုံး ဆုံးရှုံးပြီး +1 ion ဖြစ်လွယ်ပါတယ်။ group အောက်ဆင်းရင် atom ကြီးလာပြီး အပြင် electron က nucleus မှ ဝေးလို့ ဆုံးရှုံးလွယ်ကာ reactivity တိုးပါတယ်။ Group 17 halogen များက electron တစ်လုံး ရယူပြီး −1 ion ဖြစ်ပါတယ်။ group အောက်ဆင်းရင် reactivity လျော့ပါတယ်။",
+     "exampleMm": "ဥပမာ: potassium က lithium ထက် ရေနဲ့ ပိုပြင်းပြင်း ဓာတ်ပြုပါတယ်၊ အပြင် electron ဆုံးရှုံးလွယ်လို့ပါ။ ဂဏန်းဖြင့် ကြည့်ရင် lithium configuration 2,1 (shell 2 ခု)၊ potassium 2,8,8,1 (shell 4 ခု) ဖြစ်လို့ potassium ရဲ့ အပြင် electron က nucleus မှ shell 2 ခု ပိုဝေးပါတယ်။"
+    },
+    {
+     "headingMm": "Period တစ်လျှောက် ပြောင်းလဲမှု",
+     "bodyMm": "period တစ်လျှောက် ဘယ်မှ ညာသို့ metallic character လျော့ပြီး non-metal character တိုးပါတယ်။ atomic radius လျော့သွားပါတယ်၊ nucleus charge တိုးပြီး electron များကို ပိုဆွဲလို့ပါ။ oxide များက basic မှ acidic သို့ ပြောင်းလဲသွားပါတယ်။ ဒီလမ်းကြောင်းများက element အသစ်များ၏ ဂုဏ်သတ္တိ ခန့်မှန်းရာမှာ အသုံးဝင်ပါတယ်။",
+     "exampleMm": "ဥပမာ: Period 3 မှာ sodium oxide က basic၊ sulfur oxide က acidic ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "group = အပြင် electron တူ၊ period = shell အရေအတွက် တူ",
+    "Group 1 reactivity အောက်ဆင်းရင် တိုး၊ Group 17 လျော့",
+    "period တစ်လျှောက် metallic character လျော့ပါတယ်"
+   ],
+   "checkQuestion": {
+    "prompt": "Which element is in Group 2 and Period 3? (Mg atomic number 12)",
+    "options": [
+     "sodium metal element",
+     "chlorine gas element",
+     "magnesium",
+     "argon noble gas"
+    ],
+    "answer": 2,
+    "explanationMm": "magnesium configuration 2, 8, 2 ဖြစ်လို့ အပြင် electron 2 လုံး (Group 2)၊ shell 3 ခု (Period 3) ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "g12-chem-lesson-03",
+   "subjectId": "grade12-chemistry",
+   "chapterId": "bonding",
+   "titleMm": "Ionic နှင့် covalent နှောင်ကြိုး",
+   "titleEn": "Ionic and Covalent Bonding",
+   "sections": [
+    {
+     "headingMm": "Ionic bonding (အိုင်းယွန်းနှောင်ကြိုး)",
+     "bodyMm": "metal က အပြင် electron များကို non-metal သို့ လွှဲပြောင်းပေးရင် ionic bond ဖြစ်ပါတယ်။ metal က positive ion၊ non-metal က negative ion ဖြစ်ပြီး ဆန့်ကျင်ဘက် charge များကြား electrostatic attraction က နှောင်ကြိုး ဖြစ်ပါတယ်။ နှစ်ခုလုံး noble gas configuration ရရှိပါတယ်။ ionic compound များက giant lattice ဖွဲ့စည်းပါတယ်။",
+     "exampleMm": "ဥပမာ: magnesium (2,8,2) က electron 2 လုံး ဆုံးရှုံးပြီး Mg²⁺ (2,8) ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Covalent bonding (အီလက်ထရွန်မျှဝေနှောင်ကြိုး)",
+     "bodyMm": "non-metal atom များက electron pair များကို မျှဝေပြီး covalent bond ဖွဲ့ပါတယ်။ single bond မှာ pair တစ်စုံ၊ double bond မှာ နှစ်စုံ၊ triple bond မှာ သုံးစုံ မျှဝေပါတယ်။ မျှဝေခြင်းဖြင့် atom နှစ်ခုလုံး အပြင် shell ပြည့်သွားပါတယ်။ molecule များ ဖြစ်ပေါ်ပြီး molecule ကြား အားနည်းတဲ့ force သာ ရှိပါတယ်။",
+     "exampleMm": "ဥပမာ: methane CH₄ မှာ carbon က hydrogen လေးလုံးနဲ့ single bond လေးခု ဖွဲ့ပြီး electron 4 စုံ မျှဝေပါတယ်။"
+    },
+    {
+     "headingMm": "Formula ရေးနည်း",
+     "bodyMm": "ionic formula ရေးရာမှာ စုစုပေါင်း charge သုည ဖြစ်အောင် ion အချိုး ညှိရပါတယ်။ charge များကို အပြန်အလှန် လဲလှယ်တဲ့ နည်းလမ်း သုံးနိုင်ပါတယ်။ ဥပမာ Al³⁺ နဲ့ O²⁻ ဆိုရင် Al₂O₃ ဖြစ်ပါတယ်။ polyatomic ion များမှာ ကွင်းခတ်ဖို့ လိုနိုင်ပါတယ်၊ ဥပမာ Ca(OH)₂ ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ: Ca²⁺ နဲ့ Cl⁻ ဆိုရင် charge မျှတဖို့ Cl⁻ နှစ်လုံး လိုလို့ CaCl₂ ဖြစ်ပါတယ်၊ +2 + 2×(−1) = 0 ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "ionic: electron လွှဲပြောင်း၊ covalent: electron မျှဝေ",
+    "formula မှာ စုစုပေါင်း charge သုည ဖြစ်ရပါတယ်",
+    "နှစ်မျိုးလုံး noble gas configuration ရရှိပါတယ်"
+   ],
+   "checkQuestion": {
+    "prompt": "The formula of magnesium chloride is:",
+    "options": [
+     "MgCl compound",
+     "Mg₂Cl compound",
+     "MgCl₃ compound",
+     "MgCl₂"
+    ],
+    "answer": 3,
+    "explanationMm": "Mg²⁺ အတွက် Cl⁻ နှစ်လုံး လိုအပ်ပါတယ်၊ +2 + 2×(−1) = 0 ဖြစ်လို့ MgCl₂ ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "g12-chem-lesson-04",
+   "subjectId": "grade12-chemistry",
+   "chapterId": "bonding",
+   "titleMm": "ဖွဲ့စည်းပုံနှင့် ဂုဏ်သတ္တိ",
+   "titleEn": "Structure and Properties",
+   "sections": [
+    {
+     "headingMm": "Giant ionic lattice (အိုင်းယွန်းဇာကွက်)",
+     "bodyMm": "ionic compound များမှာ ion များက ပုံမှန် lattice အဖြစ် စီထားပြီး ဆွဲငင်အား ပြင်းပါတယ်။ ဒါကြောင့် melting point မြင့်ပါတယ်။ အစိုင်အခဲအခြေအနေမှာ ion များ မရွေ့နိုင်လို့ လျှပ်စစ် မစီးပါ။ အရည်ပျော်ရင် ဒါမှမဟုတ် ရေမှာ ပျော်ဝင်ရင် ion များ ရွေ့နိုင်ပြီး လျှပ်စစ် စီးပါတယ်။",
+     "exampleMm": "ဥပမာ: NaCl melting point 801 °C ခန့် ရှိပြီး အရည်ပျော်မှ လျှပ်စစ် စီးပါတယ်။"
+    },
+    {
+     "headingMm": "Simple molecular နှင့် giant covalent",
+     "bodyMm": "simple molecule များကြား အားနည်းတဲ့ intermolecular force သာ ရှိလို့ melting/boiling point နိမ့်ပါတယ်။ molecule အတွင်း covalent bond ကတော့ ပြင်းပါတယ်။ diamond နဲ့ silicon dioxide က giant covalent structure ဖြစ်ပြီး bond ပြင်းများစွာ ချိုးရလို့ melting point အလွန် မြင့်ပါတယ်။ graphite မှာ layer များကြား ရွေ့နိုင်ပြီး delocalised electron များကြောင့် လျှပ်စစ် စီးပါတယ်။",
+     "exampleMm": "ဥပမာ: CO₂ က −78 °C မှာ gas ဖြစ်သွားပေမဲ့ SiO₂ က 1600 °C ကျော်မှ အရည်ပျော်ပါတယ်။"
+    },
+    {
+     "headingMm": "Metallic bonding (သတ္တုနှောင်ကြိုး)",
+     "bodyMm": "metal များမှာ positive ion များကြား delocalised electron ပင်လယ် ရှိပါတယ်။ ဒီ electron များက ရွေ့လျားနိုင်လို့ metal များ လျှပ်စစ်နဲ့ အပူ ကောင်းကောင်း စီးပါတယ်။ layer များ လျှောချနိုင်လို့ metal များကို ပုံသွင်းနိုင်ပြီး ကြိုးဆွဲနိုင်ပါတယ်။ ဆွဲငင်အား ပြင်းလို့ melting point များသောအားဖြင့် မြင့်ပါတယ်။",
+     "exampleMm": "ဥပမာ: copper ကြိုးထဲမှာ electron များ ရွေ့လျားပြီး current သယ်ဆောင်ပါတယ်။ ဂဏန်းဖြင့်: copper ကြိုးမှာ 12 V ဆက်ပြီး resistance 4 Ω ဆိုရင် current I = V/R = 12/4 = 3 A စီးပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ionic: melting point မြင့်၊ အရည်ပျော်မှ လျှပ်စစ် စီး",
+    "simple molecular: boiling point နိမ့်",
+    "metallic: delocalised electron များကြောင့် လျှပ်စစ် စီး"
+   ],
+   "checkQuestion": {
+    "prompt": "Which substance conducts electricity when molten but not when solid?",
+    "options": [
+     "copper metal wire",
+     "sodium chloride",
+     "diamond crystal",
+     "methane gas"
+    ],
+    "answer": 1,
+    "explanationMm": "NaCl အစိုင်အခဲမှာ ion များ မရွေ့နိုင်ဘဲ အရည်ပျော်ရင် ရွေ့နိုင်လို့ လျှပ်စစ် စီးပါတယ်။"
+   }
+  },
+  {
+   "id": "g12-chem-lesson-05",
+   "subjectId": "grade12-chemistry",
+   "chapterId": "mole-stoichiometry",
+   "titleMm": "Mole တွက်ချက်မှုများ",
+   "titleEn": "Mole Calculations",
+   "sections": [
+    {
+     "headingMm": "Mole ဆိုတာ ဘာလဲ",
+     "bodyMm": "mole ဆိုတာ အမှုန်အရေအတွက် တိုင်းတဲ့ ယူနစ် ဖြစ်ပါတယ်။ 1 mol မှာ အမှုန် 6.02×10²³ လုံး ပါဝင်ပြီး ဒါကို Avogadro constant လို့ ခေါ်ပါတယ်။ element တစ်ခု၏ 1 mol mass က gram ဖြင့် Ar နဲ့ တူညီပြီး compound အတွက် Mr နဲ့ တူညီပါတယ်။ ဒါကြောင့် mole က mass နဲ့ အမှုန်အရေအတွက်ကို ဆက်စပ်ပေးပါတယ်။",
+     "exampleMm": "ဥပမာ: ရေ Mr = 18 ဖြစ်လို့ 1 mol ရေရဲ့ mass က 18 g ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "အခြေခံ ပုံသေနည်းများ",
+     "bodyMm": "moles n = mass / Mr ဖြစ်ပြီး mass = n × Mr ဖြစ်ပါတယ်။ gas အတွက် room condition မှာ 1 mol က 24 dm³ နေရာယူပါတယ်။ solution အတွက် concentration = moles / volume (dm³) ဖြစ်ပါတယ်။ cm³ ကို dm³ ပြောင်းဖို့ 1000 နဲ့ စားရတာ မမေ့ပါနဲ့။ unit များကို အမြဲ စစ်ဆေးပါ။",
+     "exampleMm": "ဥပမာ: CO₂ 22 g ဆိုရင် n = 22/44 = 0.5 mol ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Equation မှ တွက်ချက်ခြင်း",
+     "bodyMm": "balanced equation ထဲက coefficient များက mole အချိုးကို ပြပါတယ်။ ဥပမာ 2H₂ + O₂ → 2H₂O မှာ H₂ 2 mol က ရေ 2 mol ပေးပါတယ်။ တွက်ချက်ရာမှာ ပထမ သိထားတဲ့ ပစ္စည်းရဲ့ mole ရှာပါ၊ အချိုးသုံးပြီး လိုချင်တဲ့ ပစ္စည်းရဲ့ mole ရှာပါ၊ နောက်ဆုံး mass ဒါမှမဟုတ် volume သို့ ပြောင်းပါ။",
+     "exampleMm": "ဥပမာ: Mg 12 g (0.5 mol) က acid နဲ့ ဓာတ်ပြုရင် H₂ 0.5 mol ထွက်ပြီး volume = 0.5×24 = 12 dm³ ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "n = m/Mr၊ mass = n × Mr",
+    "ဖော်မြူလာ: gas 1 mol = 24 dm³ (room condition)",
+    "equation coefficient = mole အချိုး"
+   ],
+   "checkQuestion": {
+    "prompt": "How many moles are in 20 g of calcium carbonate? (Mr = 100)",
+    "options": [
+     "2.0 mol exactly",
+     "5.0 mol exactly",
+     "0.2 mol",
+     "2000 mol exactly"
+    ],
+    "answer": 2,
+    "explanationMm": "n = m/Mr = 20/100 = 0.2 mol ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "g12-chem-lesson-06",
+   "subjectId": "grade12-chemistry",
+   "chapterId": "mole-stoichiometry",
+   "titleMm": "Concentration နှင့် yield",
+   "titleEn": "Concentration and Yield",
+   "sections": [
+    {
+     "headingMm": "Concentration (ပျော်ဝင်မှုပြင်းအား)",
+     "bodyMm": "concentration ဆိုတာ solution 1 dm³ ထဲမှာ ပျော်ဝင်နေတဲ့ solute mole အရေအတွက် ဖြစ်ပါတယ်။ concentration = moles/volume ဖြစ်ပြီး unit က mol/dm³ ဖြစ်ပါတယ်။ titration မှာ ဒီပုံသေနည်းကို အသုံးများပါတယ်။ volume ကို cm³ မှ dm³ သို့ ပြောင်းဖို့ 1000 နဲ့ စားရပါတယ်။",
+     "exampleMm": "ဥပမာ: 0.1 mol ကို 250 cm³ မှာ ပျော်ရင် concentration = 0.1/0.25 = 0.4 mol/dm³ ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Percentage yield (ရာခိုင်နှုန်းထွက်နှုန်း)",
+     "bodyMm": "percentage yield = (အမှန်တကယ် ရရှိတဲ့ mass / သီအိုရီအရ ရသင့်တဲ့ mass) × 100 ဖြစ်ပါတယ်။ yield က 100% ထက် နည်းရတဲ့ အကြောင်းများက reaction မပြီးဆုံးခြင်း၊ ပစ္စည်း ဆုံးရှုံးခြင်း၊ ဘေးထွက် reaction များ ဖြစ်ပါတယ်။ စက်မှုလုပ်ငန်းမှာ yield မြင့်လေ ကုန်ကျစရိတ် သက်သာလေ ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ: သီအိုရီအရ 80 g ရသင့်ပြီး 60 g ရရင် yield = 60/80×100 = 75% ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Atom economy နှင့် limiting reagent",
+     "bodyMm": "atom economy က reactant atom များထဲက product အဖြစ် ပြောင်းသွားတဲ့ ရာခိုင်နှုန်း ဖြစ်ပါတယ်။ မြင့်လေ စွန့်ပစ်ပစ္စည်း နည်းလေ ဖြစ်ပါတယ်။ limiting reagent ဆိုတာ အရင်ကုန်သွားပြီး product ပမာဏကို ကန့်သတ်တဲ့ reactant ဖြစ်ပါတယ်။ reactant တစ်ခုချင်းစီရဲ့ mole ကို နှိုင်းယှဉ်ပြီး ရှာရပါတယ်။",
+     "exampleMm": "ဥပမာ: H₂ 4 g (2 mol) နဲ့ O₂ 32 g (1 mol) က အချိုး အတိအကျ ဖြစ်ပြီး ရေ 36 g ရပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဖော်မြူလာ: concentration = moles/volume (dm³)",
+    "ဖော်မြူလာ: percentage yield = actual/theoretical × 100",
+    "limiting reagent က product ပမာဏကို ကန့်သတ်ပါတယ်"
+   ],
+   "checkQuestion": {
+    "prompt": "0.5 mol of solute in 250 cm³ of solution has concentration:",
+    "options": [
+     "2 mol/dm³",
+     "0.125 mol/dm³",
+     "0.5 mol/dm³ exactly",
+     "125 mol/dm³ exactly"
+    ],
+    "answer": 0,
+    "explanationMm": "volume = 0.25 dm³ ဖြစ်လို့ concentration = 0.5/0.25 = 2 mol/dm³ ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "g12-chem-lesson-07",
+   "subjectId": "grade12-chemistry",
+   "chapterId": "acids-bases-equilibrium",
+   "titleMm": "pH နှင့် neutralisation",
+   "titleEn": "pH and Neutralisation",
+   "sections": [
+    {
+     "headingMm": "Acid နှင့် base",
+     "bodyMm": "acid က ရေမှာ H⁺ ion ပေးပြီး base က H⁺ ကို လက်ခံပါတယ်။ ရေမှာ ပျော်တဲ့ base ကို alkali လို့ ခေါ်ပါတယ်။ strong acid က လုံးဝ ionise ဖြစ်ပြီး weak acid က တစ်စိတ်တစ်ပိုင်းသာ ionise ဖြစ်ပါတယ်။ acid + alkali → salt + water ဖြစ်ပြီး ဒါကို neutralisation လို့ ခေါ်ပါတယ်။",
+     "exampleMm": "ဥပမာ: HCl + NaOH → NaCl + H₂O ဖြစ်ပါတယ်။ ဂဏန်းဖြင့်: HCl 0.1 mol က NaOH 0.1 mol နဲ့ အတိအကျ ဓာတ်ပြုပြီး NaCl 0.1 mol (5.85 g) ရပါတယ်။"
+    },
+    {
+     "headingMm": "pH scale (pH စကေး)",
+     "bodyMm": "pH scale က 0 မှ 14 ထိ ရှိပါတယ်။ pH 7 က neutral၊ 7 အောက်က acidic၊ 7 အထက်က alkaline ဖြစ်ပါတယ်။ pH တစ်ယူနစ် ကွာခြားမှုက H⁺ concentration 10 ဆ ကွာခြားမှု ဖြစ်ပါတယ်။ universal indicator က pH အလိုက် အရောင် ပြောင်းပြီး အနီက ပြင်းတဲ့ acid၊ ခရမ်းက ပြင်းတဲ့ alkali ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ: pH 2 solution က pH 4 solution ထက် H⁺ 100 ဆ ပိုများပါတယ်။"
+    },
+    {
+     "headingMm": "Salt များ ပြင်ဆင်ခြင်း",
+     "bodyMm": "soluble salt ပြင်ဆင်ရာမှာ acid ကို အပူပေးပြီး insoluble base ပိုပို ထည့်ကာ စစ်ထုတ်ပြီး အရည်ကို အငွေ့ပျံစေပြီး crystal ရယူပါတယ်။ titration နည်းကို soluble reactant နှစ်ခုလုံးအတွက် သုံးပါတယ်။ salt အမည်က metal နဲ့ acid အမျိုးအစားမှ လာပါတယ်၊ sulfuric acid က sulfate၊ hydrochloric acid က chloride၊ nitric acid က nitrate ပေးပါတယ်။",
+     "exampleMm": "ဥပမာ: copper oxide + sulfuric acid → copper sulfate + water ဖြစ်ပါတယ်။ ဂဏန်းဖြင့်: CuO 8 g (Mr 80၊ 0.1 mol) က CuSO₄ 0.1 mol ပေးပြီး hydrated crystal mass ခန့်မှန်း 25 g ရနိုင်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဖော်မြူလာ: acid + alkali → salt + water",
+    "pH 7 neutral၊ အောက်က acidic၊ အထက်က alkaline",
+    "salt အမည်က acid အမျိုးအစားမှ လာပါတယ်"
+   ],
+   "checkQuestion": {
+    "prompt": "A solution with pH 3 is:",
+    "options": [
+     "acidic",
+     "alkaline solution",
+     "neutral solution",
+     "a strong alkali"
+    ],
+    "answer": 0,
+    "explanationMm": "pH 7 အောက်ဖြစ်လို့ acidic ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "g12-chem-lesson-08",
+   "subjectId": "grade12-chemistry",
+   "chapterId": "acids-bases-equilibrium",
+   "titleMm": "Reversible reaction နှင့် equilibrium",
+   "titleEn": "Reversible Reactions and Equilibrium",
+   "sections": [
+    {
+     "headingMm": "Dynamic equilibrium (ရွေ့လျားဟန်ချက်)",
+     "bodyMm": "reversible reaction မှာ forward နဲ့ reverse reaction နှစ်ခုလုံး တစ်ပြိုင်နက် ဖြစ်နေပါတယ်။ closed system မှာ နှုန်းနှစ်ခု တူညီသွားရင် dynamic equilibrium ရောက်ပြီး concentration များ မပြောင်းတော့ပါ။ reaction ရပ်သွားတာ မဟုတ်ဘဲ နှစ်ဖက်လုံး ဆက်ဖြစ်နေတာ ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ: N₂ + 3H₂ ⇌ 2NH₃ က Haber process မှာ သုံးတဲ့ reversible reaction ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Le Chatelier နိယာမ",
+     "bodyMm": "equilibrium မှာ ရှိတဲ့ system ကို ပြောင်းလဲမှုတစ်ခု ပေးရင် system က ထိုပြောင်းလဲမှုကို ဆန့်ကျင်တဲ့ ဘက်သို့ ရွေ့ပါတယ်။ pressure တိုးရင် gas molecule နည်းတဲ့ ဘက်သို့ ရွေ့ပါတယ်။ temperature တိုးရင် endothermic ဘက်သို့ ရွေ့ပါတယ်။ concentration တိုးရင် ထိုပစ္စည်း လျော့တဲ့ ဘက်သို့ ရွေ့ပါတယ်။",
+     "exampleMm": "ဥပမာ: Haber process မှာ pressure တိုးရင် 4 molecule မှ 2 molecule ဖြစ်တဲ့ ammonia ဘက်သို့ ရွေ့ပါတယ်။"
+    },
+    {
+     "headingMm": "Catalyst ရဲ့ သက်ရောက်မှု",
+     "bodyMm": "catalyst က forward နဲ့ reverse reaction နှစ်ခုလုံးကို အညီအမျှ မြန်စေလို့ equilibrium အနေအထား မပြောင်းဘဲ ပိုမြန်မြန် ရောက်စေပါတယ်။ စက်မှုလုပ်ငန်းမှာ yield နဲ့ rate ကြား ညှိနှိုင်းရပါတယ်။ Haber process မှာ အပူချိန် 450 °C၊ pressure 200 atm၊ iron catalyst သုံးပါတယ်။",
+     "exampleMm": "ဥပမာ: အပူချိန် နိမ့်ရင် ammonia yield များပေမဲ့ rate နှေးလို့ အလယ်အလတ် အပူချိန် ရွေးရပါတယ်။ ဂဏန်းဖြင့်: Haber process မှာ 450 °C၊ 200 atm သုံးပြီး ammonia yield တစ်ကြိမ်လျှင် 15% ခန့် ရပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "equilibrium မှာ နှုန်းနှစ်ခု တူညီပြီး concentration မပြောင်းပါ",
+    "pressure တိုးရင် gas molecule နည်းတဲ့ဘက်သို့ ရွေ့ပါတယ်",
+    "catalyst က equilibrium အနေအထား မပြောင်းပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "For N₂ + 3H₂ ⇌ 2NH₃, increasing pressure shifts equilibrium:",
+    "options": [
+     "towards nitrogen side",
+     "not at all in any way",
+     "towards ammonia",
+     "towards more gas molecules"
+    ],
+    "answer": 2,
+    "explanationMm": "ဘယ်ဘက်မှာ gas 4 molecule၊ ညာဘက်မှာ 2 molecule ရှိလို့ pressure တိုးရင် ammonia ဘက်သို့ ရွေ့ပါတယ်။"
+   }
+  },
+  {
+   "id": "g12-chem-lesson-09",
+   "subjectId": "grade12-chemistry",
+   "chapterId": "organic-intro",
+   "titleMm": "Alkane နှင့် alkene များ",
+   "titleEn": "Alkanes and Alkenes",
+   "sections": [
+    {
+     "headingMm": "Hydrocarbon အခြေခံများ",
+     "bodyMm": "hydrocarbon ဆိုတာ carbon နဲ့ hydrogen သာ ပါဝင်တဲ့ compound ဖြစ်ပါတယ်။ alkane များက single bond သာ ရှိတဲ့ saturated hydrocarbon ဖြစ်ပြီး general formula CnH₂n₊₂ ဖြစ်ပါတယ်။ alkene များက C=C double bond ပါတဲ့ unsaturated ဖြစ်ပြီး CnH₂n ဖြစ်ပါတယ်။ homologous series အဖွဲ့ဝင်များက CH₂ တစ်ယူနစ်စီ ကွာခြားပါတယ်။",
+     "exampleMm": "ဥပမာ: propane C₃H₈ က alkane၊ propene C₃H₆ က alkene ဖြစ်ပါတယ်။ ဂဏန်းဖြင့်: butane အတွက် n = 4 ဆိုရင် H = 2×4+2 = 10 ဖြစ်လို့ C₄H₁₀၊ butene အတွက် H = 2×4 = 8 ဖြစ်လို့ C₄H₈ ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "ဓာတ်ပြုမှုများ နှိုင်းယှဉ်ခြင်း",
+     "bodyMm": "alkane များက လောင်ကျွမ်းမှုနဲ့ substitution reaction များ ဖြစ်ပါတယ်။ alkene များက double bond မှာ addition reaction ဖြစ်ပြီး bromine water ကို အရောင် ပျောက်စေပါတယ်၊ ဒါက alkene စမ်းသပ်နည်း ဖြစ်ပါတယ်။ complete combustion မှာ CO₂ နဲ့ H₂O ထွက်ပြီး incomplete combustion မှာ carbon monoxide လို အဆိပ်ရှိတဲ့ gas ထွက်နိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ: ethene + bromine → dibromoethane ဖြစ်ပြီး အညိုရောင် ပျောက်သွားပါတယ်။ ဂဏန်းဖြင့်: ethene 0.5 mol က bromine 0.5 mol နဲ့ ဓာတ်ပြုပြီး dibromoethane 0.5 mol (94 g) ရပါတယ်။"
+    },
+    {
+     "headingMm": "Crude oil နှင့် cracking",
+     "bodyMm": "crude oil ကို fractional distillation ဖြင့် boiling point အလိုက် ခွဲခြားပါတယ်။ chain တိုတဲ့ fraction များက လောင်စာအဖြစ် ပိုအသုံးဝင်ပါတယ်။ cracking က chain ရှည်တဲ့ alkane များကို အပူနဲ့ catalyst သုံးပြီး တိုတဲ့ alkane နဲ့ alkene များ ခွဲထုတ်ပါတယ်။ alkene များကို polymer လုပ်ရာမှာ သုံးပါတယ်။",
+     "exampleMm": "ဥပမာ: decane C₁₀H₂₂ → octane C₈H₁₈ + ethene C₂H₄ ဖြစ်ပါတယ်။ ဂဏန်းစစ်ဆေးရင် carbon: 10 = 8+2၊ hydrogen: 22 = 18+4 ဖြစ်လို့ equation မျှတပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "alkane CnH₂n₊₂ saturated၊ alkene CnH₂n unsaturated",
+    "alkene က bromine water အရောင် ပျောက်စေပါတယ်",
+    "cracking က chain ရှည်များကို တိုအောင် ခွဲပါတယ်"
+   ],
+   "checkQuestion": {
+    "prompt": "Which compound is an alkene?",
+    "options": [
+     "C₃H₈ compound",
+     "C₃H₆",
+     "CH₄ compound",
+     "C₂H₆ compound"
+    ],
+    "answer": 1,
+    "explanationMm": "C₃H₆ က CnH₂n ပုံစံ ဖြစ်လို့ alkene (propene) ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "g12-chem-lesson-10",
+   "subjectId": "grade12-chemistry",
+   "chapterId": "organic-intro",
+   "titleMm": "Alcohol၊ acid နှင့် polymer များ",
+   "titleEn": "Alcohols, Acids and Polymers",
+   "sections": [
+    {
+     "headingMm": "Functional group များ",
+     "bodyMm": "functional group က compound ရဲ့ ဓာတုဂုဏ်သတ္တိကို ဆုံးဖြတ်တဲ့ atom အုပ်စု ဖြစ်ပါတယ်။ alcohol မှာ -OH၊ carboxylic acid မှာ -COOH၊ ester မှာ -COO- ပါဝင်ပါတယ်။ ethanol က fermentation ဖြင့် glucose မှ ရရှိနိုင်ပြီး လောင်စာနဲ့ အရည်ပျော်ပစ္စည်းအဖြစ် သုံးပါတယ်။ ethanoic acid က ရှာလကာရည်မှာ ပါဝင်ပါတယ်။",
+     "exampleMm": "ဥပမာ: glucose → ethanol + carbon dioxide (yeast ဖြင့် fermentation) ဖြစ်ပါတယ်။ ဂဏန်းဖြင့်: glucose 180 g (1 mol) က ethanol 2 mol (92 g) နဲ့ CO₂ 2 mol ပေးပါတယ်။"
+    },
+    {
+     "headingMm": "Polymer များ",
+     "bodyMm": "polymer ဆိုတာ monomer လို့ခေါ်တဲ့ molecule သေးသေးလေးများ ဆက်စပ်ထားတဲ့ chain ရှည် ဖြစ်ပါတယ်။ addition polymerisation မှာ alkene monomer များက double bond ပွင့်ပြီး ဆက်စပ်သွားပါတယ်။ poly(ethene) နဲ့ poly(propene) က အသုံးများတဲ့ plastic များ ဖြစ်ပါတယ်။ polymer များက ပျက်စီးဖို့ ခက်လို့ ပတ်ဝန်းကျင် ပြဿနာ ဖြစ်စေနိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ: ethene monomer များစွာ ဆက်စပ်ပြီး poly(ethene) ဖြစ်လာပါတယ်။ ဂဏန်းဖြင့်: ethene monomer 1000 လုံး ဆက်စပ်ရင် polymer Mr က 1000×28 = 28000 ခန့် ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Ester နှင့် အသုံးချမှု",
+     "bodyMm": "carboxylic acid နဲ့ alcohol ဓာတ်ပြုရင် ester နဲ့ water ဖြစ်ပါတယ်။ ester များက အသီးနံ့ ရှိလို့ အစားအစာ အနံ့ပေးပစ္စည်းနဲ့ အရည်ပျော်ပစ္စည်းအဖြစ် သုံးပါတယ်။ plastic စွန့်ပစ်မှု လျော့ချဖို့ ပြန်လည်အသုံးပြုခြင်း၊ ပြန်သုံးခြင်းနဲ့ biodegradable polymer များ ဖွံ့ဖြိုးခြင်းတို့ လုပ်ဆောင်နေပါတယ်။",
+     "exampleMm": "ဥပမာ: ethanoic acid + ethanol → ethyl ethanoate + water ဖြစ်ပါတယ်။ ဂဏန်းဖြင့်: ethanoic acid 0.2 mol နဲ့ ethanol 0.2 mol ဓာတ်ပြုရင် ester အများဆုံး 0.2 mol ရနိုင်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "alcohol -OH၊ carboxylic acid -COOH၊ ester -COO-",
+    "addition polymerisation မှာ alkene monomer များ ဆက်စပ်ပါတယ်",
+    "polymer စွန့်ပစ်မှုက ပတ်ဝန်းကျင် ပြဿနာ ဖြစ်စေပါတယ်"
+   ],
+   "checkQuestion": {
+    "prompt": "The functional group of alcohols is:",
+    "options": [
+     "-COOH group",
+     "-COO- group",
+     "C=C double bond",
+     "-OH"
+    ],
+    "answer": 3,
+    "explanationMm": "alcohol များမှာ -OH functional group ပါဝင်ပါတယ်၊ ဥပမာ ethanol C₂H₅OH ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "g12-chem-lesson-11",
+   "subjectId": "grade12-chemistry",
+   "chapterId": "electrochemistry",
+   "titleMm": "Electrolysis အခြေခံများ",
+   "titleEn": "Electrolysis Basics",
+   "sections": [
+    {
+     "headingMm": "Electrolysis ဆိုတာ ဘာလဲ",
+     "bodyMm": "electrolysis ဆိုတာ လျှပ်စစ်သုံးပြီး compound ကို ခွဲထုတ်ခြင်း ဖြစ်ပါတယ်။ electrolyte က အရည်ပျော်နေတဲ့ ဒါမှမဟုတ် ပျော်ဝင်နေတဲ့ ionic compound ဖြစ်ပြီး ion များ ရွေ့နိုင်ပါတယ်။ positive ion များ cathode (negative electrode) သို့၊ negative ion များ anode (positive electrode) သို့ သွားပါတယ်။",
+     "exampleMm": "ဥပမာ: molten NaCl electrolysis မှာ cathode မှာ sodium၊ anode မှာ chlorine ထွက်ပါတယ်။ ဂဏန်းဖြင့်: NaCl 58.5 g (1 mol) electrolysis လုပ်ရင် sodium 23 g (1 mol) ရပါတယ်။"
+    },
+    {
+     "headingMm": "Electrode များမှာ ဖြစ်ပျက်ပုံ",
+     "bodyMm": "cathode မှာ positive ion များက electron ရပြီး reduction ဖြစ်ပါတယ်။ anode မှာ negative ion များက electron ဆုံးရှုံးပြီး oxidation ဖြစ်ပါတယ်။ aqueous solution မှာတော့ water မှ H⁺ နဲ့ OH⁻ ion များလည်း ပါဝင်လို့ product ရွေးချယ်မှု ရှုပ်ထွေးနိုင်ပါတယ်။ reactivity series မှာ နိမ့်တဲ့ metal က cathode မှာ အရင် ထွက်ပါတယ်။",
+     "exampleMm": "ဥပမာ: copper sulfate solution မှာ cathode: Cu²⁺ + 2e⁻ → Cu ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Charge တွက်ချက်ခြင်း",
+     "bodyMm": "ဖြတ်သန်းတဲ့ charge Q = It ဖြစ်ပြီး I က ampere၊ t က second ဖြစ်ပါတယ်။ electron 1 mol က charge 96500 C သယ်ဆောင်ပါတယ်။ ဒါကြောင့် deposit ဖြစ်တဲ့ metal ပမာဏက charge နဲ့ အချိုးကျ ဖြစ်ပါတယ်။ current နှစ်ဆ ဒါမှမဟုတ် အချိန် နှစ်ဆ ဆိုရင် product နှစ်ဆ ရပါတယ်။",
+     "exampleMm": "ဥပမာ: 2 A current ကို 100 s စီးစေရင် Q = 2×100 = 200 C ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "positive ion → cathode၊ negative ion → anode",
+    "cathode မှာ reduction၊ anode မှာ oxidation",
+    "Q = It၊ electron 1 mol = 96500 C"
+   ],
+   "checkQuestion": {
+    "prompt": "A current of 3 A flows for 60 s. The charge passed is:",
+    "options": [
+     "20.0 C exactly",
+     "63.0 C exactly",
+     "180 C",
+     "0.05 C exactly"
+    ],
+    "answer": 2,
+    "explanationMm": "Q = It = 3×60 = 180 C ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "g12-chem-lesson-12",
+   "subjectId": "grade12-chemistry",
+   "chapterId": "electrochemistry",
+   "titleMm": "Reactivity series နှင့် သံချေး",
+   "titleEn": "Reactivity Series and Rusting",
+   "sections": [
+    {
+     "headingMm": "Reactivity series (ဓာတ်ပြုလွယ်မှုအစဉ်)",
+     "bodyMm": "metal များကို reactivity အစဉ်လိုက် စီထားတာကို reactivity series လို့ ခေါ်ပါတယ်။ potassium၊ sodium၊ calcium၊ magnesium၊ aluminium၊ zinc၊ iron၊ copper၊ silver၊ gold အစဉ် ဖြစ်ပါတယ်။ အထက်က metal က အောက်က metal ကို ၎င်းရဲ့ compound မှ displacement လုပ်နိုင်ပါတယ်။ reactive metal များက electron ဆုံးရှုံးပြီး positive ion ဖြစ်လွယ်ပါတယ်။",
+     "exampleMm": "ဥပမာ: zinc က copper sulfate မှ copper ကို displacement လုပ်ပါတယ်၊ zinc က ပို reactive ဖြစ်လို့ပါ။ ဂဏန်းဖြင့်: Zn 6.5 g (0.1 mol) က Cu 0.1 mol (6.4 g) ကို displacement လုပ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Metal ထုတ်ယူခြင်း",
+     "bodyMm": "reactive metal များ (potassium မှ aluminium) ကို electrolysis ဖြင့် ထုတ်ယူရပါတယ်။ အလယ်အလတ် reactive metal များ (zinc၊ iron) ကို carbon ဖြင့် reduction လုပ်နိုင်ပါတယ်။ copper နဲ့ silver လို reactivity နည်းတဲ့ metal များကို displacement ဒါမှမဟုတ် အပူပေးခြင်းဖြင့် ရရှိနိုင်ပါတယ်။ gold က သဘာဝမှာ သန့်စင်စွာ တွေ့ရပါတယ်။",
+     "exampleMm": "ဥပမာ: iron oxide + carbon → iron + carbon dioxide (blast furnace မှာ) ဖြစ်ပါတယ်။ ဂဏန်းဖြင့်: Fe₂O₃ 160 g (1 mol) မှ iron 2 mol (112 g) ရပါတယ်။"
+    },
+    {
+     "headingMm": "သံချေးတက်ခြင်းနှင့် ကာကွယ်ခြင်း",
+     "bodyMm": "သံချေးတက်ဖို့ ရေနဲ့ oxygen နှစ်ခုလုံး လိုအပ်ပါတယ်။ ဆားရေက သံချေးတက်မှုကို မြန်စေပါတယ်။ ကာကွယ်နည်းများက ဆေးသုတ်ခြင်း၊ ဆီသုတ်ခြင်း၊ plastic coating၊ galvanising (zinc ဖြင့် အုပ်ခြင်း) တို့ ဖြစ်ပါတယ်။ galvanising မှာ zinc က သံထက် ပို reactive ဖြစ်လို့ ဦးစွာ ဓာတ်ပြုပြီး သံကို ကာကွယ်ပေးပါတယ်၊ ဒါကို sacrificial protection လို့ ခေါ်ပါတယ်။",
+     "exampleMm": "ဥပမာ: သင်္ဘောကိုယ်ထည်မှာ zinc တုံးများ တပ်ထားပြီး သံချေးမှ ကာကွယ်ပါတယ်။ ဂဏန်းဖြင့်: zinc တုံး 0.1 mol (6.5 g) က သံ 0.1 mol ခန့်ကို သံချေးတက်ခြင်းမှ ကာကွယ်ပေးနိုင်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "reactivity series အထက်က metal က အောက်က metal ကို displacement လုပ်နိုင်ပါတယ်",
+    "reactive metal များကို electrolysis ဖြင့် ထုတ်ယူပါတယ်",
+    "သံချေးအတွက် ရေနဲ့ oxygen နှစ်ခုလုံး လိုအပ်ပါတယ်"
+   ],
+   "checkQuestion": {
+    "prompt": "Which metal displaces copper from copper sulfate solution?",
+    "options": [
+     "silver metal",
+     "zinc",
+     "gold metal",
+     "copper metal itself"
+    ],
+    "answer": 1,
+    "explanationMm": "zinc က copper ထက် ပို reactive ဖြစ်လို့ displacement လုပ်နိုင်ပါတယ်။ silver နဲ့ gold က reactivity ပိုနည်းပါတယ်။"
+   }
+  }
+ ]
+}

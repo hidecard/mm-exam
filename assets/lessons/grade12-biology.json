@@ -1,0 +1,406 @@
+{
+ "packId": "grade12-biology",
+ "subjectId": "grade12-biology",
+ "lessons": [
+  {
+   "id": "g12-bio-lesson-01",
+   "subjectId": "grade12-biology",
+   "chapterId": "cell",
+   "titleMm": "ဆဲလ်အမြှေးပါးနှင့် ပစ္စည်းသယ်ယူပို့ဆောင်မှု",
+   "titleEn": "Cell Membrane and Transport",
+   "sections": [
+    {
+     "headingMm": "Membrane ၏ ဖွဲ့စည်းပုံ",
+     "bodyMm": "Cell surface membrane သည် phospholipid bilayer ဖြင့် ဖွဲ့စည်းထားပြီး ၎င်းအတွင်းတွင် protein မော်လီကျူးများ ပါဝင်သည်။ Phospholipid များ၏ ရေကြိုက်သော ခေါင်းပိုင်းသည် အပြင်ဘက်သို့ မျက်နှာမူပြီး ရေမကြိုက်သော အမြီးပိုင်းသည် အတွင်းဘက်တွင် ရှိသည်။ ဤဖွဲ့စည်းပုံကြောင့် membrane သည် ပစ္စည်းအချို့ကိုသာ ဖြတ်သန်းခွင့်ပြုသော partially permeable ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - Oxygen ကဲ့သို့ မော်လီကျူးငယ်များသည် membrane ကို တိုက်ရိုက်ဖြတ်သန်းနိုင်သော်လည်း glucose ကဲ့သို့ ကြီးမားသော မော်လီကျူးများမှာ carrier protein လိုအပ်သည်။"
+    },
+    {
+     "headingMm": "Diffusion နှင့် osmosis",
+     "bodyMm": "Diffusion သည် အမှုန်များသည် concentration မြင့်ရာမှ နိမ့်ရာသို့ စွမ်းအင်မလိုဘဲ ရွေ့လျားခြင်း ဖြစ်သည်။ Osmosis သည် ရေ၏ diffusion ဖြစ်ပြီး partially permeable membrane ကို ဖြတ်သန်း၍ water potential မြင့်ရာမှ နိမ့်ရာသို့ ရွေ့သည်။ Concentration ကွာခြားမှု ကြီးလေ၊ မျက်နှာပြင်ဧရိယာ ကြီးလေ၊ အကွာအဝေး တိုလေ diffusion မြန်လေ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - အာလူးတုံးကို ရေသန့်တွင် ထားလျှင် ရေဝင်လာပြီး mass တိုးလာသည်။"
+    },
+    {
+     "headingMm": "Active transport (စွမ်းအင်သုံးပို့ဆောင်မှု)",
+     "bodyMm": "Active transport သည် ပစ္စည်းများကို concentration gradient ၏ ဆန့်ကျင်ဘက်သို့ စွမ်းအင်သုံး၍ သယ်ယူခြင်း ဖြစ်သည်။ Carrier protein များသည် ATP မှ စွမ်းအင်ကို အသုံးပြု၍ ပုံသဏ္ဍာန်ပြောင်းလဲကာ ပစ္စည်းများကို membrane တစ်ဖက်သို့ ပို့ပေးသည်။ အမြစ်ဆဲလ်များသည် မြေဆီလွှာတွင် mineral ion နည်းနေသော်လည်း active transport ဖြင့် စုပ်ယူနိုင်သည်။",
+     "exampleMm": "ဥပမာ - အူဆဲလ်များသည် glucose ကို သွေးထဲသို့ active transport ဖြင့် စုပ်ယူသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Membrane သည် phospholipid bilayer ဖြစ်ပြီး partially permeable ဖြစ်သည်။",
+    "Diffusion နှင့် osmosis သည် စွမ်းအင်မလိုဘဲ gradient အတိုင်း ရွေ့သည်။",
+    "Active transport သည် ATP သုံး၍ gradient ဆန့်ကျင်ဘက်သို့ သယ်ယူသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Root hair cells absorb mineral ions against a gradient by:",
+    "options": [
+     "Osmosis, because water moves into the root hairs",
+     "Active transport using energy from respiration",
+     "Diffusion, because ions move down their gradient",
+     "Transpiration pulling ions up through the xylem"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) Gradient ဆန့်ကျင်ဘက်သို့ ရွေ့ရန် စွမ်းအင် လိုအပ်သည်။ ၂) ထို့ကြောင့် active transport ဖြင့် စုပ်ယူခြင်း ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "g12-bio-lesson-02",
+   "subjectId": "grade12-biology",
+   "chapterId": "cell",
+   "titleMm": "Enzyme များနှင့် ၎င်းတို့၏ လုပ်ဆောင်ပုံ",
+   "titleEn": "Enzymes and How They Work",
+   "sections": [
+    {
+     "headingMm": "Enzyme ဆိုသည်မှာ အဘယ်နည်း",
+     "bodyMm": "Enzyme များသည် ဇီဝဓာတုတုံ့ပြန်မှုများကို မြန်ဆန်စေသော protein များ ဖြစ်သည်။ Enzyme တစ်ခုစီတွင် substrate တစ်ခုတည်းနှင့်သာ ကိုက်ညီသော active site ရှိသောကြောင့် enzyme များသည် specific ဖြစ်သည်။ တုံ့ပြန်မှုပြီးဆုံးသောအခါ enzyme သည် မပြောင်းလဲဘဲ ကျန်ရှိနေပြီး နောက်ထပ် substrate များနှင့် ထပ်မံအသုံးပြုနိုင်သည်။",
+     "exampleMm": "ဥပမာ - Amylase သည် starch ကိုသာ ချေဖျက်ပြီး protein ကို မချေဖျက်နိုင်ပါ။"
+    },
+    {
+     "headingMm": "အပူချိန်၏ အကျိုးသက်ရောက်မှု",
+     "bodyMm": "အပူချိန်တက်လာသည်နှင့်အမျှ မော်လီကျူးများ ပိုမြန်မြန် ရွေ့လျားပြီး substrate နှင့် active site တိုက်မိမှု များလာသောကြောင့် rate တိုးလာသည်။ Optimum temperature တွင် rate အမြင့်ဆုံး ဖြစ်သည်။ ထို့ထက် ပိုပူလာလျှင် enzyme ၏ ပုံသဏ္ဍာန်ကို ထိန်းထားသော bond များ ပျက်စီးပြီး active site ပုံသဏ္ဍာန် ပြောင်းသွားသောကြောင့် enzyme သည် denature ဖြစ်သွားသည်။",
+     "exampleMm": "ဥပမာ - လူ့ခန္ဓာကိုယ် enzyme အများစု၏ optimum မှာ 37°C ခန့် ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "pH နှင့် substrate ပမာဏ",
+     "bodyMm": "Enzyme တစ်ခုစီတွင် optimum pH ရှိပြီး ထိုမှ အလွန်ကွာခြားလျှင် active site ပုံသဏ္ဍာန် ပြောင်းသွား၍ rate ကျဆင်းသည်။ Substrate ပမာဏ တိုးလာလျှင် active site အားလုံး ပြည့်သွားသည်အထိ rate တိုးလာပြီး ထို့နောက် တည်ငြိမ်သွားသည်။ ထိုအဆင့်တွင် enzyme ပမာဏသည် limiting factor ဖြစ်လာသည်။",
+     "exampleMm": "ဥပမာ - အစာအိမ်ရှိ pepsin သည် အက်ဆစ်ဓာတ်များသော pH 2 ခန့်တွင် အကောင်းဆုံး အလုပ်လုပ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Enzyme များသည် specific ဖြစ်ပြီး တုံ့ပြန်မှုတွင် မကုန်ဆုံးပါ။",
+    "Optimum temperature ထက် ပိုပူလျှင် enzyme denature ဖြစ်သွားသည်။",
+    "pH နှင့် substrate ပမာဏတို့လည်း rate ကို သက်ရောက်စေသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "At very high temperature an enzyme stops working mainly because:",
+    "options": [
+     "The substrate is used up completely in the reaction",
+     "The pH of the solution always rises sharply",
+     "Its active site changes shape (denaturation)",
+     "More product is formed than the cell can store"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) အပူလွန်လျှင် enzyme ပုံသဏ္ဍာန်ကို ထိန်းထားသော bond များ ပျက်စီးသည်။ ၂) Active site ပြောင်းသွားသောကြောင့် substrate မကိုက်ညီတော့ပါ။"
+   }
+  },
+  {
+   "id": "g12-bio-lesson-03",
+   "subjectId": "grade12-biology",
+   "chapterId": "genetics",
+   "titleMm": "DNA နှင့် protein ပြုလုပ်ခြင်း",
+   "titleEn": "DNA and Protein Synthesis",
+   "sections": [
+    {
+     "headingMm": "DNA ၏ ဖွဲ့စည်းပုံ",
+     "bodyMm": "DNA သည် strand နှစ်ခု လိမ်ပတ်ထားသော double helix ဖြစ်သည်။ Strand တစ်ခုစီသည် nucleotide များဖြင့် ဖွဲ့စည်းထားပြီး base လေးမျိုးမှာ adenine၊ thymine၊ cytosine နှင့် guanine တို့ ဖြစ်သည်။ Adenine သည် thymine နှင့်၊ cytosine သည် guanine နှင့် အမြဲတွဲစပ်သည်။ Gene တစ်ခုသည် protein တစ်ခုအတွက် ညွှန်ကြားချက်ပါဝင်သော DNA အပိုင်း ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - DNA strand တစ်ခု၏ base အစဉ်မှာ A-T-G-C ဖြစ်လျှင် ဆန့်ကျင်ဘက် strand မှာ T-A-C-G ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "Transcription (RNA ကူးယူခြင်း)",
+     "bodyMm": "Protein ပြုလုပ်ရန် ပထမအဆင့်မှာ transcription ဖြစ်သည်။ Nucleus အတွင်းတွင် gene ၏ DNA strand တစ်ခုကို template အဖြစ် အသုံးပြု၍ messenger RNA (mRNA) မော်လီကျူးတစ်ခု တည်ဆောက်သည်။ mRNA သည် nucleus မှ ထွက်၍ cytoplasm ရှိ ribosome သို့ သွားသည်။ DNA ကိုယ်တိုင်မှာ nucleus အတွင်းတွင်သာ ကျန်ရစ်သည်။",
+     "exampleMm": "ဥပမာ - mRNA တွင် thymine အစား uracil ပါဝင်သည်။"
+    },
+    {
+     "headingMm": "Translation (ပရိုတင်းတည်ဆောက်ခြင်း)",
+     "bodyMm": "Ribosome ပေါ်တွင် mRNA ၏ base သုံးခုတစ်စုဖြစ်သော codon များကို အစဉ်လိုက် ဖတ်သည်။ Codon တစ်ခုစီသည် amino acid တစ်ခုကို သတ်မှတ်ပြီး transfer RNA များက သက်ဆိုင်ရာ amino acid များကို သယ်ဆောင်လာသည်။ Amino acid များ ဆက်စပ်သွားသောအခါ protein chain တစ်ခု ဖြစ်လာပြီး ၎င်း၏ ပုံသဏ္ဍာန်က လုပ်ငန်းကို ဆုံးဖြတ်သည်။",
+     "exampleMm": "ဥပမာ - Codon အစဉ် ပြောင်းသွားလျှင် amino acid အစဉ်လည်း ပြောင်း၍ protein ပုံသဏ္ဍာန် ပြောင်းနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "DNA တွင် A-T နှင့် C-G base တွဲစပ်မှုများ ရှိသည်။",
+    "Transcription တွင် DNA မှ mRNA တည်ဆောက်သည်။",
+    "Translation တွင် ribosome က codon များကို ဖတ်၍ protein တည်ဆောက်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "In DNA, adenine normally pairs with:",
+    "options": [
+     "Thymine",
+     "Cytosine, forming a pair of equal size",
+     "Guanine, which is a larger base molecule",
+     "Uracil, which is found in messenger RNA"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) DNA base တွဲစပ်မှုမှာ A-T နှင့် C-G ဖြစ်သည်။ ၂) ထို့ကြောင့် adenine သည် thymine နှင့် တွဲစပ်သည်။"
+   }
+  },
+  {
+   "id": "g12-bio-lesson-04",
+   "subjectId": "grade12-biology",
+   "chapterId": "genetics",
+   "titleMm": "Punnett square ဖြင့် အမွေဆက်ခံမှုကို ခန့်မှန်းခြင်း",
+   "titleEn": "Predicting Inheritance with Punnett Squares",
+   "sections": [
+    {
+     "headingMm": "အခြေခံအယူအဆများ",
+     "bodyMm": "Organism တစ်ခု၏ allele ပေါင်းစပ်မှုကို genotype ဟု ခေါ်ပြီး ပြသသော လက္ခဏာကို phenotype ဟု ခေါ်သည်။ Allele နှစ်ခု တူညီလျှင် homozygous၊ မတူညီလျှင် heterozygous ဖြစ်သည်။ Gamete များ ဖြစ်ပေါ်သောအခါ allele နှစ်ခု ကွဲထွက်ပြီး gamete တစ်ခုစီတွင် allele တစ်ခုစီ ပါဝင်သည်။",
+     "exampleMm": "ဥပမာ - Bb genotype ရှိသူသည် dominant လက္ခဏာကို ပြသသော်လည်း b allele ကို ဆက်လက်ပေးနိုင်သည်။"
+    },
+    {
+     "headingMm": "Punnett square တည်ဆောက်ခြင်း",
+     "bodyMm": "မိဘတစ်ဦး၏ gamete များကို ဇယား၏ အပေါ်တွင်၊ အခြားမိဘ၏ gamete များကို ဘေးတွင် ရေးပြီး ကွက်လပ်တစ်ခုစီတွင် ပေါင်းစပ်မှုကို ဖြည့်ရမည်။ Aa × Aa တွင် AA၊ Aa၊ Aa၊ aa ဟူ၍ ရရှိသည်။ Phenotype အချိုးမှာ dominant သုံးခု၊ recessive တစ်ခုဖြစ်ပြီး 3:1 ဟု ရေးသားသည်။",
+     "exampleMm": "ဥပမာ - Aa × aa တွင် Aa နှစ်ခုနှင့် aa နှစ်ခု ရရှိသောကြောင့် phenotype အချိုးမှာ 1:1 ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "အခွင့်အလမ်းအဖြစ် နားလည်ခြင်း",
+     "bodyMm": "Punnett square မှ ရသော အချိုးများသည် သားသမီးတစ်ဦးစီအတွက် အခွင့်အလမ်းများသာ ဖြစ်သည်။ သားသမီး အနည်းငယ်သာရှိသော မိသားစုတွင် အမှန်တကယ်ရလဒ်သည် ခန့်မှန်းအချိုးနှင့် ကွာခြားနိုင်သည်။ သားသမီး အရေအတွက် များလေ ရလဒ်သည် ခန့်မှန်းအချိုးနှင့် နီးကပ်လေ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - Aa × Aa မိဘများ၏ သားသမီးလေးဦးစလုံး dominant လက္ခဏာ ပြသခြင်းလည်း ဖြစ်နိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Genotype မှာ allele ပေါင်းစပ်မှုဖြစ်ပြီး phenotype မှာ ပြသသောလက္ခဏာ ဖြစ်သည်။",
+    "Aa × Aa တွင် phenotype အချိုး 3:1 ရရှိသည်။",
+    "အချိုးများသည် အခွင့်အလမ်းများဖြစ်ပြီး အတိအကျ အာမခံချက် မဟုတ်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "In a cross Aa x Aa, the expected phenotypic ratio is:",
+    "options": [
+     "1 dominant : 1 recessive in the offspring",
+     "All dominant with no recessive offspring at all",
+     "1 dominant : 3 recessive in the offspring",
+     "3 dominant : 1 recessive"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) Genotype များမှာ AA၊ Aa၊ Aa၊ aa ဖြစ်သည်။ ၂) ပထမသုံးခုမှာ dominant လက္ခဏာ ပြသသောကြောင့် အချိုးမှာ 3:1 ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "g12-bio-lesson-05",
+   "subjectId": "grade12-biology",
+   "chapterId": "plant",
+   "titleMm": "Photosynthesis နှင့် limiting factor များ",
+   "titleEn": "Photosynthesis and Limiting Factors",
+   "sections": [
+    {
+     "headingMm": "Photosynthesis ဖြစ်စဉ်",
+     "bodyMm": "Photosynthesis တွင် အပင်များသည် နေရောင်ခြည်စွမ်းအင်ကို အသုံးပြု၍ carbon dioxide နှင့် ရေမှ glucose ပြုလုပ်ပြီး oxygen ကို ထုတ်လွှတ်သည်။ ဤလုပ်ငန်းစဉ်သည် chloroplast အတွင်းရှိ chlorophyll တွင် ဖြစ်ပေါ်သည်။ ထုတ်လုပ်သော glucose ကို respiration အတွက် အသုံးပြုခြင်း၊ starch အဖြစ် သိုလှောင်ခြင်း သို့မဟုတ် cellulose နှင့် protein ပြုလုပ်ရာတွင် အသုံးပြုခြင်း ပြုလုပ်နိုင်သည်။",
+     "exampleMm": "ဥပမာ - အရွက်တစ်ရွက်ကို iodine ဖြင့် စမ်းသပ်လျှင် starch ရှိသောနေရာများမှာ အပြာနက်ရောင် ပြောင်းသွားသည်။"
+    },
+    {
+     "headingMm": "Limiting factor အယူအဆ",
+     "bodyMm": "Photosynthesis rate ကို အလင်းပြင်းအား၊ carbon dioxide ပမာဏနှင့် အပူချိန်တို့က သက်ရောက်စေသည်။ အနည်းဆုံးရှိနေသော factor သည် limiting factor ဖြစ်ပြီး rate ကို ကန့်သတ်ထားသည်။ အခြား factor များကို တိုးမြှင့်သော်လည်း limiting factor မတိုးလျှင် rate မတိုးနိုင်ပါ။",
+     "exampleMm": "ဥပမာ - မှန်လုံအိမ်များတွင် carbon dioxide ထပ်ဖြည့်ပေးခြင်းဖြင့် အပင်ကြီးထွားမှုကို မြန်စေသည်။"
+    },
+    {
+     "headingMm": "Graph ဖြင့် အဓိပ္ပာယ်ဖော်ခြင်း",
+     "bodyMm": "အလင်းပြင်းအား တိုးလာသည်နှင့်အမျှ rate တက်လာပြီး တစ်နေရာတွင် တည်ငြိမ်သွားသော graph တွင် တည်ငြိမ်သွားသည့်အပိုင်း၌ အလင်းသည် limiting factor မဟုတ်တော့ပါ။ ထိုအချိန်တွင် carbon dioxide သို့မဟုတ် အပူချိန်က ကန့်သတ်နေခြင်း ဖြစ်သည်။ Graph ၏ လျှောစောက်မတ်လေ factor ၏ သက်ရောက်မှု ကြီးလေ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - အလင်းတိုးသော်လည်း rate မတိုးတော့လျှင် carbon dioxide ထပ်ဖြည့်ကြည့်ရမည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Photosynthesis သည် carbon dioxide နှင့် ရေမှ glucose ပြုလုပ်သည်။",
+    "Limiting factor သည် rate ကို ကန့်သတ်ထားသော အနည်းဆုံး factor ဖြစ်သည်။",
+    "Graph တည်ငြိမ်သွားလျှင် အခြား factor တစ်ခု limiting ဖြစ်နေသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which gas is released as a by-product of photosynthesis?",
+    "options": [
+     "Carbon dioxide taken in from the air",
+     "Nitrogen from the soil around roots",
+     "Oxygen",
+     "Water vapour lost through the stomata"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) Photosynthesis တွင် carbon dioxide ကို စုပ်ယူသည်။ ၂) Oxygen ကို by-product အဖြစ် ထုတ်လွှတ်သည်။"
+   }
+  },
+  {
+   "id": "g12-bio-lesson-06",
+   "subjectId": "grade12-biology",
+   "chapterId": "plant",
+   "titleMm": "အပင်အတွင်း ရေနှင့် သကြား သယ်ယူပို့ဆောင်မှု",
+   "titleEn": "Transport of Water and Sugars in Plants",
+   "sections": [
+    {
+     "headingMm": "အမြစ်မှ ရေစုပ်ယူခြင်း",
+     "bodyMm": "Root hair cell များတွင် မျက်နှာပြင်ဧရိယာ ကြီးမားသောကြောင့် ရေကို osmosis ဖြင့် ထိရောက်စွာ စုပ်ယူနိုင်သည်။ Mineral ion များကိုမူ မြေဆီလွှာတွင် ပမာဏနည်းသောကြောင့် active transport ဖြင့် စုပ်ယူရသည်။ ရေသည် root cortex ကို ဖြတ်သန်း၍ xylem vessel များထဲသို့ ဝင်ရောက်သည်။",
+     "exampleMm": "ဥပမာ - အပင်တစ်ပင်ကို ရေမလောင်းဘဲ ထားလျှင် ဆဲလ်များမှ ရေဆုံးရှုံးပြီး အပင်ညှိုးနွမ်းသွားသည်။"
+    },
+    {
+     "headingMm": "Xylem နှင့် transpiration",
+     "bodyMm": "Xylem vessel များသည် lignin ဖြင့် အားဖြည့်ထားသော အခေါင်းပေါက်ပြွန်များ ဖြစ်သည်။ အရွက်မှ transpiration ဖြင့် ရေငွေ့ထွက်သွားသောအခါ ဆွဲအားဖြစ်ပေါ်ပြီး ရေကော်လံတစ်ခုလုံးကို အပေါ်သို့ ဆွဲတင်သည်။ ရေမော်လီကျူးများအကြား cohesion နှင့် xylem နံရံနှင့် adhesion တို့က ကော်လံကို မပြတ်တောက်စေရန် ထိန်းထားသည်။",
+     "exampleMm": "ဥပမာ - အပူချိန်မြင့်ပြီး လေတိုက်သောနေ့တွင် transpiration rate ပိုမြန်သည်။"
+    },
+    {
+     "headingMm": "Phloem နှင့် translocation",
+     "bodyMm": "Phloem သည် အရွက်တွင် ပြုလုပ်သော သကြားများကို ကြီးထွားနေသော အစိတ်အပိုင်းများနှင့် သိုလှောင်ရာနေရာများသို့ သယ်ဆောင်ပြီး ဤလုပ်ငန်းစဉ်ကို translocation ဟု ခေါ်သည်။ Phloem ရှိ sieve tube များသည် သက်ရှိဆဲလ်များဖြစ်ပြီး companion cell များက စွမ်းအင်ထောက်ပံ့ပေးသည်။ Xylem နှင့် မတူဘဲ phloem တွင် ပစ္စည်းများသည် နှစ်ဦးတည်ရာစလုံးသို့ ရွေ့နိုင်သည်။",
+     "exampleMm": "ဥပမာ - နွေဦးတွင် သစ်ပင်သည် အမြစ်တွင် သိုလှောင်ထားသော သကြားများကို အဖူးသစ်များသို့ ပို့ပေးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Root hair များက ရေကို osmosis ဖြင့် စုပ်ယူသည်။",
+    "Transpiration ဆွဲအားက ရေကို xylem ဖြင့် အပေါ်သို့ ဆွဲတင်သည်။",
+    "Phloem က သကြားများကို translocation ဖြင့် သယ်ဆောင်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which tissue carries water from roots to leaves?",
+    "options": [
+     "Xylem",
+     "Phloem, which transports sugars around the plant",
+     "Cambium, which produces new cells for growth",
+     "Epidermis, which covers the outside of stems"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) Xylem vessel များသည် အခေါင်းပေါက်ပြွန်များ ဖြစ်သည်။ ၂) ၎င်းတို့က ရေနှင့် mineral ion များကို အမြစ်မှ အရွက်သို့ သယ်ဆောင်သည်။"
+   }
+  },
+  {
+   "id": "g12-bio-lesson-07",
+   "subjectId": "grade12-biology",
+   "chapterId": "human",
+   "titleMm": "သွေးလည်ပတ်မှုနှင့် gas exchange",
+   "titleEn": "Circulation and Gas Exchange",
+   "sections": [
+    {
+     "headingMm": "နှလုံး၏ ဖွဲ့စည်းပုံ",
+     "bodyMm": "လူ့နှလုံးတွင် အခန်းလေးခန်း ရှိပြီး ညာဘက်အခြမ်းက သွေးကို အဆုတ်သို့၊ ဘယ်ဘက်အခြမ်းက ခန္ဓာကိုယ်တစ်ခုလုံးသို့ ညှစ်ပို့သည်။ ဘယ်ဘက် ventricle ၏ နံရံသည် ပိုထူသောကြောင့် ဖိအားပိုမြင့်စွာဖြင့် သွေးကို ညှစ်ထုတ်နိုင်သည်။ Valve များသည် သွေးနောက်ပြန်စီးခြင်းကို တားဆီးသည်။",
+     "exampleMm": "ဥပမာ - နှလုံးခုန်သံမှာ valve များ ပိတ်သွားသောအသံ ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "သွေးကြောအမျိုးအစားများ",
+     "bodyMm": "Artery များသည် သွေးကို နှလုံးမှ ဝေးရာသို့ သယ်ဆောင်ပြီး ဖိအားမြင့်မားမှုကို ခံနိုင်ရန် နံရံထူပြီး ကျုံ့နိုင်ဆန့်နိုင်သည်။ Vein များသည် သွေးကို နှလုံးဆီသို့ ပြန်သယ်ဆောင်ပြီး valve များ ပါဝင်သည်။ Capillary များသည် ဆဲလ်တစ်ခုအထူသာရှိသော နံရံပါးပါးရှိသောကြောင့် ပစ္စည်းများ လွယ်ကူစွာ ဖလှယ်နိုင်သည်။",
+     "exampleMm": "ဥပမာ - လက်ကောက်ဝတ်တွင် စမ်းသပ်ရသော pulse မှာ artery တစ်ခု၏ ခုန်နေခြင်းဖြစ်သည်။"
+    },
+    {
+     "headingMm": "Alveoli တွင် gas exchange",
+     "bodyMm": "အဆုတ်အတွင်းရှိ alveoli ဟုခေါ်သော လေအိတ်ငယ်များစွာသည် gas exchange အတွက် မျက်နှာပြင်ဧရိယာ ကြီးမားစွာ ပေးသည်။ ၎င်းတို့၏ နံရံပါးပြီး စိုစွတ်ကာ capillary ကွန်ရက်ဖြင့် ဝန်းရံထားသောကြောင့် oxygen သည် သွေးထဲသို့ diffusion ဖြင့် ဝင်ပြီး carbon dioxide သည် ဆန့်ကျင်ဘက်သို့ ထွက်သွားသည်။ ရှူသွင်းရှူထုတ်ခြင်းက concentration gradient ကို ထိန်းထားပေးသည်။",
+     "exampleMm": "ဥပမာ - လေ့ကျင့်ခန်းလုပ်စဉ် ရှူသွင်းနှုန်း တိုးလာခြင်းမှာ ကြွက်သားများက oxygen ပိုလိုအပ်သောကြောင့် ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "နှလုံးတွင် အခန်းလေးခန်းရှိပြီး valve များက နောက်ပြန်စီးခြင်းကို တားဆီးသည်။",
+    "Artery က နှလုံးမှ ဝေးရာသို့၊ vein က နှလုံးဆီသို့ သွေးသယ်ဆောင်သည်။",
+    "Alveoli ၏ မျက်နှာပြင်ဧရိယာကြီးပြီး နံရံပါးသောကြောင့် gas exchange ထိရောက်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Arteries usually carry blood:",
+    "options": [
+     "Towards the heart from the body tissues",
+     "Only to the lungs and nowhere else in the body",
+     "At very low pressure through thin walls",
+     "Away from the heart"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) Artery များသည် သွေးကို နှလုံးမှ ထွက်ခွာစေသည်။ ၂) Vein များကသာ သွေးကို နှလုံးဆီသို့ ပြန်သယ်ဆောင်သည်။"
+   }
+  },
+  {
+   "id": "g12-bio-lesson-08",
+   "subjectId": "grade12-biology",
+   "chapterId": "human",
+   "titleMm": "Homeostasis - သွေးသကြားနှင့် ရေပမာဏ ထိန်းချုပ်မှု",
+   "titleEn": "Homeostasis: Blood Glucose and Water",
+   "sections": [
+    {
+     "headingMm": "Homeostasis ဆိုသည်မှာ အဘယ်နည်း",
+     "bodyMm": "Homeostasis သည် ခန္ဓာကိုယ်အတွင်းပိုင်း အခြေအနေများကို တည်ငြိမ်သော အတိုင်းအတာအတွင်း ထိန်းထားခြင်း ဖြစ်သည်။ အပူချိန်၊ သွေးသကြားပမာဏနှင့် ရေပမာဏတို့ကို ထိန်းချုပ်ထားသောကြောင့် enzyme များနှင့် ဆဲလ်များ ကောင်းစွာ အလုပ်လုပ်နိုင်သည်။ ပြောင်းလဲမှုတစ်ခု ဖြစ်ပေါ်လာလျှင် ခန္ဓာကိုယ်က ဆန့်ကျင်ဘက်တုံ့ပြန်မှုဖြင့် ပြန်လည်တည်ငြိမ်စေပြီး ၎င်းကို negative feedback ဟု ခေါ်သည်။",
+     "exampleMm": "ဥပမာ - ပူလာသောအခါ ချွေးထွက်ပြီး အရေပြားသို့ သွေးစီးဆင်းမှု တိုးလာကာ ခန္ဓာကိုယ် အေးသွားသည်။"
+    },
+    {
+     "headingMm": "သွေးသကြား ထိန်းချုပ်မှု",
+     "bodyMm": "အစားစားပြီးနောက် သွေးသကြား တက်လာသောအခါ pancreas က insulin ထုတ်လွှတ်သည်။ Insulin သည် အသည်းနှင့် ကြွက်သားဆဲလ်များကို glucose စုပ်ယူ၍ glycogen အဖြစ် သိုလှောင်စေသောကြောင့် သွေးသကြား ပြန်ကျသွားသည်။ သွေးသကြား နိမ့်လာသောအခါ glucagon က အသည်းရှိ glycogen ကို glucose အဖြစ် ပြန်ပြောင်းစေသည်။",
+     "exampleMm": "ဥပမာ - Type 1 ဆီးချိုရောဂါတွင် pancreas က insulin လုံလောက်စွာ မထုတ်လုပ်နိုင်ပါ။"
+    },
+    {
+     "headingMm": "ရေပမာဏ ထိန်းချုပ်မှု",
+     "bodyMm": "သွေးအတွင်း ရေနည်းလာသောအခါ pituitary gland က ADH ဟော်မုန်းကို ပိုထုတ်လွှတ်သည်။ ADH သည် ကျောက်ကပ်၏ collecting duct များကို ရေဖြတ်သန်းနိုင်မှု ပိုများစေသောကြောင့် ရေကို သွေးထဲသို့ ပိုစုပ်ယူပြီး ဆီးပမာဏ နည်းကာ ပျစ်လာသည်။ ရေများလာသောအခါ ADH နည်းသွားပြီး ဆီးပမာဏ များကာ ကျဲလာသည်။",
+     "exampleMm": "ဥပမာ - ပူသောနေ့တွင် ချွေးများစွာ ထွက်ပြီးနောက် ဆီးအရောင် ပိုရင့်လာတတ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Homeostasis သည် အတွင်းပိုင်းအခြေအနေများကို negative feedback ဖြင့် ထိန်းထားသည်။",
+    "Insulin က သွေးသကြားကို လျှော့ချပြီး glucagon က မြှင့်တင်ပေးသည်။",
+    "ADH က ကျောက်ကပ်မှ ရေပြန်စုပ်ယူမှုကို ထိန်းချုပ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which hormone lowers blood glucose concentration?",
+    "options": [
+     "Glucagon, released when glucose is too low",
+     "Insulin",
+     "Adrenaline, released during stressful situations",
+     "ADH, which controls water in the kidneys"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) Pancreas က insulin ထုတ်လွှတ်သည်။ ၂) Insulin က ဆဲလ်များကို glucose စုပ်ယူစေသောကြောင့် သွေးသကြား ကျသွားသည်။"
+   }
+  },
+  {
+   "id": "g12-bio-lesson-09",
+   "subjectId": "grade12-biology",
+   "chapterId": "ecology",
+   "titleMm": "စွမ်းအင်စီးဆင်းမှုနှင့် အာဟာရသံသရာများ",
+   "titleEn": "Energy Flow and Nutrient Cycles",
+   "sections": [
+    {
+     "headingMm": "အစာကွင်းဆက်နှင့် စွမ်းအင်",
+     "bodyMm": "Producer များသည် photosynthesis ဖြင့် နေရောင်ခြည်စွမ်းအင်ကို ဖမ်းယူပြီး consumer များက ၎င်းတို့ကို စား၍ စွမ်းအင်ရရှိသည်။ အစာကွင်းဆက်၏ မြှားများသည် စွမ်းအင်စီးဆင်းရာ ဦးတည်ရာကို ပြသသည်။ Trophic level တစ်ခုမှ နောက်တစ်ခုသို့ စွမ်းအင်၏ ၁၀% ခန့်သာ ရောက်ရှိပြီး ကျန်စွမ်းအင်များမှာ respiration၊ ရွေ့လျားမှုနှင့် စွန့်ပစ္စည်းများအဖြစ် ဆုံးရှုံးသွားသည်။",
+     "exampleMm": "ဥပမာ - မြက် 10,000 kJ မှ ကျိုင်းကောင်သို့ 1,000 kJ ခန့်သာ ရောက်ရှိသည်။"
+    },
+    {
+     "headingMm": "ကာဗွန်သံသရာ",
+     "bodyMm": "Photosynthesis သည် လေထုမှ carbon dioxide ကို ဖယ်ရှားပြီး respiration နှင့် လောင်ကျမ်းခြင်းက ၎င်းကို ပြန်ထုတ်လွှတ်သည်။ Decomposer များသည် သေဆုံးသော သက်ရှိများကို ချေဖျက်၍ carbon ကို လေထုနှင့် မြေဆီလွှာသို့ ပြန်ပို့ပေးသည်။ Fossil fuel များကို လောင်ကျမ်းခြင်းက သိုလှောင်ထားသော carbon ကို လျင်မြန်စွာ ထုတ်လွှတ်သောကြောင့် လေထု carbon dioxide တိုးလာသည်။",
+     "exampleMm": "ဥပမာ - သစ်ပင်စိုက်ခြင်းက carbon dioxide ကို စုပ်ယူ၍ သိုလှောင်ထားနိုင်သည်။"
+    },
+    {
+     "headingMm": "နိုက်ထရိုဂျင်သံသရာ",
+     "bodyMm": "အပင်များသည် လေထုရှိ nitrogen gas ကို တိုက်ရိုက်မသုံးနိုင်ဘဲ မြေဆီလွှာမှ nitrate ion များကို စုပ်ယူရသည်။ Nitrogen-fixing bacteria များသည် လေထု nitrogen ကို အပင်သုံးနိုင်သော ဒြပ်ပေါင်းများအဖြစ် ပြောင်းပေးပြီး decomposer များက သေဆုံးသောအရာများမှ ammonium ထုတ်ပေးသည်။ Nitrifying bacteria များက ammonium ကို nitrate အဖြစ် ပြောင်းပေးသော်လည်း denitrifying bacteria များက nitrate ကို nitrogen gas အဖြစ် ပြန်ပြောင်းသည်။",
+     "exampleMm": "ဥပမာ - ပဲမျိုးရင်းအပင်များ၏ အမြစ်ဖုများတွင် nitrogen-fixing bacteria များ နေထိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Trophic level အဆင့်တိုင်းတွင် စွမ်းအင်၏ ၁၀% ခန့်သာ ဆက်လက်ရောက်ရှိသည်။",
+    "Photosynthesis က carbon dioxide ကို ဖယ်ရှားပြီး respiration က ပြန်ထုတ်သည်။",
+    "အပင်များသည် nitrate ကို စုပ်ယူပြီး bacteria များက nitrogen သံသရာကို မောင်းနှင်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Energy is lost between trophic levels mainly through:",
+    "options": [
+     "Respiration, movement and waste products",
+     "Photosynthesis carried out by animal consumers",
+     "Sunlight stopping at the top of the food chain",
+     "Animals making new energy inside their bodies"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) သက်ရှိများသည် respiration နှင့် ရွေ့လျားမှုအတွက် စွမ်းအင် သုံးစွဲသည်။ ၂) စွန့်ပစ္စည်းများတွင်လည်း စွမ်းအင် ပါဝင်သောကြောင့် နောက်အဆင့်သို့ နည်းနည်းသာ ရောက်သည်။"
+   }
+  },
+  {
+   "id": "g12-bio-lesson-10",
+   "subjectId": "grade12-biology",
+   "chapterId": "ecology",
+   "titleMm": "နမူနာယူခြင်းနှင့် biodiversity ထိန်းသိမ်းခြင်း",
+   "titleEn": "Sampling and Conserving Biodiversity",
+   "sections": [
+    {
+     "headingMm": "Quadrat ဖြင့် နမူနာယူခြင်း",
+     "bodyMm": "Quadrat သည် မြေပြင်ပေါ်တွင် ချထားသော စတုရန်းဘောင်တစ်ခုဖြစ်ပြီး ၎င်းအတွင်းရှိ သက်ရှိများကို ရေတွက်ရန် အသုံးပြုသည်။ နမူနာများကို ကျပန်းနေရာများတွင် ယူမှသာ ဘက်လိုက်မှု ကင်းပြီး ဧရိယာတစ်ခုလုံးကို ကိုယ်စားပြုနိုင်သည်။ Quadrat များစွာ၏ ပျမ်းမျှကို တွက်ချက်၍ တစ်စတုရန်းမီတာလျှင် အရေအတွက်ကို ခန့်မှန်းနိုင်သည်။",
+     "exampleMm": "ဥပမာ - 1 m² quadrat ငါးခုတွင် အပင် 40 ပင် တွေ့လျှင် ပျမ်းမျှမှာ တစ်စတုရန်းမီတာလျှင် 8 ပင် ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "ရွေ့လျားနေသော သက်ရှိများကို ခန့်မှန်းခြင်း",
+     "bodyMm": "တိရစ္ဆာန်များအတွက် mark-release-recapture နည်းလမ်းကို အသုံးပြုသည်။ ပထမအကြိမ် ဖမ်းမိသော တိရစ္ဆာန်များကို အမှတ်အသားပြု၍ ပြန်လွှတ်ပြီး နောက်တစ်ကြိမ် ဖမ်းမိသောအခါ အမှတ်အသားပါဝင်သော အချိုးကို ကြည့်သည်။ လူဦးရေခန့်မှန်းချက်မှာ (ပထမအကြိမ်အရေအတွက် × ဒုတိယအကြိမ်အရေအတွက်) ÷ ပြန်မိသော အမှတ်အသားပါအရေအတွက် ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - ခရု 40 ကောင် မှတ်သားပြီး နောက်တစ်ကြိမ် 50 ကောင်အနက် 10 ကောင် မှတ်သားပါလျှင် ခန့်မှန်းလူဦးရေမှာ 200 ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "Biodiversity ၏ အရေးပါမှု",
+     "bodyMm": "Biodiversity ဆိုသည်မှာ ဧရိယာတစ်ခုရှိ မျိုးစိတ်အမျိုးမျိုးနှင့် ၎င်းတို့၏ အရေအတွက် ညီမျှမှုကို ဆိုလိုသည်။ Biodiversity မြင့်မားသော ecosystem များသည် ရောဂါနှင့် ရာသီဥတုပြောင်းလဲမှုကို ပိုခံနိုင်ရည်ရှိပြီး အစားအစာ၊ ဆေးဝါးနှင့် ဝတ်မှုန်ကူးခြင်းကဲ့သို့ အကျိုးကျေးဇူးများ ပေးသည်။ နေထိုင်ရာပျက်စီးမှု၊ ညစ်ညမ်းမှုနှင့် အလွန်အကျွံ အမဲလိုက်ခြင်းတို့က biodiversity ကို လျော့နည်းစေသည်။",
+     "exampleMm": "ဥပမာ - စိုစွတ်မြေများကို ကာကွယ်ခြင်းက ငှက်မျိုးစိတ်များစွာကို ထိန်းသိမ်းပေးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Quadrat နမူနာများကို ကျပန်းနေရာများတွင် ယူရမည်။",
+    "Mark-release-recapture ဖြင့် တိရစ္ဆာန်လူဦးရေကို ခန့်မှန်းနိုင်သည်။",
+    "Biodiversity မြင့်မားလျှင် ecosystem ပိုတည်ငြိမ်ပြီး အကျိုးကျေးဇူး ပိုများသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A quadrat is used in ecology mainly to:",
+    "options": [
+     "Measure rainfall over a whole growing season",
+     "Catch flying insects only for identification",
+     "Test soil temperature at different depths",
+     "Estimate numbers of organisms in an area"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) Quadrat အတွင်းရှိ သက်ရှိများကို ရေတွက်သည်။ ၂) ပျမ်းမျှကို အသုံးပြု၍ ဧရိယာတစ်ခုလုံးရှိ အရေအတွက်ကို ခန့်မှန်းနိုင်သည်။"
+   }
+  }
+ ]
+}

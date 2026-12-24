@@ -1,0 +1,486 @@
+{
+ "packId": "grade12-english",
+ "subjectId": "grade12-english",
+ "lessons": [
+  {
+   "id": "grade12-english-lesson-01",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "ကာလများနှင့် အခြေအနေဝါကျများ",
+   "titleEn": "Tenses and Conditionals",
+   "sections": [
+    {
+     "headingMm": "အတိတ်ကာလ ရွေးချယ်ခြင်း",
+     "bodyMm": "ပြီးဆုံးသွားသော အတိတ်ဖြစ်ရပ်အတွက် past simple သုံးပြီး အတိတ်တွင် ဆက်ဖြစ်နေသောလုပ်ဆောင်ချက်အတွက် past continuous (was/were + verb-ing) သုံးပါ။ လုပ်ဆောင်ချက်ဆက်ဖြစ်နေစဉ် အခြားဖြစ်ရပ် ဝင်ရောက်လာလျှင် နှစ်ခုလုံး တွဲသုံးနိုင်သည်။",
+     "exampleMm": "ဥပမာ — 'While the students were singing, the lights went out.' တွင် သီဆိုနေခြင်းသည် ဆက်ဖြစ်နေပြီး မီးပျက်ခြင်းသည် ဝင်ရောက်လာသောဖြစ်ရပ်ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "ပထမနှင့် ဒုတိယ အခြေအနေ",
+     "bodyMm": "ဖြစ်နိုင်သောအနာဂတ်အတွက် If + present simple, will + verb သုံးပါ။ မဖြစ်သေးသော သို့မဟုတ် စိတ်ကူးအခြေအနေအတွက် If + past simple, would + verb သုံးပါ။",
+     "exampleMm": "ဥပမာ — 'If it rains, we will stay at home.' သည် ဖြစ်နိုင်သောအခြေအနေဖြစ်ပြီး 'If I had a bicycle, I would cycle to school.' သည် စိတ်ကူးအခြေအနေဖြစ်သည်။"
+    },
+    {
+     "headingMm": "အချိန်ပြ စကားလုံးများ",
+     "bodyMm": "yesterday, last week စသောစကားလုံးများက past simple ကို ညွှန်ပြပြီး already, since, for စသည်တို့က present perfect ကို ညွှန်ပြတတ်သည်။ မေးခွန်းဖြေဆိုမီ အချိန်ပြစကားလုံးကို အရင်ရှာပါ။",
+     "exampleMm": "ဥပမာ — 'She has lived here since 2020.' တွင် since က အတိတ်မှယနေ့အထိ ဆက်ဖြစ်နေကြောင်း ပြသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဆက်ဖြစ်နေသောအတိတ်အတွက် was/were + verb-ing သုံးပါ။",
+    "စိတ်ကူးအခြေအနေအတွက် If + past simple, would + verb သုံးပါ။",
+    "အချိန်ပြစကားလုံးက ကာလကို ညွှန်ပြသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "If I ___ more time, I would learn another language.",
+    "options": [
+     "had",
+     "have",
+     "will have",
+     "has"
+    ],
+    "answer": 0,
+    "explanationMm": "အဆင့် ၁ — would ပါသောကြောင့် ဒုတိယအခြေအနေဖြစ်သည်။ အဆင့် ၂ — If နောက်တွင် past simple had သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-02",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-grammar",
+   "titleMm": "ကံဝါကျနှင့် သွယ်ဝိုက်စကား",
+   "titleEn": "Passive Voice and Reported Speech",
+   "sections": [
+    {
+     "headingMm": "ကံဝါကျ ဖွဲ့စည်းပုံ",
+     "bodyMm": "ကံဝါကျတွင် be ကြိယာ + past participle သုံးပြီး ကာလကို be ကြိယာဖြင့် ပြသည်။ လုပ်ဆောင်သူကို အရေးမကြီးလျှင် သို့မဟုတ် မသိလျှင် ကံဝါကျကို သုံးပါ။",
+     "exampleMm": "ဥပမာ — 'The bridge was built in 2010.' နှင့် 'The library will be opened next month.' တို့တွင် ကာလကွာခြားမှုကို was နှင့် will be က ပြသည်။"
+    },
+    {
+     "headingMm": "သွယ်ဝိုက်စကား ပြောင်းလဲမှု",
+     "bodyMm": "တစ်ဦး၏စကားကို ပြန်ပြောရာတွင် ကာလကို တစ်ဆင့် နောက်ဆုတ်လေ့ရှိသည် — present မှ past၊ will မှ would ဖြစ်သည်။ နာမ်စားနှင့် အချိန်ပြစကားလုံးများကိုလည်း အခြေအနေနှင့် ကိုက်ညီအောင် ပြောင်းပါ။",
+     "exampleMm": "ဥပမာ — 'I will help you tomorrow' သည် 'She said that she would help me the next day' ဟု ပြောင်းသွားသည်။"
+    },
+    {
+     "headingMm": "အဖြစ်များသော အမှားများ",
+     "bodyMm": "ကံဝါကျတွင် past participle အစား past simple သုံးခြင်း၊ သွယ်ဝိုက်စကားတွင် will ကို မပြောင်းခြင်းတို့သည် အဖြစ်များသောအမှားများဖြစ်သည်။ ဖြေဆိုပြီးနောက် ကြိယာပုံစံကို ပြန်စစ်ပါ။",
+     "exampleMm": "ဥပမာ — 'English is spoken in many countries' ဟု ရေးရပြီး 'English is speak' ဟု မရေးရပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "ကံဝါကျ = be + past participle ဖြစ်သည်။",
+    "သွယ်ဝိုက်စကားတွင် will သည် would ဖြစ်သွားသည်။",
+    "နာမ်စားနှင့် အချိန်ပြစကားလုံး ပြောင်းရန် မမေ့ပါနှင့်။"
+   ],
+   "checkQuestion": {
+    "prompt": "The new hall ___ by the head teacher tomorrow.",
+    "options": [
+     "will open",
+     "will be opened",
+     "opens yesterday",
+     "is open by"
+    ],
+    "answer": 1,
+    "explanationMm": "အဆင့် ၁ — ခန်းမသည် ဖွင့်လှစ်ခံရသောအရာဖြစ်သည်။ အဆင့် ၂ — အနာဂတ်ကံဝါကျအတွက် will be opened သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-03",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-vocab",
+   "titleMm": "အဓိပ္ပာယ်တူနှင့် ဆန့်ကျင်ဘက် စကားလုံးများ",
+   "titleEn": "Synonyms, Antonyms and Context",
+   "sections": [
+    {
+     "headingMm": "အခြေအနေမှ အဓိပ္ပာယ် ရှာခြင်း",
+     "bodyMm": "စကားလုံးတစ်လုံး၏ အဓိပ္ပာယ်သည် ဝါကျအခြေအနေပေါ် မူတည်သည်။ ရှေ့နောက်စကားလုံးများကို ဖတ်၍ အဓိပ္ပာယ်ကို ခန့်မှန်းပြီး ရွေးချယ်စရာကို ဝါကျထဲ ထည့်စမ်းပါ။",
+     "exampleMm": "ဥပမာ — 'Water is scarce in the dry season' တွင် scarce သည် 'ရှားပါးသော' ဟု အဓိပ္ပာယ်ရကြောင်း ခြောက်သွေ့ရာသီအခြေအနေက ပြသည်။"
+    },
+    {
+     "headingMm": "အဓိပ္ပာယ်တူနှင့် ဆန့်ကျင်ဘက်",
+     "bodyMm": "Synonym သည် အဓိပ္ပာယ်တူပြီး antonym သည် ဆန့်ကျင်ဘက်ဖြစ်သည်။ မေးခွန်းက closest in meaning လား၊ opposite လား အရင်ခွဲခြားပါ။ စကားလုံးအတွဲများကို ဝါကျများဖြင့် မှတ်သားလျှင် ပိုမှတ်မိသည်။",
+     "exampleMm": "ဥပမာ — rapid ၏ synonym မှာ fast ဖြစ်ပြီး ancient ၏ antonym မှာ modern ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "စကားလုံးအသစ် မှတ်သားနည်း",
+     "bodyMm": "စကားလုံးအသစ်ကို ကိုယ်ပိုင်ဝါကျတစ်ခု ရေးပြီး မှတ်ပါ။ အဓိပ္ပာယ်၊ ဆန့်ကျင်ဘက်နှင့် တွဲသုံးလေ့ရှိသောစကားလုံးများကို အတူတကွ မှတ်သားပါ။",
+     "exampleMm": "ဥပမာ — generous: 'A generous person gives freely.' ဆန့်ကျင်ဘက်မှာ mean သို့မဟုတ် selfish ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "မေးခွန်းက synonym လား antonym လား အရင်ကြည့်ပါ။",
+    "အဓိပ္ပာယ်ကို ဝါကျအခြေအနေဖြင့် စစ်ဆေးပါ။",
+    "စကားလုံးအသစ်ကို ကိုယ်ပိုင်ဝါကျဖြင့် မှတ်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Choose the word closest in meaning to 'rapid'.",
+    "options": [
+     "slow",
+     "weak",
+     "fast",
+     "quiet"
+    ],
+    "answer": 2,
+    "explanationMm": "အဆင့် ၁ — rapid ၏ အဓိပ္ပာယ်မှာ မြန်ဆန်သောဖြစ်သည်။ အဆင့် ၂ — fast နှင့် အဓိပ္ပာယ်တူသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-04",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-vocab",
+   "titleMm": "စကားလုံးမိသားစုနှင့် စကားလုံးဖွဲ့စည်းပုံ",
+   "titleEn": "Word Families and Word Formation",
+   "sections": [
+    {
+     "headingMm": "စကားလုံးမိသားစု",
+     "bodyMm": "စကားလုံးတစ်လုံးမှ နာမ်၊ ကြိယာ၊ နာမဝိသေသနနှင့် ကြိယာဝိသေသနပုံစံများ ဖွဲ့နိုင်သည်။ ဝါကျတွင် ကွက်လပ်နေရာက မည်သည့်စကားလုံးအမျိုးအစား လိုအပ်ကြောင်း အရင်ဆုံးဖြတ်ပါ။",
+     "exampleMm": "ဥပမာ — decide (ကြိယာ), decision (နာမ်), decisive (နာမဝိသေသန) တို့သည် စကားလုံးမိသားစုတစ်ခုဖြစ်သည်။"
+    },
+    {
+     "headingMm": "နောက်ဆက်များ",
+     "bodyMm": "-tion, -ness, -ment တို့သည် နာမ်ဖွဲ့ပြီး -ful, -less, -ous တို့သည် နာမဝိသေသနဖွဲ့သည်။ -ly သည် ကြိယာဝိသေသနဖွဲ့လေ့ရှိသည်။ နောက်ဆက်ကို ကြည့်၍ စကားလုံးအမျိုးအစားကို ခန့်မှန်းနိုင်သည်။",
+     "exampleMm": "ဥပမာ — care မှ careful (ဂရုစိုက်သော) နှင့် careless (ဂရုမစိုက်သော) ဟု ဖွဲ့နိုင်ပြီး အဓိပ္ပာယ် ဆန့်ကျင်ဘက်ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "ရှေ့ဆက်များ",
+     "bodyMm": "un-, in-, dis- တို့သည် ဆန့်ကျင်ဘက်အဓိပ္ပာယ် ပေးလေ့ရှိပြီး re- သည် ထပ်မံပြုလုပ်ခြင်းကို ပြသည်။ ရှေ့ဆက်ကို သိလျှင် မသိသောစကားလုံး၏ အဓိပ္ပာယ်ကို ခန့်မှန်းနိုင်သည်။",
+     "exampleMm": "ဥပမာ — rewrite သည် ထပ်မံရေးခြင်းဖြစ်ပြီး unhappy သည် မပျော်ရွှင်ခြင်းဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ကွက်လပ်နေရာက လိုအပ်သောစကားလုံးအမျိုးအစားကို အရင်ရှာပါ။",
+    "နောက်ဆက်များက စကားလုံးအမျိုးအစားကို ပြသည်။",
+    "ရှေ့ဆက်များက အဓိပ္ပာယ်ပြောင်းလဲမှုကို ပြသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Choose the correct word: She made a quick ___ to leave early.",
+    "options": [
+     "decide",
+     "decisive",
+     "decisively",
+     "decision"
+    ],
+    "answer": 3,
+    "explanationMm": "အဆင့် ၁ — a quick နောက်တွင် နာမ် လိုအပ်သည်။ အဆင့် ၂ — decision သည် နာမ်ပုံစံဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-05",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-reading",
+   "titleMm": "အဓိကအချက်နှင့် အသေးစိတ်အချက်",
+   "titleEn": "Main Idea and Supporting Details",
+   "sections": [
+    {
+     "headingMm": "အဓိကအချက် ရှာခြင်း",
+     "bodyMm": "စာပိုဒ်၏ အဓိကအချက်သည် တစ်ပိုဒ်လုံးအကြောင်း ဖြစ်သည်။ ခေါင်းစဉ်၊ ပထမဝါကျနှင့် နောက်ဆုံးဝါကျကို ကြည့်ပြီး ထပ်ခါပါသောအချက်ကို သတိပြုပါ။",
+     "exampleMm": "ဥပမာ — ကျောင်းသားများ မိုးရေတိုင်းကိရိယာ လုပ်ဆောင်ပုံစာပိုဒ်၏ အဓိကအချက်မှာ ရိုးရှင်းသောကိရိယာဖြင့် စနစ်တကျ မှတ်တမ်းတင်ခြင်းဖြစ်သည်။"
+    },
+    {
+     "headingMm": "အသေးစိတ်အချက် ရှာခြင်း",
+     "bodyMm": "အသေးစိတ်မေးခွန်းများအတွက် မေးခွန်းရှိ အဓိကစကားလုံးများကို စာပိုဒ်တွင် ပြန်ရှာပါ။ အချိန်၊ နေရာ၊ အကြောင်းရင်းကို မေးလျှင် ထိုအချက်ပါသောဝါကျကို အထူးဂရုစိုက်ဖတ်ပါ။",
+     "exampleMm": "ဥပမာ — 'Where did they place the gauge?' ဟု မေးလျှင် နေရာဖော်ပြသောဝါကျကို ရှာရမည်။"
+    },
+    {
+     "headingMm": "ရွေးချယ်စရာ ဖယ်ထုတ်ခြင်း",
+     "bodyMm": "စာပိုဒ်တွင် မပါသောအချက်၊ အသေးစိတ်တစ်ခုတည်းကိုသာ ဖော်ပြသောအချက်၊ ဆန့်ကျင်ဘက်အချက်များကို ဖယ်ထုတ်ပါ။ ကျန်သောအဖြေသည် မှန်ကန်သောအဖြေဖြစ်သည်။",
+     "exampleMm": "ဥပမာ — 'ပျားများသည် နေကိုသာ လမ်းညွှန်အဖြစ် သုံးသည်' ဟူသောအဖြေသည် စာပိုဒ်အချက်နှင့် မကိုက်ညီပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "အဓိကအချက်သည် တစ်ပိုဒ်လုံးကို ခြုံငုံရမည်။",
+    "အသေးစိတ်အတွက် အဓိကစကားလုံးဖြင့် ပြန်ရှာပါ။",
+    "စာပိုဒ်တွင် မပါသောရွေးချယ်စရာကို ဖယ်ထုတ်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "A passage explains how students planted trees and watered them every week. What is the main idea?",
+    "options": [
+     "Students planted and cared for trees at school",
+     "Trees need water in summer",
+     "Watering cans are useful tools",
+     "Schools should have large gardens"
+    ],
+    "answer": 0,
+    "explanationMm": "အဆင့် ၁ — တစ်ပိုဒ်လုံးကို ခြုံငုံသောအဖြေကို ရှာပါ။ အဆင့် ၂ — သစ်ပင်စိုက်ခြင်းနှင့် ပြုစုခြင်းနှစ်ခုလုံး ပါသောအဖြေ မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-06",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-reading",
+   "titleMm": "ကောက်ချက်ချခြင်းနှင့် စကားလုံးအဓိပ္ပာယ်",
+   "titleEn": "Inference and Vocabulary in Reading",
+   "sections": [
+    {
+     "headingMm": "ကောက်ချက်ချခြင်း",
+     "bodyMm": "စာပိုဒ်တွင် တိုက်ရိုက်မရေးထားသော်လည်း အထောက်အထားမှ ဆင်ခြင်နိုင်သောအချက်ကို inference ဟု ခေါ်သည်။ ဇာတ်ကောင်၏ လုပ်ဆောင်ချက်နှင့် စကားကို အခြေခံပါ။",
+     "exampleMm": "ဥပမာ — Daw Khin သည် ရေစုပ်စက်ကို ပြင်ပြီး လူငယ်များကို သင်ပေးသောကြောင့် လက်တွေ့ကျပြီး သင်ပေးတတ်သူဟု ကောက်ချက်ချနိုင်သည်။"
+    },
+    {
+     "headingMm": "စကားလုံးအဓိပ္ပာယ်",
+     "bodyMm": "စာပိုဒ်အတွင်း စကားလုံးအဓိပ္ပာယ်မေးလျှင် ထိုစကားလုံးပါသောဝါကျနှင့် ရှေ့နောက်ဝါကျများကို ဖတ်ပါ။ ရွေးချယ်စရာကို ထည့်စမ်း၍ အဓိပ္ပာယ်ကိုက်ညီမှုကို စစ်ပါ။",
+     "exampleMm": "ဥပမာ — 'a worn rubber seal' တွင် worn သည် ကြာရှည်သုံးစွဲမှုကြောင့် ပျက်စီးနေသော ဟု အဓိပ္ပာယ်ရသည်။"
+    },
+    {
+     "headingMm": "စာရေးသူ၏ ရည်ရွယ်ချက်",
+     "bodyMm": "စာပိုဒ်သည် သတင်းပေးရန်၊ ရှင်းပြရန်၊ စည်းရုံးရန် သို့မဟုတ် ဖျော်ဖြေရန် ရေးထားနိုင်သည်။ ညွှန်ကြားချက်အဆင့်ဆင့် ပါလျှင် ရှင်းပြရန် ရည်ရွယ်ပြီး အကြောင်းပြချက်များ ပါလျှင် စည်းရုံးရန် ရည်ရွယ်သည်။",
+     "exampleMm": "ဥပမာ — မြေဆွေးပြုလုပ်နည်း အဆင့်ဆင့်ဖော်ပြသောစာပိုဒ်၏ ရည်ရွယ်ချက်မှာ ပြုလုပ်နည်းကို ရှင်းပြရန်ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ကောက်ချက်တိုင်းတွင် အထောက်အထား ရှိရမည်။",
+    "စကားလုံးအဓိပ္ပာယ်ကို အခြေအနေဖြင့် စစ်ပါ။",
+    "စာပိုဒ်ဖွဲ့စည်းပုံက ရည်ရွယ်ချက်ကို ပြသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "'May smiled when she saw her name on the prize list and ran to tell her mother.' What can we infer?",
+    "options": [
+     "May was disappointed",
+     "May was pleased and excited",
+     "May had lost the prize",
+     "May disliked prize lists"
+    ],
+    "answer": 1,
+    "explanationMm": "အဆင့် ၁ — ပြုံးခြင်းနှင့် ပြေးပြောခြင်းကို ကြည့်ပါ။ အဆင့် ၂ — ဝမ်းသာစိတ်လှုပ်ရှားကြောင်း ကောက်ချက်ချနိုင်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-07",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-cloze",
+   "titleMm": "ကွက်လပ်ဖြည့်တွင် သဒ္ဒါအရိပ်အမြွက်",
+   "titleEn": "Grammar Clues in Cloze Tests",
+   "sections": [
+    {
+     "headingMm": "ဝါကျဖွဲ့စည်းပုံကို ကြည့်ခြင်း",
+     "bodyMm": "ကွက်လပ်မဖြည့်မီ ဝါကျတစ်ခုလုံးကို ဖတ်ပါ။ ကွက်လပ်ရှေ့နောက်ရှိ စကားလုံးများက လိုအပ်သောစကားလုံးအမျိုးအစားကို ညွှန်ပြသည်။ နာမ်ရှေ့တွင် နာမဝိသေသန၊ ကြိယာနောက်တွင် ကြိယာဝိသေသန လိုအပ်တတ်သည်။",
+     "exampleMm": "ဥပမာ — 'Please speak more ___' တွင် speak ကို အထူးပြုရန် quietly ကဲ့သို့ ကြိယာဝိသေသန လိုအပ်သည်။"
+    },
+    {
+     "headingMm": "ကာလနှင့် ကိုက်ညီမှု",
+     "bodyMm": "အချိန်ပြစကားလုံးနှင့် အခြားကြိယာများ၏ ကာလကို ကြည့်ပါ။ since ပါလျှင် present perfect၊ yesterday ပါလျှင် past simple သုံးရတတ်သည်။",
+     "exampleMm": "ဥပမာ — 'She has lived here since 2020' တွင် since က present perfect ကို တောင်းဆိုသည်။"
+    },
+    {
+     "headingMm": "ပုံသေတွဲဖက်မှုများ",
+     "bodyMm": "interested in, responsible for, succeed in စသော ပုံသေတွဲဖက်မှုများကို မှတ်သားထားပါ။ ကွက်လပ်သည် preposition ဖြစ်လျှင် ရှေ့ရှိစကားလုံးနှင့် တွဲဖက်မှုကို စဉ်းစားပါ။",
+     "exampleMm": "ဥပမာ — 'She succeeded in passing the exam' တွင် succeed in + verb-ing ပုံစံ သုံးရသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ကွက်လပ်ရှေ့နောက်စကားလုံးက အရိပ်အမြွက် ပေးသည်။",
+    "အချိန်ပြစကားလုံးက ကာလကို ညွှန်ပြသည်။",
+    "ပုံသေတွဲဖက်မှုများကို မှတ်သားပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "She is interested ___ learning science.",
+    "options": [
+     "on",
+     "at",
+     "in",
+     "for"
+    ],
+    "answer": 2,
+    "explanationMm": "အဆင့် ၁ — interested နှင့် တွဲသောပုံသေတွဲဖက်မှုကို စဉ်းစားပါ။ အဆင့် ၂ — interested in ဟု သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-08",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-cloze",
+   "titleMm": "ကွက်လပ်ဖြည့်တွင် အဓိပ္ပာယ်နှင့် ချိတ်ဆက်စကားလုံး",
+   "titleEn": "Meaning and Linking Words in Cloze",
+   "sections": [
+    {
+     "headingMm": "အဓိပ္ပာယ်အရိပ်အမြွက်",
+     "bodyMm": "ကွက်လပ်ဖြည့်တွင် ဝါကျ၏ အဓိပ္ပာယ်တစ်ခုလုံးနှင့် ကိုက်ညီသောစကားလုံးကို ရွေးရမည်။ ဆန့်ကျင်ဘက်အဓိပ္ပာယ်ကို ပြသော but, however နှင့် အကြောင်းရင်းကို ပြသော because, so တို့ကို ခွဲခြားပါ။",
+     "exampleMm": "ဥပမာ — 'He was tired, but he continued working' တွင် ပင်ပန်းသော်လည်း ဆက်လုပ်ခြင်းသည် ဆန့်ကျင်ဘက်ဆက်စပ်မှုဖြစ်သည်။"
+    },
+    {
+     "headingMm": "အစဉ်ပြစကားလုံးများ",
+     "bodyMm": "first, then, next, finally တို့သည် အဖြစ်အပျက်အစဉ်ကို ပြသည်။ ကွက်လပ်နေရာက အစလား၊ အလယ်လား၊ အဆုံးလား စဉ်းစားပါ။ ဒီအချက်ကို ဥပမာတစ်ခုဖြင့် ကိုယ်တိုင် ပြန်ရေးကြည့်ပြီး အဖြေနှင့် တိုက်စစ်ပါက ပိုမှတ်မိလွယ်ပါသည်။",
+     "exampleMm": "ဥပမာ — 'First, wash your hands. Then, dry them with a towel.' ဟု အစဉ်အတိုင်း သုံးရသည်။"
+    },
+    {
+     "headingMm": "စာပိုဒ်တစ်ခုလုံး ဖတ်ခြင်း",
+     "bodyMm": "ကွက်လပ်များပါသော စာပိုဒ်ကို အရင် တစ်ကြိမ်လုံး ဖတ်ပါ။ အကြောင်းအရာကို နားလည်ပြီးမှ တစ်ခုချင်း ဖြည့်ပါ။ ဖြည့်ပြီးနောက် ပြန်ဖတ်၍ အဓိပ္ပာယ်ဆက်စပ်မှုကို စစ်ပါ။",
+     "exampleMm": "ဥပမာ — ရေချွေတာခြင်းအကြောင်း စာပိုဒ်တွင် save, waste စသောစကားလုံးများ ပါဝင်တတ်ကြောင်း ကြိုတင်ခန့်မှန်းနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဆန့်ကျင်ဘက်နှင့် အကြောင်းရင်း ချိတ်ဆက်မှုကို ခွဲခြားပါ။",
+    "အစဉ်ပြစကားလုံးက အဖြစ်အပျက်အစဉ်ကို ပြသည်။",
+    "စာပိုဒ်တစ်ခုလုံးကို အရင်ဖတ်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "It was raining heavily. ___, the match continued.",
+    "options": [
+     "Because",
+     "Therefore it rained",
+     "For example",
+     "Nevertheless"
+    ],
+    "answer": 3,
+    "explanationMm": "အဆင့် ၁ — မိုးရွာသော်လည်း ပွဲဆက်ကစားခြင်းသည် ဆန့်ကျင်ဘက်ဖြစ်သည်။ အဆင့် ၂ — Nevertheless သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-09",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-writing",
+   "titleMm": "စာပိုဒ်ရေးသားခြင်း",
+   "titleEn": "Paragraph Writing",
+   "sections": [
+    {
+     "headingMm": "အဓိကအချက်ဝါကျ",
+     "bodyMm": "ကောင်းမွန်သောစာပိုဒ်တွင် အဓိကအချက်တစ်ခုတည်း ရှိပြီး ပထမဝါကျ (topic sentence) က ထိုအချက်ကို ဖော်ပြသည်။ ကျန်ဝါကျများသည် အဓိကအချက်ကို ထောက်ခံရမည်။",
+     "exampleMm": "ဥပမာ — 'Keeping our school clean is a responsibility shared by every student.' သည် သန့်ရှင်းရေးစာပိုဒ်၏ အဓိကအချက်ဝါကျဖြစ်သည်။"
+    },
+    {
+     "headingMm": "ထောက်ခံအချက်များ",
+     "bodyMm": "အဓိကအချက်ကို ဥပမာ၊ အကြောင်းရင်းနှင့် အသေးစိတ်ဖြင့် ထောက်ခံပါ။ first, also, finally စသော ချိတ်ဆက်စကားလုံးများဖြင့် အချက်များကို ဆက်စပ်ပါ။",
+     "exampleMm": "ဥပမာ — အမှိုက်ကို အမှိုက်ပုံးထဲ ပစ်ခြင်း၊ စာသင်ခန်းလှည်းကျင်းခြင်းတို့သည် သန့်ရှင်းရေးအဓိကအချက်ကို ထောက်ခံသောအချက်များဖြစ်သည်။"
+    },
+    {
+     "headingMm": "ပြန်လည်စစ်ဆေးခြင်း",
+     "bodyMm": "ရေးပြီးနောက် စာလုံးပေါင်း၊ သတ်ပုံနှင့် ကြိယာကာလကို စစ်ပါ။ အဓိကအချက်နှင့် မဆက်စပ်သောဝါကျကို ဖယ်ထုတ်ပါ။ ဒီအချက်ကို ဥပမာတစ်ခုဖြင့် ကိုယ်တိုင် ပြန်ရေးကြည့်ပြီး အဖြေနှင့် တိုက်စစ်ပါက ပိုမှတ်မိလွယ်ပါသည်။",
+     "exampleMm": "ဥပမာ — ကျောင်းသန့်ရှင်းရေးစာပိုဒ်တွင် အားကစားအကြောင်း ဝါကျပါလျှင် ဖယ်ထုတ်ရမည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "စာပိုဒ်တစ်ခုတွင် အဓိကအချက်တစ်ခုတည်း ရှိရမည်။",
+    "ထောက်ခံအချက်နှင့် ချိတ်ဆက်စကားလုံး သုံးပါ။",
+    "ရေးပြီးနောက် ပြန်လည်စစ်ဆေးပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which is the best topic sentence for a paragraph about saving water?",
+    "options": [
+     "Saving water at home is easy and important",
+     "Water is wet and clear",
+     "My house has two taps",
+     "Rain falls in the rainy season"
+    ],
+    "answer": 0,
+    "explanationMm": "အဆင့် ၁ — အဓိကအချက်ကို ခြုံငုံသောဝါကျကို ရှာပါ။ အဆင့် ၂ — ရေချွေတာခြင်း၏ အရေးကြီးမှုကို ဖော်ပြသောဝါကျ မှန်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-10",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-writing",
+   "titleMm": "တရားဝင်စာနှင့် အကျဉ်းချုပ်",
+   "titleEn": "Formal Letters and Summaries",
+   "sections": [
+    {
+     "headingMm": "တရားဝင်စာ ဖွဲ့စည်းပုံ",
+     "bodyMm": "တရားဝင်စာတွင် ယဉ်ကျေးသောနှုတ်ဆက်စကား၊ ရည်ရွယ်ချက်ဖော်ပြသောစာပိုဒ်၊ အသေးစိတ်စာပိုဒ်နှင့် ယဉ်ကျေးသောနိဂုံးစကား ပါဝင်ရမည်။ 'Dear Head Teacher' နှင့် 'Yours faithfully' စသောပုံစံများကို သုံးပါ။",
+     "exampleMm": "ဥပမာ — သိပ္ပံကလပ်ဖွင့်ခွင့်တောင်းသောစာတွင် အစည်းအဝေးအချိန်၊ နေရာနှင့် ကြီးကြပ်မည့်ဆရာကို ဖော်ပြရမည်။"
+    },
+    {
+     "headingMm": "အကျဉ်းချုပ် ရေးသားခြင်း",
+     "bodyMm": "အကျဉ်းချုပ်တွင် မူရင်းစာပိုဒ်၏ အဓိကအချက်များကိုသာ ကိုယ့်စကားဖြင့် ရေးရမည်။ ဥပမာအသေးစိတ်နှင့် ကိုယ်ပိုင်အမြင်ကို မထည့်ရပါ။ သတ်မှတ်စကားလုံးအရေအတွက်ကို လိုက်နာပါ။",
+     "exampleMm": "ဥပမာ — သစ်ပင်စိုက်ခြင်းစာပိုဒ်၏ အကျဉ်းချုပ်တွင် စိုက်ပျိုးခြင်း၊ ရေလောင်းခြင်းနှင့် အကျိုးရလဒ်ကို ဖော်ပြပြီး ဥပမာအသေးစိတ်ကို ချန်ထားရမည်။"
+    },
+    {
+     "headingMm": "ဘာသာစကား အဆင့်",
+     "bodyMm": "တရားဝင်စာတွင် ကျုံ့စကားလုံး (don't, can't) နှင့် အလွတ်သဘောစကားလုံးများကို ရှောင်ပါ။ ယဉ်ကျေးသောတောင်းဆိုမှုပုံစံ 'I would be grateful if...' ကို သုံးနိုင်သည်။",
+     "exampleMm": "ဥပမာ — 'Give me permission' အစား 'I would be grateful for your permission' ဟု ရေးလျှင် ပိုယဉ်ကျေးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "တရားဝင်စာတွင် ယဉ်ကျေးသောနှုတ်ဆက်နှင့် နိဂုံး ပါရမည်။",
+    "အကျဉ်းချုပ်ကို ကိုယ့်စကားဖြင့် ရေးပါ။",
+    "ကိုယ်ပိုင်အမြင်ကို အကျဉ်းချုပ်တွင် မထည့်ရပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which closing is suitable for a formal letter to a head teacher?",
+    "options": [
+     "See you soon",
+     "Yours faithfully",
+     "With love",
+     "Bye for now"
+    ],
+    "answer": 1,
+    "explanationMm": "အဆင့် ၁ — တရားဝင်စာအတွက် ယဉ်ကျေးသောနိဂုံးကို ရွေးပါ။ အဆင့် ၂ — Yours faithfully သည် သင့်တော်သည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-11",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-sentence",
+   "titleMm": "ဝါကျချိတ်ဆက်ခြင်းနှင့် အဓိကအချက်ဝါကျ",
+   "titleEn": "Linking Sentences and Topic Sentences",
+   "sections": [
+    {
+     "headingMm": "ချိတ်ဆက်စကားလုံး အမျိုးအစားများ",
+     "bodyMm": "however နှင့် nevertheless တို့သည် ဆန့်ကျင်ဘက်၊ therefore နှင့် so တို့သည် ရလဒ်၊ for example သည် ဥပမာ၊ first နှင့် finally တို့သည် အစဉ်ကို ပြသည်။ ဝါကျနှစ်ခု၏ ဆက်စပ်မှုကို အရင်ဆုံးဖြတ်ပါ။",
+     "exampleMm": "ဥပမာ — 'He studied hard. Nevertheless, he did not pass.' တွင် ကြိုးစားသော်လည်း မအောင်ခြင်းသည် ဆန့်ကျင်ဘက်ဆက်စပ်မှုဖြစ်သည်။"
+    },
+    {
+     "headingMm": "ဝါကျပေါင်းစပ်ခြင်း",
+     "bodyMm": "ဝါကျတိုနှစ်ခုကို although, because, so စသောစကားလုံးများဖြင့် ပေါင်းစပ်နိုင်သည်။ ပေါင်းစပ်ပြီးနောက် အဓိပ္ပာယ် မပြောင်းကြောင်း စစ်ပါ။",
+     "exampleMm": "ဥပမာ — 'She was ill. She went to school.' ကို 'Although she was ill, she went to school.' ဟု ပေါင်းစပ်နိုင်သည်။"
+    },
+    {
+     "headingMm": "အဓိကအချက်ဝါကျ ရွေးချယ်ခြင်း",
+     "bodyMm": "အဓိကအချက်ဝါကျသည် စာပိုဒ်တစ်ခုလုံး၏ အကြောင်းအရာကို ခြုံငုံဖော်ပြရမည်။ အသေးစိတ်တစ်ခုတည်းကိုသာ ဖော်ပြသောဝါကျသည် အဓိကအချက်ဝါကျ မဟုတ်ပါ။",
+     "exampleMm": "ဥပမာ — လေ့ကျင့်ခန်းအကျိုးကျေးဇူးစာပိုဒ်တွင် 'Exercise benefits both body and mind' သည် အဓိကအချက်ဝါကျအဖြစ် သင့်တော်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ချိတ်ဆက်စကားလုံးကို ဆက်စပ်မှုအလိုက် ရွေးပါ။",
+    "ဝါကျပေါင်းစပ်ရာတွင် အဓိပ္ပာယ် မပြောင်းရပါ။",
+    "အဓိကအချက်ဝါကျသည် တစ်ပိုဒ်လုံးကို ခြုံငုံရမည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "She was tired. ___, she finished her homework.",
+    "options": [
+     "Because she was tired",
+     "Therefore she was tired",
+     "Nevertheless",
+     "For example"
+    ],
+    "answer": 2,
+    "explanationMm": "အဆင့် ၁ — ပင်ပန်းသော်လည်း ပြီးအောင်လုပ်ခြင်းသည် ဆန့်ကျင်ဘက်ဖြစ်သည်။ အဆင့် ၂ — Nevertheless သုံးရသည်။"
+   }
+  },
+  {
+   "id": "grade12-english-lesson-12",
+   "subjectId": "grade12-english",
+   "chapterId": "g12-en-ch-sentence",
+   "titleMm": "သတ်ပုံနှင့် ဝါကျအမျိုးအစားများ",
+   "titleEn": "Punctuation and Sentence Types",
+   "sections": [
+    {
+     "headingMm": "အခြေခံသတ်ပုံများ",
+     "bodyMm": "ဝါကျအဆုံးတွင် full stop၊ မေးခွန်းအဆုံးတွင် question mark သုံးပါ။ စာရင်းအချက်များကို ကော်မာဖြင့် ခွဲပြီး အဖွင့်စကားစုနောက်တွင် ကော်မာ ထည့်ပါ။",
+     "exampleMm": "ဥပမာ — 'After lunch, we visited the museum.' တွင် အဖွင့်စကားစုနောက် ကော်မာ ပါရှိသည်။"
+    },
+    {
+     "headingMm": "ပြည့်စုံသောဝါကျ",
+     "bodyMm": "ပြည့်စုံသောဝါကျတွင် subject နှင့် verb ပါရမည်။ ဝါကျနှစ်ခုကို ကော်မာတစ်ခုတည်းဖြင့် မချိတ်ရပါ။ ဆက်စပ်စကားလုံး ထည့်ခြင်း သို့မဟုတ် ဝါကျခွဲခြင်းဖြင့် ပြင်ပါ။",
+     "exampleMm": "ဥပမာ — 'The rain stopped, so the match continued.' ဟု so ထည့်လျှင် မှန်ကန်သည်။"
+    },
+    {
+     "headingMm": "နာမ်စား ရည်ညွှန်းမှု",
+     "bodyMm": "နာမ်စားသည် မည်သည့်နာမ်ကို ရည်ညွှန်းကြောင်း ရှင်းလင်းရမည်။ နာမ်နှစ်ခုရှိနေလျှင် နာမ်ကို ပြန်ရေးခြင်းက ပိုရှင်းလင်းသည်။ ဒီအချက်ကို ဥပမာတစ်ခုဖြင့် ကိုယ်တိုင် ပြန်ရေးကြည့်ပြီး အဖြေနှင့် တိုက်စစ်ပါက ပိုမှတ်မိလွယ်ပါသည်။",
+     "exampleMm": "ဥပမာ — 'Aung met Ko Ko and gave him the book' တွင် him သည် Ko Ko ကို ရည်ညွှန်းကြောင်း ရှင်းလင်းသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဝါကျအဆုံးသတ်ပုံကို မှန်ကန်စွာ သုံးပါ။",
+    "ပြည့်စုံသောဝါကျတွင် subject နှင့် verb ပါရမည်။",
+    "နာမ်စား ရည်ညွှန်းရာ ရှင်းလင်းရမည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Choose the correctly punctuated sentence.",
+    "options": [
+     "Where is my book.",
+     "Where is my book,",
+     "Where, is my book?",
+     "Where is my book?"
+    ],
+    "answer": 3,
+    "explanationMm": "အဆင့် ၁ — မေးခွန်းဝါကျဖြစ်ကြောင်း သတိပြုပါ။ အဆင့် ၂ — အဆုံးတွင် question mark ထည့်ရသည်။"
+   }
+  }
+ ]
+}

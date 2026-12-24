@@ -1,0 +1,326 @@
+{
+ "packId": "ged-science",
+ "subjectId": "ged-science",
+ "lessons": [
+  {
+   "id": "ged-sci-lesson-01",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "ဆဲလ်နှင့် ဆဲလ်အစိတ်အပိုင်းများ",
+   "titleEn": "Cells and Cell Parts",
+   "sections": [
+    {
+     "headingMm": "ဆဲလ်ဆိုသည်မှာ အဘယ်နည်း",
+     "bodyMm": "သက်ရှိအားလုံးသည် ဆဲလ်တစ်ခုတည်း သို့မဟုတ် ဆဲလ်များစွာဖြင့် ဖွဲ့စည်းထားသည်။ ဆဲလ်သည် သက်ရှိ၏ အသေးဆုံးသော လုပ်ဆောင်နိုင်သည့် ယူနစ်ဖြစ်ပြီး အစာမှ စွမ်းအင်ထုတ်ခြင်း၊ ကြီးထွားခြင်းနှင့် မျိုးပွားခြင်းကဲ့သို့ လုပ်ငန်းများကို လုပ်ဆောင်သည်။ အပင်ဆဲလ်နှင့် တိရစ္ဆာန်ဆဲလ်နှစ်မျိုးလုံးတွင် cell membrane၊ cytoplasm နှင့် nucleus ပါဝင်သည်။",
+     "exampleMm": "ဥပမာ - လူ့ခန္ဓာကိုယ်တွင် ဆဲလ်ထရီလီယံပေါင်းများစွာ ရှိသော်လည်း ဘက်တီးရီးယားတစ်ကောင်သည် ဆဲလ်တစ်ခုတည်းသာ ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "အစိတ်အပိုင်းတစ်ခုစီ၏ လုပ်ငန်း",
+     "bodyMm": "Nucleus တွင် မျိုးရိုးဗီဇအချက်အလက်များ ပါဝင်သော DNA ရှိပြီး ဆဲလ်လုပ်ငန်းများကို ထိန်းချုပ်သည်။ Mitochondria သည် respiration ဖြင့် အစာမှ စွမ်းအင်ထုတ်ပေးပြီး ribosome များက protein တည်ဆောက်သည်။ Cell membrane သည် ဆဲလ်အတွင်းသို့ ဝင်ထွက်သော ပစ္စည်းများကို ရွေးချယ်ထိန်းချုပ်သည်။",
+     "exampleMm": "ဥပမာ - ကြွက်သားဆဲလ်များတွင် စွမ်းအင်များစွာ လိုအပ်သောကြောင့် mitochondria များစွာ ရှိသည်။"
+    },
+    {
+     "headingMm": "အပင်ဆဲလ်၏ ထူးခြားချက်များ",
+     "bodyMm": "အပင်ဆဲလ်တွင် တိရစ္ဆာန်ဆဲလ်၌ မရှိသော အစိတ်အပိုင်းသုံးခု ထပ်ပါဝင်သည်။ Chloroplast သည် နေရောင်ခြည်ကို ဖမ်းယူ၍ photosynthesis လုပ်ပြီး cell wall က ဆဲလ်ကို ပုံသဏ္ဍာန်နှင့် အားကောင်းမှု ပေးသည်။ ကြီးမားသော vacuole တွင် cell sap ပါဝင်ပြီး ဆဲလ်ကို တင်းမာစေရန် ကူညီသည်။",
+     "exampleMm": "ဥပမာ - အရွက်ဆဲလ်များသည် စိမ်းနေခြင်းမှာ chloroplast အတွင်းရှိ chlorophyll ကြောင့် ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "သက်ရှိအားလုံးသည် ဆဲလ်များဖြင့် ဖွဲ့စည်းထားသည်။",
+    "Nucleus က ထိန်းချုပ်ပြီး mitochondria က စွမ်းအင်ထုတ်ကာ ribosome က protein ပြုလုပ်သည်။",
+    "အပင်ဆဲလ်တွင် chloroplast၊ cell wall နှင့် ကြီးမားသော vacuole ထပ်ပါဝင်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which cell part releases energy from food?",
+    "options": [
+     "The nucleus, which stores genetic instructions",
+     "Mitochondria",
+     "The cell wall, which supports plant cells",
+     "Chloroplasts, which capture sunlight for photosynthesis"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) Mitochondria တွင် respiration ဖြစ်ပေါ်သည်။ ၂) ထိုလုပ်ငန်းစဉ်က အစာမှ စွမ်းအင်ထုတ်ပေးသောကြောင့် mitochondria ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "ged-sci-lesson-02",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "မျိုးရိုးဗီဇနှင့် အမွေဆက်ခံမှု",
+   "titleEn": "Genes and Inheritance",
+   "sections": [
+    {
+     "headingMm": "Gene နှင့် allele",
+     "bodyMm": "Gene သည် protein တစ်ခုအတွက် ညွှန်ကြားချက်ပါဝင်သော DNA အပိုင်းတစ်ခု ဖြစ်သည်။ Gene တစ်ခု၏ မတူညီသော ပုံစံများကို allele များဟု ခေါ်ပြီး သားသမီးသည် allele တစ်ခုကို မိခင်ထံမှ၊ တစ်ခုကို ဖခင်ထံမှ ရရှိသည်။ Allele နှစ်ခု တူညီလျှင် homozygous၊ မတူညီလျှင် heterozygous ဟု ခေါ်သည်။",
+     "exampleMm": "ဥပမာ - မျက်လုံးအရောင် gene တွင် အညိုရောင် allele နှင့် အပြာရောင် allele ဟူ၍ ရှိနိုင်သည်။"
+    },
+    {
+     "headingMm": "Dominant နှင့် recessive",
+     "bodyMm": "Dominant allele သည် တစ်ခုတည်းရှိရုံဖြင့် ၎င်း၏လက္ခဏာကို ပြသသည်။ Recessive allele ၏ လက္ခဏာမှာ allele နှစ်ခုစလုံး recessive ဖြစ်မှသာ ပေါ်လာသည်။ ထို့ကြောင့် Aa ရှိသူသည် dominant လက္ခဏာကို ပြသသော်လည်း recessive allele ကို သားသမီးသို့ ဆက်လက်ပေးနိုင်သည်။",
+     "exampleMm": "ဥပမာ - မိဘနှစ်ဦးစလုံး Aa ဖြစ်လျှင် သားသမီးအချို့မှာ aa ဖြစ်၍ recessive လက္ခဏာ ပေါ်လာနိုင်သည်။"
+    },
+    {
+     "headingMm": "အခွင့်အလမ်းကို တွက်ချက်ခြင်း",
+     "bodyMm": "Punnett square ကို အသုံးပြု၍ သားသမီး၏ ဖြစ်နိုင်သော genotype များကို စီစဉ်နိုင်သည်။ Aa × Aa တွင် AA၊ Aa၊ Aa၊ aa ဟူ၍ လေးမျိုးရပြီး aa ဖြစ်နိုင်ခြေမှာ လေးခုအနက် တစ်ခုဖြစ်သောကြောင့် 25% ဖြစ်သည်။ ဤသည်မှာ သားသမီးတစ်ဦးစီအတွက် အခွင့်အလမ်းဖြစ်ပြီး မိသားစုတစ်ခုတွင် အတိအကျ ဖြစ်လာမည်ဟု မဆိုလိုပါ။",
+     "exampleMm": "ဥပမာ - သားသမီးလေးဦးရှိသော မိသားစုတွင် aa တစ်ဦးမျှ မရှိခြင်းလည်း ဖြစ်နိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Gene သည် DNA အပိုင်းဖြစ်ပြီး allele များမှာ ၎င်း၏ မတူညီသောပုံစံများ ဖြစ်သည်။",
+    "Dominant လက္ခဏာမှာ allele တစ်ခုရှိရုံဖြင့် ပေါ်ပြီး recessive မှာ နှစ်ခုစလုံး လိုအပ်သည်။",
+    "Aa × Aa တွင် aa ဖြစ်နိုင်ခြေမှာ 25% ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Parents are both Aa. What is the chance a child is aa?",
+    "options": [
+     "0%, because neither parent shows the recessive trait",
+     "50%, because half the children must show the trait",
+     "25%",
+     "100%, because both parents carry the recessive allele"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) ဖြစ်နိုင်သော genotype များမှာ AA၊ Aa၊ Aa၊ aa ဖြစ်သည်။ ၂) aa သည် လေးခုအနက် တစ်ခုဖြစ်သောကြောင့် 25% ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "ged-sci-lesson-03",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "အားနှင့် ရွေ့လျားမှု",
+   "titleEn": "Forces and Motion",
+   "sections": [
+    {
+     "headingMm": "Force ဆိုသည်မှာ အဘယ်နည်း",
+     "bodyMm": "Force သည် တွန်းခြင်း သို့မဟုတ် ဆွဲခြင်းဖြစ်ပြီး newton (N) ဖြင့် တိုင်းတာသည်။ Force များသည် အရာဝတ္ထုကို စတင်ရွေ့စေခြင်း၊ ရပ်စေခြင်း၊ အရှိန်ပြောင်းစေခြင်း သို့မဟုတ် ဦးတည်ရာ ပြောင်းစေခြင်း ပြုလုပ်နိုင်သည်။ ဆန့်ကျင်ဘက် force များ ညီမျှနေလျှင် အရာဝတ္ထုသည် ရပ်နေမြဲ ရပ်နေမည် သို့မဟုတ် အရှိန်မပြောင်းဘဲ ဆက်ရွေ့နေမည်။",
+     "exampleMm": "ဥပမာ - စာအုပ်တစ်အုပ်သည် စားပွဲပေါ်တွင် ရပ်နေခြင်းမှာ gravity နှင့် စားပွဲ၏ တွန်းအားတို့ ညီမျှနေသောကြောင့် ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "Friction နှင့် gravity",
+     "bodyMm": "Friction သည် ထိတွေ့နေသော မျက်နှာပြင်နှစ်ခုကြားတွင် ရွေ့လျားမှုကို ဆန့်ကျင်သော force ဖြစ်သည်။ မျက်နှာပြင် ကြမ်းလေ friction များလေ ဖြစ်ပြီး ချောမွေ့သောမျက်နှာပြင်တွင် friction နည်းသည်။ Gravity သည် အရာဝတ္ထုများကို ကမ္ဘာဆီသို့ ဆွဲချပြီး အရာဝတ္ထု၏ အလေးချိန်ကို ဖြစ်စေသည်။",
+     "exampleMm": "ဥပမာ - ရေခဲပြင်ပေါ်တွင် လမ်းလျှောက်ရခက်ခြင်းမှာ friction နည်းသောကြောင့် ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "အရှိန်နှင့် Newton ၏ ဥပဒေ",
+     "bodyMm": "အရာဝတ္ထုတစ်ခု၏ acceleration သည် ၎င်းအပေါ် သက်ရောက်သော net force နှင့် တိုက်ရိုက်အချိုးကျပြီး mass နှင့် ပြောင်းပြန်အချိုးကျသည်။ ၎င်းကို F = ma ဟု ရေးသားပြီး F မှာ force၊ m မှာ mass၊ a မှာ acceleration ဖြစ်သည်။ Mass ကြီးသော အရာဝတ္ထုကို အရှိန်တူတူ ပြောင်းရန် force ပိုလိုအပ်သည်။",
+     "exampleMm": "ဥပမာ - 2 kg အရာဝတ္ထုကို 3 m/s² ဖြင့် အရှိန်မြှင့်ရန် F = 2 × 3 = 6 N လိုအပ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Force ကို newton ဖြင့် တိုင်းတာပြီး ရွေ့လျားမှုကို ပြောင်းလဲနိုင်သည်။",
+    "Friction သည် ရွေ့လျားမှုကို ဆန့်ကျင်ပြီး gravity က ကမ္ဘာဆီသို့ ဆွဲသည်။",
+    "F = ma ဖြစ်သောကြောင့် mass ကြီးလျှင် force ပိုလိုအပ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A 4 kg object accelerates at 2 m/s². What net force acts on it? (F = ma)",
+    "options": [
+     "8 N",
+     "2 N, found by dividing mass by acceleration",
+     "6 N, found by adding mass and acceleration",
+     "16 N, found by squaring the mass value"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) F = ma ပုံသေနည်းကို အသုံးပြုပါ။ ၂) 4 × 2 = 8 ဖြစ်သောကြောင့် net force မှာ 8 N ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "ged-sci-lesson-04",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "စွမ်းအင်နှင့် လျှပ်စစ်",
+   "titleEn": "Energy and Electricity",
+   "sections": [
+    {
+     "headingMm": "စွမ်းအင်ပုံစံများ",
+     "bodyMm": "စွမ်းအင်သည် kinetic၊ potential၊ thermal၊ light၊ sound၊ electrical နှင့် chemical ဟူ၍ ပုံစံအမျိုးမျိုး ရှိသည်။ စွမ်းအင်ကို ဖန်တီး၍လည်း မရ၊ ဖျက်ဆီး၍လည်း မရဘဲ ပုံစံတစ်ခုမှ အခြားတစ်ခုသို့သာ ပြောင်းလဲနိုင်သည်။ စွမ်းအင်ပြောင်းလဲမှုတိုင်းတွင် အချို့သည် အပူအဖြစ် ပတ်ဝန်းကျင်သို့ ပျံ့နှံ့သွားသည်။",
+     "exampleMm": "ဥပမာ - ဓာတ်မီးတွင် chemical energy သည် electrical energy အဖြစ်၊ ထို့နောက် light နှင့် heat အဖြစ် ပြောင်းလဲသည်။"
+    },
+    {
+     "headingMm": "လျှပ်စစ်ပတ်လမ်းများ",
+     "bodyMm": "လျှပ်စစ်စီးဆင်းရန် battery၊ ဝါယာကြိုးနှင့် အစိတ်အပိုင်းများ ပါဝင်သော ပိတ်ထားသော ပတ်လမ်း လိုအပ်သည်။ Current ကို ampere ဖြင့်၊ voltage ကို volt ဖြင့်၊ resistance ကို ohm ဖြင့် တိုင်းတာသည်။ Series ပတ်လမ်းတွင် အစိတ်အပိုင်းများ တစ်ခုပြီးတစ်ခု ဆက်ထားပြီး parallel ပတ်လမ်းတွင် လမ်းကြောင်းခွဲများ ရှိသည်။",
+     "exampleMm": "ဥပမာ - အိမ်သုံးမီးများသည် parallel ဆက်ထားသောကြောင့် မီးတစ်လုံး ပျက်လျှင် ကျန်မီးများ ဆက်လင်းနေသည်။"
+    },
+    {
+     "headingMm": "Ohm ၏ ဥပဒေနှင့် power",
+     "bodyMm": "Voltage၊ current နှင့် resistance တို့၏ ဆက်နွယ်မှုမှာ V = IR ဖြစ်သည်။ Resistance တိုးလာလျှင် voltage တူညီသောအခါ current လျော့နည်းသွားသည်။ Electrical power ကို P = VI ဖြင့် တွက်ချက်ပြီး watt ဖြင့် တိုင်းတာသည်။",
+     "exampleMm": "ဥပမာ - 12 V battery နှင့် 4 ohm resistance ရှိလျှင် current မှာ 12 ÷ 4 = 3 A ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "စွမ်းအင်ကို ဖန်တီး/ဖျက်ဆီး၍ မရဘဲ ပုံစံပြောင်းရုံသာ ဖြစ်သည်။",
+    "Current ကို ampere၊ voltage ကို volt၊ resistance ကို ohm ဖြင့် တိုင်းတာသည်။",
+    "V = IR နှင့် P = VI ပုံသေနည်းများကို အသုံးပြုနိုင်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A 6 V battery is connected to a 3 ohm resistor. What is the current? (Current = voltage ÷ resistance)",
+    "options": [
+     "18 A, found by multiplying voltage by resistance",
+     "9 A, found by adding voltage and resistance",
+     "0.5 A, found by dividing resistance by voltage",
+     "2 A"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) Current = voltage ÷ resistance ဖြစ်သည်။ ၂) 6 ÷ 3 = 2 ဖြစ်သောကြောင့် current မှာ 2 A ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "ged-sci-lesson-05",
+   "subjectId": "ged-science",
+   "chapterId": "sci-earth",
+   "titleMm": "ရေသံသရာနှင့် ရာသီဥတု",
+   "titleEn": "The Water Cycle and Weather",
+   "sections": [
+    {
+     "headingMm": "ရေသံသရာ အဆင့်များ",
+     "bodyMm": "နေရောင်ခြည်က ပင်လယ်၊ မြစ်နှင့် မြေပြင်မှ ရေကို အငွေ့ပျံစေပြီး အပင်များမှလည်း transpiration ဖြင့် ရေငွေ့ ထွက်သည်။ ရေငွေ့သည် အပေါ်တွင် အေးလာသောအခါ condensation ဖြစ်ပြီး တိမ်များ ဖြစ်လာသည်။ ထို့နောက် precipitation အဖြစ် မိုး သို့မဟုတ် နှင်း ရွာကျပြီး ရေသည် မြစ်၊ ရေကန်နှင့် မြေအောက်ရေအဖြစ် ပြန်စုသည်။",
+     "exampleMm": "ဥပမာ - နံနက်ခင်း မြက်ခင်းပေါ်ရှိ နှင်းစက်များသည် ရေငွေ့ အေးပြီး condensation ဖြစ်ခြင်းကြောင့် ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "ရာသီဥတု ဖြစ်ပေါ်ပုံ",
+     "bodyMm": "ရာသီဥတုကို လေထုဖိအား၊ အပူချိန်နှင့် စိုထိုင်းဆတို့က ဆုံးဖြတ်သည်။ လေဖိအား နိမ့်သောနေရာတွင် လေတက်၍ တိမ်နှင့် မိုးဖြစ်နိုင်ခြေ များပြီး လေဖိအား မြင့်သောနေရာတွင် ရာသီဥတု သာယာတတ်သည်။ လေသည် လေဖိအားမြင့်ရာမှ နိမ့်ရာသို့ တိုက်ခတ်သည်။",
+     "exampleMm": "ဥပမာ - Barometer တွင် ဖိအား ကျဆင်းလာလျှင် မိုးရွာနိုင်ခြေ များလာတတ်သည်။"
+    },
+    {
+     "headingMm": "ရာသီများ ဖြစ်ပေါ်ရခြင်း",
+     "bodyMm": "ရာသီများကို ကမ္ဘာ၏ axis 23.5 ဒီဂရီ စောင်းနေခြင်းက ဖြစ်စေသည်။ ကမ္ဘာသည် နေ�ကို လှည့်ပတ်စဉ် မြောက်ကမ္ဘာခြမ်းသည် တစ်နှစ်တွင် တစ်ပိုင်း၌ နေ�ဘက်သို့ စောင်းပြီး အခြားတစ်ပိုင်း၌ နေ�မှ လွှဲ၍ စောင်းနေသည်။ နေ�ဘက်သို့ စောင်းသောအခြမ်းတွင် နေ့တာရှည်ပြီး နေရောင်ခြည် ပိုတိုက်ရိုက်ကျသောကြောင့် နွေရာသီ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - မြန်မာနိုင်ငံတွင် နွေရာသီ ဖြစ်နေချိန်၌ တောင်ကမ္ဘာခြမ်းရှိ ဩစတြေးလျတွင် ဆောင်းရာသီ ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Evaporation၊ condensation၊ precipitation နှင့် collection တို့မှာ ရေသံသရာ အဆင့်များ ဖြစ်သည်။",
+    "လေဖိအားနိမ့်လျှင် တိမ်နှင့် မိုး ဖြစ်နိုင်ခြေ များသည်။",
+    "ရာသီများကို ကမ္ဘာ၏ axis စောင်းနေခြင်းက ဖြစ်စေသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "What mainly drives the water cycle?",
+    "options": [
+     "The Moon’s gravity pulling water upward",
+     "Wind blowing across the ocean surface only",
+     "Energy from the Sun",
+     "Earthquakes shaking water out of the ground"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) နေရောင်ခြည်က ရေကို အငွေ့ပျံစေသည်။ ၂) ထို့ကြောင့် ရေသံသရာကို အဓိကမောင်းနှင်သည်မှာ နေ�၏ စွမ်းအင်ဖြစ်သည်။"
+   }
+  },
+  {
+   "id": "ged-sci-lesson-06",
+   "subjectId": "ged-science",
+   "chapterId": "sci-earth",
+   "titleMm": "ကမ္ဘာအတွင်းပိုင်းနှင့် plate များ",
+   "titleEn": "Earth’s Interior and Plates",
+   "sections": [
+    {
+     "headingMm": "ကမ္ဘာ၏ အလွှာများ",
+     "bodyMm": "ကမ္ဘာသည် အပြင်ဘက်မှ အတွင်းသို့ crust၊ mantle နှင့် core ဟူ၍ အလွှာများ ပါဝင်သည်။ Crust သည် ကျွန်ုပ်တို့ နေထိုင်ရာ ကျောက်လွှာပါးပါးဖြစ်ပြီး mantle သည် အများအားဖြင့် အစိုင်အခဲဖြစ်သော်လည်း အလွန်နှေးကွေးစွာ စီးဆင်းနိုင်သည်။ Core တွင် သံနှင့် နီကယ် အများစုပါဝင်ပြီး အပြင် core သည် အရည်ဖြစ်ကာ အတွင်း core သည် အစိုင်အခဲဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - မိုင်းတွင်းအနက်ဆုံးများပင် crust ၏ အပေါ်ပိုင်းအနည်းငယ်ကိုသာ ရောက်ရှိသည်။"
+    },
+    {
+     "headingMm": "Tectonic plate များ",
+     "bodyMm": "Crust နှင့် mantle အပေါ်ပိုင်းကို tectonic plate ကြီးများအဖြစ် ကွဲထွက်ထားသည်။ Plate များသည် တစ်နှစ်လျှင် စင်တီမီတာအနည်းငယ်နှုန်းဖြင့် ရွေ့လျားပြီး တစ်ခုနှင့်တစ်ခု တိုက်မိခြင်း၊ ကွာထွက်ခြင်း သို့မဟုတ် ပွတ်တိုက်ဖြတ်သန်းခြင်း ပြုလုပ်နိုင်သည်။ Plate နယ်နိမိတ်များတွင် ငလျင်နှင့် မီးတောင်များ အများဆုံး ဖြစ်ပေါ်သည်။",
+     "exampleMm": "ဥပမာ - ဟိမဝန္တာတောင်တန်းသည် plate နှစ်ခု တိုက်မိ၍ crust ခေါက်တက်လာခြင်းကြောင့် ဖြစ်လာသည်။"
+    },
+    {
+     "headingMm": "ကျောက်အမျိုးအစားများ",
+     "bodyMm": "Igneous rock သည် အရည်ပျော်ကျောက် အေးခဲရာမှ ဖြစ်လာပြီး sedimentary rock သည် အနည်အလွှာများ ဖိသိပ်ခံရရာမှ ဖြစ်လာသည်။ Metamorphic rock သည် ရှိပြီးသားကျောက်ကို အပူနှင့် ဖိအားက ပြောင်းလဲလိုက်ခြင်းကြောင့် ဖြစ်လာသည်။ Sedimentary rock အလွှာများတွင် fossil များ ပါဝင်တတ်ပြီး အတိတ်က သက်ရှိများအကြောင်း ပြောပြသည်။",
+     "exampleMm": "ဥပမာ - ထုံးကျောက်တွင် ပင်လယ်သက်ရှိများ၏ fossil များ တွေ့ရလျှင် ထိုနေရာသည် ယခင်က ပင်လယ်အောက်တွင် ရှိခဲ့ကြောင်း သိနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ကမ္ဘာတွင် crust၊ mantle နှင့် core အလွှာများ ရှိသည်။",
+    "Plate များသည် နှေးကွေးစွာ ရွေ့လျားပြီး နယ်နိမိတ်များတွင် ငလျင်/မီးတောင် ဖြစ်ပေါ်သည်။",
+    "Igneous၊ sedimentary နှင့် metamorphic ဟူ၍ ကျောက်အမျိုးအစား သုံးမျိုး ရှိသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Earthquakes and volcanoes occur most often at:",
+    "options": [
+     "Tectonic plate boundaries",
+     "The centres of large continents far from plate edges",
+     "The deepest parts of the open ocean only",
+     "Places where the crust is thickest and oldest"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) Plate များသည် နယ်နိမိတ်များတွင် တိုက်မိ၊ ကွာထွက် သို့မဟုတ် ပွတ်တိုက်ကြသည်။ ၂) ထို့ကြောင့် ငလျင်နှင့် မီးတောင်များသည် plate နယ်နိမိတ်များတွင် အများဆုံး ဖြစ်ပေါ်သည်။"
+   }
+  },
+  {
+   "id": "ged-sci-lesson-07",
+   "subjectId": "ged-science",
+   "chapterId": "sci-method",
+   "titleMm": "မျှတသော စမ်းသပ်မှုနှင့် variable များ",
+   "titleEn": "Fair Tests and Variables",
+   "sections": [
+    {
+     "headingMm": "Variable အမျိုးအစားများ",
+     "bodyMm": "စမ်းသပ်မှုတစ်ခုတွင် သုတေသီက တမင်ပြောင်းလဲသောအရာကို independent variable ဟု ခေါ်သည်။ တိုင်းတာသော ရလဒ်ကို dependent variable ဟု ခေါ်ပြီး တူညီစွာ ထိန်းထားရသော အခြားအရာများကို control variable များဟု ခေါ်သည်။ Variable တစ်ခုတည်းကိုသာ ပြောင်းလဲမှသာ ရလဒ်ပြောင်းလဲမှုကို ထို variable ကြောင့်ဟု ဆိုနိုင်သည်။",
+     "exampleMm": "ဥပမာ - အလင်းနှင့် အပင်ကြီးထွားမှုကို စမ်းသပ်လျှင် အလင်းပမာဏမှာ independent၊ အပင်အမြင့်မှာ dependent၊ ရေပမာဏမှာ control variable ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "Control group (နှိုင်းယှဉ်အုပ်စု)",
+     "bodyMm": "Control group သည် စမ်းသပ်နေသော ကုသမှု မရရှိသော group ဖြစ်ပြီး နှိုင်းယှဉ်ရန် အခြေခံအဖြစ် ဆောင်ရွက်သည်။ ဆေးဝါးစမ်းသပ်မှုများတွင် placebo ပေးထားသော group ကို control အဖြစ် အသုံးပြုတတ်သည်။ Control မရှိလျှင် ပြောင်းလဲမှုသည် ကုသမှုကြောင့်လား အခြားအကြောင်းကြောင့်လား ခွဲခြား၍ မရနိုင်ပါ။",
+     "exampleMm": "ဥပမာ - မြေဩဇာစမ်းသပ်မှုတွင် မြေဩဇာမပေးသော အပင်များသည် control group ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "ထပ်ခါစမ်းသပ်ခြင်းနှင့် sample",
+     "bodyMm": "တိုင်းတာမှုများကို ထပ်ခါပြုလုပ်ခြင်းဖြင့် ရလဒ်များ ကိုက်ညီမှု ရှိမရှိ စစ်ဆေးနိုင်ပြီး မှားယွင်းသော တန်ဖိုးများကို သတိပြုမိနိုင်သည်။ Sample ကြီးပြီး ကျပန်းရွေးချယ်ထားလျှင် ရလဒ်သည် လူထုတစ်ခုလုံးကို ပိုကိုယ်စားပြုသည်။ လူအနည်းငယ်ကိုသာ မေးမြန်းထားသော survey သည် ဘက်လိုက်နိုင်ခြေ များသည်။",
+     "exampleMm": "ဥပမာ - လူ ၈ ဦးကိုသာ မေးထားသော survey ထက် လူ ၆၀၀ ကို ကျပန်းမေးထားသော survey က ပိုယုံကြည်စိတ်ချရသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Independent variable ကို ပြောင်းလဲပြီး dependent variable ကို တိုင်းတာသည်။",
+    "Control variable များကို တူညီစွာ ထိန်းထားရမည်။",
+    "ထပ်ခါစမ်းသပ်ခြင်းနှင့် sample ကြီးခြင်းက ကောက်ချက်ကို ပိုယုံကြည်စိတ်ချရစေသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "In an experiment on how temperature affects dissolving, the temperature is the:",
+    "options": [
+     "Dependent variable that is measured as a result",
+     "Control variable that must be kept the same",
+     "Conclusion drawn at the end of the experiment",
+     "Independent variable that is deliberately changed"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) သုတေသီက အပူချိန်ကို တမင်ပြောင်းလဲသည်။ ၂) တမင်ပြောင်းလဲသောအရာကို independent variable ဟု ခေါ်သည်။"
+   }
+  },
+  {
+   "id": "ged-sci-lesson-08",
+   "subjectId": "ged-science",
+   "chapterId": "sci-method",
+   "titleMm": "ဒေတာဖတ်ခြင်းနှင့် ကောက်ချက်",
+   "titleEn": "Reading Data and Conclusions",
+   "sections": [
+    {
+     "headingMm": "Graph ဖတ်ခြင်း",
+     "bodyMm": "Graph တစ်ခုကို ဖတ်ရာတွင် ပထမဦးစွာ ခေါင်းစဉ်နှင့် axis အမည်များကို ကြည့်ရမည်။ Line graph သည် အချိန်နှင့်အမျှ ပြောင်းလဲမှုကို ပြသရန် သင့်တော်ပြီး bar chart သည် အုပ်စုများကို နှိုင်းယှဉ်ရန် သင့်တော်သည်။ မျဉ်းတက်နေလျှင် တန်ဖိုးတိုးနေပြီး မျဉ်းပြားနေလျှင် တန်ဖိုး မပြောင်းလဲဘဲ ရှိနေသည်။",
+     "exampleMm": "ဥပမာ - အပူချိန် graph တွင် မျဉ်းပြားနေသော အပိုင်းသည် အပူချိန် တည်ငြိမ်နေကြောင်း ပြသည်။"
+    },
+    {
+     "headingMm": "ပျမ်းမျှတန်ဖိုးများ",
+     "bodyMm": "Mean သည် တန်ဖိုးအားလုံး၏ ပေါင်းလဒ်ကို အရေအတွက်ဖြင့် စားထားခြင်း ဖြစ်သည်။ Median သည် အစဉ်လိုက်စီထားသော စာရင်း၏ အလယ်တန်ဖိုးဖြစ်ပြီး range သည် အကြီးဆုံးနှင့် အသေးဆုံးတန်ဖိုး၏ ကွာခြားချက် ဖြစ်သည်။ Outlier ဟုခေါ်သော အလွန်ကွာခြားသည့် တန်ဖိုးတစ်ခုသည် mean ကို လွဲချော်စေနိုင်သောကြောင့် စစ်ဆေးသင့်သည်။",
+     "exampleMm": "ဥပမာ - 4၊ 7၊ 9၊ 12၊ 18 တို့၏ median မှာ အလယ်တန်ဖိုးဖြစ်သော 9 ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "Correlation နှင့် causation",
+     "bodyMm": "အရာနှစ်ခု အတူတကွ တိုးလာခြင်းကို correlation ဟု ခေါ်သော်လည်း တစ်ခုက အခြားတစ်ခုကို ဖြစ်စေသည်ဟု မဆိုလိုပါ။ တတိယအချက်တစ်ခုက နှစ်မျိုးလုံးကို ဖြစ်စေနိုင်သည်။ Causation ကို သက်သေပြရန် ထိန်းချုပ်ထားသော စမ်းသပ်မှု လိုအပ်သည်။",
+     "exampleMm": "ဥပမာ - ရေခဲမုန့်ရောင်းအားနှင့် ရေနစ်မှုနှစ်မျိုးလုံး နွေရာသီတွင် တိုးလာသော်လည်း ရေခဲမုန့်က ရေနစ်မှုကို မဖြစ်စေပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "Graph ဖတ်ရာတွင် ခေါင်းစဉ်နှင့် axis များကို ပထမကြည့်ရမည်။",
+    "Mean၊ median နှင့် range တို့သည် ဒေတာကို အကျဉ်းချုပ်ဖော်ပြသည်။",
+    "Correlation သည် causation ကို သက်သေမပြနိုင်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Three measurements are 10 cm, 12 cm and 14 cm. What is the mean?",
+    "options": [
+     "10 cm, the smallest of the three measurements",
+     "12 cm",
+     "14 cm, the largest of the three measurements",
+     "36 cm, the total of all three measurements"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) ပေါင်းလဒ်မှာ 10 + 12 + 14 = 36 ဖြစ်သည်။ ၂) 36 ÷ 3 = 12 ဖြစ်သောကြောင့် mean မှာ 12 cm ဖြစ်သည်။"
+   }
+  }
+ ]
+}

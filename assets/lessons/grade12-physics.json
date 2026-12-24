@@ -1,0 +1,406 @@
+{
+ "packId": "grade12-physics",
+ "subjectId": "grade12-physics",
+ "lessons": [
+  {
+   "id": "g12-phy-lesson-01",
+   "subjectId": "grade12-physics",
+   "chapterId": "mechanics",
+   "titleMm": "ရွေ့လျားမှု ညီမျှခြင်းများ",
+   "titleEn": "Equations of Motion",
+   "sections": [
+    {
+     "headingMm": "အခြေခံ ပမာဏများ",
+     "bodyMm": "ရွေ့လျားမှုကို ဖော်ပြရာမှာ displacement s၊ initial velocity u၊ final velocity v၊ acceleration a နဲ့ time t တို့ကို သုံးပါတယ်။ velocity ဆိုတာ displacement ပြောင်းလဲနှုန်း ဖြစ်ပြီး acceleration ဆိုတာ velocity ပြောင်းလဲနှုန်း ဖြစ်ပါတယ်။ ဦးတည်ချက် ပါဝင်လို့ ဒါတွေက vector ပမာဏများ ဖြစ်ပြီး အနှုတ်လက္ခဏာက ဆန့်ကျင်ဘက် ဦးတည်ချက်ကို ပြပါတယ်။ unit များကို အမြဲ စစ်ဆေးပါ၊ အကွာအဝေးကို metre၊ အချိန်ကို second၊ velocity ကို m/s နဲ့ သုံးရပါတယ်။",
+     "exampleMm": "ဥပမာ: ကားတစ်စီး 100 m ကို 20 s အတွင်း သွားရင် ပျမ်းမျှ velocity = 100/20 = 5 m/s ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "ပုံသေနည်း ဆင်းသက်လာပုံ",
+     "bodyMm": "acceleration မပြောင်းရင် v = u + at ဖြစ်ပါတယ်၊ အကြောင်းက velocity တိုးပွားမှုက a×t ဖြစ်လို့ပါ။ ပျမ်းမျှ velocity က (u+v)/2 ဖြစ်လို့ s = ((u+v)/2)×t ရပါတယ်။ v တန်ဖိုး အစားထိုးရင် s = ut + ½at² ရပြီး အချိန်ကို ဖျောက်ရင် v² = u² + 2as ရပါတယ်။ ပုံသေနည်း လေးခုလုံးက တူညီတဲ့ အခြေခံ ဆက်စပ်မှုမှ ဆင်းသက်လာတာ ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ: u = 2 m/s၊ a = 3 m/s²၊ t = 4 s ဆိုရင် v = 2 + 3×4 = 14 m/s ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "ပြဿနာ ဖြေရှင်းနည်း",
+     "bodyMm": "ပထမဆုံး သိထားတဲ့ ပမာဏများကို စာရင်းပြုပြီး ရှာရမဲ့ ပမာဏကို မှတ်ပါ။ မပါဝင်တဲ့ ပမာဏ မပါတဲ့ ပုံသေနည်းကို ရွေးပါ၊ ဥပမာ အချိန် မသိရင် v² = u² + 2as ကို သုံးပါ။ တန်ဖိုးများ မထည့်ခင် unit များ ပြောင်းပါ၊ km/h ကို m/s ပြောင်းဖို့ 3.6 နဲ့ စားရပါတယ်။ နောက်ဆုံးမှာ အဖြေ သင့်တော်မှု ရှိ၊ မရှိ စစ်ဆေးပါ။",
+     "exampleMm": "ဥပမာ: အနားယူရာမှ a = 2 m/s² နဲ့ 5 s သွားရင် s = 0 + ½×2×5² = 25 m ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "v = u + at၊ s = ut + ½at²၊ v² = u² + 2as တို့ကို မှတ်ထားပါ",
+    "unit များကို metre၊ second၊ m/s သို့ အရင် ပြောင်းပါ",
+    "အနှုတ် acceleration က နှေးသွားခြင်းကို ပြပါတယ်"
+   ],
+   "checkQuestion": {
+    "prompt": "A bus accelerates from 5 m/s at 2 m/s² for 6 s. Its final velocity is:",
+    "options": [
+     "17 m/s",
+     "11.0 m/s exactly",
+     "30.0 m/s exactly",
+     "13.0 m/s exactly"
+    ],
+    "answer": 0,
+    "explanationMm": "v = u + at = 5 + 2×6 = 5 + 12 = 17 m/s ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "g12-phy-lesson-02",
+   "subjectId": "grade12-physics",
+   "chapterId": "mechanics",
+   "titleMm": "Momentum နှင့် စွမ်းအင်",
+   "titleEn": "Momentum and Energy",
+   "sections": [
+    {
+     "headingMm": "Momentum ဆိုတာ ဘာလဲ",
+     "bodyMm": "momentum p = mv ဖြစ်ပြီး mass နဲ့ velocity မြှောက်လဒ် ဖြစ်ပါတယ်။ unit က kg·m/s ဖြစ်ပြီး ဦးတည်ချက် ပါဝင်ပါတယ်။ ပြင်ပ အား မရှိရင် တိုက်မိမှု မတိုင်ခင် စုစုပေါင်း momentum နဲ့ တိုက်မိပြီး စုစုပေါင်း momentum တူညီပါတယ်။ ဒါကို conservation of momentum လို့ ခေါ်ပြီး တိုက်မိမှု ပြဿနာတိုင်းရဲ့ အခြေခံ ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ: 4 kg trolley က 3 m/s နဲ့ သွားရင် momentum = 4×3 = 12 kg·m/s ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Kinetic energy နှင့် အလုပ်",
+     "bodyMm": "kinetic energy Ek = ½mv² ဖြစ်ပြီး velocity နှစ်ထပ်ကိန်း ပါလို့ speed နှစ်ဆ ဖြစ်ရင် စွမ်းအင် လေးဆ ဖြစ်ပါတယ်။ အလုပ်လုပ်ခြင်း W = Fs က စွမ်းအင် ပြောင်းလဲမှုနဲ့ တူညီပါတယ်။ အမြင့်တက်ရင် gravitational potential energy mgh တိုးလာပြီး ကျဆင်းရင် kinetic energy အဖြစ် ပြောင်းသွားပါတယ်။ ပွတ်တိုက်မှု မရှိရင် စုစုပေါင်း mechanical energy မပြောင်းပါ။",
+     "exampleMm": "ဥပမာ: 2 kg ဘောလုံး 10 m/s နဲ့ သွားရင် Ek = ½×2×10² = 100 J ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "တိုက်မိမှုများ နှိုင်းယှဉ်ခြင်း",
+     "bodyMm": "elastic collision မှာ momentum နဲ့ kinetic energy နှစ်ခုလုံး ထိန်းသိမ်းထားပါတယ်။ inelastic collision မှာတော့ momentum သာ ထိန်းသိမ်းပြီး kinetic energy အချို့က အပူ၊ အသံနဲ့ ပုံပျက်မှုအဖြစ် ပြောင်းသွားပါတယ်။ အရာဝတ္ထုများ ကပ်သွားရင် mass များ ပေါင်းပြီး common speed ကို momentum မှ ရှာရပါတယ်။ စွမ်းအင် ဆုံးရှုံးမှုကို မတိုင်ခင်နဲ့ ပြီးနောက် Ek ကွာခြားချက်ဖြင့် တွက်ပါ။",
+     "exampleMm": "ဥပမာ: 1 kg က 6 m/s နဲ့ stationary 2 kg ကို တိုက်ပြီး ကပ်သွားရင် momentum 6 = 3v ဖြစ်လို့ v = 2 m/s ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "momentum p = mv၊ တိုက်မိမှုတိုင်းမှာ ထိန်းသိမ်းထားပါတယ်",
+    "Ek = ½mv²၊ speed နှစ်ဆဆိုရင် စွမ်းအင် လေးဆ",
+    "inelastic collision မှာ kinetic energy အချို့ ဆုံးရှုံးပါတယ်"
+   ],
+   "checkQuestion": {
+    "prompt": "A 5 kg trolley moves at 4 m/s. Its momentum is:",
+    "options": [
+     "9.0 kg·m/s exactly",
+     "20 kg·m/s",
+     "1.25 kg·m/s only",
+     "40.0 kg·m/s exactly"
+    ],
+    "answer": 1,
+    "explanationMm": "p = mv = 5×4 = 20 kg·m/s ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "g12-phy-lesson-03",
+   "subjectId": "grade12-physics",
+   "chapterId": "waves-optics",
+   "titleMm": "လှိုင်းညီမျှခြင်းနှင့် အသံ",
+   "titleEn": "Wave Equation and Sound",
+   "sections": [
+    {
+     "headingMm": "လှိုင်း အခြေခံများ",
+     "bodyMm": "လှိုင်းဆိုတာ စွမ်းအင် သယ်ဆောင်သွားတဲ့ တုန်ခါမှု ဖြစ်ပါတယ်။ wavelength λ ဆိုတာ crest တစ်ခုမှ နောက်တစ်ခုထိ အကွာအဝေး၊ frequency f ဆိုတာ တစ်စက္ကန့်အတွင်း လှိုင်းအကြိမ်ရေ၊ period T ဆိုတာ လှိုင်းတစ်ခု အတွက် ကြာချိန် ဖြစ်ပါတယ်။ f = 1/T ဆက်စပ်မှု ရှိပါတယ်။ amplitude ကြီးလေ လှိုင်း သယ်ဆောင်တဲ့ စွမ်းအင် များလေ ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ: period 0.5 s ဆိုရင် frequency f = 1/0.5 = 2 Hz ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "v = fλ ပုံသေနည်း",
+     "bodyMm": "လှိုင်းတစ်ခု period တစ်ခုအတွင်း wavelength တစ်ခုစာ ရွေ့လျားပါတယ်။ ဒါကြောင့် speed v = λ/T = fλ ဖြစ်ပါတယ်။ ဒီပုံသေနည်းက အသံ၊ အလင်း၊ ရေလှိုင်း အားလုံးအတွက် အလုပ်လုပ်ပါတယ်။ frequency တိုးရင် medium မပြောင်းသရွေ့ speed မပြောင်းဘဲ wavelength လျော့သွားပါတယ်။ unit စစ်ဆေးပါ၊ Hz × m = m/s ရပါတယ်။",
+     "exampleMm": "ဥပမာ: f = 10 Hz၊ λ = 3 m ဆိုရင် v = 10×3 = 30 m/s ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "အသံနှင့် ပဲ့တင်သံ",
+     "bodyMm": "အသံက longitudinal wave ဖြစ်ပြီး compression နဲ့ rarefaction များ ပါဝင်ပါတယ်။ လေထဲမှာ အမြန်နှုန်း ခန့်မှန်း 340 m/s ဖြစ်ပြီး vacuum ထဲမှာ မသွားနိုင်ပါ။ ပဲ့တင်သံ ကြားရတဲ့ အချိန်မှ အကွာအဝေး ရှာရင် အသွားအပြန် နှစ်ဆ ဖြစ်တာ သတိပြုပြီး တစ်ဝက် ယူရပါတယ်။ pitch က frequency ပေါ်၊ loudness က amplitude ပေါ် မူတည်ပါတယ်။",
+     "exampleMm": "ဥပမာ: ပဲ့တင်သံ 2 s ကြာရင် အကွာအဝေး = 340×2/2 = 340 m ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "v = fλ နှင့် f = 1/T ကို အမြဲ သုံးပါ",
+    "အသံက vacuum ထဲမှာ မသွားနိုင်ပါ",
+    "ပဲ့တင်သံ အကွာအဝေးအတွက် အချိန်ရဲ့ တစ်ဝက်သာ ယူပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "A wave has frequency 25 Hz and wavelength 4 m. Its speed is:",
+    "options": [
+     "6.25 m/s exactly",
+     "29.0 m/s exactly",
+     "100 m/s",
+     "0.16 m/s exactly"
+    ],
+    "answer": 2,
+    "explanationMm": "v = fλ = 25×4 = 100 m/s ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "g12-phy-lesson-04",
+   "subjectId": "grade12-physics",
+   "chapterId": "waves-optics",
+   "titleMm": "မှန်ဘီလူးနှင့် အလင်းယိုင်ခြင်း",
+   "titleEn": "Lenses and Refraction",
+   "sections": [
+    {
+     "headingMm": "အလင်းယိုင်ခြင်း",
+     "bodyMm": "အလင်းက medium တစ်ခုမှ နောက်တစ်ခုသို့ ဝင်ရင် အမြန်နှုန်း ပြောင်းပြီး ဦးတည်ချက် ပြောင်းသွားပါတယ်၊ ဒါကို refraction လို့ ခေါ်ပါတယ်။ refractive index n = vacuum ထဲ အမြန်နှုန်း / medium ထဲ အမြန်နှုန်း ဖြစ်ပါတယ်။ သိပ်သည်းတဲ့ medium ထဲ ဝင်ရင် normal ဘက်သို့ ကွေးပြီး ထွက်ရင် normal မှ ဝေးရာသို့ ကွေးပါတယ်။ critical angle ကျော်ရင် total internal reflection ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ: glass ထဲ အလင်းအမြန်နှုန်း 2.0×10⁸ m/s ဆိုရင် n = 3.0×10⁸/2.0×10⁸ = 1.5 ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "မှန်ဘီလူး အမျိုးအစားများ",
+     "bodyMm": "converging lens က အလင်းတန်းများကို focal point မှာ စုစည်းစေပြီး diverging lens က ဖြန့်ထုတ်ပါတယ်။ focal length f ဆိုတာ lens အလယ်မှ focal point ထိ အကွာအဝေး ဖြစ်ပါတယ်။ lens power P = 1/f ဖြစ်ပြီး f ကို metre နဲ့ သုံးကာ unit က dioptre ဖြစ်ပါတယ်။ diverging lens ရဲ့ power က အနှုတ် ဖြစ်ပါတယ်။",
+     "exampleMm": "ဥပမာ: f = 0.2 m ဆိုရင် power P = 1/0.2 = 5 dioptres ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "ပုံရိပ် ရှာခြင်း",
+     "bodyMm": "lens ပုံသေနည်း 1/f = 1/u + 1/v မှာ u က object အကွာအဝေး၊ v က image အကွာအဝေး ဖြစ်ပါတယ်။ magnification m = v/u = image အမြင့်/object အမြင့် ဖြစ်ပါတယ်။ m က 1 ထက် ကြီးရင် ပုံရိပ် ကြီးပြီး ငယ်ရင် သေးပါတယ်။ converging lens မှာ object က focal point အပြင်မှာ ရှိရင် real၊ inverted ပုံရိပ် ရပါတယ်။",
+     "exampleMm": "ဥပမာ: u = 20 cm၊ f = 10 cm ဆိုရင် 1/v = 1/10 − 1/20 = 1/20 ဖြစ်လို့ v = 20 cm၊ magnification = 1 ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "n = c/v၊ sin c = 1/n",
+    "lens power P = 1/f (f ကို metre နဲ့)",
+    "ဖော်မြူလာ: magnification = v/u"
+   ],
+   "checkQuestion": {
+    "prompt": "A converging lens has focal length 0.5 m. Its power is:",
+    "options": [
+     "0.5 dioptres only",
+     "5.0 dioptres exactly",
+     "-2 dioptres exactly",
+     "2 dioptres"
+    ],
+    "answer": 3,
+    "explanationMm": "P = 1/f = 1/0.5 = 2 dioptres ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "g12-phy-lesson-05",
+   "subjectId": "grade12-physics",
+   "chapterId": "electricity-magnetism",
+   "titleMm": "Ohm နိယာမနှင့် circuit များ",
+   "titleEn": "Ohm Law and Circuits",
+   "sections": [
+    {
+     "headingMm": "Current၊ voltage၊ resistance",
+     "bodyMm": "electric current ဆိုတာ charge စီးဆင်းနှုန်း I = Q/t ဖြစ်ပြီး unit က ampere ဖြစ်ပါတယ်။ potential difference V ဆိုတာ charge တစ်ယူနစ်လျှင် စွမ်းအင် ဖြစ်ပါတယ်။ resistance R က current စီးဆင်းမှုကို ခုခံမှု ဖြစ်ပါတယ်။ Ohm နိယာမအရ V = IR ဖြစ်ပြီး အပူချိန် မပြောင်းရင် resistor အများစုအတွက် အလုပ်လုပ်ပါတယ်။",
+     "exampleMm": "ဥပမာ: 6 V ကို 2 Ω resistor မှာ ဆက်ရင် I = V/R = 6/2 = 3 A ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Series နှင့် parallel",
+     "bodyMm": "series circuit မှာ current နေရာတိုင်း တူညီပြီး voltage များ ပေါင်းကာ resistance များ ပေါင်းပါတယ်။ parallel circuit မှာ branch တိုင်း voltage တူညီပြီး current များ ပေါင်းပါတယ်။ parallel မှာ စုစုပေါင်း resistance က အငယ်ဆုံး branch ထက်ပင် ငယ်ပါတယ်။ အိမ်သုံး မီးလုံးများကို parallel ဆက်ထားလို့ တစ်ခုချင်းစီ သီးခြား ဖွင့်ပိတ်နိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ: 3 Ω နဲ့ 6 Ω parallel ဆက်ရင် 1/R = 1/3 + 1/6 = 1/2 ဖြစ်လို့ R = 2 Ω ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "တိုင်းတာကိရိယာများ",
+     "bodyMm": "ammeter ကို series ဆက်ပြီး voltmeter ကို parallel ဆက်ရပါတယ်။ ammeter ရဲ့ resistance အလွန်နည်းပြီး voltmeter ရဲ့ resistance အလွန်များပါတယ်။ မှားယွင်း ဆက်မိရင် short circuit ဖြစ်ပြီး fuse ပြတ်နိုင်ပါတယ်။ circuit ပုံဆွဲရာမှာ symbol မှန်ကန်စွာ သုံးပြီး current ဦးတည်ချက်ကို positive မှ negative သို့ ပြပါ။",
+     "exampleMm": "ဥပမာ: 12 V supply မှာ 4 Ω နဲ့ 8 Ω series ဆက်ရင် စုစုပေါင်း 12 Ω၊ current = 12/12 = 1 A ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "V = IR၊ I = Q/t",
+    "series: current တူ၊ parallel: voltage တူ",
+    "ammeter series၊ voltmeter parallel"
+   ],
+   "checkQuestion": {
+    "prompt": "A 10 V battery is connected across a 5 Ω resistor. The current is:",
+    "options": [
+     "50.0 A exactly",
+     "0.5 A exactly",
+     "2 A",
+     "15.0 A exactly"
+    ],
+    "answer": 2,
+    "explanationMm": "I = V/R = 10/5 = 2 A ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "g12-phy-lesson-06",
+   "subjectId": "grade12-physics",
+   "chapterId": "electricity-magnetism",
+   "titleMm": "လျှပ်စစ်စွမ်းအင်နှင့် လုံခြုံရေး",
+   "titleEn": "Electrical Energy and Safety",
+   "sections": [
+    {
+     "headingMm": "Power နှင့် စွမ်းအင်",
+     "bodyMm": "electrical power P = VI ဖြစ်ပြီး unit က watt ဖြစ်ပါတယ်။ စွမ်းအင် E = Pt = VIt ဖြစ်ပါတယ်။ အိမ်သုံး လျှပ်စစ်ခအတွက် စွမ်းအင်ကို kilowatt-hour (kWh) နဲ့ တိုင်းပါတယ်၊ 1 kWh ဆိုတာ 1 kW ကိရိယာကို 1 နာရီ သုံးခြင်း ဖြစ်ပါတယ်။ power ကို kW၊ အချိန်ကို hour နဲ့ မြှောက်ရင် kWh ရပါတယ်။",
+     "exampleMm": "ဥပမာ: 3 kW heater ကို 2 နာရီ သုံးရင် စွမ်းအင် = 3×2 = 6 kWh ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Fuse နှင့် earth wire",
+     "bodyMm": "fuse က current အလွန်များရင် အရည်ပျော်ပြီး circuit ဖြတ်ပေးတဲ့ လုံခြုံရေး ကိရိယာ ဖြစ်ပါတယ်။ fuse rating က ပုံမှန် current ထက် အနည်းငယ် ကြီးရပါတယ်။ earth wire က သတ္တုကိုယ်ထည် လျှပ်စစ် ရောက်သွားရင် current ကို မြေကြီးဆီ စီးစေပြီး fuse ပြတ်စေပါတယ်။ insulation ပျက်စီးတဲ့ ကြိုးများကို မသုံးသင့်ပါ။",
+     "exampleMm": "ဥပမာ: 230 V မှာ 920 W ကိရိယာရဲ့ current = 920/230 = 4 A ဖြစ်လို့ 5 A fuse သင့်တော်ပါတယ်။"
+    },
+    {
+     "headingMm": "Transformer များ",
+     "bodyMm": "transformer က alternating current ရဲ့ voltage ကို ပြောင်းပေးပါတယ်။ Vs/Vp = Ns/Np ဖြစ်ပြီး turns အချိုးနဲ့ voltage အချိုး တူညီပါတယ်။ ideal transformer မှာ power မဆုံးရှုံးလို့ VpIp = VsIs ဖြစ်ပါတယ်။ လျှပ်စစ်ဓာတ်အား ပို့ဆောင်ရာမှာ voltage မြှင့်ပြီး current လျော့ချခြင်းဖြင့် ကြိုးထဲက အပူဆုံးရှုံးမှု လျော့နည်းစေပါတယ်။",
+     "exampleMm": "ဥပမာ: primary 500 turns၊ secondary 50 turns၊ input 230 V ဆိုရင် output = 230×50/500 = 23 V ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "P = VI၊ E = Pt၊ အိမ်သုံးအတွက် kWh",
+    "fuse rating က ပုံမှန် current ထက် အနည်းငယ် ကြီးရပါတယ်",
+    "ဖော်မြူလာ: Vs/Vp = Ns/Np"
+   ],
+   "checkQuestion": {
+    "prompt": "A 1.5 kW kettle is used for 2 hours. The energy used is:",
+    "options": [
+     "3 kWh",
+     "0.75 kWh exactly",
+     "3.5 kWh exactly",
+     "1500 kWh exactly"
+    ],
+    "answer": 0,
+    "explanationMm": "E = Pt = 1.5×2 = 3 kWh ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "g12-phy-lesson-07",
+   "subjectId": "grade12-physics",
+   "chapterId": "modern-physics",
+   "titleMm": "ရေဒီယိုသတ္တိကြွနှင့် half-life",
+   "titleEn": "Radioactivity and Half-Life",
+   "sections": [
+    {
+     "headingMm": "Radiation အမျိုးအစားများ",
+     "bodyMm": "alpha particle က helium nucleus ဖြစ်ပြီး charge +2 ရှိပါတယ်၊ ionising အား ပြင်းပေမဲ့ ထိုးဖောက်နိုင်စွမ်း နည်းပါတယ်။ beta particle က မြန်ဆန်တဲ့ electron ဖြစ်ပြီး အလယ်အလတ် ထိုးဖောက်နိုင်ပါတယ်။ gamma ray က electromagnetic wave ဖြစ်ပြီး ထိုးဖောက်နိုင်စွမ်း အများဆုံး ဖြစ်ကာ ခဲထူထူနဲ့ လျော့ချနိုင်ပါတယ်။ radiation သုံးမျိုးလုံးက ionising ဖြစ်လို့ ဇီဝဆဲလ်များကို ထိခိုက်နိုင်ပါတယ်။",
+     "exampleMm": "ဥပမာ: alpha decay မှာ mass number 4 လျော့ပြီး atomic number 2 လျော့ပါတယ်၊ 226 မှ 222 ဖြစ်သွားပါတယ်။"
+    },
+    {
+     "headingMm": "Half-life အဓိပ္ပာယ်",
+     "bodyMm": "half-life ဆိုတာ radioactive nucleus များ၏ တစ်ဝက် ပျက်စီးဖို့ ကြာချိန် ဖြစ်ပါတယ်။ activity လည်း ထိုအချိန်အတွင်း တစ်ဝက် လျော့ပါတယ်။ half-life က ပစ္စည်းတစ်ခုချင်းစီအတွက် ပုံသေ ဖြစ်ပြီး အပူချိန်၊ ဖိအားဖြင့် မပြောင်းပါ။ decay က random နဲ့ spontaneous ဖြစ်လို့ nucleus တစ်ခုချင်းစီ ဘယ်အချိန် ပျက်စီးမလဲ ကြိုမသိနိုင်ပါ။",
+     "exampleMm": "ဥပမာ: half-life 3 ရက်၊ စတင် 80 g ဆိုရင် 9 ရက်ကြာပြီး half-life 3 ကြိမ်ဖြစ်လို့ 80/8 = 10 g ကျန်ပါတယ်။"
+    },
+    {
+     "headingMm": "အသုံးချမှုနှင့် လုံခြုံရေး",
+     "bodyMm": "half-life တိုတဲ့ isotope များကို ဆေးဘက်ဆိုင်ရာ tracer အဖြစ် သုံးပြီး ရှည်တဲ့ isotope များကို carbon dating မှာ သုံးပါတယ်။ radiation နဲ့ အလုပ်လုပ်ရင် အချိန်တိုတို၊ အကွာအဝေးဝေးဝေး၊ shielding သုံးခြင်းဖြင့် ထိတွေ့မှု လျော့ချရပါတယ်။ background radiation က ကျောက်ဆောင်၊ cosmic ray များမှ အမြဲရှိနေပါတယ်။",
+     "exampleMm": "ဥပမာ: activity 1200 Bq က 300 Bq ဖြစ်သွားရင် တစ်ဝက် နှစ်ကြိမ် လျော့လို့ half-life 2 ကြိမ် ကုန်သွားပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "alpha: ionising ပြင်း၊ ထိုးဖောက် နည်း၊ gamma က ဆန့်ကျင်ဘက်",
+    "half-life တိုင်း activity တစ်ဝက် လျော့ပါတယ်",
+    "decay က random နဲ့ spontaneous ဖြစ်ပါတယ်"
+   ],
+   "checkQuestion": {
+    "prompt": "A sample has half-life 2 days. Starting with 40 g, after 6 days the mass remaining is:",
+    "options": [
+     "20.0 g exactly",
+     "10.0 g exactly",
+     "13.3 g approximately",
+     "5 g"
+    ],
+    "answer": 3,
+    "explanationMm": "6 ရက်မှာ half-life 3 ကြိမ် ဖြစ်လို့ 40 → 20 → 10 → 5 g ကျန်ပါတယ်။"
+   }
+  },
+  {
+   "id": "g12-phy-lesson-08",
+   "subjectId": "grade12-physics",
+   "chapterId": "modern-physics",
+   "titleMm": "Photon နှင့် photoelectric effect",
+   "titleEn": "Photons and the Photoelectric Effect",
+   "sections": [
+    {
+     "headingMm": "အလင်းရဲ့ photon သဘော",
+     "bodyMm": "အလင်းစွမ်းအင်က photon လို့ခေါ်တဲ့ အထုပ်လေးများဖြင့် လာပါတယ်။ photon တစ်ခုရဲ့ စွမ်းအင် E = hf ဖြစ်ပြီး h က Planck constant 6.6×10⁻³⁴ J·s ဖြစ်ပါတယ်။ frequency မြင့်လေ photon စွမ်းအင် ကြီးလေ ဖြစ်ပါတယ်။ ဒါကြောင့် ultraviolet က visible light ထက် photon တစ်ခုချင်း စွမ်းအင် ပိုများပါတယ်။",
+     "exampleMm": "ဥပမာ: f = 5×10¹⁴ Hz ဆိုရင် E = 6.6×10⁻³⁴×5×10¹⁴ = 3.3×10⁻¹⁹ J ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Photoelectric effect (အလင်းလျှပ်စစ်သက်ရောက်မှု)",
+     "bodyMm": "သတ္တုမျက်နှာပြင်ပေါ် အလင်းကျရင် electron များ ထွက်လာနိုင်ပါတယ်။ ဒါပေမဲ့ frequency က threshold frequency ထက် နိမ့်ရင် intensity ဘယ်လောက် ကြီးကြီး electron မထွက်ပါ။ photon တစ်ခုက electron တစ်ခုကို စွမ်းအင် ပေးပြီး work function ကျော်လွန်မှ လွတ်ထွက်ပါတယ်။ ကျန်တဲ့ စွမ်းအင်က electron ရဲ့ kinetic energy ဖြစ်လာပါတယ်။",
+     "exampleMm": "ဥပမာ: photon စွမ်းအင် 5×10⁻¹⁹ J၊ work function 2×10⁻¹⁹ J ဆိုရင် electron KE အများဆုံး = 3×10⁻¹⁹ J ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Intensity ရဲ့ အခန်းကဏ္ဍ",
+     "bodyMm": "intensity တိုးခြင်းက တစ်စက္ကန့်အတွင်း photon အရေအတွက် တိုးခြင်းသာ ဖြစ်ပါတယ်။ ဒါကြောင့် electron ပိုများများ ထွက်ပေမဲ့ တစ်ခုချင်းစီရဲ့ အများဆုံး kinetic energy မပြောင်းပါ။ frequency တိုးမှသာ electron စွမ်းအင် တိုးပါတယ်။ ဒီလေ့လာတွေ့ရှိချက်က အလင်းကို wave အဖြစ်သာ မြင်တဲ့ အယူအဆနဲ့ ရှင်းပြမရလို့ photon အယူအဆ လိုအပ်လာပါတယ်။",
+     "exampleMm": "ဥပမာ: frequency နှစ်ဆ ဖြစ်ရင် photon စွမ်းအင် E = hf အရ နှစ်ဆ ဖြစ်သွားပါတယ်၊ 3.3×10⁻¹⁹ J မှ 6.6×10⁻¹⁹ J ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "E = hf၊ frequency မြင့်လေ photon စွမ်းအင် ကြီးလေ",
+    "threshold frequency အောက်မှာ electron မထွက်ပါ",
+    "intensity တိုးရင် electron အရေအတွက် တိုးပြီး စွမ်းအင် မတိုးပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "A photon has frequency 1.0×10¹⁵ Hz. Taking h = 6.6×10⁻³⁴ J·s, its energy is:",
+    "options": [
+     "6.6×10⁻⁴⁹ J exactly",
+     "6.6×10⁻¹⁹ J",
+     "1.5×10¹⁸ J exactly",
+     "6.6×10⁻³⁴ J exactly"
+    ],
+    "answer": 1,
+    "explanationMm": "E = hf = 6.6×10⁻³⁴×1.0×10¹⁵ = 6.6×10⁻¹⁹ J ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "g12-phy-lesson-09",
+   "subjectId": "grade12-physics",
+   "chapterId": "thermodynamics",
+   "titleMm": "Specific heat နှင့် latent heat",
+   "titleEn": "Specific Heat and Latent Heat",
+   "sections": [
+    {
+     "headingMm": "Specific heat capacity (တိကျအပူခံနိုင်စွမ်း)",
+     "bodyMm": "specific heat capacity c ဆိုတာ 1 kg ပစ္စည်းကို 1 °C မြှင့်ဖို့ လိုတဲ့ အပူပမာဏ ဖြစ်ပါတယ်။ Q = mcΔT ပုံသေနည်းမှာ m က mass (kg)၊ ΔT က အပူချိန် ပြောင်းလဲမှု ဖြစ်ပါတယ်။ ရေရဲ့ c က 4200 J/kg°C ဖြစ်ပြီး မြင့်မားလို့ အပူချိန် ပြောင်းလဲမှု နှေးပါတယ်။ ဒါကြောင့် ပင်လယ်အနီးဒေသများ ရာသီဥတု ညင်သာပါတယ်။",
+     "exampleMm": "ဥပမာ: ရေ 2 kg ကို 5 °C မြှင့်ဖို့ Q = 2×4200×5 = 42000 J လိုပါတယ်။"
+    },
+    {
+     "headingMm": "Latent heat (ငုပ်အပူ)",
+     "bodyMm": "အခြေအနေ ပြောင်းလဲချိန်မှာ အပူချိန် မပြောင်းဘဲ စွမ်းအင်က အမှုန်များကြား နှောင်ကြိုး ချိုးဖို့ သုံးပါတယ်။ Q = mL မှာ L က specific latent heat ဖြစ်ပါတယ်။ ရေခဲ အရည်ပျော်ဖို့ L = 340000 J/kg၊ ရေနွေးငွေ့ ဖြစ်ဖို့ L = 2.26×10⁶ J/kg ဖြစ်ပါတယ်။ ပြောင်းပြန်ဖြစ်စဉ်မှာ ထိုစွမ်းအင်ကို ပြန်ထုတ်ပေးပါတယ်။",
+     "exampleMm": "ဥပမာ: ရေခဲ 0.5 kg အရည်ပျော်ဖို့ Q = 0.5×340000 = 170000 J လိုပါတယ်။"
+    },
+    {
+     "headingMm": "စွမ်းအင် တွက်ချက်မှု အဆင့်များ",
+     "bodyMm": "ပြဿနာမှာ အပူချိန် ပြောင်းလဲမှုနဲ့ အခြေအနေ ပြောင်းလဲမှု နှစ်ခုလုံး ပါရင် အဆင့်ခွဲပြီး တွက်ပါ။ ဥပမာ ရေခဲ အရည်ပျော်ပြီး ရေပူလာရင် ပထမ mL၊ ပြီးရင် mcΔT တွက်ပြီး ပေါင်းပါ။ mass ကို kg၊ အပူချိန်ကို °C ဒါမှမဟုတ် K ကွာခြားချက်ဖြင့် သုံးပါ။ heater ပြဿနာမှာ E = Pt ကို Q နဲ့ တူညီထားပြီး ဖြေရှင်းပါ။",
+     "exampleMm": "ဥပမာ: 1000 W heater က ရေ 1 kg ကို အပူပေးရင် 42 s အတွင်း စွမ်းအင် 42000 J ပေးပြီး ΔT = 42000/(1×4200) = 10 °C တက်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Q = mcΔT (အပူချိန် ပြောင်းလဲမှု)",
+    "Q = mL (အခြေအနေ ပြောင်းလဲမှု၊ အပူချိန် မပြောင်း)",
+    "အဆင့်များခွဲပြီး တွက်ချက်ပါ"
+   ],
+   "checkQuestion": {
+    "prompt": "How much heat raises 1 kg of water (c = 4200 J/kg°C) by 2 °C?",
+    "options": [
+     "4200 J exactly",
+     "8400 J",
+     "2100 J exactly",
+     "84000 J exactly"
+    ],
+    "answer": 1,
+    "explanationMm": "Q = mcΔT = 1×4200×2 = 8400 J ဖြစ်ပါတယ်။"
+   }
+  },
+  {
+   "id": "g12-phy-lesson-10",
+   "subjectId": "grade12-physics",
+   "chapterId": "thermodynamics",
+   "titleMm": "Gas နိယာမများ",
+   "titleEn": "Gas Laws",
+   "sections": [
+    {
+     "headingMm": "အမှုန်သဘောတရား",
+     "bodyMm": "gas အမှုန်များက မြန်မြန် ရွေ့လျားပြီး ကွန်တိန်နာ နံရံများကို တိုက်မိနေပါတယ်။ ဒီတိုက်မိမှုများက pressure ကို ဖြစ်စေပါတယ်။ အပူချိန် မြှင့်ရင် အမှုန်များ ပိုမြန်ပြီး ပိုပြင်းပြင်း၊ ပိုမကြာခဏ တိုက်မိပါတယ်။ volume လျော့ရင် တိုက်မိမှု ပိုမကြာခဏ ဖြစ်ပြီး pressure တိုးပါတယ်။",
+     "exampleMm": "ဥပမာ: volume တစ်ဝက် လျော့ရင် pressure နှစ်ဆ ဖြစ်ပါတယ်၊ 100 kPa မှ 200 kPa ဖြစ်သွားပါတယ်။"
+    },
+    {
+     "headingMm": "Boyle နှင့် Charles နိယာမ",
+     "bodyMm": "အပူချိန် မပြောင်းရင် pV မပြောင်းပါ၊ ဒါက Boyle နိယာမ ဖြစ်ပါတယ်။ pressure မပြောင်းရင် V/T မပြောင်းပါ၊ ဒါက Charles နိယာမ ဖြစ်ပြီး T ကို kelvin နဲ့ သုံးရပါတယ်။ volume မပြောင်းရင် p/T မပြောင်းပါ။ သုံးခုလုံးကို ပေါင်းရင် pV/T မပြောင်းတဲ့ combined gas law ရပါတယ်။",
+     "exampleMm": "ဥပမာ: gas 6 litres၊ 100 kPa မှ pressure 300 kPa ဖြစ်သွားရင် V = 100×6/300 = 2 litres ဖြစ်ပါတယ်။"
+    },
+    {
+     "headingMm": "Kelvin အပူချိန်",
+     "bodyMm": "gas နိယာမများမှာ အပူချိန်ကို အမြဲ kelvin နဲ့ သုံးရပါတယ်၊ T(K) = T(°C) + 273 ဖြစ်ပါတယ်။ absolute zero 0 K ဆိုတာ အမှုန်များ အနည်းဆုံး စွမ်းအင် ရှိတဲ့ အပူချိန် ဖြစ်ပါတယ်။ Celsius သုံးမိရင် အဖြေ လုံးဝ မှားသွားနိုင်ပါတယ်။ အချိုးများ တွက်ရာမှာ unit များ တူညီအောင် ထားပါ။",
+     "exampleMm": "ဥပမာ: 27 °C = 27 + 273 = 300 K ဖြစ်ပါတယ်။ 300 K မှ 600 K ဖြစ်သွားရင် volume မပြောင်းရင် pressure နှစ်ဆ ဖြစ်ပါတယ်။"
+    }
+   ],
+   "keyPointsMm": [
+    "pV/T မပြောင်းပါ၊ T ကို kelvin နဲ့ သုံးပါ",
+    "အပူချိန်မြှင့်ရင် အမှုန်များ ပိုမြန်ပြီး pressure တိုးပါတယ်",
+    "Boyle: pV မပြောင်း၊ Charles: V/T မပြောင်း"
+   ],
+   "checkQuestion": {
+    "prompt": "A gas at constant temperature has volume 8 litres at 100 kPa. At 200 kPa its volume is:",
+    "options": [
+     "16.0 litres exactly",
+     "8.0 litres exactly",
+     "2.0 litres exactly",
+     "4 litres"
+    ],
+    "answer": 3,
+    "explanationMm": "p₁V₁ = p₂V₂ ဖြစ်လို့ V₂ = 100×8/200 = 4 litres ဖြစ်ပါတယ်။"
+   }
+  }
+ ]
+}
