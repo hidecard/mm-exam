@@ -40,7 +40,8 @@
     ],
     "answer": 1,
     "explanationMm": "၁) Mitochondria တွင် respiration ဖြစ်ပေါ်သည်။ ၂) ထိုလုပ်ငန်းစဉ်က အစာမှ စွမ်းအင်ထုတ်ပေးသောကြောင့် mitochondria ဖြစ်သည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "ged-sci-lesson-02",
@@ -80,7 +81,8 @@
     ],
     "answer": 2,
     "explanationMm": "၁) ဖြစ်နိုင်သော genotype များမှာ AA၊ Aa၊ Aa၊ aa ဖြစ်သည်။ ၂) aa သည် လေးခုအနက် တစ်ခုဖြစ်သောကြောင့် 25% ဖြစ်သည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "ged-sci-lesson-03",
@@ -120,7 +122,8 @@
     ],
     "answer": 0,
     "explanationMm": "၁) F = ma ပုံသေနည်းကို အသုံးပြုပါ။ ၂) 4 × 2 = 8 ဖြစ်သောကြောင့် net force မှာ 8 N ဖြစ်သည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "ged-sci-lesson-04",
@@ -160,7 +163,8 @@
     ],
     "answer": 3,
     "explanationMm": "၁) Current = voltage ÷ resistance ဖြစ်သည်။ ၂) 6 ÷ 3 = 2 ဖြစ်သောကြောင့် current မှာ 2 A ဖြစ်သည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "ged-sci-lesson-05",
@@ -200,7 +204,8 @@
     ],
     "answer": 2,
     "explanationMm": "၁) နေရောင်ခြည်က ရေကို အငွေ့ပျံစေသည်။ ၂) ထို့ကြောင့် ရေသံသရာကို အဓိကမောင်းနှင်သည်မှာ နေ�၏ စွမ်းအင်ဖြစ်သည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "ged-sci-lesson-06",
@@ -240,7 +245,8 @@
     ],
     "answer": 0,
     "explanationMm": "၁) Plate များသည် နယ်နိမိတ်များတွင် တိုက်မိ၊ ကွာထွက် သို့မဟုတ် ပွတ်တိုက်ကြသည်။ ၂) ထို့ကြောင့် ငလျင်နှင့် မီးတောင်များသည် plate နယ်နိမိတ်များတွင် အများဆုံး ဖြစ်ပေါ်သည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "ged-sci-lesson-07",
@@ -280,7 +286,8 @@
     ],
     "answer": 3,
     "explanationMm": "၁) သုတေသီက အပူချိန်ကို တမင်ပြောင်းလဲသည်။ ၂) တမင်ပြောင်းလဲသောအရာကို independent variable ဟု ခေါ်သည်။"
-   }
+   },
+   "free": true
   },
   {
    "id": "ged-sci-lesson-08",
@@ -320,7 +327,3780 @@
     ],
     "answer": 1,
     "explanationMm": "၁) ပေါင်းလဒ်မှာ 10 + 12 + 14 = 36 ဖြစ်သည်။ ၂) 36 ÷ 3 = 12 ဖြစ်သောကြောင့် mean မှာ 12 cm ဖြစ်သည်။"
-   }
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-09",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "အဏုကြည့်မှန်ပြောင်းနှင့် ဆဲလ်အဆင့်များ",
+   "titleEn": "Microscopes and Levels of Organisation",
+   "sections": [
+    {
+     "headingMm": "အဏုကြည့်မှန်ပြောင်းဖြင့် ကြည့်ခြင်း",
+     "bodyMm": "ဆဲလ်အများစုသည် သာမန်မျက်စိဖြင့် မမြင်ရလောက်အောင် သေးငယ်သောကြောင့် light microscope ကို အသုံးပြုရသည်။ Magnification သည် ပုံကို ကြီးစေပြီး resolution သည် အနီးကပ်အမှတ်နှစ်ခုကို သီးခြားခွဲမြင်နိုင်စွမ်းဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - မျက်ကပ်မှန် ×10 နှင့် objective ×40 ဆိုလျှင် စုစုပေါင်း magnification မှာ 10 × 40 = ×400 ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "ဆဲလ်မှ ခန္ဓာကိုယ်စနစ်သို့",
+     "bodyMm": "ပုံသဏ္ဍာန်တူသော ဆဲလ်များစုပေါင်းလျှင် tissue၊ tissue အမျိုးမျိုးပေါင်းလျှင် organ၊ organ များ အတူလုပ်ဆောင်လျှင် organ system ဖြစ်လာသည်။ ဤအဆင့်ဆင့်ဖွဲ့စည်းမှုကြောင့် ဆဲလ်အဆင့်က ချို့ယွင်းချက်သည် စနစ်တစ်ခုလုံးကို ထိခိုက်စေနိုင်သည်။",
+     "exampleMm": "ဥပမာ - နှလုံးကြွက်သားဆဲလ်များမှ ကြွက်သား tissue၊ ထိုမှ နှလုံး organ၊ ထိုမှ သွေးလည်ပတ်မှုစနစ် ဖြစ်လာသည်။"
+    },
+    {
+     "headingMm": "ပုံအရွယ်အစား တွက်ခြင်း",
+     "bodyMm": "အဏုကြည့်ပုံတွင် ဆဲလ်အရွယ်ကို သိလိုလျှင် ပုံအရွယ်ကို magnification ဖြင့် စားရသည်။ ယူနစ်ကို micrometre (µm) ဖြင့် ဖော်ပြလေ့ရှိပြီး 1 mm တွင် 1000 µm ရှိသည်။",
+     "exampleMm": "ဥပမာ - ပုံတွင် 20 mm ရှည်သော ဆဲလ်ကို ×400 ဖြင့် ကြည့်ထားလျှင် အမှန်အရွယ်မှာ 20 ÷ 400 = 0.05 mm = 50 µm ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Magnification = မျက်ကပ်မှန် × objective ဖြစ်သည်။",
+    "Cell → tissue → organ → organ system ဟု အဆင့်တက်သွားသည်။",
+    "အမှန်အရွယ် = ပုံအရွယ် ÷ magnification ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A microscope has a ×10 eyepiece and a ×20 objective. What is the total magnification?",
+    "options": [
+     "×30",
+     "×200",
+     "×2",
+     "×10"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) စုစုပေါင်း magnification မှာ နှစ်ခုမြှောက်လဒ်ဖြစ်သည်။ ၂) 10 × 20 = 200 ဖြစ်သောကြောင့် ×200 ဖြစ်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-10",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "Diffusion နှင့် osmosis",
+   "titleEn": "Diffusion and Osmosis",
+   "sections": [
+    {
+     "headingMm": "Diffusion ဆိုသည်မှာ",
+     "bodyMm": "Diffusion သည် အမှုန်များ concentration များရာမှ နည်းရာသို့ အသားတင်ရွေ့လျားခြင်း ဖြစ်သည်။ ၎င်းသည် ကျပန်းရွေ့လျားမှုကြောင့် ဖြစ်ပေါ်ပြီး ဆဲလ်မှ စွမ်းအင် မလိုအပ်ပါ။",
+     "exampleMm": "ဥပမာ - ရေမွှေးနံ့သည် အခန်းတစ်ဖက်မှ အခြားတစ်ဖက်သို့ diffusion ဖြင့် ပျံ့နှံ့သွားသည်။"
+    },
+    {
+     "headingMm": "Osmosis ၏ ထူးခြားချက်",
+     "bodyMm": "Osmosis သည် partially permeable membrane ကို ဖြတ်၍ ရေမော်လီကျူးများ ရွေ့လျားခြင်း ဖြစ်သည်။ ရေသည် ရေများသောဘက် (ဖျော်ရည်ပျော့) မှ ရေနည်းသောဘက် (ဖျော်ရည်ပြင်း) သို့ ရွေ့သည်။",
+     "exampleMm": "ဥပမာ - အာလူးချောင်းကို ဆားရည်ပြင်းထဲ ထည့်လျှင် ရေထွက်သွား၍ အာလူး ပျော့ညံ့သွားသည်။"
+    },
+    {
+     "headingMm": "အရှိန်ကို သက်ရောက်သောအချက်များ",
+     "bodyMm": "Concentration ကွာခြားချက် ကြီးလေ၊ အပူချိန် မြင့်လေ၊ မျက်နှာပြင်ဧရိယာ ကျယ်လေ diffusion မြန်လေ ဖြစ်သည်။ အကွာအဝေး ဝေးလျှင် diffusion နှေးသောကြောင့် သက်ရှိအများစုတွင် ဖလှယ်မျက်နှာပြင် ပါးပြီး ကျယ်သည်။",
+     "exampleMm": "ဥပမာ - အဆုတ်အတွင်းရှိ alveoli သန်းပေါင်းများစွာသည် ဓာတ်ငွေ့ဖလှယ်ရန် ဧရိယာကျယ်ကျယ် ပေးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Diffusion သည် concentration များရာမှ နည်းရာသို့ ရွေ့သည်။",
+    "Osmosis သည် membrane ဖြတ်၍ ရေရွေ့လျားခြင်း ဖြစ်သည်။",
+    "ဧရိယာကျယ်၊ အကွာအဝေးတိုလျှင် ဖလှယ်မှု မြန်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A plant cell is placed in a very concentrated salt solution. What happens?",
+    "options": [
+     "Water enters and the cell swells",
+     "Nothing changes",
+     "Water leaves the cell by osmosis",
+     "Salt enters by photosynthesis"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) ဆားရည်ပြင်းဘက်တွင် ရေနည်းသည်။ ၂) ရေသည် osmosis ဖြင့် ဆဲလ်မှ ထွက်သွားသည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-11",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "အထူးပြုဆဲလ်များ",
+   "titleEn": "Specialised Cells",
+   "sections": [
+    {
+     "headingMm": "ပုံသဏ္ဍာန်နှင့် လုပ်ငန်း ဆက်နွယ်မှု",
+     "bodyMm": "အထူးပြုဆဲလ်များသည် ၎င်းတို့၏ လုပ်ငန်းနှင့် ကိုက်ညီသော ပုံသဏ္ဍာန်နှင့် အစိတ်အပိုင်းများ ရှိသည်။ Differentiation ဟုခေါ်သော လုပ်ငန်းစဉ်တွင် ဆဲလ်သည် သီးခြားလုပ်ငန်းတစ်ခုအတွက် ပြောင်းလဲလာသည်။",
+     "exampleMm": "ဥပမာ - အာရုံကြောဆဲလ်တွင် လျှပ်စစ်အချက်ပြမှုကို ဝေးဝေးပို့နိုင်ရန် ရှည်လျားသော အမျှင်တစ်ခု ရှိသည်။"
+    },
+    {
+     "headingMm": "သွေးနီဆဲလ်နှင့် အမြစ်မွေးဆဲလ်",
+     "bodyMm": "သွေးနီဆဲလ်တွင် nucleus မရှိသောကြောင့် haemoglobin ပိုဆန့်ပြီး oxygen ပိုသယ်နိုင်သည်။ အမြစ်မွေးဆဲလ်တွင် ရှည်ထွက်နေသော အပိုင်းက မြေဆီလွှာနှင့် ထိတွေ့ဧရိယာကို တိုးစေပြီး ရေစုပ်ယူမှု ကောင်းစေသည်။",
+     "exampleMm": "ဥပမာ - သွေးနီဆဲလ်၏ နှစ်ဖက်ခွက်ဝင်ပုံသဏ္ဍာန်သည် oxygen ဖလှယ်ရန် မျက်နှာပြင်ဧရိယာ တိုးပေးသည်။"
+    },
+    {
+     "headingMm": "သုက်ပိုးနှင့် ဥဆဲလ်",
+     "bodyMm": "သုက်ပိုးတွင် အမြီးပါသောကြောင့် ဥဆဲလ်ဆီသို့ ကူးခတ်နိုင်ပြီး စွမ်းအင်အတွက် mitochondria များစွာ ရှိသည်။ ဥဆဲလ်တွင် သန္ဓေသား အစောပိုင်းကြီးထွားရန် အာဟာရသိုလှောင်ထားသည်။",
+     "exampleMm": "ဥပမာ - သုက်ပိုး၏ ခေါင်းပိုင်းတွင် enzyme များပါဝင်ပြီး ဥဆဲလ်အလွှာကို ဖောက်ဝင်ရန် ကူညီသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အထူးပြုဆဲလ်၏ ပုံသဏ္ဍာန်သည် လုပ်ငန်းနှင့် ကိုက်ညီသည်။",
+    "သွေးနီဆဲလ်တွင် nucleus မရှိဘဲ haemoglobin များစွာ ရှိသည်။",
+    "အမြစ်မွေးဆဲလ်သည် ရေစုပ်ယူဧရိယာ တိုးပေးသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Why do root hair cells have a long projection?",
+    "options": [
+     "To carry out photosynthesis underground",
+     "To make seeds",
+     "To store starch for winter",
+     "To increase surface area for absorbing water"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) ရှည်ထွက်နေသောအပိုင်းက မြေနှင့် ထိတွေ့ဧရိယာ တိုးစေသည်။ ၂) ထို့ကြောင့် ရေနှင့် သတ္တုဓာတ်ကို ပိုစုပ်ယူနိုင်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-12",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "Enzyme များနှင့် အစာခြေခြင်း",
+   "titleEn": "Enzymes and Digestion",
+   "sections": [
+    {
+     "headingMm": "Enzyme ဆိုသည်မှာ",
+     "bodyMm": "Enzyme သည် ဇီဝဓာတ်ပြုမှုများကို အရှိန်မြှင့်ပေးသော protein တစ်မျိုး ဖြစ်သည်။ Enzyme တစ်ခုစီတွင် သီးခြား substrate တစ်ခုတည်းနှင့် ကိုက်ညီသော active site ရှိသည်။",
+     "exampleMm": "ဥပမာ - Amylase သည် starch ကို သကြားအဖြစ် ခွဲပေးသော်လည်း protein ကို မခွဲနိုင်ပါ။"
+    },
+    {
+     "headingMm": "အပူချိန်နှင့် pH ၏ သက်ရောက်မှု",
+     "bodyMm": "အပူချိန် တိုးလာလျှင် enzyme လုပ်ဆောင်မှု မြန်လာသော်လည်း အလွန်ပူလျှင် active site ပုံပျက်သွားသည်။ ဤသို့ ပုံပျက်ခြင်းကို denaturation ဟု ခေါ်ပြီး enzyme သည် ပြန်လည်လုပ်ဆောင်နိုင်တော့မည် မဟုတ်ပါ။",
+     "exampleMm": "ဥပမာ - လူ့ enzyme အများစုသည် 37°C ဝန်းကျင်တွင် အကောင်းဆုံး လုပ်ဆောင်သည်။"
+    },
+    {
+     "headingMm": "အစာခြေစနစ်တွင်",
+     "bodyMm": "ပါးစပ်နှင့် အူသိမ်ရှိ amylase က starch ကို၊ အစာအိမ်နှင့် အူသိမ်ရှိ protease က protein ကို၊ lipase က အဆီကို ခွဲပေးသည်။ သည်းခြေရည် (bile) သည် အဆီစက်ကြီးများကို စက်ငယ်များအဖြစ် ခွဲပေးပြီး lipase အတွက် ဧရိယာ တိုးစေသည်။",
+     "exampleMm": "ဥပမာ - Bile ကိုယ်တိုင်က enzyme မဟုတ်သော်လည်း အဆီခြေဖျက်မှုကို မြန်စေသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Enzyme သည် သီးခြား substrate နှင့်သာ ကိုက်ညီသည်။",
+    "အလွန်ပူလျှင် enzyme denature ဖြစ်သွားသည်။",
+    "Amylase၊ protease၊ lipase တို့သည် အစာအမျိုးအစားအသီးသီးကို ခွဲသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "What happens to an enzyme heated far above its optimum temperature?",
+    "options": [
+     "Its active site changes shape and it stops working",
+     "It becomes a substrate",
+     "It works faster forever",
+     "It turns into a different enzyme"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) အပူလွန်လျှင် active site ပုံပျက်သွားသည်။ ၂) Substrate မကိုက်ညီတော့သောကြောင့် enzyme ရပ်တန့်သွားသည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-13",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "အစာခြေစနစ် ခရီးစဉ်",
+   "titleEn": "The Digestive System Journey",
+   "sections": [
+    {
+     "headingMm": "ပါးစပ်မှ အစာအိမ်သို့",
+     "bodyMm": "အစာကို သွားများက ကြိတ်ခွဲပြီး တံတွေးရှိ amylase က starch ခြေဖျက်မှုကို စတင်သည်။ အစာအိမ်တွင် အက်ဆစ်နှင့် protease က protein များကို ခွဲပြီး ဘက်တီးရီးယားအများစုကို သတ်ပေးသည်။",
+     "exampleMm": "ဥပမာ - အစာအိမ်အက်ဆစ်သည် pH 2 ဝန်းကျင်ရှိပြီး အလွန်ပြင်းသည်။"
+    },
+    {
+     "headingMm": "အူသိမ်တွင် စုပ်ယူခြင်း",
+     "bodyMm": "အူသိမ်နံရံတွင် villi ဟုခေါ်သော လက်ချောင်းပုံ အထွက်များစွာ ရှိပြီး စုပ်ယူဧရိယာကို အဆပေါင်းများစွာ တိုးစေသည်။ ဂလူးကို့စ်နှင့် amino acid များသည် သွေးထဲသို့ ဝင်ပြီး အဆီခြေပစ္စည်းများသည် lymph ထဲသို့ ဝင်သည်။",
+     "exampleMm": "ဥပမာ - အူသိမ်သည် 6 မီတာခန့် ရှည်ပြီး villi ကြောင့် စုပ်ယူဧရိယာမှာ တင်းနစ်ကွင်းတစ်ကွင်းစာခန့် ရှိသည်။"
+    },
+    {
+     "headingMm": "အူမကြီးနှင့် အညစ်အကြေး",
+     "bodyMm": "အူမကြီးတွင် ရေကို ပြန်လည်စုပ်ယူပြီး ကျန်အစာဟောင်းသည် မစင်အဖြစ် ထွက်သွားသည်။ အမျှင်ဓာတ် (fibre) လုံလောက်စွာ စားခြင်းက အူကို ပုံမှန်ရွေ့လျားစေသည်။",
+     "exampleMm": "ဥပမာ - ရေလုံလောက်စွာ မသောက်လျှင် အူမကြီးက ရေပိုစုပ်ယူပြီး ဝမ်းချုပ်တတ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အစာအိမ်အက်ဆစ်က protein ခြေဖျက်မှုနှင့် ဘက်တီးရီးယားသတ်ခြင်းကို ကူညီသည်။",
+    "Villi များသည် စုပ်ယူဧရိယာကို တိုးစေသည်။",
+    "အူမကြီးတွင် ရေကို ပြန်စုပ်ယူသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "What is the main role of villi in the small intestine?",
+    "options": [
+     "To produce bile",
+     "To increase surface area for absorbing nutrients",
+     "To store faeces",
+     "To make stomach acid"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) Villi များစွာရှိခြင်းက နံရံဧရိယာကို တိုးစေသည်။ ၂) ထို့ကြောင့် အာဟာရစုပ်ယူမှု ပိုထိရောက်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-14",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "နှလုံးနှင့် သွေးလည်ပတ်မှု",
+   "titleEn": "The Heart and Circulation",
+   "sections": [
+    {
+     "headingMm": "နှလုံး၏ အခန်းလေးခန်း",
+     "bodyMm": "နှလုံးတွင် အပေါ်ခန်း (atria) နှစ်ခန်းနှင့် အောက်ခန်း (ventricles) နှစ်ခန်း ရှိသည်။ ညာဘက်သည် သွေးကို အဆုတ်သို့ ပို့ပြီး ဘယ်ဘက်သည် oxygen ပြည့်သွေးကို ခန္ဓာကိုယ်တစ်ခုလုံးသို့ ပို့သည်။",
+     "exampleMm": "ဥပမာ - ဘယ် ventricle နံရံသည် ညာဘက်ထက် ထူသောကြောင့် သွေးကို ပိုအားဖြင့် ညှစ်ထုတ်နိုင်သည်။"
+    },
+    {
+     "headingMm": "သွေးကြောသုံးမျိုး",
+     "bodyMm": "Artery များသည် နှလုံးမှ သွေးကို ထူထဲပြီး ကျုံ့နိုင်သော နံရံဖြင့် သယ်ဆောင်သည်။ Vein များတွင် သွေးပြန်မစီးရန် valve များပါပြီး capillary များသည် တစ်ဆဲလ်အထူသာရှိပြီး ဖလှယ်မှု ဖြစ်ပေါ်ရာနေရာ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - လက်ကောက်ဝတ်တွင် ခံစားရသော သွေးခုန်နှုန်းသည် artery များတွင် ဖိအားလှိုင်း ဖြတ်သွားခြင်း ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "သွေး၏ အစိတ်အပိုင်းများ",
+     "bodyMm": "သွေးနီဆဲလ်က oxygen သယ်ပြီး သွေးဖြူဆဲလ်က ရောဂါပိုးများကို တိုက်ခိုက်သည်။ Platelet များက သွေးခဲစေရန် ကူညီပြီး plasma သည် အာဟာရ၊ ဟော်မုန်းနှင့် အညစ်အကြေးများကို သယ်ဆောင်သော အရည်ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - ဒဏ်ရာရသောအခါ platelet များက အပေါက်ကို ပိတ်ပြီး သွေးထွက်မှု ရပ်စေသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဘယ်ဘက်နှလုံးက ခန္ဓာကိုယ်သို့၊ ညာဘက်က အဆုတ်သို့ သွေးပို့သည်။",
+    "Artery နံရံထူပြီး vein တွင် valve များရှိသည်။",
+    "သွေးနီဆဲလ်က oxygen၊ သွေးဖြူဆဲလ်က ကာကွယ်မှု ဆောင်ရွက်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which blood vessel carries blood away from the heart under high pressure?",
+    "options": [
+     "A vein with valves",
+     "A capillary one cell thick",
+     "An artery with thick muscular walls",
+     "The windpipe"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) Artery များသည် နှလုံးမှ သွေးကို သယ်ဆောင်သည်။ ၂) ဖိအားမြင့်သောကြောင့် နံရံထူထဲ ရှိရသည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-15",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "အသက်ရှူစနစ်နှင့် ဓာတ်ငွေ့ဖလှယ်မှု",
+   "titleEn": "Breathing and Gas Exchange",
+   "sections": [
+    {
+     "headingMm": "လေဝင်လေထွက်",
+     "bodyMm": "ရှူသွင်းသောအခါ diaphragm ကျုံ့ပြီး ပြားသွားကာ နံရိုးများ တက်လာသောကြောင့် ရင်ဘတ်ထုထည် တိုးလာသည်။ ဖိအားကျသွားသောကြောင့် လေဝင်လာပြီး ရှူထုတ်သောအခါ ဆန့်ကျင်ဘက် ဖြစ်ပေါ်သည်။",
+     "exampleMm": "ဥပမာ - လေ့ကျင့်ခန်းလုပ်ချိန်တွင် ကြွက်သားများ oxygen ပိုလိုသောကြောင့် အသက်ရှူနှုန်း တိုးလာသည်။"
+    },
+    {
+     "headingMm": "Alveoli တွင် ဖလှယ်ခြင်း",
+     "bodyMm": "Alveoli နံရံသည် တစ်ဆဲလ်အထူသာရှိပြီး capillary ကွန်ရက်ဖြင့် ဝန်းရံထားသည်။ Oxygen သည် alveoli မှ သွေးထဲသို့ diffusion ဖြင့် ဝင်ပြီး carbon dioxide သည် သွေးမှ alveoli ထဲသို့ ထွက်သည်။",
+     "exampleMm": "ဥပမာ - Alveoli သန်းပေါင်းများစွာ ပေါင်းလျှင် ဖလှယ်ဧရိယာမှာ 70 m² ခန့် ရှိသည်။"
+    },
+    {
+     "headingMm": "ဆေးလိပ်ငွေ့၏ အန္တရာယ်",
+     "bodyMm": "ဆေးလိပ်ငွေ့ရှိ tar သည် alveoli များကို ပျက်စီးစေပြီး ဧရိယာ လျော့နည်းစေသည်။ Carbon monoxide သည် သွေးနီဆဲလ်နှင့် ခိုင်မြဲစွာ ပေါင်းပြီး oxygen သယ်ဆောင်မှုကို လျော့ကျစေသည်။",
+     "exampleMm": "ဥပမာ - ဆေးလိပ်သောက်သူများသည် လှေကားတက်လျှင် အသက်ရှူကြပ်တတ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Diaphragm ကျုံ့လျှင် လေဝင်လာသည်။",
+    "Alveoli တွင် oxygen နှင့် carbon dioxide ဖလှယ်သည်။",
+    "Tar နှင့် carbon monoxide က အဆုတ်နှင့် သွေးကို ထိခိုက်စေသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Why are alveoli walls only one cell thick?",
+    "options": [
+     "To make the lungs heavier",
+     "To produce mucus",
+     "To store air for a long time",
+     "To give a short diffusion distance for gases"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) နံရံပါးလျှင် diffusion အကွာအဝေး တိုသည်။ ၂) ထို့ကြောင့် ဓာတ်ငွေ့ဖလှယ်မှု မြန်ဆန်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-16",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "အာရုံကြောစနစ်နှင့် reflex",
+   "titleEn": "Nerves and Reflex Actions",
+   "sections": [
+    {
+     "headingMm": "Neuron များ အချက်ပြပို့နည်း",
+     "bodyMm": "အာရုံကြောဆဲလ် (neuron) များသည် လျှပ်စစ်အချက်ပြမှုများကို အလွန်မြန်ဆန်စွာ သယ်ဆောင်သည်။ Neuron နှစ်ခုကြား ဆက်သွယ်ရာနေရာ synapse တွင် ဓာတုပစ္စည်းများ ထုတ်လွှတ်ပြီး အချက်ပြမှုကို ဆက်လက်ပို့သည်။",
+     "exampleMm": "ဥပမာ - ပူသောအိုးကို ထိမိလျှင် အချက်ပြမှုသည် လက်မှ ကျောရိုးဆီသို့ ချက်ချင်း ရောက်သွားသည်။"
+    },
+    {
+     "headingMm": "Reflex arc အဆင့်ဆင့်",
+     "bodyMm": "Reflex တွင် receptor က လှုံ့ဆော်မှုကို ခံယူပြီး sensory neuron က ကျောရိုးသို့ ပို့သည်။ ထို့နောက် motor neuron က ကြွက်သားသို့ အချက်ပြပြီး လက်ကို ရုပ်သိမ်းစေသည်။",
+     "exampleMm": "ဥပမာ - ဦးနှောက်သို့ မရောက်မီ လက်ရုပ်သိမ်းပြီးဖြစ်သောကြောင့် reflex သည် အလွန်မြန်သည်။"
+    },
+    {
+     "headingMm": "ဦးနှောက်၏ အခန်းကဏ္ဍ",
+     "bodyMm": "ဦးနှောက်သည် အချက်အလက်များကို လက်ခံပြီး ဆုံးဖြတ်ချက်ချသော ဗဟိုဌာန ဖြစ်သည်။ Cerebral cortex သည် အသိစိတ်၊ မှတ်ဉာဏ်နှင့် ဘာသာစကားအတွက် တာဝန်ယူသည်။",
+     "exampleMm": "ဥပမာ - စာဖတ်ခြင်းနှင့် ပြဿနာဖြေရှင်းခြင်းတို့သည် cortex ၏ လုပ်ငန်းများ ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Neuron များသည် လျှပ်စစ်အချက်ပြမှု သယ်ဆောင်သည်။",
+    "Reflex arc သည် ကျောရိုးကို ဖြတ်ပြီး မြန်ဆန်သည်။",
+    "ဦးနှောက်သည် ညှိနှိုင်းမှုဗဟိုဌာန ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Why is a reflex action faster than a conscious response?",
+    "options": [
+     "The signal travels through the spinal cord without waiting for the brain to decide",
+     "Muscles move before nerves fire",
+     "It does not need receptors",
+     "It uses hormones in the blood"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) Reflex အချက်ပြမှုသည် ကျောရိုးကိုသာ ဖြတ်သွားသည်။ ၂) ဦးနှောက်ဆုံးဖြတ်ချက်ကို မစောင့်ရသောကြောင့် မြန်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-17",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "အရိုးနှင့် ကြွက်သားစနစ်",
+   "titleEn": "Bones, Joints and Muscles",
+   "sections": [
+    {
+     "headingMm": "အရိုးစု၏ လုပ်ငန်းများ",
+     "bodyMm": "အရိုးစုသည် ခန္ဓာကိုယ်ကို ထောက်ပံ့ပေးပြီး ဦးနှောက်နှင့် နှလုံးကဲ့သို့ အရေးကြီးအင်္ဂါများကို ကာကွယ်ပေးသည်။ အရိုးတွင်းရှိ ရိုးတွင်းခြင်ဆီ (bone marrow) တွင် သွေးဆဲလ်အသစ်များ ဖြစ်ပေါ်သည်။",
+     "exampleMm": "ဥပမာ - ဦးခေါင်းခွံသည် ဦးနှောက်ကို ထိခိုက်မှုမှ ကာကွယ်ပေးသည်။"
+    },
+    {
+     "headingMm": "အဆစ်အမျိုးအစားများ",
+     "bodyMm": "ပခုံးနှင့် တင်ပါးရှိ ball-and-socket အဆစ်သည် ဦးတည်ရာအမျိုးမျိုးသို့ လှုပ်ရှားနိုင်သည်။ ဒူးနှင့် တံတောင်ရှိ hinge အဆစ်သည် တစ်ဦးတည်ရာတည်းသို့သာ ကွေးဆန့်နိုင်သည်။",
+     "exampleMm": "ဥပမာ - တံတောင်ဆစ်ကို နောက်ပြန်ကွေး၍ မရခြင်းမှာ hinge အဆစ် ဖြစ်သောကြောင့် ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "ကြွက်သားအတွဲလိုက် လုပ်ဆောင်မှု",
+     "bodyMm": "ကြွက်သားများသည် ဆွဲနိုင်ရုံသာရှိပြီး တွန်း၍ မရသောကြောင့် ဆန့်ကျင်ဘက်အတွဲလိုက် လုပ်ဆောင်သည်။ လက်မောင်းကွေးသောအခါ biceps ကျုံ့ပြီး triceps ပြေလျော့ကာ ဆန့်သောအခါ ပြောင်းပြန် ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - Tendon များသည် ကြွက်သားကို အရိုးနှင့် ချိတ်ဆက်ပေးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အရိုးစုသည် ထောက်ပံ့၊ ကာကွယ်ပြီး သွေးဆဲလ် ထုတ်ပေးသည်။",
+    "Hinge အဆစ်သည် တစ်ဦးတည်ရာတည်း လှုပ်ရှားနိုင်သည်။",
+    "ကြွက်သားများသည် ဆန့်ကျင်ဘက်အတွဲလိုက် လုပ်ဆောင်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "When you bend your arm at the elbow, what happens?",
+    "options": [
+     "Both muscles relax completely",
+     "Biceps contracts and triceps relaxes",
+     "The bones contract",
+     "Triceps contracts and biceps relaxes"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) လက်မောင်းကွေးရန် biceps ကျုံ့ရသည်။ ၂) ဆန့်ကျင်ဘက် triceps သည် ပြေလျော့နေသည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-18",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "ကိုယ်ခံအားစနစ်နှင့် ရောဂါကာကွယ်မှု",
+   "titleEn": "The Immune System and Defence",
+   "sections": [
+    {
+     "headingMm": "ပထမအဆင့် ကာကွယ်မှုများ",
+     "bodyMm": "အရေပြားသည် ရောဂါပိုးများကို တားဆီးသော အတားအဆီးဖြစ်ပြီး နှာခေါင်းရှိ mucus နှင့် အမွေးများက ပိုးများကို ဖမ်းယူသည်။ အစာအိမ်အက်ဆစ်သည် အစာနှင့်ပါလာသော ဘက်တီးရီးယားအများစုကို သတ်ပေးသည်။",
+     "exampleMm": "ဥပမာ - ဒဏ်ရာရသောအခါ အရေပြားအတားအဆီး ပျက်သွားသောကြောင့် ပိုးဝင်နိုင်ခြေ တိုးလာသည်။"
+    },
+    {
+     "headingMm": "သွေးဖြူဆဲလ်၏ တိုက်ခိုက်မှု",
+     "bodyMm": "သွေးဖြူဆဲလ်အချို့သည် ရောဂါပိုးများကို မျိုချဖျက်ဆီးပြီး အချို့က antibody များ ထုတ်လုပ်သည်။ Antibody တစ်ခုစီသည် သီးခြား antigen တစ်ခုတည်းနှင့်သာ ကိုက်ညီသည်။",
+     "exampleMm": "ဥပမာ - တုပ်ကွေးဗိုင်းရပ်စ်အတွက် antibody သည် ဝက်သက်ဗိုင်းရပ်စ်ကို မတိုက်ခိုက်နိုင်ပါ။"
+    },
+    {
+     "headingMm": "ကာကွယ်ဆေးထိုးခြင်း",
+     "bodyMm": "ကာကွယ်ဆေးတွင် အားနည်းစေထားသော သို့မဟုတ် သေပြီးသား ရောဂါပိုး ပါဝင်ပြီး ကိုယ်ခံအားစနစ်ကို antibody ထုတ်ရန် လှုံ့ဆော်သည်။ နောက်တစ်ကြိမ် အမှန်တကယ် ပိုးဝင်လာလျှင် မှတ်ဉာဏ်ဆဲလ်များက လျင်မြန်စွာ တုံ့ပြန်သည်။",
+     "exampleMm": "ဥပမာ - ဝက်သက်ကာကွယ်ဆေးထိုးပြီးသူသည် ဝက်သက်ပိုးနှင့် ထိတွေ့သော်လည်း မဖျားတတ်ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "အရေပြား၊ mucus နှင့် အစာအိမ်အက်ဆစ်တို့သည် ပထမကာကွယ်မှုများ ဖြစ်သည်။",
+    "Antibody သည် သီးခြား antigen နှင့်သာ ကိုက်ညီသည်။",
+    "ကာကွယ်ဆေးသည် မှတ်ဉာဏ်ဆဲလ်များ ဖြစ်ပေါ်စေသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "How does a vaccine protect you?",
+    "options": [
+     "It makes skin thicker",
+     "It kills all bacteria in the body permanently",
+     "It stimulates antibody and memory cell production before real infection",
+     "It replaces white blood cells"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) ကာကွယ်ဆေးက ကိုယ်ခံအားစနစ်ကို ကြိုတင်လေ့ကျင့်ပေးသည်။ ၂) အမှန်ပိုးဝင်လာလျှင် မှတ်ဉာဏ်ဆဲလ်များက မြန်မြန် တုံ့ပြန်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-19",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "Photosynthesis အသေးစိတ်",
+   "titleEn": "Photosynthesis in Detail",
+   "sections": [
+    {
+     "headingMm": "ညီမျှခြင်းနှင့် လိုအပ်ချက်များ",
+     "bodyMm": "Photosynthesis တွင် အပင်သည် carbon dioxide နှင့် ရေကို အလင်းစွမ်းအင်သုံး၍ glucose နှင့် oxygen အဖြစ် ပြောင်းလဲသည်။ ဤလုပ်ငန်းစဉ်သည် chloroplast အတွင်းရှိ chlorophyll တွင် ဖြစ်ပေါ်သည်။",
+     "exampleMm": "ဥပမာ - 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ ဟု ရေးသားနိုင်သည်။"
+    },
+    {
+     "headingMm": "အရှိန်ကန့်သတ်သောအချက်များ",
+     "bodyMm": "အလင်းပြင်းအား၊ carbon dioxide ပမာဏ သို့မဟုတ် အပူချိန် နည်းလျှင် photosynthesis နှေးသွားသည်။ အချက်တစ်ခုကို တိုးပေးလျှင် အခြားအချက်တစ်ခု ကန့်သတ်လာသည်အထိ အရှိန် တိုးလာသည်။",
+     "exampleMm": "ဥပမာ - မှန်လုံအိမ်တွင် အလင်းနှင့် အပူပေးထားလျှင် အပင်ကြီးထွားမှု မြန်လာသည်။"
+    },
+    {
+     "headingMm": "Glucose ကို အသုံးပြုပုံ",
+     "bodyMm": "အပင်သည် glucose ကို respiration အတွက် သုံးပြီး ပိုလျှံသည်ကို starch အဖြစ် သိုလှောင်သည်။ Glucose မှ cellulose၊ protein နှင့် အဆီများကိုလည်း တည်ဆောက်နိုင်သည်။",
+     "exampleMm": "ဥပမာ - အာလူးဥတွင် သိုလှောင်ထားသော starch သည် photosynthesis မှ ရလာသော glucose မှ ဖြစ်လာသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Photosynthesis က glucose နှင့် oxygen ထုတ်ပေးသည်။",
+    "အလင်း၊ CO₂၊ အပူချိန်တို့သည် အရှိန်ကို ကန့်သတ်နိုင်သည်။",
+    "ပိုလျှံ glucose ကို starch အဖြစ် သိုလှောင်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A plant is kept in bright light but with very little carbon dioxide. Photosynthesis will be slow because:",
+    "options": [
+     "Oxygen is the limiting factor",
+     "Glucose is the limiting factor",
+     "Light is the limiting factor",
+     "Carbon dioxide is the limiting factor"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) အလင်းများသော်လည်း CO₂ နည်းနေသည်။ ၂) ထို့ကြောင့် CO₂ သည် ကန့်သတ်အချက် ဖြစ်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-20",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "အပင်အတွင်း သယ်ယူပို့ဆောင်မှု",
+   "titleEn": "Transport in Plants",
+   "sections": [
+    {
+     "headingMm": "Xylem နှင့် phloem",
+     "bodyMm": "Xylem သည် အမြစ်မှ ရေနှင့် သတ္တုဓာတ်များကို အရွက်ဆီသို့ သယ်ဆောင်သည်။ Phloem သည် အရွက်တွင် ပြုလုပ်ထားသော သကြားများကို ကြီးထွားနေသောအပိုင်းများနှင့် သိုလှောင်အင်္ဂါများဆီသို့ သယ်ဆောင်သည်။",
+     "exampleMm": "ဥပမာ - သစ်ပင်ပင်စည်ကို ဖြတ်ကြည့်လျှင် xylem နှင့် phloem ပါဝင်သော အစုအဝေးများကို တွေ့ရသည်။"
+    },
+    {
+     "headingMm": "Transpiration ဆွဲအား",
+     "bodyMm": "အရွက်မှ ရေငွေ့ထွက်ခြင်း (transpiration) က xylem အတွင်း ရေကို အပေါ်သို့ ဆွဲတင်ပေးသည်။ ဤဆွဲအားကြောင့် မြင့်မားသော သစ်ပင်ထိပ်အထိ ရေ ရောက်ရှိနိုင်သည်။",
+     "exampleMm": "ဥပမာ - ပူပြင်းပြီး လေတိုက်သောနေ့တွင် transpiration မြန်ပြီး အပင် ရေပိုလိုအပ်သည်။"
+    },
+    {
+     "headingMm": "Stomata ထိန်းချုပ်မှု",
+     "bodyMm": "အရွက်အောက်ဘက်ရှိ stomata အပေါက်ငယ်များသည် CO₂ ဝင်ရန်နှင့် ရေငွေ့ထွက်ရန် ဖွင့်ပိတ်လုပ်သည်။ Guard cell များက အပေါက်အရွယ်ကို ထိန်းချုပ်ပြီး ရေနည်းသောအခါ ပိတ်ထားသည်။",
+     "exampleMm": "ဥပမာ - ခြောက်သွေ့သောနေ့လယ်တွင် stomata ပိတ်သွားပြီး photosynthesis လည်း နှေးသွားသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Xylem က ရေ၊ phloem က သကြား သယ်ဆောင်သည်။",
+    "Transpiration က ရေကို အပေါ်သို့ ဆွဲတင်သည်။",
+    "Guard cell များက stomata ကို ထိန်းချုပ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which tissue carries sugars from leaves to roots?",
+    "options": [
+     "Phloem",
+     "Epidermis",
+     "Root hair",
+     "Xylem"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) သကြားများကို phloem က သယ်ဆောင်သည်။ ၂) Xylem သည် ရေနှင့် သတ္တုဓာတ်အတွက်သာ ဖြစ်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-21",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "Aerobic respiration",
+   "titleEn": "Aerobic Respiration",
+   "sections": [
+    {
+     "headingMm": "စွမ်းအင် ထုတ်လွှတ်ခြင်း",
+     "bodyMm": "Aerobic respiration တွင် glucose ကို oxygen နှင့် ဓာတ်ပြုပြီး စွမ်းအင်၊ carbon dioxide နှင့် ရေ ထုတ်ပေးသည်။ ဤလုပ်ငန်းစဉ်သည် ဆဲလ်အားလုံး၏ mitochondria တွင် အမြဲဖြစ်ပေါ်နေသည်။",
+     "exampleMm": "ဥပမာ - C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + စွမ်းအင် ဟု ရေးနိုင်သည်။"
+    },
+    {
+     "headingMm": "စွမ်းအင် အသုံးပြုရာ",
+     "bodyMm": "Respiration မှ စွမ်းအင်ကို ကြွက်သားကျုံ့ခြင်း၊ ခန္ဓာကိုယ်အပူချိန် ထိန်းခြင်းနှင့် ပစ္စည်းအသစ်များ တည်ဆောက်ခြင်းတို့တွင် သုံးသည်။ ၎င်းသည် အသက်ရှူခြင်းနှင့် မတူဘဲ ဆဲလ်အတွင်း ဓာတုလုပ်ငန်းစဉ် ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - ပြေးသောအခါ ကြွက်သားဆဲလ်များတွင် respiration မြန်လာပြီး အပူလည်း ပိုထွက်သည်။"
+    },
+    {
+     "headingMm": "Photosynthesis နှင့် ဆက်နွယ်မှု",
+     "bodyMm": "Photosynthesis သည် စွမ်းအင်ကို glucose ထဲတွင် သိုလှောင်ပြီး respiration သည် ထိုစွမ်းအင်ကို ပြန်ထုတ်ပေးသည်။ အပင်များသည် နေ့ရောညပါ respiration လုပ်သော်လည်း photosynthesis ကို အလင်းရှိချိန်တွင်သာ လုပ်သည်။",
+     "exampleMm": "ဥပမာ - ညဘက်တွင် အပင်သည် oxygen စုပ်ယူပြီး CO₂ ထုတ်လွှတ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Aerobic respiration ကို oxygen လိုအပ်သည်။",
+    "၎င်းသည် mitochondria တွင် ဖြစ်ပေါ်သည်။",
+    "အပင်များသည် နေ့ရောညပါ respiration လုပ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Where does aerobic respiration mainly take place in a cell?",
+    "options": [
+     "In the cell wall",
+     "In mitochondria",
+     "In chloroplasts only",
+     "In the nucleus"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) Mitochondria သည် စွမ်းအင်ထုတ်ရာနေရာ ဖြစ်သည်။ ၂) Aerobic respiration အများစုသည် ထိုနေရာတွင် ဖြစ်ပေါ်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-22",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "Anaerobic respiration နှင့် fermentation",
+   "titleEn": "Anaerobic Respiration and Fermentation",
+   "sections": [
+    {
+     "headingMm": "Oxygen မရှိသောအခါ",
+     "bodyMm": "ကြွက်သားများသည် ပြင်းထန်စွာ လုပ်ဆောင်ချိန်တွင် oxygen လုံလောက်စွာ မရနိုင်ပါ။ ထိုအခါ glucose ကို တစ်စိတ်တစ်ပိုင်းသာ ခွဲပြီး lactic acid ဖြစ်ပေါ်စေကာ စွမ်းအင်အနည်းငယ် ထုတ်ပေးသည်။",
+     "exampleMm": "ဥပမာ - အပြေးမြန်ပြီးနောက် ကြွက်သားနာခြင်းသည် lactic acid စုပုံခြင်းနှင့် ဆက်နွယ်သည်။"
+    },
+    {
+     "headingMm": "Oxygen ကြွေး",
+     "bodyMm": "လေ့ကျင့်ခန်းပြီးနောက် lactic acid ကို ခွဲရန် oxygen အပို လိုအပ်သည်။ ထို့ကြောင့် ရပ်ပြီးသည့်တိုင် အသက်ရှူနှုန်းသည် ခဏတာ မြင့်နေဆဲ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - မီတာ ၁၀၀ အပြေးပြိုင်ပြီးနောက် အားကစားသမားသည် အသက်ပြင်းပြင်း ရှူနေရသည်။"
+    },
+    {
+     "headingMm": "တဆေးနှင့် fermentation",
+     "bodyMm": "တဆေး (yeast) သည် oxygen မရှိသောအခါ သကြားကို ethanol နှင့် carbon dioxide အဖြစ် ပြောင်းလဲသည်။ ဤလုပ်ငန်းစဉ်ကို ပေါင်မုန့်ဖုတ်ခြင်းနှင့် အရက်ချက်ခြင်းတို့တွင် အသုံးပြုသည်။",
+     "exampleMm": "ဥပမာ - ပေါင်မုန့်မုန့်ညက်ပွလာခြင်းမှာ CO₂ ပူဖောင်းများ ဖြစ်ပေါ်ခြင်းကြောင့် ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Anaerobic respiration သည် စွမ်းအင်နည်းနည်းသာ ထုတ်ပေးသည်။",
+    "ကြွက်သားတွင် lactic acid ဖြစ်ပေါ်သည်။",
+    "Yeast fermentation က ethanol နှင့် CO₂ ထုတ်ပေးသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Why does bread dough rise?",
+    "options": [
+     "Oxygen from air fills the dough",
+     "Sugar turns into starch",
+     "Yeast produces carbon dioxide gas bubbles",
+     "Flour expands when heated only"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) Yeast သည် သကြားကို fermentation လုပ်သည်။ ၂) ထွက်လာသော CO₂ က မုန့်ညက်ကို ပွစေသည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-23",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "Ecosystem နှင့် အစာဆက်နွယ်မှု",
+   "titleEn": "Ecosystems and Feeding Relationships",
+   "sections": [
+    {
+     "headingMm": "Producer နှင့် consumer",
+     "bodyMm": "Producer များသည် photosynthesis ဖြင့် ကိုယ်ပိုင်အစာ ပြုလုပ်သော အပင်များ ဖြစ်သည်။ Consumer များသည် အခြားသက်ရှိများကို စားသုံးပြီး herbivore၊ carnivore နှင့် omnivore ဟူ၍ ခွဲခြားနိုင်သည်။",
+     "exampleMm": "ဥပမာ - မြက် → နှံကောင် → ဖား → မြွေ ဟူသော အစာကွင်းဆက်တွင် မြက်သည် producer ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "Decomposer များ၏ အခန်း",
+     "bodyMm": "ဘက်တီးရီးယားနှင့် မှိုများသည် သေဆုံးသက်ရှိများကို ဆွေးမြေ့စေပြီး အာဟာရများကို မြေဆီလွှာသို့ ပြန်ပေးသည်။ Decomposer မရှိလျှင် အာဟာရများ ပိတ်မိနေပြီး အပင်များ ကြီးထွားနိုင်မည် မဟုတ်ပါ။",
+     "exampleMm": "ဥပမာ - သစ်ရွက်ကြွေများသည် မှိုများကြောင့် ဆွေးပြီး မြေဩဇာ ဖြစ်လာသည်။"
+    },
+    {
+     "headingMm": "ပတ်ဝန်းကျင် အချက်များ",
+     "bodyMm": "အလင်း၊ အပူချိန်၊ ရေနှင့် မြေဆီလွှာ pH တို့သည် သက်ရှိများ ရှင်သန်မှုကို သက်ရောက်သော abiotic အချက်များ ဖြစ်သည်။ ရောဂါ၊ အစာရရှိနိုင်မှုနှင့် သားရဲများသည် biotic အချက်များ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - မိုးခေါင်သောနှစ်တွင် မြက်နည်းပြီး herbivore အရေအတွက် ကျဆင်းတတ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Producer က အစာပြုလုပ်ပြီး consumer က စားသုံးသည်။",
+    "Decomposer က အာဟာရများကို ပြန်လည်အသုံးချစေသည်။",
+    "Abiotic နှင့် biotic အချက်နှစ်မျိုးလုံး သက်ရောက်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "In the chain grass → grasshopper → frog → snake, the frog is a:",
+    "options": [
+     "Decomposer",
+     "Producer",
+     "Herbivore",
+     "Carnivore"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) ဖားသည် နှံကောင်ကို စားသည်။ ၂) အခြားတိရစ္ဆာန်ကို စားသောကြောင့် carnivore ဖြစ်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-24",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "အစာကွန်ရက်နှင့် စွမ်းအင်ပိရမစ်",
+   "titleEn": "Food Webs and Energy Pyramids",
+   "sections": [
+    {
+     "headingMm": "အစာကွန်ရက်",
+     "bodyMm": "သက်ရှိအများစုသည် အစာအမျိုးအစား တစ်ခုထက်ပို၍ စားသောကြောင့် အစာကွင်းဆက်များသည် ကွန်ရက်အဖြစ် ဆက်နွယ်နေသည်။ မျိုးစိတ်တစ်ခု ပျောက်ကွယ်လျှင် ကွန်ရက်တစ်ခုလုံး ထိခိုက်နိုင်သည်။",
+     "exampleMm": "ဥပမာ - ဖားများ ပျောက်သွားလျှင် နှံကောင်များ တိုးလာပြီး မြက်များ လျော့နည်းသွားနိုင်သည်။"
+    },
+    {
+     "headingMm": "စွမ်းအင် ဆုံးရှုံးမှု",
+     "bodyMm": "အဆင့်တစ်ခုမှ နောက်တစ်ခုသို့ စွမ်းအင်၏ ၁၀% ခန့်သာ ကူးပြောင်းသည်။ ကျန်စွမ်းအင်သည် အသက်ရှူခြင်း၊ အပူနှင့် မစားရသောအပိုင်းများတွင် ဆုံးရှုံးသွားသည်။",
+     "exampleMm": "ဥပမာ - မြက်တွင် စွမ်းအင် 10,000 kJ ရှိလျှင် နှံကောင်သို့ 1,000 kJ ခန့်သာ ရောက်သည်။"
+    },
+    {
+     "headingMm": "ပိရမစ်ပုံသဏ္ဍာန်",
+     "bodyMm": "စွမ်းအင်ပိရမစ်တွင် producer အဆင့်သည် အကျယ်ဆုံးဖြစ်ပြီး အထက်အဆင့်များ ကျဉ်းလာသည်။ ထို့ကြောင့် သားရဲကြီးများသည် အစာရှာရန် နယ်မြေကျယ်ကျယ် လိုအပ်သည်။",
+     "exampleMm": "ဥပမာ - ကျားတစ်ကောင်သည် သမင်များစွာရှိသော တောအုပ်ကျယ်ကြီး လိုအပ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အစာကွန်ရက်သည် ကွင်းဆက်များ ဆက်နွယ်ထားခြင်း ဖြစ်သည်။",
+    "အဆင့်တိုင်းတွင် စွမ်းအင် ၉၀% ခန့် ဆုံးရှုံးသည်။",
+    "သားရဲကြီးများသည် နယ်မြေကျယ် လိုအပ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Producers contain 50,000 kJ of energy. About how much reaches herbivores?",
+    "options": [
+     "5,000 kJ",
+     "500 kJ",
+     "50,000 kJ",
+     "25,000 kJ"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) စွမ်းအင်၏ ၁၀% ခန့်သာ ကူးပြောင်းသည်။ ၂) 50,000 ၏ ၁၀% မှာ 5,000 kJ ဖြစ်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-25",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "ယှဉ်ပြိုင်မှု၊ သားရဲဖမ်းမှုနှင့် အတူယှဉ်တွဲနေထိုင်မှု",
+   "titleEn": "Competition, Predation and Symbiosis",
+   "sections": [
+    {
+     "headingMm": "ယှဉ်ပြိုင်မှု",
+     "bodyMm": "သက်ရှိများသည် အစာ၊ ရေ၊ အလင်းနှင့် နေရာအတွက် ယှဉ်ပြိုင်ကြသည်။ မျိုးစိတ်တူအတွင်း ယှဉ်ပြိုင်မှုသည် လိုအပ်ချက်တူညီသောကြောင့် အပြင်းထန်ဆုံး ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - သစ်ပင်ငယ်များသည် အလင်းရရန် အမြင့်ဆုံး ကြီးထွားရန် ယှဉ်ပြိုင်ကြသည်။"
+    },
+    {
+     "headingMm": "သားရဲနှင့် သားကောင် အရေအတွက်",
+     "bodyMm": "သားကောင်များလာလျှင် သားရဲများလည်း အစာပေါသောကြောင့် များလာသည်။ သားရဲများလာသောအခါ သားကောင် လျော့နည်းသွားပြီး စက်ဝန်းပုံစံ အတက်အကျ ဖြစ်ပေါ်သည်။",
+     "exampleMm": "ဥပမာ - ယုန်များလာသောနှစ်တွင် မြေခွေးအရေအတွက်လည်း နောက်မှ တိုးလာတတ်သည်။"
+    },
+    {
+     "headingMm": "Symbiosis အမျိုးအစားများ",
+     "bodyMm": "Mutualism တွင် နှစ်ဖက်စလုံး အကျိုးရှိပြီး parasitism တွင် တစ်ဖက်က အခြားတစ်ဖက်ကို ထိခိုက်စေသည်။ ပျားနှင့် ပန်းပွင့်ဆက်နွယ်မှုသည် mutualism ဖြစ်ပြီး သန်ကောင်သည် parasitism ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - ပဲပင်အမြစ်ရှိ ဘက်တီးရီးယားက nitrogen ဖမ်းပေးပြီး အပင်က သကြား ပြန်ပေးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "မျိုးစိတ်တူအတွင်း ယှဉ်ပြိုင်မှု အပြင်းထန်ဆုံး ဖြစ်သည်။",
+    "သားရဲနှင့် သားကောင် အရေအတွက်သည် စက်ဝန်းပုံ ပြောင်းလဲသည်။",
+    "Mutualism တွင် နှစ်ဖက်စလုံး အကျိုးရှိသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Bees get nectar from flowers and carry pollen between flowers. This is:",
+    "options": [
+     "Competition",
+     "Mutualism",
+     "Predation",
+     "Parasitism"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) ပျားက အစာရပြီး ပန်းက ဝတ်မှုန်ကူးခြင်း ရသည်။ ၂) နှစ်ဖက်စလုံး အကျိုးရှိသောကြောင့် mutualism ဖြစ်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-26",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "Biodiversity နှင့် မျိုးသုဉ်းမှု",
+   "titleEn": "Biodiversity and Extinction",
+   "sections": [
+    {
+     "headingMm": "Biodiversity ဆိုသည်မှာ",
+     "bodyMm": "Biodiversity သည် နေရာတစ်ခုရှိ မျိုးစိတ်အမျိုးမျိုး၏ ကြွယ်ဝမှုကို ဆိုလိုသည်။ Biodiversity မြင့်သောဂေဟစနစ်သည် ရောဂါနှင့် ရာသီဥတုပြောင်းလဲမှုကို ပိုခံနိုင်ရည် ရှိသည်။",
+     "exampleMm": "ဥပမာ - မိုးသစ်တောတွင် မျိုးစိတ်ထောင်ပေါင်းများစွာ နေထိုင်ကြသည်။"
+    },
+    {
+     "headingMm": "မျိုးသုဉ်းရသော အကြောင်းများ",
+     "bodyMm": "နေရင်းဒေသ ပျက်စီးမှု၊ အမဲလိုက်မှုလွန်ကဲမှု၊ ညစ်ညမ်းမှုနှင့် ရာသီဥတုပြောင်းလဲမှုတို့သည် မျိုးသုဉ်းမှုကို မြန်စေသည်။ မျိုးစိတ်တစ်ခု ပျောက်ကွယ်လျှင် ၎င်းအပေါ် မှီခိုနေသော အခြားမျိုးစိတ်များလည်း ထိခိုက်သည်။",
+     "exampleMm": "ဥပမာ - စိုစွတ်မြေများကို ရေထုတ်လိုက်လျှင် ရေငှက်များ နေရာပျောက်သွားသည်။"
+    },
+    {
+     "headingMm": "ကာကွယ်ထိန်းသိမ်းမှု",
+     "bodyMm": "သဘာဝဘေးမဲ့တောများ သတ်မှတ်ခြင်း၊ မျိုးပွားရေးအစီအစဉ်များနှင့် ဥပဒေများက မျိုးစိတ်များကို ကာကွယ်ပေးသည်။ မျိုးရိုးဗီဇဘဏ်များတွင် မျိုးစေ့နှင့် DNA ကို အနာဂတ်အတွက် သိမ်းဆည်းထားသည်။",
+     "exampleMm": "ဥပမာ - မြန်မာနိုင်ငံရှိ ဘေးမဲ့တောများသည် ကျားနှင့် ဆင်များကို ကာကွယ်ပေးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Biodiversity မြင့်လျှင် ဂေဟစနစ် ပိုတည်ငြိမ်သည်။",
+    "နေရင်းဒေသ ပျက်စီးမှုသည် အဓိကအကြောင်း ဖြစ်သည်။",
+    "ဘေးမဲ့တောနှင့် မျိုးစေ့ဘဏ်များက ကာကွယ်ပေးသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which action best protects biodiversity?",
+    "options": [
+     "Using more pesticide",
+     "Draining wetlands for farms",
+     "Protecting habitats in nature reserves",
+     "Introducing many foreign species"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) နေရင်းဒေသကို ကာကွယ်လျှင် မျိုးစိတ်များ ရှင်သန်နိုင်သည်။ ၂) ဘေးမဲ့တောသည် ထိရောက်သော နည်းလမ်းဖြစ်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-27",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "Natural selection",
+   "titleEn": "Natural Selection",
+   "sections": [
+    {
+     "headingMm": "ကွဲပြားမှုနှင့် ရှင်သန်မှု",
+     "bodyMm": "မျိုးစိတ်တစ်ခုအတွင်း သက်ရှိများသည် လက္ခဏာများ အနည်းငယ်စီ ကွဲပြားကြသည်။ ပတ်ဝန်းကျင်နှင့် ပိုကိုက်ညီသော လက္ခဏာရှိသူများသည် ရှင်သန်ပြီး မျိုးပွားနိုင်ခြေ ပိုများသည်။",
+     "exampleMm": "ဥပမာ - အမွေးထူသော တိရစ္ဆာန်များသည် အေးသောရာသီတွင် ပိုရှင်သန်နိုင်သည်။"
+    },
+    {
+     "headingMm": "လက္ခဏာ ဆက်လက်ပျံ့နှံ့မှု",
+     "bodyMm": "အကျိုးရှိသော allele များသည် မျိုးဆက်တစ်ခုပြီးတစ်ခု ပိုများလာသည်။ အချိန်ကြာလာသည်နှင့်အမျှ လူထုတစ်ခုလုံး၏ လက္ခဏာများ ပြောင်းလဲသွားပြီး ဤသည်မှာ evolution ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - ပိုးသတ်ဆေးခံနိုင်သော အင်းဆက်များသည် ဆေးဖြန်းပြီးနောက် ပိုများလာသည်။"
+    },
+    {
+     "headingMm": "ပဋိဇီဝဆေး ခံနိုင်ရည်",
+     "bodyMm": "ဘက်တီးရီးယားအချို့သည် ကျပန်းပြောင်းလဲမှုကြောင့် ပဋိဇီဝဆေးကို ခံနိုင်ရည် ရှိလာသည်။ ဆေးက ခံနိုင်ရည်မရှိသူများကို သတ်လိုက်သောအခါ ခံနိုင်ရည်ရှိသူများသာ ကျန်ပြီး မျိုးပွားကြသည်။",
+     "exampleMm": "ဥပမာ - ပဋိဇီဝဆေးကို မလိုအပ်ဘဲ သုံးခြင်းက ခံနိုင်ရည်ရှိဘက်တီးရီးယား ပျံ့နှံ့မှုကို မြန်စေသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ကွဲပြားမှုရှိသော သက်ရှိများအနက် ကိုက်ညီသူများ ရှင်သန်သည်။",
+    "အကျိုးရှိ allele များ မျိုးဆက်တိုင်း တိုးလာသည်။",
+    "ပဋိဇီဝဆေး ခံနိုင်ရည်သည် natural selection ဥပမာ ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Why do antibiotic-resistant bacteria become more common after treatment?",
+    "options": [
+     "Bacteria learn to avoid the medicine",
+     "The medicine stops working on all bacteria at once",
+     "The antibiotic creates resistance in every bacterium",
+     "Resistant bacteria survive and reproduce while others die"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) ခံနိုင်ရည်ရှိသူများသာ ရှင်သန်ကျန်ရစ်သည်။ ၂) ၎င်းတို့ မျိုးပွားသောအခါ ခံနိုင်ရည်ရှိသူ အချိုး တိုးလာသည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-28",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "Evolution အထောက်အထားများ",
+   "titleEn": "Evidence for Evolution",
+   "sections": [
+    {
+     "headingMm": "Fossil မှတ်တမ်း",
+     "bodyMm": "Fossil များသည် ကျောက်လွှာများတွင် ထိန်းသိမ်းထားသော အတိတ်သက်ရှိများ၏ အကြွင်းအကျန်များ ဖြစ်သည်။ ကျောက်လွှာ နက်လေ သက်ရှိသည် ရှေးကျလေဖြစ်ပြီး ပြောင်းလဲမှုအဆင့်ဆင့်ကို ပြသသည်။",
+     "exampleMm": "ဥပမာ - မြင်းအစောပိုင်း fossil များသည် ခြေချောင်းများစွာပါပြီး ယနေ့မြင်းတွင် တစ်ချောင်းတည်း ရှိသည်။"
+    },
+    {
+     "headingMm": "ခန္ဓာဗေဒ တူညီမှုများ",
+     "bodyMm": "လူ့လက်၊ လင်းနို့အတောင် နှင့် ဝေလငါးဆူးတောင်တို့တွင် အရိုးဖွဲ့စည်းပုံ တူညီသည်။ ဤသည်မှာ ၎င်းတို့သည် ဘုံဘိုးဘေးတစ်ခုမှ ဆင်းသက်လာကြောင်း ညွှန်ပြသည်။",
+     "exampleMm": "ဥပမာ - လုပ်ငန်းမတူသော်လည်း အရိုးအစီအစဉ် တူညီခြင်းသည် ဘုံဇစ်မြစ်ကို ပြသည်။"
+    },
+    {
+     "headingMm": "DNA နှိုင်းယှဉ်မှု",
+     "bodyMm": "မျိုးစိတ်နှစ်ခု၏ DNA ပိုတူညီလေ ၎င်းတို့သည် ဘုံဘိုးဘေးနှင့် ပိုနီးကပ်လေ ဖြစ်သည်။ DNA အထောက်အထားသည် fossil မှတ်တမ်းနှင့် ကိုက်ညီသော evolution သစ်ပင်ကို ပေးသည်။",
+     "exampleMm": "ဥပမာ - လူနှင့် ချင်ပန်ဇီ DNA သည် 98% ကျော် တူညီသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Fossil များသည် အချိန်နှင့်အမျှ ပြောင်းလဲမှုကို ပြသည်။",
+    "အရိုးဖွဲ့စည်းပုံ တူညီမှုသည် ဘုံဘိုးဘေးကို ညွှန်ပြသည်။",
+    "DNA တူညီမှုက နီးကပ်သော ဆက်နွယ်မှုကို ပြသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Similar bone structures in a human arm and a bat wing suggest:",
+    "options": [
+     "They share a common ancestor",
+     "Bats evolved from humans",
+     "Bones do not change over time",
+     "They do exactly the same job"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) ဖွဲ့စည်းပုံတူညီခြင်းသည် ဘုံဇစ်မြစ်မှ လာခြင်းကို ပြသည်။ ၂) လုပ်ငန်းမတူသော်လည်း အရိုးအစီအစဉ် တူညီသည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-29",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "DNA နှင့် protein တည်ဆောက်မှု",
+   "titleEn": "DNA and Protein Synthesis",
+   "sections": [
+    {
+     "headingMm": "DNA ဖွဲ့စည်းပုံ",
+     "bodyMm": "DNA သည် A၊ T၊ C၊ G ဟူသော base လေးမျိုးဖြင့် ဖွဲ့စည်းထားသော နှစ်ထပ်လိမ်ခွေ မော်လီကျူး ဖြစ်သည်။ A သည် T နှင့်၊ C သည် G နှင့် အမြဲတွဲဖက်သည်။",
+     "exampleMm": "ဥပမာ - တစ်ဖက်တွင် ATGC ရှိလျှင် ဆန့်ကျင်ဘက်တွင် TACG ရှိမည်။"
+    },
+    {
+     "headingMm": "Gene မှ protein သို့",
+     "bodyMm": "Gene တစ်ခုရှိ base အစီအစဉ်သည် amino acid အစီအစဉ်ကို ဆုံးဖြတ်သည်။ Amino acid ကွင်းဆက် ခေါက်သွားသောအခါ သီးခြားပုံသဏ္ဍာန်ရှိသော protein ဖြစ်လာသည်။",
+     "exampleMm": "ဥပမာ - Insulin ဟော်မုန်းသည် gene တစ်ခုမှ ညွှန်ကြားချက်ဖြင့် ပြုလုပ်သော protein ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "Mutation ၏ သက်ရောက်မှု",
+     "bodyMm": "Base တစ်ခု ပြောင်းလဲခြင်း (mutation) သည် amino acid ကို ပြောင်းစေပြီး protein ပုံပျက်စေနိုင်သည်။ Mutation အများစုသည် သက်ရောက်မှုမရှိသော်လည်း အချို့မှာ ရောဂါဖြစ်စေပြီး အချို့မှာ အကျိုးရှိနိုင်သည်။",
+     "exampleMm": "ဥပမာ - Sickle cell ရောဂါသည် haemoglobin gene ရှိ base တစ်ခု ပြောင်းလဲခြင်းကြောင့် ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "A-T နှင့် C-G တွဲဖက်မှုသည် DNA စည်းမျဉ်း ဖြစ်သည်။",
+    "Base အစီအစဉ်က amino acid အစီအစဉ်ကို ဆုံးဖြတ်သည်။",
+    "Mutation က protein ကို ပြောင်းလဲစေနိုင်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "One DNA strand reads A T G C. The opposite strand reads:",
+    "options": [
+     "A T G C",
+     "T A C G",
+     "C G T A",
+     "G C A T"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) A နှင့် T၊ T နှင့် A တွဲသည်။ ၂) G နှင့် C၊ C နှင့် G တွဲသောကြောင့် TACG ဖြစ်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-30",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "Mitosis ဆဲလ်ခွဲပွားမှု",
+   "titleEn": "Mitosis and Cell Division",
+   "sections": [
+    {
+     "headingMm": "Mitosis လိုအပ်ရခြင်း",
+     "bodyMm": "Mitosis သည် ကြီးထွားခြင်း၊ ဒဏ်ရာပျောက်ကင်းခြင်းနှင့် ဆဲလ်အဟောင်းများ အစားထိုးခြင်းအတွက် ဖြစ်သည်။ ဆဲလ်အသစ်နှစ်ခုစလုံးတွင် မိခင်ဆဲလ်နှင့် တူညီသော chromosome အရေအတွက် ရှိသည်။",
+     "exampleMm": "ဥပမာ - အရေပြားဆဲလ်များသည် အမြဲသေဆုံးပြီး mitosis ဖြင့် အစားထိုးသည်။"
+    },
+    {
+     "headingMm": "အဆင့်ဆင့် ဖြစ်ပေါ်ပုံ",
+     "bodyMm": "ခွဲပွားမီ DNA ကို မိတ္တူကူးပြီး chromosome များ နှစ်ဆဖြစ်လာသည်။ ထို့နောက် chromosome များသည် ဆဲလ်နှစ်ဖက်သို့ ကွဲသွားပြီး cytoplasm ခွဲထွက်ကာ ဆဲလ်နှစ်ခု ဖြစ်လာသည်။",
+     "exampleMm": "ဥပမာ - လူ့ဆဲလ်တစ်ခုတွင် chromosome 46 ခုရှိပြီး ခွဲပွားပြီးနောက် ဆဲလ်အသစ်တစ်ခုစီတွင်လည်း 46 ခု ရှိသည်။"
+    },
+    {
+     "headingMm": "ကင်ဆာနှင့် ထိန်းချုပ်မှု ပျက်ခြင်း",
+     "bodyMm": "ဆဲလ်ခွဲပွားမှုကို ထိန်းချုပ်သော gene များ ပျက်စီးလျှင် ဆဲလ်များသည် ရပ်တန့်ခြင်းမရှိဘဲ ခွဲပွားလာသည်။ ဤသို့ ထိန်းမနိုင်သော ကြီးထွားမှုသည် အကျိတ်နှင့် ကင်ဆာ ဖြစ်စေသည်။",
+     "exampleMm": "ဥပမာ - ဆေးလိပ်ငွေ့ရှိ ဓာတုပစ္စည်းများသည် DNA ကို ပျက်စီးစေပြီး ကင်ဆာအန္တရာယ် တိုးစေသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Mitosis က တူညီသော ဆဲလ်နှစ်ခု ထုတ်ပေးသည်။",
+    "ခွဲပွားမီ DNA မိတ္တူကူးရသည်။",
+    "ထိန်းချုပ်မှုပျက်လျှင် ကင်ဆာ ဖြစ်နိုင်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A human body cell with 46 chromosomes divides by mitosis. Each new cell has:",
+    "options": [
+     "0 chromosomes",
+     "23 chromosomes",
+     "46 chromosomes",
+     "92 chromosomes"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) Mitosis သည် chromosome အရေအတွက်ကို ထိန်းထားသည်။ ၂) ဆဲလ်အသစ်တစ်ခုစီတွင် 46 ခု ရှိသည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-31",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "Meiosis နှင့် မျိုးပွားခြင်း",
+   "titleEn": "Meiosis and Sexual Reproduction",
+   "sections": [
+    {
+     "headingMm": "Chromosome ထက်ဝက်လျှော့ခြင်း",
+     "bodyMm": "Meiosis သည် gamete များ (သုက်ပိုးနှင့် ဥဆဲလ်) ပြုလုပ်သော ခွဲပွားမှု ဖြစ်သည်။ Gamete တစ်ခုစီတွင် chromosome ထက်ဝက် (လူတွင် 23 ခု) သာ ပါဝင်သည်။",
+     "exampleMm": "ဥပမာ - သုက်ပိုးနှင့် ဥဆဲလ် ပေါင်းသောအခါ 23 + 23 = 46 ခု ပြန်ဖြစ်လာသည်။"
+    },
+    {
+     "headingMm": "ကွဲပြားမှု ဖြစ်ပေါ်ခြင်း",
+     "bodyMm": "Meiosis တွင် chromosome များသည် ကျပန်းရောနှောပြီး gamete တစ်ခုစီသည် ထူးခြားသော ပေါင်းစပ်မှုကို ရရှိသည်။ ထို့ကြောင့် သားသမီးများသည် မိဘများနှင့် အတိအကျ မတူညီကြပါ။",
+     "exampleMm": "ဥပမာ - ညီအစ်ကိုမောင်နှမများသည် တူညီသောမိဘများမှ ဖြစ်သော်လည်း မျက်နှာမတူကြပါ။"
+    },
+    {
+     "headingMm": "Asexual နှင့် နှိုင်းယှဉ်ခြင်း",
+     "bodyMm": "Asexual မျိုးပွားမှုတွင် မိဘတစ်ဦးတည်းမှ တူညီသော သားသမီးများ ဖြစ်ပေါ်ပြီး မြန်ဆန်သည်။ Sexual မျိုးပွားမှုသည် နှေးသော်လည်း ကွဲပြားမှုကြောင့် ပတ်ဝန်းကျင်ပြောင်းလဲမှုကို ခံနိုင်ရည် ပိုရှိသည်။",
+     "exampleMm": "ဥပမာ - အာလူးကို ဥမှ စိုက်ခြင်းသည် asexual ဖြစ်ပြီး မျိုးစေ့မှ စိုက်ခြင်းသည် sexual ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Gamete တွင် chromosome ထက်ဝက်သာ ရှိသည်။",
+    "Meiosis က ကွဲပြားမှုကို ဖြစ်စေသည်။",
+    "Sexual မျိုးပွားမှုသည် ပြောင်းလဲမှုကို ပိုခံနိုင်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Why do gametes contain half the chromosome number?",
+    "options": [
+     "To make cells smaller",
+     "Because DNA is lost during division",
+     "To prevent growth",
+     "So fertilisation restores the full number"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) Gamete နှစ်ခု ပေါင်းသောအခါ အရေအတွက် နှစ်ဆဖြစ်လာသည်။ ၂) ထက်ဝက်စီရှိမှသာ မူလအရေအတွက် ပြန်ရသည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-32",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "Punnett square လက်တွေ့",
+   "titleEn": "Punnett Squares in Practice",
+   "sections": [
+    {
+     "headingMm": "Square ဆွဲခြင်း အဆင့်များ",
+     "bodyMm": "ပထမဦးစွာ မိဘနှစ်ဦး၏ genotype ကို ရေးပြီး gamete များ ထုတ်ရသော allele များကို ခွဲထုတ်ပါ။ ထို့နောက် အကွက်လေးကွက်တွင် ပေါင်းစပ်မှုများကို ဖြည့်ပြီး အချိုးကို ရေတွက်ပါ။",
+     "exampleMm": "ဥပမာ - Tt × tt တွင် သားသမီးများမှာ Tt၊ Tt၊ tt၊ tt ဖြစ်ပြီး အချိုးမှာ 1:1 ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "Phenotype အချိုး",
+     "bodyMm": "Genotype အချိုးမှ phenotype ကို ခန့်မှန်းနိုင်ပြီး dominant လက္ခဏာရှိသူများကို ရေတွက်ရသည်။ Tt × Tt တွင် phenotype အချိုးမှာ dominant 3 : recessive 1 ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - သားသမီး 100 ဦးတွင် 75 ဦးခန့် dominant လက္ခဏာ ပြသရန် မျှော်လင့်ရသည်။"
+    },
+    {
+     "headingMm": "ခန့်မှန်းချက်နှင့် အမှန်တကယ်",
+     "bodyMm": "Punnett square သည် ဖြစ်နိုင်ခြေကိုသာ ပြပြီး သားသမီးအနည်းငယ်ရှိသော မိသားစုတွင် အချိုး အတိအကျ မကိုက်ညီနိုင်ပါ။ သားသမီးတစ်ဦးစီ၏ ရလဒ်သည် အခြားသူများနှင့် သီးခြားဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - ဒင်္ဂါးကို လေးကြိမ်ပစ်လျှင် ခေါင်းနှစ်ကြိမ် အမြဲမရသကဲ့သို့ ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Gamete allele များကို အကွက်များတွင် ပေါင်းစပ်ရသည်။",
+    "Tt × Tt phenotype အချိုးမှာ 3:1 ဖြစ်သည်။",
+    "ရလဒ်သည် ဖြစ်နိုင်ခြေသာဖြစ်ပြီး အာမခံချက် မဟုတ်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Tt is crossed with tt. What fraction of offspring are expected to be tt?",
+    "options": [
+     "One half",
+     "All",
+     "None",
+     "One quarter"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) ပေါင်းစပ်မှုများမှာ Tt၊ Tt၊ tt၊ tt ဖြစ်သည်။ ၂) tt သည် လေးခုအနက် နှစ်ခုဖြစ်သောကြောင့် ထက်ဝက် ဖြစ်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-33",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "မျိုးရိုးလိုက်ရောဂါများနှင့် pedigree",
+   "titleEn": "Inherited Conditions and Pedigrees",
+   "sections": [
+    {
+     "headingMm": "Recessive ရောဂါများ",
+     "bodyMm": "Cystic fibrosis ကဲ့သို့ ရောဂါများသည် recessive allele နှစ်ခုစလုံး ရရှိမှသာ ဖြစ်ပေါ်သည်။ Allele တစ်ခုတည်းရှိသော carrier များသည် ကျန်းမာသော်လည်း သားသမီးသို့ ပေးနိုင်သည်။",
+     "exampleMm": "ဥပမာ - Carrier နှစ်ဦး၏ သားသမီးတွင် ရောဂါဖြစ်နိုင်ခြေ 25% ရှိသည်။"
+    },
+    {
+     "headingMm": "Dominant ရောဂါများ",
+     "bodyMm": "Huntington ရောဂါသည် dominant allele တစ်ခုတည်းဖြင့် ဖြစ်ပေါ်သည်။ ထို့ကြောင့် ရောဂါရှိသော မိဘတစ်ဦး၏ သားသမီးတိုင်းတွင် အမွေဆက်ခံနိုင်ခြေ 50% ရှိသည်။",
+     "exampleMm": "ဥပမာ - Dominant ရောဂါများသည် မျိုးဆက်တိုင်းတွင် ပေါ်လာတတ်သည်။"
+    },
+    {
+     "headingMm": "Pedigree ဖတ်ခြင်း",
+     "bodyMm": "Pedigree ပုံတွင် စတုရန်းသည် အမျိုးသား၊ စက်ဝိုင်းသည် အမျိုးသမီးကို ကိုယ်စားပြုပြီး အရောင်ခြယ်ထားလျှင် ရောဂါရှိသူ ဖြစ်သည်။ ကျန်းမာသော မိဘများမှ ရောဂါရှိသော သားသမီး ဖြစ်လာလျှင် recessive ဖြစ်ကြောင်း ညွှန်ပြသည်။",
+     "exampleMm": "ဥပမာ - မိဘနှစ်ဦးစလုံး ကျန်းမာသော်လည်း သားသမီး ရောဂါရှိလျှင် မိဘများသည် carrier များ ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Recessive ရောဂါအတွက် allele နှစ်ခုစလုံး လိုအပ်သည်။",
+    "Carrier များသည် ကျန်းမာသော်လည်း allele ပေးနိုင်သည်။",
+    "Pedigree က အမွေဆက်ခံပုံကို ပြသသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Two healthy carrier parents (Aa × Aa) have a child. The chance the child has the recessive condition is:",
+    "options": [
+     "0%",
+     "25%",
+     "50%",
+     "100%"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) Genotype များမှာ AA၊ Aa၊ Aa၊ aa ဖြစ်သည်။ ၂) aa သည် လေးခုအနက် တစ်ခုဖြစ်သောကြောင့် 25% ဖြစ်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-34",
+   "subjectId": "ged-science",
+   "chapterId": "sci-life",
+   "titleMm": "Homeostasis နှင့် သွေးတွင်းသကြား",
+   "titleEn": "Homeostasis and Blood Sugar",
+   "sections": [
+    {
+     "headingMm": "Homeostasis ဆိုသည်မှာ",
+     "bodyMm": "Homeostasis သည် ခန္ဓာကိုယ်အတွင်း အခြေအနေများကို တည်ငြိမ်စွာ ထိန်းထားခြင်း ဖြစ်သည်။ အပူချိန်၊ ရေပမာဏနှင့် သွေးတွင်းသကြားတို့ကို အမြဲ စောင့်ကြည့်ထိန်းချုပ်နေသည်။",
+     "exampleMm": "ဥပမာ - ပူသောနေ့တွင် ချွေးထွက်ခြင်းက ခန္ဓာကိုယ်ကို အေးစေသည်။"
+    },
+    {
+     "headingMm": "Insulin ၏ အခန်း",
+     "bodyMm": "အစာစားပြီးနောက် သွေးတွင်းသကြား တက်လာသောအခါ pancreas က insulin ထုတ်လွှတ်သည်။ Insulin က ဆဲလ်များကို glucose စုပ်ယူစေပြီး အသည်းတွင် glycogen အဖြစ် သိုလှောင်စေသည်။",
+     "exampleMm": "ဥပမာ - အချိုရည်သောက်ပြီးနောက် insulin က သကြားပမာဏကို ပုံမှန်ပြန်ကျစေသည်။"
+    },
+    {
+     "headingMm": "ဆီးချိုရောဂါ",
+     "bodyMm": "Type 1 ဆီးချိုတွင် pancreas က insulin လုံးဝ မထုတ်နိုင်ပါ။ Type 2 တွင် ဆဲလ်များသည် insulin ကို တုံ့ပြန်မှု နည်းလာပြီး ကိုယ်အလေးချိန်နှင့် လူနေမှုပုံစံနှင့် ဆက်နွယ်တတ်သည်။",
+     "exampleMm": "ဥပမာ - Type 1 လူနာများသည် insulin ထိုးဆေး ပုံမှန်လိုအပ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Homeostasis က အတွင်းအခြေအနေကို တည်ငြိမ်စေသည်။",
+    "Insulin က သွေးတွင်းသကြားကို ကျစေသည်။",
+    "Type 1 တွင် insulin မထုတ်နိုင်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "After a meal, blood glucose rises. Which hormone lowers it?",
+    "options": [
+     "Thyroxine only",
+     "Adrenaline",
+     "Insulin",
+     "Testosterone"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) Pancreas က insulin ထုတ်လွှတ်သည်။ ၂) Insulin က glucose ကို ဆဲလ်များထဲ ဝင်စေပြီး သွေးတွင်းပမာဏ ကျသွားသည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-35",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "အက်တမ် အစိတ်အပိုင်းများ",
+   "titleEn": "Inside the Atom",
+   "sections": [
+    {
+     "headingMm": "Proton၊ neutron၊ electron",
+     "bodyMm": "အက်တမ်၏ အလယ်ဗဟို nucleus တွင် proton နှင့် neutron များ ရှိသည်။ Electron များသည် nucleus ပတ်လည်ရှိ shell များတွင် ရွေ့လျားနေပြီး အက်တမ်ထုထည်၏ အများစုသည် nucleus တွင် စုနေသည်။",
+     "exampleMm": "ဥပမာ - Carbon အက်တမ်တွင် proton 6 ခု၊ neutron 6 ခု၊ electron 6 ခု ရှိသည်။"
+    },
+    {
+     "headingMm": "အမှတ်အသားများ ဖတ်ခြင်း",
+     "bodyMm": "Atomic number သည် proton အရေအတွက်ဖြစ်ပြီး ဒြပ်စင်ကို သတ်မှတ်ပေးသည်။ Mass number သည် proton နှင့် neutron ပေါင်းလဒ်ဖြစ်သောကြောင့် neutron အရေအတွက်ကို နုတ်ယူ၍ ရသည်။",
+     "exampleMm": "ဥပမာ - Sodium-23 တွင် proton 11 ခုရှိသောကြောင့် neutron မှာ 23 − 11 = 12 ခု ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "Ion ဖြစ်ပေါ်ခြင်း",
+     "bodyMm": "အက်တမ်သည် electron ဆုံးရှုံးလျှင် အပေါင်းအား ion ဖြစ်ပြီး electron ရရှိလျှင် အနှုတ်အား ion ဖြစ်သည်။ Proton အရေအတွက် မပြောင်းသောကြောင့် ဒြပ်စင်အမျိုးအစား မပြောင်းပါ။",
+     "exampleMm": "ဥပမာ - Sodium သည် electron တစ်ခု ဆုံးရှုံး၍ Na⁺ ion ဖြစ်လာသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Proton နှင့် neutron သည် nucleus တွင် ရှိသည်။",
+    "Atomic number = proton အရေအတွက် ဖြစ်သည်။",
+    "Electron ဆုံးရှုံး/ရရှိခြင်းက ion ဖြစ်စေသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "An atom has atomic number 8 and mass number 16. How many neutrons does it have?",
+    "options": [
+     "16",
+     "24",
+     "4",
+     "8"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) Neutron = mass number − atomic number ဖြစ်သည်။ ၂) 16 − 8 = 8 ခု ဖြစ်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-36",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "Periodic table ဖတ်ခြင်း",
+   "titleEn": "Reading the Periodic Table",
+   "sections": [
+    {
+     "headingMm": "Group နှင့် period",
+     "bodyMm": "Periodic table တွင် ဒေါင်လိုက်ကော်လံများကို group ဟု ခေါ်ပြီး ဓာတုဂုဏ်သတ္တိ တူညီသော ဒြပ်စင်များ ပါဝင်သည်။ အလျားလိုက်အတန်းများကို period ဟု ခေါ်ပြီး electron shell အရေအတွက်ကို ပြသည်။",
+     "exampleMm": "ဥပမာ - Group 1 ဒြပ်စင်များသည် ရေနှင့် ပြင်းထန်စွာ ဓာတ်ပြုသည်။"
+    },
+    {
+     "headingMm": "သတ္တုနှင့် သတ္တုမဟုတ်",
+     "bodyMm": "ဇယား၏ ဘယ်ဘက်နှင့် အလယ်ပိုင်းတွင် သတ္တုများ ရှိပြီး လျှပ်စစ်နှင့် အပူကို ကောင်းစွာ သယ်ဆောင်သည်။ ညာဘက်အပေါ်ပိုင်းရှိ သတ္တုမဟုတ်များသည် လျှပ်စစ် မသယ်ဆောင်တတ်ပါ။",
+     "exampleMm": "ဥပမာ - ကြေးနီသည် သတ္တုဖြစ်သောကြောင့် ဝါယာကြိုးများတွင် သုံးသည်။"
+    },
+    {
+     "headingMm": "အပြင်ဆုံး electron များ",
+     "bodyMm": "Group နံပါတ်သည် အပြင်ဆုံး shell ရှိ electron အရေအတွက်နှင့် ဆက်နွယ်သည်။ အပြင်ဆုံး shell ပြည့်နေသော Group 0 ဓာတ်ငွေ့များသည် ဓာတ်ပြုမှု အလွန်နည်းသည်။",
+     "exampleMm": "ဥပမာ - Neon နှင့် argon ကို မီးလုံးများတွင် သုံးခြင်းမှာ ဓာတ်မပြုသောကြောင့် ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Group တူလျှင် ဂုဏ်သတ္တိ တူညီသည်။",
+    "သတ္တုများသည် လျှပ်စစ် ကောင်းစွာ သယ်ဆောင်သည်။",
+    "Group 0 ဓာတ်ငွေ့များသည် ဓာတ်ပြုမှု နည်းသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Elements in the same group of the periodic table have similar:",
+    "options": [
+     "Chemical properties",
+     "Colours only",
+     "Melting points exactly",
+     "Masses"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) Group တူသော ဒြပ်စင်များတွင် အပြင်ဆုံး electron အရေအတွက် တူညီသည်။ ၂) ထို့ကြောင့် ဓာတုဂုဏ်သတ္တိ တူညီသည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-37",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "ဒြပ်စင်၊ ဒြပ်ပေါင်းနှင့် အရောအနှော",
+   "titleEn": "Elements, Compounds and Mixtures",
+   "sections": [
+    {
+     "headingMm": "ဒြပ်စင်နှင့် ဒြပ်ပေါင်း",
+     "bodyMm": "ဒြပ်စင်သည် အက်တမ်အမျိုးအစား တစ်မျိုးတည်းသာ ပါဝင်သော ပစ္စည်း ဖြစ်သည်။ ဒြပ်ပေါင်းသည် ဒြပ်စင်နှစ်မျိုး သို့မဟုတ် ထို့ထက်ပို၍ ဓာတုနည်းဖြင့် ပေါင်းစပ်ထားပြီး အချိုးအစား ပုံသေရှိသည်။",
+     "exampleMm": "ဥပမာ - ရေသည် hydrogen နှင့် oxygen ဒြပ်ပေါင်းဖြစ်ပြီး ဂုဏ်သတ္တိသည် နှစ်မျိုးလုံးနှင့် မတူပါ။"
+    },
+    {
+     "headingMm": "အရောအနှော၏ လက္ခဏာ",
+     "bodyMm": "အရောအနှောတွင် ပစ္စည်းများသည် ဓာတုနည်းဖြင့် မပေါင်းဘဲ ရောနှောနေပြီး ဂုဏ်သတ္တိများ ဆက်လက်ရှိသည်။ အချိုးအစားကို ပြောင်းနိုင်ပြီး ရုပ်ပိုင်းဆိုင်ရာနည်းဖြင့် ပြန်ခွဲနိုင်သည်။",
+     "exampleMm": "ဥပမာ - သဲနှင့် ဆားအရောကို ရေတွင်ဖျော်၍ စစ်ထုတ်ခြင်းဖြင့် ခွဲနိုင်သည်။"
+    },
+    {
+     "headingMm": "ခွဲထုတ်နည်းများ ရွေးခြင်း",
+     "bodyMm": "မပျော်ဝင်သော အစိုင်အခဲကို filtration၊ ပျော်ဝင်သော အစိုင်အခဲကို evaporation၊ အရည်နှစ်မျိုးကို distillation ဖြင့် ခွဲနိုင်သည်။ Chromatography သည် အရောင်ပစ္စည်းများကို ခွဲရန် သုံးသည်။",
+     "exampleMm": "ဥပမာ - ပင်လယ်ရေမှ ဆားရရန် ရေကို အငွေ့ပျံစေသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဒြပ်ပေါင်းတွင် အချိုးအစား ပုံသေရှိသည်။",
+    "အရောအနှောကို ရုပ်ပိုင်းနည်းဖြင့် ခွဲနိုင်သည်။",
+    "Filtration၊ evaporation၊ distillation တို့သည် ခွဲထုတ်နည်းများ ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which is a compound?",
+    "options": [
+     "Salt water",
+     "Carbon dioxide",
+     "Iron filings and sand",
+     "Air"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) Carbon dioxide တွင် carbon နှင့် oxygen ဓာတုနည်းဖြင့် ပေါင်းထားသည်။ ၂) ကျန်သည်များမှာ အရောအနှောများ ဖြစ်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-38",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "ဓာတုနှောင်ကြိုးများ",
+   "titleEn": "Chemical Bonds",
+   "sections": [
+    {
+     "headingMm": "Ionic bond",
+     "bodyMm": "သတ္တုအက်တမ်သည် electron ကို သတ္တုမဟုတ်အက်တမ်သို့ ပေးလိုက်သောအခါ ဆန့်ကျင်ဘက် ion များ ဖြစ်လာသည်။ ထို ion များကြား ဆွဲအားကို ionic bond ဟု ခေါ်သည်။",
+     "exampleMm": "ဥပမာ - Sodium နှင့် chlorine ပေါင်း၍ ဆား (NaCl) ဖြစ်လာသည်။"
+    },
+    {
+     "headingMm": "Covalent bond",
+     "bodyMm": "သတ္တုမဟုတ်အက်တမ်များသည် electron များကို မျှဝေသုံးစွဲပြီး covalent bond ဖြစ်ပေါ်သည်။ ဤနှောင်ကြိုးများသည် မော်လီကျူးငယ်များကို ဖွဲ့စည်းပေးသည်။",
+     "exampleMm": "ဥပမာ - ရေမော်လီကျူးတွင် oxygen နှင့် hydrogen များသည် electron မျှဝေထားသည်။"
+    },
+    {
+     "headingMm": "ဂုဏ်သတ္တိ ကွာခြားချက်",
+     "bodyMm": "Ionic ဒြပ်ပေါင်းများသည် အရည်ပျော်မှတ်မြင့်ပြီး အရည်ပျော်သောအခါ လျှပ်စစ် သယ်ဆောင်သည်။ မော်လီကျူးငယ် covalent ပစ္စည်းများသည် အရည်ပျော်မှတ်နိမ့်ပြီး လျှပ်စစ် မသယ်ဆောင်တတ်ပါ။",
+     "exampleMm": "ဥပမာ - ဆားရည်သည် လျှပ်စစ် သယ်ဆောင်သော်လည်း သကြားရည်သည် မသယ်ဆောင်ပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "Ionic bond သည် electron လွှဲပြောင်းခြင်းမှ ဖြစ်ပေါ်သည်။",
+    "Covalent bond သည် electron မျှဝေခြင်း ဖြစ်သည်။",
+    "Ionic ဒြပ်ပေါင်း အရည်ပျော်လျှင် လျှပ်စစ် သယ်ဆောင်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "In a covalent bond, atoms:",
+    "options": [
+     "Become metals",
+     "Transfer electrons completely",
+     "Share pairs of electrons",
+     "Lose all their protons"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) Covalent bond တွင် electron များကို မျှဝေသည်။ ၂) လွှဲပြောင်းခြင်းသည် ionic bond ဖြစ်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-39",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "ဓာတုညီမျှခြင်း ညှိခြင်း",
+   "titleEn": "Balancing Chemical Equations",
+   "sections": [
+    {
+     "headingMm": "ထုထည် ထိန်းသိမ်းမှု",
+     "bodyMm": "ဓာတုဓာတ်ပြုမှုတွင် အက်တမ်များ မပျောက်ဆုံးဘဲ ပြန်လည်စီစဉ်ခြင်းသာ ဖြစ်သည်။ ထို့ကြောင့် ညီမျှခြင်းနှစ်ဖက်စလုံးတွင် ဒြပ်စင်တစ်ခုစီ၏ အက်တမ်အရေအတွက် တူညီရမည်။",
+     "exampleMm": "ဥပမာ - 2H₂ + O₂ → 2H₂O တွင် hydrogen 4 ခုနှင့် oxygen 2 ခု နှစ်ဖက်စလုံး ရှိသည်။"
+    },
+    {
+     "headingMm": "ညှိနည်း အဆင့်ဆင့်",
+     "bodyMm": "ပထမဦးစွာ ဒြပ်စင်တစ်ခုစီ၏ အရေအတွက်ကို ရေတွက်ပြီး coefficient များကို ပြောင်းလဲ၍ ညှိရသည်။ မော်လီကျူးအတွင်းရှိ subscript များကို မည်သည့်အခါမျှ မပြောင်းရပါ။",
+     "exampleMm": "ဥပမာ - CH₄ + 2O₂ → CO₂ + 2H₂O တွင် အက်တမ်များ နှစ်ဖက်စလုံး တူညီသည်။"
+    },
+    {
+     "headingMm": "အခြေအနေသင်္ကေတများ",
+     "bodyMm": "(s) သည် အစိုင်အခဲ၊ (l) သည် အရည်၊ (g) သည် ဓာတ်ငွေ့၊ (aq) သည် ရေတွင်ပျော်ဝင်နေသည်ကို ပြသည်။ ဤသင်္ကေတများက ဓာတ်ပြုမှု အခြေအနေကို ဖော်ပြပေးသည်။",
+     "exampleMm": "ဥပမာ - CaCO₃(s) → CaO(s) + CO₂(g) ဟု ရေးနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အက်တမ်အရေအတွက် နှစ်ဖက်စလုံး တူညီရမည်။",
+    "Coefficient ကိုသာ ပြောင်းရပြီး subscript ကို မပြောင်းရပါ။",
+    "(s)(l)(g)(aq) တို့သည် အခြေအနေသင်္ကေတများ ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which equation is balanced?",
+    "options": [
+     "H₂ + O₂ → 2H₂O",
+     "2H₂ + 2O₂ → H₂O",
+     "H₂ + O₂ → H₂O",
+     "2H₂ + O₂ → 2H₂O"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) ဘယ်ဘက်တွင် H 4 ခု၊ O 2 ခု ရှိသည်။ ၂) ညာဘက်တွင်လည်း H 4 ခု၊ O 2 ခု ရှိသောကြောင့် ညီမျှသည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-40",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "ဓာတ်ပြုမှု အမျိုးအစားများနှင့် ထုထည်",
+   "titleEn": "Reaction Types and Conservation of Mass",
+   "sections": [
+    {
+     "headingMm": "လောင်ကျွမ်းခြင်း",
+     "bodyMm": "လောင်ကျွမ်းမှုတွင် ပစ္စည်းသည် oxygen နှင့် ဓာတ်ပြုပြီး အပူနှင့် အလင်း ထုတ်ပေးသည်။ Hydrocarbon လောင်လျှင် carbon dioxide နှင့် ရေ ဖြစ်ပေါ်သည်။",
+     "exampleMm": "ဥပမာ - သဘာဝဓာတ်ငွေ့ လောင်ကျွမ်းလျှင် CO₂ နှင့် H₂O ထွက်သည်။"
+    },
+    {
+     "headingMm": "အပူထုတ်/အပူစုပ် ဓာတ်ပြုမှု",
+     "bodyMm": "အပူထုတ်လွှတ်သော ဓာတ်ပြုမှုကို exothermic ဟု ခေါ်ပြီး ပတ်ဝန်းကျင် အပူချိန် တက်လာသည်။ အပူစုပ်ယူသော endothermic ဓာတ်ပြုမှုတွင် အပူချိန် ကျဆင်းသွားသည်။",
+     "exampleMm": "ဥပမာ - လက်အပူပေးအိတ်သည် exothermic ဓာတ်ပြုမှုကို သုံးသည်။"
+    },
+    {
+     "headingMm": "ထုထည် မပြောင်းလဲခြင်း",
+     "bodyMm": "ပိတ်ထားသော စနစ်တွင် ဓာတ်ပြုမှုမတိုင်မီနှင့် ပြီးနောက် စုစုပေါင်းထုထည် တူညီသည်။ ဓာတ်ငွေ့ထွက်သွားလျှင် ချိန်ခွင်ပေါ်တွင် ထုထည် လျော့သွားသကဲ့သို့ ထင်ရသည်။",
+     "exampleMm": "ဥပမာ - ဆိုဒါဗူးဖွင့်လျှင် CO₂ ထွက်သွားသောကြောင့် အလေးချိန် အနည်းငယ် လျော့သွားသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "လောင်ကျွမ်းမှုတွင် oxygen လိုအပ်သည်။",
+    "Exothermic က အပူထုတ်ပြီး endothermic က အပူစုပ်သည်။",
+    "ပိတ်စနစ်တွင် ထုထည် ထိန်းသိမ်းထားသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Magnesium burns in a sealed flask. The total mass after burning will be:",
+    "options": [
+     "The same as before",
+     "More than before",
+     "Zero",
+     "Less than before"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) ပိတ်ထားသောကြောင့် အက်တမ်များ မထွက်သွားပါ။ ၂) စုစုပေါင်းထုထည် မပြောင်းလဲပါ။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-41",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "အက်ဆစ်၊ ဘေ့စ်နှင့် pH",
+   "titleEn": "Acids, Bases and pH",
+   "sections": [
+    {
+     "headingMm": "pH စကေး",
+     "bodyMm": "pH စကေးသည် 0 မှ 14 အထိရှိပြီး 7 အောက်သည် အက်ဆစ်၊ 7 သည် ကြားနေ၊ 7 အထက်သည် alkali ဖြစ်သည်။ pH တစ်မှတ် ကွာခြားခြင်းသည် ပြင်းအား ဆယ်ဆ ကွာခြားခြင်းကို ဆိုလိုသည်။",
+     "exampleMm": "ဥပမာ - pH 2 အက်ဆစ်သည် pH 3 ထက် ဆယ်ဆ ပိုပြင်းသည်။"
+    },
+    {
+     "headingMm": "Indicator များ",
+     "bodyMm": "Universal indicator သည် pH အလိုက် အရောင်ပြောင်းပြီး အနီရောင်သည် ပြင်းအက်ဆစ်၊ အစိမ်းရောင်သည် ကြားနေ၊ ခရမ်းရောင်သည် ပြင်း alkali ကို ပြသည်။ Litmus သည် အက်ဆစ်တွင် အနီ၊ alkali တွင် အပြာ ဖြစ်လာသည်။",
+     "exampleMm": "ဥပမာ - သံပုရာရည်တွင် universal indicator သည် လိမ္မော်ရောင် ဖြစ်လာသည်။"
+    },
+    {
+     "headingMm": "နေ့စဉ်ဘဝ အက်ဆစ်/alkali",
+     "bodyMm": "အစာအိမ်အက်ဆစ်နှင့် ရှာလကာရည်တို့သည် အက်ဆစ်များဖြစ်ပြီး ဆပ်ပြာနှင့် သွားတိုက်ဆေးတို့သည် alkali များ ဖြစ်သည်။ ပြင်းအက်ဆစ်နှင့် ပြင်း alkali နှစ်မျိုးလုံးသည် အရေပြားကို လောင်ကျွမ်းစေနိုင်သည်။",
+     "exampleMm": "ဥပမာ - ပျားတုပ်ခြင်းကို alkali ဖြင့် သက်သာစေနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "pH 7 အောက် အက်ဆစ်၊ အထက် alkali ဖြစ်သည်။",
+    "Universal indicator က pH ကို အရောင်ဖြင့် ပြသည်။",
+    "pH တစ်မှတ်သည် ပြင်းအား ဆယ်ဆ ကွာခြားသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A solution turns universal indicator purple. It is:",
+    "options": [
+     "Neutral",
+     "A strong alkali",
+     "Pure water",
+     "A strong acid"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) ခရမ်းရောင်သည် pH မြင့်သည်ကို ပြသည်။ ၂) ထို့ကြောင့် ပြင်း alkali ဖြစ်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-42",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "Neutralisation နှင့် ဆားများ",
+   "titleEn": "Neutralisation and Salts",
+   "sections": [
+    {
+     "headingMm": "Neutralisation ဆိုသည်မှာ",
+     "bodyMm": "အက်ဆစ်နှင့် ဘေ့စ် ဓာတ်ပြုသောအခါ ဆားနှင့် ရေ ဖြစ်ပေါ်ပြီး pH သည် 7 သို့ နီးကပ်လာသည်။ အက်ဆစ်ရှိ H⁺ ion နှင့် alkali ရှိ OH⁻ ion တို့ ပေါင်း၍ ရေ ဖြစ်လာသည်။",
+     "exampleMm": "ဥပမာ - HCl + NaOH → NaCl + H₂O ဟု ရေးနိုင်သည်။"
+    },
+    {
+     "headingMm": "ဆားအမည် ခေါ်ခြင်း",
+     "bodyMm": "Hydrochloric acid မှ chloride ဆား၊ sulfuric acid မှ sulfate ဆား၊ nitric acid မှ nitrate ဆား ဖြစ်ပေါ်သည်။ ဆားအမည်၏ ပထမပိုင်းသည် သတ္တုအမည်မှ လာသည်။",
+     "exampleMm": "ဥပမာ - Zinc နှင့် sulfuric acid ဓာတ်ပြုလျှင် zinc sulfate ဖြစ်ပေါ်သည်။"
+    },
+    {
+     "headingMm": "လက်တွေ့အသုံးချမှု",
+     "bodyMm": "လယ်သမားများသည် အက်ဆစ်မြေဆီလွှာကို ထုံးထည့်၍ ကြားနေစေသည်။ အစာအိမ်အက်ဆစ်များသောအခါ antacid ဆေးများက အက်ဆစ်ကို neutralise လုပ်ပေးသည်။",
+     "exampleMm": "ဥပမာ - သွားတိုက်ဆေးရှိ alkali က ဘက်တီးရီးယားထုတ် အက်ဆစ်ကို ကြားနေစေသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အက်ဆစ် + ဘေ့စ် → ဆား + ရေ ဖြစ်သည်။",
+    "အက်ဆစ်အမျိုးအစားက ဆားအမည်ကို ဆုံးဖြတ်သည်။",
+    "ထုံးထည့်ခြင်းနှင့် antacid တို့သည် neutralisation ဥပမာများ ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Hydrochloric acid reacts with sodium hydroxide. The salt formed is:",
+    "options": [
+     "Sodium carbonate",
+     "Sodium sulfate",
+     "Sodium chloride",
+     "Sodium nitrate"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) Hydrochloric acid မှ chloride ဆား ဖြစ်ပေါ်သည်။ ၂) Sodium နှင့်ပေါင်းလျှင် sodium chloride ဖြစ်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-43",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "ပစ္စည်းအခြေအနေနှင့် အမှုန်ပုံစံ",
+   "titleEn": "States of Matter and Particles",
+   "sections": [
+    {
+     "headingMm": "အစိုင်အခဲ၊ အရည်၊ ဓာတ်ငွေ့",
+     "bodyMm": "အစိုင်အခဲတွင် အမှုန်များသည် ပုံမှန်စီစဉ်ပြီး တုန်ခါနေရာတွင်သာ ရွေ့သည်။ အရည်တွင် အမှုန်များ တစ်နေရာမှ တစ်နေရာ လျှောတိုက်ရွေ့နိုင်ပြီး ဓာတ်ငွေ့တွင် အမှုန်များ လွတ်လပ်စွာ မြန်မြန် ရွေ့လျားသည်။",
+     "exampleMm": "ဥပမာ - ဓာတ်ငွေ့သည် ထည့်ထားသောခွက် တစ်ခုလုံးကို ပြည့်စေသည်။"
+    },
+    {
+     "headingMm": "အပူပေးသောအခါ",
+     "bodyMm": "အပူပေးလျှင် အမှုန်များ စွမ်းအင်ပိုရပြီး ပိုမြန်မြန် ရွေ့လျားသည်။ အရည်ပျော်ခြင်းနှင့် ဆူပွက်ခြင်းတို့တွင် အမှုန်များကြား ဆွဲအားများကို ကျော်လွှားရသည်။",
+     "exampleMm": "ဥပမာ - ရေခဲကို အပူပေးလျှင် 0°C တွင် အရည်ပျော်ပြီး 100°C တွင် ဆူသည်။"
+    },
+    {
+     "headingMm": "ဖိအားနှင့် ဓာတ်ငွေ့",
+     "bodyMm": "ဓာတ်ငွေ့အမှုန်များ ခွက်နံရံကို တိုက်မိခြင်းက ဖိအားကို ဖြစ်စေသည်။ ထုထည်ကို လျှော့ချလျှင် တိုက်မိမှုများလာပြီး ဖိအား တိုးလာသည်။",
+     "exampleMm": "ဥပမာ - ဆေးထိုးပြွန်အဖျားပိတ်ပြီး ဖိလျှင် အတွင်းဖိအား တိုးလာသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဓာတ်ငွေ့အမှုန်များ လွတ်လပ်စွာ ရွေ့လျားသည်။",
+    "အပူပေးလျှင် အမှုန်များ ပိုမြန်မြန် ရွေ့သည်။",
+    "ထုထည်လျှော့လျှင် ဓာတ်ငွေ့ဖိအား တိုးလာသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Why can a gas be compressed easily?",
+    "options": [
+     "Its particles do not move",
+     "It has no mass",
+     "Its particles are large",
+     "There is lots of empty space between its particles"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) ဓာတ်ငွေ့အမှုန်များကြား နေရာလွတ် များစွာ ရှိသည်။ ၂) ထို့ကြောင့် ဖိသိပ်ရန် လွယ်ကူသည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-44",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "အခြေအနေပြောင်းလဲမှုနှင့် အပူချိန်မျဉ်း",
+   "titleEn": "Changes of State and Heating Curves",
+   "sections": [
+    {
+     "headingMm": "အရည်ပျော်ခြင်းနှင့် အေးခဲခြင်း",
+     "bodyMm": "အစိုင်အခဲကို အပူပေးလျှင် အရည်ပျော်မှတ်တွင် အပူချိန် ရပ်တန့်နေပြီး စွမ်းအင်သည် အမှုန်ဆွဲအားများ ခွဲရန် သုံးသည်။ အေးခဲခြင်းသည် ဆန့်ကျင်ဘက်ဖြစ်ပြီး စွမ်းအင် ထုတ်လွှတ်သည်။",
+     "exampleMm": "ဥပမာ - ရေခဲအရည်ပျော်နေစဉ် အပူချိန်သည် 0°C တွင် တည်ငြိမ်နေသည်။"
+    },
+    {
+     "headingMm": "ဆူပွက်ခြင်းနှင့် ငွေ့ပျံခြင်း",
+     "bodyMm": "ဆူပွက်ခြင်းသည် အရည်တစ်ခုလုံးတွင် ဖြစ်ပေါ်ပြီး ပုံသေအပူချိန်တွင် ဖြစ်သည်။ ငွေ့ပျံခြင်းသည် မျက်နှာပြင်တွင်သာ ဖြစ်ပေါ်ပြီး မည်သည့်အပူချိန်တွင်မဆို ဖြစ်နိုင်သည်။",
+     "exampleMm": "ဥပမာ - အဝတ်များ နေပူတွင် ခြောက်ခြင်းသည် ငွေ့ပျံခြင်း ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "Heating curve ဖတ်ခြင်း",
+     "bodyMm": "အပူချိန်မျဉ်းတွင် ပြားနေသောအပိုင်းများသည် အခြေအနေပြောင်းလဲမှုကို ပြသည်။ တက်နေသောအပိုင်းများတွင် အပူချိန် တိုးလာပြီး အမှုန်များ ပိုမြန်မြန် ရွေ့သည်။",
+     "exampleMm": "ဥပမာ - မျဉ်းပြားနှစ်ပိုင်းပါသော curve သည် အရည်ပျော်ခြင်းနှင့် ဆူပွက်ခြင်းကို ပြသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အခြေအနေပြောင်းချိန်တွင် အပူချိန် တည်ငြိမ်နေသည်။",
+    "ငွေ့ပျံခြင်းသည် မျက်နှာပြင်တွင် ဖြစ်ပေါ်သည်။",
+    "Curve ပြားပိုင်းသည် အခြေအနေပြောင်းလဲမှုကို ပြသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "On a heating curve, a flat section shows:",
+    "options": [
+     "A change of state at constant temperature",
+     "Cooling down",
+     "No energy being supplied",
+     "Temperature rising quickly"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) ပြားပိုင်းတွင် အပူချိန် မပြောင်းပါ။ ၂) စွမ်းအင်ကို အခြေအနေပြောင်းရန် သုံးနေသည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-45",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "သိပ်သည်းဆ (density)",
+   "titleEn": "Density",
+   "sections": [
+    {
+     "headingMm": "Density ဆိုသည်မှာ",
+     "bodyMm": "Density သည် ထုထည်တစ်ခုအတွင်း ထုထည်ပမာဏ မည်မျှရှိသည်ကို ပြသည်။ Density = mass ÷ volume ဟု တွက်ချက်ပြီး g/cm³ သို့မဟုတ် kg/m³ ဖြင့် တိုင်းတာသည်။",
+     "exampleMm": "ဥပမာ - သံတုံးသည် တူညီသောအရွယ်ရှိ သစ်သားထက် ပိုလေးသောကြောင့် density ပိုများသည်။"
+    },
+    {
+     "headingMm": "တွက်ချက်နည်း",
+     "bodyMm": "မမှန်ပုံသဏ္ဍာန်ရှိ အရာဝတ္ထု၏ ထုထည်ကို ရေထဲနှစ်ပြီး ရေပမာဏ တိုးလာမှုဖြင့် တိုင်းနိုင်သည်။ ထို့နောက် mass ကို volume ဖြင့် စား၍ density ရသည်။",
+     "exampleMm": "ဥပမာ - Mass 54 g၊ volume 20 cm³ ဆိုလျှင် density မှာ 54 ÷ 20 = 2.7 g/cm³ ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "ပေါ်ခြင်းနှင့် နစ်ခြင်း",
+     "bodyMm": "အရာဝတ္ထု၏ density သည် အရည်ထက် နည်းလျှင် ပေါ်ပြီး များလျှင် နစ်သည်။ သင်္ဘောသည် သံဖြင့်လုပ်သော်လည်း အတွင်းတွင် လေများစွာပါသောကြောင့် ပျမ်းမျှ density နည်းသည်။",
+     "exampleMm": "ဥပမာ - ရေခဲသည် ရေထက် density နည်းသောကြောင့် ပေါ်နေသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Density = mass ÷ volume ဖြစ်သည်။",
+    "ရေထဲနှစ်၍ ထုထည်ကို တိုင်းနိုင်သည်။",
+    "Density နည်းလျှင် ပေါ်ပြီး များလျှင် နစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "An object has mass 40 g and volume 8 cm³. Its density is:",
+    "options": [
+     "320 g/cm³",
+     "5 g/cm³",
+     "48 g/cm³",
+     "0.2 g/cm³"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) Density = mass ÷ volume ဖြစ်သည်။ ၂) 40 ÷ 8 = 5 g/cm³ ဖြစ်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-46",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "အမြန်နှုန်း တွက်ချက်ခြင်း",
+   "titleEn": "Calculating Speed",
+   "sections": [
+    {
+     "headingMm": "Speed ပုံသေနည်း",
+     "bodyMm": "Speed သည် အကွာအဝေးကို အချိန်ဖြင့် စားထားခြင်း ဖြစ်ပြီး speed = distance ÷ time ဟု ရေးသည်။ ယူနစ်များမှာ m/s သို့မဟုတ် km/h ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - 100 m ကို 20 s တွင် သွားလျှင် speed မှာ 100 ÷ 20 = 5 m/s ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "ပုံသေနည်း ပြန်စီခြင်း",
+     "bodyMm": "Distance ကို ရှာလိုလျှင် speed × time၊ time ကို ရှာလိုလျှင် distance ÷ speed ဟု ပြန်စီနိုင်သည်။ Triangle နည်းလမ်းဖြင့် ပုံသေနည်းသုံးမျိုးကို မှတ်မိနိုင်သည်။",
+     "exampleMm": "ဥပမာ - 60 km/h ဖြင့် 2.5 နာရီ သွားလျှင် အကွာအဝေးမှာ 150 km ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "ပျမ်းမျှနှင့် ချက်ချင်းအမြန်နှုန်း",
+     "bodyMm": "ခရီးတစ်ခုလုံး၏ ပျမ်းမျှ speed သည် စုစုပေါင်းအကွာအဝေးကို စုစုပေါင်းအချိန်ဖြင့် စားထားခြင်း ဖြစ်သည်။ ကားရှိ speedometer သည် ထိုအခိုက်၏ speed ကို ပြသည်။",
+     "exampleMm": "ဥပမာ - ရပ်နားချိန်ပါဝင်လျှင် ပျမ်းမျှ speed သည် ရွေ့နေချိန် speed ထက် နည်းသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Speed = distance ÷ time ဖြစ်သည်။",
+    "Distance = speed × time ဖြစ်သည်။",
+    "ပျမ်းမျှ speed တွင် ရပ်နားချိန်လည်း ပါဝင်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A cyclist travels 36 km in 2 hours. Her average speed is:",
+    "options": [
+     "0.5 km/h",
+     "72 km/h",
+     "18 km/h",
+     "38 km/h"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) Speed = distance ÷ time ဖြစ်သည်။ ၂) 36 ÷ 2 = 18 km/h ဖြစ်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-47",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "Distance-time graph",
+   "titleEn": "Distance-Time Graphs",
+   "sections": [
+    {
+     "headingMm": "မျဉ်းစောင်းမှု အဓိပ္ပာယ်",
+     "bodyMm": "Distance-time graph တွင် မျဉ်းစောင်းမှု (gradient) သည် speed ကို ကိုယ်စားပြုသည်။ မျဉ်းပိုစောင်းလေ speed ပိုမြန်လေ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - 10 s တွင် 50 m သွားသော မျဉ်း၏ gradient မှာ 5 m/s ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "မျဉ်းပြားနှင့် မျဉ်းကွေး",
+     "bodyMm": "မျဉ်းပြားနေလျှင် အရာဝတ္ထု ရပ်နေပြီး အကွာအဝေး မပြောင်းပါ။ မျဉ်းကွေးတက်သွားလျှင် အရှိန်မြင့်နေပြီး မျဉ်းကွေးပြားလာလျှင် အရှိန်ကျဆင်းနေသည်။",
+     "exampleMm": "ဥပမာ - ဘတ်စ်ကားရပ်နားချိန်တွင် graph မျဉ်းသည် ပြားနေသည်။"
+    },
+    {
+     "headingMm": "Graph မှ ဖတ်ခြင်း",
+     "bodyMm": "အချိန်တစ်ခုတွင် အကွာအဝေးကို ဖတ်ရန် x-axis မှ အပေါ်တက်ပြီး မျဉ်းနှင့်တွေ့သောနေရာမှ y-axis ကို ဖတ်ရသည်။ မျဉ်းနှစ်ခု ဆုံသောနေရာသည် အရာဝတ္ထုနှစ်ခု တွေ့ဆုံသောအချိန် ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - မျဉ်းနှစ်ခု 30 s တွင် ဆုံလျှင် ထိုအချိန်တွင် နှစ်ဦး တွေ့ဆုံကြသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Gradient သည် speed ဖြစ်သည်။",
+    "မျဉ်းပြားလျှင် ရပ်နေသည်။",
+    "မျဉ်းဆုံရာသည် တွေ့ဆုံချိန်ကို ပြသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "On a distance-time graph, a horizontal line means the object is:",
+    "options": [
+     "Moving backwards",
+     "Moving at top speed",
+     "Accelerating",
+     "Stationary"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) အကွာအဝေး မပြောင်းသောကြောင့် မျဉ်းပြားနေသည်။ ၂) ထို့ကြောင့် အရာဝတ္ထု ရပ်နေသည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-48",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "Velocity-time graph နှင့် acceleration",
+   "titleEn": "Velocity-Time Graphs and Acceleration",
+   "sections": [
+    {
+     "headingMm": "Acceleration တွက်ခြင်း",
+     "bodyMm": "Acceleration သည် velocity ပြောင်းလဲမှုကို အချိန်ဖြင့် စားထားခြင်း ဖြစ်သည်။ ယူနစ်မှာ m/s² ဖြစ်ပြီး အရှိန်ကျဆင်းခြင်းကို deceleration ဟု ခေါ်သည်။",
+     "exampleMm": "ဥပမာ - Velocity သည် 0 မှ 20 m/s သို့ 5 s တွင် တိုးလျှင် acceleration မှာ 4 m/s² ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "Graph gradient",
+     "bodyMm": "Velocity-time graph ၏ gradient သည် acceleration ကို ပြသည်။ မျဉ်းပြားနေလျှင် velocity တည်ငြိမ်ပြီး acceleration သုည ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - မျဉ်းအောက်ဆင်းနေလျှင် အရာဝတ္ထု နှေးကွေးလာနေသည်။"
+    },
+    {
+     "headingMm": "မျဉ်းအောက် ဧရိယာ",
+     "bodyMm": "Velocity-time graph မျဉ်းအောက်ရှိ ဧရိယာသည် သွားခဲ့သော အကွာအဝေးနှင့် တူညီသည်။ တြိဂံ သို့မဟုတ် ထောင့်မှန်စတုဂံ ဧရိယာပုံသေနည်းဖြင့် တွက်နိုင်သည်။",
+     "exampleMm": "ဥပမာ - 10 m/s ဖြင့် 6 s သွားလျှင် ဧရိယာမှာ 60 m ဖြစ်ပြီး အကွာအဝေးလည်း 60 m ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Acceleration = velocity ပြောင်းလဲမှု ÷ အချိန် ဖြစ်သည်။",
+    "Gradient သည် acceleration ဖြစ်သည်။",
+    "မျဉ်းအောက် ဧရိယာသည် အကွာအဝေး ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A car speeds up from 5 m/s to 25 m/s in 4 s. Its acceleration is:",
+    "options": [
+     "5 m/s²",
+     "6.25 m/s²",
+     "20 m/s²",
+     "80 m/s²"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) Velocity ပြောင်းလဲမှုမှာ 25 − 5 = 20 m/s ဖြစ်သည်။ ၂) 20 ÷ 4 = 5 m/s² ဖြစ်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-49",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "Newton ဥပဒေများ အသေးစိတ်",
+   "titleEn": "Newton's Laws in Detail",
+   "sections": [
+    {
+     "headingMm": "ပထမဥပဒေ - inertia",
+     "bodyMm": "Net force မရှိလျှင် ရပ်နေသောအရာသည် ရပ်နေမြဲ၊ ရွေ့နေသောအရာသည် တူညီသော speed နှင့် ဦးတည်ရာဖြင့် ဆက်ရွေ့နေမည်။ ဤဂုဏ်သတ္တိကို inertia ဟု ခေါ်ပြီး mass များလေ inertia များလေ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - ကားရုတ်တရက် ရပ်လျှင် ခရီးသည်များ ရှေ့သို့ ယိမ်းသွားခြင်းမှာ inertia ကြောင့် ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "ဒုတိယဥပဒေ - F = ma",
+     "bodyMm": "Acceleration သည် net force နှင့် တိုက်ရိုက်အချိုးကျပြီး mass နှင့် ပြောင်းပြန်အချိုးကျသည်။ Force ကို နှစ်ဆတိုးလျှင် acceleration နှစ်ဆဖြစ်ပြီး mass နှစ်ဆတိုးလျှင် acceleration ထက်ဝက် ဖြစ်သွားသည်။",
+     "exampleMm": "ဥပမာ - 10 N force က 2 kg အရာကို 5 m/s² ဖြင့် အရှိန်မြှင့်ပေးသည်။"
+    },
+    {
+     "headingMm": "တတိယဥပဒေ - အပြန်အလှန်",
+     "bodyMm": "Force တိုင်းတွင် တူညီပြီး ဆန့်ကျင်ဘက်ဖြစ်သော force တစ်ခု အမြဲရှိသည်။ ဤ force နှစ်ခုသည် အရာဝတ္ထုမတူညီသောအရာများပေါ်တွင် သက်ရောက်သည်။",
+     "exampleMm": "ဥပမာ - ဒုံးပျံသည် ဓာတ်ငွေ့ကို အောက်သို့ တွန်းထုတ်ပြီး ဓာတ်ငွေ့က ဒုံးကို အပေါ်သို့ ပြန်တွန်းသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Inertia သည် ရွေ့လျားမှုပြောင်းလဲမှုကို ခုခံသည်။",
+    "F = ma သည် ဒုတိယဥပဒေ ဖြစ်သည်။",
+    "Force များသည် အတွဲလိုက် ဖြစ်ပေါ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A rocket pushes exhaust gas downwards. The rocket moves up because:",
+    "options": [
+     "Gravity stops acting",
+     "The gas pushes back up on the rocket with an equal force",
+     "Air pressure lifts it",
+     "Its mass decreases to zero"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) တတိယဥပဒေအရ ဆန့်ကျင်ဘက် force တစ်ခု ရှိသည်။ ၂) ဓာတ်ငွေ့က ဒုံးကို အပေါ်သို့ ပြန်တွန်းသည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-50",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "Mass၊ အလေးချိန်နှင့် gravity",
+   "titleEn": "Mass, Weight and Gravity",
+   "sections": [
+    {
+     "headingMm": "Mass နှင့် weight ကွာခြားချက်",
+     "bodyMm": "Mass သည် ပစ္စည်းပမာဏဖြစ်ပြီး kilogram ဖြင့် တိုင်းကာ နေရာတိုင်းတွင် တူညီသည်။ Weight သည် gravity ကြောင့်ဖြစ်သော force ဖြစ်ပြီး newton ဖြင့် တိုင်းသည်။",
+     "exampleMm": "ဥပမာ - လပေါ်တွင် လူတစ်ဦး၏ mass မပြောင်းသော်လည်း weight လျော့နည်းသွားသည်။"
+    },
+    {
+     "headingMm": "Weight တွက်ခြင်း",
+     "bodyMm": "Weight = mass × gravitational field strength ဟု တွက်ပြီး ကမ္ဘာပေါ်တွင် 10 N/kg ခန့် ဖြစ်သည်။ လပေါ်တွင် 1.6 N/kg သာ ရှိသောကြောင့် weight ခြောက်ပုံတစ်ပုံခန့် ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - 60 kg လူတစ်ဦး၏ ကမ္ဘာပေါ် weight မှာ 60 × 10 = 600 N ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "Terminal velocity",
+     "bodyMm": "ကျဆင်းနေသောအရာသည် အရှိန်မြင့်လာသည်နှင့်အမျှ လေခုခံမှု တိုးလာသည်။ လေခုခံမှုသည် weight နှင့် တူညီလာသောအခါ speed တည်ငြိမ်သွားပြီး terminal velocity သို့ ရောက်သည်။",
+     "exampleMm": "ဥပမာ - လေထီးဖွင့်လျှင် လေခုခံမှုတိုးပြီး ကျဆင်းနှုန်း နှေးသွားသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Mass သည် kg၊ weight သည် N ဖြင့် တိုင်းသည်။",
+    "Weight = mass × 10 N/kg (ကမ္ဘာပေါ်) ဖြစ်သည်။",
+    "လေခုခံမှုနှင့် weight တူညီလျှင် terminal velocity ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A 5 kg bag on Earth (g = 10 N/kg) weighs:",
+    "options": [
+     "5 N",
+     "15 N",
+     "50 N",
+     "0.5 N"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) Weight = mass × g ဖြစ်သည်။ ၂) 5 × 10 = 50 N ဖြစ်သည်။"
+   },
+   "free": true
+  },
+  {
+   "id": "ged-sci-lesson-51",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "ရိုးရှင်းသောစက်များနှင့် lever",
+   "titleEn": "Simple Machines and Levers",
+   "sections": [
+    {
+     "headingMm": "Lever ၏ အခြေခံ",
+     "bodyMm": "Lever သည် fulcrum ဟုခေါ်သော အမှတ်တစ်ခုပတ်လည် လည်ပတ်သော တန်းတစ်ခု ဖြစ်သည်။ Fulcrum မှ အကွာအဝေး ဝေးလေ တွန်းအားသက်ရောက်မှု များလေ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - ဆော့စီးပုခက်နှင့် ကတ်ကြေးတို့သည် lever များ ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "Moment တွက်ခြင်း",
+     "bodyMm": "Moment သည် လည်ပတ်စေသော သက်ရောက်မှုဖြစ်ပြီး force × fulcrum မှ အကွာအဝေး ဟု တွက်သည်။ ယူနစ်မှာ newton-metre (Nm) ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - 20 N force ကို fulcrum မှ 0.5 m တွင် သက်ရောက်လျှင် moment မှာ 10 Nm ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "ဟန်ချက်ညီခြင်း",
+     "bodyMm": "Clockwise moment နှင့် anticlockwise moment တူညီသောအခါ lever သည် ဟန်ချက်ညီနေသည်။ လေးသောအရာကို fulcrum နှင့် နီးနီးထားလျှင် တွန်းအားနည်းနည်းဖြင့် မြှောက်နိုင်သည်။",
+     "exampleMm": "ဥပမာ - 100 N အရာကို 0.2 m တွင်ထားပြီး 25 N ကို 0.8 m တွင် သက်ရောက်လျှင် နှစ်ဖက်စလုံး 20 Nm ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Moment = force × အကွာအဝေး ဖြစ်သည်။",
+    "ဟန်ချက်ညီလျှင် moment နှစ်ဖက် တူညီသည်။",
+    "Lever ရှည်လေ အားနည်းနည်းဖြင့် မြှောက်နိုင်လေ ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A force of 30 N acts 2 m from a pivot. The moment is:",
+    "options": [
+     "28 Nm",
+     "15 Nm",
+     "32 Nm",
+     "60 Nm"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) Moment = force × အကွာအဝေး ဖြစ်သည်။ ၂) 30 × 2 = 60 Nm ဖြစ်သည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-52",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "အလုပ်နှင့် power",
+   "titleEn": "Work Done and Power",
+   "sections": [
+    {
+     "headingMm": "Work done ဆိုသည်မှာ",
+     "bodyMm": "Force တစ်ခုက အရာဝတ္ထုကို ရွေ့စေသောအခါ work done ဖြစ်ပေါ်သည်။ Work = force × distance ဟု တွက်ပြီး joule (J) ဖြင့် တိုင်းတာသည်။",
+     "exampleMm": "ဥပမာ - 50 N force ဖြင့် သေတ္တာကို 4 m တွန်းလျှင် work မှာ 200 J ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "Power တွက်ခြင်း",
+     "bodyMm": "Power သည် work ကို မည်မျှမြန်မြန် လုပ်သည်ကို ပြပြီး power = work ÷ time ဟု တွက်သည်။ ယူနစ်မှာ watt (W) ဖြစ်ပြီး 1 W သည် တစ်စက္ကန့်လျှင် 1 J ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - 600 J work ကို 3 s တွင် လုပ်လျှင် power မှာ 200 W ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "နေ့စဉ်ဘဝ ဥပမာများ",
+     "bodyMm": "လှေကားတက်ရာတွင် ခန္ဓာကိုယ်ကို gravity ဆန့်ကျင်၍ မြှောက်ရသောကြောင့် work လုပ်ရသည်။ တူညီသောအမြင့်ကို မြန်မြန်တက်လျှင် power ပိုလိုအပ်သည်။",
+     "exampleMm": "ဥပမာ - 600 N လူတစ်ဦး 3 m တက်လျှင် work မှာ 1,800 J ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Work = force × distance ဖြစ်သည်။",
+    "Power = work ÷ time ဖြစ်သည်။",
+    "မြန်မြန်လုပ်လေ power များလေ ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A motor does 1,000 J of work in 5 seconds. Its power is:",
+    "options": [
+     "200 W",
+     "995 W",
+     "50 W",
+     "5,000 W"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) Power = work ÷ time ဖြစ်သည်။ ၂) 1,000 ÷ 5 = 200 W ဖြစ်သည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-53",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "Kinetic နှင့် potential စွမ်းအင် တွက်ခြင်း",
+   "titleEn": "Kinetic and Potential Energy Calculations",
+   "sections": [
+    {
+     "headingMm": "Kinetic energy",
+     "bodyMm": "ရွေ့လျားနေသောအရာတွင် kinetic energy ရှိပြီး KE = ½ × mass × speed² ဟု တွက်သည်။ Speed နှစ်ဆတိုးလျှင် KE လေးဆ တိုးလာသည်။",
+     "exampleMm": "ဥပမာ - 2 kg ဘောလုံး 3 m/s ဖြင့် ရွေ့လျှင် KE မှာ ½ × 2 × 9 = 9 J ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "Gravitational potential energy",
+     "bodyMm": "အမြင့်တွင်ရှိသောအရာတွင် GPE ရှိပြီး GPE = mass × g × height ဟု တွက်သည်။ အရာကျဆင်းလာသောအခါ GPE သည် KE အဖြစ် ပြောင်းလဲသွားသည်။",
+     "exampleMm": "ဥပမာ - 5 kg အရာကို 2 m မြှောက်လျှင် GPE မှာ 5 × 10 × 2 = 100 J ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "စွမ်းအင် ထိန်းသိမ်းမှု",
+     "bodyMm": "Friction မရှိလျှင် စုစုပေါင်းစွမ်းအင် မပြောင်းလဲဘဲ ပုံစံသာ ပြောင်းလဲသည်။ လက်တွေ့တွင် စွမ်းအင်အချို့သည် အပူနှင့် အသံအဖြစ် ဆုံးရှုံးသွားသည်။",
+     "exampleMm": "ဥပမာ - လွှဲစီးပုခက်သည် အမြင့်ဆုံးနေရာတွင် GPE အများဆုံးနှင့် အနိမ့်ဆုံးနေရာတွင် KE အများဆုံး ရှိသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "KE = ½mv² ဖြစ်သည်။",
+    "GPE = mgh ဖြစ်သည်။",
+    "Speed နှစ်ဆတိုးလျှင် KE လေးဆ တိုးသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A 4 kg object is lifted 5 m (g = 10). Its GPE gain is:",
+    "options": [
+     "100 J",
+     "200 J",
+     "9 J",
+     "20 J"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) GPE = mass × g × height ဖြစ်သည်။ ၂) 4 × 10 × 5 = 200 J ဖြစ်သည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-54",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "အပူကူးပြောင်းနည်း သုံးမျိုး",
+   "titleEn": "Conduction, Convection and Radiation",
+   "sections": [
+    {
+     "headingMm": "Conduction",
+     "bodyMm": "အစိုင်အခဲများတွင် အမှုန်တုန်ခါမှုက အပူကို တစ်နေရာမှ တစ်နေရာ ကူးပြောင်းပေးသည်။ သတ္တုများသည် electron လွတ်လပ်များကြောင့် အပူကို အကောင်းဆုံး ကူးပြောင်းသည်။",
+     "exampleMm": "ဥပမာ - သတ္တုဇွန်းကို ဟင်းရည်ပူထဲ ထည့်လျှင် လက်ကိုင် ပူလာသည်။"
+    },
+    {
+     "headingMm": "Convection",
+     "bodyMm": "အရည်နှင့် ဓာတ်ငွေ့များတွင် ပူသောအပိုင်းသည် ပေါ့ပါးပြီး တက်သွားကာ အေးသောအပိုင်း ဆင်းလာသည်။ ဤစက်ဝန်းရွေ့လျားမှုကို convection current ဟု ခေါ်သည်။",
+     "exampleMm": "ဥပမာ - အခန်းအပူပေးစက်အနီးရှိ လေပူသည် တက်သွားပြီး အခန်းတစ်ခုလုံး ပူနွေးလာသည်။"
+    },
+    {
+     "headingMm": "Radiation",
+     "bodyMm": "Infrared radiation သည် လှိုင်းအဖြစ် ကူးပြောင်းပြီး ကြားခံနယ် မလိုအပ်ပါ။ အနက်ရောင်မျက်နှာပြင်များသည် radiation ကို ကောင်းစွာ စုပ်ယူပြီး ထုတ်လွှတ်သည်။",
+     "exampleMm": "ဥပမာ - နေ၏ အပူသည် အာကာသလွတ်ဟင်းလင်းကို ဖြတ်၍ radiation ဖြင့် ရောက်လာသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Conduction သည် အစိုင်အခဲတွင် ဖြစ်ပေါ်သည်။",
+    "Convection သည် အရည်/ဓာတ်ငွေ့တွင် ဖြစ်ပေါ်သည်။",
+    "Radiation သည် ကြားခံနယ် မလိုအပ်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "Heat from the Sun reaches Earth mainly by:",
+    "options": [
+     "Conduction through space",
+     "Convection currents in space",
+     "Radiation",
+     "Sound waves"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) အာကာသတွင် အမှုန်မရှိသောကြောင့် conduction/convection မဖြစ်နိုင်ပါ။ ၂) အပူသည် radiation ဖြင့် ရောက်လာသည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-55",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "စွမ်းအင် ထိရောက်မှု (efficiency)",
+   "titleEn": "Energy Efficiency",
+   "sections": [
+    {
+     "headingMm": "Efficiency ဆိုသည်မှာ",
+     "bodyMm": "စက်တိုင်းတွင် ထည့်သွင်းစွမ်းအင်၏ အချို့သာ အသုံးဝင်သောစွမ်းအင်အဖြစ် ပြောင်းလဲသည်။ Efficiency = အသုံးဝင်စွမ်းအင် ÷ ထည့်သွင်းစွမ်းအင် × 100% ဟု တွက်သည်။",
+     "exampleMm": "ဥပမာ - မီးလုံးဟောင်းများသည် စွမ်းအင်၏ 5% သာ အလင်းဖြစ်ပြီး ကျန်သည် အပူဖြစ်သွားသည်။"
+    },
+    {
+     "headingMm": "တွက်ချက်နည်း",
+     "bodyMm": "ပထမဦးစွာ အသုံးဝင်သော output ကို စုစုပေါင်း input ဖြင့် စားရသည်။ ရလဒ်ကို 100 ဖြင့် မြှောက်လျှင် ရာခိုင်နှုန်း ရသည်။",
+     "exampleMm": "ဥပမာ - Input 200 J မှ အသုံးဝင် 50 J ရလျှင် efficiency မှာ 25% ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "ထိရောက်မှု တိုးမြှင့်ခြင်း",
+     "bodyMm": "Friction လျှော့ချခြင်း၊ အပူကာကွယ်ခြင်းနှင့် LED မီးလုံးသုံးခြင်းတို့က ထိရောက်မှုကို တိုးစေသည်။ Efficiency မြင့်လေ လျှပ်စစ်ကုန်ကျစရိတ် နည်းလေ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - အိမ်နံရံတွင် insulation ထည့်လျှင် အပူဆုံးရှုံးမှု လျော့နည်းသွားသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Efficiency သည် အသုံးဝင်အချိုးကို ပြသည်။",
+    "ဆုံးရှုံးစွမ်းအင်အများစုသည် အပူ ဖြစ်သည်။",
+    "Insulation က ထိရောက်မှုကို တိုးစေသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A device takes in 400 J and gives out 100 J of useful energy. Its efficiency is:",
+    "options": [
+     "75%",
+     "400%",
+     "4%",
+     "25%"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) 100 ÷ 400 = 0.25 ဖြစ်သည်။ ၂) ရာခိုင်နှုန်းအဖြစ် 25% ဖြစ်သည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-56",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "လှိုင်းဂုဏ်သတ္တိများ",
+   "titleEn": "Wave Properties",
+   "sections": [
+    {
+     "headingMm": "လှိုင်းအမျိုးအစားများ",
+     "bodyMm": "Transverse လှိုင်းတွင် တုန်ခါမှုသည် လှိုင်းသွားရာနှင့် ထောင့်မှန်ကျပြီး အလင်းလှိုင်းသည် ဥပမာ ဖြစ်သည်။ Longitudinal လှိုင်းတွင် တုန်ခါမှုသည် လှိုင်းသွားရာနှင့် အပြိုင်ဖြစ်ပြီး အသံလှိုင်းသည် ဥပမာ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - ကြိုးကို လှုပ်ခါလျှင် transverse လှိုင်း ဖြစ်ပေါ်သည်။"
+    },
+    {
+     "headingMm": "Wavelength နှင့် frequency",
+     "bodyMm": "Wavelength (λ) သည် လှိုင်းထိပ်နှစ်ခုကြား အကွာအဝေးဖြစ်ပြီး metre ဖြင့် တိုင်းသည်။ Frequency (f) သည် တစ်စက္ကန့်အတွင်း လှိုင်းအရေအတွက်ဖြစ်ပြီး hertz (Hz) ဖြင့် တိုင်းသည်။",
+     "exampleMm": "ဥပမာ - တစ်စက္ကန့်တွင် လှိုင်း 10 ခု ဖြတ်သွားလျှင် frequency မှာ 10 Hz ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "လှိုင်းအမြန်နှုန်း ပုံသေနည်း",
+     "bodyMm": "Wave speed = frequency × wavelength ဟု တွက်သည်။ Frequency တိုးလျှင် speed တူညီသောအခါ wavelength လျော့နည်းသွားသည်။",
+     "exampleMm": "ဥပမာ - Frequency 5 Hz၊ wavelength 2 m ဆိုလျှင် speed မှာ 10 m/s ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Transverse နှင့် longitudinal ဟူ၍ လှိုင်းနှစ်မျိုး ရှိသည်။",
+    "Frequency ကို hertz ဖြင့် တိုင်းသည်။",
+    "Wave speed = f × λ ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A wave has frequency 4 Hz and wavelength 3 m. Its speed is:",
+    "options": [
+     "12 m/s",
+     "0.75 m/s",
+     "1.33 m/s",
+     "7 m/s"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) Speed = frequency × wavelength ဖြစ်သည်။ ၂) 4 × 3 = 12 m/s ဖြစ်သည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-57",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "အသံလှိုင်းနှင့် ပဲ့တင်သံ",
+   "titleEn": "Sound Waves and Echoes",
+   "sections": [
+    {
+     "headingMm": "အသံ ဖြစ်ပေါ်ပုံ",
+     "bodyMm": "တုန်ခါနေသောအရာများသည် ပတ်ဝန်းကျင်လေတွင် ဖိသိပ်မှုနှင့် ကျဲပါးမှုများ ဖြစ်ပေါ်စေသည်။ အသံသည် ကြားခံနယ်လိုအပ်ပြီး အာကာသလွတ်ဟင်းလင်းတွင် မသွားနိုင်ပါ။",
+     "exampleMm": "ဥပမာ - ဂစ်တာကြိုးတုန်ခါသောအခါ အသံ ထွက်ပေါ်လာသည်။"
+    },
+    {
+     "headingMm": "အသံအမြန်နှုန်း",
+     "bodyMm": "အသံသည် လေထဲတွင် 340 m/s ခန့်၊ ရေထဲတွင် ပိုမြန်ပြီး အစိုင်အခဲတွင် အမြန်ဆုံး သွားသည်။ အလင်းသည် အသံထက် အဆများစွာ မြန်သောကြောင့် လျှပ်စီးကို မိုးခြိမ်းသံမတိုင်မီ မြင်ရသည်။",
+     "exampleMm": "ဥပမာ - လျှပ်စီးမြင်ပြီး 3 စက္ကန့်ကြာမှ မိုးခြိမ်းသံကြားလျှင် မိုးကြိုးသည် 1 km ခန့် ဝေးသည်။"
+    },
+    {
+     "headingMm": "ပဲ့တင်သံ အသုံးချမှု",
+     "bodyMm": "အသံလှိုင်း ပြန်ဟပ်လာခြင်းကို echo ဟု ခေါ်ပြီး အကွာအဝေး တိုင်းရန် သုံးနိုင်သည်။ Ultrasound ကို ဆေးဘက်တွင် သန္ဓေသားပုံရိပ်နှင့် ပင်လယ်အနက် တိုင်းခြင်းတို့တွင် သုံးသည်။",
+     "exampleMm": "ဥပမာ - လင်းနို့များသည် echo ကို သုံး၍ အမှောင်ထဲတွင် လမ်းရှာသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အသံသည် ကြားခံနယ် လိုအပ်သည်။",
+    "လေထဲတွင် အသံအမြန်နှုန်းမှာ 340 m/s ခန့် ဖြစ်သည်။",
+    "Echo ဖြင့် အကွာအဝေး တိုင်းနိုင်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Why can sound not travel through space?",
+    "options": [
+     "Space is too cold",
+     "There are no particles to vibrate",
+     "Sound is too slow",
+     "Gravity stops it"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) အသံသည် အမှုန်တုန်ခါမှုဖြင့် သွားသည်။ ၂) အာကာသတွင် အမှုန်မရှိသောကြောင့် အသံ မသွားနိုင်ပါ။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-58",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "အလင်း ပြန်ဟပ်မှုနှင့် ကျိုးဝင်မှု",
+   "titleEn": "Reflection and Refraction of Light",
+   "sections": [
+    {
+     "headingMm": "ပြန်ဟပ်မှု စည်းမျဉ်း",
+     "bodyMm": "အလင်းသည် မျက်နှာပြင်မှ ပြန်ဟပ်သောအခါ ဝင်လာသောထောင့်နှင့် ပြန်ထွက်သောထောင့် တူညီသည်။ ချောမွေ့သောမျက်နှာပြင်သည် ကြည်လင်သောပုံရိပ် ပေးပြီး ကြမ်းသောမျက်နှာပြင်သည် အလင်းကို ပြန့်ကျဲစေသည်။",
+     "exampleMm": "ဥပမာ - မှန်တွင် ကြည့်သောအခါ ပုံရိပ်သည် မှန်နောက်တွင် တူညီသောအကွာအဝေးတွင် ရှိသကဲ့သို့ မြင်ရသည်။"
+    },
+    {
+     "headingMm": "ကျိုးဝင်မှု (refraction)",
+     "bodyMm": "အလင်းသည် ကြားခံနယ်တစ်ခုမှ အခြားတစ်ခုသို့ ဝင်သောအခါ အမြန်နှုန်း ပြောင်းလဲပြီး ဦးတည်ရာ ကွေးသွားသည်။ ရေထဲရှိ တုတ်သည် ကွေးနေသကဲ့သို့ မြင်ရခြင်းမှာ refraction ကြောင့် ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - ရေကန်သည် အမှန်ထက် တိမ်သကဲ့သို့ မြင်ရသည်။"
+    },
+    {
+     "headingMm": "အရောင်နှင့် prism",
+     "bodyMm": "အဖြူရောင်အလင်းသည် အရောင်ခုနစ်မျိုး ပေါင်းစပ်ထားခြင်း ဖြစ်သည်။ Prism သည် အရောင်တစ်ခုစီကို မတူညီစွာ ကွေးစေပြီး သက်တံရောင်စဉ် ဖြစ်ပေါ်စေသည်။",
+     "exampleMm": "ဥပမာ - မိုးစက်များသည် prism ကဲ့သို့ လုပ်ဆောင်ပြီး သက်တံ ဖြစ်ပေါ်စေသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဝင်ထောင့်နှင့် ပြန်ထောင့် တူညီသည်။",
+    "Refraction သည် အမြန်နှုန်းပြောင်းလဲမှုကြောင့် ဖြစ်သည်။",
+    "အဖြူရောင်အလင်းတွင် အရောင်ခုနစ်မျိုး ပါဝင်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A straw in water looks bent because light:",
+    "options": [
+     "Turns into sound",
+     "Reflects off the straw",
+     "Changes speed and direction entering water",
+     "Stops at the surface"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) အလင်းသည် ရေထဲဝင်သောအခါ နှေးသွားသည်။ ၂) ဦးတည်ရာ ကွေးသွားသောကြောင့် တုတ် ကွေးနေသကဲ့သို့ မြင်ရသည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-59",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "Electromagnetic ရောင်စဉ်",
+   "titleEn": "The Electromagnetic Spectrum",
+   "sections": [
+    {
+     "headingMm": "ရောင်စဉ် အစီအစဉ်",
+     "bodyMm": "Electromagnetic လှိုင်းများသည် wavelength ရှည်ရာမှ တိုရာသို့ radio၊ microwave၊ infrared၊ အလင်း၊ ultraviolet၊ X-ray၊ gamma ray ဟု စီစဉ်ထားသည်။ Wavelength တိုလေ frequency မြင့်လေ စွမ်းအင် များလေ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - မြင်ရသောအလင်းသည် ရောင်စဉ်၏ အလယ်ပိုင်း ကျဉ်းကျဉ်းလေးသာ ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "အသုံးချမှုများ",
+     "bodyMm": "Radio လှိုင်းကို ဆက်သွယ်ရေး၊ microwave ကို ချက်ပြုတ်ခြင်းနှင့် ဖုန်း၊ infrared ကို remote control တို့တွင် သုံးသည်။ X-ray ကို အရိုးပုံရိပ်နှင့် gamma ray ကို ကင်ဆာကုသမှုတွင် သုံးသည်။",
+     "exampleMm": "ဥပမာ - လေဆိပ်လုံခြုံရေးစစ်ဆေးမှုတွင် X-ray ကို အသုံးပြုသည်။"
+    },
+    {
+     "headingMm": "အန္တရာယ်များ",
+     "bodyMm": "Ultraviolet သည် အရေပြားလောင်ခြင်းနှင့် အရေပြားကင်ဆာ ဖြစ်စေနိုင်သည်။ X-ray နှင့် gamma ray များသည် ဆဲလ်များကို ပျက်စီးစေနိုင်သောကြောင့် ထိတွေ့မှုကို ကန့်သတ်ရသည်။",
+     "exampleMm": "ဥပမာ - နေရောင်ကာခရင်မ်သည် ultraviolet မှ ကာကွယ်ပေးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Wavelength တိုလေ စွမ်းအင် များလေ ဖြစ်သည်။",
+    "လှိုင်းအမျိုးအစားတိုင်းတွင် သီးခြားအသုံးချမှု ရှိသည်။",
+    "UV၊ X-ray၊ gamma တို့သည် ဆဲလ်ကို ထိခိုက်စေနိုင်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which electromagnetic wave has the shortest wavelength?",
+    "options": [
+     "Radio waves",
+     "Infrared",
+     "Visible light",
+     "Gamma rays"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) ရောင်စဉ်တွင် gamma ray သည် အစွန်းဆုံး ဖြစ်သည်။ ၂) ၎င်း၏ wavelength အတိုဆုံးနှင့် စွမ်းအင် အများဆုံး ဖြစ်သည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-60",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "တည်ငြိမ်လျှပ်စစ် (static electricity)",
+   "titleEn": "Static Electricity",
+   "sections": [
+    {
+     "headingMm": "အားသွင်းခြင်း",
+     "bodyMm": "ပစ္စည်းနှစ်ခုကို ပွတ်တိုက်သောအခါ electron များသည် တစ်ခုမှ အခြားတစ်ခုသို့ ကူးပြောင်းသွားသည်။ Electron ဆုံးရှုံးသောအရာသည် အပေါင်းအား၊ ရရှိသောအရာသည် အနှုတ်အား ဖြစ်လာသည်။",
+     "exampleMm": "ဥပမာ - ပူဖောင်းကို ဆံပင်နှင့် ပွတ်လျှင် ပူဖောင်းသည် နံရံတွင် ကပ်နေသည်။"
+    },
+    {
+     "headingMm": "ဆွဲခြင်းနှင့် တွန်းခြင်း",
+     "bodyMm": "တူညီသောအားများသည် တွန်းကန်ပြီး ဆန့်ကျင်ဘက်အားများသည် ဆွဲငင်သည်။ အားသွင်းထားသောအရာသည် အားမသွင်းထားသော အပေါ့စားအရာများကို ဆွဲငင်နိုင်သည်။",
+     "exampleMm": "ဥပမာ - ပလတ်စတစ်ပေတံကို ပွတ်ပြီး စက္ကူစငယ်များကို ဆွဲယူနိုင်သည်။"
+    },
+    {
+     "headingMm": "လျှပ်စီးနှင့် ဘေးကင်းမှု",
+     "bodyMm": "တိမ်များတွင် အားများစွာ စုပုံလာသောအခါ လျှပ်စီးအဖြစ် ရုတ်တရက် ထုတ်လွှတ်သည်။ လောင်စာဆီဖြည့်ချိန်တွင် static spark သည် မီးလောင်မှု ဖြစ်စေနိုင်သောကြောင့် သတိထားရသည်။",
+     "exampleMm": "ဥပမာ - မိုးကြိုးလွှဲတံများသည် အဆောက်အအုံများကို လျှပ်စီးမှ ကာကွယ်ပေးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ပွတ်တိုက်ခြင်းက electron ကူးပြောင်းစေသည်။",
+    "တူညီသောအားများ တွန်းကန်သည်။",
+    "Static spark သည် မီးလောင်မှု ဖြစ်စေနိုင်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Two positively charged balloons brought together will:",
+    "options": [
+     "Repel each other",
+     "Stick together",
+     "Lose their charge",
+     "Attract each other"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) တူညီသောအားများသည် တွန်းကန်သည်။ ၂) နှစ်ခုစလုံး အပေါင်းအားဖြစ်သောကြောင့် ကွာထွက်သွားမည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-61",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "Series နှင့် parallel ပတ်လမ်းများ",
+   "titleEn": "Series and Parallel Circuits",
+   "sections": [
+    {
+     "headingMm": "Series ပတ်လမ်း",
+     "bodyMm": "Series ပတ်လမ်းတွင် အစိတ်အပိုင်းများ တစ်ခုပြီးတစ်ခု ဆက်ထားပြီး current သည် နေရာတိုင်းတွင် တူညီသည်။ မီးလုံးများစွာ ထည့်လျှင် resistance တိုးပြီး မီးများ မှိန်သွားသည်။",
+     "exampleMm": "ဥပမာ - Series ဆက်ထားသော မီးလုံးတစ်လုံး ပျက်လျှင် ပတ်လမ်းပြတ်ပြီး အားလုံး ငြိမ်းသွားသည်။"
+    },
+    {
+     "headingMm": "Parallel ပတ်လမ်း",
+     "bodyMm": "Parallel ပတ်လမ်းတွင် လမ်းကြောင်းခွဲများ ရှိပြီး ခွဲတစ်ခုစီတွင် voltage တူညီသည်။ မီးလုံးတစ်လုံး ပျက်သော်လည်း ကျန်ခွဲများတွင် current ဆက်စီးနေသည်။",
+     "exampleMm": "ဥပမာ - အိမ်သုံးမီးများကို parallel ဆက်ထားသောကြောင့် သီးခြားစီ ဖွင့်ပိတ်နိုင်သည်။"
+    },
+    {
+     "headingMm": "Ammeter နှင့် voltmeter",
+     "bodyMm": "Ammeter ကို current တိုင်းရန် series ဆက်ရပြီး voltmeter ကို voltage တိုင်းရန် အစိတ်အပိုင်းနှင့် parallel ဆက်ရသည်။ ဤနှစ်ခုကို မှားဆက်လျှင် ပတ်လမ်း ပျက်စီးနိုင်သည်။",
+     "exampleMm": "ဥပမာ - မီးလုံးဖြတ် current ကို တိုင်းရန် ammeter ကို မီးလုံးနှင့် တန်းဆက်ရသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Series တွင် current တူညီသည်။",
+    "Parallel တွင် voltage တူညီသည်။",
+    "Ammeter ကို series၊ voltmeter ကို parallel ဆက်ရသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "In a parallel circuit, if one bulb breaks, the others:",
+    "options": [
+     "All go out",
+     "Stay lit",
+     "Get dimmer only",
+     "Explode"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) ခွဲတစ်ခုစီတွင် သီးခြားလမ်းကြောင်း ရှိသည်။ ၂) တစ်ခွဲပြတ်သော်လည်း ကျန်ခွဲများ ဆက်လင်းနေသည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-62",
+   "subjectId": "ged-science",
+   "chapterId": "sci-physical",
+   "titleMm": "သံလိုက်နှင့် electromagnet",
+   "titleEn": "Magnetism and Electromagnets",
+   "sections": [
+    {
+     "headingMm": "သံလိုက်၏ ဂုဏ်သတ္တိ",
+     "bodyMm": "သံလိုက်တွင် မြောက်ဝင်ရိုးနှင့် တောင်ဝင်ရိုး ရှိပြီး တူညီသောဝင်ရိုးများ တွန်းကန်၊ ဆန့်ကျင်ဘက်ဝင်ရိုးများ ဆွဲငင်သည်။ သံ၊ နီကယ်နှင့် ကိုဘော့တို့ကို သံလိုက်က ဆွဲငင်သည်။",
+     "exampleMm": "ဥပမာ - သံလိုက်အိမ်မြှောင်သည် ကမ္ဘာ့သံလိုက်စက်ကွင်းကြောင့် မြောက်ဘက်ကို ညွှန်ပြသည်။"
+    },
+    {
+     "headingMm": "Electromagnet ပြုလုပ်ခြင်း",
+     "bodyMm": "ဝါယာကြိုးခွေထဲတွင် current စီးသောအခါ သံလိုက်စက်ကွင်း ဖြစ်ပေါ်သည်။ သံအူတိုင်ထည့်ခြင်း၊ ခွေအရေအတွက်တိုးခြင်းနှင့် current တိုးခြင်းတို့က electromagnet ကို ပိုအားကောင်းစေသည်။",
+     "exampleMm": "ဥပမာ - သံတိုသံစရွေး ကရိန်းများသည် electromagnet ကို သုံး၍ ကားအဟောင်းများ မြှောက်သည်။"
+    },
+    {
+     "headingMm": "မော်တာနှင့် generator",
+     "bodyMm": "Current စီးနေသော ဝါယာကြိုးကို သံလိုက်စက်ကွင်းထဲ ထည့်လျှင် force တစ်ခု သက်ရောက်ပြီး မော်တာ လည်ပတ်သည်။ ဆန့်ကျင်ဘက်အားဖြင့် ခွေကို သံလိုက်စက်ကွင်းထဲတွင် လှည့်လျှင် လျှပ်စစ် ဖြစ်ပေါ်ပြီး generator ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - စက်ဘီးဒိုင်နမိုသည် ဘီးလည်သောအခါ မီးလင်းစေသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဆန့်ကျင်ဘက်ဝင်ရိုးများ ဆွဲငင်သည်။",
+    "ခွေများလေ electromagnet အားကောင်းလေ ဖြစ်သည်။",
+    "Generator သည် ရွေ့လျားမှုကို လျှပ်စစ်အဖြစ် ပြောင်းသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "How can an electromagnet be made stronger?",
+    "options": [
+     "Use fewer coils",
+     "Reduce the current",
+     "Add more coils and increase current",
+     "Remove the iron core"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) ခွေအရေအတွက်နှင့် current တိုးလျှင် စက်ကွင်း အားကောင်းလာသည်။ ၂) သံအူတိုင်ကလည်း အားတိုးစေသည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-63",
+   "subjectId": "ged-science",
+   "chapterId": "sci-earth",
+   "titleMm": "ကျောက်သံသရာ",
+   "titleEn": "The Rock Cycle",
+   "sections": [
+    {
+     "headingMm": "သံသရာ လည်ပတ်ပုံ",
+     "bodyMm": "ကျောက်များသည် အချိန်ကြာလာသည်နှင့်အမျှ အမျိုးအစားတစ်မျိုးမှ အခြားတစ်မျိုးသို့ ပြောင်းလဲနိုင်သည်။ အရည်ပျော်ကျောက် အေးခဲလျှင် igneous၊ အနည်များ ဖိသိပ်လျှင် sedimentary၊ အပူနှင့် ဖိအားရလျှင် metamorphic ဖြစ်လာသည်။",
+     "exampleMm": "ဥပမာ - ထုံးကျောက်ကို အပူနှင့် ဖိအားပေးလျှင် စကျင်ကျောက် (marble) ဖြစ်လာသည်။"
+    },
+    {
+     "headingMm": "ဖြစ်စဉ်များ၏ အချိန်ကာလ",
+     "bodyMm": "ကျောက်သံသရာသည် နှစ်သန်းပေါင်းများစွာ ကြာမြင့်သော နှေးကွေးသည့် ဖြစ်စဉ် ဖြစ်သည်။ မီးတောင်ပေါက်ကွဲမှုကဲ့သို့ အချို့အဆင့်များသည် မြန်ဆန်စွာ ဖြစ်ပေါ်နိုင်သည်။",
+     "exampleMm": "ဥပမာ - ချော်ရည်သည် ရက်အနည်းငယ်အတွင်း အေးခဲပြီး ကျောက်ဖြစ်လာနိုင်သည်။"
+    },
+    {
+     "headingMm": "ကျောက်အရွယ်အစား",
+     "bodyMm": "Igneous ကျောက်ရှိ crystal အရွယ်သည် အေးခဲမှုအမြန်နှုန်းကို ပြသည်။ နှေးကွေးစွာ အေးခဲလျှင် crystal ကြီးပြီး မြန်မြန်အေးခဲလျှင် crystal သေးသည်။",
+     "exampleMm": "ဥပမာ - Granite တွင် crystal ကြီးများပါပြီး basalt တွင် crystal သေးငယ်များ ပါဝင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ကျောက်အမျိုးအစားများ အပြန်အလှန် ပြောင်းလဲနိုင်သည်။",
+    "အပူနှင့် ဖိအားက metamorphic ကျောက် ဖြစ်စေသည်။",
+    "Crystal အရွယ်သည် အေးခဲမှုနှုန်းကို ပြသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Limestone changed by heat and pressure becomes:",
+    "options": [
+     "Sandstone",
+     "Granite",
+     "Basalt",
+     "Marble"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) ထုံးကျောက်သည် sedimentary ကျောက် ဖြစ်သည်။ ၂) အပူနှင့် ဖိအားကြောင့် စကျင်ကျောက် ဖြစ်လာသည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-64",
+   "subjectId": "ged-science",
+   "chapterId": "sci-earth",
+   "titleMm": "Weathering နှင့် erosion",
+   "titleEn": "Weathering and Erosion",
+   "sections": [
+    {
+     "headingMm": "Weathering အမျိုးအစားများ",
+     "bodyMm": "Weathering သည် ကျောက်များ နေရာတွင်ပင် ကွဲအက်ပြိုကွဲခြင်း ဖြစ်သည်။ ရေခဲခြင်းနှင့် အပူချိန်ပြောင်းလဲမှုတို့သည် physical weathering ဖြစ်ပြီး အက်ဆစ်မိုးသည် chemical weathering ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - ကျောက်အက်ကြောင်းထဲ ရေဝင်ပြီး အေးခဲလျှင် ကျောက် ကွဲထွက်သွားသည်။"
+    },
+    {
+     "headingMm": "Erosion နှင့် သယ်ဆောင်မှု",
+     "bodyMm": "Erosion သည် ကွဲထွက်သောအပိုင်းများကို ရေ၊ လေ သို့မဟုတ် ရေခဲမြစ်ဖြင့် သယ်ဆောင်သွားခြင်း ဖြစ်သည်။ မြစ်များသည် အနည်များကို ပင်လယ်ဆီသို့ သယ်ဆောင်သွားသည်။",
+     "exampleMm": "ဥပမာ - ဧရာဝတီမြစ်သည် မြေဆီလွှာများကို မြစ်ဝကျွန်းပေါ်သို့ သယ်ဆောင်ပေးသည်။"
+    },
+    {
+     "headingMm": "Deposition",
+     "bodyMm": "ရေ သို့မဟုတ် လေအမြန်နှုန်း ကျဆင်းသောအခါ အနည်များ ကျဆင်းစုပုံလာသည်။ အနည်အလွှာများ အချိန်ကြာလာသည်နှင့်အမျှ ဖိသိပ်ပြီး sedimentary ကျောက် ဖြစ်လာသည်။",
+     "exampleMm": "ဥပမာ - မြစ်ကမ်းပါးတွင် ရေစီးနှေးသောနေရာ၌ သဲများ စုပုံလာသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Weathering က ကျောက်ကို ကွဲစေသည်။",
+    "Erosion က အပိုင်းများကို သယ်ဆောင်သည်။",
+    "Deposition က အနည်များ စုပုံစေသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A river drops sand where it slows down. This process is:",
+    "options": [
+     "Deposition",
+     "Melting",
+     "Evaporation",
+     "Weathering"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) အမြန်နှုန်းကျလျှင် အနည်များ ကျဆင်းလာသည်။ ၂) ဤဖြစ်စဉ်ကို deposition ဟု ခေါ်သည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-65",
+   "subjectId": "ged-science",
+   "chapterId": "sci-earth",
+   "titleMm": "Fossil နှင့် ဘူမိအချိန်ကာလ",
+   "titleEn": "Fossils and Geological Time",
+   "sections": [
+    {
+     "headingMm": "Fossil ဖြစ်ပေါ်ပုံ",
+     "bodyMm": "သက်ရှိသေဆုံးပြီးနောက် အနည်များဖြင့် အမြန်ဖုံးအုပ်ခံရလျှင် fossil ဖြစ်လာနိုင်သည်။ မာကျောသောအပိုင်းများသည် သတ္တုဓာတ်များဖြင့် အစားထိုးခံရပြီး ကျောက်အဖြစ် ထိန်းသိမ်းထားသည်။",
+     "exampleMm": "ဥပမာ - ပင်လယ်ခရုခွံများသည် ထုံးကျောက်ထဲတွင် fossil အဖြစ် တွေ့ရတတ်သည်။"
+    },
+    {
+     "headingMm": "ကျောက်လွှာ အသက်ခန့်မှန်းခြင်း",
+     "bodyMm": "Sedimentary ကျောက်လွှာများတွင် အောက်လွှာသည် အပေါ်လွှာထက် ရှေးကျသည်။ Index fossil များသည် ကာလတိုအတွင်းသာ နေထိုင်ခဲ့သော မျိုးစိတ်များဖြစ်ပြီး ကျောက်အသက်ကို ခန့်မှန်းရန် ကူညီသည်။",
+     "exampleMm": "ဥပမာ - Trilobite fossil တွေ့လျှင် ကျောက်သည် နှစ်သန်းပေါင်း ၅၀၀ ကျော် ရှေးကျကြောင်း သိနိုင်သည်။"
+    },
+    {
+     "headingMm": "မျိုးသုဉ်းမှု အကြီးစားများ",
+     "bodyMm": "ကမ္ဘာ့သမိုင်းတွင် မျိုးစိတ်အများစု ရုတ်တရက် ပျောက်ကွယ်သွားသော အဖြစ်အပျက်များ ရှိခဲ့သည်။ ဒိုင်နိုဆောများ ပျောက်ကွယ်ခြင်းသည် ဥက္ကာခဲကြီး တိုက်မိခြင်းနှင့် ဆက်နွယ်သည်ဟု ယူဆရသည်။",
+     "exampleMm": "ဥပမာ - ဒိုင်နိုဆောများ လွန်ခဲ့သော နှစ်သန်း ၆၆ ခန့်က ပျောက်ကွယ်သွားခဲ့သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Fossil သည် အနည်ဖုံးအုပ်မှုမှ ဖြစ်ပေါ်သည်။",
+    "အောက်ကျောက်လွှာသည် ပိုရှေးကျသည်။",
+    "Index fossil က အသက်ခန့်မှန်းရန် ကူညီသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "In undisturbed rock layers, the oldest layer is:",
+    "options": [
+     "In the middle",
+     "At the bottom",
+     "The thinnest one",
+     "At the top"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) အနည်အလွှာများသည် တစ်ခုပေါ်တစ်ခု စုပုံလာသည်။ ၂) အောက်ဆုံးလွှာသည် ပထမဦးဆုံး ဖြစ်ပေါ်ခဲ့သည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-66",
+   "subjectId": "ged-science",
+   "chapterId": "sci-earth",
+   "titleMm": "Plate နယ်နိမိတ် အမျိုးအစားများ",
+   "titleEn": "Types of Plate Boundaries",
+   "sections": [
+    {
+     "headingMm": "ကွာထွက်သော နယ်နိမိတ်",
+     "bodyMm": "Plate နှစ်ခု ကွာထွက်သောနေရာတွင် အရည်ပျော်ကျောက် တက်လာပြီး crust အသစ် ဖြစ်ပေါ်သည်။ ပင်လယ်အောက်တွင် mid-ocean ridge များ ဖြစ်ပေါ်လာသည်။",
+     "exampleMm": "ဥပမာ - အတ္တလန္တိတ်ပင်လယ်သည် နှစ်စဉ် စင်တီမီတာအနည်းငယ် ကျယ်လာနေသည်။"
+    },
+    {
+     "headingMm": "တိုက်မိသော နယ်နိမိတ်",
+     "bodyMm": "ပင်လယ် plate သည် ကုန်း plate အောက်သို့ နစ်ဝင်သောအခါ မီးတောင်များနှင့် ငလျင်များ ဖြစ်ပေါ်သည်။ ကုန်း plate နှစ်ခု တိုက်မိလျှင် တောင်တန်းကြီးများ ဖြစ်ပေါ်လာသည်။",
+     "exampleMm": "ဥပမာ - အိန္ဒိယ plate နှင့် ယူရေးရှား plate တိုက်မိ၍ ဟိမဝန္တာ ဖြစ်လာသည်။"
+    },
+    {
+     "headingMm": "ပွတ်တိုက်ဖြတ်သန်းသော နယ်နိမိတ်",
+     "bodyMm": "Plate များသည် ဘေးတိုက်ပွတ်တိုက်၍ ဖြတ်သန်းသောအခါ ဖိအားစုပုံလာပြီး ရုတ်တရက် လွတ်ထွက်လျှင် ငလျင် ဖြစ်ပေါ်သည်။ ဤနယ်နိမိတ်တွင် မီးတောင်များ မဖြစ်ပေါ်တတ်ပါ။",
+     "exampleMm": "ဥပမာ - ကယ်လီဖိုးနီးယားရှိ San Andreas fault သည် ဤအမျိုးအစား ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ကွာထွက်နယ်နိမိတ်တွင် crust အသစ် ဖြစ်ပေါ်သည်။",
+    "နစ်ဝင်ခြင်းက မီးတောင်နှင့် ငလျင် ဖြစ်စေသည်။",
+    "ပွတ်တိုက်နယ်နိမိတ်တွင် ငလျင် ဖြစ်ပေါ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "New ocean crust forms where plates:",
+    "options": [
+     "Stop moving",
+     "Collide head-on",
+     "Move apart",
+     "Slide past each other"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) Plate များ ကွာထွက်သောအခါ အရည်ပျော်ကျောက် တက်လာသည်။ ၂) အေးခဲပြီး crust အသစ် ဖြစ်လာသည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-67",
+   "subjectId": "ged-science",
+   "chapterId": "sci-earth",
+   "titleMm": "ငလျင်နှင့် seismic လှိုင်းများ",
+   "titleEn": "Earthquakes and Seismic Waves",
+   "sections": [
+    {
+     "headingMm": "ငလျင် ဖြစ်ပေါ်ပုံ",
+     "bodyMm": "ကျောက်များတွင် ဖိအားစုပုံလာပြီး ခံနိုင်ရည်ထက် ကျော်လွန်သောအခါ ရုတ်တရက် ကွဲထွက်သွားသည်။ ထုတ်လွှတ်လိုက်သော စွမ်းအင်သည် seismic လှိုင်းများအဖြစ် ပျံ့နှံ့သွားသည်။",
+     "exampleMm": "ဥပမာ - ငလျင်ဗဟိုချက်အပေါ်တည့်တည့် မြေပြင်နေရာကို epicentre ဟု ခေါ်သည်။"
+    },
+    {
+     "headingMm": "လှိုင်းအမျိုးအစားများ",
+     "bodyMm": "P လှိုင်းများသည် အမြန်ဆုံးဖြစ်ပြီး အစိုင်အခဲနှင့် အရည်နှစ်မျိုးလုံးကို ဖြတ်နိုင်သည်။ S လှိုင်းများသည် နှေးပြီး အစိုင်အခဲကိုသာ ဖြတ်နိုင်သောကြောင့် ကမ္ဘာ့အပြင် core သည် အရည်ဖြစ်ကြောင်း သိနိုင်သည်။",
+     "exampleMm": "ဥပမာ - P လှိုင်းရောက်ပြီး S လှိုင်းနောက်ကျရောက်ခြင်းဖြင့် ငလျင်အကွာအဝေးကို တွက်နိုင်သည်။"
+    },
+    {
+     "headingMm": "ပြင်းအား တိုင်းတာခြင်း",
+     "bodyMm": "Richter စကေးတွင် တစ်မှတ်တိုးခြင်းသည် လှုပ်ခါမှု ဆယ်ဆ တိုးခြင်းကို ဆိုလိုသည်။ ပြင်းအား 7 ငလျင်သည် ပြင်းအား 6 ထက် စွမ်းအင် အဆသုံးဆယ်ခန့် ပိုထုတ်လွှတ်သည်။",
+     "exampleMm": "ဥပမာ - ပြင်းအား 8 ငလျင်သည် ပြင်းအား 6 ထက် လှုပ်ခါမှု အဆ ၁၀၀ ပိုများသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဖိအားရုတ်တရက် လွတ်ထွက်ခြင်းက ငလျင် ဖြစ်စေသည်။",
+    "S လှိုင်းသည် အရည်ကို မဖြတ်နိုင်ပါ။",
+    "Richter တစ်မှတ်သည် ဆယ်ဆ ကွာခြားသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "S-waves cannot travel through liquids. Their absence on the far side of Earth shows the outer core is:",
+    "options": [
+     "Made of gas",
+     "Empty",
+     "Solid iron",
+     "Liquid"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) S လှိုင်းသည် အရည်ကို မဖြတ်နိုင်ပါ။ ၂) ထို့ကြောင့် အပြင် core သည် အရည် ဖြစ်သည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-68",
+   "subjectId": "ged-science",
+   "chapterId": "sci-earth",
+   "titleMm": "မီးတောင်အမျိုးအစားနှင့် အန္တရာယ်များ",
+   "titleEn": "Volcanoes and Their Hazards",
+   "sections": [
+    {
+     "headingMm": "မီးတောင် ဖြစ်ပေါ်ပုံ",
+     "bodyMm": "Plate နစ်ဝင်သောနေရာတွင် ကျောက်များ အရည်ပျော်ပြီး magma ဖြစ်လာသည်။ Magma သည် ပေါ့ပါးသောကြောင့် တက်လာပြီး မြေပြင်သို့ ရောက်လျှင် lava ဟု ခေါ်သည်။",
+     "exampleMm": "ဥပမာ - ပစိဖိတ်ပတ်လည်ရှိ Ring of Fire တွင် မီးတောင်များ အများဆုံး ရှိသည်။"
+    },
+    {
+     "headingMm": "ပေါက်ကွဲမှု ပုံစံများ",
+     "bodyMm": "Lava ကျဲလျှင် ဓာတ်ငွေ့များ လွယ်ကူစွာ ထွက်ပြီး ညင်သာစွာ စီးဆင်းသည်။ Lava ပြင်းလျှင် ဓာတ်ငွေ့များ ပိတ်မိနေပြီး ပြင်းထန်စွာ ပေါက်ကွဲတတ်သည်။",
+     "exampleMm": "ဥပမာ - ဟာဝိုင်အီမီးတောင်များသည် ညင်သာစွာ စီးဆင်းတတ်သည်။"
+    },
+    {
+     "headingMm": "အန္တရာယ်နှင့် အကျိုးများ",
+     "bodyMm": "ပြာမှုန်များ၊ lava စီးဆင်းမှုနှင့် ဓာတ်ငွေ့များသည် အသက်နှင့် ပစ္စည်းများကို အန္တရာယ် ပေးသည်။ သို့သော် မီးတောင်မြေဆီလွှာသည် အာဟာရကြွယ်ဝပြီး စိုက်ပျိုးရန် ကောင်းသည်။",
+     "exampleMm": "ဥပမာ - အင်ဒိုနီးရှားလယ်သမားများသည် မီးတောင်ခြေတွင် စိုက်ပျိုးကြသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Magma မြေပြင်ရောက်လျှင် lava ဖြစ်သည်။",
+    "Lava ပြင်းလျှင် ပေါက်ကွဲမှု ပြင်းထန်သည်။",
+    "မီးတောင်မြေသည် အာဟာရကြွယ်ဝသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Why do explosive eruptions happen with thick lava?",
+    "options": [
+     "Trapped gas builds up pressure until it bursts out",
+     "Thick lava is colder",
+     "Rain falls into the crater",
+     "Gas escapes too easily"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) Lava ပြင်းသောကြောင့် ဓာတ်ငွေ့ မထွက်နိုင်ပါ။ ၂) ဖိအားစုပုံလာပြီး ပေါက်ကွဲထွက်သည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-69",
+   "subjectId": "ged-science",
+   "chapterId": "sci-earth",
+   "titleMm": "ပင်လယ်ရေစီးကြောင်းများ",
+   "titleEn": "Ocean Currents",
+   "sections": [
+    {
+     "headingMm": "မျက်နှာပြင် ရေစီးကြောင်းများ",
+     "bodyMm": "လေများသည် ပင်လယ်မျက်နှာပြင်ရေကို တွန်းပြီး ရေစီးကြောင်းများ ဖြစ်ပေါ်စေသည်။ ကမ္ဘာလည်ပတ်မှုကြောင့် ရေစီးကြောင်းများသည် ကွေးသွားသည်။",
+     "exampleMm": "ဥပမာ - Gulf Stream သည် နွေးသောရေကို အမေရိကမှ ဥရောပသို့ သယ်ဆောင်ပေးသည်။"
+    },
+    {
+     "headingMm": "ရာသီဥတုအပေါ် သက်ရောက်မှု",
+     "bodyMm": "နွေးသောရေစီးကြောင်းများသည် ကမ်းရိုးတန်းဒေသများကို ပူနွေးစေပြီး အေးသောရေစီးကြောင်းများသည် အေးမြစေသည်။ ထို့ကြောင့် တူညီသောလတ္တီတွဒ်ရှိ နေရာများတွင် ရာသီဥတု ကွာခြားနိုင်သည်။",
+     "exampleMm": "ဥပမာ - ဗြိတိန်သည် Gulf Stream ကြောင့် တူညီလတ္တီတွဒ်ရှိ ကနေဒါထက် ပိုပူနွေးသည်။"
+    },
+    {
+     "headingMm": "နက်ရှိုင်းသော ရေစီးကြောင်း",
+     "bodyMm": "အေးပြီး ဆားများသောရေသည် သိပ်သည်းဆများပြီး နစ်ဆင်းသွားကာ နက်ရှိုင်းသောရေစီးကြောင်း ဖြစ်ပေါ်သည်။ ဤစနစ်သည် ကမ္ဘာတစ်ဝန်း အပူနှင့် အာဟာရများကို ဖြန့်ဝေပေးသည်။",
+     "exampleMm": "ဥပမာ - အန္တာတိကပတ်လည်ရှိ အေးသောရေသည် ပင်လယ်ကြမ်းပြင်တစ်လျှောက် စီးဆင်းသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "လေက မျက်နှာပြင်ရေစီးကြောင်း ဖြစ်စေသည်။",
+    "ရေစီးကြောင်းက ကမ်းရိုးတန်းရာသီဥတုကို သက်ရောက်သည်။",
+    "အေးပြီး ဆားများသောရေ နစ်ဆင်းသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "The Gulf Stream makes western Europe warmer by:",
+    "options": [
+     "Stopping Earth rotating",
+     "Bringing warm water from near the equator",
+     "Blocking cold winds with ice",
+     "Heating the air with volcanoes"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) Gulf Stream သည် နွေးသောရေကို သယ်ဆောင်လာသည်။ ၂) ထိုအပူက ကမ်းရိုးတန်းလေထုကို ပူနွေးစေသည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-70",
+   "subjectId": "ged-science",
+   "chapterId": "sci-earth",
+   "titleMm": "လေထုနှင့် greenhouse effect",
+   "titleEn": "The Atmosphere and Greenhouse Effect",
+   "sections": [
+    {
+     "headingMm": "လေထု ဖွဲ့စည်းပုံ",
+     "bodyMm": "လေထုတွင် nitrogen 78%၊ oxygen 21% နှင့် အခြားဓာတ်ငွေ့များ အနည်းငယ် ပါဝင်သည်။ Carbon dioxide သည် 0.04% သာ ရှိသော်လည်း ရာသီဥတုအတွက် အရေးကြီးသည်။",
+     "exampleMm": "ဥပမာ - Ozone လွှာသည် အန္တရာယ်ရှိသော ultraviolet ရောင်ခြည်အများစုကို စုပ်ယူပေးသည်။"
+    },
+    {
+     "headingMm": "Greenhouse effect",
+     "bodyMm": "နေရောင်ခြည်သည် မြေပြင်ကို ပူနွေးစေပြီး မြေပြင်က infrared ရောင်ခြည် ပြန်ထုတ်လွှတ်သည်။ Greenhouse ဓာတ်ငွေ့များသည် ထို infrared ကို စုပ်ယူပြီး အပူကို လေထုအတွင်း ထိန်းထားသည်။",
+     "exampleMm": "ဥပမာ - Greenhouse effect မရှိလျှင် ကမ္ဘာသည် ယခုထက် 33°C ခန့် ပိုအေးနေမည်။"
+    },
+    {
+     "headingMm": "လူသားကြောင့် တိုးလာမှု",
+     "bodyMm": "လောင်စာဆီများ လောင်ကျွမ်းခြင်းက CO₂ ကို တိုးစေပြီး မီသိန်းဓာတ်ငွေ့လည်း တိုးလာသည်။ Greenhouse ဓာတ်ငွေ့များလာလျှင် အပူပိုထိန်းထားပြီး ကမ္ဘာပူနွေးလာသည်။",
+     "exampleMm": "ဥပမာ - သစ်တောခုတ်ခြင်းက CO₂ စုပ်ယူသော သစ်ပင်များကို လျော့နည်းစေသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "လေထုတွင် nitrogen အများဆုံး ပါဝင်သည်။",
+    "Greenhouse ဓာတ်ငွေ့က infrared ကို စုပ်ယူသည်။",
+    "လောင်စာလောင်ကျွမ်းမှုက CO₂ တိုးစေသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which gas is the most abundant in the atmosphere?",
+    "options": [
+     "Oxygen",
+     "Carbon dioxide",
+     "Nitrogen",
+     "Argon"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) Nitrogen သည် လေထု၏ 78% ဖြစ်သည်။ ၂) Oxygen သည် 21% သာ ရှိသည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-71",
+   "subjectId": "ged-science",
+   "chapterId": "sci-earth",
+   "titleMm": "လေထုမျက်နှာစာနှင့် မုန်တိုင်းများ",
+   "titleEn": "Weather Fronts and Storms",
+   "sections": [
+    {
+     "headingMm": "လေထုစု (air mass)",
+     "bodyMm": "ကြီးမားသောလေထုစုများသည် ၎င်းတို့ ဖြစ်ပေါ်ရာဒေသ၏ အပူချိန်နှင့် စိုထိုင်းဆကို သယ်ဆောင်လာသည်။ ပူနွေးစိုထိုင်းသောလေနှင့် အေးခြောက်သောလေ တွေ့ဆုံသောနေရာကို front ဟု ခေါ်သည်။",
+     "exampleMm": "ဥပမာ - ပင်လယ်မှ လာသောလေသည် စိုထိုင်းပြီး မိုးရွာစေတတ်သည်။"
+    },
+    {
+     "headingMm": "Cold front နှင့် warm front",
+     "bodyMm": "Cold front တွင် အေးသောလေက ပူနွေးသောလေကို အမြန်တွန်းတင်ပြီး မိုးသည်းထန်စွာ ရွာတတ်သည်။ Warm front တွင် ပူနွေးသောလေက အေးသောလေပေါ် ညင်သာစွာ တက်ပြီး မိုးဖွဲဖွဲ ရွာတတ်သည်။",
+     "exampleMm": "ဥပမာ - Cold front ဖြတ်သွားပြီးနောက် အပူချိန် ကျဆင်းသွားသည်။"
+    },
+    {
+     "headingMm": "ဆိုင်ကလုန်းမုန်တိုင်း",
+     "bodyMm": "ပူနွေးသောပင်လယ်ရေပေါ်တွင် လေဖိအားနိမ့်စနစ် အားကောင်းလာလျှင် ဆိုင်ကလုန်း ဖြစ်ပေါ်နိုင်သည်။ မုန်တိုင်းသည် လေပြင်းများ၊ မိုးသည်းထန်မှုနှင့် ပင်လယ်ရေတက်မှုတို့ကို ယူဆောင်လာသည်။",
+     "exampleMm": "ဥပမာ - ဘင်္ဂလားပင်လယ်အော်မှ ဆိုင်ကလုန်းများသည် မြန်မာကမ်းရိုးတန်းကို ထိခိုက်တတ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Front သည် လေထုစုနှစ်ခု တွေ့ဆုံရာနေရာ ဖြစ်သည်။",
+    "Cold front က မိုးသည်းထန် ရွာစေသည်။",
+    "ဆိုင်ကလုန်းသည် ပူနွေးသောပင်လယ်ပေါ်တွင် ဖြစ်ပေါ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A cold front usually brings:",
+    "options": [
+     "Calm clear weather for weeks",
+     "Snow in the tropics",
+     "Long gentle drizzle",
+     "Heavy rain followed by cooler air"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) အေးသောလေက ပူနွေးသောလေကို အမြန်တွန်းတင်သည်။ ၂) မိုးသည်းထန်ရွာပြီး နောက်တွင် အေးသွားသည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-72",
+   "subjectId": "ged-science",
+   "chapterId": "sci-earth",
+   "titleMm": "ရာသီဥတုနှင့် climate ကွာခြားချက်",
+   "titleEn": "Weather versus Climate",
+   "sections": [
+    {
+     "headingMm": "အဓိပ္ပာယ် ကွာခြားချက်",
+     "bodyMm": "ရာသီဥတု (weather) သည် ရက်အနည်းငယ်အတွင်း လေထုအခြေအနေ ဖြစ်သည်။ Climate သည် နှစ်ပေါင်းများစွာ (အနည်းဆုံး ၃၀ နှစ်) ၏ ပျမ်းမျှပုံစံ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - ယနေ့ မိုးရွာခြင်းသည် weather ဖြစ်ပြီး မုတ်သုံရာသီရှိခြင်းသည် climate ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "Climate ကို ဆုံးဖြတ်သောအချက်များ",
+     "bodyMm": "လတ္တီတွဒ်၊ ပင်လယ်မှ အကွာအဝေး၊ အမြင့်နှင့် ရေစီးကြောင်းတို့သည် climate ကို သက်ရောက်သည်။ အီကွေတာနှင့် နီးလေ နေရောင်ခြည် ပိုတိုက်ရိုက်ကျပြီး ပိုပူလေ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - တောင်ပေါ်ဒေသများသည် မြေပြန့်ထက် ပိုအေးသည်။"
+    },
+    {
+     "headingMm": "Climate graph ဖတ်ခြင်း",
+     "bodyMm": "Climate graph တွင် မျဉ်းသည် ပျမ်းမျှအပူချိန်ကို ပြပြီး တိုင်များသည် မိုးရေချိန်ကို ပြသည်။ ဤ graph ဖြင့် နေရာတစ်ခု၏ ရာသီပုံစံကို တစ်ချက်ကြည့်၍ သိနိုင်သည်။",
+     "exampleMm": "ဥပမာ - ရန်ကုန် climate graph တွင် ဇွန်လမှ စက်တင်ဘာလအထိ မိုးတိုင်များ မြင့်နေသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Weather သည် တိုတောင်းပြီး climate သည် ရေရှည်ပျမ်းမျှ ဖြစ်သည်။",
+    "လတ္တီတွဒ်နှင့် အမြင့်က climate ကို သက်ရောက်သည်။",
+    "Climate graph က အပူချိန်နှင့် မိုးကို ပြသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Climate is best described as:",
+    "options": [
+     "The average weather pattern over many years",
+     "A single storm",
+     "Tomorrow's forecast",
+     "Today's temperature"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) Climate သည် ရေရှည်ပျမ်းမျှကို ဆိုလိုသည်။ ၂) တစ်ရက်တည်းအခြေအနေသည် weather ဖြစ်သည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-73",
+   "subjectId": "ged-science",
+   "chapterId": "sci-earth",
+   "titleMm": "Carbon သံသရာ",
+   "titleEn": "The Carbon Cycle",
+   "sections": [
+    {
+     "headingMm": "Carbon ရွေ့လျားပုံ",
+     "bodyMm": "အပင်များသည် photosynthesis ဖြင့် လေထုမှ CO₂ ကို စုပ်ယူပြီး carbon ကို glucose ထဲ ထည့်သွင်းသည်။ သက်ရှိများ respiration လုပ်သောအခါ CO₂ ပြန်ထွက်လာသည်။",
+     "exampleMm": "ဥပမာ - သစ်ပင်တစ်ပင်သည် ကြီးထွားစဉ် carbon တန်ပေါင်းများစွာ သိုလှောင်ထားသည်။"
+    },
+    {
+     "headingMm": "လောင်ကျွမ်းမှုနှင့် ဆွေးမြေ့မှု",
+     "bodyMm": "လောင်စာဆီများ လောင်ကျွမ်းသောအခါ သိုလှောင်ထားသော carbon သည် CO₂ အဖြစ် လေထုထဲ ပြန်ဝင်သွားသည်။ သေဆုံးသက်ရှိများ ဆွေးမြေ့သောအခါလည်း CO₂ ထွက်သည်။",
+     "exampleMm": "ဥပမာ - ကျောက်မီးသွေးသည် လွန်ခဲ့သော နှစ်သန်းပေါင်းများစွာက အပင်များမှ ဖြစ်လာသည်။"
+    },
+    {
+     "headingMm": "ဟန်ချက်ပျက်ခြင်း",
+     "bodyMm": "လူသားများသည် လောင်စာများကို သဘာဝစုပ်ယူနိုင်သည်ထက် မြန်မြန် လောင်ကျွမ်းနေကြသည်။ ထို့ကြောင့် လေထု CO₂ ပမာဏ တိုးလာပြီး ကမ္ဘာပူနွေးလာသည်။",
+     "exampleMm": "ဥပမာ - သစ်တောပြန်စိုက်ခြင်းက carbon စုပ်ယူမှုကို တိုးစေသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Photosynthesis က CO₂ စုပ်ယူသည်။",
+    "Respiration နှင့် လောင်ကျွမ်းမှုက CO₂ ထုတ်သည်။",
+    "CO₂ တိုးလာခြင်းက ကမ္ဘာပူနွေးစေသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which process removes carbon dioxide from the air?",
+    "options": [
+     "Respiration",
+     "Photosynthesis",
+     "Decomposition",
+     "Burning coal"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) အပင်များသည် photosynthesis တွင် CO₂ စုပ်ယူသည်။ ၂) ကျန်ဖြစ်စဉ်များသည် CO₂ ထုတ်လွှတ်သည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-74",
+   "subjectId": "ged-science",
+   "chapterId": "sci-earth",
+   "titleMm": "Nitrogen သံသရာနှင့် မြေဩဇာ",
+   "titleEn": "The Nitrogen Cycle and Fertilisers",
+   "sections": [
+    {
+     "headingMm": "Nitrogen လိုအပ်ချက်",
+     "bodyMm": "အပင်များသည် protein ပြုလုပ်ရန် nitrogen လိုအပ်သော်လည်း လေထုရှိ nitrogen ဓာတ်ငွေ့ကို တိုက်ရိုက် မသုံးနိုင်ပါ။ မြေဆီလွှာရှိ nitrate များကိုသာ အမြစ်မှ စုပ်ယူနိုင်သည်။",
+     "exampleMm": "ဥပမာ - Nitrogen နည်းသော အပင်များသည် အရွက်ဝါပြီး ကြီးထွားမှု နှေးသည်။"
+    },
+    {
+     "headingMm": "ဘက်တီးရီးယား၏ အခန်း",
+     "bodyMm": "ပဲပင်အမြစ်ရှိ ဘက်တီးရီးယားများသည် လေထု nitrogen ကို အပင်သုံးနိုင်သော ဒြပ်ပေါင်းအဖြစ် ပြောင်းပေးသည်။ ဆွေးမြေ့စေသော ဘက်တီးရီးယားများသည် သေဆုံးသက်ရှိမှ nitrogen ကို မြေဆီလွှာသို့ ပြန်ပေးသည်။",
+     "exampleMm": "ဥပမာ - လယ်သမားများသည် ပဲပင်စိုက်ပြီး မြေဆီလွှာ nitrogen ကို တိုးစေသည်။"
+    },
+    {
+     "headingMm": "မြေဩဇာ လွန်ကဲမှု",
+     "bodyMm": "ဓာတုမြေဩဇာများသည် အပင်ကြီးထွားမှုကို မြန်စေသော်လည်း လွန်ကဲစွာ သုံးလျှင် မြစ်များထဲ စီးဝင်သွားသည်။ ထိုအခါ ရေညှိများ အလွန်ပွားများပြီး ရေထဲ oxygen ကုန်သွားကာ ငါးများ သေဆုံးနိုင်သည်။",
+     "exampleMm": "ဥပမာ - ရေကန်စိမ်းသွားခြင်းသည် မြေဩဇာလွန်ကဲမှု လက္ခဏာ ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အပင်သည် nitrate ကိုသာ စုပ်ယူနိုင်သည်။",
+    "ပဲပင်ဘက်တီးရီးယားက nitrogen ဖမ်းပေးသည်။",
+    "မြေဩဇာလွန်ကဲလျှင် ရေညှိပွားပြီး oxygen ကုန်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Why do farmers grow beans in rotation with other crops?",
+    "options": [
+     "Beans make soil acidic",
+     "Beans remove all nitrogen",
+     "Root bacteria add nitrogen compounds to soil",
+     "Beans stop rain"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) ပဲပင်အမြစ်ဘက်တီးရီးယားက nitrogen ဖမ်းပေးသည်။ ၂) မြေဆီလွှာ ပိုဩဇာကောင်းလာသည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-75",
+   "subjectId": "ged-science",
+   "chapterId": "sci-earth",
+   "titleMm": "သဘာဝအရင်းအမြစ်များ",
+   "titleEn": "Natural Resources",
+   "sections": [
+    {
+     "headingMm": "ပြန်လည်ပြည့်ဖြိုးနိုင်သော အရင်းအမြစ်",
+     "bodyMm": "နေ၊ လေ၊ ရေနှင့် သစ်တောတို့သည် သဘာဝအလျောက် ပြန်လည်ပြည့်ဖြိုးနိုင်သော အရင်းအမြစ်များ ဖြစ်သည်။ သို့သော် သစ်တောကို အလွန်အကျွံ ခုတ်လျှင် ပြန်မပေါက်နိုင်တော့ပါ။",
+     "exampleMm": "ဥပမာ - နေရောင်ခြည်စွမ်းအင်သည် ကုန်ဆုံးသွားခြင်း မရှိပါ။"
+    },
+    {
+     "headingMm": "ပြန်မပြည့်ဖြိုးနိုင်သော အရင်းအမြစ်",
+     "bodyMm": "ကျောက်မီးသွေး၊ ရေနံနှင့် သဘာဝဓာတ်ငွေ့တို့သည် နှစ်သန်းပေါင်းများစွာ ကြာမှ ဖြစ်ပေါ်ပြီး သုံးပြီးလျှင် ကုန်သွားမည်။ သတ္တုများကိုလည်း တူးဖော်ပြီးလျှင် ပြန်မရနိုင်သောကြောင့် ပြန်လည်အသုံးချသင့်သည်။",
+     "exampleMm": "ဥပမာ - အလူမီနီယံဗူးများကို ပြန်လည်အသုံးချခြင်းက စွမ်းအင် ၉၅% ခန့် သက်သာစေသည်။"
+    },
+    {
+     "headingMm": "ရေအရင်းအမြစ် စီမံမှု",
+     "bodyMm": "သောက်သုံးရေသည် ကမ္ဘာ့ရေစုစုပေါင်း၏ အနည်းငယ်သာ ဖြစ်သည်။ ရေကို ချွေတာသုံးခြင်းနှင့် ညစ်ညမ်းမှုကာကွယ်ခြင်းသည် အရေးကြီးသည်။",
+     "exampleMm": "ဥပမာ - မိုးရေကို စုဆောင်းပြီး ဥယျာဉ်လောင်းရန် သုံးနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "နေ၊ လေ၊ ရေတို့သည် ပြန်ပြည့်ဖြိုးနိုင်သည်။",
+    "လောင်စာဆီများသည် ကုန်ဆုံးသွားမည်။",
+    "ပြန်လည်အသုံးချခြင်းက အရင်းအမြစ် ချွေတာပေးသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which is a non-renewable resource?",
+    "options": [
+     "Timber from replanted forests",
+     "Solar energy",
+     "Wind",
+     "Coal"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) ကျောက်မီးသွေးသည် နှစ်သန်းပေါင်းများစွာ ကြာမှ ဖြစ်ပေါ်သည်။ ၂) သုံးပြီးလျှင် လူ့သက်တမ်းအတွင်း ပြန်မဖြစ်ပေါ်နိုင်ပါ။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-76",
+   "subjectId": "ged-science",
+   "chapterId": "sci-earth",
+   "titleMm": "လူသားသက်ရောက်မှုနှင့် ရာသီဥတုပြောင်းလဲမှု",
+   "titleEn": "Human Impact and Climate Change",
+   "sections": [
+    {
+     "headingMm": "အထောက်အထားများ",
+     "bodyMm": "ကမ္ဘာ့ပျမ်းမျှအပူချိန်သည် လွန်ခဲ့သော နှစ်တစ်ရာကျော်အတွင်း တိုးလာခဲ့သည်။ ပင်လယ်ရေမျက်နှာပြင် မြင့်တက်လာပြီး ရေခဲမြစ်များ အရည်ပျော်လာခြင်းသည် အထောက်အထားများ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - အာတိတ်ရေခဲပြင်သည် ဆယ်စုနှစ်တိုင်း သေးငယ်လာနေသည်။"
+    },
+    {
+     "headingMm": "သက်ရောက်မှုများ",
+     "bodyMm": "မိုးခေါင်မှု၊ ရေကြီးမှုနှင့် အပူလှိုင်းများကဲ့သို့ ပြင်းထန်သော ရာသီဥတုဖြစ်ရပ်များ ပိုများလာနိုင်သည်။ ကမ်းရိုးတန်းမြို့များသည် ပင်လယ်ရေတက်မှုကြောင့် ရေလွှမ်းမိုးမှု အန္တရာယ် ရှိသည်။",
+     "exampleMm": "ဥပမာ - မြစ်ဝကျွန်းပေါ်ဒေသများသည် ဆားရေဝင်ရောက်မှု ကြုံရနိုင်သည်။"
+    },
+    {
+     "headingMm": "လျှော့ချရေး နည်းလမ်းများ",
+     "bodyMm": "ပြန်ပြည့်ဖြိုးနိုင်သော စွမ်းအင်သုံးခြင်း၊ စွမ်းအင်ချွေတာခြင်းနှင့် သစ်တောကာကွယ်ခြင်းတို့က CO₂ ထုတ်လွှတ်မှုကို လျှော့ချပေးသည်။ လူတစ်ဦးချင်းစီ၏ ရွေးချယ်မှုများလည်း စုပေါင်းလျှင် သက်ရောက်မှု ရှိသည်။",
+     "exampleMm": "ဥပမာ - LED မီးလုံးသုံးခြင်းက လျှပ်စစ်သုံးစွဲမှုကို လျှော့ချပေးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အပူချိန်တိုးခြင်းနှင့် ပင်လယ်ရေတက်ခြင်းသည် အထောက်အထားများ ဖြစ်သည်။",
+    "ပြင်းထန်ရာသီဥတုဖြစ်ရပ်များ ပိုများလာနိုင်သည်။",
+    "ပြန်ပြည့်ဖြိုးနိုင်သော စွမ်းအင်က CO₂ လျှော့ချပေးသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which action reduces carbon dioxide emissions?",
+    "options": [
+     "Using solar power instead of fossil fuels",
+     "Cutting down forests",
+     "Driving more often",
+     "Burning more coal"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) နေရောင်ခြည်စွမ်းအင်သည် CO₂ မထုတ်ပါ။ ၂) လောင်စာဆီ အစားထိုးသုံးလျှင် ထုတ်လွှတ်မှု လျော့နည်းသွားသည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-77",
+   "subjectId": "ged-science",
+   "chapterId": "sci-space",
+   "titleMm": "နေအဖွဲ့အစည်း ဂြိုဟ်များ",
+   "titleEn": "Planets of the Solar System",
+   "sections": [
+    {
+     "headingMm": "ဂြိုဟ်ရှစ်လုံး အစီအစဉ်",
+     "bodyMm": "နေမှ အစီအစဉ်အတိုင်း Mercury၊ Venus၊ Earth၊ Mars၊ Jupiter၊ Saturn၊ Uranus၊ Neptune ဟူ၍ ဂြိုဟ်ရှစ်လုံး ရှိသည်။ အတွင်းဂြိုဟ်လေးလုံးသည် ကျောက်သားဖြစ်ပြီး အပြင်ဂြိုဟ်လေးလုံးသည် ဓာတ်ငွေ့ဂြိုဟ်ကြီးများ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - Jupiter သည် အကြီးဆုံးဂြိုဟ်ဖြစ်ပြီး ကမ္ဘာ ၁,၃၀၀ ကျော် ဆန့်နိုင်သည်။"
+    },
+    {
+     "headingMm": "ဂြိုဟ်များ၏ လက္ခဏာ",
+     "bodyMm": "Venus သည် အပူဆုံးဂြိုဟ်ဖြစ်ပြီး ထူထဲသောလေထုကြောင့် အပူပိတ်မိနေသည်။ Mars တွင် သံချေးရောင်မြေဆီလွှာရှိပြီး ရှေးဟောင်းမြစ်ကြောင်းများ တွေ့ရသည်။",
+     "exampleMm": "ဥပမာ - Saturn ၏ ကွင်းများသည် ရေခဲနှင့် ကျောက်စငယ်များဖြင့် ဖွဲ့စည်းထားသည်။"
+    },
+    {
+     "headingMm": "အကွာအဝေးနှင့် အချိန်",
+     "bodyMm": "နေနှင့် ဝေးလေ ဂြိုဟ်၏ လှည့်ပတ်ချိန် ကြာလေ ဖြစ်သည်။ Mercury သည် 88 ရက်တွင် တစ်ပတ်ပြည့်ပြီး Neptune သည် 165 နှစ် ကြာသည်။",
+     "exampleMm": "ဥပမာ - ကမ္ဘာသည် နေ�ကို တစ်ပတ်လှည့်ရန် 365.25 ရက် ကြာသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဂြိုဟ်ရှစ်လုံးရှိပြီး အတွင်းလေးလုံးသည် ကျောက်သား ဖြစ်သည်။",
+    "Jupiter သည် အကြီးဆုံးဂြိုဟ် ဖြစ်သည်။",
+    "ဝေးသောဂြိုဟ်များသည် လှည့်ပတ်ချိန် ပိုကြာသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which planet is closest to the Sun?",
+    "options": [
+     "Venus",
+     "Mercury",
+     "Mars",
+     "Earth"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) Mercury သည် နေနှင့် အနီးဆုံးဂြိုဟ် ဖြစ်သည်။ ၂) ၎င်း၏ တစ်နှစ်မှာ 88 ရက်သာ ကြာသည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-78",
+   "subjectId": "ged-science",
+   "chapterId": "sci-space",
+   "titleMm": "Gravity နှင့် ပတ်လမ်းများ",
+   "titleEn": "Gravity and Orbits",
+   "sections": [
+    {
+     "headingMm": "ပတ်လမ်း ဖြစ်ပေါ်ပုံ",
+     "bodyMm": "ဂြိုဟ်များသည် ရှေ့သို့ ရွေ့နေစဉ် နေ၏ gravity က ၎င်းတို့ကို ဆွဲထားသောကြောင့် ပတ်လမ်းတွင် ရှိနေသည်။ အမြန်နှုန်း မှန်ကန်လျှင် ဂြိုဟ်သည် နေ�ဆီသို့ အမြဲကျဆင်းနေသော်လည်း မတိုက်မိပါ။",
+     "exampleMm": "ဥပမာ - လသည် ကမ္ဘာပတ်လည်တွင် ဤနည်းဖြင့် လှည့်ပတ်နေသည်။"
+    },
+    {
+     "headingMm": "ဂြိုဟ်တုများ",
+     "bodyMm": "ဂြိုဟ်တုများကို ဆက်သွယ်ရေး၊ ရာသီဥတုစောင့်ကြည့်မှုနှင့် GPS တို့တွင် သုံးသည်။ Geostationary ဂြိုဟ်တုများသည် ကမ္ဘာလည်ပတ်နှုန်းနှင့် တူညီစွာ လှည့်ပြီး နေရာတစ်ခုတည်းအပေါ်တွင် ရှိနေသကဲ့သို့ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - ရုပ်မြင်သံကြားဂြိုဟ်တုများသည် geostationary ပတ်လမ်းတွင် ရှိသည်။"
+    },
+    {
+     "headingMm": "Gravity အားပမာဏ",
+     "bodyMm": "Gravity သည် mass များလေ အားကောင်းလေဖြစ်ပြီး အကွာအဝေး ဝေးလေ အားနည်းလေ ဖြစ်သည်။ ထို့ကြောင့် ဝေးသောဂြိုဟ်များသည် နှေးကွေးစွာ လှည့်ပတ်သည်။",
+     "exampleMm": "ဥပမာ - Neptune သည် Mercury ထက် အဆများစွာ နှေးကွေးစွာ ရွေ့သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Gravity က ဂြိုဟ်များကို ပတ်လမ်းတွင် ထိန်းထားသည်။",
+    "Geostationary ဂြိုဟ်တုသည် နေရာတစ်ခုတည်းအပေါ် ရှိနေသည်။",
+    "အကွာအဝေးဝေးလေ gravity အားနည်းလေ ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Why does the Moon stay in orbit around Earth?",
+    "options": [
+     "Air pushes it around",
+     "It has no motion at all",
+     "Earth's gravity pulls it while it moves sideways",
+     "It is attached by magnetism"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) လသည် ဘေးတိုက်ရွေ့နေစဉ် ကမ္ဘာ gravity က ဆွဲထားသည်။ ၂) ထို့ကြောင့် ပတ်လမ်းတွင် ဆက်ရှိနေသည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-79",
+   "subjectId": "ged-science",
+   "chapterId": "sci-space",
+   "titleMm": "လအဆင့်များ",
+   "titleEn": "Phases of the Moon",
+   "sections": [
+    {
+     "headingMm": "အလင်းရောင်ရသော တစ်ဝက်",
+     "bodyMm": "နေ၏ အလင်းသည် လ၏ တစ်ဝက်ကိုသာ အမြဲလင်းစေသည်။ ကမ္ဘာမှ မြင်ရသော လင်းနေသောအပိုင်း ပမာဏသည် လ လှည့်ပတ်စဉ် ပြောင်းလဲနေသည်။",
+     "exampleMm": "ဥပမာ - လပြည့်ညတွင် လင်းနေသောမျက်နှာပြင်တစ်ခုလုံးကို မြင်ရသည်။"
+    },
+    {
+     "headingMm": "အဆင့်များ အစီအစဉ်",
+     "bodyMm": "လဆန်းတွင် လသည် ပါးပါးလေး ပေါ်လာပြီး တဖြည်းဖြည်း ပြည့်လာသည်။ လပြည့်ပြီးနောက် တဖြည်းဖြည်း လျော့နည်းသွားပြီး လလုံးဝ မမြင်ရသော လကွယ်အဆင့်သို့ ရောက်သည်။",
+     "exampleMm": "ဥပမာ - လတစ်ပတ်ပြည့်ရန် 29.5 ရက်ခန့် ကြာသည်။"
+    },
+    {
+     "headingMm": "အထင်မှား ပြင်ဆင်ခြင်း",
+     "bodyMm": "လအဆင့်များသည် ကမ္ဘာ၏ အရိပ်ကြောင့် မဟုတ်ပါ။ ကမ္ဘာအရိပ်ကြောင့် ဖြစ်သောအရာမှာ လကြတ်ခြင်း (lunar eclipse) သာ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - လခြမ်းပုံသည် လင်းနေသောတစ်ဝက်ကို ဘေးမှ မြင်ရခြင်းကြောင့် ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "နေ၏အလင်းသည် လ၏တစ်ဝက်ကို လင်းစေသည်။",
+    "လအဆင့်စက်ဝန်းမှာ 29.5 ရက်ခန့် ကြာသည်။",
+    "လအဆင့်များသည် ကမ္ဘာအရိပ်ကြောင့် မဟုတ်ပါ။"
+   ],
+   "checkQuestion": {
+    "prompt": "The phases of the Moon are caused by:",
+    "options": [
+     "Clouds blocking the Moon",
+     "The Moon changing shape",
+     "Earth's shadow covering the Moon",
+     "Seeing different amounts of the sunlit half as the Moon orbits"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) လသည် ကမ္ဘာကို လှည့်ပတ်နေသည်။ ၂) လင်းနေသောတစ်ဝက်ကို မြင်ရသည့်ထောင့် ပြောင်းလဲနေသည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-80",
+   "subjectId": "ged-science",
+   "chapterId": "sci-space",
+   "titleMm": "ကြတ်ခြင်းနှင့် ဒီရေများ",
+   "titleEn": "Eclipses and Tides",
+   "sections": [
+    {
+     "headingMm": "နေကြတ်ခြင်း",
+     "bodyMm": "လသည် နေ�နှင့် ကမ္ဘာကြား ရောက်လာသောအခါ လ၏ အရိပ်သည် ကမ္ဘာပေါ် ကျပြီး နေကြတ်ခြင်း ဖြစ်ပေါ်သည်။ အရိပ်ကျသောနေရာငယ်တွင်သာ လုံးဝကြတ်ခြင်းကို မြင်ရသည်။",
+     "exampleMm": "ဥပမာ - နေလုံးဝကြတ်ချိန်တွင် နေ့အချိန်၌ ကြယ်များကို မြင်နိုင်သည်။"
+    },
+    {
+     "headingMm": "လကြတ်ခြင်း",
+     "bodyMm": "ကမ္ဘာသည် နေ�နှင့် လကြား ရောက်လာသောအခါ ကမ္ဘာအရိပ်သည် လပေါ် ကျသည်။ လသည် အနီရောင်မှိန်မှိန် ဖြစ်သွားပြီး ညဘက်တစ်ခုလုံးတွင် မြင်နိုင်သည်။",
+     "exampleMm": "ဥပမာ - လကြတ်ခြင်းသည် လပြည့်ညတွင်သာ ဖြစ်ပေါ်နိုင်သည်။"
+    },
+    {
+     "headingMm": "ဒီရေဖြစ်ပေါ်ပုံ",
+     "bodyMm": "လ၏ gravity သည် ကမ္ဘာ့ပင်လယ်ရေကို ဆွဲပြီး ဒီရေတက်ခြင်း ဖြစ်ပေါ်စေသည်။ နေရာတစ်ခုတွင် တစ်နေ့လျှင် ဒီရေတက်ခြင်း နှစ်ကြိမ်ခန့် ရှိသည်။",
+     "exampleMm": "ဥပမာ - လပြည့်နှင့် လကွယ်အချိန်များတွင် ဒီရေအတက်အကျ ပိုကြီးသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "နေကြတ်ခြင်းတွင် လသည် အလယ်တွင် ရှိသည်။",
+    "လကြတ်ခြင်းတွင် ကမ္ဘာသည် အလယ်တွင် ရှိသည်။",
+    "လ၏ gravity က ဒီရေဖြစ်စေသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "During a lunar eclipse, the order of bodies is:",
+    "options": [
+     "Sun - Earth - Moon",
+     "Earth - Sun - Moon",
+     "Sun - Moon - Earth",
+     "Moon - Earth - Sun"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) ကမ္ဘာအရိပ်သည် လပေါ် ကျရမည်။ ၂) ထို့ကြောင့် ကမ္ဘာသည် နေ�နှင့် လကြားတွင် ရှိသည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-81",
+   "subjectId": "ged-science",
+   "chapterId": "sci-space",
+   "titleMm": "နေ့တာရှည်မှု ပြောင်းလဲခြင်း",
+   "titleEn": "Solstices, Equinoxes and Day Length",
+   "sections": [
+    {
+     "headingMm": "Axis စောင်းနေမှု",
+     "bodyMm": "ကမ္ဘာ၏ axis သည် 23.5° စောင်းနေပြီး လှည့်ပတ်စဉ် ဦးတည်ရာ မပြောင်းပါ။ ထို့ကြောင့် တစ်နှစ်တွင် ကမ္ဘာခြမ်းတစ်ခုသည် နေ�ဘက်သို့ စောင်းပြီး အခြားတစ်ခြမ်းသည် လွှဲ၍ စောင်းနေသည်။",
+     "exampleMm": "ဥပမာ - ဇွန်လတွင် မြောက်ကမ္ဘာခြမ်းသည် နေ�ဘက်သို့ စောင်းနေသည်။"
+    },
+    {
+     "headingMm": "Solstice နှင့် equinox",
+     "bodyMm": "Solstice နေ့များတွင် နေ့တာသည် အရှည်ဆုံး သို့မဟုတ် အတိုဆုံး ဖြစ်သည်။ Equinox နေ့များတွင် ကမ္ဘာတစ်ဝန်း နေ့တာနှင့် ညတာသည် ခန့်မှန်းခြေ တူညီသည်။",
+     "exampleMm": "ဥပမာ - မတ်လနှင့် စက်တင်ဘာလများတွင် equinox ဖြစ်ပေါ်သည်။"
+    },
+    {
+     "headingMm": "အီကွေတာနှင့် ဝင်ရိုးစွန်းများ",
+     "bodyMm": "အီကွေတာအနီးတွင် တစ်နှစ်ပတ်လုံး နေ့တာ 12 နာရီခန့် တည်ငြိမ်နေသည်။ ဝင်ရိုးစွန်းအနီးတွင် နွေရာသီ၌ နေမဝင်သောရက်များနှင့် ဆောင်းရာသီ၌ နေမထွက်သောရက်များ ရှိသည်။",
+     "exampleMm": "ဥပမာ - မြန်မာနိုင်ငံတွင် နေ့တာပြောင်းလဲမှုသည် ဥရောပထက် နည်းသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Axis 23.5° စောင်းနေမှုက ရာသီများ ဖြစ်စေသည်။",
+    "Equinox တွင် နေ့တာနှင့် ညတာ တူညီသည်။",
+    "ဝင်ရိုးစွန်းအနီးတွင် နေ့တာပြောင်းလဲမှု အကြီးဆုံး ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Seasons are caused mainly by:",
+    "options": [
+     "Earth moving closer to the Sun",
+     "The tilt of Earth's axis",
+     "The Moon blocking sunlight",
+     "Changes in the Sun's temperature"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) Axis စောင်းနေမှုကြောင့် ကမ္ဘာခြမ်းများသည် နေ�ဘက်သို့ အလှည့်ကျ စောင်းနေသည်။ ၂) အကွာအဝေးပြောင်းလဲမှုသည် အဓိကအကြောင်း မဟုတ်ပါ။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-82",
+   "subjectId": "ged-science",
+   "chapterId": "sci-space",
+   "titleMm": "နေ့နှင့် ည၊ တစ်နှစ်တာ လှည့်ပတ်မှု",
+   "titleEn": "Rotation and Revolution",
+   "sections": [
+    {
+     "headingMm": "နေ့နှင့် ည ဖြစ်ပေါ်ပုံ",
+     "bodyMm": "ကမ္ဘာသည် မိမိ axis ပတ်လည်တွင် 24 နာရီတစ်ကြိမ် လည်ပတ်သည်။ နေ�ဘက်သို့ မျက်နှာမူသောအခြမ်းတွင် နေ့ဖြစ်ပြီး ဆန့်ကျင်ဘက်အခြမ်းတွင် ည ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - မြန်မာနိုင်ငံတွင် နေ့ဖြစ်နေချိန်၌ အမေရိကတွင် ည ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "တစ်နှစ်တာ",
+     "bodyMm": "ကမ္ဘာသည် နေ�ကို တစ်ပတ်လှည့်ရန် 365.25 ရက် ကြာသည်။ ပိုနေသော 0.25 ရက်ကြောင့် လေးနှစ်တစ်ကြိမ် ရက်ထပ်နှစ် (leap year) ထည့်ရသည်။",
+     "exampleMm": "ဥပမာ - ဖေဖော်ဝါရီလ 29 ရက်သည် leap year တွင်သာ ရှိသည်။"
+    },
+    {
+     "headingMm": "အချိန်ဇုန်များ",
+     "bodyMm": "ကမ္ဘာလည်ပတ်မှုကြောင့် နေရာအသီးသီးတွင် ဒေသအချိန် ကွာခြားသည်။ လောင်ဂျီတွဒ် 15° ကွာခြားတိုင်း အချိန် တစ်နာရီ ကွာခြားသည်။",
+     "exampleMm": "ဥပမာ - ရန်ကုန်သည် လန်ဒန်ထက် 6 နာရီခွဲ စောသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ကမ္ဘာလည်ပတ်မှုက နေ့နှင့်ည ဖြစ်စေသည်။",
+    "တစ်နှစ်မှာ 365.25 ရက် ကြာသည်။",
+    "လောင်ဂျီတွဒ် 15° သည် တစ်နာရီ ကွာခြားသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Day and night are caused by:",
+    "options": [
+     "The Moon's shadow",
+     "The Sun orbiting Earth",
+     "Earth rotating on its axis",
+     "Clouds covering half of Earth"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) ကမ္ဘာသည် 24 နာရီတစ်ကြိမ် လည်ပတ်သည်။ ၂) နေ�ဘက်မူသောအခြမ်းတွင် နေ့ဖြစ်သည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-83",
+   "subjectId": "ged-science",
+   "chapterId": "sci-space",
+   "titleMm": "နေ�နှင့် ကြယ်များ၏ ဘဝစက်ဝန်း",
+   "titleEn": "The Sun and Life Cycle of Stars",
+   "sections": [
+    {
+     "headingMm": "ကြယ်ဖြစ်ပေါ်ပုံ",
+     "bodyMm": "ကြယ်များသည် ဓာတ်ငွေ့နှင့် ဖုန်မှုန့်တိမ်ကြီးများ gravity ကြောင့် ကျုံ့ဝင်ရာမှ ဖြစ်ပေါ်လာသည်။ အလယ်ဗဟိုတွင် အပူချိန်မြင့်လာပြီး hydrogen ပေါင်းစပ်မှု (fusion) စတင်သောအခါ ကြယ် လင်းလာသည်။",
+     "exampleMm": "ဥပမာ - နေ�သည် လွန်ခဲ့သော နှစ်ပေါင်း 4.6 ဘီလီယံခန့်က ဖြစ်ပေါ်ခဲ့သည်။"
+    },
+    {
+     "headingMm": "နေ၏ စွမ်းအင်",
+     "bodyMm": "နေ၏ အလယ်ဗဟိုတွင် hydrogen အက်တမ်များသည် helium အဖြစ် ပေါင်းစပ်ပြီး စွမ်းအင်များစွာ ထုတ်လွှတ်သည်။ ဤ fusion လုပ်ငန်းစဉ်သည် နှစ်ဘီလီယံပေါင်းများစွာ ဆက်လက်ဖြစ်ပေါ်မည်။",
+     "exampleMm": "ဥပမာ - နေ�မှ အလင်းသည် ကမ္ဘာသို့ ရောက်ရန် 8 မိနစ်ခန့် ကြာသည်။"
+    },
+    {
+     "headingMm": "ကြယ်သေဆုံးမှု",
+     "bodyMm": "နေ�ကဲ့သို့ ကြယ်များသည် နောက်ဆုံးတွင် red giant ဖြစ်လာပြီး အပြင်လွှာများ လွင့်ထွက်သွားကာ white dwarf ကျန်ရစ်သည်။ ပိုကြီးသောကြယ်များသည် supernova ပေါက်ကွဲပြီး neutron star သို့မဟုတ် black hole ဖြစ်လာနိုင်သည်။",
+     "exampleMm": "ဥပမာ - Supernova ပေါက်ကွဲမှုက လေးလံသောဒြပ်စင်များကို အာကာသထဲ ပြန့်ကျဲစေသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ကြယ်များသည် ဓာတ်ငွေ့တိမ်မှ ဖြစ်ပေါ်လာသည်။",
+    "Fusion က ကြယ်စွမ်းအင် ထုတ်ပေးသည်။",
+    "ကြီးသောကြယ်များသည် supernova ပေါက်ကွဲသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "The Sun produces energy by:",
+    "options": [
+     "Chemical reactions with oxygen",
+     "Friction",
+     "Burning coal",
+     "Nuclear fusion of hydrogen into helium"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) နေ၏အလယ်ဗဟိုတွင် hydrogen ပေါင်းစပ်နေသည်။ ၂) Fusion က စွမ်းအင်များစွာ ထုတ်လွှတ်သည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-84",
+   "subjectId": "ged-science",
+   "chapterId": "sci-space",
+   "titleMm": "ဂလက်ဆီများနှင့် စကြဝဠာ",
+   "titleEn": "Galaxies and the Universe",
+   "sections": [
+    {
+     "headingMm": "ဂလက်ဆီ ဆိုသည်မှာ",
+     "bodyMm": "ဂလက်ဆီသည် ကြယ်ဘီလီယံပေါင်းများစွာ၊ ဓာတ်ငွေ့နှင့် ဖုန်မှုန့်များ gravity ဖြင့် စုပေါင်းထားသော စနစ် ဖြစ်သည်။ ကျွန်ုပ်တို့၏ ဂလက်ဆီကို Milky Way ဟု ခေါ်သည်။",
+     "exampleMm": "ဥပမာ - ညဘက်ကောင်းကင်ရှိ နို့ရောင်တန်းသည် Milky Way ၏ အစိတ်အပိုင်း ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "စကြဝဠာ ကျယ်ပြန့်လာမှု",
+     "bodyMm": "ဝေးသောဂလက်ဆီများမှ အလင်းသည် အနီဘက်သို့ ရွေ့နေပြီး ၎င်းတို့ ကျွန်ုပ်တို့မှ ဝေးရာသို့ ရွေ့နေကြောင်း ပြသည်။ ဂလက်ဆီပိုဝေးလေ ပိုမြန်မြန် ဝေးသွားလေ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - ဤတွေ့ရှိချက်က စကြဝဠာ ကျယ်ပြန့်လာနေကြောင်း ပြသည်။"
+    },
+    {
+     "headingMm": "Big Bang သီအိုရီ",
+     "bodyMm": "Big Bang သီအိုရီအရ စကြဝဠာသည် လွန်ခဲ့သော နှစ်ပေါင်း 13.8 ဘီလီယံခန့်က အလွန်ပူပြီး သိပ်သည်းသောအခြေအနေမှ စတင်ခဲ့သည်။ နောက်ခံမိုက်ခရိုလှိုင်းရောင်ခြည်သည် ဤသီအိုရီ၏ အထောက်အထားတစ်ခု ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - ဂလက်ဆီများ ဝေးသွားခြင်းနှင့် နောက်ခံရောင်ခြည်တို့သည် အဓိကအထောက်အထားများ ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Milky Way သည် ကျွန်ုပ်တို့၏ ဂလက်ဆီ ဖြစ်သည်။",
+    "ဂလက်ဆီများ ဝေးသွားနေခြင်းက ကျယ်ပြန့်မှုကို ပြသည်။",
+    "Big Bang သည် နှစ်ပေါင်း 13.8 ဘီလီယံခန့်က ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Red-shift of light from distant galaxies suggests the universe is:",
+    "options": [
+     "Expanding",
+     "Standing still",
+     "Rotating as a solid",
+     "Shrinking"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) အလင်းအနီရွေ့ခြင်းသည် အရာများ ဝေးသွားနေကြောင်း ပြသည်။ ၂) ထို့ကြောင့် စကြဝဠာ ကျယ်ပြန့်လာနေသည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-85",
+   "subjectId": "ged-science",
+   "chapterId": "sci-space",
+   "titleMm": "ဥက္ကာခဲ၊ ကြယ်တံခွန်နှင့် ဂြိုဟ်သိမ်များ",
+   "titleEn": "Asteroids, Comets and Meteors",
+   "sections": [
+    {
+     "headingMm": "ဂြိုဟ်သိမ်များ",
+     "bodyMm": "ဂြိုဟ်သိမ်များသည် Mars နှင့် Jupiter ကြားရှိ ခါးပတ်တွင် အများဆုံးရှိသော ကျောက်သားအရာများ ဖြစ်သည်။ ၎င်းတို့သည် ဂြိုဟ်အဖြစ် မဖွဲ့စည်းနိုင်ခဲ့သော ကျန်ရစ်ပစ္စည်းများ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - အကြီးဆုံးဂြိုဟ်သိမ် Ceres ကို ဂြိုဟ်ပုအဖြစ် သတ်မှတ်ထားသည်။"
+    },
+    {
+     "headingMm": "ကြယ်တံခွန်များ",
+     "bodyMm": "ကြယ်တံခွန်များသည် ရေခဲနှင့် ဖုန်မှုန့်များ ပါဝင်ပြီး နေ�နှင့် နီးလာသောအခါ အငွေ့ပျံ၍ အမြီးရှည် ဖြစ်ပေါ်လာသည်။ အမြီးသည် နေ၏ ဆန့်ကျင်ဘက်သို့ အမြဲညွှန်ပြနေသည်။",
+     "exampleMm": "ဥပမာ - Halley ကြယ်တံခွန်သည် 76 နှစ်တစ်ကြိမ် ပြန်ပေါ်လာသည်။"
+    },
+    {
+     "headingMm": "Meteor နှင့် meteorite",
+     "bodyMm": "အာကာသမှ အပိုင်းငယ်များ လေထုထဲ ဝင်လာပြီး လောင်ကျွမ်းသောအခါ ကြယ်ကြွေသည်ကို မြင်ရသည်။ မြေပြင်သို့ ရောက်ရှိသောအပိုင်းကို meteorite ဟု ခေါ်သည်။",
+     "exampleMm": "ဥပမာ - ကြယ်ကြွေအများစုသည် သဲစေ့အရွယ်သာ ရှိသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ဂြိုဟ်သိမ်ခါးပတ်သည် Mars နှင့် Jupiter ကြားတွင် ရှိသည်။",
+    "ကြယ်တံခွန်အမြီးသည် နေ၏ ဆန့်ကျင်ဘက်သို့ ညွှန်သည်။",
+    "Meteorite သည် မြေပြင်သို့ ရောက်သောအပိုင်း ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A meteorite is:",
+    "options": [
+     "A star falling from the sky",
+     "A space rock that reaches Earth's surface",
+     "A type of comet tail",
+     "A small planet"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) လေထုထဲတွင် လောင်ကျွမ်းသောအခါ ကြယ်ကြွေ မြင်ရသည်။ ၂) မြေပြင်ရောက်သောအပိုင်းကို meteorite ဟု ခေါ်သည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-86",
+   "subjectId": "ged-science",
+   "chapterId": "sci-space",
+   "titleMm": "အာကာသစူးစမ်းလေ့လာမှု",
+   "titleEn": "Space Exploration and Telescopes",
+   "sections": [
+    {
+     "headingMm": "Telescope အမျိုးအစားများ",
+     "bodyMm": "Optical telescope များသည် မြင်ရသောအလင်းကို စုဆောင်းပြီး radio telescope များသည် radio လှိုင်းများကို လက်ခံသည်။ အာကာသရှိ telescope များသည် လေထုနှောင့်ယှက်မှု မရှိသောကြောင့် ပိုကြည်လင်သောပုံရိပ် ရသည်။",
+     "exampleMm": "ဥပမာ - Hubble အာကာသ telescope သည် ဝေးသောဂလက်ဆီများ၏ ပုံရိပ်များ ပေးခဲ့သည်။"
+    },
+    {
+     "headingMm": "ဂြိုဟ်စူးစမ်းယာဉ်များ",
+     "bodyMm": "အလိုအလျောက် စူးစမ်းယာဉ်များသည် အခြားဂြိုဟ်များသို့ သွားပြီး ဓာတ်ပုံများနှင့် တိုင်းတာမှုများ ပြန်ပို့သည်။ Mars ပေါ်ရှိ rover များသည် ကျောက်များကို စမ်းသပ်ပြီး ရေအထောက်အထား ရှာဖွေသည်။",
+     "exampleMm": "ဥပမာ - လူမပါသောယာဉ်များသည် လူသားများအတွက် အန္တရာယ်ရှိသောနေရာများသို့ သွားနိုင်သည်။"
+    },
+    {
+     "headingMm": "လူသားအာကာသခရီး",
+     "bodyMm": "အာကာသယာဉ်မှူးများသည် နိုင်ငံတကာအာကာသစခန်းတွင် သုတေသနများ ပြုလုပ်ကြသည်။ အာကာသတွင် gravity နည်းသောကြောင့် ကြွက်သားနှင့် အရိုးများ အားနည်းလာတတ်ပြီး လေ့ကျင့်ခန်း ပုံမှန်လုပ်ရသည်။",
+     "exampleMm": "ဥပမာ - အာကာသစခန်းသည် ကမ္ဘာကို 90 မိနစ်တစ်ကြိမ် လှည့်ပတ်နေသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "အာကာသ telescope က ပိုကြည်လင်သောပုံရိပ် ရသည်။",
+    "Rover များသည် အခြားဂြိုဟ်များကို စူးစမ်းသည်။",
+    "အာကာသစခန်းသည် 90 မိနစ်တစ်ကြိမ် လှည့်ပတ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Why are telescopes placed in space?",
+    "options": [
+     "To use Earth's gravity",
+     "To be closer to stars by a large amount",
+     "To avoid distortion from Earth's atmosphere",
+     "Because they are cheaper there"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) လေထုသည် အလင်းကို ကွေးစေပြီး ပုံရိပ်မှုန်စေသည်။ ၂) အာကာသတွင် ဤနှောင့်ယှက်မှု မရှိပါ။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-87",
+   "subjectId": "ged-science",
+   "chapterId": "sci-method",
+   "titleMm": "Hypothesis ဖွဲ့စည်းခြင်း",
+   "titleEn": "Forming a Hypothesis",
+   "sections": [
+    {
+     "headingMm": "မေးခွန်းမှ hypothesis သို့",
+     "bodyMm": "သိပ္ပံနည်းကျ လေ့လာမှုသည် စူးစမ်းမေးခွန်းတစ်ခုမှ စတင်သည်။ Hypothesis သည် စမ်းသပ်၍ရသော ခန့်မှန်းချက်ဖြစ်ပြီး အကြောင်းပြချက် ပါဝင်သင့်သည်။",
+     "exampleMm": "ဥပမာ - 'အလင်းများလေ အပင်ပိုကြီးထွားလေ ဖြစ်မည်၊ အကြောင်းမှာ photosynthesis ပိုဖြစ်သောကြောင့်' ဟု ရေးနိုင်သည်။"
+    },
+    {
+     "headingMm": "စမ်းသပ်၍ရခြင်း",
+     "bodyMm": "ကောင်းသော hypothesis သည် တိုင်းတာ၍ရသော ရလဒ်ကို ခန့်မှန်းသည်။ 'အပင်များ ပျော်ရွှင်သည်' ကဲ့သို့ တိုင်းမရသောအရာသည် hypothesis ကောင်း မဟုတ်ပါ။",
+     "exampleMm": "ဥပမာ - အပင်အမြင့်ကို စင်တီမီတာဖြင့် တိုင်းနိုင်သောကြောင့် စမ်းသပ်နိုင်သည်။"
+    },
+    {
+     "headingMm": "ခန့်မှန်းချက်နှင့် ကောက်ချက်",
+     "bodyMm": "ခန့်မှန်းချက်ကို စမ်းသပ်မှုမတိုင်မီ ရေးပြီး ကောက်ချက်ကို ရလဒ်များရပြီးမှ ချရသည်။ ရလဒ်များသည် hypothesis ကို ထောက်ခံခြင်း သို့မဟုတ် ငြင်းပယ်ခြင်း ပြုနိုင်သည်။",
+     "exampleMm": "ဥပမာ - ရလဒ်များ မကိုက်ညီလျှင် hypothesis ကို ပြင်ဆင်ပြီး ထပ်စမ်းသပ်ရသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Hypothesis သည် စမ်းသပ်၍ရသော ခန့်မှန်းချက် ဖြစ်သည်။",
+    "တိုင်းတာ၍ရသော ရလဒ် ပါဝင်ရမည်။",
+    "ရလဒ်များက hypothesis ကို ထောက်ခံ သို့မဟုတ် ငြင်းပယ်နိုင်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which is a testable hypothesis?",
+    "options": [
+     "Plants are beautiful",
+     "Light is good",
+     "Plants are happy in sunlight",
+     "Plants given more light will grow taller in two weeks"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) အမြင့်ကို တိုင်းနိုင်ပြီး အချိန်ကာလ သတ်မှတ်ထားသည်။ ၂) ထို့ကြောင့် စမ်းသပ်၍ရသည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-88",
+   "subjectId": "ged-science",
+   "chapterId": "sci-method",
+   "titleMm": "ထိန်းချုပ်စမ်းသပ်မှု ဒီဇိုင်းဆွဲခြင်း",
+   "titleEn": "Designing a Controlled Experiment",
+   "sections": [
+    {
+     "headingMm": "အဆင့်များ စီစဉ်ခြင်း",
+     "bodyMm": "ပထမဦးစွာ independent variable ကို သတ်မှတ်ပြီး ၎င်းကို မည်သို့ပြောင်းမည်ကို ဆုံးဖြတ်ပါ။ ထို့နောက် dependent variable ကို မည်သို့တိုင်းမည်နှင့် control variable များကို စာရင်းပြုစုပါ။",
+     "exampleMm": "ဥပမာ - ရေနွေးပူချိန်နှင့် သကြားပျော်ဝင်မှုစမ်းသပ်မှုတွင် သကြားပမာဏကို တူညီစွာ ထားရသည်။"
+    },
+    {
+     "headingMm": "တရားမျှတမှု စစ်ဆေးခြင်း",
+     "bodyMm": "Variable တစ်ခုထက်ပို၍ ပြောင်းလဲမိလျှင် ရလဒ်ပြောင်းလဲမှု၏ အကြောင်းကို မသိနိုင်ပါ။ စမ်းသပ်မှုမစမီ variable စာရင်းကို ပြန်စစ်ဆေးသင့်သည်။",
+     "exampleMm": "ဥပမာ - အလင်းနှင့် ရေပမာဏနှစ်ခုလုံး ပြောင်းလျှင် မည်သည့်အချက်ကြောင့် ကြီးထွားသည်ကို မသိနိုင်ပါ။"
+    },
+    {
+     "headingMm": "ဘေးကင်းရေးနှင့် မှတ်တမ်း",
+     "bodyMm": "စမ်းသပ်မှုတွင် ဘေးကင်းရေးအန္တရာယ်များကို ကြိုတင်စဉ်းစားရမည်။ တိုင်းတာမှုအားလုံးကို ဇယားတွင် စနစ်တကျ မှတ်တမ်းတင်ထားသင့်သည်။",
+     "exampleMm": "ဥပမာ - အက်ဆစ်သုံးသောစမ်းသပ်မှုတွင် မျက်မှန်ကာကွယ်မှု တပ်ဆင်ရသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Variable တစ်ခုတည်းကိုသာ ပြောင်းရမည်။",
+    "Control variable များကို စာရင်းပြုစုရမည်။",
+    "ဘေးကင်းရေးကို ကြိုတင်စဉ်းစားရမည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "A student changes both light and water for plants. The problem is:",
+    "options": [
+     "She cannot tell which variable caused any difference",
+     "The experiment is too fair",
+     "Results will be too accurate",
+     "The plants grow too fast"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) Variable နှစ်ခု ပြောင်းထားသည်။ ၂) ရလဒ်၏ အကြောင်းကို ခွဲခြား၍ မရနိုင်ပါ။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-89",
+   "subjectId": "ged-science",
+   "chapterId": "sci-method",
+   "titleMm": "Sample နှင့် ဘက်လိုက်မှု",
+   "titleEn": "Sampling and Bias",
+   "sections": [
+    {
+     "headingMm": "ကျပန်းရွေးချယ်မှု",
+     "bodyMm": "Sample ကို ကျပန်းရွေးချယ်လျှင် လူတိုင်းတွင် ရွေးချယ်ခံရနိုင်ခြေ တူညီသည်။ ထို့ကြောင့် ရလဒ်သည် လူထုတစ်ခုလုံးကို ပိုကိုယ်စားပြုသည်။",
+     "exampleMm": "ဥပမာ - ကျောင်းသားအမည်များကို ကွန်ပျူတာဖြင့် ကျပန်းရွေးခြင်းသည် ဘက်မလိုက်ပါ။"
+    },
+    {
+     "headingMm": "ဘက်လိုက်သော sample",
+     "bodyMm": "အုပ်စုတစ်ခုတည်းကိုသာ မေးမြန်းလျှင် ရလဒ်သည် ဘက်လိုက်နိုင်သည်။ မေးခွန်းစကားလုံးရွေးချယ်မှုကလည်း အဖြေကို လွှမ်းမိုးနိုင်သည်။",
+     "exampleMm": "ဥပမာ - အားကစားကွင်းတွင် လေ့ကျင့်ခန်းအကြောင်း မေးလျှင် အဖြေများ ဘက်လိုက်မည်။"
+    },
+    {
+     "headingMm": "Sample အရွယ်အစား",
+     "bodyMm": "Sample ကြီးလေ ရလဒ်သည် ပိုယုံကြည်စိတ်ချရလေ ဖြစ်သည်။ သို့သော် sample ကြီးသော်လည်း ဘက်လိုက်နေလျှင် ရလဒ်သည် မှားနေဆဲ ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - လူ ၁၀ ဦးထက် လူ ၁,၀၀၀ ကို ကျပန်းမေးခြင်းက ပိုကောင်းသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ကျပန်းရွေးချယ်မှုက ဘက်လိုက်မှု လျှော့ချပေးသည်။",
+    "အုပ်စုတစ်ခုတည်းကို မေးလျှင် ဘက်လိုက်နိုင်သည်။",
+    "Sample ကြီးပြီး ကျပန်းဖြစ်လျှင် အကောင်းဆုံး ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "To survey a whole school fairly, the best method is to:",
+    "options": [
+     "Ask your friends",
+     "Select students randomly from all classes",
+     "Ask students who volunteer first",
+     "Ask only the football team"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) ကျပန်းရွေးချယ်မှုက အုပ်စုအားလုံးကို ကိုယ်စားပြုသည်။ ၂) ဘက်လိုက်မှု အနည်းဆုံး ဖြစ်သည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-90",
+   "subjectId": "ged-science",
+   "chapterId": "sci-method",
+   "titleMm": "တိကျမှု၊ မှန်ကန်မှုနှင့် ယုံကြည်စိတ်ချရမှု",
+   "titleEn": "Accuracy, Precision and Reliability",
+   "sections": [
+    {
+     "headingMm": "Accuracy နှင့် precision",
+     "bodyMm": "Accuracy သည် တိုင်းတာမှုသည် အမှန်တန်ဖိုးနှင့် မည်မျှနီးကပ်သည်ကို ပြသည်။ Precision သည် ထပ်ခါတိုင်းတာမှုများ အချင်းချင်း မည်မျှနီးကပ်သည်ကို ပြသည်။",
+     "exampleMm": "ဥပမာ - ပစ်မှတ်အလယ်တွင် စုနေသောမြှားများသည် accurate နှင့် precise နှစ်မျိုးလုံး ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "ထပ်ခါတိုင်းတာခြင်း",
+     "bodyMm": "တိုင်းတာမှုများကို ထပ်ခါပြုလုပ်ပြီး ပျမ်းမျှယူခြင်းက ကျပန်းအမှားများကို လျှော့ချပေးသည်။ မတူညီသောရလဒ်များစွာ ရလျှင် နည်းလမ်းကို ပြန်စစ်ဆေးသင့်သည်။",
+     "exampleMm": "ဥပမာ - အချိန်တိုင်းတာမှုကို သုံးကြိမ်ပြုလုပ်ပြီး ပျမ်းမျှယူခြင်းက ပိုကောင်းသည်။"
+    },
+    {
+     "headingMm": "စနစ်တကျ အမှား",
+     "bodyMm": "ကိရိယာချို့ယွင်းမှုကြောင့် တိုင်းတာမှုအားလုံး တစ်ဖက်သို့ လွဲနေခြင်းကို systematic error ဟု ခေါ်သည်။ ထပ်ခါတိုင်းသော်လည်း ဤအမှားကို မပြင်နိုင်ဘဲ ကိရိယာကို ပြန်ချိန်ညှိရသည်။",
+     "exampleMm": "ဥပမာ - သုညမမှန်သော ချိန်ခွင်သည် အမြဲတမ်း အလေးချိန်ပိုပြနေမည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Accuracy သည် အမှန်နှင့် နီးကပ်မှု ဖြစ်သည်။",
+    "ထပ်ခါတိုင်းပြီး ပျမ်းမျှယူခြင်းက ကျပန်းအမှား လျှော့ချပေးသည်။",
+    "Systematic error ကို ကိရိယာပြင်မှသာ ဖြေရှင်းနိုင်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Repeated measurements are very close to each other but far from the true value. They are:",
+    "options": [
+     "Accurate but not precise",
+     "Accurate and precise",
+     "Precise but not accurate",
+     "Neither precise nor accurate"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) အချင်းချင်းနီးကပ်သောကြောင့် precise ဖြစ်သည်။ ၂) အမှန်တန်ဖိုးနှင့် ဝေးသောကြောင့် accurate မဟုတ်ပါ။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-91",
+   "subjectId": "ged-science",
+   "chapterId": "sci-method",
+   "titleMm": "ဇယားဖြင့် ဒေတာစီစဉ်ခြင်း",
+   "titleEn": "Organising Data in Tables",
+   "sections": [
+    {
+     "headingMm": "ဇယားဖွဲ့စည်းပုံ",
+     "bodyMm": "ကောင်းသောဇယားတွင် ခေါင်းစဉ်၊ ကော်လံခေါင်းစဉ်များနှင့် ယူနစ်များ ပါဝင်ရမည်။ Independent variable ကို ပထမကော်လံတွင် ထားလေ့ရှိသည်။",
+     "exampleMm": "ဥပမာ - 'အချိန် (s)' နှင့် 'အပူချိန် (°C)' ဟု ယူနစ်နှင့်တကွ ရေးရသည်။"
+    },
+    {
+     "headingMm": "ထပ်ခါရလဒ်များ မှတ်တမ်းတင်ခြင်း",
+     "bodyMm": "ထပ်ခါစမ်းသပ်မှုရလဒ်များကို သီးခြားကော်လံများတွင် မှတ်တမ်းတင်ပြီး ပျမ်းမျှကော်လံ ထည့်သင့်သည်။ မူရင်းရလဒ်များကို မဖျက်ဘဲ ထိန်းသိမ်းထားရမည်။",
+     "exampleMm": "ဥပမာ - စမ်းသပ်မှု ၁၊ ၂၊ ၃ နှင့် ပျမ်းမျှ ဟူ၍ ကော်လံလေးခု ထားနိုင်သည်။"
+    },
+    {
+     "headingMm": "ဇယားမှ ပုံစံရှာခြင်း",
+     "bodyMm": "ဇယားကို ကြည့်၍ တန်ဖိုးများ တိုးလာသလား၊ ကျဆင်းသလား စစ်ဆေးနိုင်သည်။ Graph ဆွဲခြင်းက ပုံစံကို ပိုမိုရှင်းလင်းစွာ မြင်စေသည်။",
+     "exampleMm": "ဥပမာ - အပူချိန်တိုးလာသည်နှင့်အမျှ ပျော်ဝင်ချိန် လျော့နည်းလာသည်ကို ဇယားတွင် မြင်နိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ခေါင်းစဉ်နှင့် ယူနစ်များ ပါဝင်ရမည်။",
+    "ထပ်ခါရလဒ်နှင့် ပျမ်းမျှကို မှတ်တမ်းတင်ရမည်။",
+    "ဇယားမှ ပုံစံများကို ရှာဖွေနိုင်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "In a results table, units should be written:",
+    "options": [
+     "Nowhere",
+     "Only in the title",
+     "In every cell",
+     "In the column heading"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) ယူနစ်ကို ကော်လံခေါင်းစဉ်တွင် တစ်ကြိမ်ရေးရသည်။ ၂) ဆဲလ်တိုင်းတွင် ထပ်ရေးရန် မလိုပါ။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-92",
+   "subjectId": "ged-science",
+   "chapterId": "sci-method",
+   "titleMm": "Graph အမျိုးအစား ရွေးချယ်ခြင်း",
+   "titleEn": "Choosing the Right Graph",
+   "sections": [
+    {
+     "headingMm": "Bar chart",
+     "bodyMm": "Bar chart သည် အုပ်စုများကို နှိုင်းယှဉ်ရန် သင့်တော်ပြီး တိုင်များကြားတွင် ကွာဟချက် ရှိသည်။ အမျိုးအစားဒေတာအတွက် အသုံးပြုသည်။",
+     "exampleMm": "ဥပမာ - အစားအစာအမျိုးအစားအလိုက် စွမ်းအင်ပမာဏကို bar chart ဖြင့် ပြနိုင်သည်။"
+    },
+    {
+     "headingMm": "Line graph",
+     "bodyMm": "Line graph သည် ဆက်တိုက်ဒေတာနှင့် အချိန်နှင့်အမျှ ပြောင်းလဲမှုကို ပြရန် သင့်တော်သည်။ အမှတ်များကို မျဉ်းဖြင့် ဆက်ထားသည်။",
+     "exampleMm": "ဥပမာ - ရေအေးသွားစဉ် အပူချိန်ပြောင်းလဲမှုကို line graph ဖြင့် ပြနိုင်သည်။"
+    },
+    {
+     "headingMm": "Pie chart",
+     "bodyMm": "Pie chart သည် တစ်ခုလုံး၏ အစိတ်အပိုင်းများကို ရာခိုင်နှုန်းဖြင့် ပြရန် သင့်တော်သည်။ အပိုင်းအားလုံး ပေါင်းလျှင် 100% ဖြစ်ရမည်။",
+     "exampleMm": "ဥပမာ - လေထုဖွဲ့စည်းပုံကို pie chart ဖြင့် ပြနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Bar chart က အုပ်စုများကို နှိုင်းယှဉ်သည်။",
+    "Line graph က အချိန်ပြောင်းလဲမှုကို ပြသည်။",
+    "Pie chart က အချိုးအစားကို ပြသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "To show how temperature changes over 10 minutes, the best graph is:",
+    "options": [
+     "Line graph",
+     "Pictogram",
+     "Pie chart",
+     "Bar chart"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) အချိန်နှင့်အမျှ ဆက်တိုက်ပြောင်းလဲမှုကို ပြရမည်။ ၂) Line graph သည် အသင့်တော်ဆုံး ဖြစ်သည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-93",
+   "subjectId": "ged-science",
+   "chapterId": "sci-method",
+   "titleMm": "Line graph မှ ခန့်မှန်းခြင်း",
+   "titleEn": "Trends, Interpolation and Extrapolation",
+   "sections": [
+    {
+     "headingMm": "Trend ဖော်ပြခြင်း",
+     "bodyMm": "Graph မျဉ်းတက်နေလျှင် တန်ဖိုးနှစ်ခု အတူတိုးလာပြီး မျဉ်းဆင်းနေလျှင် တစ်ခုတိုးလျှင် အခြားတစ်ခု လျော့နည်းသည်။ Trend ကို ဖော်ပြရာတွင် ကိန်းဂဏန်းအထောက်အထား ထည့်သင့်သည်။",
+     "exampleMm": "ဥပမာ - 'အပူချိန် 20°C မှ 60°C သို့ တိုးသောအခါ ပျော်ဝင်ချိန် 80 s မှ 30 s သို့ လျော့နည်းသွားသည်' ဟု ရေးနိုင်သည်။"
+    },
+    {
+     "headingMm": "Interpolation",
+     "bodyMm": "တိုင်းတာထားသော အကွာအဝေးအတွင်း တန်ဖိုးကို ခန့်မှန်းခြင်းကို interpolation ဟု ခေါ်သည်။ ဤခန့်မှန်းချက်သည် ယေဘုယျအားဖြင့် ယုံကြည်စိတ်ချရသည်။",
+     "exampleMm": "ဥပမာ - 30°C နှင့် 50°C အကြား 40°C ၏ တန်ဖိုးကို graph မှ ဖတ်နိုင်သည်။"
+    },
+    {
+     "headingMm": "Extrapolation အန္တရာယ်",
+     "bodyMm": "တိုင်းတာထားသော အကွာအဝေးအပြင်ဘက် တန်ဖိုးကို ခန့်မှန်းခြင်းကို extrapolation ဟု ခေါ်သည်။ ပုံစံသည် အပြင်ဘက်တွင် ဆက်လက်တူညီမည်ဟု အာမမခံနိုင်သောကြောင့် သတိထားရသည်။",
+     "exampleMm": "ဥပမာ - အပင်ကြီးထွားမှုမျဉ်းကို ဆက်ဆွဲလျှင် အပင်သည် အဆုံးမရှိ ကြီးလာမည်ဟု မှားယွင်းစွာ ခန့်မှန်းမိနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Trend ဖော်ပြရာတွင် ကိန်းဂဏန်း ထည့်သင့်သည်။",
+    "Interpolation သည် အကွာအဝေးအတွင်း ခန့်မှန်းခြင်း ဖြစ်သည်။",
+    "Extrapolation သည် မသေချာသောကြောင့် သတိထားရသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Estimating a value beyond the measured range is called:",
+    "options": [
+     "Interpolation",
+     "Extrapolation",
+     "Averaging",
+     "Calibration"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) တိုင်းတာအကွာအဝေးအပြင်ဘက်ကို ခန့်မှန်းခြင်း ဖြစ်သည်။ ၂) ၎င်းကို extrapolation ဟု ခေါ်သည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-94",
+   "subjectId": "ged-science",
+   "chapterId": "sci-method",
+   "titleMm": "Mean၊ median၊ mode၊ range လက်တွေ့",
+   "titleEn": "Mean, Median, Mode and Range in Practice",
+   "sections": [
+    {
+     "headingMm": "တွက်ချက်နည်း ပြန်နွှေးခြင်း",
+     "bodyMm": "Mean သည် ပေါင်းလဒ်ကို အရေအတွက်ဖြင့် စားထားခြင်း ဖြစ်သည်။ Median သည် အစဉ်လိုက်စီထားသော စာရင်း၏ အလယ်တန်ဖိုးဖြစ်ပြီး mode သည် အများဆုံးပေါ်သော တန်ဖိုး ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - 3၊ 5၊ 5၊ 7၊ 10 တို့တွင် mode မှာ 5၊ median မှာ 5 ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "Range နှင့် ပြန့်ကျဲမှု",
+     "bodyMm": "Range သည် အကြီးဆုံးနှင့် အသေးဆုံးတန်ဖိုး ကွာခြားချက်ဖြစ်ပြီး ဒေတာပြန့်ကျဲမှုကို ပြသည်။ Range သေးလျှင် ရလဒ်များ ကိုက်ညီမှု ရှိသည်။",
+     "exampleMm": "ဥပမာ - 3၊ 5၊ 5၊ 7၊ 10 တို့၏ range မှာ 10 − 3 = 7 ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "မည်သည့်ပျမ်းမျှကို သုံးမလဲ",
+     "bodyMm": "Outlier ရှိလျှင် median သည် mean ထက် ပိုကိုယ်စားပြုသည်။ အမျိုးအစားဒေတာအတွက်မူ mode ကိုသာ သုံးနိုင်သည်။",
+     "exampleMm": "ဥပမာ - လစာဒေတာတွင် အလွန်မြင့်သောလစာတစ်ခုက mean ကို လွဲချော်စေနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Mean၊ median၊ mode တို့သည် ပျမ်းမျှအမျိုးအစားများ ဖြစ်သည်။",
+    "Range က ပြန့်ကျဲမှုကို ပြသည်။",
+    "Outlier ရှိလျှင် median ပိုကောင်းသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "For the data 2, 4, 4, 6, 9, the median is:",
+    "options": [
+     "9",
+     "2",
+     "4",
+     "5"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) အစဉ်လိုက်စီထားသော စာရင်း၏ အလယ်တန်ဖိုးကို ရှာပါ။ ၂) တန်ဖိုးငါးခုအနက် တတိယမှာ 4 ဖြစ်သည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-95",
+   "subjectId": "ged-science",
+   "chapterId": "sci-method",
+   "titleMm": "Scatter graph နှင့် correlation အားပမာဏ",
+   "titleEn": "Scatter Graphs and Strength of Correlation",
+   "sections": [
+    {
+     "headingMm": "Scatter graph ဆွဲခြင်း",
+     "bodyMm": "Scatter graph တွင် အမှတ်တစ်ခုစီသည် တိုင်းတာမှုအတွဲတစ်တွဲကို ကိုယ်စားပြုသည်။ အမှတ်များကို မျဉ်းဖြင့် မဆက်ဘဲ ပုံစံကို ကြည့်ရသည်။",
+     "exampleMm": "ဥပမာ - အရပ်အမြင့်နှင့် ဖိနပ်အရွယ်အစား ဆက်နွယ်မှုကို scatter graph ဖြင့် ပြနိုင်သည်။"
+    },
+    {
+     "headingMm": "Positive နှင့် negative",
+     "bodyMm": "အမှတ်များ ညာဘက်အပေါ်သို့ တက်သွားလျှင် positive correlation ဖြစ်သည်။ ညာဘက်အောက်သို့ ဆင်းသွားလျှင် negative correlation ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - လေ့ကျင့်ချိန်များလေ စာမေးပွဲအမှတ် များလေဖြစ်လျှင် positive correlation ဖြစ်သည်။"
+    },
+    {
+     "headingMm": "အားပမာဏ အကဲဖြတ်ခြင်း",
+     "bodyMm": "အမှတ်များသည် မျဉ်းဖြောင့်တစ်ခုအနီးတွင် စုနေလျှင် correlation အားကောင်းသည်။ အမှတ်များ ပြန့်ကျဲနေလျှင် correlation အားနည်းပြီး ပုံစံမရှိလျှင် correlation မရှိပါ။",
+     "exampleMm": "ဥပမာ - အရပ်နှင့် ဉာဏ်ရည်အကြား ပုံစံမရှိသောကြောင့် correlation မရှိပါ။"
+    }
+   ],
+   "keyPointsMm": [
+    "Scatter graph တွင် အမှတ်များကို မဆက်ရပါ။",
+    "Positive correlation တွင် နှစ်မျိုးလုံး အတူတိုးသည်။",
+    "အမှတ်စုနေလေ correlation အားကောင်းလေ ဖြစ်သည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Points on a scatter graph slope downwards to the right. This shows:",
+    "options": [
+     "No correlation",
+     "Causation",
+     "Positive correlation",
+     "Negative correlation"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) တစ်ခုတိုးလျှင် အခြားတစ်ခု လျော့နည်းသည်။ ၂) ဤသည်မှာ negative correlation ဖြစ်သည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-96",
+   "subjectId": "ged-science",
+   "chapterId": "sci-method",
+   "titleMm": "Confounding အချက်များ ခွဲခြားခြင်း",
+   "titleEn": "Identifying Confounding Variables",
+   "sections": [
+    {
+     "headingMm": "Confounder ဆိုသည်မှာ",
+     "bodyMm": "Confounding variable သည် လေ့လာနေသော အချက်နှစ်ခုလုံးကို သက်ရောက်ပြီး မှားယွင်းသော ဆက်နွယ်မှု ပေါ်လာစေသည်။ ၎င်းကို မထိန်းချုပ်လျှင် ကောက်ချက် မှားနိုင်သည်။",
+     "exampleMm": "ဥပမာ - ရေခဲမုန့်ရောင်းအားနှင့် ရေနစ်မှုနှစ်မျိုးလုံးကို နွေရာသီအပူချိန်က ဖြစ်စေသည်။"
+    },
+    {
+     "headingMm": "လေ့လာမှုဒီဇိုင်း ပြင်ဆင်ခြင်း",
+     "bodyMm": "ထိန်းချုပ်စမ်းသပ်မှုတွင် confounder များကို တူညီစွာ ထိန်းထားနိုင်သည်။ လူသားလေ့လာမှုများတွင် အုပ်စုများကို အသက်၊ ကျန်းမာရေးစသည်တို့ဖြင့် ကိုက်ညီအောင် ရွေးချယ်နိုင်သည်။",
+     "exampleMm": "ဥပမာ - ဆေးစမ်းသပ်မှုတွင် အုပ်စုနှစ်ခုကို အသက်အရွယ် တူညီအောင် ရွေးချယ်သည်။"
+    },
+    {
+     "headingMm": "သတင်းခေါင်းစဉ်များ အကဲဖြတ်ခြင်း",
+     "bodyMm": "'ကော်ဖီသောက်ခြင်းက သက်ရှည်စေသည်' ကဲ့သို့ ခေါင်းစဉ်များသည် correlation ကိုသာ အခြေခံထားတတ်သည်။ အခြားရှင်းလင်းချက်များ ရှိမရှိ အမြဲမေးမြန်းသင့်သည်။",
+     "exampleMm": "ဥပမာ - ကော်ဖီသောက်သူများသည် အခြားကျန်းမာရေးအလေ့အထများလည်း ကွာခြားနိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Confounder က မှားယွင်းဆက်နွယ်မှု ဖြစ်စေသည်။",
+    "ထိန်းချုပ်စမ်းသပ်မှုက confounder ကို ဖယ်ရှားပေးသည်။",
+    "ခေါင်းစဉ်များကို သတိဖြင့် အကဲဖြတ်ရမည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Ice cream sales and sunburn both rise in summer. The confounding variable is:",
+    "options": [
+     "Hot sunny weather",
+     "Shops",
+     "Ice cream",
+     "Sunburn"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) ပူနွေးသောရာသီဥတုက နှစ်မျိုးလုံးကို တိုးစေသည်။ ၂) ရေခဲမုန့်က နေလောင်ခြင်းကို မဖြစ်စေပါ။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-97",
+   "subjectId": "ged-science",
+   "chapterId": "sci-method",
+   "titleMm": "သိပ္ပံအဆိုပြုချက်များ အကဲဖြတ်ခြင်း",
+   "titleEn": "Evaluating Scientific Claims",
+   "sections": [
+    {
+     "headingMm": "အထောက်အထား စစ်ဆေးခြင်း",
+     "bodyMm": "အဆိုပြုချက်တစ်ခုကို အကဲဖြတ်ရာတွင် အထောက်အထား မည်မျှရှိသည်နှင့် မည်သို့စုဆောင်းထားသည်ကို မေးရမည်။ Sample ကြီးပြီး ထပ်ခါစမ်းသပ်ထားသော ရလဒ်များသည် ပိုယုံကြည်စိတ်ချရသည်။",
+     "exampleMm": "ဥပမာ - လူ ၁၀ ဦးအပေါ် စမ်းသပ်ထားသော ဆေးထက် လူ ၁၀,၀၀၀ အပေါ် စမ်းသပ်ထားသောဆေးက ပိုယုံကြည်ရသည်။"
+    },
+    {
+     "headingMm": "အရင်းအမြစ် ယုံကြည်စိတ်ချရမှု",
+     "bodyMm": "Peer review ပြုလုပ်ထားသော သိပ္ပံဂျာနယ်များသည် ကြော်ငြာများထက် ပိုယုံကြည်စိတ်ချရသည်။ ငွေကြေးအကျိုးစီးပွား ရှိမရှိကိုလည်း စစ်ဆေးသင့်သည်။",
+     "exampleMm": "ဥပမာ - ကုမ္ပဏီကိုယ်တိုင် ပြုလုပ်ထားသော စမ်းသပ်မှုသည် ဘက်လိုက်နိုင်သည်။"
+    },
+    {
+     "headingMm": "အန္တရာယ်နှင့် အကျိုး ချိန်ဆခြင်း",
+     "bodyMm": "ဆုံးဖြတ်ချက်ချရာတွင် အကျိုးကျေးဇူးနှင့် အန္တရာယ်နှစ်မျိုးလုံးကို ချိန်ဆရမည်။ အထောက်အထား မသေချာသေးလျှင် သတိထားသော ရွေးချယ်မှုသည် ပိုကောင်းတတ်သည်။",
+     "exampleMm": "ဥပမာ - ကာကွယ်ဆေးများ၏ အကျိုးသည် ရှားပါးသော ဘေးထွက်ဆိုးကျိုးများထက် များစွာ ပိုများသည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Sample ကြီးပြီး ထပ်ခါစမ်းသပ်ထားလျှင် ပိုယုံကြည်ရသည်။",
+    "Peer review ဂျာနယ်များသည် ပိုယုံကြည်စိတ်ချရသည်။",
+    "အကျိုးနှင့် အန္တရာယ်ကို ချိန်ဆရမည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Which source is most reliable for a health claim?",
+    "options": [
+     "A social media post",
+     "A peer-reviewed study with a large sample",
+     "A celebrity opinion",
+     "An advertisement"
+    ],
+    "answer": 1,
+    "explanationMm": "၁) Peer review က နည်းလမ်းကို စစ်ဆေးပေးသည်။ ၂) Sample ကြီးခြင်းက ရလဒ်ကို ပိုယုံကြည်စိတ်ချရစေသည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-98",
+   "subjectId": "ged-science",
+   "chapterId": "sci-method",
+   "titleMm": "သိပ္ပံပုံစံ (model) များနှင့် ကန့်သတ်ချက်များ",
+   "titleEn": "Scientific Models and Their Limitations",
+   "sections": [
+    {
+     "headingMm": "Model ဆိုသည်မှာ",
+     "bodyMm": "Model သည် ရှုပ်ထွေးသော အရာတစ်ခုကို ရိုးရှင်းစွာ ကိုယ်စားပြုထားခြင်း ဖြစ်သည်။ Model များသည် ခန့်မှန်းချက်များ ပြုလုပ်ရန်နှင့် အယူအဆများ ရှင်းပြရန် ကူညီသည်။",
+     "exampleMm": "ဥပမာ - အက်တမ်ပုံစံသည် electron များ လှည့်ပတ်နေသကဲ့သို့ ပြသော်လည်း အမှန်တကယ် ပိုရှုပ်ထွေးသည်။"
+    },
+    {
+     "headingMm": "ကန့်သတ်ချက်များ",
+     "bodyMm": "Model တိုင်းတွင် ရိုးရှင်းအောင် လုပ်ထားသောကြောင့် ကန့်သတ်ချက်များ ရှိသည်။ အထောက်အထားအသစ်များ ရလာသောအခါ model ကို ပြင်ဆင် သို့မဟုတ် အစားထိုးရသည်။",
+     "exampleMm": "ဥပမာ - ရာသီဥတုခန့်မှန်းပုံစံများသည် ရက်အနည်းငယ်အတွက်သာ တိကျသည်။"
+    },
+    {
+     "headingMm": "Model များ ပြောင်းလဲလာပုံ",
+     "bodyMm": "အက်တမ်ပုံစံသည် အစိုင်အခဲဘောလုံးမှ စတင်ပြီး နောက်ပိုင်းတွင် nucleus နှင့် electron shell ပုံစံသို့ ပြောင်းလဲလာခဲ့သည်။ ဤပြောင်းလဲမှုသည် စမ်းသပ်အထောက်အထားအသစ်များကြောင့် ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - Rutherford ၏ စမ်းသပ်မှုက nucleus ရှိကြောင်း ပြသခဲ့သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Model သည် ရိုးရှင်းသော ကိုယ်စားပြုမှု ဖြစ်သည်။",
+    "Model တိုင်းတွင် ကန့်သတ်ချက်များ ရှိသည်။",
+    "အထောက်အထားအသစ်က model ကို ပြောင်းလဲစေသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Why do scientists replace models over time?",
+    "options": [
+     "Models are never useful",
+     "Models become unfashionable",
+     "New evidence shows the old model is incomplete",
+     "Scientists get bored"
+    ],
+    "answer": 2,
+    "explanationMm": "၁) စမ်းသပ်အထောက်အထားအသစ်များ ပေါ်လာသည်။ ၂) ပုံစံဟောင်းသည် မပြည့်စုံကြောင်း သိလာသောအခါ ပြင်ဆင်ရသည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-99",
+   "subjectId": "ged-science",
+   "chapterId": "sci-method",
+   "titleMm": "ကောက်ချက်ချခြင်းနှင့် outlier များ",
+   "titleEn": "Conclusions and Anomalous Results",
+   "sections": [
+    {
+     "headingMm": "ကောက်ချက် ရေးသားခြင်း",
+     "bodyMm": "ကောက်ချက်တွင် ရလဒ်ပုံစံကို ဖော်ပြပြီး hypothesis ကို ထောက်ခံသလား ငြင်းပယ်သလား ပြောရမည်။ ကိန်းဂဏန်းအထောက်အထားကို ထည့်သွင်းဖော်ပြသင့်သည်။",
+     "exampleMm": "ဥပမာ - 'အလင်းပြင်းအား နှစ်ဆတိုးသောအခါ အပင်ကြီးထွားနှုန်း 40% တိုးလာသောကြောင့် hypothesis ကို ထောက်ခံသည်' ဟု ရေးနိုင်သည်။"
+    },
+    {
+     "headingMm": "Anomaly များ ကိုင်တွယ်ခြင်း",
+     "bodyMm": "ပုံစံနှင့် မကိုက်ညီသော ရလဒ်ကို anomaly ဟု ခေါ်သည်။ ၎င်းကို လျစ်လျူမရှုဘဲ တိုင်းတာမှုအမှား ရှိမရှိ စစ်ဆေးပြီး လိုအပ်လျှင် ထပ်စမ်းသပ်ရမည်။",
+     "exampleMm": "ဥပမာ - အပူချိန်တစ်ခုတွင် ရလဒ်သည် အခြားများနှင့် အလွန်ကွာခြားလျှင် ထိုတိုင်းတာမှုကို ထပ်လုပ်သင့်သည်။"
+    },
+    {
+     "headingMm": "ပျမ်းမျှတွက်ရာတွင်",
+     "bodyMm": "Anomaly သည် တိုင်းတာမှုအမှားကြောင့်ဖြစ်ကြောင်း သေချာလျှင် ပျမ်းမျှတွက်ရာမှ ဖယ်ထုတ်နိုင်သည်။ သို့သော် ဖယ်ထုတ်ရသည့် အကြောင်းကို မှတ်တမ်းတွင် ဖော်ပြရမည်။",
+     "exampleMm": "ဥပမာ - ရပ်တန့်နာရီကို မှားနှိပ်မိသောရလဒ်ကို ဖယ်ထုတ်နိုင်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "ကောက်ချက်တွင် ကိန်းဂဏန်းအထောက်အထား ပါရမည်။",
+    "Anomaly ကို စစ်ဆေးပြီး ထပ်စမ်းသပ်ရမည်။",
+    "ဖယ်ထုတ်ရသည့် အကြောင်းကို မှတ်တမ်းတင်ရမည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "One result is far from the pattern of the others. You should:",
+    "options": [
+     "Change it to fit the pattern",
+     "Stop the experiment",
+     "Delete it without checking",
+     "Investigate it and repeat that measurement"
+    ],
+    "answer": 3,
+    "explanationMm": "၁) Anomaly ၏ အကြောင်းကို စစ်ဆေးရမည်။ ၂) တိုင်းတာမှုကို ထပ်လုပ်ခြင်းက အကောင်းဆုံး ဖြစ်သည်။"
+   },
+   "free": false
+  },
+  {
+   "id": "ged-sci-lesson-100",
+   "subjectId": "ged-science",
+   "chapterId": "sci-method",
+   "titleMm": "Peer review နှင့် သိပ္ပံသဘောတူညီမှု",
+   "titleEn": "Peer Review and Scientific Consensus",
+   "sections": [
+    {
+     "headingMm": "Peer review လုပ်ငန်းစဉ်",
+     "bodyMm": "သုတေသနစာတမ်းတစ်စောင်ကို ထုတ်ဝေမီ အခြားကျွမ်းကျင်သူများက နည်းလမ်းနှင့် ကောက်ချက်များကို စစ်ဆေးသည်။ အမှားများ တွေ့လျှင် ပြင်ဆင်ရန် ပြန်ပို့သည်။",
+     "exampleMm": "ဥပမာ - Peer review ကြောင့် ချို့ယွင်းသော လေ့လာမှုများစွာ ထုတ်ဝေခြင်းမှ တားဆီးခံရသည်။"
+    },
+    {
+     "headingMm": "ထပ်ခါစမ်းသပ်အတည်ပြုခြင်း",
+     "bodyMm": "အခြားသုတေသီများက တူညီသောစမ်းသပ်မှုကို ပြုလုပ်ပြီး တူညီသောရလဒ် ရလျှင် ယုံကြည်မှု တိုးလာသည်။ ရလဒ်များ မကိုက်ညီလျှင် အကြောင်းကို ဆက်လက်ရှာဖွေရသည်။",
+     "exampleMm": "ဥပမာ - ဆေးအသစ်တစ်မျိုးကို နိုင်ငံအသီးသီးတွင် စမ်းသပ်အတည်ပြုပြီးမှ အသုံးပြုသည်။"
+    },
+    {
+     "headingMm": "သဘောတူညီမှု ဖြစ်ပေါ်လာပုံ",
+     "bodyMm": "အထောက်အထားများစွာ စုပုံလာပြီး ကျွမ်းကျင်သူအများစု သဘောတူလာသောအခါ သိပ္ပံသဘောတူညီမှု ဖြစ်ပေါ်သည်။ ဤသည်မှာ ထင်မြင်ချက်မဟုတ်ဘဲ အထောက်အထားအပေါ် အခြေခံထားခြင်း ဖြစ်သည်။",
+     "exampleMm": "ဥပမာ - ကာကွယ်ဆေးများ ထိရောက်ကြောင်းနှင့် ကမ္ဘာပူနွေးလာကြောင်းတို့သည် သဘောတူညီမှုရထားသော အချက်များ ဖြစ်သည်။"
+    }
+   ],
+   "keyPointsMm": [
+    "Peer review က အမှားများကို စစ်ဆေးပေးသည်။",
+    "ထပ်ခါအတည်ပြုခြင်းက ယုံကြည်မှု တိုးစေသည်။",
+    "သဘောတူညီမှုသည် အထောက်အထားအပေါ် အခြေခံသည်။"
+   ],
+   "checkQuestion": {
+    "prompt": "Peer review means:",
+    "options": [
+     "Other experts check the methods and conclusions before publication",
+     "The author checks their own work",
+     "Newspapers approve the study",
+     "Friends read your work for fun"
+    ],
+    "answer": 0,
+    "explanationMm": "၁) ကျွမ်းကျင်သူများက စာတမ်းကို စစ်ဆေးသည်။ ၂) ထုတ်ဝေမီ အမှားများကို ရှာဖွေပြင်ဆင်စေသည်။"
+   },
+   "free": false
   }
  ]
 }
