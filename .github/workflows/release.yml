@@ -6,7 +6,7 @@ on:
       tag:
         description: Release tag
         required: true
-        default: v0.1.0
+        default: v1.1.0
 
 permissions:
   contents: write
@@ -90,23 +90,24 @@ jobs:
             Offline GED + Grade 12 mock exam app with Burmese explanations.
             No account, no internet needed. Android, Windows, macOS.
 
-            ### What's inside
-            - GED (Mathematical Reasoning, RLA, Science, Social Studies) and
-              Grade 12 (Myanmar, English, Mathematics, Physics, Chemistry,
-              Biology, Economics, Geography, History) tracks
-            - 615 own-written practice questions with Burmese explanations
-            - Timed mock exams with question palette, flag and bookmark
-            - Practice mode with instant checking and AtuThin lesson links
-            - Wrong-question book with spaced repetition (1/3/7/14 days)
-            - Study plan with exam-date countdown and streak
-            - Burmese UI with English toggle, dark mode follows system
+            ### What's new in v1.1.0
+            - Questions expanded 615 -> 1,395 own-written, 39 mock sets
+              (3 per subject, longer, closer to real exam length)
+            - Pro features: weak-topic drill, custom mock builder,
+              score trend chart, readiness estimate, bookmark review,
+              progress report
+            - Real Ed25519 signed licence keys (placeholder removed)
+            - Deep AtuThin lesson links per subject
 
-            ### Honest notes (V1 starter)
-            - Mocks are exam-style subsets, shorter than real papers
-            - Grade 12 written answers and the GED essay use model-answer +
-              rubric self-check, never auto-marked
+            ### Core
+            - GED + Grade 12 tracks, timed mocks with palette/flag/bookmark
+            - Practice with instant checking + Burmese explanations
+            - Wrong-question book, spaced repetition 1/3/7/14 days
+            - Study plan, streak, Burmese UI + English toggle
+
+            ### Honest notes
+            - Mocks are exam-style subsets, not full papers
+            - Written answers / GED essay: model-answer + rubric self-check
             - Score prediction is an estimate, not a pass guarantee
-            - Licence keys are a placeholder in this build; do not sell yet
-            - Not yet verified on a real phone by the author
 
             Learn free lessons at https://www.atuthin.com/
