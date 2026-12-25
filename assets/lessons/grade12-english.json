@@ -41,7 +41,8 @@
     "answer": 0,
     "explanationMm": "အဆင့် ၁ — would ပါသောကြောင့် ဒုတိယအခြေအနေဖြစ်သည်။ အဆင့် ၂ — If နောက်တွင် past simple had သုံးရသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "grammar-timeline"
   },
   {
    "id": "grade12-english-lesson-02",
@@ -82,7 +83,8 @@
     "answer": 1,
     "explanationMm": "အဆင့် ၁ — ခန်းမသည် ဖွင့်လှစ်ခံရသောအရာဖြစ်သည်။ အဆင့် ၂ — အနာဂတ်ကံဝါကျအတွက် will be opened သုံးရသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-03",
@@ -123,7 +125,8 @@
     "answer": 2,
     "explanationMm": "အဆင့် ၁ — rapid ၏ အဓိပ္ပာယ်မှာ မြန်ဆန်သောဖြစ်သည်။ အဆင့် ၂ — fast နှင့် အဓိပ္ပာယ်တူသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "venn"
   },
   {
    "id": "grade12-english-lesson-04",
@@ -205,7 +208,8 @@
     "answer": 0,
     "explanationMm": "အဆင့် ၁ — တစ်ပိုဒ်လုံးကို ခြုံငုံသောအဖြေကို ရှာပါ။ အဆင့် ၂ — သစ်ပင်စိုက်ခြင်းနှင့် ပြုစုခြင်းနှစ်ခုလုံး ပါသောအဖြေ မှန်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-06",
@@ -246,7 +250,8 @@
     "answer": 1,
     "explanationMm": "အဆင့် ၁ — ပြုံးခြင်းနှင့် ပြေးပြောခြင်းကို ကြည့်ပါ။ အဆင့် ၂ — ဝမ်းသာစိတ်လှုပ်ရှားကြောင်း ကောက်ချက်ချနိုင်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-07",
@@ -287,7 +292,8 @@
     "answer": 2,
     "explanationMm": "အဆင့် ၁ — interested နှင့် တွဲသောပုံသေတွဲဖက်မှုကို စဉ်းစားပါ။ အဆင့် ၂ — interested in ဟု သုံးရသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-08",
@@ -328,7 +334,8 @@
     "answer": 3,
     "explanationMm": "အဆင့် ၁ — မိုးရွာသော်လည်း ပွဲဆက်ကစားခြင်းသည် ဆန့်ကျင်ဘက်ဖြစ်သည်။ အဆင့် ၂ — Nevertheless သုံးရသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-09",
@@ -369,7 +376,8 @@
     "answer": 0,
     "explanationMm": "အဆင့် ၁ — အဓိကအချက်ကို ခြုံငုံသောဝါကျကို ရှာပါ။ အဆင့် ၂ — ရေချွေတာခြင်း၏ အရေးကြီးမှုကို ဖော်ပြသောဝါကျ မှန်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-10",
@@ -410,7 +418,8 @@
     "answer": 1,
     "explanationMm": "အဆင့် ၁ — တရားဝင်စာအတွက် ယဉ်ကျေးသောနိဂုံးကို ရွေးပါ။ အဆင့် ၂ — Yours faithfully သည် သင့်တော်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-11",
@@ -451,7 +460,8 @@
     "answer": 2,
     "explanationMm": "အဆင့် ၁ — ပင်ပန်းသော်လည်း ပြီးအောင်လုပ်ခြင်းသည် ဆန့်ကျင်ဘက်ဖြစ်သည်။ အဆင့် ၂ — Nevertheless သုံးရသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-12",
@@ -492,7 +502,8 @@
     "answer": 3,
     "explanationMm": "အဆင့် ၁ — မေးခွန်းဝါကျဖြစ်ကြောင်း သတိပြုပါ။ အဆင့် ၂ — အဆုံးတွင် question mark ထည့်ရသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-13",
@@ -528,7 +539,8 @@
     ],
     "answer": 1,
     "explanationMm": "Look! နှင့် now က ယခုဖြစ်နေဆဲကို ညွှန်သောကြောင့် Present Continuous 'are playing' သုံးရသည်။"
-   }
+   },
+   "diagram": "grammar-timeline"
   },
   {
    "id": "grade12-english-lesson-14",
@@ -564,7 +576,8 @@
     ],
     "answer": 2,
     "explanationMm": "while နောက်က ရှည်သောနောက်ခံလုပ်ဆောင်ချက်ဖြစ်သောကြောင့် Past Continuous 'were walking' သုံးရသည်။"
-   }
+   },
+   "diagram": "grammar-timeline"
   },
   {
    "id": "grade12-english-lesson-15",
@@ -600,7 +613,8 @@
     ],
     "answer": 3,
     "explanationMm": "already သည် Present Perfect အချက်ပြစကားလုံးဖြစ်ပြီး he နှင့် has + past participle 'has finished' သုံးရသည်။"
-   }
+   },
+   "diagram": "grammar-timeline"
   },
   {
    "id": "grade12-english-lesson-16",
@@ -636,7 +650,8 @@
     ],
     "answer": 0,
     "explanationMm": "ရုပ်ရှင်စခြင်းသည် ကျွန်တော်ရောက်ခြင်းထက် စောသောကြောင့် Past Perfect 'had started' သုံးရသည်။"
-   }
+   },
+   "diagram": "grammar-timeline"
   },
   {
    "id": "grade12-english-lesson-17",
@@ -672,7 +687,8 @@
     ],
     "answer": 1,
     "explanationMm": "ဖန်ခွက်လဲတော့မည်ဟု သက်သေမြင်ရသော ခန့်မှန်းချက်ဖြစ်သောကြောင့် 'are going to drop' အသင့်တော်ဆုံးဖြစ်သည်။"
-   }
+   },
+   "diagram": "grammar-timeline"
   },
   {
    "id": "grade12-english-lesson-18",
@@ -708,7 +724,8 @@
     ],
     "answer": 2,
     "explanationMm": "တားမြစ်ချက်ဖြစ်သောကြောင့် mustn't သုံးရပြီး don't have to သည် မလိုအပ်ခြင်းသာဖြစ်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-19",
@@ -744,7 +761,8 @@
     ],
     "answer": 3,
     "explanationMm": "မြေစိုနေခြင်းက အတိတ်တွင် မိုးရွာခဲ့မှာသေချာကြောင်း ပြသောကြောင့် 'must have rained' သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-20",
@@ -780,7 +798,8 @@
     ],
     "answer": 0,
     "explanationMm": "အနာဂတ်ဖြစ်နိုင်ခြေဖြစ်သောကြောင့် First Conditional ပုံစံ 'will pass' သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-21",
@@ -816,7 +835,8 @@
     ],
     "answer": 1,
     "explanationMm": "Second Conditional တွင် be verb အတွက် were သုံးသောကြောင့် 'If I were you' မှန်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-22",
@@ -852,7 +872,8 @@
     ],
     "answer": 2,
     "explanationMm": "အတိတ်အခြေအနေ (had taken) နှင့် ယခုရလဒ် (now) ဖြစ်သောကြောင့် Mixed Conditional 'would live' သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-23",
@@ -888,7 +909,8 @@
     ],
     "answer": 3,
     "explanationMm": "ကျောင်းသည် ဆောက်ခံရသောအရာဖြစ်ပြီး အနာဂတ်ဖြစ်သောကြောင့် 'will be built' သုံးရသည်။"
-   }
+   },
+   "diagram": "grammar-timeline"
   },
   {
    "id": "grade12-english-lesson-24",
@@ -924,7 +946,8 @@
     ],
     "answer": 0,
     "explanationMm": "သူက ပညာသင်ဆု ရခံရသူဖြစ်သောကြောင့် Passive 'was given' သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-25",
@@ -960,7 +983,8 @@
     ],
     "answer": 1,
     "explanationMm": "will သည် Reported Speech တွင် would ဖြစ်သွားသောကြောင့် 'would help' မှန်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-26",
@@ -996,7 +1020,8 @@
     ],
     "answer": 2,
     "explanationMm": "Yes/No မေးခွန်းကို Reported လုပ်ရာတွင် if ဖြင့် ဆက်ရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-27",
@@ -1032,7 +1057,8 @@
     ],
     "answer": 3,
     "explanationMm": "အိတ်သည် အမျိုးသမီး၏ ပိုင်ဆိုင်မှုဖြစ်သောကြောင့် whose သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-28",
@@ -1068,7 +1094,8 @@
     ],
     "answer": 0,
     "explanationMm": "honest တွင် h အသံမထွက်ဘဲ သရအသံဖြင့် စသောကြောင့် an သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-29",
@@ -1104,7 +1131,8 @@
     ],
     "answer": 1,
     "explanationMm": "ရက်အတွက် on Friday၊ အချိန်အတိအကျအတွက် at 10 am သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-30",
@@ -1140,7 +1168,8 @@
     ],
     "answer": 2,
     "explanationMm": "suggest နောက်တွင် verb-ing လိုက်သောကြောင့် 'going' မှန်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-31",
@@ -1176,7 +1205,8 @@
     ],
     "answer": 3,
     "explanationMm": "easy သည် စကားလုံးတိုဖြစ်ပြီး than ပါသောကြောင့် 'easier' သုံးရသည်။ more easier မှားသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-32",
@@ -1212,7 +1242,8 @@
     ],
     "answer": 0,
     "explanationMm": "ထပ်ဝယ်ရန်လိုသည်ဟု ဆိုသောကြောင့် 'နီးပါးမရှိ' အဓိပ္ပာယ် little သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-33",
@@ -1248,7 +1279,8 @@
     ],
     "answer": 1,
     "explanationMm": "Each သည် တစ်ခုတည်းအဖြစ် သတ်မှတ်သောကြောင့် has သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-34",
@@ -1284,7 +1316,8 @@
     ],
     "answer": 2,
     "explanationMm": "အပြုဝါကျဖြစ်ပြီး auxiliary မှာ have ဖြစ်သောကြောင့် haven't you သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-35",
@@ -1320,7 +1353,8 @@
     ],
     "answer": 3,
     "explanationMm": "ယခုအခြေအနေနှင့် ဆန့်ကျင်သောဆန္ဒဖြစ်သောကြောင့် Past Simple 'had' သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-36",
@@ -1356,7 +1390,8 @@
     ],
     "answer": 0,
     "explanationMm": "ကားကို သူများပြင်ခိုင်းသောပုံစံဖြစ်သောကြောင့် have ... repaired သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-37",
@@ -1392,7 +1427,8 @@
     ],
     "answer": 1,
     "explanationMm": "Never ဖြင့် စသောကြောင့် inversion ဖြစ်ပြီး 'have I seen' သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-38",
@@ -1428,7 +1464,8 @@
     ],
     "answer": 2,
     "explanationMm": "speaks ဆိုသော verb ကို ဖော်ပြသောကြောင့် adverb 'well' သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-39",
@@ -1464,7 +1501,8 @@
     ],
     "answer": 3,
     "explanationMm": "the heavy rain သည် noun စကားစုဖြစ်သောကြောင့် Despite သုံးရသည်။"
-   }
+   },
+   "diagram": "venn"
   },
   {
    "id": "grade12-english-lesson-40",
@@ -1500,7 +1538,8 @@
     ],
     "answer": 0,
     "explanationMm": "အတိတ်ဖြစ်ရပ်ဖြစ်သောကြောင့် Past Simple 'won' သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-41",
@@ -1788,7 +1827,8 @@
     ],
     "answer": 0,
     "explanationMm": "နှစ်ဖက်စလုံး လက်ခံသည်ဟု ဆိုသောကြောင့် တရားမျှတသော fair မှန်သည်။"
-   }
+   },
+   "diagram": "venn"
   },
   {
    "id": "grade12-english-lesson-49",
@@ -1932,7 +1972,8 @@
     ],
     "answer": 0,
     "explanationMm": "will နောက်တွင် verb လိုအပ်ပြီး ထိခိုက်ခြင်းအဓိပ္ပာယ်အတွက် affect သုံးရသည်။"
-   }
+   },
+   "diagram": "venn"
   },
   {
    "id": "grade12-english-lesson-53",
@@ -2040,7 +2081,8 @@
     ],
     "answer": 3,
     "explanationMm": "postponed သည် formal တစ်လုံးတည်း verb ဖြစ်သည်။"
-   }
+   },
+   "diagram": "venn"
   },
   {
    "id": "grade12-english-lesson-56",
@@ -2112,7 +2154,8 @@
     ],
     "answer": 1,
     "explanationMm": "နှစ်ဂဏန်းကို ရှာရသောကြောင့် scanning နည်းလမ်း အသင့်တော်ဆုံးဖြစ်သည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-58",
@@ -2148,7 +2191,8 @@
     ],
     "answer": 2,
     "explanationMm": "စာပိုဒ်သည် ပျားများ၏ အလုပ်အမျိုးမျိုးကို ဖော်ပြသောကြောင့် ဒုတိယရွေးချယ်စရာ မှန်သည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-59",
@@ -2184,7 +2228,8 @@
     ],
     "answer": 3,
     "explanationMm": "စာပိုဒ်တွင် ဘတ်စ်ကား နောက်ကျတတ်သောကြောင့်ဟု တိုက်ရိုက်ဖော်ပြထားသည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-60",
@@ -2220,7 +2265,8 @@
     ],
     "answer": 0,
     "explanationMm": "ဆိုင်လူမရှိခြင်းနှင့် နာရီကြည့်နေခြင်းက အရောင်းနှေးကြောင်း ညွှန်ပြသည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-61",
@@ -2256,7 +2302,8 @@
     ],
     "answer": 1,
     "explanationMm": "အချက်အလက်များသာ ပေးသောကြောင့် inform ရည်ရွယ်ချက် ဖြစ်သည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-62",
@@ -2292,7 +2339,8 @@
     ],
     "answer": 2,
     "explanationMm": "လေးသည်ဟု ဆိုသောကြောင့် They သည် books ကို ရည်ညွှန်းသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-63",
@@ -2328,7 +2376,8 @@
     ],
     "answer": 3,
     "explanationMm": "as a result သည် ရလဒ်ကို ညွှန်ပြသော linking phrase ဖြစ်သည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-64",
@@ -2364,7 +2413,8 @@
     ],
     "answer": 0,
     "explanationMm": "Because နောက်တွင် အကြောင်းဖြစ်သော လမ်းရေလွှမ်းခြင်းကို ဖော်ပြထားသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-english-lesson-65",
@@ -2400,7 +2450,8 @@
     ],
     "answer": 1,
     "explanationMm": "Unlike သည် ကွာခြားမှုကို ဖော်ပြသောကြောင့် difference မှန်သည်။"
-   }
+   },
+   "diagram": "venn"
   },
   {
    "id": "grade12-english-lesson-66",
@@ -2436,7 +2487,8 @@
     ],
     "answer": 2,
     "explanationMm": "ပိုက်ဆံအိတ် ပြန်ပေးခြင်းက ရိုးသားမှုကို ပြသည်။"
-   }
+   },
+   "diagram": "timeline"
   },
   {
    "id": "grade12-english-lesson-67",
@@ -2472,7 +2524,8 @@
     ],
     "answer": 3,
     "explanationMm": "အကောင်းဆုံးဟူသော ဖော်ပြချက်သည် ထင်မြင်ချက်ဖြစ်ပြီး စစ်ဆေး၍မရပါ။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-68",
@@ -2508,7 +2561,8 @@
     ],
     "answer": 0,
     "explanationMm": "တနင်္ဂနွေနေ့များတွင် ပိတ်သည်ဟု ဆိုလိုသည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-69",
@@ -2544,7 +2598,8 @@
     ],
     "answer": 1,
     "explanationMm": "အမြင့်ဆုံးဘားသည် အများဆုံးတန်ဖိုးကို ပြသည်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-english-lesson-70",
@@ -2580,7 +2635,8 @@
     ],
     "answer": 2,
     "explanationMm": "အချိန်စီမံခန့်ခွဲမှုအရ ကျော်ပြီး နောက်မှ ပြန်လာသင့်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-english-lesson-71",
@@ -2616,7 +2672,8 @@
     ],
     "answer": 3,
     "explanationMm": "for ten years သည် Perfect ကာလကို ညွှန်သောကြောင့် have lived မှန်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-72",
@@ -2652,7 +2709,8 @@
     ],
     "answer": 0,
     "explanationMm": "belong နောက်တွင် to လိုက်သောကြောင့် belongs to မှန်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-73",
@@ -2688,7 +2746,8 @@
     ],
     "answer": 1,
     "explanationMm": "Superlative tallest ရှေ့တွင် the သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-74",
@@ -2724,7 +2783,8 @@
     ],
     "answer": 2,
     "explanationMm": "ကြိုးစားခြင်းနှင့် အောင်ခြင်းသည် အကြောင်း-ရလဒ် ဆက်နွယ်မှုဖြစ်သောကြောင့် therefore မှန်သည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-75",
@@ -2832,7 +2892,8 @@
     ],
     "answer": 1,
     "explanationMm": "by oneself ပုံစံဖြစ်ပြီး students အများဖြစ်သောကြောင့် themselves မှန်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-78",
@@ -2904,7 +2965,8 @@
     ],
     "answer": 3,
     "explanationMm": "His နောက်တွင် noun လိုအပ်ပြီး decide ၏ noun ပုံစံမှာ decision ဖြစ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-english-lesson-80",
@@ -2940,7 +3002,8 @@
     ],
     "answer": 0,
     "explanationMm": "စာပိုဒ်တစ်ခုလုံး ဖတ်ခြင်းဖြင့် အကြောင်းအရာကို နားလည်ပြီးမှ ဖြည့်သင့်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-english-lesson-81",
@@ -2976,7 +3039,8 @@
     ],
     "answer": 1,
     "explanationMm": "Thesis statement ကို နိဒါန်း၏ နောက်ဆုံးတွင် ထားလေ့ရှိသည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-82",
@@ -3012,7 +3076,8 @@
     ],
     "answer": 2,
     "explanationMm": "ကိုယ်ထည်စာပိုဒ်တိုင်းတွင် အကြောင်းပြချက်တစ်ခုနှင့် ထောက်ခံချက် ပါရမည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-83",
@@ -3048,7 +3113,8 @@
     ],
     "answer": 3,
     "explanationMm": "On the other hand သည် ဆန့်ကျင်ဘက်အချက်ကို မိတ်ဆက်သည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-84",
@@ -3084,7 +3150,8 @@
     ],
     "answer": 0,
     "explanationMm": "ဖြေရှင်းချက်များသည် ဆွေးနွေးထားသော အကြောင်းရင်းများနှင့် ကိုက်ညီရမည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-85",
@@ -3120,7 +3187,8 @@
     ],
     "answer": 1,
     "explanationMm": "ဖြစ်ခဲ့သော ဇာတ်လမ်းဖြစ်သောကြောင့် အတိတ်ကာလများ အဓိက သုံးသည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-86",
@@ -3156,7 +3224,8 @@
     ],
     "answer": 2,
     "explanationMm": "အနံ့နှင့် အသံအသေးစိတ် ပါသောကြောင့် ဒုတိယဝါကျ အဖော်ပြဆုံး ဖြစ်သည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-87",
@@ -3192,7 +3261,8 @@
     ],
     "answer": 3,
     "explanationMm": "အမည်မသိသော နှုတ်ဆက်ချက်အတွက် Yours faithfully သုံးရသည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-88",
@@ -3228,7 +3298,8 @@
     ],
     "answer": 0,
     "explanationMm": "တိုင်ကြားစာကို I am writing to complain about... ဖြင့် စတင်သင့်သည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-89",
@@ -3264,7 +3335,8 @@
     ],
     "answer": 1,
     "explanationMm": "အကျဉ်းချုပ်သည် အဓိကအချက်များကို ကိုယ့်စကားဖြင့် ရေးရသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-english-lesson-90",
@@ -3300,7 +3372,8 @@
     ],
     "answer": 2,
     "explanationMm": "Moreover သည် ထပ်ဖြည့်အချက်ကို မိတ်ဆက်သည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-91",
@@ -3336,7 +3409,8 @@
     ],
     "answer": 3,
     "explanationMm": "အကြံများကို အစီအစဉ်ချခြင်းသည် ပထမအဆင့် ဖြစ်သည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-92",
@@ -3372,7 +3446,8 @@
     ],
     "answer": 0,
     "explanationMm": "He နောက်တွင် verb ကို -es ထည့်ရသောကြောင့် goes မှန်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-english-lesson-93",
@@ -3408,7 +3483,8 @@
     ],
     "answer": 1,
     "explanationMm": "အတိတ်ကာလဖြစ်ပြီး ကံကို subject ထားသောကြောင့် was stolen မှန်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-94",
@@ -3444,7 +3520,8 @@
     ],
     "answer": 2,
     "explanationMm": "Present Perfect သည် Reported တွင် Past Perfect ဖြစ်သွားသောကြောင့် had lost မှန်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-95",
@@ -3480,7 +3557,8 @@
     ],
     "answer": 3,
     "explanationMm": "Book သည် အရာဝတ္ထုဖြစ်သောကြောင့် which သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-96",
@@ -3516,7 +3594,8 @@
     ],
     "answer": 0,
     "explanationMm": "သူသည် သတင်းကို ကြားသောသူဖြစ်သောကြောင့် verb-ing 'Hearing' မှန်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-97",
@@ -3552,7 +3631,8 @@
     ],
     "answer": 1,
     "explanationMm": "Although ဖြင့် စသော မှီခို clause ပါသောကြောင့် complex sentence ဖြစ်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-98",
@@ -3588,7 +3668,8 @@
     ],
     "answer": 2,
     "explanationMm": "ပိုင်ဆိုင်မှုဖြစ်ပြီး apostrophe မလိုသောကြောင့် its မှန်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-99",
@@ -3624,7 +3705,8 @@
     ],
     "answer": 3,
     "explanationMm": "မနိုင်သောအဓိပ္ပာယ်ဖြစ်သောကြောင့် too heavy to lift မှန်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-100",
@@ -3660,7 +3742,8 @@
     ],
     "answer": 0,
     "explanationMm": "If...not နှင့် အဓိပ္ပာယ်တူသော Unless သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-101",
@@ -3696,7 +3779,8 @@
     ],
     "answer": 0,
     "explanationMm": "Neither ကို singular အဖြစ် သတ်မှတ်သောကြောင့် leads သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-102",
@@ -3732,7 +3816,8 @@
     ],
     "answer": 1,
     "explanationMm": "Children သည် subject ဖြစ်ပြီး object လည်း သူတို့ပင် ဖြစ်သောကြောင့် themselves သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-103",
@@ -3768,7 +3853,8 @@
     ],
     "answer": 2,
     "explanationMm": "အပြုသဘောဝါကျဖြစ်ပြီး တံခါးဝတွင် လူတစ်ယောက် ရှိနေသောကြောင့် someone သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-104",
@@ -3804,7 +3890,8 @@
     ],
     "answer": 3,
     "explanationMm": "Subject နေရာတွင် 'သူပြောသောအရာ' ဟု ဆိုလိုသောကြောင့် What သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-105",
@@ -3840,7 +3927,8 @@
     ],
     "answer": 0,
     "explanationMm": "လက်ခံသင့်/မသင့် မသေချာသောကြောင့် whether သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-106",
@@ -3876,7 +3964,8 @@
     ],
     "answer": 1,
     "explanationMm": "အကြောင်းပြသော participle clause ဖြစ်ပြီး active အဓိပ္ပာယ်မို့ Being သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-107",
@@ -3912,7 +4001,8 @@
     ],
     "answer": 2,
     "explanationMm": "သူမက စာကို အရင်ရေးပြီးမှ ပို့သောကြောင့် Having written သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-108",
@@ -3948,7 +4038,8 @@
     ],
     "answer": 3,
     "explanationMm": "အငြင်းတူညီမှုတွင် Neither + auxiliary + subject ပုံစံဖြစ်ပြီး have never နှင့် ကိုက်ညီသော have သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-109",
@@ -3984,7 +4075,8 @@
     ],
     "answer": 0,
     "explanationMm": "It-cleft ပုံစံဖြစ်ပြီး နေရာကို အလေးပေးထားသောကြောင့် that သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-110",
@@ -4020,7 +4112,8 @@
     ],
     "answer": 1,
     "explanationMm": "အတိတ်ဖြစ်ရပ်ကို အလေးပေး အတည်ပြုသောကြောင့် did + base verb help သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-111",
@@ -4056,7 +4149,8 @@
     ],
     "answer": 2,
     "explanationMm": "get used to နောက်တွင် verb-ing လိုက်ရသောကြောင့် travelling သုံးရသည်။"
-   }
+   },
+   "diagram": "grammar-timeline"
   },
   {
    "id": "grade12-english-lesson-112",
@@ -4092,7 +4186,8 @@
     ],
     "answer": 3,
     "explanationMm": "insist that နောက်တွင် formal subjunctive အဖြစ် base verb sit သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-113",
@@ -4128,7 +4223,8 @@
     ],
     "answer": 0,
     "explanationMm": "By next year မတိုင်မီ ပြီးဆုံးမည့်အလုပ်မို့ will have built သုံးရသည်။"
-   }
+   },
+   "diagram": "grammar-timeline"
   },
   {
    "id": "grade12-english-lesson-114",
@@ -4164,7 +4260,8 @@
     ],
     "answer": 1,
     "explanationMm": "ပင်ပန်းနေသောအသွင်အပြင်မှ အတိတ်အကြောင်းကို သေချာသလောက် ခန့်မှန်းသောကြောင့် must have worked သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-115",
@@ -4200,7 +4297,8 @@
     ],
     "answer": 2,
     "explanationMm": "Compound adjective တွင် အရေအတွက်နောက်က noun ကို singular ထားပြီး hyphen သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-116",
@@ -4596,7 +4694,8 @@
     ],
     "answer": 1,
     "explanationMm": "Eventually က အချိန်ကြာပြီးနောက် နောက်ဆုံးတွင် ဖြစ်လာကြောင်း ပြသည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-127",
@@ -4632,7 +4731,8 @@
     ],
     "answer": 2,
     "explanationMm": "ကောင်းသောအချက်နှင့် မကောင်းသောအချက် နှစ်ခုလုံးပါသောကြောင့် mixed review ဖြစ်သည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-128",
@@ -4668,7 +4768,8 @@
     ],
     "answer": 3,
     "explanationMm": "Make sure... က လုပ်ဆောင်ရန် ညွှန်ကြားချက်ဖြစ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-english-lesson-129",
@@ -4704,7 +4805,8 @@
     ],
     "answer": 0,
     "explanationMm": "မျဉ်းပြေပြစ်နေလျှင် အရေအတွက် မပြောင်းလဲဘဲ stable ဖြစ်သည်။"
-   }
+   },
+   "diagram": "pie-chart"
   },
   {
    "id": "grade12-english-lesson-130",
@@ -4740,7 +4842,8 @@
     ],
     "answer": 1,
     "explanationMm": "like ဖြင့် နှိုင်းယှဉ်ထားသောကြောင့် simile ဖြစ်သည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-131",
@@ -4776,7 +4879,8 @@
     ],
     "answer": 2,
     "explanationMm": "ကွင်းတွင်းစကားများက ဇာတ်ကောင်၏ လှုပ်ရှားမှု သို့မဟုတ် ခံစားချက်ကို ပြသည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-132",
@@ -4812,7 +4916,8 @@
     ],
     "answer": 3,
     "explanationMm": "Best ဟူသောအကဲဖြတ်မှုသည် အမြင်ဖြစ်ပြီး ကျန်အချက်များက အတည်ပြုနိုင်သော fact များဖြစ်သည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-133",
@@ -4848,7 +4953,8 @@
     ],
     "answer": 0,
     "explanationMm": "DOB သည် date of birth ၏ အတိုကောက်ဖြစ်သည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-134",
@@ -4884,7 +4990,8 @@
     ],
     "answer": 1,
     "explanationMm": "Last night က အတိတ်ကို ပြပြီး watched နှင့် ညီညွတ်သောကြောင့် had သုံးရသည်။"
-   }
+   },
+   "diagram": "grammar-timeline"
   },
   {
    "id": "grade12-english-lesson-135",
@@ -4920,7 +5027,8 @@
     ],
     "answer": 2,
     "explanationMm": "နောက်ထပ်အကျိုးကျေးဇူးတစ်ခု ထပ်ဖြည့်သောကြောင့် Moreover သုံးရသည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-136",
@@ -4956,7 +5064,8 @@
     ],
     "answer": 3,
     "explanationMm": "Speaks ဟူသော verb ကို ဖော်ပြသောကြောင့် adverb fluently သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-137",
@@ -4992,7 +5101,8 @@
     ],
     "answer": 0,
     "explanationMm": "တားမြစ်ထားသောကြောင့် mustn't သုံးရပြီး don't have to က မလိုအပ်ဟုသာ ဆိုလိုသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-138",
@@ -5028,7 +5138,8 @@
     ],
     "answer": 1,
     "explanationMm": "interested in ဟု တွဲသုံးရသောကြောင့် in ရွေးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-139",
@@ -5064,7 +5175,8 @@
     ],
     "answer": 2,
     "explanationMm": "အမည်မသိသော တရားဝင်လက်ခံသူအတွက် Dear Sir/Madam သုံးရသည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-140",
@@ -5100,7 +5212,8 @@
     ],
     "answer": 3,
     "explanationMm": "သူငယ်ချင်းထံ ရင်းနှီးသောစာတွင် See you soon သင့်တော်သည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-141",
@@ -5136,7 +5249,8 @@
     ],
     "answer": 0,
     "explanationMm": "Review တွင် အမြင်နှင့် အကြောင်းပြချက် နှစ်ခုလုံး ပါရသည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-142",
@@ -5172,7 +5286,8 @@
     ],
     "answer": 1,
     "explanationMm": "ဇာတ်လမ်း၏ အထွတ်အထိပ် အရေးကြီးဆုံးအခိုက်အတန့်သည် climax ဖြစ်သည်။"
-   }
+   },
+   "diagram": "timeline"
   },
   {
    "id": "grade12-english-lesson-143",
@@ -5208,7 +5323,8 @@
     ],
     "answer": 2,
     "explanationMm": "မဂ္ဂဇင်းဆောင်းပါးတွင် ခေါင်းစဉ်နှင့် ဆွဲဆောင်သောအစ ပါရသည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-144",
@@ -5244,7 +5360,8 @@
     ],
     "answer": 3,
     "explanationMm": "အစီရင်ခံစာ၏ အကြံပြုချက်ပိုင်းတွင် တရားဝင်ပုံစံ It is recommended that... သုံးရသည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-145",
@@ -5280,7 +5397,8 @@
     ],
     "answer": 0,
     "explanationMm": "မိန့်ခွန်းအဆုံးတွင် ပရိသတ်ကို ကျေးဇူးတင်ရသည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-146",
@@ -5316,7 +5434,8 @@
     ],
     "answer": 1,
     "explanationMm": "The + comparative ပုံစံ နှစ်ခုတွဲရသောကြောင့် the more သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-147",
@@ -5352,7 +5471,8 @@
     ],
     "answer": 2,
     "explanationMm": "နေမကောင်းခြင်းက အကြောင်း၊ ကျောင်းမသွားခြင်းက ရလဒ်မို့ so သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-148",
@@ -5388,7 +5508,8 @@
     ],
     "answer": 3,
     "explanationMm": "ကလေးမနိုးစေရန် ဟူသော အငြင်းရည်ရွယ်ချက်အတွက် so as not to + verb သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-149",
@@ -5424,7 +5545,8 @@
     ],
     "answer": 0,
     "explanationMm": "Appositive phrase အတွင်း superlative ရှေ့တွင် the သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-150",
@@ -5460,7 +5582,8 @@
     ],
     "answer": 1,
     "explanationMm": "Noun clause အတွင်းတွင် subject + verb အစီအစဉ် the station is သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-151",
@@ -5496,7 +5619,8 @@
     ],
     "answer": 0,
     "explanationMm": "ဆရာဝင်လာချိန်တွင် ဆက်လုပ်နေဆဲဖြစ်သောကြောင့် past continuous were working သုံးရသည်။"
-   }
+   },
+   "diagram": "grammar-timeline"
   },
   {
    "id": "grade12-english-lesson-152",
@@ -5532,7 +5656,8 @@
     ],
     "answer": 1,
     "explanationMm": "Belong သည် stative verb ဖြစ်သောကြောင့် continuous မသုံးဘဲ has belonged သုံးရသည်။"
-   }
+   },
+   "diagram": "grammar-timeline"
   },
   {
    "id": "grade12-english-lesson-153",
@@ -5568,7 +5693,8 @@
     ],
     "answer": 2,
     "explanationMm": "တနင်္လာနေ့မှစ၍ ဆက်ဖတ်နေဆဲဖြစ်သောကြောင့် have been reading သုံးရသည်။"
-   }
+   },
+   "diagram": "grammar-timeline"
   },
   {
    "id": "grade12-english-lesson-154",
@@ -5604,7 +5730,8 @@
     ],
     "answer": 3,
     "explanationMm": "ဘတ်စ်ကား လာချိန်မတိုင်မီ ဆက်စောင့်နေခဲ့သောကြောင့် had been waiting သုံးရသည်။"
-   }
+   },
+   "diagram": "grammar-timeline"
   },
   {
    "id": "grade12-english-lesson-155",
@@ -5640,7 +5767,8 @@
     ],
     "answer": 0,
     "explanationMm": "ပြုံးချိန်ထက် နှစ်များစွာ စောသော အဖြစ်အပျက်ဖြစ်သောကြောင့် had heard သုံးရသည်။"
-   }
+   },
+   "diagram": "grammar-timeline"
   },
   {
    "id": "grade12-english-lesson-156",
@@ -5676,7 +5804,8 @@
     ],
     "answer": 1,
     "explanationMm": "အတိတ်က အစီအစဉ် မဖြစ်မြောက်ခဲ့ကြောင်း ပြသောကြောင့် were going to သုံးရသည်။"
-   }
+   },
+   "diagram": "grammar-timeline"
   },
   {
    "id": "grade12-english-lesson-157",
@@ -5712,7 +5841,8 @@
     ],
     "answer": 2,
     "explanationMm": "အတိတ်အခြေအနေကို ပြသောကြောင့် would မသုံးဘဲ used to be သုံးရသည်။"
-   }
+   },
+   "diagram": "grammar-timeline"
   },
   {
    "id": "grade12-english-lesson-158",
@@ -5748,7 +5878,8 @@
     ],
     "answer": 3,
     "explanationMm": "ထီး ယူလာခဲ့ပြီးသော်လည်း မလိုအပ်ခဲ့ကြောင်း ပြသောကြောင့် needn't have သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-159",
@@ -5784,7 +5915,8 @@
     ],
     "answer": 0,
     "explanationMm": "အခြားသူအတွက် would rather နောက်တွင် past simple stayed သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-160",
@@ -5820,7 +5952,8 @@
     ],
     "answer": 1,
     "explanationMm": "May က ဖြစ်နိုင်ခြေကိုသာ ပြသောကြောင့် အသတိထားဆုံး ဝါကျ ဖြစ်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-161",
@@ -5856,7 +5989,8 @@
     ],
     "answer": 2,
     "explanationMm": "If you should change your mind ၏ inversion ပုံစံဖြစ်သောကြောင့် Should သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-162",
@@ -5892,7 +6026,8 @@
     ],
     "answer": 3,
     "explanationMm": "ရေဆာနိုင်သောကြောင့် ကြိုယူသွားခြင်းဖြစ်သောကြောင့် in case သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-163",
@@ -5928,7 +6063,8 @@
     ],
     "answer": 0,
     "explanationMm": "It's time + subject + past simple ပုံစံဖြစ်သောကြောင့် left သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-164",
@@ -5964,7 +6100,8 @@
     ],
     "answer": 1,
     "explanationMm": "Deny နောက်တွင် gerund သုံးသောကြောင့် breaking သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-165",
@@ -6000,7 +6137,8 @@
     ],
     "answer": 2,
     "explanationMm": "အတိတ်အဖြစ်အပျက်ဖြစ်သောကြောင့် to have entered သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-166",
@@ -6036,7 +6174,8 @@
     ],
     "answer": 3,
     "explanationMm": "Look after ၏ after ကျန်ရစ်ရသောကြောင့် was looked after သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-167",
@@ -6072,7 +6211,8 @@
     ],
     "answer": 0,
     "explanationMm": "Passive အဓိပ္ပာယ်ဖြစ်သောကြောင့် past participle built သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-168",
@@ -6108,7 +6248,8 @@
     ],
     "answer": 1,
     "explanationMm": "ရှေ့က အဖြစ်အပျက်တစ်ခုလုံးကို ရည်ညွှန်းသောကြောင့် which သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-169",
@@ -6144,7 +6285,8 @@
     ],
     "answer": 2,
     "explanationMm": "Expansion သည် expand ၏ noun ပုံစံဖြစ်သောကြောင့် nominalised ဝါကျ ဖြစ်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-170",
@@ -6180,7 +6322,8 @@
     ],
     "answer": 3,
     "explanationMm": "Place phrase ကို ရှေ့ထားသော fronting ပုံစံဖြစ်သောကြောင့် In the middle of the garden သုံးရသည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-171",
@@ -6216,7 +6359,8 @@
     ],
     "answer": 0,
     "explanationMm": "Than နောက်တွင် subject + auxiliary ပုံစံ I do သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-172",
@@ -6252,7 +6396,8 @@
     ],
     "answer": 1,
     "explanationMm": "မနောက်ကျပါစေဟု ဆိုလိုသောကြောင့် I hope not သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-173",
@@ -6288,7 +6433,8 @@
     ],
     "answer": 2,
     "explanationMm": "ယေဘုယျ abstract noun ဖြစ်သောကြောင့် article မပါဘဲ Education သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-174",
@@ -6324,7 +6470,8 @@
     ],
     "answer": 3,
     "explanationMm": "ကျောင်းသားအဖြစ် ပညာသင်ရန် သွားခြင်းဖြစ်သောကြောင့် article မပါဘဲ school သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-175",
@@ -6360,7 +6507,8 @@
     ],
     "answer": 0,
     "explanationMm": "အတွေ့အကြုံပမာဏကို ဆိုလိုသောကြောင့် uncountable experience သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-176",
@@ -6396,7 +6544,8 @@
     ],
     "answer": 1,
     "explanationMm": "Police ကို plural အဖြစ် သတ်မှတ်သောကြောင့် are သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-177",
@@ -6432,7 +6581,8 @@
     ],
     "answer": 2,
     "explanationMm": "အချိန် မရှိသလောက် နည်းကြောင်း ပြသောကြောင့် little သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-178",
@@ -6468,7 +6618,8 @@
     ],
     "answer": 3,
     "explanationMm": "Comparative ကို အားဖြည့်ရန် far သုံးရပြီး very မသုံးရပါ။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-179",
@@ -6504,7 +6655,8 @@
     ],
     "answer": 0,
     "explanationMm": "ပြောသူ၏ သဘောထားကို ပြသော comment adverb Surprisingly သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-180",
@@ -6540,7 +6692,8 @@
     ],
     "answer": 1,
     "explanationMm": "Never ကို ရှေ့ထားသောကြောင့် auxiliary have ကို subject ရှေ့သို့ ရွှေ့ရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-181",
@@ -6900,7 +7053,8 @@
     ],
     "answer": 3,
     "explanationMm": "Confident က အပြုသဘောဖြစ်ပြီး ကျန်စကားလုံးများက အငြင်းသဘော ဖြစ်သည်။"
-   }
+   },
+   "diagram": "venn"
   },
   {
    "id": "grade12-english-lesson-191",
@@ -6972,7 +7126,8 @@
     ],
     "answer": 1,
     "explanationMm": "Alive နှင့် dead ကြားတွင် အလယ်အခြေအနေ မရှိသောကြောင့် complementary ဖြစ်သည်။"
-   }
+   },
+   "diagram": "venn"
   },
   {
    "id": "grade12-english-lesson-193",
@@ -7008,7 +7163,8 @@
     ],
     "answer": 2,
     "explanationMm": "ပိုင်ဆိုင်မှုကို ပြသောကြောင့် its သုံးရသည်။"
-   }
+   },
+   "diagram": "venn"
   },
   {
    "id": "grade12-english-lesson-194",
@@ -7296,7 +7452,8 @@
     ],
     "answer": 2,
     "explanationMm": "စာသားနှစ်ခုပေါင်းလျှင် ကိုယ်နှင့် စိတ် နှစ်မျိုးလုံး အကျိုးရှိကြောင်း ရသည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-202",
@@ -7332,7 +7489,8 @@
     ],
     "answer": 3,
     "explanationMm": "နမူနာကြီးသော သုတေသနရလဒ်က သက်သေအအားကောင်းဆုံး ဖြစ်သည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-203",
@@ -7368,7 +7526,8 @@
     ],
     "answer": 0,
     "explanationMm": "ကျောင်းသားအားလုံး ဝယ်နိုင်သည်ဟု ယူဆထားသောကြောင့် ထိုအဖြေ ဖြစ်သည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-204",
@@ -7404,7 +7563,8 @@
     ],
     "answer": 1,
     "explanationMm": "May possibly က မသေချာမှုကို ပြသောကြောင့် cautious ဖြစ်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-205",
@@ -7440,7 +7600,8 @@
     ],
     "answer": 2,
     "explanationMm": "ကိန်းဂဏန်းများသည် အဆိုကို သက်သေဖြင့် ထောက်ခံရန် ထည့်ထားခြင်း ဖြစ်သည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-206",
@@ -7476,7 +7637,8 @@
     ],
     "answer": 3,
     "explanationMm": "This က ရှေ့ဝါကျတစ်ခုလုံး ဖြစ်သော ဆန်ဈေးတက်ခြင်းကို ရည်ညွှန်းသည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-207",
@@ -7512,7 +7674,8 @@
     ],
     "answer": 0,
     "explanationMm": "However နောက်တွင် တူညီဝတ်စုံ၏ အကျိုးကို ပြောသောကြောင့် စာရေးသူ ထောက်ခံသည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-208",
@@ -7548,7 +7711,8 @@
     ],
     "answer": 1,
     "explanationMm": "စာသားတွင် သကြား မပါသောကြောင့် sugar ဖြစ်သည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-209",
@@ -7584,7 +7748,8 @@
     ],
     "answer": 2,
     "explanationMm": "စာပိုဒ်တစ်ခုလုံးက အကြောင်းရင်းများကို ရှင်းပြသောကြောင့် ထိုခေါင်းစဉ် ဖြစ်သည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-210",
@@ -7620,7 +7785,8 @@
     ],
     "answer": 3,
     "explanationMm": "For example ဝါကျက ရှေ့က ယေဘုယျအချက်ကို ဥပမာပေးသောကြောင့် ကိုက်ညီသည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-211",
@@ -7656,7 +7822,8 @@
     ],
     "answer": 0,
     "explanationMm": "အကျဉ်းချုပ်တွင် noun လိုအပ်ပြီး အဓိပ္ပာယ်အရ rise ဖြစ်သည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-212",
@@ -7692,7 +7859,8 @@
     ],
     "answer": 1,
     "explanationMm": "Some နှင့် all ဆန့်ကျင်သောကြောင့် False ဖြစ်သည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-213",
@@ -7728,7 +7896,8 @@
     ],
     "answer": 2,
     "explanationMm": "နောက်ဝါကျတွင် taken in ဟု ရှင်းပြထားသောကြောင့် take in ဖြစ်သည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-214",
@@ -7764,7 +7933,8 @@
     ],
     "answer": 3,
     "explanationMm": "ဖြစ်ရပ်အတွင်း ကိုယ်တိုင်ရေးသော မှတ်တမ်းဖြစ်သောကြောင့် first-hand source ဖြစ်သည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-215",
@@ -7800,7 +7970,8 @@
     ],
     "answer": 0,
     "explanationMm": "အယ်ဒီတာ့အာဘော်သည် စာဖတ်သူကို အမြင်တစ်ခု လက်ခံရန် ဆွဲဆောင်ခြင်း ဖြစ်သည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-216",
@@ -7836,7 +8007,8 @@
     ],
     "answer": 1,
     "explanationMm": "Declined က ကျခြင်း၊ gradually က ဖြည်းဖြည်းချင်း ဖြစ်သောကြောင့် fell slowly ဖြစ်သည်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-english-lesson-217",
@@ -7872,7 +8044,8 @@
     ],
     "answer": 2,
     "explanationMm": "စာပိုဒ်အလိုက် အဓိကအချက် မှတ်ထားလျှင် အဖြေရှာရန် လွယ်ကူသည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-218",
@@ -7908,7 +8081,8 @@
     ],
     "answer": 3,
     "explanationMm": "ကော်မာကြားတွင် အဓိပ္ပာယ်ဖွင့်ထားသောကြောင့် ထိုအဖြေ ဖြစ်သည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-219",
@@ -7944,7 +8118,8 @@
     ],
     "answer": 0,
     "explanationMm": "အကျိုးဆက်ကို ပြသောကြောင့် Therefore သုံးရသည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-220",
@@ -7980,7 +8155,8 @@
     ],
     "answer": 1,
     "explanationMm": "Countable noun umbrella ကို အစားထိုးသောကြောင့် one သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-221",
@@ -8016,7 +8192,8 @@
     ],
     "answer": 2,
     "explanationMm": "Preposition in နောက်တွင် gerund သုံးသောကြောင့် learning ဖြစ်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-222",
@@ -8052,7 +8229,8 @@
     ],
     "answer": 3,
     "explanationMm": "Make a decision သည် ပုံသေတွဲဖက်မှုဖြစ်သောကြောင့် make သုံးရသည်။"
-   }
+   },
+   "diagram": "venn"
   },
   {
    "id": "grade12-english-lesson-223",
@@ -8088,7 +8266,8 @@
     ],
     "answer": 0,
     "explanationMm": "Unreal conditional ဖြစ်သောကြောင့် were သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-224",
@@ -8124,7 +8303,8 @@
     ],
     "answer": 1,
     "explanationMm": "အတိတ်တွင် ဆောက်လုပ်ခံရခြင်းဖြစ်သောကြောင့် was built သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-225",
@@ -8160,7 +8340,8 @@
     ],
     "answer": 2,
     "explanationMm": "နေရာကို ရည်ညွှန်းသောကြောင့် where သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-226",
@@ -8196,7 +8377,8 @@
     ],
     "answer": 3,
     "explanationMm": "အချိန်အမှတ်တစ်ခုကို ပြသောကြောင့် since သုံးရသည်။"
-   }
+   },
+   "diagram": "grammar-timeline"
   },
   {
    "id": "grade12-english-lesson-227",
@@ -8232,7 +8414,8 @@
     ],
     "answer": 0,
     "explanationMm": "In spite of သည် ပုံသေပုံစံဖြစ်သောကြောင့် In သုံးရသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-english-lesson-228",
@@ -8268,7 +8451,8 @@
     ],
     "answer": 1,
     "explanationMm": "တစ်ခုလုံး ပြန်ဖတ်ခြင်းက အဓိပ္ပာယ်နှင့် သဒ္ဒါအမှားကို တွေ့စေသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-english-lesson-229",
@@ -8304,7 +8488,8 @@
     ],
     "answer": 2,
     "explanationMm": "ဆန့်ကျင်ဘက်အချက်၏ မှန်သောအပိုင်းကို လက်ခံသောကြောင့် concession ဖြစ်သည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-230",
@@ -8340,7 +8525,8 @@
     ],
     "answer": 3,
     "explanationMm": "အဆိုနှင့် အကြောင်းရင်း ပါဝင်သောကြောင့် အကောင်းဆုံး thesis ဖြစ်သည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-231",
@@ -8376,7 +8562,8 @@
     ],
     "answer": 0,
     "explanationMm": "Trees ကို ရည်ညွှန်းသော subject pronoun They သုံးရသည်။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-232",
@@ -8412,7 +8599,8 @@
     ],
     "answer": 1,
     "explanationMm": "Development နှင့် employment သုံးထားသောကြောင့် အတရားဝင်ဆုံး ဖြစ်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-233",
@@ -8448,7 +8636,8 @@
     ],
     "answer": 2,
     "explanationMm": "May နှင့် many သုံးထားသောကြောင့် သတိထားသော ဝါကျ ဖြစ်သည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-234",
@@ -8484,7 +8673,8 @@
     ],
     "answer": 3,
     "explanationMm": "Active ကို passive ပြောင်းထားသောကြောင့် paraphrase ဖြစ်သည်။"
-   }
+   },
+   "diagram": "venn"
   },
   {
    "id": "grade12-english-lesson-235",
@@ -8520,7 +8710,8 @@
     ],
     "answer": 0,
     "explanationMm": "အကျဉ်းချုပ်တွင် ကိုယ့်အမြင် မထည့်ရပါ။"
-   }
+   },
+   "diagram": "paragraph-structure"
   },
   {
    "id": "grade12-english-lesson-236",
@@ -8556,7 +8747,8 @@
     ],
     "answer": 1,
     "explanationMm": "Thesis ကို နိဒါန်းအဆုံးတွင် ထားတတ်သည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-237",
@@ -8592,7 +8784,8 @@
     ],
     "answer": 2,
     "explanationMm": "နိဂုံးတွင် အကြောင်းပြချက်အသစ် မထည့်ရပါ။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-238",
@@ -8628,7 +8821,8 @@
     ],
     "answer": 3,
     "explanationMm": "တိုသောဝါကျနှင့် participle ပါသော ဝါကျ ရောထားသောကြောင့် variety ရှိသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-239",
@@ -8664,7 +8858,8 @@
     ],
     "answer": 0,
     "explanationMm": "အမြင်နှစ်ဖက်လုံးနှင့် ကိုယ့်အမြင် ပါဝင်ရမည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-240",
@@ -8700,7 +8895,8 @@
     ],
     "answer": 1,
     "explanationMm": "အဖြေမလိုဘဲ စဉ်းစားစေရန် မေးသောကြောင့် rhetorical question ဖြစ်သည်။"
-   }
+   },
+   "diagram": "essay-structure"
   },
   {
    "id": "grade12-english-lesson-241",
@@ -8736,7 +8932,8 @@
     ],
     "answer": 2,
     "explanationMm": "Gerund ပုံစံ ဆက်တိုက်သုံးသောကြောင့် running ဖြစ်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-242",
@@ -8772,7 +8969,8 @@
     ],
     "answer": 3,
     "explanationMm": "Weather permitting သည် absolute phrase ပုံသေပုံစံ ဖြစ်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-243",
@@ -8808,7 +9006,8 @@
     ],
     "answer": 0,
     "explanationMm": "Cleft ပုံစံ It was...who ဖြစ်သောကြောင့် It သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-244",
@@ -8844,7 +9043,8 @@
     ],
     "answer": 1,
     "explanationMm": "Noun phrase her illness သုံးသောကြောင့် ထိုအဖြေ ဖြစ်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-245",
@@ -8880,7 +9080,8 @@
     ],
     "answer": 2,
     "explanationMm": "Without + noun phrase ပုံစံဖြစ်သောကြောင့် Without သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-246",
@@ -8916,7 +9117,8 @@
     ],
     "answer": 3,
     "explanationMm": "Can't be က မဖြစ်နိုင်ကြောင်း ပြသောကြောင့် impossible ဖြစ်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-247",
@@ -8952,7 +9154,8 @@
     ],
     "answer": 0,
     "explanationMm": "Noun phrase ရှေ့တွင် Despite သုံးသောကြောင့် ထိုအဖြေ ဖြစ်သည်။"
-   }
+   },
+   "diagram": "venn"
   },
   {
    "id": "grade12-english-lesson-248",
@@ -8988,7 +9191,8 @@
     ],
     "answer": 1,
     "explanationMm": "ရည်ရွယ်ချက်ကို ပြပြီး subject + modal လိုက်သောကြောင့် so that သုံးရသည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-249",
@@ -9024,7 +9228,8 @@
     ],
     "answer": 2,
     "explanationMm": "လမ်းလျှောက်သူသည် I ဖြစ်သောကြောင့် ထိုဝါကျ မှန်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   },
   {
    "id": "grade12-english-lesson-250",
@@ -9060,7 +9265,8 @@
     ],
     "answer": 3,
     "explanationMm": "Because သုံးထားသော တိုပြီး ရှင်းလင်းသည့် ဝါကျ ဖြစ်သည်။"
-   }
+   },
+   "diagram": "sentence-tree"
   }
  ]
 }
