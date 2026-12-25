@@ -42,7 +42,16 @@
     "explanationMm": "mass number = 15 + 16 = 31 ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "အက်တမ်ဖွဲ့စည်းပုံနှင့် isotope များ",
+    "titleEn": "Atomic Structure and Isotopes",
+    "labels": [
+     "Atomic Structure and Isotop…",
+     "အမှုန်သုံးမျိုး",
+     "Electron shell များ"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-02",
@@ -84,7 +93,16 @@
     "explanationMm": "magnesium configuration 2, 8, 2 ဖြစ်လို့ အပြင် electron 2 လုံး (Group 2)၊ shell 3 ခု (Period 3) ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Periodic table လမ်းကြောင်းများ",
+    "titleEn": "Periodic Table Trends",
+    "labels": [
+     "Periodic Table Trends",
+     "Group နှင့် period",
+     "Group 1 နှင့် Group 17"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-03",
@@ -126,7 +144,16 @@
     "explanationMm": "Mg²⁺ အတွက် Cl⁻ နှစ်လုံး လိုအပ်ပါတယ်၊ +2 + 2×(−1) = 0 ဖြစ်လို့ MgCl₂ ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Ionic နှင့် covalent နှောင်ကြိုး",
+    "titleEn": "Ionic and Covalent Bonding",
+    "labels": [
+     "Ionic and Covalent Bonding",
+     "Ionic bonding (အိုင်းယွန်းနှောင်က…",
+     "Covalent bonding (အီလက်ထရွန်မျှဝေ…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-04",
@@ -168,7 +195,16 @@
     "explanationMm": "NaCl အစိုင်အခဲမှာ ion များ မရွေ့နိုင်ဘဲ အရည်ပျော်ရင် ရွေ့နိုင်လို့ လျှပ်စစ် စီးပါတယ်။"
    },
    "free": true,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "ဖွဲ့စည်းပုံနှင့် ဂုဏ်သတ္တိ",
+    "titleEn": "Structure and Properties",
+    "labels": [
+     "Structure and Properties",
+     "Giant ionic lattice (အိုင်းယွန်းဇ…",
+     "Simple molecular နှင့် giant cova…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-05",
@@ -210,7 +246,17 @@
     "explanationMm": "n = m/Mr = 20/100 = 0.2 mol ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Mole တွက်ချက်မှုများ",
+    "titleEn": "Mole Calculations",
+    "labels": [
+     "Mole ဆိုတာ ဘာလဲ",
+     "အခြေခံ ပုံသေနည်းများ",
+     "Equation မှ တွက်ချက်ခြင်း",
+     "n = m/Mr၊ mass = n × Mr"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-06",
@@ -252,7 +298,17 @@
     "explanationMm": "volume = 0.25 dm³ ဖြစ်လို့ concentration = 0.5/0.25 = 2 mol/dm³ ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Concentration နှင့် yield",
+    "titleEn": "Concentration and Yield",
+    "labels": [
+     "Concentration (ပျော်ဝင်မှုပြင်းအာ…",
+     "Percentage yield (ရာခိုင်နှုန်းထွ…",
+     "Atom economy နှင့် limiting reage…",
+     "ဖော်မြူလာ: concentration = moles/volume…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-07",
@@ -294,7 +350,17 @@
     "explanationMm": "pH 7 အောက်ဖြစ်လို့ acidic ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "pH နှင့် neutralisation",
+    "titleEn": "pH and Neutralisation",
+    "labels": [
+     "pH and Neutralisation"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-08",
@@ -336,7 +402,20 @@
     "explanationMm": "ဘယ်ဘက်မှာ gas 4 molecule၊ ညာဘက်မှာ 2 molecule ရှိလို့ pressure တိုးရင် ammonia ဘက်သို့ ရွေ့ပါတယ်။"
    },
    "free": true,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Reversible reaction နှင့် equilibrium",
+    "titleEn": "Reversible Reactions and Equilibrium",
+    "labels": [
+     "x",
+     "y",
+     "Reversible Reactions and Eq…",
+     "Dynamic equilibrium (ရွေ့လျားဟန်ခ…"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-09",
@@ -378,7 +457,17 @@
     "explanationMm": "C₃H₆ က CnH₂n ပုံစံ ဖြစ်လို့ alkene (propene) ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Alkane နှင့် alkene များ",
+    "titleEn": "Alkanes and Alkenes",
+    "labels": [
+     "Hydrocarbon အခြေခံများ",
+     "ဓာတ်ပြုမှုများ နှိုင်းယှဉ်ခြင်း",
+     "Crude oil နှင့် cracking",
+     "alkane CnH₂n₊₂ saturated၊ alkene CnH₂n…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-10",
@@ -420,7 +509,17 @@
     "explanationMm": "alcohol များမှာ -OH functional group ပါဝင်ပါတယ်၊ ဥပမာ ethanol C₂H₅OH ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Alcohol၊ acid နှင့် polymer များ",
+    "titleEn": "Alcohols, Acids and Polymers",
+    "labels": [
+     "Functional group များ",
+     "Polymer များ",
+     "Ester နှင့် အသုံးချမှု",
+     "alcohol -OH၊ carboxylic acid -COOH၊ est…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-11",
@@ -462,7 +561,16 @@
     "explanationMm": "Q = It = 3×60 = 180 C ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Electrolysis အခြေခံများ",
+    "titleEn": "Electrolysis Basics",
+    "labels": [
+     "Electrolysis Basics",
+     "Q = It",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-12",
@@ -504,7 +612,16 @@
     "explanationMm": "zinc က copper ထက် ပို reactive ဖြစ်လို့ displacement လုပ်နိုင်ပါတယ်။ silver နဲ့ gold က reactivity ပိုနည်းပါတယ်။"
    },
    "free": true,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Reactivity series နှင့် သံချေး",
+    "titleEn": "Reactivity Series and Rusting",
+    "labels": [
+     "Reactivity Series and Rusti…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-13",
@@ -546,7 +663,16 @@
     "answer": 1,
     "explanationMm": "Chlorine တွင် electron 17 လုံးရှိပြီး 1s²2s²2p⁶3s²3p⁵ ဟု ဖြည့်ရသည်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Subshell အလိုက် Electron Configuration",
+    "titleEn": "Electron Configuration in Subshells",
+    "labels": [
+     "Electron Configuration in S…",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-14",
@@ -588,7 +714,16 @@
     "answer": 1,
     "explanationMm": "Ca သည် 4s electron 2 လုံး ဆုံးရှုံးပြီး argon configuration 1s²2s²2p⁶3s²3p⁶ ရသည်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Ion များ၏ Electron Configuration",
+    "titleEn": "Electron Configuration of Ions",
+    "labels": [
+     "Electron Configuration of I…",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-15",
@@ -630,7 +765,23 @@
     "answer": 3,
     "explanationMm": "Nuclear charge တိုးပြီး radius လျော့သောကြောင့် အပြင်ဆုံး electron ကို ပိုပြင်းထန်စွာ ဆွဲငင်ထားသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "First Ionisation Energy ၏ လမ်းကြောင်းများ",
+    "titleEn": "First Ionisation Energy Trends",
+    "labels": [
+     "First Ionisation Energy…",
+     "A",
+     "B",
+     "C"
+    ],
+    "values": [
+     51,
+     70,
+     75,
+     62
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-16",
@@ -672,7 +823,16 @@
     "answer": 3,
     "explanationMm": "စတုတ္ထအကြိမ်တွင် ရုတ်တရက်တက်သောကြောင့် အပြင်ဆုံး shell တွင် electron 3 လုံး ရှိပြီး Group 3 ဖြစ်သည်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Successive Ionisation Energies နှင့် Shell သက်သေ",
+    "titleEn": "Successive Ionisation Energies",
+    "labels": [
+     "Successive Ionisation Energ…",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-17",
@@ -714,7 +874,16 @@
     "answer": 2,
     "explanationMm": "Electron သည် စွမ်းအင်နိမ့် level သို့ ဆင်းသောအခါ စွမ်းအင်ကွာခြားချက်ကို အလင်းအဖြစ် ထုတ်လွှတ်သည်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Atomic Emission Spectra (အလင်းထုတ်လွှတ်မှု)",
+    "titleEn": "Atomic Emission Spectra",
+    "labels": [
+     "Atomic Emission Spectra",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-18",
@@ -756,7 +925,17 @@
     "answer": 0,
     "explanationMm": "Calcium ion များသည် မီးတောက်ကို အုတ်နီရောင် ဖြစ်စေသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Absorption Spectra နှင့် မီးတောက်အရောင်များ",
+    "titleEn": "Absorption Spectra and Flame Colours",
+    "labels": [
+     "Absorption spectrum တွင် အနက်မျဉ်းများ…",
+     "Flame test သည် metal ion ခွဲခြားရန် သုံ…",
+     "Na⁺ အဝါ၊ K⁺ ခရမ်းဖျော့၊ Ca²⁺ အုတ်နီရောင…",
+     "Absorption Spectra and Flame…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-19",
@@ -798,7 +977,16 @@
     "answer": 2,
     "explanationMm": "Fluorine သည် covalent bond ရှိ electron pair ကို အပြင်းထန်ဆုံး ဆွဲငင်နိုင်သည်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Atomic Radius နှင့် Electronegativity လမ်းကြောင်းများ",
+    "titleEn": "Atomic Radius and Electronegativity Trends",
+    "labels": [
+     "Atomic Radius and Electrone…",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-20",
@@ -840,7 +1028,16 @@
     "answer": 2,
     "explanationMm": "Potassium atom ပိုကြီးပြီး shielding ပိုများသောကြောင့် အပြင်ဆုံး electron ကို ပိုလွယ်ကူစွာ ဆုံးရှုံးသည်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Group 1 Alkali Metal များ၏ ဓာတ်ပြုမှု",
+    "titleEn": "Group 1 Alkali Metals Reactivity",
+    "labels": [
+     "Group 1 Alkali Metals React…",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-21",
@@ -882,7 +1079,16 @@
     "answer": 3,
     "explanationMm": "Group 2 hydroxide များ၏ solubility သည် အောက်သို့ ဆင်းလေ တိုးလာသောကြောင့် Ba(OH)₂ အပျော်ဝင်ဆုံး ဖြစ်သည်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Group 2 ဒြပ်ပေါင်းများနှင့် အသုံးချမှုများ",
+    "titleEn": "Group 2 Compounds and Their Uses",
+    "labels": [
+     "Group 2 Compounds and Their…",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-22",
@@ -924,7 +1130,23 @@
     "answer": 0,
     "explanationMm": "Bromine သည် iodine ထက် ပိုပြင်းထန်သောကြောင့် iodide ion မှ iodine ကို ဖယ်ထုတ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Group 17 Halogen များနှင့် Displacement",
+    "titleEn": "Group 17 Halogens and Displacement",
+    "labels": [
+     "Group 17 Halogens and D…",
+     "A",
+     "B",
+     "C"
+    ],
+    "values": [
+     39,
+     78,
+     44,
+     56
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-23",
@@ -966,7 +1188,16 @@
     "answer": 1,
     "explanationMm": "NH₃ ၏ lone pair သည် H⁺ သို့ ပေးဝင်ပြီး NH₄⁺ တွင် dative bond တစ်ခု ရှိသည်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Dative Covalent Bond (ပေးဝင်သော Bond)",
+    "titleEn": "Dative Covalent Bonding",
+    "labels": [
+     "Dative Covalent Bonding",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-24",
@@ -1008,7 +1239,16 @@
     "answer": 2,
     "explanationMm": "H₂O တွင် bonding pair 2 ခုနှင့် lone pair 2 ခုရှိပြီး bent ပုံသဏ္ဌာန် angle 104.5° ဖြစ်သည်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Molecule ပုံသဏ္ဌာန်များနှင့် VSEPR",
+    "titleEn": "Shapes of Molecules and VSEPR",
+    "labels": [
+     "Shapes of Molecules and VSE…",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-25",
@@ -1050,7 +1290,16 @@
     "answer": 3,
     "explanationMm": "CO₂ သည် linear ဖြစ်ပြီး ဆန့်ကျင်ဘက် dipole နှစ်ခုက အချင်းချင်း ပယ်ဖျက်ကြသည်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Bond Polarity နှင့် Molecule Polarity",
+    "titleEn": "Bond Polarity and Molecular Polarity",
+    "labels": [
+     "Bond Polarity and Molecular…",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-26",
@@ -1092,7 +1341,16 @@
     "answer": 1,
     "explanationMm": "Electron ရွေ့လျားမှုကြောင့် ဖြစ်ပေါ်သော London dispersion force သည် molecule အားလုံးတွင် ရှိသည်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Intermolecular Force အမျိုးအစားများ",
+    "titleEn": "Intermolecular Forces Overview",
+    "labels": [
+     "Intermolecular Forces Overv…",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-27",
@@ -1134,7 +1392,16 @@
     "answer": 0,
     "explanationMm": "ရေခဲတွင် hydrogen bond များက ပွင့်လင်းသော structure ဖြစ်စေပြီး သိပ်သည်းဆ လျော့နည်းစေသည်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Hydrogen Bonding နှင့် ရေ၏ ဂုဏ်သတ္တိများ",
+    "titleEn": "Hydrogen Bonding and the Properties of Water",
+    "labels": [
+     "Hydrogen Bonding and the Pr…",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-28",
@@ -1176,7 +1443,16 @@
     "answer": 1,
     "explanationMm": "အရွယ်မတူသော atom များက layer များ၏ စီစဉ်မှုကို နှောင့်ယှက်ပြီး လျှောကျရန် ခက်ခဲစေသည်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Metallic Bonding နှင့် Alloy များ",
+    "titleEn": "Metallic Bonding and Alloys",
+    "labels": [
+     "Metallic Bonding and Alloys",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-29",
@@ -1218,7 +1494,16 @@
     "answer": 3,
     "explanationMm": "Graphite တွင် carbon တစ်ခုစီမှ electron တစ်ခုသည် delocalised ဖြစ်ပြီး ရွေ့လျားနိုင်သည်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Giant Covalent Structure များ",
+    "titleEn": "Giant Covalent Structures",
+    "labels": [
+     "Giant Covalent Structures",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-30",
@@ -1260,7 +1545,16 @@
     "answer": 2,
     "explanationMm": "ဆူပွက်ရာတွင် molecule များအကြားရှိ အားနည်းသော intermolecular force များသာ ပြတ်တောက်သည်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Simple Molecular Structure နှင့် အငွေ့ပျံလွယ်မှု",
+    "titleEn": "Simple Molecular Structures and Volatility",
+    "labels": [
+     "Simple Molecular Structures…",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-31",
@@ -1302,7 +1596,16 @@
     "answer": 0,
     "explanationMm": "Ethyne ရှိ carbon တစ်ခုစီတွင် sigma bond 2 ခုသာရှိပြီး sp hybridisation linear ဖြစ်သည်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Hybridisation — sp³, sp² နှင့် sp",
+    "titleEn": "Hybridisation: sp³, sp² and sp",
+    "labels": [
+     "Hybridisation: sp³, sp² and…",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-32",
@@ -1344,7 +1647,16 @@
     "answer": 2,
     "explanationMm": "Triple bond တွင် sigma bond တစ်ခုနှင့် pi bond နှစ်ခု ပါဝင်သည်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Sigma Bond နှင့် Pi Bond များ",
+    "titleEn": "Sigma and Pi Bonds",
+    "labels": [
+     "Sigma and Pi Bonds",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-33",
@@ -1386,7 +1698,17 @@
     "answer": 3,
     "explanationMm": "CH₂ ၏ ဒြပ်ထုမှာ 14 ဖြစ်ပြီး 56÷14=4 ဖြစ်သောကြောင့် molecular formula မှာ C₄H₈ ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Empirical Formula နှင့် Molecular Formula",
+    "titleEn": "Empirical and Molecular Formulae",
+    "labels": [
+     "Empirical formula သည် အရိုးရှင်းဆုံး အခ…",
+     "Molecular formula သည် empirical ၏ အဆဖြစ…",
+     "ဒြပ်ထုကို atomic mass ဖြင့် စားရသည်",
+     "Empirical and Molecular Formu…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-34",
@@ -1428,7 +1750,17 @@
     "answer": 0,
     "explanationMm": "0.25 × 24 = 6.0 dm³ ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Gas Volume နှင့် Avogadro နိယာမ",
+    "titleEn": "Gas Volumes and Avogadro's Law",
+    "labels": [
+     "r.t.p. တွင် 1 mol gas = 24 dm³ ဖြစ်သည်",
+     "Volume အချိုးသည် coefficient အချိုးနှင့…",
+     "အပူချိန်နှင့် ဖိအား တူညီရမည်",
+     "Gas Volumes and Avogadro's Law"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-35",
@@ -1470,7 +1802,17 @@
     "answer": 3,
     "explanationMm": "H₂ သည် limiting ဖြစ်ပြီး 2.0 mol H₂ မှ H₂O 2.0 mol ထွက်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Limiting Reactant တွက်ချက်မှုများ",
+    "titleEn": "Limiting Reactant Calculations",
+    "labels": [
+     "Limiting reactant က product ပမာဏကို ဆုံ…",
+     "Coefficient ဖြင့် စား၍ နှိုင်းယှဉ်ရသည်",
+     "Excess reactant ပိုလျှံကျန်ရစ်သည်",
+     "Limiting Reactant Calculations"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-36",
@@ -1512,7 +1854,16 @@
     "answer": 0,
     "explanationMm": "20÷25×100 = 80% ဖြစ်သည်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Percentage Yield နှင့် Atom Economy",
+    "titleEn": "Percentage Yield and Atom Economy",
+    "labels": [
+     "Percentage Yield and Atom E…",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-37",
@@ -1554,7 +1905,17 @@
     "answer": 3,
     "explanationMm": "100 cm³ = 0.100 dm³ ဖြစ်ပြီး mole = 2.0 × 0.100 = 0.20 mol ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Solution Concentration နှင့် Dilution",
+    "titleEn": "Solution Concentration and Dilution",
+    "labels": [
+     "Concentration = moles ÷ volume (dm³) ဖြ…",
+     "cm³ ကို 1000 ဖြင့် စား၍ dm³ ပြောင်းရသည်",
+     "Dilution တွင် c₁V₁ = c₂V₂ ဖြစ်သည်",
+     "Solution Concentration and Di…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-38",
@@ -1596,7 +1957,17 @@
     "answer": 2,
     "explanationMm": "အချိုး 1:1 ဖြစ်ပြီး volume တူညီသောကြောင့် concentration လည်း 0.20 mol/dm³ ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Titration တွက်ချက်မှုများ",
+    "titleEn": "Titration Calculations",
+    "labels": [
+     "Burette မှ တိကျသော volume ဖတ်ရသည်",
+     "Equation အချိုးကို အမြဲသုံးရသည်",
+     "Concordant titre များ ရယူရသည်",
+     "Titration Calculations"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-39",
@@ -1638,7 +2009,17 @@
     "answer": 0,
     "explanationMm": "CaCO₃ 20 g = 0.20 mol ဖြစ်ပြီး CO₂ 0.20×44 = 8.8 g ထွက်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Equation မှ Reacting Mass တွက်ခြင်း",
+    "titleEn": "Reacting Masses from Equations",
+    "labels": [
+     "Coefficient သည် mole အချိုးဖြစ်သည်",
+     "ဒြပ်ထု → mole → အချိုး → ဒြပ်ထု အစဉ်အတိ…",
+     "Equation ကို အရင် balance လုပ်ရသည်",
+     "Reacting Masses from Equations"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-40",
@@ -1680,7 +2061,19 @@
     "answer": 1,
     "explanationMm": "27 + 273 = 300 K ဖြစ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Ideal Gas Equation (ဓာတ်ငွေ့ ညီမျှခြင်း)",
+    "titleEn": "The Ideal Gas Equation",
+    "labels": [
+     "x",
+     "y",
+     "pV = nRT ဖြစ်သည်"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-41",
@@ -1722,7 +2115,16 @@
     "answer": 3,
     "explanationMm": "Endothermic ဓာတ်ပြုမှုသည် ပတ်ဝန်းကျင်မှ အပူ စုပ်ယူသောကြောင့် အပူချိန် ကျဆင်းသည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "Exothermic နှင့် Endothermic ပြောင်းလဲမှုများ",
+    "titleEn": "Exothermic and Endothermic Changes",
+    "labels": [
+     "Exothermic",
+     "Endothermic Changes",
+     "shared"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-42",
@@ -1764,7 +2166,19 @@
     "answer": 3,
     "explanationMm": "လောင်ကျွမ်းခြင်းသည် အပူ ထုတ်လွှတ်သောကြောင့် ΔH မှာ negative ဖြစ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Standard Enthalpy of Combustion (လောင်ကျွမ်းမှု)",
+    "titleEn": "Standard Enthalpy of Combustion",
+    "labels": [
+     "progress",
+     "energy",
+     "Standard Enthalpy of Comb…"
+    ],
+    "values": [
+     5
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-43",
@@ -1806,7 +2220,19 @@
     "answer": 0,
     "explanationMm": "O₂ သည် ဒြပ်စင်၏ standard state ဖြစ်သောကြောင့် ΔHf မှာ သုည ဖြစ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Standard Enthalpy of Formation (ဖွဲ့စည်းမှု)",
+    "titleEn": "Standard Enthalpy of Formation",
+    "labels": [
+     "progress",
+     "energy",
+     "H = product − reactant ဖြစ်သည်"
+    ],
+    "values": [
+     5
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-44",
@@ -1848,7 +2274,19 @@
     "answer": 2,
     "explanationMm": "Hess နိယာမအရ ΔH သည် အစနှင့် အဆုံးအခြေအနေများအပေါ်သာ မူတည်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Hess နိယာမနှင့် Enthalpy Cycle များ",
+    "titleEn": "Hess's Law and Enthalpy Cycles",
+    "labels": [
+     "progress",
+     "energy",
+     "Hess's Law and Enthalpy C…"
+    ],
+    "values": [
+     5
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-45",
@@ -1890,7 +2328,16 @@
     "answer": 1,
     "explanationMm": "ဖျက်စွမ်းအင် 436+193=629, ဖွဲ့စွမ်းအင် 2×366=732 ဖြစ်ပြီး ΔH=629−732=−103 kJ/mol ဖြစ်သည်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Bond Enthalpy တွက်ချက်မှုများ",
+    "titleEn": "Bond Enthalpy Calculations",
+    "labels": [
+     "Bond Enthalpy Calculations",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-46",
@@ -1932,7 +2379,19 @@
     "answer": 2,
     "explanationMm": "q = 200×4.18×10 = 8360 J ဖြစ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Calorimetry တွက်ချက်မှုများ",
+    "titleEn": "Calorimetry Calculations",
+    "labels": [
+     "x",
+     "y",
+     "q = mcΔT ဖြစ်သည်"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-47",
@@ -1974,7 +2433,19 @@
     "answer": 2,
     "explanationMm": "Strong acid နှင့် strong alkali တိုင်းတွင် တူညီသော ionic ဓာတ်ပြုမှုသာ ဖြစ်ပေါ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Enthalpy of Neutralisation (ကြားနေဖြစ်မှု)",
+    "titleEn": "Enthalpy of Neutralisation",
+    "labels": [
+     "progress",
+     "energy",
+     "Enthalpy of Neutralisation"
+    ],
+    "values": [
+     5
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-48",
@@ -2016,7 +2487,19 @@
     "answer": 0,
     "explanationMm": "MgO တွင် ion charge များ 2+ နှင့် 2− ဖြစ်ပြီး ion များ သေးသောကြောင့် ဆွဲငင်အား အပြင်းထန်ဆုံး ဖြစ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Lattice Enthalpy နှင့် Born–Haber အယူအဆ",
+    "titleEn": "Lattice Enthalpy and Born–Haber Ideas",
+    "labels": [
+     "progress",
+     "energy",
+     "Lattice Enthalpy and Born…"
+    ],
+    "values": [
+     5
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-49",
@@ -2058,7 +2541,19 @@
     "answer": 1,
     "explanationMm": "Activation energy ထက် များသော စွမ်းအင်နှင့် မှန်ကန်သော ဦးတည်ချက် နှစ်ခုစလုံး လိုအပ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Collision Theory (တိုက်မိမှု သီအိုရီ)",
+    "titleEn": "Collision Theory",
+    "labels": [
+     "time",
+     "rate",
+     "Collision Theory"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-50",
@@ -2100,7 +2595,17 @@
     "answer": 1,
     "explanationMm": "အမှုန့်တွင် surface area ပိုကြီးသောကြောင့် acid particle များ တိုက်မိရန် နေရာ ပိုများသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Concentration, Pressure နှင့် Surface Area ၏ သက်ရောက်မှု",
+    "titleEn": "Concentration, Pressure and Surface Area Effects on Rate",
+    "labels": [
+     "Concentration တိုးလျှင် တိုက်မိမှု များ…",
+     "Gas pressure တိုးလျှင် နှုန်း မြန်လာသည်",
+     "အမှုန့်ဖြစ်လျှင် surface area တိုးသည်",
+     "Concentration, Pressure and S…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-51",
@@ -2142,7 +2647,19 @@
     "answer": 3,
     "explanationMm": "အပူချိန် အနည်းငယ် တိုးရုံဖြင့် activation energy ကျော်လွန်သော particle အချိုး များစွာ တိုးလာသည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အပူချိန်နှင့် Activation Energy",
+    "titleEn": "Temperature and Activation Energy",
+    "labels": [
+     "progress",
+     "energy",
+     "Temperature and Activatio…"
+    ],
+    "values": [
+     5
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-52",
@@ -2184,7 +2701,17 @@
     "answer": 2,
     "explanationMm": "Catalyst သည် activation energy နိမ့်သော လမ်းကြောင်းကို ပေးသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Catalyst များနှင့် ဓာတ်ပြုလမ်းကြောင်းများ",
+    "titleEn": "Catalysts and Reaction Pathways",
+    "labels": [
+     "Catalyst သည် activation energy ကို လျော…",
+     "Catalyst သည် မကုန်ဆုံးပါ",
+     "ΔH နှင့် product မပြောင်းလဲပါ",
+     "Catalysts and Reaction Pathwa…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-53",
@@ -2226,7 +2753,23 @@
     "answer": 0,
     "explanationMm": "Curve အောက်ရှိ စုစုပေါင်း ဧရိယာသည် particle စုစုပေါင်း အရေအတွက်ကို ကိုယ်စားပြုသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Maxwell–Boltzmann Distribution (စွမ်းအင် ဖြန့်ဝေမှု)",
+    "titleEn": "Maxwell–Boltzmann Distribution",
+    "labels": [
+     "Maxwell–Boltzmann Distr…",
+     "A",
+     "B",
+     "C"
+    ],
+    "values": [
+     40,
+     89,
+     75,
+     81
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-54",
@@ -2268,7 +2811,17 @@
     "answer": 2,
     "explanationMm": "Graph ၏ gradient သည် အချိန်တစ်ယူနစ်တွင် ဖြစ်ပေါ်သော product ပမာဏဖြစ်ပြီး နှုန်းဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဓာတ်ပြုနှုန်းကို စမ်းသပ်တိုင်းတာခြင်း",
+    "titleEn": "Measuring Reaction Rates Experimentally",
+    "labels": [
+     "Gradient သည် နှုန်းကို ပြသည်",
+     "အစပိုင်းနှုန်းမှာ အမြန်ဆုံး ဖြစ်သည်",
+     "Gas volume, ဒြပ်ထုဆုံးရှုံးမှု သို့မဟုတ…",
+     "Measuring Reaction Rates Expe…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-55",
@@ -2310,7 +2863,19 @@
     "answer": 2,
     "explanationMm": "နှုန်းမှာ concentration ၏ နှစ်ထပ်ကိန်းနှင့် အချိုးကျသောကြောင့် second order ဖြစ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Rate Equation နှင့် Order of Reaction",
+    "titleEn": "Rate Equations and Order of Reaction",
+    "labels": [
+     "time",
+     "rate",
+     "Rate Equations and Order…"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-56",
@@ -2352,7 +2917,19 @@
     "answer": 0,
     "explanationMm": "ညာဘက်တွင် gas mole နည်းသောကြောင့် pressure တိုးလျှင် equilibrium ညာဘက်သို့ ရွေ့သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Dynamic Equilibrium နှင့် Le Chatelier နိယာမ",
+    "titleEn": "Dynamic Equilibrium and Le Chatelier's Principle",
+    "labels": [
+     "x",
+     "y",
+     "Dynamic Equilibrium and Le…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-57",
@@ -2394,7 +2971,19 @@
     "answer": 2,
     "explanationMm": "Kc = [B]÷[A] = 1.50÷0.50 = 3.0 ဖြစ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Equilibrium Constant Kc တွက်ချက်မှုများ",
+    "titleEn": "Equilibrium Constant Kc Calculations",
+    "labels": [
+     "x",
+     "y",
+     "Equilibrium Constant Kc Cal…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-58",
@@ -2436,7 +3025,19 @@
     "answer": 1,
     "explanationMm": "0.25 × 200 = 50 kPa ဖြစ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Kp နှင့် Partial Pressure များ",
+    "titleEn": "Equilibrium Constant Kp and Partial Pressures",
+    "labels": [
+     "x",
+     "y",
+     "Partial pressure = mole fract…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-59",
@@ -2478,7 +3079,17 @@
     "answer": 1,
     "explanationMm": "[H⁺] = 0.10 mol/dm³ ဖြစ်ပြီး pH = −log₁₀(0.10) = 1.0 ဖြစ်သည်။"
    },
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "Strong Acid, Weak Acid နှင့် pH",
+    "titleEn": "Strong and Weak Acids and pH",
+    "labels": [
+     "Strong and Weak Acids and pH"
+    ],
+    "values": [
+     -1
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-60",
@@ -2520,7 +3131,17 @@
     "answer": 2,
     "explanationMm": "Ka အကြီးဆုံးဖြစ်သော 1.0×10⁻³ သည် အပြင်းထန်ဆုံး acid ဖြစ်သည်။"
    },
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "Weak Acid ၏ Ka နှင့် pKa",
+    "titleEn": "Weak Acid Ka and pKa",
+    "labels": [
+     "Weak Acid Ka and pKa"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-61",
@@ -2562,7 +3183,17 @@
     "answer": 1,
     "explanationMm": "pOH = −log₁₀(0.10)=1.0 ဖြစ်ပြီး pH=14−1.0=13.0 ဖြစ်သည်။"
    },
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "Base, Alkali နှင့် pOH",
+    "titleEn": "Bases, Alkalis and pOH",
+    "labels": [
+     "Bases, Alkalis and pOH"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-62",
@@ -2604,7 +3235,17 @@
     "answer": 1,
     "explanationMm": "Acidic buffer တွင် weak acid နှင့် ၎င်း၏ salt ပါဝင်သည်။"
    },
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "Buffer Solution များ",
+    "titleEn": "Buffer Solutions",
+    "labels": [
+     "Buffer Solutions"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-63",
@@ -2646,7 +3287,19 @@
     "answer": 2,
     "explanationMm": "Weak acid–strong alkali ၏ pH ခုန်တက်မှုသည် alkaline ဘက်တွင် ဖြစ်ပြီး phenolphthalein သင့်တော်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Titration Curve များနှင့် Indicator များ",
+    "titleEn": "Titration Curves and Indicators",
+    "labels": [
+     "volume added",
+     "pH",
+     "Titration Curves and Indi…"
+    ],
+    "values": [
+     5
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-64",
@@ -2688,7 +3341,17 @@
     "answer": 3,
     "explanationMm": "Sodium ethanoate သည် weak acid နှင့် strong base မှ ဖြစ်ပေါ်သောကြောင့် alkaline ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Salt Hydrolysis (ဆား ရေဓာတ်ပြုမှု)",
+    "titleEn": "Salt Hydrolysis",
+    "labels": [
+     "Strong acid + weak base salt သည် acidic…",
+     "Weak acid + strong base salt သည် alkali…",
+     "Strong acid + strong base salt သည် neut…",
+     "Salt Hydrolysis"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-65",
@@ -2730,7 +3393,17 @@
     "answer": 2,
     "explanationMm": "Barium sulfate သည် insoluble ဖြစ်ပြီး အဖြူရောင် precipitate ထွက်ပေါ်လာသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Solubility နှင့် Precipitation",
+    "titleEn": "Solubility and Precipitation",
+    "labels": [
+     "Nitrate အားလုံး ပျော်ဝင်သည်",
+     "BaSO₄ သည် insoluble ဖြစ်သည်",
+     "Precipitation သည် ionic ဓာတ်ပြုမှုဖြစ်သ…",
+     "Solubility and Precipitation"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-66",
@@ -2772,7 +3445,17 @@
     "answer": 0,
     "explanationMm": "Fluoride ion 2 ခု ဖြစ်ပေါ်သောကြောင့် [F⁻] ကို နှစ်ထပ်ကိန်း တင်ရသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Solubility Product Ksp (ပျော်ဝင်မှု မြှောက်လဒ်)",
+    "titleEn": "Solubility Product Ksp",
+    "labels": [
+     "Ksp သေးလေ ပျော်ဝင်မှု နည်းလေဖြစ်သည်",
+     "Coefficient များသည် power ဖြစ်သည်",
+     "အစိုင်အခဲကို expression တွင် မထည့်ပါ",
+     "Solubility Product Ksp"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-67",
@@ -2814,7 +3497,17 @@
     "answer": 3,
     "explanationMm": "Common ion Cl⁻ ကြောင့် equilibrium သည် AgCl အစိုင်အခဲဘက်သို့ ရွေ့ပြီး ပျော်ဝင်မှု လျော့နည်းသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Common Ion Effect (တူညီသော Ion အကျိုးသက်ရောက်မှု)",
+    "titleEn": "The Common Ion Effect",
+    "labels": [
+     "Common ion က ပျော်ဝင်မှုကို လျော့ချသည်",
+     "Equilibrium အစိုင်အခဲဘက်သို့ ရွေ့သည်",
+     "Buffer များတွင်လည်း ဤအကျိုးသက်ရောက်မှု…",
+     "The Common Ion Effect"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-68",
@@ -2856,7 +3549,16 @@
     "answer": 1,
     "explanationMm": "2(+1)+2Cr+7(−2)=0 ဖြစ်သောကြောင့် 2Cr=+12 ဖြစ်ပြီး Cr မှာ +6 ဖြစ်သည်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Oxidation Number များ",
+    "titleEn": "Oxidation Numbers",
+    "labels": [
+     "Oxidation Numbers",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-69",
@@ -2898,7 +3600,16 @@
     "answer": 1,
     "explanationMm": "Iron သည် electron ဆုံးရှုံးပြီး Fe²⁺ ဖြစ်လာသောကြောင့် oxidise ဖြစ်သည်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Redox Half Equation များ Balance လုပ်ခြင်း",
+    "titleEn": "Balancing Redox Half Equations",
+    "labels": [
+     "Balancing Redox Half Equati…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-70",
@@ -2940,7 +3651,16 @@
     "answer": 0,
     "explanationMm": "EMF = 0.34 − (−0.76) = 1.10 V ဖြစ်သည်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Electrochemical Cell များနှင့် EMF",
+    "titleEn": "Electrochemical Cells and EMF",
+    "labels": [
+     "Electrochemical Cells and E…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-71",
@@ -2982,7 +3702,16 @@
     "answer": 0,
     "explanationMm": "Standard condition များမှာ 1.0 mol/dm³, 100 kPa နှင့် 298 K ဖြစ်သည်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Standard Electrode Potential များ",
+    "titleEn": "Standard Electrode Potentials",
+    "labels": [
+     "Standard Electrode Potentia…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-72",
@@ -3024,7 +3753,16 @@
     "answer": 0,
     "explanationMm": "Potential အလွန်မြင့်သော species သည် electron ကို လွယ်ကူစွာ ရရှိပြီး ပြင်းထန်သော oxidising agent ဖြစ်သည်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Redox ဓာတ်ပြုမှုများကို ခန့်မှန်းခြင်း",
+    "titleEn": "Predicting Redox Reactions",
+    "labels": [
+     "Predicting Redox Reactions",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-73",
@@ -3066,7 +3804,16 @@
     "answer": 0,
     "explanationMm": "Sodium သည် hydrogen ထက် ပိုပြင်းထန်သောကြောင့် cathode တွင် hydrogen ထွက်သည်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Molten နှင့် Aqueous ဒြပ်ပေါင်းများ၏ Electrolysis",
+    "titleEn": "Electrolysis of Molten and Aqueous Compounds",
+    "labels": [
+     "Electrolysis of Molten and…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-74",
@@ -3108,7 +3855,16 @@
     "answer": 3,
     "explanationMm": "Q = It = 3.0 × 100 = 300 C ဖြစ်သည်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Electrolysis တွက်ချက်မှုများနှင့် Faraday Constant",
+    "titleEn": "Electrolysis Calculations and Faraday's Constant",
+    "labels": [
+     "Electrolysis Calculations a…",
+     "Q = It ဖြစ်သည်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-75",
@@ -3150,7 +3906,16 @@
     "answer": 2,
     "explanationMm": "Silver ion များသည် cathode တွင် electron ရရှိပြီး ဇွန်းပေါ်တွင် ဖြစ်ပေါ်သောကြောင့် ဇွန်းသည် cathode ဖြစ်သည်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Electroplating နှင့် စက်မှုလုပ်ငန်း Electrolysis",
+    "titleEn": "Electroplating and Industrial Electrolysis",
+    "labels": [
+     "Electroplating and Industri…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-76",
@@ -3192,7 +3957,19 @@
     "answer": 1,
     "explanationMm": "Alkene များ၏ general formula မှာ CₙH₂ₙ ဖြစ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Functional Group များနှင့် Homologous Series",
+    "titleEn": "Functional Groups and Homologous Series",
+    "labels": [
+     "n",
+     "term",
+     "Functional Groups and Hom…"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-77",
@@ -3234,7 +4011,17 @@
     "answer": 1,
     "explanationMm": "Carbon 3 ခုရှိပြီး OH သည် carbon 1 တွင် ရှိသောကြောင့် propan-1-ol ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Organic ဒြပ်ပေါင်းများ အမည်ပေးခြင်း (IUPAC)",
+    "titleEn": "Naming Organic Compounds (IUPAC)",
+    "labels": [
+     "အရှည်ဆုံး chain က အခြေခံအမည် ဖြစ်သည်",
+     "Functional group က နောက်ဆက်ကို ဆုံးဖြတ်…",
+     "အသေးဆုံး ကိန်းဂဏန်းများကို သုံးရသည်",
+     "Naming Organic Compounds (IUP…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-78",
@@ -3276,7 +4063,17 @@
     "answer": 2,
     "explanationMm": "C₄H₁₀ တွင် butane နှင့် methylpropane ဟူသော isomer 2 ခု ရှိသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Structural Isomerism (ဖွဲ့စည်းပုံ ကွဲပြားမှု)",
+    "titleEn": "Structural Isomerism",
+    "labels": [
+     "Molecular formula တူညီပြီး structure ကွ…",
+     "Chain, position, functional group isome…",
+     "Property များ ကွဲပြားနိုင်သည်",
+     "Structural Isomerism"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-79",
@@ -3318,7 +4115,17 @@
     "answer": 3,
     "explanationMm": "Chiral carbon သည် မတူညီသော group 4 ခုနှင့် ချိတ်ထားရမည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "E/Z နှင့် Optical Isomerism",
+    "titleEn": "E/Z and Optical Isomerism",
+    "labels": [
+     "E/Z သည် C=C ပတ်လည် လည်ပတ်မရခြင်းကြောင့်…",
+     "Chiral carbon တွင် group 4 ခု မတူညီရမည်",
+     "Optical isomer များသည် မှန်ပုံရိပ်များ…",
+     "E/Z and Optical Isomerism"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-80",
@@ -3360,7 +4167,17 @@
     "answer": 0,
     "explanationMm": "Oxygen မလုံလောက်လျှင် အဆိပ်ရှိသော carbon monoxide ထွက်ပေါ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Alkane လောင်ကျွမ်းမှုနှင့် Free-Radical Substitution",
+    "titleEn": "Alkane Combustion and Free-Radical Substitution",
+    "labels": [
+     "လုံးဝ လောင်ကျွမ်းလျှင် CO₂ နှင့် H₂O ထွ…",
+     "မလုံးဝ လောင်ကျွမ်းလျှင် CO ထွက်ပြီး အဆိ…",
+     "Substitution အတွက် UV အလင်း လိုအပ်သည်",
+     "Alkane Combustion and Free-Ra…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-81",
@@ -3402,7 +4219,17 @@
     "answer": 1,
     "explanationMm": "Ethene သည် hydrogen နှင့် addition ဓာတ်ပြုပြီး ethane ဖြစ်လာသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Alkene Addition ဓာတ်ပြုမှုများ",
+    "titleEn": "Alkene Addition Reactions",
+    "labels": [
+     "Addition တွင် double bond ပြတ်တောက်သည်",
+     "Bromine water အရောင်ပျောက်ခြင်းသည် C=C…",
+     "Hydrogenation တွင် nickel catalyst သုံး…",
+     "Alkene Addition Reactions"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-82",
@@ -3444,7 +4271,17 @@
     "answer": 1,
     "explanationMm": "Secondary alcohol ကို oxidise လုပ်လျှင် ketone ဖြစ်လာသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Alcohol များ — Oxidation နှင့် Dehydration",
+    "titleEn": "Alcohols: Oxidation and Dehydration",
+    "labels": [
+     "Primary alcohol → aldehyde → carboxylic…",
+     "Secondary alcohol → ketone ဖြစ်သည်",
+     "Dehydration မှ alkene ဖြစ်လာသည်",
+     "Alcohols: Oxidation and Dehyd…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-83",
@@ -3486,7 +4323,17 @@
     "answer": 3,
     "explanationMm": "Ethanol နှင့် ethanoic acid မှ ethyl ethanoate ဖြစ်ပေါ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Carboxylic Acid များနှင့် Ester များ",
+    "titleEn": "Carboxylic Acids and Esters",
+    "labels": [
+     "−COOH သည် carboxylic acid group ဖြစ်သည်",
+     "Esterification တွင် ရေ ထွက်ပေါ်သည်",
+     "Ester များသည် အသီးနံ့ ရှိတတ်သည်",
+     "Carboxylic Acids and Esters"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-84",
@@ -3528,7 +4375,17 @@
     "answer": 2,
     "explanationMm": "Tollens' reagent သည် aldehyde များနှင့် silver mirror ဖြစ်ပေါ်စေသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Aldehyde များနှင့် Ketone များ",
+    "titleEn": "Aldehydes and Ketones",
+    "labels": [
+     "Aldehyde တွင် −CHO အဆုံးတွင် ရှိသည်",
+     "Ketone တွင် C=O အလယ်တွင် ရှိသည်",
+     "Tollens' reagent သည် aldehyde နှင့် sil…",
+     "Aldehydes and Ketones"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-85",
@@ -3570,7 +4427,17 @@
     "answer": 1,
     "explanationMm": "Amine များသည် hydrogen ion ကို လက်ခံနိုင်သောကြောင့် weak base များ ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Amine များနှင့် Amide များ",
+    "titleEn": "Amines and Amides",
+    "labels": [
+     "Amine များသည် weak base များ ဖြစ်သည်",
+     "Amide တွင် −CONH− group ရှိသည်",
+     "Peptide bond သည် amide bond ဖြစ်သည်",
+     "Amines and Amides"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-86",
@@ -3612,7 +4479,17 @@
     "answer": 2,
     "explanationMm": "Poly(propene) ၏ monomer မှာ propene ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Addition Polymerisation (ပေါင်းထည့် Polymer ဖြစ်မှု)",
+    "titleEn": "Addition Polymerisation",
+    "labels": [
+     "Monomer တွင် C=C ပါရမည်",
+     "အခြား product မထွက်ပါ",
+     "Repeat unit ဖြင့် polymer ကို ပြသည်",
+     "Addition Polymerisation"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-87",
@@ -3654,7 +4531,17 @@
     "answer": 0,
     "explanationMm": "Condensation polymerisation တွင် ရေ ကဲ့သို့သော molecule သေးသေးလေး ထွက်ပေါ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Condensation Polymerisation နှင့် Hydrolysis",
+    "titleEn": "Condensation Polymerisation and Hydrolysis",
+    "labels": [
+     "Condensation တွင် molecule သေး ထွက်ပေါ်…",
+     "Polyester တွင် ester link ရှိသည်",
+     "Hydrolysis ဖြင့် polymer ကို ဖျက်နိုင်သ…",
+     "Condensation Polymerisation a…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-88",
@@ -3696,7 +4583,16 @@
     "answer": 3,
     "explanationMm": "Transition metal များသည် oxidation state အမျိုးမျိုး ရှိကြသည်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Transition Metal များ၏ ဂုဏ်သတ္တိများ",
+    "titleEn": "Properties of Transition Metals",
+    "labels": [
+     "Properties of Transition Me…",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-89",
@@ -3738,7 +4634,16 @@
     "answer": 0,
     "explanationMm": "Water ligand 6 ခု ရှိသောကြောင့် coordination number မှာ 6 ဖြစ်သည်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Complex Ion များနှင့် Ligand များ",
+    "titleEn": "Complex Ions and Ligands",
+    "labels": [
+     "Complex Ions and Ligands",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-90",
@@ -3780,7 +4685,17 @@
     "answer": 2,
     "explanationMm": "Ligand exchange ကြောင့် အပြာရင့်ရောင် complex ဖြစ်ပေါ်လာသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အရောင်ရှိသော Ion များနှင့် Ligand Exchange",
+    "titleEn": "Coloured Ions and Ligand Exchange",
+    "labels": [
+     "အရောင်သည် d orbital ခွဲခြားမှုကြောင့် ဖ…",
+     "Ligand ပြောင်းလျှင် အရောင် ပြောင်းသည်",
+     "စုပ်ယူသော အလင်း၏ frequency သည် စွမ်းအင်…",
+     "Coloured Ions and Ligand Exch…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-91",
@@ -3822,7 +4737,17 @@
     "answer": 0,
     "explanationMm": "Aluminium oxide သည် acid နှင့် base နှစ်ခုစလုံးနှင့် ဓာတ်ပြုသောကြောင့် amphoteric ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Period 3 Oxide များနှင့် Acid-Base သဘာဝ",
+    "titleEn": "Oxides of Period 3 and Acid–Base Character",
+    "labels": [
+     "Metal oxide များသည် basic ဖြစ်သည်",
+     "Non-metal oxide များသည် acidic ဖြစ်သည်",
+     "Al₂O₃ သည် amphoteric ဖြစ်သည်",
+     "Oxides of Period 3 and Acid–B…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-92",
@@ -3864,7 +4789,17 @@
     "answer": 1,
     "explanationMm": "Haber process တွင် iron catalyst ကို သုံးသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Haber Process နှင့် Nitrogen ဒြပ်ပေါင်းများ",
+    "titleEn": "The Haber Process and Nitrogen Compounds",
+    "labels": [
+     "အခြေအနေများ: 450°C, 200 atm, iron catal…",
+     "Pressure မြင့်လျှင် yield တိုးသည်",
+     "Ammonia သည် မြေဩဇာအတွက် အရေးကြီးသည်",
+     "The Haber Process and Nitroge…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-93",
@@ -3906,7 +4841,17 @@
     "answer": 0,
     "explanationMm": "Copper(II) ion သည် အပြာရောင် copper(II) hydroxide precipitate ပေးသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Cation များအတွက် စမ်းသပ်ချက်များ",
+    "titleEn": "Tests for Cations",
+    "labels": [
+     "Cu²⁺ အပြာရောင် precipitate ပေးသည်",
+     "Fe³⁺ အညိုရောင် precipitate ပေးသည်",
+     "NH₄⁺ သည် alkali ဖြင့် အပူပေးလျှင် NH₃ ပ…",
+     "Tests for Cations"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-94",
@@ -3948,7 +4893,17 @@
     "answer": 1,
     "explanationMm": "Barium chloride သည် sulfate ion နှင့် အဖြူရောင် barium sulfate precipitate ပေးသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Anion များနှင့် Gas များအတွက် စမ်းသပ်ချက်များ",
+    "titleEn": "Tests for Anions and Gases",
+    "labels": [
+     "Carbonate သည် CO₂ ပေးပြီး limewater နော…",
+     "Sulfate သည် BaCl₂ နှင့် အဖြူ precipitat…",
+     "Halide များသည် AgNO₃ နှင့် အရောင်ကွဲသော…",
+     "Tests for Anions and Gases"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-95",
@@ -3990,7 +4945,19 @@
     "answer": 1,
     "explanationMm": "Carboxylic acid သည် sodium carbonate နှင့် ဓာတ်ပြုပြီး CO₂ gas ထွက်ကာ fizz ဖြစ်ပေါ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Organic Functional Group စမ်းသပ်ချက်များ",
+    "titleEn": "Organic Functional Group Tests",
+    "labels": [
+     "x",
+     "y",
+     "C=C ကို စမ်းသပ်သည်"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-96",
@@ -4032,7 +4999,17 @@
     "answer": 2,
     "explanationMm": "Rf = 4.0÷8.0 = 0.50 ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Chromatography ၏ အခြေခံသဘောတရားများ",
+    "titleEn": "Chromatography Principles",
+    "labels": [
+     "Rf သည် 0 နှင့် 1 အကြား ရှိသည်",
+     "စတင်မျဉ်းကို ခဲတံဖြင့် ဆွဲရသည်",
+     "အစိတ်အပိုင်းများသည် ကွဲပြားသော နှုန်းဖြ…",
+     "Chromatography Principles"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-97",
@@ -4074,7 +5051,16 @@
     "answer": 0,
     "explanationMm": "Molecular ion peak ၏ m/z တန်ဖိုးသည် relative molecular mass ကို ပေးသည်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Infrared နှင့် Mass Spectrometry အခြေခံများ",
+    "titleEn": "Infrared and Mass Spectrometry Basics",
+    "labels": [
+     "Infrared and Mass Spectrome…",
+     "C=O စုပ်ယူမှုမှာ 1700 cm⁻¹ ခန့",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-98",
@@ -4116,7 +5102,17 @@
     "answer": 3,
     "explanationMm": "လောင်စာများ လောင်ကျွမ်းခြင်းသည် carbon dioxide ကို ထုတ်လုပ်ပြီး greenhouse effect ကို ဖြစ်စေသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Greenhouse Gas များနှင့် ရာသီဥတု ဓာတုဗေဒ",
+    "titleEn": "Greenhouse Gases and Climate Chemistry",
+    "labels": [
+     "CO₂ နှင့် CH₄ တို့သည် greenhouse gas မျ…",
+     "Infrared radiation ကို စုပ်ယူကြသည်",
+     "လောင်စာလောင်ကျွမ်းမှုသည် CO₂ တိုးပွားစေ…",
+     "Greenhouse Gases and Climate…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-99",
@@ -4158,7 +5154,17 @@
     "answer": 3,
     "explanationMm": "Sulfur dioxide နှင့် nitrogen oxide များသည် ရေနှင့် ဓာတ်ပြုပြီး acid rain ဖြစ်ပေါ်စေသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Acid Rain နှင့် လေထုညစ်ညမ်းမှု",
+    "titleEn": "Acid Rain and Air Pollutants",
+    "labels": [
+     "SO₂ နှင့် NOₓ တို့သည် acid rain ဖြစ်စေသ…",
+     "Acid rain သည် အဆောက်အအုံနှင့် သစ်ပင်မျာ…",
+     "Catalytic converter သည် ညစ်ညမ်းမှု လျှေ…",
+     "Acid Rain and Air Pollutants"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-100",
@@ -4200,7 +5206,17 @@
     "answer": 1,
     "explanationMm": "Nitrate နှင့် phosphate အပိုများသည် ရေမှော်များ အလွန်အကျွံ ပေါက်ပွားစေပြီး eutrophication ဖြစ်ပေါ်စေသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရေသန့်စင်ခြင်းနှင့် Eutrophication",
+    "titleEn": "Water Treatment and Eutrophication",
+    "labels": [
+     "Chlorine သည် ရေကို ပိုးသတ်ပေးသည်",
+     "Nitrate နှင့် phosphate တို့သည် eutroph…",
+     "Oxygen ကုန်ဆုံးလျှင် ငါးများ သေဆုံးသည်",
+     "Water Treatment and Eutrophic…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-101",
@@ -4242,7 +5258,15 @@
     "explanationMm": "d subshell တွင် orbital ၅ ခု ရှိပြီး တစ်ခုစီတွင် electron ၂ လုံး ဝင်သောကြောင့် စုစုပေါင်း ၁၀ လုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "Quantum Orbital များ၏ ပုံသဏ္ဌာန်နှင့် စွမ်းအင်",
+    "titleEn": "Quantum Orbitals: Shapes and Energies",
+    "labels": [
+     "Quantum Orbitals: Shape…",
+     "orbit"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-102",
@@ -4284,7 +5308,17 @@
     "explanationMm": "SiCl₄ သည် covalent chloride ဖြစ်ပြီး ရေနှင့် hydrolysis ဖြစ်ကာ HCl အငွေ့ဖြူများ ပြင်းထန်စွာ ထွက်လာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Period 3 Chloride များနှင့် Hydrolysis",
+    "titleEn": "Period 3 Chlorides and Their Hydrolysis",
+    "labels": [
+     "Ionic မှ covalent သို့",
+     "ရေနှင့် ဓာတ်ပြုပုံ",
+     "Acidic ဖြစ်ရခြင်း အကြောင်း",
+     "Period 3 chloride: ionic မှ covalent သိ…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-103",
@@ -4326,7 +5360,23 @@
     "explanationMm": "Sulfate ပျော်ဝင်မှုသည် group အောက်သို့ လျော့နည်းသောကြောင့် BaSO₄ သည် အနည်းဆုံး ပျော်ဝင်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Group 2 ဒြပ်ပေါင်းများ၏ ပျော်ဝင်မှု လမ်းကြောင်း",
+    "titleEn": "Group 2 Solubility Trends",
+    "labels": [
+     "Hydroxide များ",
+     "Sulfate များ",
+     "အသုံးချမှုများ",
+     "Group 2 Solubility Tren…"
+    ],
+    "values": [
+     44,
+     79,
+     53,
+     91
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-104",
@@ -4368,7 +5418,16 @@
     "explanationMm": "NaCl တွင် Cl သည် −1 ဖြစ်ပြီး NaClO တွင် +1 ဖြစ်သောကြောင့် disproportionation ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Halogen Oxoacid များနှင့် Disproportionation",
+    "titleEn": "Halogen Oxoacids and Disproportionation",
+    "labels": [
+     "Halogen Oxoacids and Dispro…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-105",
@@ -4410,7 +5469,16 @@
     "explanationMm": "Carbon ၆၀ လုံး × 12 = 720 g mol⁻¹ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Carbon ၏ Allotrope များ: Graphene နှင့် Fullerene",
+    "titleEn": "Allotropes of Carbon: Graphene and Fullerenes",
+    "labels": [
+     "Allotropes of Carbon: Graph…",
+     "Graphene",
+     "Fullerene C₆₀"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-106",
@@ -4452,7 +5520,16 @@
     "explanationMm": "Mg²⁺ နှင့် O²⁻ တို့သည် Na⁺ နှင့် Cl⁻ ထက် charge နှစ်ဆရှိသောကြောင့် lattice ဆွဲငင်အား ပိုပြင်းသည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Ionic Crystal ဖွဲ့စည်းပုံနှင့် Lattice ဂုဏ်သတ္တိ",
+    "titleEn": "Ionic Crystal Structures and Lattice Properties",
+    "labels": [
+     "Ionic Crystal Structures an…",
+     "Coordination number",
+     "Lattice စွမ်းအင်နှင့် အရည်ပျော်မှ…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-107",
@@ -4494,7 +5571,23 @@
     "explanationMm": "(0.10 ÷ 20.00) × 100 = 0.50% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Volumetric Analysis: အမှားနှင့် မသေချာမှု",
+    "titleEn": "Volumetric Analysis: Errors and Uncertainty",
+    "labels": [
+     "တိုင်းတာမှု မသေချာမှု",
+     "Concordant titre များ",
+     "Systematic error များ",
+     "Volumetric Analysis: Er…"
+    ],
+    "values": [
+     44,
+     53,
+     46,
+     92
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-108",
@@ -4536,7 +5629,17 @@
     "explanationMm": "4.66 ÷ 233 = 0.020 mol ဖြစ်ပြီး BaSO₄ တစ်မော်လီတွင် sulfate တစ်ခု ပါသောကြောင့် sulfate 0.020 mol ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Gravimetric Analysis (အလေးချိန်ဖြင့် ခွဲခြမ်းစိတ်ဖြာခြင်း)",
+    "titleEn": "Gravimetric Analysis",
+    "labels": [
+     "အခြေခံသဘော",
+     "Constant mass အထိ အခြောက်ခံခြင်း",
+     "တွက်ချက်ပုံ",
+     "မပျော်ဝင်သော အနည်အဖြစ် ပြောင်းတိုင်းသည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-109",
@@ -4578,7 +5681,17 @@
     "explanationMm": "Urea တွင် nitrogen 2 × 14 = 28 g ပါသောကြောင့် (28 ÷ 60) × 100 = 46.7% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မြေသြဇာများနှင့် NPK တွက်ချက်မှု",
+    "titleEn": "Fertilisers and NPK Calculations",
+    "labels": [
+     "အပင်လိုအပ်သော ဒြပ်စင်များ",
+     "Nitrogen ရာခိုင်နှုန်း တွက်ခြင်း",
+     "Eutrophication အန္တရာယ်",
+     "NPK: nitrogen, phosphorus, potassium"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-110",
@@ -4620,7 +5733,16 @@
     "explanationMm": "E-factor = 25 ÷ 50 = 0.50 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Atom Economy, E-Factor နှင့် Green Metrics",
+    "titleEn": "Atom Economy, E-Factor and Green Metrics",
+    "labels": [
+     "Atom Economy, E-Factor and…",
+     "Atom economy ပြန်လည်သုံးသပ်ခြင်း",
+     "E-factor"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-111",
@@ -4662,7 +5784,20 @@
     "explanationMm": "အစိုင်အခဲမှ ဓာတ်ငွေ့ ထွက်လာသောကြောင့် မစနစ်တကျဖြစ်မှု တိုးလာပြီး ΔS positive ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Entropy နှင့် မစနစ်တကျဖြစ်မှု",
+    "titleEn": "Entropy and Disorder",
+    "labels": [
+     "x",
+     "y",
+     "Entropy and Disorder",
+     "Entropy ဆိုသည်မှာ"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-112",
@@ -4704,7 +5839,20 @@
     "explanationMm": "T = ΔH ÷ ΔS = 100000 ÷ 200 = 500 K ဖြစ်ပြီး ထိုအထက်တွင် ΔG negative ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Gibbs Free Energy နှင့် ဖြစ်နိုင်ခြေ",
+    "titleEn": "Gibbs Free Energy and Feasibility",
+    "labels": [
+     "x",
+     "y",
+     "G = ΔH − TΔS",
+     "Gibbs ညီမျှခြင်း"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-113",
@@ -4746,7 +5894,19 @@
     "explanationMm": "Mg²⁺ သည် သေးငယ်ပြီး charge +2 ရှိသောကြောင့် ရေမော်လီကျူးများကို အပြင်းဆုံး ဆွဲငင်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ပျော်ဝင်မှု Enthalpy နှင့် Hydration Enthalpy",
+    "titleEn": "Enthalpy of Solution and Hydration",
+    "labels": [
+     "progress",
+     "energy",
+     "Enthalpy of Solution and…"
+    ],
+    "values": [
+     5
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-114",
@@ -4788,7 +5948,17 @@
     "explanationMm": "Order များအရ A မော်လီကျူး နှစ်ခုနှင့် B မော်လီကျူး တစ်ခု rate-determining step တွင် ပါဝင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Rate-Determining Step နှင့် ဓာတ်ပြုမှု ယန္တရား",
+    "titleEn": "Rate-Determining Step and Reaction Mechanisms",
+    "labels": [
+     "အနှေးဆုံးအဆင့်",
+     "Order မှ ယန္တရား ခန့်မှန်းခြင်း",
+     "Intermediate များ",
+     "အနှေးဆုံးအဆင့်က စုစုပေါင်းနှုန်းကို ဆုံ…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-115",
@@ -4830,7 +6000,19 @@
     "explanationMm": "Ea = 12000 × 8.31 = 99720 J mol⁻¹ ≈ 99.7 kJ mol⁻¹ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Arrhenius ညီမျှခြင်းနှင့် Activation Energy တွက်ချက်မှု",
+    "titleEn": "Arrhenius Equation and Activation Energy",
+    "labels": [
+     "time",
+     "rate",
+     "k = Ae^(−Ea/RT)"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-116",
@@ -4872,7 +6054,17 @@
     "explanationMm": "pH = 4.76 + log 10 = 4.76 + 1 = 5.76 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "Buffer ဖျော်ရည် pH တွက်ချက်မှုများ",
+    "titleEn": "Buffer pH Calculations",
+    "labels": [
+     "Buffer pH Calculations"
+    ],
+    "values": [
+     -1
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-117",
@@ -4914,7 +6106,17 @@
     "explanationMm": "BF₃ တွင် boron သည် electron ချို့တဲ့နေသောကြောင့် electron စုံတွဲ လက်ခံသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Lewis Acid နှင့် Lewis Base များ",
+    "titleEn": "Lewis Acids and Bases",
+    "labels": [
+     "Electron စုံတွဲ အယူအဆ",
+     "BF₃ နှင့် AlCl₃",
+     "Complex ion များနှင့် ဆက်နွယ်မှု",
+     "Lewis acid: electron စုံတွဲ လက်ခံသူ"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-118",
@@ -4956,7 +6158,16 @@
     "explanationMm": "ပြင်းသော chloride ion များသည် anode တွင် discharge ဖြစ်ပြီး chlorine ဓာတ်ငွေ့ ထွက်လာသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Inert Electrode များတွင် Electrode ဓာတ်ပြုမှုများ",
+    "titleEn": "Electrode Reactions at Inert Electrodes",
+    "labels": [
+     "Electrode Reactions at Iner…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-119",
@@ -4998,7 +6209,16 @@
     "explanationMm": "Hydrogen နှင့် oxygen ပေါင်းစပ်၍ ရေ ဖြစ်ပေါ်ပြီး လျှပ်စစ်စွမ်းအင် ထွက်လာသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Hydrogen Fuel Cell များ",
+    "titleEn": "Hydrogen Fuel Cells",
+    "labels": [
+     "Hydrogen Fuel Cells",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-120",
@@ -5040,7 +6260,16 @@
     "explanationMm": "Zinc သည် သံထက် ပို reactive ဖြစ်သောကြောင့် ဦးစွာ oxidation ခံရပြီး သံကို ကာကွယ်ပေးသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "သံချေးတက်ခြင်းနှင့် ကာကွယ်နည်းများ",
+    "titleEn": "Corrosion of Iron and Its Prevention",
+    "labels": [
+     "Corrosion of Iron and Its P…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-121",
@@ -5082,7 +6311,16 @@
     "explanationMm": "အားထုတ်ချိန်တွင် Li⁺ များသည် graphite anode မှ cathode သို့ ရွေ့လျားသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "အားပြန်သွင်းနိုင်သော Cell များနှင့် Lithium-Ion Battery",
+    "titleEn": "Rechargeable Cells and Lithium-Ion Batteries",
+    "labels": [
+     "Rechargeable Cells and Lith…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-122",
@@ -5124,7 +6362,17 @@
     "explanationMm": "OH⁻ nucleophile က Br ကို အစားထိုးပြီး ethanol ဖြစ်ပေါ်လာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Haloalkane များတွင် Nucleophilic Substitution",
+    "titleEn": "Nucleophilic Substitution in Haloalkanes",
+    "labels": [
+     "Nucleophile ဆိုသည်မှာ",
+     "SN2 ယန္တရား",
+     "SN1 ယန္တရားနှင့် ထုတ်ကုန်များ",
+     "Nucleophile: lone pair ဖြင့် တိုက်ခိုက်…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-123",
@@ -5166,7 +6414,17 @@
     "explanationMm": "ပူသော alcoholic KOH သည် elimination ကို အားပေးပြီး ethene ဖြစ်ပေါ်စေသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Elimination ဓာတ်ပြုမှုများ",
+    "titleEn": "Elimination Reactions",
+    "labels": [
+     "အခြေခံသဘော",
+     "Alcohol dehydration",
+     "ထုတ်ကုန် ရွေးချယ်မှု",
+     "Alcoholic KOH: elimination ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-124",
@@ -5208,7 +6466,17 @@
     "explanationMm": "ပိုတည်ငြိမ်သော secondary carbocation မှတဆင့် 2-bromopropane အဓိက ရရှိသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Alkene များတွင် Electrophilic Addition ယန္တရား",
+    "titleEn": "Electrophilic Addition Mechanism in Alkenes",
+    "labels": [
+     "Electrophile တိုက်ခိုက်ခြင်း",
+     "Markovnikov စည်းမျဉ်း",
+     "Bromine စမ်းသပ်ချက်",
+     "C=C သည် electrophile ကို ဆွဲငင်သည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-125",
@@ -5250,7 +6518,17 @@
     "explanationMm": "Substitution သည် delocalised pi စနစ်ကို ထိန်းသိမ်းပေးသောကြောင့် စွမ်းအင်အရ ပိုအဆင်ပြေသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Benzene: ဖွဲ့စည်းပုံနှင့် Electrophilic Substitution",
+    "titleEn": "Benzene: Structure and Electrophilic Substitution",
+    "labels": [
+     "Delocalised ဖွဲ့စည်းပုံ",
+     "တည်ငြိမ်မှု သက်သေ",
+     "Nitration နှင့် halogenation",
+     "Pi electron ၆ လုံး delocalised ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-126",
@@ -5292,7 +6570,17 @@
     "explanationMm": "–OH အုပ်စုက ကွင်းကို activate လုပ်သောကြောင့် tribromophenol အဖြူအနည် ချက်ချင်း ကျလာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Phenol: Acidic သဘာဝနှင့် ဓာတ်ပြုမှုများ",
+    "titleEn": "Phenol: Acidity and Reactions",
+    "labels": [
+     "Acidic ဖြစ်ရခြင်း",
+     "Base များနှင့် ဓာတ်ပြုပုံ",
+     "Bromine နှင့် ဓာတ်ပြုပုံ",
+     "Phenoxide charge delocalised ဖြစ်သောကြေ…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-127",
@@ -5334,7 +6622,16 @@
     "explanationMm": "C–I bond သည် အအားနည်းဆုံး ဖြစ်သောကြောင့် အလွယ်ဆုံး ပြတ်ပြီး အမြန်ဆုံး ဓာတ်ပြုသည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Haloalkane များ: Bond အားနှင့် ဓာတ်ပြုလွယ်မှု",
+    "titleEn": "Haloalkanes: Bond Strength and Reactivity",
+    "labels": [
+     "Haloalkanes: Bond Strength…",
+     "Bond enthalpy လမ်းကြောင်း",
+     "Silver nitrate စမ်းသပ်ချက်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-128",
@@ -5376,7 +6673,17 @@
     "explanationMm": "Nitrile acid hydrolysis သည် carboxylic acid ဖြစ်သော propanoic acid ကို ပေးသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Nitrile များ: ဖြစ်ပေါ်ပုံနှင့် Hydrolysis",
+    "titleEn": "Nitriles: Formation and Hydrolysis",
+    "labels": [
+     "Nitrile ဖြစ်ပေါ်ပုံ",
+     "Hydrolysis",
+     "Reduction",
+     "KCN ဖြင့် carbon တစ်လုံး တိုးစေနိုင်သည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-129",
@@ -5418,7 +6725,17 @@
     "explanationMm": "H⁺ သည် –COOH မှ –NH₂ သို့ ကူးပြောင်းသွားသောကြောင့် –NH₃⁺ နှင့် –COO⁻ ဖြစ်ပေါ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Amino Acid များနှင့် Zwitterion များ",
+    "titleEn": "Amino Acids and Zwitterions",
+    "labels": [
+     "ဖွဲ့စည်းပုံ",
+     "Zwitterion ဖြစ်ပေါ်ပုံ",
+     "pH နှင့် charge",
+     "–NH₂ နှင့် –COOH နှစ်မျိုးလုံး ပါရှိသည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-130",
@@ -5460,7 +6777,16 @@
     "explanationMm": "Amino acid ၅ လုံး ဆက်ရာတွင် peptide bond ၄ ခု ဖြစ်ပေါ်ပြီး ရေ ၄ မော်လီကျူး ထွက်သွားသည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Protein များ: Peptide Bond နှင့် Hydrolysis",
+    "titleEn": "Proteins: Peptide Bonds and Hydrolysis",
+    "labels": [
+     "Proteins: Peptide Bonds and…",
+     "Peptide bond ဖြစ်ပေါ်ပုံ",
+     "Protein ဖွဲ့စည်းပုံ အဆင့်များ"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-131",
@@ -5502,7 +6828,17 @@
     "explanationMm": "Guanine နှင့် cytosine အကြားတွင် hydrogen bond ၃ ခု ဖြစ်ပေါ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "DNA ဓာတုဗေဒ: Base များနှင့် Base Pairing",
+    "titleEn": "DNA Chemistry: Bases and Base Pairing",
+    "labels": [
+     "Nucleotide ဖွဲ့စည်းပုံ",
+     "Base pairing",
+     "GC ပါဝင်မှု",
+     "Nucleotide: phosphate + သကြား + base"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-132",
@@ -5544,7 +6880,20 @@
     "explanationMm": "Acyl chloride နှင့် alcohol ဓာတ်ပြုလျှင် ester ဖြစ်သော ethyl ethanoate ရရှိသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Acyl Chloride များနှင့် Carboxylic Acid ဆင်းသက်ပစ္စည်းများ",
+    "titleEn": "Acyl Chlorides and Carboxylic Acid Derivatives",
+    "labels": [
+     "x",
+     "y",
+     "Acyl Chlorides and Carboxyl…",
+     "Acyl chloride ဓာတ်ပြုလွယ်မှု"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-133",
@@ -5586,7 +6935,17 @@
     "explanationMm": "Ketone ကို reduction လုပ်လျှင် secondary alcohol ဖြစ်သော propan-2-ol ရရှိသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Carbonyl ဒြပ်ပေါင်းများတွင် Nucleophilic Addition",
+    "titleEn": "Nucleophilic Addition to Carbonyl Compounds",
+    "labels": [
+     "Carbonyl carbon ၏ သဘာဝ",
+     "HCN ပေါင်းထည့်ခြင်းနှင့် racemic…",
+     "NaBH₄ ဖြင့် reduction",
+     "Carbonyl carbon δ+ ဖြစ်ပြီး nucleophile…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-134",
@@ -5628,7 +6987,17 @@
     "explanationMm": "Haber process တွင် iron catalyst ကို သုံးပြီး nitrogen နှင့် hydrogen မှ ammonia ထုတ်လုပ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Transition Metal Catalyst များ",
+    "titleEn": "Transition Metal Catalysis",
+    "labels": [
+     "ဘာကြောင့် ကောင်းသော catalyst ဖြစ်…",
+     "စက်မှုလုပ်ငန်း ဥပမာများ",
+     "Homogeneous catalysis",
+     "Oxidation state အမျိုးမျိုး ရှိနိုင်သည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-135",
@@ -5670,7 +7039,16 @@
     "explanationMm": "Bidentate ligand ၃ ခုက တစ်ခုစီ နေရာ ၂ ခုစီ ယူသောကြောင့် coordination number ၆ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Complex ပုံသဏ္ဌာန်များနှင့် Isomerism",
+    "titleEn": "Complex Shapes and Isomerism",
+    "labels": [
+     "Complex Shapes and Isomerism",
+     "Coordination number နှင့် ပုံသဏ္ဌ…",
+     "Cis–trans isomerism"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-136",
@@ -5712,7 +7090,17 @@
     "explanationMm": "Aluminium သည် carbon ထက် ပို reactive ဖြစ်သောကြောင့် electrolysis ဖြင့်သာ ထုတ်ယူနိုင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Reduction ဖြင့် သတ္တု ထုတ်ယူခြင်း",
+    "titleEn": "Extraction of Metals by Reduction",
+    "labels": [
+     "Reactivity နှင့် ထုတ်ယူနည်း",
+     "Carbon reduction ၏ ကန့်သတ်ချက်",
+     "ပြန်လည်အသုံးပြုခြင်း",
+     "Reactive သတ္တု: electrolysis လိုအပ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-137",
@@ -5754,7 +7142,16 @@
     "explanationMm": "Cryolite သည် ရောနှောပစ္စည်း၏ အရည်ပျော်မှတ်ကို 2050 °C မှ 950 °C ခန့်အထိ လျှော့ချပေးသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Electrolysis ဖြင့် Aluminium ထုတ်ယူခြင်း",
+    "titleEn": "Extraction of Aluminium by Electrolysis",
+    "labels": [
+     "Extraction of Aluminium by…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-138",
@@ -5796,7 +7193,17 @@
     "explanationMm": "Limestone မှ ဖြစ်ပေါ်သော CaO သည် SiO₂ နှင့် ပေါင်းစပ်ပြီး slag အဖြစ် ညစ်ညမ်းမှု ဖယ်ရှားပေးသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သံနှင့် သံမဏိ ထုတ်လုပ်ခြင်း",
+    "titleEn": "Iron and Steel Manufacture",
+    "labels": [
+     "Blast furnace",
+     "Limestone ၏ အခန်းကဏ္ဍ",
+     "သံမဏိ ပြုလုပ်ခြင်း",
+     "CO က iron oxide ကို reduction လုပ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-139",
@@ -5838,7 +7245,17 @@
     "explanationMm": "SO₃ ကို ပြင်းသော sulfuric acid တွင် စုပ်ယူပြီး oleum ဖြစ်စေခြင်းက အန္တရာယ်ရှိသော မြူခိုး ဖြစ်ပေါ်မှုကို ရှောင်ရှားပေးသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Sulfur ဓာတုဗေဒနှင့် Contact Process",
+    "titleEn": "Sulfur Chemistry and the Contact Process",
+    "labels": [
+     "Sulfuric acid ထုတ်လုပ်မှု အဆင့်မျ…",
+     "အခြေအနေများ ရွေးချယ်ခြင်း",
+     "Sulfuric acid အသုံးချမှုများ",
+     "SO₂ → SO₃: V₂O₅ catalyst, 450 °C"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-140",
@@ -5880,7 +7297,17 @@
     "explanationMm": "Brine electrolysis မှ chlorine, hydrogen နှင့် sodium hydroxide တို့ ရရှိသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Chlorine စက်မှုလုပ်ငန်းနှင့် Chlor-Alkali Process",
+    "titleEn": "Chlorine Industry and the Chlor-Alkali Process",
+    "labels": [
+     "Brine electrolysis",
+     "ထုတ်ကုန်များ အသုံးချပုံ",
+     "ပတ်ဝန်းကျင်ဆိုင်ရာ စိုးရိမ်မှုများ",
+     "Brine electrolysis မှ Cl₂, H₂, NaOH ရသည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-141",
@@ -5922,7 +7349,16 @@
     "explanationMm": "CH₃ အုပ်စု နှစ်ခုလုံး တူညီသော ပတ်ဝန်းကျင်တွင် ရှိသောကြောင့် signal တစ်ခုသာ ရသည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Proton NMR: Chemical Shift",
+    "titleEn": "Proton NMR: Chemical Shift",
+    "labels": [
+     "Proton NMR: Chemical Shift",
+     "အခြေခံသဘော",
+     "Chemical shift တန်ဖိုးများ"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-142",
@@ -5964,7 +7400,16 @@
     "explanationMm": "ကပ်လျက် hydrogen ၂ လုံး ရှိသောကြောင့် n+1 = 3 ဖြစ်ပြီး triplet အဖြစ် ကွဲထွက်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Proton NMR: Integration နှင့် Splitting",
+    "titleEn": "Proton NMR: Integration and Splitting",
+    "labels": [
+     "Proton NMR: Integration and…",
+     "Integration အချိုး",
+     "n+1 စည်းမျဉ်း"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-143",
@@ -6006,7 +7451,17 @@
     "explanationMm": "Rf = 2.4 ÷ 8.0 = 0.30 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Thin-Layer Chromatography နှင့် Rf တန်ဖိုးများ",
+    "titleEn": "Thin-Layer Chromatography and Rf Values",
+    "labels": [
+     "TLC လုပ်ဆောင်ပုံ",
+     "Rf တန်ဖိုး တွက်ချက်ခြင်း",
+     "ဓာတ်ပြုမှု စောင့်ကြည့်ခြင်း",
+     "Rf = ဒြပ်ပေါင်းအကွာအဝေး ÷ solvent front…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-144",
@@ -6048,7 +7503,17 @@
     "explanationMm": "အငွေ့ပျံလွယ်သော အရည်များကို gas chromatography ဖြင့် ထိရောက်စွာ ခွဲခြားနိုင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "HPLC နှင့် Gas Chromatography",
+    "titleEn": "HPLC and Gas Chromatography",
+    "labels": [
+     "Gas chromatography",
+     "HPLC",
+     "ပမာဏ တိုင်းတာခြင်း",
+     "GC: အငွေ့ပျံနိုင်သော ပစ္စည်းများအတွက်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-145",
@@ -6090,7 +7555,16 @@
     "explanationMm": "စံဖျော်ရည်များမှ ရသော calibration curve ကို သုံး၍ မသိသော နမူနာ၏ ပြင်းအားကို absorbance မှ ရှာဖွေသည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Colorimetry နှင့် Calibration Curve များ",
+    "titleEn": "Colorimetry and Calibration Curves",
+    "labels": [
+     "Colorimetry and Calibration…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-146",
@@ -6132,7 +7606,17 @@
     "explanationMm": "PET သည် ester bond များ ပါရှိသောကြောင့် hydrolysis ဖြင့် monomer များအဖြစ် ဖြိုခွဲနိုင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Polymer ပြန်လည်အသုံးပြုခြင်းနှင့် ပလတ်စတစ် စွန့်ပစ်ပစ္စည်း",
+    "titleEn": "Polymer Recycling and Plastic Waste",
+    "labels": [
+     "ပလတ်စတစ် အမျိုးအစား ခွဲခြားခြင်း",
+     "ပြန်လည်အသုံးပြုနည်း နှစ်မျိုး",
+     "ပတ်ဝန်းကျင် ပြဿနာ",
+     "ကုဒ်နံပါတ်ဖြင့် ပလတ်စတစ် ခွဲခြားသည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-147",
@@ -6174,7 +7658,17 @@
     "explanationMm": "မျက်နှာပြင်ဧရိယာ ကြီးမားသောကြောင့် ဓာတ်ပြုမှု ဖြစ်ပေါ်နိုင်သော နေရာ များပြားသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Nanomaterial များ: ဂုဏ်သတ္တိနှင့် အသုံးချမှု",
+    "titleEn": "Nanomaterials: Properties and Uses",
+    "labels": [
+     "Nanoscale ဆိုသည်မှာ",
+     "ဂုဏ်သတ္တိ ပြောင်းလဲမှုများ",
+     "အန္တရာယ်နှင့် စိုးရိမ်မှုများ",
+     "အရွယ်အစား 1–100 nm"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-148",
@@ -6216,7 +7710,23 @@
     "explanationMm": "အရွယ်မတူသော atom များသည် အလွှာများ လျှောကျခြင်းကို တားဆီးသောကြောင့် alloy ပိုမာကျောသည်။"
    },
    "free": false,
-   "diagram": "pie-chart"
+   "diagram": {
+    "type": "pie-chart",
+    "titleMm": "Alloy များ: ဖွဲ့စည်းမှု၊ ဂုဏ်သတ္တိနှင့် အသုံးချမှု",
+    "titleEn": "Alloys: Composition, Properties and Uses",
+    "labels": [
+     "Alloy ဆိုသည်မှာ",
+     "အဖြစ်များသော alloy များ",
+     "ဂုဏ်သတ္တိ ချိန်ညှိခြင်း",
+     "Alloys: Composition, Pr…"
+    ],
+    "values": [
+     45,
+     46,
+     69,
+     82
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-149",
@@ -6258,7 +7768,17 @@
     "explanationMm": "CaO သည် CO₂ နှင့် ပေါင်းစပ်ပြီး CaCO₃ ဖြစ်ပေါ်ကာ CO₂ ကို ဖမ်းယူထားသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Carbon ဖမ်းယူသိုလှောင်ခြင်း ဓာတုဗေဒ",
+    "titleEn": "Carbon Capture and Storage Chemistry",
+    "labels": [
+     "Amine scrubbing",
+     "Calcium oxide looping",
+     "သိုလှောင်မှုနှင့် ကန့်သတ်ချက်များ",
+     "Amine ဖျော်ရည်ဖြင့် CO₂ စုပ်ယူသည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-150",
@@ -6300,7 +7820,17 @@
     "explanationMm": "Chlorine radical သည် ဓာတ်ပြုမှုတွင် ပြန်လည်ဖြစ်ပေါ်လာသောကြောင့် catalyst အဖြစ် လုပ်ဆောင်ပြီး ozone အများကြီးကို ဖျက်ဆီးနိုင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Ozone လွှာ ဓာတုဗေဒနှင့် CFC များ",
+    "titleEn": "Ozone Layer Chemistry and CFCs",
+    "labels": [
+     "Ozone ၏ အခန်းကဏ္ဍ",
+     "CFC များနှင့် chlorine radical",
+     "Montreal Protocol",
+     "Ozone သည် UV ရောင်ခြည်ကို စုပ်ယူသည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-151",
@@ -6342,7 +7872,16 @@
     "explanationMm": "Proton တိုးလာသော်လည်း electron များသည် တူညီသော shell တွင် ဝင်သောကြောင့် Zeff တိုးလာပြီး electron များကို ပိုမို ဆွဲငင်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Shielding နှင့် Effective Nuclear Charge",
+    "titleEn": "Shielding and Effective Nuclear Charge",
+    "labels": [
+     "Shielding and Effective Nuc…",
+     "Effective nuclear charge ဆိုသည်မှာ",
+     "Period တစ်လျှောက် ပြောင်းလဲမှု"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-152",
@@ -6384,7 +7923,16 @@
     "explanationMm": "Al ၏ အပြင်ဆုံး electron သည် 3p subshell တွင် ရှိပြီး shielding ပိုရကာ စွမ်းအင်ပိုမြင့်သောကြောင့် ဖယ်ရှားရန် ပိုလွယ်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Period 3 Ionisation Energy ၏ မူမမှန်မှုများ",
+    "titleEn": "Ionisation Energy Anomalies in Period 3",
+    "labels": [
+     "Ionisation Energy Anomalies…",
+     "Mg မှ Al သို့ ကျဆင်းမှု",
+     "P မှ S သို့ ကျဆင်းမှု"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-153",
@@ -6426,7 +7974,16 @@
     "explanationMm": "Cu²⁺ ဖြစ်ရန် electron ၂ လုံး ထွက်ရပြီး 4s မှ ၁ လုံးနှင့် 3d မှ ၁ လုံး ထွက်သောကြောင့် [Ar] 3d⁹ ကျန်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Chromium နှင့် Copper ၏ Electron Configuration ထူးခြားမှု",
+    "titleEn": "Transition Metal Electron Configurations: Cr and Cu Anomali…",
+    "labels": [
+     "Transition Metal Electron C…",
+     "မျှော်လင့်ထားသော ပုံစံနှင့် ကွဲလွ…",
+     "တစ်ဝက်ပြည့်နှင့် အပြည့်ပြည့် တည်င…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-154",
@@ -6468,7 +8025,16 @@
     "explanationMm": "Xenon ၏ ionisation energy အတော်အတန် နိမ့်သောကြောင့် fluorine ကဲ့သို့ ပြင်းထန်သော oxidising agent နှင့် ဓာတ်ပြုနိုင်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Noble Gas များ၏ မတုံ့ပြန်မှုနှင့် Xenon ဒြပ်ပေါင်းများ",
+    "titleEn": "Noble Gases: Inertness and Xenon Compounds",
+    "labels": [
+     "Noble Gases: Inertness and…",
+     "ပြည့်စုံသော အပြင်ဆုံး shell",
+     "Xenon ဒြပ်ပေါင်းများ"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-155",
@@ -6510,7 +8076,16 @@
     "explanationMm": "၁၅ ရက်သည် half-life ၃ ကြိမ်ဖြစ်သောကြောင့် 64 → 32 → 16 → 8 g ကျန်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Radioactive Decay နှင့် Half-Life တွက်ချက်မှုများ",
+    "titleEn": "Radioactive Decay: Half-Life Calculations",
+    "labels": [
+     "Radioactive Decay: Half-Lif…",
+     "Decay အမျိုးအစားများ",
+     "Half-life ဆိုသည်မှာ"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-156",
@@ -6552,7 +8127,16 @@
     "explanationMm": "Ar = (63×70 + 65×30) ÷ 100 = (4410 + 1950) ÷ 100 = 63.6 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Mass Spectrum မှ Relative Atomic Mass တွက်ခြင်း",
+    "titleEn": "Mass Spectrometry: Relative Atomic Mass from Isotope Peaks",
+    "labels": [
+     "Mass Spectrometry: Relative…",
+     "Peak များကို ဖတ်ခြင်း",
+     "အလေးချိန်ပါ ပျမ်းမျှ တွက်ခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-157",
@@ -6594,7 +8178,16 @@
     "explanationMm": "Silicon သည် giant covalent structure ဖြစ်ပြီး covalent bond အများကြီးကို ဖြိုခွဲရသောကြောင့် အရည်ပျော်မှတ် အမြင့်ဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Period 3 တစ်လျှောက် အရည်ပျော်မှတ် လမ်းကြောင်း",
+    "titleEn": "Periodicity of Melting Points across Period 3",
+    "labels": [
+     "Periodicity of Melting Poin…",
+     "သတ္တုသုံးမျိုး",
+     "Silicon ၏ အမြင့်ဆုံး အရည်ပျော်မှတ်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-158",
@@ -6636,7 +8229,17 @@
     "explanationMm": "Mg²⁺ သည် အသေးငယ်ဆုံးဖြစ်ပြီး carbonate ion ကို အပြင်းဆုံး polarise လုပ်သောကြောင့် MgCO₃ အလွယ်ဆုံး ကွဲထွက်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Carbonate နှင့် Nitrate များ၏ အပူတည်ငြိမ်မှု",
+    "titleEn": "Thermal Stability of Group 1 and 2 Carbonates and Nitrates",
+    "labels": [
+     "Group အောက်သို့ တည်ငြိမ်မှု တိုးခ…",
+     "Polarisation ရှင်းလင်းချက်",
+     "Nitrate များ၏ ကွဲထွက်ပုံ",
+     "Group အောက်သို့ carbonate တည်ငြိမ်မှု တ…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-159",
@@ -6678,7 +8281,19 @@
     "explanationMm": "Group အောက်သို့ ဆင်းလေ halide ion က electron ပိုလွယ်ကူစွာ ဆုံးရှုံးသောကြောင့် I⁻ သည် အပြင်းဆုံး reducing agent ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Halide များ၏ Reducing Power နှင့် ပြင်းသော Sulfuric Acid",
+    "titleEn": "Halide Reducing Power and Concentrated Sulfuric Acid",
+    "labels": [
+     "time",
+     "rate",
+     "Halide Reducing Power and…"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-160",
@@ -6720,7 +8335,16 @@
     "explanationMm": "Triple bond တွင် shared pair ၃ စုံ ရှိသောကြောင့် bond အတိုဆုံးနှင့် အခိုင်ဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Bond Enthalpy နှင့် Bond Length ဆက်နွယ်မှု",
+    "titleEn": "Bond Enthalpy and Bond Length Relationships",
+    "labels": [
+     "Bond Enthalpy and Bond Leng…",
+     "Bond တိုလေ ခိုင်လေ",
+     "Bond order ၏ သက်ရောက်မှု"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-161",
@@ -6762,7 +8386,16 @@
     "explanationMm": "ရေတွင် lone pair ၂ စုံ ရှိပြီး ammonia တွင် ၁ စုံသာ ရှိသောကြောင့် ရေတွင် တွန်းကန်အား ပိုများပြီး angle ပိုသေးသည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Lone Pair များနှင့် Bond Angle လွဲချော်မှု",
+    "titleEn": "Lone Pairs and Bond Angle Distortion",
+    "labels": [
+     "Lone Pairs and Bond Angle D…",
+     "တွန်းကန်အား အစီအစဉ်",
+     "Ammonia နှင့် ရေ နှိုင်းယှဉ်ချက်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-162",
@@ -6804,7 +8437,16 @@
     "explanationMm": "S သည် F ၆ လုံးနှင့် bond ဖွဲ့ထားသောကြောင့် shared electron 6 × 2 = 12 လုံး ပတ်လည်တွင် ရှိသည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Expanded Octet နှင့် Incomplete Octet များ",
+    "titleEn": "Expanded Octets and Incomplete Octets",
+    "labels": [
+     "Expanded Octets and Incompl…",
+     "Octet စည်းမျဉ်း၏ ကန့်သတ်ချက်",
+     "Incomplete octet များ"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-163",
@@ -6846,7 +8488,16 @@
     "explanationMm": "Electron များ delocalised ဖြစ်နေသောကြောင့် bond သုံးခုလုံး တူညီပြီး single နှင့် double ကြား length ရှိသည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Carbonate နှင့် Nitrate တွင် Resonance နှင့် Delocalisation",
+    "titleEn": "Resonance and Delocalisation in Carbonate and Nitrate",
+    "labels": [
+     "Resonance and Delocalisatio…",
+     "တူညီသော bond length များ",
+     "Nitrate ion တွင်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-164",
@@ -6888,7 +8539,16 @@
     "explanationMm": "I₂ တွင် electron ပိုများသောကြောင့် instantaneous dipole–induced dipole force ပိုပြင်းပြီး ဆူပွက်မှတ် ပိုမြင့်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Instantaneous Dipole–Induced Dipole Force များ",
+    "titleEn": "Van der Waals Forces: Instantaneous Dipole–Induced Dipole",
+    "labels": [
+     "Van der Waals Forces: Insta…",
+     "ယာယီ dipole ဖြစ်ပေါ်ပုံ",
+     "Electron အရေအတွက်နှင့် ဆက်နွယ်မှု"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-165",
@@ -6930,7 +8590,16 @@
     "explanationMm": "HCl သည် polar ဖြစ်သောကြောင့် instantaneous dipole force အပြင် permanent dipole–dipole force ပါ ရှိသည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Permanent Dipole–Dipole Force နှင့် ဆူပွက်မှတ် နှိုင်းယှဉ်ခ…",
+    "titleEn": "Permanent Dipole–Dipole Forces and Boiling Point Comparisons",
+    "labels": [
+     "Permanent Dipole–Dipole For…",
+     "Polar မော်လီကျူးများကြား ဆွဲငင်အား",
+     "Isomer များ နှိုင်းယှဉ်ခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-166",
@@ -6972,7 +8641,16 @@
     "explanationMm": "Al³⁺ သည် သေးငယ်ပြီး charge မြင့်သောကြောင့် Cl⁻ ကို အပြင်းဆုံး polarise လုပ်ပြီး covalent သဘော အများဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Ionic Polarisation နှင့် Covalent သဘော (Fajans စည်းမျဉ်း)",
+    "titleEn": "Ionic Polarisation and Covalent Character (Fajans' Rules)",
+    "labels": [
+     "Ionic Polarisation and Cova…",
+     "Polarisation ဆိုသည်မှာ",
+     "ပျော်ဝင်မှုအပေါ် သက်ရောက်မှု"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-167",
@@ -7014,7 +8692,16 @@
     "explanationMm": "ရေခဲတွင် hydrogen bond များက မော်လီကျူးများကို ပွသော ဖွဲ့စည်းပုံဖြင့် ထိန်းထားသောကြောင့် သိပ်သည်းဆ နည်းပြီး ပေါလောပေါ်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "ရေခဲ၊ Ammonia နှင့် HF တွင် Hydrogen Bonding",
+    "titleEn": "Hydrogen Bonding in Ice, Ammonia and HF",
+    "labels": [
+     "Hydrogen Bonding in Ice, Am…",
+     "ရေခဲ၏ ပွသော ဖွဲ့စည်းပုံ",
+     "HF နှင့် NH₃ နှိုင်းယှဉ်ချက်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-168",
@@ -7056,7 +8743,16 @@
     "explanationMm": "Ion အလွှာများ လျှောကျသွားသော်လည်း delocalised electron ပင်လယ်က ဆက်လက် ဆွဲငင်ထားသောကြောင့် မကွဲပါ။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Metallic Bonding: လျှပ်စစ်စီးကူးမှုနှင့် ပုံသွင်းနိုင်မှု",
+    "titleEn": "Metallic Bonding: Conductivity and Malleability Explained",
+    "labels": [
+     "Metallic Bonding: Conductiv…",
+     "Delocalised electron ပင်လယ်",
+     "ပုံသွင်းနိုင်မှု (malleability)"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-169",
@@ -7098,7 +8794,17 @@
     "explanationMm": "Mr = 106 + 10×18 = 106 + 180 = 286 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Hydrated Salt များတွင် Water of Crystallisation တွက်ခြင်း",
+    "titleEn": "Hydrated Salts: Water of Crystallisation Calculations",
+    "labels": [
+     "Hydrated salt ဆိုသည်မှာ",
+     "x တန်ဖိုး ရှာနည်း",
+     "လက်တွေ့ သတိပြုချက်",
+     "CuSO₄·5H₂O Mr = 250"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-170",
@@ -7140,7 +8846,23 @@
     "explanationMm": "Ca % = 40 ÷ 100 × 100 = 40% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "pie-chart"
+   "diagram": {
+    "type": "pie-chart",
+    "titleMm": "Percentage Composition နှင့် Purity တွက်ချက်မှုများ",
+    "titleEn": "Percentage Composition and Purity Calculations",
+    "labels": [
+     "Element တစ်ခု၏ ရာခိုင်နှုန်း",
+     "Purity တွက်ခြင်း",
+     "Fertiliser နှိုင်းယှဉ်ခြင်း",
+     "Percentage Composition…"
+    ],
+    "values": [
+     57,
+     56,
+     47,
+     61
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-171",
@@ -7182,7 +8904,17 @@
     "explanationMm": "ဓာတ်ပြုသွားသော ပမာဏ = 0.060 − 0.025 = 0.035 mol ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Back Titration တွက်ချက်မှုများ",
+    "titleEn": "Back Titration Calculations",
+    "labels": [
+     "Back titration ဆိုသည်မှာ",
+     "တွက်ချက်မှု အဆင့်များ",
+     "ဥပမာ အပြည့်အစုံ",
+     "ပိုလျှံ reagent ထည့်ပြီး အကြွင်းကို tit…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-172",
@@ -7224,7 +8956,17 @@
     "explanationMm": "ပထမ အဆုံးမှတ်တွင် carbonate အားလုံးသည် hydrogencarbonate အဖြစ် ပြောင်းလဲပြီးဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Carbonate–Hydrogencarbonate အရောအနှော Titration",
+    "titleEn": "Titrating Carbonate–Hydrogencarbonate Mixtures",
+    "labels": [
+     "Indicator နှစ်မျိုးဖြင့် အဆင့်နှစ…",
+     "တွက်ချက်နည်း",
+     "အသုံးချမှု",
+     "Phenolphthalein: CO₃²⁻ → HCO₃⁻"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-173",
@@ -7266,7 +9008,17 @@
     "explanationMm": "အပူချိန် kelvin ဖြင့် နှစ်ဆ တိုးသောကြောင့် volume လည်း နှစ်ဆ တိုးပြီး 1000 cm³ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ပုံမှန်မဟုတ်သော အခြေအနေတွင် Gas Volume တွက်ခြင်း",
+    "titleEn": "Gas Collection and Molar Volume at Non-STP Conditions",
+    "labels": [
+     "အခြေအနေ ပြောင်းလဲလျှင် volume ပြေ…",
+     "Combined gas law",
+     "ရေပေါ်တွင် gas စုဆောင်းခြင်း",
+     "24 dm³ mol⁻¹ သည် rtp တွင်သာ မှန်သည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-174",
@@ -7308,7 +9060,23 @@
     "explanationMm": "1 dm³ ဒြပ်ထု = 1220 g ဖြစ်ပြီး NaOH = 0.20 × 1220 = 244 g ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "pie-chart"
+   "diagram": {
+    "type": "pie-chart",
+    "titleMm": "Density နှင့် Percentage by Mass မှ Concentration ရှာခြင်း",
+    "titleEn": "Solution Stoichiometry with Density and Percentage by Mass",
+    "labels": [
+     "Percentage by mass ဆိုသည်မှာ",
+     "ပြောင်းလဲ တွက်နည်း",
+     "လက်တွေ့ အသုံးချမှု",
+     "Solution Stoichiometry…"
+    ],
+    "values": [
+     45,
+     51,
+     78,
+     89
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-175",
@@ -7350,7 +9118,23 @@
     "explanationMm": "Carbon ဒြပ်ထု = 8.80 × 12 ÷ 44 = 2.40 g ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Combustion Analysis မှ Empirical Formula ရှာခြင်း",
+    "titleEn": "Empirical Formula from Combustion Analysis Data",
+    "labels": [
+     "Combustion analysis ဆိုသည်မှာ",
+     "တွက်ချက်မှု ဥပမာ",
+     "သတိပြုချက်များ",
+     "Empirical Formula from…"
+    ],
+    "values": [
+     56,
+     89,
+     33,
+     84
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-176",
@@ -7392,7 +9176,17 @@
     "explanationMm": "1:1 အချိုးဖြင့် ဓာတ်ပြုသောကြောင့် HCl ကျန်ရစ်သည်မှာ 0.15 − 0.10 = 0.05 mol ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ပိုလျှံ Reagent နှင့် ကျန်ရစ်သော Reactant တွက်ခြင်း",
+    "titleEn": "Excess Reagent and Remaining Reactant Calculations",
+    "labels": [
+     "ကျန်ရစ်ပမာဏ ရှာခြင်း",
+     "Neutralisation အပြီး concentration",
+     "အနည်ကျမှု ဥပမာ",
+     "ကျန်ရစ် = စတင် − ဓာတ်ပြုသွား"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-177",
@@ -7434,7 +9228,17 @@
     "explanationMm": "စုစုပေါင်း yield = 0.70 × 0.70 = 0.49 = 49% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အဆင့်များစွာ Synthesis တွင် Yield တွက်ခြင်း",
+    "titleEn": "Yield Calculations in Multi-Step Syntheses",
+    "labels": [
+     "အဆင့်တိုင်း yield မြှောက်ခြင်း",
+     "စတင်ပစ္စည်း ပမာဏ ရှာခြင်း",
+     "စက်မှုလုပ်ငန်း စဉ်းစားချက်",
+     "စုစုပေါင်း yield = အဆင့်တိုင်း yield မြ…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-178",
@@ -7476,7 +9280,19 @@
     "explanationMm": "ပတ်ဝန်းကျင်သို့ အပူ ဆုံးရှုံးမှုကြောင့် တိုင်းတာရသော ΔT နည်းနေသောကြောင့် extrapolate လုပ်၍ ပြင်ဆင်ရသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Temperature–Time Graph မှ Enthalpy ရှာခြင်း",
+    "titleEn": "Enthalpy Change from Temperature–Time Graphs (Extrapolation)",
+    "labels": [
+     "progress",
+     "energy",
+     "q = mcΔT ဖြင့် enthalpy တွက်သ…"
+    ],
+    "values": [
+     5
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-179",
@@ -7518,7 +9334,16 @@
     "explanationMm": "Negative ion သို့ electron ထည့်ရာတွင် တွန်းကန်မှုကို ကျော်လွန်ရသောကြောင့် စွမ်းအင် ထည့်ပေးရသည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Atomisation နှင့် Electron Affinity Enthalpy များ",
+    "titleEn": "Standard Enthalpy of Atomisation and Electron Affinity",
+    "labels": [
+     "Standard Enthalpy of Atomis…",
+     "Atomisation enthalpy",
+     "First electron affinity"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-180",
@@ -7560,7 +9385,19 @@
     "explanationMm": "Gaseous ion များမှ crystal တိုက်ရိုက် ဖွဲ့ခြင်းကို တိုင်းတာ၍ မရသောကြောင့် Hess law ဖြင့် cycle မှ တွက်ရသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Born–Haber Cycle ဖြင့် Lattice Enthalpy တွက်ခြင်း",
+    "titleEn": "Born–Haber Cycles: Calculating Lattice Enthalpy",
+    "labels": [
+     "progress",
+     "energy",
+     "Born–Haber Cycles: Calcul…"
+    ],
+    "values": [
+     5
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-181",
@@ -7602,7 +9439,19 @@
     "explanationMm": "Mg²⁺ သည် charge မြင့်ပြီး သေးငယ်သောကြောင့် ရေမော်လီကျူးများကို အပြင်းဆုံး ဆွဲငင်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Ion များ၏ Hydration Enthalpy လမ်းကြောင်း",
+    "titleEn": "Enthalpy of Hydration Trends for Ions",
+    "labels": [
+     "progress",
+     "energy",
+     "Enthalpy of Hydration Tre…"
+    ],
+    "values": [
+     5
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-182",
@@ -7644,7 +9493,20 @@
     "explanationMm": "Gas မော်လီကျူးများ ဖြစ်ပေါ်လာသောကြောင့် disorder တိုးပြီး ΔS အပေါင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ပျော်ဝင်ခြင်းနှင့် Gas ဓာတ်ပြုမှုများတွင် Entropy ပြောင်းလဲ…",
+    "titleEn": "Entropy Changes in Dissolving and Gas Reactions",
+    "labels": [
+     "x",
+     "y",
+     "S = ΣS(products) − ΣS(reactan…",
+     "Entropy ဆိုသည်မှာ"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-183",
@@ -7686,7 +9548,20 @@
     "explanationMm": "ΔG° = −RT ln K ဖြစ်သောကြောင့် K ကြီးလေ ln K ကြီးပြီး ΔG° ပိုမို အနုတ် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Gibbs Energy နှင့် Equilibrium Constant ဆက်နွယ်မှု",
+    "titleEn": "Gibbs Energy and Equilibrium Constant Link",
+    "labels": [
+     "x",
+     "y",
+     "Gibbs Energy and Equilibriu…",
+     "ΔG° = −RT ln K"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-184",
@@ -7728,7 +9603,20 @@
     "explanationMm": "T = ΔH ÷ ΔS = 120 ÷ 0.200 = 600 K ဖြစ်ပြီး ဤအပူချိန်အထက်တွင် ΔG အနုတ် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Feasibility အပူချိန်: ΔG = ΔH − TΔS တွက်ချက်မှု",
+    "titleEn": "Feasibility Temperature: ΔG = ΔH − TΔS Calculations",
+    "labels": [
+     "x",
+     "y",
+     "T = ΔH ÷ ΔS (ΔG = 0 တွင်)",
+     "Feasible ဖြစ်ရန် အခြေအနေ"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-185",
@@ -7770,7 +9658,19 @@
     "explanationMm": "Specific enthalpy = 890 ÷ 16 = 55.6 ≈ 56 kJ g⁻¹ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "လောင်စာ Energy Density နှင့် Specific Enthalpy",
+    "titleEn": "Fuel Energy Density and Specific Enthalpy",
+    "labels": [
+     "progress",
+     "energy",
+     "Specific enthalpy = kJ g⁻¹"
+    ],
+    "values": [
+     5
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-186",
@@ -7812,7 +9712,16 @@
     "explanationMm": "Bond တစ်ခု၏ အမှန်တကယ် enthalpy သည် မော်လီကျူးပေါ် မူတည်၍ ကွဲပြားသောကြောင့် ပျမ်းမျှတန်ဖိုးက ခန့်မှန်းချက်သာ ပေးသည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Mean Bond Enthalpy များ အဘယ်ကြောင့် ပျမ်းမျှတန်ဖိုး ဖြစ်သနည…",
+    "titleEn": "Mean Bond Enthalpies: Why Values Are Averages",
+    "labels": [
+     "Mean Bond Enthalpies: Why V…",
+     "ပတ်ဝန်းကျင်ပေါ် မူတည်မှု",
+     "ခန့်မှန်းချက် ဖြစ်ခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-187",
@@ -7854,7 +9763,19 @@
     "explanationMm": "Rate သည် 2² = 4 ဆ တိုးသောကြောင့် order မှာ ၂ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Initial Rates နည်းနှင့် Log–Log Graph များ",
+    "titleEn": "Initial Rates Method and Log–Log Graphs",
+    "labels": [
+     "time",
+     "rate",
+     "tangent gradient = initial ra…"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-188",
@@ -7896,7 +9817,16 @@
     "explanationMm": "k = 0.693 ÷ 100 = 0.00693 s⁻¹ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Half-Life နှင့် First-Order Kinetics",
+    "titleEn": "Half-Life and First-Order Kinetics",
+    "labels": [
+     "Half-Life and First-Order K…",
+     "First-order half-life မပြောင်းလဲမ…",
+     "k နှင့် half-life ဆက်နွယ်မှု"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-189",
@@ -7938,7 +9868,19 @@
     "explanationMm": "Rate မပြောင်းလဲသောကြောင့် concentration သည် မျဉ်းဖြောင့်အတိုင်း ကျဆင်းပြီး zero-order ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Concentration–Time Graph များ အဓိပ္ပာယ်ဖော်ခြင်း",
+    "titleEn": "Integrated Rate Ideas: Concentration–Time Graphs",
+    "labels": [
+     "time",
+     "rate",
+     "Tangent gradient = rate"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-190",
@@ -7980,7 +9922,19 @@
     "explanationMm": "Ea = 10,000 × 8.31 = 83,100 J mol⁻¹ = 83.1 kJ mol⁻¹ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Arrhenius Plot မှ Ea ရှာခြင်း",
+    "titleEn": "Arrhenius Plots: Finding Ea from Gradient",
+    "labels": [
+     "time",
+     "rate",
+     "Gradient = −Ea/R"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-191",
@@ -8022,7 +9976,16 @@
     "explanationMm": "သံ solid catalyst နှင့် gas reactant များ phase မတူညီသောကြောင့် heterogeneous ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "Homogeneous နှင့် Heterogeneous Catalyst ယန္တရားများ",
+    "titleEn": "Catalysts: Homogeneous vs Heterogeneous Mechanisms",
+    "labels": [
+     "Catalysts: Homogene…",
+     "Heterogeneous Mecha…",
+     "Homogeneous catalyst"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-192",
@@ -8064,7 +10027,19 @@
     "explanationMm": "Catalyst အဖြစ် လုပ်ဆောင်သော ထုတ်ကုန် များလာလေ rate မြန်လာလေဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Autocatalysis နှင့် S ပုံသဏ္ဌာန် Rate Curve များ",
+    "titleEn": "Autocatalysis and S-Shaped Rate Curves",
+    "labels": [
+     "time",
+     "rate",
+     "Autocatalysis and S-Shape…"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-193",
@@ -8106,7 +10081,17 @@
     "explanationMm": "Concentration ပြောင်းသော်လည်း rate မပြောင်းသောကြောင့် order ၀ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Initial-Rate ဇယားမှ Order သတ်မှတ်ခြင်း",
+    "titleEn": "Determining Orders from Initial-Rate Tables",
+    "labels": [
+     "ဇယားကို ဖတ်နည်း",
+     "ဥပမာ ဇယား",
+     "k တွက်ခြင်း",
+     "Reactant တစ်ခုသာ ပြောင်းသော အတွဲကို ရှာ…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-194",
@@ -8148,7 +10133,16 @@
     "explanationMm": "အပူချိန် တိုးလျှင် Ea ကို ကျော်လွန်သော မော်လီကျူး အချိုးအစား များစွာ တိုးလာသည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "Collision Frequency နှင့် အောင်မြင်သော Collision များ",
+    "titleEn": "Collision Frequency vs Successful Collisions",
+    "labels": [
+     "Collision Frequency",
+     "Successful Collisio…",
+     "Collision နှစ်မျိုး"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-195",
@@ -8190,7 +10184,19 @@
     "explanationMm": "Active site အားလုံး ပြည့်နေသောကြောင့် substrate ထပ်တိုးသော်လည်း rate မတိုးတော့ပါ။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Enzyme Kinetics နှင့် Lock-and-Key မော်ဒယ်",
+    "titleEn": "Enzyme Kinetics and the Lock-and-Key Model",
+    "labels": [
+     "time",
+     "rate",
+     "Enzyme Kinetics and the L…"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-196",
@@ -8232,7 +10238,17 @@
     "explanationMm": "pOH = −log(0.0010) = 3 ဖြစ်သောကြောင့် pH = 14 − 3 = 11 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "Strong Base များ၏ pH နှင့် Dilution သက်ရောက်မှု",
+    "titleEn": "pH of Strong Bases and Dilution Effects",
+    "labels": [
+     "pH of Strong Bases and Dilu…"
+    ],
+    "values": [
+     -2
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-197",
@@ -8274,7 +10290,17 @@
     "explanationMm": "[OH⁻] = √(1.8×10⁻⁵ × 0.10) = √(1.8×10⁻⁶) ≈ 1.3×10⁻³ mol dm⁻³ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "Weak Base များ၏ pH နှင့် Kb တွက်ချက်မှု",
+    "titleEn": "pH of Weak Bases and Kb Calculations",
+    "labels": [
+     "pH of Weak Bases and Kb Cal…"
+    ],
+    "values": [
+     -2
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-198",
@@ -8316,7 +10342,17 @@
     "explanationMm": "Negative ion မှ positive H⁺ ကို ဖယ်ရှားရာတွင် ဆွဲငင်အားကို ကျော်လွန်ရသောကြောင့် ပိုခက်ခဲသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Polyprotic Acid များနှင့် အဆင့်ဆင့် Dissociation",
+    "titleEn": "Polyprotic Acids and Stepwise Dissociation",
+    "labels": [
+     "အဆင့်ဆင့် H⁺ ထုတ်ခြင်း",
+     "pH ကို ဆုံးဖြတ်သော အဆင့်",
+     "Titration curve ပုံစံ",
+     "Ka1 > Ka2 > Ka3"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-199",
@@ -8358,7 +10394,17 @@
     "explanationMm": "Phenolphthalein ၏ အပိုင်းအခြားသည် equivalence pH 8.7 ကို လွှမ်းခြုံသောကြောင့် သင့်တော်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "Indicator ရွေးချယ်မှု: pKa နှင့် အရောင်ပြောင်း အပိုင်းအခြား",
+    "titleEn": "Indicator Choice from pKa and Colour Change Range",
+    "labels": [
+     "Indicator Choice from pKa a…"
+    ],
+    "values": [
+     3
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-200",
@@ -8400,7 +10446,17 @@
     "explanationMm": "H⁺ က A⁻ ကို HA အဖြစ် ပြောင်းလဲသောကြောင့် HA တိုးပြီး A⁻ လျော့သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "Buffer Capacity နှင့် Acid/Alkali ထည့်ခြင်း တွက်ချက်မှု",
+    "titleEn": "Buffer Capacity and Added Acid/Alkali Calculations",
+    "labels": [
+     "Buffer Capacity and Added A…"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-201",
@@ -8442,7 +10498,17 @@
     "explanationMm": "NH₄⁺ သည် weak acid အဖြစ် H⁺ ထုတ်ပေးသောကြောင့် ဖျော်ရည် acidic ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "Salt Hydrolysis: pH ခန့်မှန်း တွက်ချက်မှု",
+    "titleEn": "Hydrolysis of Salts: Quantitative pH Estimates",
+    "labels": [
+     "Hydrolysis of Salts: Quanti…"
+    ],
+    "values": [
+     3
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-202",
@@ -8484,7 +10550,16 @@
     "explanationMm": "Q သည် Ksp ထက် ကြီးသောကြောင့် ပိုလျှံ ion များသည် အနည်အဖြစ် ကျလာမည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "Ksp နှင့် အနည်ကျမှု ခန့်မှန်းခြင်း (Q နှင့် Ksp)",
+    "titleEn": "Ksp and Precipitation Prediction (Q vs Ksp)",
+    "labels": [
+     "Ksp",
+     "Precipitation Predi…",
+     "Ion product Q"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-203",
@@ -8526,7 +10601,17 @@
     "explanationMm": "Ag⁺ သည် [Ag(NH₃)₂]⁺ complex ဖြစ်လာသောကြောင့် equilibrium ပျော်ဝင်မှုဘက်သို့ ရွေ့ပြီး အနည် ပျော်ဝင်သွားသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Complex ဖြစ်ပေါ်မှုနှင့် ပျော်ဝင်မှု တိုးလာခြင်း",
+    "titleEn": "Complex Formation and Solubility Enhancement",
+    "labels": [
+     "Ligand က အနည်ကို ပျော်ဝင်စေခြင်း",
+     "AgCl နှင့် ammonia",
+     "အခြား ဥပမာများ",
+     "Ligand က free ion လျှော့ချပြီး ပျော်ဝင်…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-204",
@@ -8568,7 +10653,17 @@
     "explanationMm": "Equivalence point ဝန်းကျင်တွင် pH ဖြည်းဖြည်းချင်း ပြောင်းသောကြောင့် indicator အရောင် တဖြည်းဖြည်း ပြောင်းပြီး အဆုံးမှတ် မတိကျပါ။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Weak Acid–Weak Base Titration ပြဿနာများ",
+    "titleEn": "Acid–Base Titration of Weak Acid–Weak Base Problems",
+    "labels": [
+     "မတ်စောက်အပိုင်း မရှိခြင်း",
+     "Equivalence pH ခန့်မှန်းခြင်း",
+     "ဖြေရှင်းနည်းများ",
+     "Weak–weak curve တွင် မတ်စောက်အပိုင်း မရ…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-205",
@@ -8610,7 +10705,16 @@
     "explanationMm": "[H⁺] နှင့် [OH⁻] တူညီနေသေးသောကြောင့် pH 7 အောက် ဖြစ်သော်လည်း neutral ပင် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "ရေ၏ Ionic Product Kw နှင့် အပူချိန် မူတည်မှု",
+    "titleEn": "Ionic Product of Water Kw and Temperature Dependence",
+    "labels": [
+     "Ionic Product of Water Kw a…",
+     "Kw ဆိုသည်မှာ",
+     "အပူချိန် တိုးလျှင်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-206",
@@ -8652,7 +10756,16 @@
     "explanationMm": "EMF = 0.34 − (−0.76) = +1.10 V ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Electrode Potential နှင့် Cell Diagram သင်္ကေတများ",
+    "titleEn": "Electrode Potentials and Cell Diagram Notation",
+    "labels": [
+     "Electrode Potentials and Ce…",
+     "EMF = E°cathode − E°anode",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-207",
@@ -8694,7 +10807,17 @@
     "explanationMm": "Ion concentration များသော ဘက်တွင် reduction ပိုမို ဖြစ်လိုသောကြောင့် ထိုဘက်သည် cathode ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Non-Standard Cell များနှင့် Concentration သက်ရောက်မှု",
+    "titleEn": "Non-Standard Cells and Concentration Effects",
+    "labels": [
+     "Concentration ပြောင်းလျှင် EMF ပြ…",
+     "Concentration cell",
+     "Nernst equation မိတ်ဆက်",
+     "Concentration တိုးလျှင် EMF ပြောင်းသည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-208",
@@ -8736,7 +10859,16 @@
     "explanationMm": "Reduction potential ပိုအပေါင်း ဖြစ်သောကြောင့် E°cell အပေါင်း ဖြစ်ပြီး disproportionation feasible ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "E° တန်ဖိုးများမှ Disproportionation ခန့်မှန်းခြင်း",
+    "titleEn": "Disproportionation Predicted from E° Values",
+    "labels": [
+     "Disproportionation Predicte…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-209",
@@ -8778,7 +10910,16 @@
     "explanationMm": "Copper သည် reactivity series တွင် hydrogen အောက်တွင် ရှိသောကြောင့် Cu²⁺ discharge ဖြစ်ပြီး copper ကျသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Aqueous Electrolysis တွင် Preferential Discharge",
+    "titleEn": "Electrolysis: Preferential Discharge in Aqueous Solutions",
+    "labels": [
+     "Electrolysis: Preferential…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-210",
@@ -8820,7 +10961,16 @@
     "explanationMm": "Q = 1.0 × 9650 = 9650 C ဖြစ်ပြီး electron mole = 9650 ÷ 96,500 = 0.10 mol ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Current နှင့် အချိန်ဖြင့် Faraday တွက်ချက်မှု",
+    "titleEn": "Faraday Calculations with Current and Time",
+    "labels": [
+     "Faraday Calculations with C…",
+     "Q = It",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-211",
@@ -8862,7 +11012,16 @@
     "explanationMm": "မသန့်စင်သော copper anode သည် ပျော်ဝင်သွားပြီး သန့်စင်သော copper သည် cathode တွင် ကျသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Active Electrode များတွင် Electrolysis ထုတ်ကုန်များ",
+    "titleEn": "Electrolysis Products at Active Electrodes",
+    "labels": [
+     "Electrolysis Products at Ac…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-212",
@@ -8904,7 +11063,16 @@
     "explanationMm": "Zinc သည် Zn²⁺ အဖြစ် oxidise ဖြစ်သောကြောင့် anode ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Dry Cell နှင့် Alkaline Battery ဓာတုဗေဒ",
+    "titleEn": "Dry Cells and Alkaline Batteries Chemistry",
+    "labels": [
+     "Dry Cells and Alkaline Batt…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-213",
@@ -8946,7 +11114,16 @@
     "explanationMm": "Zinc သည် iron ထက် ပိုမို reactive ဖြစ်သောကြောင့် အရင် oxidise ဖြစ်ပြီး iron ကို ကာကွယ်ပေးသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Sacrificial Protection နှင့် Galvanising ယန္တရားများ",
+    "titleEn": "Sacrificial Protection and Galvanising Mechanisms",
+    "labels": [
+     "Sacrificial Protection and…",
+     "Galvanising = zinc အလွှာ အုပ်…",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-214",
@@ -8988,7 +11165,16 @@
     "explanationMm": "KMnO₄ mole = 0.0200 × 0.0100 = 2.00×10⁻⁴၊ Fe²⁺ mole = 5 × 2.00×10⁻⁴ = 1.00×10⁻³၊ concentration = 1.00×10⁻³ ÷ 0.0250 = 0.0400 mol dm⁻³ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Redox Titration: Manganate(VII) နှင့် Thiosulfate",
+    "titleEn": "Redox Titrations: Manganate(VII) and Thiosulfate",
+    "labels": [
+     "Redox Titrations: Manganate…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-215",
@@ -9030,7 +11216,16 @@
     "explanationMm": "2x − 14 = −2 ဖြစ်သောကြောင့် 2x = 12၊ x = +6 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Transition Metal Oxidation State များနှင့် Oxoanion များ",
+    "titleEn": "Transition Metal Oxidation States and Oxoanions",
+    "labels": [
+     "Transition Metal Oxidation…",
+     "Oxidation state အမျိုးမျိုး",
+     "Oxoanion များ"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-216",
@@ -9072,7 +11267,16 @@
     "explanationMm": "ခရမ်းရောင်သည် V²⁺ ၏ အရောင်ဖြစ်ပြီး oxidation state +2 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Vanadium Oxidation State များနှင့် အရောင်များ",
+    "titleEn": "Vanadium Oxidation States and Colours",
+    "labels": [
+     "Vanadium Oxidation States a…",
+     "အရောင် လေးမျိုး",
+     "Zinc ဖြင့် လျှော့ချခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-217",
@@ -9114,7 +11318,17 @@
     "explanationMm": "Acid ထည့်လျှင် equilibrium သည် လိမ္မော်ရောင် dichromate ဘက်သို့ ရွေ့သွားသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Chromium နှင့် Manganese Oxoanion Equilibrium များ",
+    "titleEn": "Chromium and Manganese Oxoanion Equilibria",
+    "labels": [
+     "Chromate–dichromate equilibrium",
+     "Dichromate ၏ oxidising လုပ်ဆောင်မ…",
+     "Manganate equilibrium",
+     "Acid ထည့်လျှင် dichromate (လိမ္မော်) ဖြ…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-218",
@@ -9156,7 +11370,16 @@
     "explanationMm": "[Cu(NH₃)₄(H₂O)₂]²⁺ နက်ပြာရောင် complex ဖြစ်ပေါ်လာသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Copper ဓာတုဗေဒ: Complex များနှင့် Disproportionation",
+    "titleEn": "Copper Chemistry: Complexes and Disproportionation",
+    "labels": [
+     "Copper Chemistry: Complexes…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-219",
@@ -9198,7 +11421,17 @@
     "explanationMm": "Fe³⁺ နှင့် SCN⁻ ပေါင်းပြီး သွေးနီရောင် complex ဖြစ်ပေါ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Iron(II) နှင့် Iron(III) စမ်းသပ်ချက်များနှင့် အပြန်အလှန် ပြ…",
+    "titleEn": "Iron(II) and Iron(III) Tests and Interconversion",
+    "labels": [
+     "NaOH ဖြင့် စမ်းသပ်ခြင်း",
+     "Oxidation နှင့် reduction",
+     "Thiocyanate စမ်းသပ်ချက်",
+     "Fe²⁺: အစိမ်းဖျော့ အနည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-220",
@@ -9240,7 +11473,17 @@
     "explanationMm": "ထွက်လာသော ammonia gas သည် alkaline ဖြစ်သောကြောင့် စိုစွတ်သော red litmus ကို အပြာရောင်သို့ ပြောင်းစေသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Ammonia နှင့် Ammonium Salt များ၏ ဓာတ်ပြုမှုများ",
+    "titleEn": "Ammonia and Ammonium Salts: Reactions and Tests",
+    "labels": [
+     "Ammonia ၏ base သဘော",
+     "Ammonium salt စမ်းသပ်ချက်",
+     "Ammonia ၏ reducing လုပ်ဆောင်မှု",
+     "NH₃ သည် အားနည်းသော alkali"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-221",
@@ -9282,7 +11525,17 @@
     "explanationMm": "Cu(NO₃)₂ ကွဲထွက်ပြီး အနက်ရောင် CuO၊ အညိုရောင် NO₂ နှင့် O₂ ထွက်လာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Nitrate များ၏ အပူဖြင့် ကွဲထွက်ပုံ",
+    "titleEn": "Nitrates: Thermal Decomposition Patterns",
+    "labels": [
+     "Group 1 nitrate များ",
+     "အခြား nitrate များ",
+     "Silver nitrate ထူးခြားမှု",
+     "Group 1 (Li မှအပ): nitrite + O₂"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-222",
@@ -9324,7 +11577,17 @@
     "explanationMm": "CaCO₃ ကို အပူပေးလျှင် CaO နှင့် CO₂ အဖြစ် ကွဲထွက်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Carbonate, Hydrogencarbonate နှင့် ထုံးသံသရာ",
+    "titleEn": "Carbonates, Hydrogencarbonates and the Lime Cycle",
+    "labels": [
+     "ထုံးသံသရာ အဆင့်များ",
+     "Hydrogencarbonate များ",
+     "အသုံးချမှုများ",
+     "CaCO₃ → CaO → Ca(OH)₂ → CaCO₃"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-223",
@@ -9366,7 +11629,17 @@
     "explanationMm": "SiO₂ တွင် covalent bond အများကြီး ဖြိုခွဲရသောကြောင့် အရည်ပျော်မှတ် မြင့်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Silicon နှင့် Silicate များ: ဖွဲ့စည်းပုံနှင့် အသုံးချမှု",
+    "titleEn": "Silicon and Silicates: Structure and Uses",
+    "labels": [
+     "Silicon ၏ ဖွဲ့စည်းပုံ",
+     "Silicon dioxide",
+     "Silicate များနှင့် ဖန်",
+     "Si giant covalent, semiconductor"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-224",
@@ -9408,7 +11681,17 @@
     "explanationMm": "ပြင်းသော H₂SO₄ က HNO₃ မှ NO₂⁺ electrophile ကို ဖြစ်ပေါ်စေသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Arene များ: Nitration နှင့် Friedel–Crafts ဓာတ်ပြုမှုများ",
+    "titleEn": "Arenes: Nitration and Friedel–Crafts Reactions",
+    "labels": [
+     "Nitration",
+     "Friedel–Crafts alkylation",
+     "Friedel–Crafts acylation",
+     "Nitration: HNO₃/H₂SO₄, 50 °C"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-225",
@@ -9450,7 +11733,17 @@
     "explanationMm": "NO₂ သည် meta-directing group ဖြစ်သောကြောင့် နောက်ထပ် substituent သည် 3- နေရာသို့ ဝင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Benzene Ring ပေါ်ရှိ Substituent များ၏ Directing သက်ရောက်မှု",
+    "titleEn": "Directing Effects of Substituents on Benzene Rings",
+    "labels": [
+     "Activating group များ",
+     "Deactivating group များ",
+     "Synthesis စီစဉ်ရာတွင်",
+     "OH, CH₃: activating, ortho/para directi…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-226",
@@ -9492,7 +11785,17 @@
     "explanationMm": "အပူချိန် မြင့်လျှင် diazonium salt ကွဲထွက်သွားသောကြောင့် အအေးခံထားရသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Azo Dye များနှင့် Diazonium Coupling",
+    "titleEn": "Azo Dyes and Diazonium Coupling",
+    "labels": [
+     "Diazonium salt ဖြစ်ပေါ်ခြင်း",
+     "Coupling ဓာတ်ပြုမှု",
+     "အရောင် ဖြစ်ပေါ်ရခြင်း",
+     "Diazonium 5 °C အောက်တွင် ပြုလုပ်ရသည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-227",
@@ -9534,7 +11837,16 @@
     "explanationMm": "Ketone carbon တွင် alkyl group နှစ်ခု ရှိပြီးဖြစ်သောကြောင့် ထုတ်ကုန်မှာ tertiary alcohol ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Grignard Reagent များနှင့် Carbon–Carbon Bond ဖွဲ့စည်းခြင်း",
+    "titleEn": "Grignard Reagents and Carbon–Carbon Bond Formation",
+    "labels": [
+     "Grignard Reagents and Carbo…",
+     "Grignard reagent ပြုလုပ်ခြင်း",
+     "Carbonyl နှင့် ဓာတ်ပြုခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-228",
@@ -9576,7 +11888,16 @@
     "explanationMm": "Carboxylate salt ဖြစ်ပေါ်ပြီးနောက် ပြန်လည် ဓာတ်မပြုသောကြောင့် equilibrium ပြန်မလှည့်ဘဲ ပြည့်စုံသွားသည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "Ester Hydrolysis: Acid နှင့် Alkali အခြေအနေ နှိုင်းယှဉ်ချက်",
+    "titleEn": "Ester Hydrolysis: Acid vs Alkali Conditions",
+    "labels": [
+     "Ester Hydrolysis: A…",
+     "Alkali Conditions",
+     "Acid hydrolysis"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-229",
@@ -9618,7 +11939,17 @@
     "explanationMm": "အမြီးများက အဆီထဲတွင် ဝင်ပြီး ခေါင်းများက ရေထဲတွင် နေကာ micelle ဖြစ်ပေါ်ပြီး အဆီကို ဆေးကြောထုတ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဆပ်ပြာ၊ Detergent နှင့် Micelle ဓာတုဗေဒ",
+    "titleEn": "Soap, Detergents and Micelle Chemistry",
+    "labels": [
+     "ဆပ်ပြာ မော်လီကျူး ဖွဲ့စည်းပုံ",
+     "Micelle ဖြစ်ပေါ်ခြင်း",
+     "ရေမာကျောမှုနှင့် detergent",
+     "Hydrophobic အမြီး + hydrophilic ခေါင်း"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-230",
@@ -9660,7 +11991,17 @@
     "explanationMm": "C=C bond များတွင် hydrogen ပေါင်းထည့်လိုက်သောကြောင့် saturated ဖြစ်လာပြီး အခဲဖြစ်လာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အဆီများ၊ ဆီများနှင့် Hydrogenation ဓာတုဗေဒ",
+    "titleEn": "Fats, Oils and Hydrogenation Chemistry",
+    "labels": [
+     "Triglyceride ဖွဲ့စည်းပုံ",
+     "Hydrogenation",
+     "Iodine value",
+     "Triglyceride = glycerol + fatty acid ၃…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-231",
@@ -9702,7 +12043,17 @@
     "explanationMm": "Iodine သည် starch ခရုပတ်အတွင်း ဝင်ရောက်ပြီး အပြာနက်ရောင် ပေးသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Carbohydrate များ: Glucose, Starch နှင့် Cellulose",
+    "titleEn": "Carbohydrates: Glucose, Starch and Cellulose",
+    "labels": [
+     "Glucose မော်လီကျူး",
+     "Starch",
+     "Cellulose",
+     "Glucose C₆H₁₂O₆ monosaccharide"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-232",
@@ -9744,7 +12095,17 @@
     "explanationMm": "Enantiomer နှစ်မျိုးက plane-polarised light ကို ဆန့်ကျင်ဘက် တူညီစွာ လှည့်စေသောကြောင့် အကျိုးသက်ရောက်မှု ပယ်ဖျက်သွားသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဆေးဝါးများတွင် Chirality နှင့် Enantiomer လုပ်ဆောင်မှု",
+    "titleEn": "Chirality in Drugs and Enantiomer Activity",
+    "labels": [
+     "Enantiomer နှစ်မျိုး",
+     "ခန္ဓာကိုယ်အတွင်း ကွာခြားမှု",
+     "သန့်စင်သော enantiomer ထုတ်လုပ်ခြင…",
+     "Enantiomer များ mirror image ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-233",
@@ -9786,7 +12147,17 @@
     "explanationMm": "KCN ဖြင့် nitrile ဖြစ်စေပြီး carbon တစ်လုံး တိုးလာကာ hydrolysis လုပ်လျှင် propanoic acid ရသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အဆင့်များစွာ Organic ပြောင်းလဲမှု လမ်းကြောင်းများ",
+    "titleEn": "Synthetic Routes: Multi-Step Organic Conversions",
+    "labels": [
+     "လမ်းကြောင်း စီစဉ်ခြင်း",
+     "ဥပမာ လမ်းကြောင်း",
+     "အမှားများ ရှောင်ရှားခြင်း",
+     "အဆင့်တိုင်း reagent + အခြေအနေ ဖော်ပြရမည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-234",
@@ -9828,7 +12199,17 @@
     "explanationMm": "ထုတ်ကုန်မှ စတင်ပြီး ရိုးရှင်းသော စတင်ပစ္စည်းများသို့ နောက်ပြန် စဉ်းစားခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Retrosynthesis နှင့် Disconnection နည်းလမ်း",
+    "titleEn": "Retrosynthesis and Disconnection Approach",
+    "labels": [
+     "နောက်ပြန် စဉ်းစားခြင်း",
+     "Functional group interconversion",
+     "လက်တွေ့ အသုံးချမှု",
+     "ထုတ်ကုန်မှ နောက်ပြန် စဉ်းစားသည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-235",
@@ -9870,7 +12251,17 @@
     "explanationMm": "Addition တွင် reactant atom အားလုံး ထုတ်ကုန်ထဲသို့ ဝင်သောကြောင့် atom economy 100% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Green Organic Synthesis နှင့် Solvent ရွေးချယ်မှု",
+    "titleEn": "Green Organic Synthesis and Solvent Choice",
+    "labels": [
+     "Green chemistry စည်းမျဉ်းများ",
+     "Solvent ရွေးချယ်မှု",
+     "Catalyst အသုံးပြုမှု",
+     "Atom economy မြင့်သော ဓာတ်ပြုမှု ဦးစားပ…"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-236",
@@ -9912,7 +12303,16 @@
     "explanationMm": "72 − 57 = 15 ဖြစ်ပြီး CH₃ group ၏ mass နှင့် ကိုက်ညီသည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Mass Spectrometry: Fragmentation ပုံစံများ",
+    "titleEn": "Mass Spectrometry: Fragmentation Patterns",
+    "labels": [
+     "Mass Spectrometry: Fragment…",
+     "Base peak = အမြင့်ဆုံး peak",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-237",
@@ -9954,7 +12354,16 @@
     "explanationMm": "CH₃ carbon နှစ်လုံး တူညီသောကြောင့် environment ၂ မျိုး (CH₃ နှင့် CH₂) သာ ရှိသည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Carbon-13 NMR: Environment အရေအတွက်",
+    "titleEn": "Carbon-13 NMR: Number of Environments",
+    "labels": [
+     "Carbon-13 NMR: Number of En…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-238",
@@ -9996,7 +12405,16 @@
     "explanationMm": "Mr 46 နှင့် O–H absorption ရှိပြီး C=O မရှိခြင်းက ethanol CH₃CH₂OH ကို ပြသည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Spectroscopy ပေါင်းစပ်၍ မသိသော ဒြပ်ပေါင်း ဖော်ထုတ်ခြင်း",
+    "titleEn": "Combined Spectroscopy: Identifying Unknowns",
+    "labels": [
+     "Combined Spectroscopy: Iden…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-239",
@@ -10038,7 +12456,16 @@
     "explanationMm": "Potassium ion များသည် မီးတောက်တွင် ခရမ်းဖျော့ရောင် ပေးသည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Flame Test နှင့် Emission Spectroscopy ခွဲခြမ်းစိတ်ဖြာမှုတွ…",
+    "titleEn": "Flame Tests and Emission Spectroscopy in Analysis",
+    "labels": [
+     "Flame Tests and Emission Sp…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-240",
@@ -10080,7 +12507,17 @@
     "explanationMm": "Rf = 4.0 ÷ 8.0 = 0.50 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Paper Chromatography နှင့် Amino Acid ခွဲခြားခြင်း",
+    "titleEn": "Paper Chromatography and Amino Acid Separation",
+    "labels": [
+     "Paper chromatography အခြေခံ",
+     "Amino acid ခွဲခြားခြင်း",
+     "Two-way chromatography",
+     "Rf = အစက် အကွာအဝေး ÷ solvent front"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-241",
@@ -10122,7 +12559,16 @@
     "explanationMm": "Element သီးသန့် wavelength အလင်း စုပ်ယူမှုကို တိုင်းတာပြီး concentration ရှာသည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Atomic Absorption Spectroscopy အခြေခံများ",
+    "titleEn": "Atomic Absorption Spectroscopy Principles",
+    "labels": [
+     "Atomic Absorption Spectrosc…",
+     "အခြေခံသဘောတရား",
+     "Calibration curve"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-242",
@@ -10164,7 +12610,16 @@
     "explanationMm": "Absorbance သည် concentration နှင့် အချိုးကျခြင်းမှာ Beer–Lambert law ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "UV–Visible Spectroscopy နှင့် Beer–Lambert Law",
+    "titleEn": "UV–Visible Spectroscopy and Beer–Lambert Law",
+    "labels": [
+     "UV–Visible Spectroscopy and…",
+     "A = εcl",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-243",
@@ -10206,7 +12661,17 @@
     "explanationMm": "အညစ်အကြေးများက crystal ဖွဲ့စည်းပုံကို နှောင့်ယှက်သောကြောင့် အရည်ပျော်မှတ် လျော့ကျပြီး အပိုင်းအခြား ကျယ်လာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရေစမ်းသပ်ခြင်းနှင့် သန့်စင်မှု: အရည်ပျော်/ဆူပွက်မှတ်များ",
+    "titleEn": "Testing for Water and Purity: Melting/Boiling Points",
+    "labels": [
+     "ရေပါဝင်မှု စမ်းသပ်ခြင်း",
+     "အရည်ပျော်မှတ်ဖြင့် သန့်စင်မှု",
+     "ဆူပွက်မှတ်ဖြင့် သန့်စင်မှု",
+     "Anhydrous CuSO₄ အဖြူ → အပြာ"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-244",
@@ -10248,7 +12713,17 @@
     "explanationMm": "အင်ဂျင်အတွင်း အပူချိန် အလွန်မြင့်သောကြောင့် ပုံမှန် မတုံ့ပြန်သော N₂ သည် O₂ နှင့် ဓာတ်ပြုသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Nitrogen Oxide များနှင့် Photochemical Smog",
+    "titleEn": "Nitrogen Oxides and Photochemical Smog",
+    "labels": [
+     "NOx ဖြစ်ပေါ်ခြင်း",
+     "Photochemical smog",
+     "လျှော့ချရေး နည်းလမ်းများ",
+     "အင်ဂျင်အပူချိန်မြင့်လျှင် NO ဖြစ်ပေါ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-245",
@@ -10290,7 +12765,17 @@
     "explanationMm": "ထုံးကျောက် CaCO₃ သည် SO₂ နှင့် ဓာတ်ပြုပြီး CaSO₄ ဖြစ်လာကာ SO₂ ကို ဖယ်ရှားပေးသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အမှုန်များ၊ Sulfur Dioxide နှင့် ကျန်းမာရေး သက်ရောက်မှု",
+    "titleEn": "Particulates, Sulfur Dioxide and Health Effects",
+    "labels": [
+     "Particulate matter",
+     "Sulfur dioxide",
+     "ထိန်းချုပ်ရေး နည်းလမ်းများ",
+     "PM2.5 အဆုတ်အတွင်း နက်ရှိုင်းစွာ ဝင်သည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-246",
@@ -10332,7 +12817,17 @@
     "explanationMm": "အပူပေးလျှင် Ca(HCO₃)₂ ကွဲထွက်ပြီး မပျော်ဝင်သော CaCO₃ အနည် ကျလာသောကြောင့် Ca²⁺ ဖယ်ရှားခံရသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရေမာကျောမှု: ယာယီနှင့် အမြဲတမ်း",
+    "titleEn": "Water Hardness: Temporary and Permanent",
+    "labels": [
+     "ရေမာကျောမှု အကြောင်းရင်း",
+     "ယာယီ မာကျောမှု",
+     "အမြဲတမ်း မာကျောမှု",
+     "Ca²⁺/Mg²⁺ ကြောင့် ရေမာကျောသည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-247",
@@ -10374,7 +12869,17 @@
     "explanationMm": "Nitrate ion များသည် ရေတွင် အလွန် ပျော်ဝင်သောကြောင့် မိုးရေဖြင့် မြေဆီလွှာမှ စိမ့်ထွက်သွားသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Nitrate စိမ့်ဝင်မှုနှင့် သောက်ရေ အရည်အသွေး",
+    "titleEn": "Nitrate Leaching and Drinking Water",
+    "labels": [
+     "Nitrate စိမ့်ဝင်ခြင်း",
+     "ကျန်းမာရေး အန္တရာယ်",
+     "ဖြေရှင်းနည်းများ",
+     "Nitrate ရေတွင် ပျော်ဝင်ပြီး စိမ့်ထွက်သည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-248",
@@ -10416,7 +12921,17 @@
     "explanationMm": "Ester bond များသည် ရေဖြင့် hydrolysis ဖြစ်နိုင်သောကြောင့် PLA ကွဲထွက်သွားသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Biodegradable Polymer များနှင့် PLA ဓာတုဗေဒ",
+    "titleEn": "Biodegradable Polymers and PLA Chemistry",
+    "labels": [
+     "PLA ဆိုသည်မှာ",
+     "ကွဲထွက်ပုံ",
+     "အခြား biodegradable polymer များ",
+     "PLA renewable ကုန်ကြမ်းမှ ပြုလုပ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-249",
@@ -10458,7 +12973,17 @@
     "explanationMm": "Renewable လျှပ်စစ်ဖြင့် ရေကို electrolysis လုပ်ခြင်းက CO₂ မထွက်သော green hydrogen ပေးသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Hydrogen စီးပွားရေးနှင့် စွမ်းအင် သိုလှောင်မှု ဓာတုဗေဒ",
+    "titleEn": "Hydrogen Economy and Energy Storage Chemistry",
+    "labels": [
+     "Hydrogen ထုတ်လုပ်ခြင်း",
+     "သိုလှောင်မှု စိန်ခေါ်မှု",
+     "အသုံးချမှုများ",
+     "Steam reforming မှ CO₂ ထွက်သည်"
+    ]
+   }
   },
   {
    "id": "g12-chem-lesson-250",
@@ -10500,7 +13025,16 @@
     "explanationMm": "Acid ဖျော်ရည်ဖြင့် သတ္တုများကို ပျော်ဝင်စေပြီး နောက်ပိုင်းတွင် ပြန်လည် ခွဲခြားရယူခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "ဘက်ထရီ Recycle နှင့် သတ္တု ပြန်လည်ရယူခြင်း",
+    "titleEn": "Battery Recycling and Metal Recovery",
+    "labels": [
+     "Battery Recycling and Metal…",
+     "battery",
+     "lamp"
+    ]
+   }
   }
  ]
 }
