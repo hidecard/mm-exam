@@ -41,7 +41,8 @@
     "answer": 0,
     "explanationMm": "-7 ကနေ 12 ပေါင်းရင် သုညကို ကျော်ပြီး 5 မှာ ရောက်ပါတယ်။ ဒါကြောင့် အဖြေက 5 ပါ။"
    },
-   "free": true
+   "free": true,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-02",
@@ -82,7 +83,8 @@
     "answer": 1,
     "explanationMm": "အခြေတူမြှောက်ရင် ထပ်ကိန်းပေါင်းပါ။ 2+3=5 ဖြစ်လို့ 3⁵ ပါ။"
    },
-   "free": true
+   "free": true,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-03",
@@ -123,7 +125,8 @@
     "answer": 2,
     "explanationMm": "300 km အတွက် 24 လီတာဆိုရင် 100 km အတွက် 24÷3=8 လီတာ ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-04",
@@ -164,7 +167,8 @@
     "answer": 3,
     "explanationMm": "တိုးတာ 6 ဖြစ်ပြီး မူလ 40 နဲ့ စားရင် 6÷40=0.15၊ ဒါကြောင့် 15% တိုးပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-05",
@@ -205,7 +209,8 @@
     "answer": 0,
     "explanationMm": "4 ပေါင်းရင် 3x=15 ရပြီး 3 နဲ့ စားရင် x=5 ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-06",
@@ -246,7 +251,8 @@
     "answer": 1,
     "explanationMm": "နှစ်ထပ်ကိန်း ကွာခြားချက်ပုံစံ သုံးပါ။ x²-4²=(x-4)(x+4) ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-07",
@@ -287,7 +293,8 @@
     "answer": 2,
     "explanationMm": "y=mx+c ပုံစံမှာ c=-9 ဖြစ်လို့ y-intercept က -9 ပါ။"
    },
-   "free": true
+   "free": true,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-08",
@@ -328,7 +335,8 @@
     "answer": 3,
     "explanationMm": "x=5 အစားထိုးပါ။ 2×5+7=17 ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-09",
@@ -369,7 +377,8 @@
     "answer": 0,
     "explanationMm": "ဧရိယာက အလျား×အနံ ပါ။ 8×3=24 cm² ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "circle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-10",
@@ -410,7 +419,8 @@
     "answer": 1,
     "explanationMm": "√(36+64)=√100=10 m ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-11",
@@ -451,7 +461,8 @@
     "answer": 2,
     "explanationMm": "5 က နှစ်ကြိမ် ထပ်လို့ mode က 5 ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-12",
@@ -492,7 +503,8 @@
     "answer": 3,
     "explanationMm": "စုစုပေါင်း 10 လုံးမှာ အစိမ်း 2 လုံးဖြစ်လို့ 2/10=1/5 ပါ။"
    },
-   "free": true
+   "free": true,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-13",
@@ -533,7 +545,8 @@
     "answer": 1,
     "explanationMm": "ဆယ်ပုံတစ်ပုံနေရာက 3 ဖြစ်ပြီး ညာဘက်ဂဏန်း 6 က 5 ထက်ကြီးလို့ တစ်တိုးကာ 8.4 ရပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-14",
@@ -574,7 +587,8 @@
     "answer": 2,
     "explanationMm": "9.40 - 2.75 ကို ချေးနှုတ်ရင် 6.65 ရပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-15",
@@ -615,7 +629,8 @@
     "answer": 3,
     "explanationMm": "125×4=500 ဖြစ်ပြီး ဒသမနေရာ 3 နေရာမို့ 0.500 = 0.5 ရပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-16",
@@ -656,7 +671,8 @@
     "answer": 0,
     "explanationMm": "ကွင်းထဲ 4 ရပြီး 3×4=12၊ 18-12=6 ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-17",
@@ -697,7 +713,8 @@
     "answer": 1,
     "explanationMm": "|-12|=12၊ |5|=5 ဖြစ်လို့ 12-5=7 ရပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-18",
@@ -738,7 +755,8 @@
     "answer": 2,
     "explanationMm": "29 မှာ အချက် 1 နဲ့ 29 ပဲ ရှိလို့ သုဒ္ဓကိန်း ဖြစ်ပါတယ်။ ကျန်တာတွေ 3 နဲ့ စားရပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-19",
@@ -779,7 +797,8 @@
     "answer": 3,
     "explanationMm": "8 ရဲ့ ဆတိုးကိန်း 8,16,24 နဲ့ 12 ရဲ့ 12,24 မှာ ပထမတူတာက 24 ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-20",
@@ -820,7 +839,8 @@
     "answer": 0,
     "explanationMm": "23÷6 က 3 အကြွင်း 5 မို့ 3 5/6 ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-21",
@@ -861,7 +881,8 @@
     "answer": 1,
     "explanationMm": "7÷20=0.35 ဖြစ်ပြီး 100 နဲ့ မြှောက်ရင် 35% ရပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-22",
@@ -902,7 +923,8 @@
     "answer": 2,
     "explanationMm": "4/9≈0.444၊ 44%=0.44 ဖြစ်လို့ 0.45 က အကြီးဆုံး ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-23",
@@ -943,7 +965,8 @@
     "answer": 3,
     "explanationMm": "လက္ခဏာတူမို့ အပေါင်းဖြစ်ပြီး 48÷6=8 ရပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-24",
@@ -984,7 +1007,8 @@
     "answer": 0,
     "explanationMm": "-6 + 11 = 5 ဖြစ်လို့ အပူချိန်အသစ်က 5°C ပါ။"
    },
-   "free": true
+   "free": true,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-25",
@@ -1025,7 +1049,8 @@
     "answer": 1,
     "explanationMm": "600×4=2,400 လို့ ခန့်မှန်းနိုင်ပြီး တကယ့်အဖြေက အဲဒီနားမှာ ရှိပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-26",
@@ -1066,7 +1091,8 @@
     "answer": 2,
     "explanationMm": "2⁻³ = 1/2³ = 1/8 ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-27",
@@ -1107,7 +1133,8 @@
     "answer": 3,
     "explanationMm": "49 < 55 < 64 ဖြစ်လို့ 7 < √55 < 8 ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-28",
@@ -1148,7 +1175,8 @@
     "answer": 0,
     "explanationMm": "12:18 ကို 6 နဲ့ စားရင် 2:3 ရပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-29",
@@ -1189,7 +1217,8 @@
     "answer": 1,
     "explanationMm": "ဂျုံ 5 ကနေ 20 က 4 ဆ တိုးလို့ သကြား 2×4=8 ခွက် လိုပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-30",
@@ -1230,7 +1259,8 @@
     "answer": 2,
     "explanationMm": "3.5×25=87.5 မိုင် ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "compass"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-31",
@@ -1271,7 +1301,8 @@
     "answer": 3,
     "explanationMm": "200×0.35=70 ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-32",
@@ -1312,7 +1343,8 @@
     "answer": 0,
     "explanationMm": "27÷0.45=60 ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-33",
@@ -1353,7 +1385,8 @@
     "answer": 1,
     "explanationMm": "75×1.06=79.50 ဖြစ်လို့ စုစုပေါင်း $79.50 ပါ။"
    },
-   "free": true
+   "free": true,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-34",
@@ -1394,7 +1427,8 @@
     "answer": 2,
     "explanationMm": "85×0.20=17 ဖြစ်လို့ tip က $17 ပါ။"
    },
-   "free": true
+   "free": true,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-35",
@@ -1435,7 +1469,8 @@
     "answer": 3,
     "explanationMm": "12,000×0.03=360 ဖြစ်လို့ ကော်မရှင် $360 ရပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-36",
@@ -1476,7 +1511,8 @@
     "answer": 0,
     "explanationMm": "အတိုး 4000×0.06×2=480၊ စုစုပေါင်း 4,480 ကို 24 လနဲ့ စားရင် $186.67 ဝန်းကျင် ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-37",
@@ -1517,7 +1553,8 @@
     "answer": 1,
     "explanationMm": "4.2×100=420 cm ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-38",
@@ -1558,7 +1595,8 @@
     "answer": 2,
     "explanationMm": "64÷16=4 pounds ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-39",
@@ -1599,7 +1637,8 @@
     "answer": 3,
     "explanationMm": "54÷3=18 km/h ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-40",
@@ -1640,7 +1679,8 @@
     "answer": 0,
     "explanationMm": "တစ်ချောင်းစျေးတွေက $1.50၊ $1.40၊ $1.50၊ $1.60 ဖြစ်လို့ 6 ချောင်း $8.40 က အတန်ဆုံး ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-41",
@@ -1681,7 +1721,8 @@
     "answer": 1,
     "explanationMm": "အပြာ 3 ပိုင်း = 15 လီတာမို့ တစ်ပိုင်း 5 လီတာ၊ အဖြူ 2 ပိုင်း = 10 လီတာ ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-42",
@@ -1722,7 +1763,8 @@
     "answer": 2,
     "explanationMm": "ကိန်းရှင်မပါတဲ့ အပိုင်းက 9 ဖြစ်လို့ ကိန်းသေအပိုင်း ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-43",
@@ -1763,7 +1805,8 @@
     "answer": 3,
     "explanationMm": "4×3 - (-5) = 12 + 5 = 17 ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-44",
@@ -1804,7 +1847,8 @@
     "answer": 0,
     "explanationMm": "m အပိုင်းတွေ 8+2=10m၊ n အပိုင်းတွေ -3+5=2n ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-45",
@@ -1845,7 +1889,8 @@
     "answer": 1,
     "explanationMm": "-5×x=-5x၊ -5×(-2)=+10 မို့ -5x+10 ရပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-46",
@@ -1886,7 +1931,8 @@
     "answer": 2,
     "explanationMm": "သုံးဆဆိုတာ 3n ဖြစ်ပြီး 8 နည်းတာမို့ 3n-8 ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-47",
@@ -1927,7 +1973,8 @@
     "answer": 3,
     "explanationMm": "နှစ်ဖက်လုံး 5 နဲ့ မြှောက်ရင် x=45 ရပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-48",
@@ -1968,7 +2015,8 @@
     "answer": 0,
     "explanationMm": "7 ပေါင်းရင် 5x=35၊ 5 နဲ့ စားရင် x=7 ရပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-49",
@@ -2009,7 +2057,8 @@
     "answer": 1,
     "explanationMm": "3 နှုတ်ရင် x/4=6၊ 4 နဲ့ မြှောက်ရင် x=24 ရပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-50",
@@ -2050,7 +2099,8 @@
     "answer": 2,
     "explanationMm": "40=(1/2)×8×h=4h ဖြစ်လို့ h=10 ရပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-51",
@@ -2091,7 +2141,8 @@
     "answer": 3,
     "explanationMm": "x+(x+2)=10 မို့ 2x=8၊ x=4 ရပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-52",
@@ -2132,7 +2183,8 @@
     "answer": 0,
     "explanationMm": "ပေါင်းရင် 4x=16၊ x=4 ဖြစ်ပြီး y=4-2=2 ရပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-53",
@@ -2173,7 +2225,8 @@
     "answer": 1,
     "explanationMm": "a+c=10၊ 9a+5c=74 ဖြေရင် a=6၊ c=4 ရပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-54",
@@ -2214,7 +2267,8 @@
     "answer": 2,
     "explanationMm": "အပိုင်းသုံးခုလုံး 3 နှုတ်ရင် -5 < x ≤ 3 ရပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-55",
@@ -2255,7 +2309,8 @@
     "answer": 3,
     "explanationMm": "x-4=6 ဆို x=10၊ x-4=-6 ဆို x=-2 ရပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-56",
@@ -2296,7 +2351,8 @@
     "answer": 0,
     "explanationMm": "လက္ခဏာပြောင်းပြီး ပေါင်းရင် 3x²+5x-6 ရပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-57",
@@ -2337,7 +2393,8 @@
     "answer": 1,
     "explanationMm": "x²-3x-4x+12=x²-7x+12 ရပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-58",
@@ -2378,7 +2435,8 @@
     "answer": 2,
     "explanationMm": "ခွဲခြားကိန်း 36-36=0 မို့ အဖြေတစ်ခု (x=3) ပဲ ရှိပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-59",
@@ -2419,7 +2477,8 @@
     "answer": 3,
     "explanationMm": "output တန်ဖိုးတွေက 5 နဲ့ 9 ဖြစ်ပြီး 5 ထပ်နေလို့ တစ်ခါပဲ ရေးပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-60",
@@ -2460,7 +2519,8 @@
     "answer": 0,
     "explanationMm": "input တွေ 2,3,4 မတူကြလို့ function ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-61",
@@ -2501,7 +2561,8 @@
     "answer": 1,
     "explanationMm": "ကွာခြားချက် 4 အမြဲတူလို့ မျဉ်းဖြောင့် ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-62",
@@ -2542,7 +2603,8 @@
     "answer": 2,
     "explanationMm": "ပြောင်းလဲမှု -60 လီတာကို 4 နာရီနဲ့ စားရင် တစ်နာရီ -15 လီတာ ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-63",
@@ -2583,7 +2645,8 @@
     "answer": 3,
     "explanationMm": "slope -3 တူပြီး intercept မတူလို့ အပြိုင် ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-64",
@@ -2624,7 +2687,8 @@
     "answer": 0,
     "explanationMm": "intercept က -3 မို့ y=4x-3 ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-65",
@@ -2665,7 +2729,8 @@
     "answer": 1,
     "explanationMm": "m=0 ဖြစ်တဲ့အခါ ကုန်ကျစရိတ် $30 မို့ ပုံသေလစဉ်ကြေး ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-66",
@@ -2706,7 +2771,8 @@
     "answer": 2,
     "explanationMm": "a₈=3+7×4=31 ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-67",
@@ -2747,7 +2813,8 @@
     "answer": 3,
     "explanationMm": "မြှောက်ကိန်း 3 မို့ နောက်အပိုင်းက 45×3=135 ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-68",
@@ -2788,7 +2855,8 @@
     "answer": 0,
     "explanationMm": "n=1 မှာ 6၊ n=2 မှာ 10 ရလို့ aₙ=4n+2 မှန်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-69",
@@ -2829,7 +2897,8 @@
     "answer": 1,
     "explanationMm": "500×1.1²=500×1.21=605 ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-70",
@@ -2870,7 +2939,8 @@
     "answer": 2,
     "explanationMm": "2000×1.05²=2000×1.1025=$2,205 ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-71",
@@ -2911,7 +2981,8 @@
     "answer": 3,
     "explanationMm": "10+2x=5x မို့ 10=3x၊ x=10/3 ရပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-72",
@@ -2952,7 +3023,8 @@
     "answer": 0,
     "explanationMm": "ပုံစံ y=(x-h)²+k မှာ vertex က (h,k)=(5,1) ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-73",
@@ -2993,7 +3065,8 @@
     "answer": 1,
     "explanationMm": "90° နဲ့ 180° ကြားမို့ ထောင့်ကျယ် ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-74",
@@ -3034,7 +3107,8 @@
     "answer": 2,
     "explanationMm": "180-57=123 ဒီဂရီ ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-75",
@@ -3075,7 +3149,8 @@
     "answer": 3,
     "explanationMm": "အစားထိုးအတွင်းထောင့်တွေ တူညီလို့ 65° ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-76",
@@ -3116,7 +3191,8 @@
     "answer": 0,
     "explanationMm": "180-48-73=59 ဒီဂရီ ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-77",
@@ -3157,7 +3233,8 @@
     "answer": 1,
     "explanationMm": "5+6=11 က 10 ထက် ကြီးလို့ တြိဂံ ဖွဲ့နိုင်ပါတယ်။ ကျန်တာတွေမှာ အတိုနှစ်ခု ပေါင်းက အရှည်နဲ့ တူ သို့မဟုတ် ငယ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-78",
@@ -3198,7 +3275,8 @@
     "answer": 2,
     "explanationMm": "360-85-95-110=70 ဒီဂရီ ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-79",
@@ -3239,7 +3317,8 @@
     "answer": 3,
     "explanationMm": "(6-2)×180=720 ဒီဂရီ ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-80",
@@ -3280,7 +3359,8 @@
     "answer": 0,
     "explanationMm": "စက်ဝိုင်းဧရိယာ 3.14×16=50.24 ရဲ့ လေးပုံတစ်ပုံမို့ 12.56 ယူနစ်² ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-81",
@@ -3321,7 +3401,8 @@
     "answer": 1,
     "explanationMm": "(7+13)/2×5=10×5=50 m² ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-82",
@@ -3362,7 +3443,8 @@
     "answer": 2,
     "explanationMm": "မျက်နှာတစ်ခု 25 cm²၊ မျက်နှာ 6 ခုမို့ 150 cm² ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-83",
@@ -3403,7 +3485,8 @@
     "answer": 3,
     "explanationMm": "4π×3²=4π×9=36π ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-84",
@@ -3444,7 +3527,8 @@
     "answer": 0,
     "explanationMm": "(1/3)π×9×4=12π ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-85",
@@ -3485,7 +3569,8 @@
     "answer": 1,
     "explanationMm": "((1+7)/2, (2+10)/2)=(4,6) ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-86",
@@ -3526,7 +3611,8 @@
     "answer": 2,
     "explanationMm": "x-ဝင်ရိုးရောင်ပြန်မှာ y လက္ခဏာပြောင်းလို့ (4,2) ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-87",
@@ -3567,7 +3653,8 @@
     "answer": 3,
     "explanationMm": "ဧရိယာအချိုးက 1:16 မို့ 5×16=80 cm² ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-88",
@@ -3608,7 +3695,8 @@
     "answer": 0,
     "explanationMm": "4.5×20=90 ကျောင်းသား ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-89",
@@ -3649,7 +3737,8 @@
     "answer": 1,
     "explanationMm": "350-200=$150 တိုးလာပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-90",
@@ -3690,7 +3779,8 @@
     "answer": 2,
     "explanationMm": "600×0.30=180 လူ ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "pie-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-91",
@@ -3731,7 +3821,8 @@
     "answer": 3,
     "explanationMm": "ကြိမ်နှုန်းပေါင်း 4+6+2=12 ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-92",
@@ -3772,7 +3863,8 @@
     "answer": 0,
     "explanationMm": "တစ်ခု တိုးပြီး နောက်တစ်ခု လျော့လို့ အနှုတ်ဆက်စပ်မှု ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-93",
@@ -3813,7 +3905,8 @@
     "answer": 1,
     "explanationMm": "18÷40=0.45 မို့ 45% ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-94",
@@ -3854,7 +3947,8 @@
     "answer": 2,
     "explanationMm": "စုစုပေါင်း 12×4=48၊ သိတာ 30 မို့ x=18 ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-95",
@@ -3895,7 +3989,8 @@
     "answer": 3,
     "explanationMm": "IQR=29-14=15 ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-96",
@@ -3936,7 +4031,8 @@
     "answer": 0,
     "explanationMm": "18/50 ကို ရိုးရှင်းအောင်လုပ်ရင် 9/25 ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-97",
@@ -3977,7 +4073,8 @@
     "answer": 1,
     "explanationMm": "3/8×2/7=6/56=3/28 ဖြစ်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-98",
@@ -4018,7 +4115,8 @@
     "answer": 2,
     "explanationMm": "4×5=20 ကုဒ် ဖြစ်နိုင်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-99",
@@ -4059,7 +4157,8 @@
     "answer": 3,
     "explanationMm": "ပထမနေရာ 6 နည်း၊ ဒုတိယ 5 နည်းမို့ 6×5=30 နည်း ရှိပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-100",
@@ -4100,7 +4199,8 @@
     "answer": 0,
     "explanationMm": "10,000×0.55=5,500 ဝန်းကျင် မျှော်လင့်နိုင်ပါတယ်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-101",
@@ -4141,7 +4241,8 @@
     "answer": 0,
     "explanationMm": "ရှေ့ကိန်း 4×2=8၊ ထပ်ကိန်း 5+(-3)=2 ဖြစ်သောကြောင့် အဖြေမှာ 8×10^2 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-102",
@@ -4182,7 +4283,8 @@
     "answer": 1,
     "explanationMm": "Cube root 27 = 3 ဖြစ်ပြီး 3^2 = 9 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-103",
@@ -4223,7 +4325,8 @@
     "answer": 2,
     "explanationMm": "√18 = 3√2၊ √8 = 2√2 ဖြစ်သောကြောင့် ပေါင်းလျှင် 5√2 ရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-104",
@@ -4264,7 +4367,8 @@
     "answer": 3,
     "explanationMm": "(a^4)^2 = a^8 ဖြစ်ပြီး a^8 ÷ a^3 = a^5 ရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-105",
@@ -4305,7 +4409,8 @@
     "answer": 0,
     "explanationMm": "√7 ၏ ဒဿမသည် မရပ်တန့်ဘဲ ပုံစံလည်း မထပ်သောကြောင့် အချိုးမကျကိန်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-106",
@@ -4346,7 +4451,8 @@
     "answer": 1,
     "explanationMm": "0.666… = 6/9 ဖြစ်ပြီး ရိုးရှင်းအောင် လုပ်လျှင် 2/3 ရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-107",
@@ -4387,7 +4493,8 @@
     "answer": 2,
     "explanationMm": "45 × 5280 ÷ 3600 = 66 ဖြစ်သောကြောင့် 66 feet per second ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-108",
@@ -4428,7 +4535,8 @@
     "answer": 3,
     "explanationMm": "$200 × 0.75 = $150၊ ထို့နောက် $150 × 0.90 = $135 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-109",
@@ -4469,7 +4577,8 @@
     "answer": 0,
     "explanationMm": "(70×2 + 100×1) ÷ 3 = 240 ÷ 3 = 80 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-110",
@@ -4510,7 +4619,8 @@
     "answer": 1,
     "explanationMm": "ပေါင်းနှုန်း 1/4 + 1/12 = 1/3 ဖြစ်သောကြောင့် အချိန်သည် 3 နာရီ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-111",
@@ -4551,7 +4661,8 @@
     "answer": 2,
     "explanationMm": "ပေါင်းနှုန်း 100 mph ဖြစ်ပြီး 300 ÷ 100 = 3 နာရီ ကြာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-112",
@@ -4592,7 +4703,8 @@
     "answer": 3,
     "explanationMm": "|105-100| ÷ 100 × 100% = 5% ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-113",
@@ -4633,7 +4745,8 @@
     "answer": 0,
     "explanationMm": "k = 4×5 = 20 ဖြစ်ပြီး y = 20÷10 = 2 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-114",
@@ -4674,7 +4787,8 @@
     "answer": 1,
     "explanationMm": "အပိုင်းပေါင်း 6၊ တစ်ပိုင်း 36÷6=6 ဖြစ်ပြီး အလယ်ပမာဏ 2×6=12 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-115",
@@ -4715,7 +4829,8 @@
     "answer": 2,
     "explanationMm": "x^2-9 = (x-3)(x+3) ဖြစ်သောကြောင့် (x-3) ပယ်ဖျက်လျှင် x+3 ရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-116",
@@ -4756,7 +4871,8 @@
     "answer": 3,
     "explanationMm": "6÷3=2 ဖြစ်ပြီး x^2÷x=x ဖြစ်သောကြောင့် အဖြေမှာ 2x ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-117",
@@ -4797,7 +4913,8 @@
     "answer": 0,
     "explanationMm": "ကန့်လန့်မြှောက်လျှင် x = 2×3 = 6 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-118",
@@ -4838,7 +4955,8 @@
     "answer": 1,
     "explanationMm": "နှစ်ဘက် စတုရန်းတင်လျှင် x-1=16 ဖြစ်ပြီး x=17 ရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-119",
@@ -4879,7 +4997,8 @@
     "answer": 2,
     "explanationMm": "8 ၏ တစ်ဝက် 4 ဖြစ်ပြီး 4^2 = 16 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-120",
@@ -4920,7 +5039,8 @@
     "answer": 3,
     "explanationMm": "ခွဲခြားကိန်း 2^2-4(1)(5) = -16 အနှုတ်ဖြစ်သောကြောင့် အစစ်အဖြေ မရှိပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-121",
@@ -4961,7 +5081,8 @@
     "answer": 0,
     "explanationMm": "y = a(x-h)^2+k ပုံစံနှင့် နှိုင်းလျှင် h=-1၊ k=-4 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-122",
@@ -5002,7 +5123,8 @@
     "answer": 1,
     "explanationMm": "(2,3) တွင် 3>2 မှန်ပြီး 2+3=5<6 လည်း မှန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-123",
@@ -5043,7 +5165,8 @@
     "answer": 2,
     "explanationMm": "9x^2 = (3x)^2၊ 16 = 4^2 ဖြစ်သောကြောင့် စတုရန်းကွာခြားချက် ပုံစံအတိုင်း (3x-4)(3x+4) ရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-124",
@@ -5084,7 +5207,8 @@
     "answer": 3,
     "explanationMm": "အမြစ်များ -2 နှင့် 2 ဖြစ်ပြီး အပေါ်ဖွင့် ပါရာဘိုလာသည် အမြစ်များအပြင်ဘက်တွင် အပေါင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-125",
@@ -5125,7 +5249,8 @@
     "answer": 0,
     "explanationMm": "ဖန်ရှင်တန်ဖိုးတိုင်းသို့ 3 ပေါင်းသောကြောင့် ဂရပ်တစ်ခုလုံး အပေါ်သို့ 3 ယူနစ် ရွှေ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-126",
@@ -5166,7 +5291,8 @@
     "answer": 1,
     "explanationMm": "5 နှုတ်ခြင်းကို ပြန်ဖျက်ရန် 5 ပေါင်းရသောကြောင့် ပြောင်းပြန်မှာ x + 5 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-127",
@@ -5207,7 +5333,8 @@
     "answer": 2,
     "explanationMm": "x=-3 သည် x<0 အပိုင်းတွင် ရှိသောကြောင့် f(-3) = -3+1 = -2 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-128",
@@ -5248,7 +5375,8 @@
     "answer": 3,
     "explanationMm": "10^3 = 1000 ဖြစ်သောကြောင့် log(1000) = 3 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-129",
@@ -5289,7 +5417,8 @@
     "answer": 0,
     "explanationMm": "ထပ်ကိန်း ကြီးထွားမှုသည် နောက်ဆုံးတွင် မည်သည့် မျဉ်းဖြောင့် ကြီးထွားမှုကိုမဆို ကျော်လွန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-130",
@@ -5330,7 +5459,8 @@
     "answer": 1,
     "explanationMm": "x=0 ဖြစ်သောအခါ C=15 ဖြစ်သောကြောင့် 15 သည် အစခ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-131",
@@ -5371,7 +5501,8 @@
     "answer": 2,
     "explanationMm": "f(2)=3 ဖြစ်ပြီး g(3)=2×3=6 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-132",
@@ -5412,7 +5543,8 @@
     "answer": 3,
     "explanationMm": "1000 × 2^4 = 1000 × 16 = 16,000 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-133",
@@ -5453,7 +5585,8 @@
     "answer": 0,
     "explanationMm": "10×4=40 နှင့် 6×3=18 ပေါင်းလျှင် 58 စတုရန်းယူနစ် ရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-134",
@@ -5494,7 +5627,8 @@
     "answer": 1,
     "explanationMm": "သေတ္တာ 4×3×2=24၊ ကုဗတုံး 8 ပေါင်းလျှင် 32 ကုဗယူနစ် ရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-135",
@@ -5535,7 +5669,8 @@
     "answer": 2,
     "explanationMm": "50,000 ÷ 25 = 2,000 ဖြစ်သောကြောင့် တစ်စတုရန်းမိုင်လျှင် လူ 2,000 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-136",
@@ -5576,7 +5711,8 @@
     "answer": 3,
     "explanationMm": "မျက်နှာပြင်ဧရိယာ အချိုးသည် အနားအချိုး၏ စတုရန်း ဖြစ်သောကြောင့် 1:9 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-137",
@@ -5617,7 +5753,8 @@
     "answer": 0,
     "explanationMm": "ဝက်စက်ဝိုင်း အရှည်သည် (1/2)×2π(10) = 10π ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-138",
@@ -5658,7 +5795,8 @@
     "answer": 1,
     "explanationMm": "အတွင်းထောင့်သည် အပိုင်း၏ တစ်ဝက် ဖြစ်သောကြောင့် အပိုင်းမှာ 35×2 = 70° ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-139",
@@ -5699,7 +5837,8 @@
     "answer": 2,
     "explanationMm": "ကိုဩဒိနိတ်တိုင်းကို 1/2 ဖြင့် မြှောက်လျှင် (4, 3) ရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-140",
@@ -5740,7 +5879,8 @@
     "answer": 3,
     "explanationMm": "r^2 = 49 ဖြစ်သောကြောင့် r = 7 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-141",
@@ -5781,7 +5921,8 @@
     "answer": 0,
     "explanationMm": "tan = ဆန့်ကျင်အနား ÷ ကပ်လျက်အနား = 3/4 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-142",
@@ -5822,7 +5963,8 @@
     "answer": 1,
     "explanationMm": "y = x^2 - 4 တွင် x^2 အပိုင်းသာ ပါသောကြောင့် ပါရာဘိုလာ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-143",
@@ -5863,7 +6005,8 @@
     "answer": 2,
     "explanationMm": "ပိုင်းခြေသည် မိန်းကလေး 18 ဖြစ်ပြီး 9/18 = 1/2 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-144",
@@ -5904,7 +6047,8 @@
     "answer": 3,
     "explanationMm": "0.5×10 + 0.5×0 = 5 ဖြစ်သောကြောင့် မျှော်လင့်တန်ဖိုး $5 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-145",
@@ -5945,7 +6089,8 @@
     "answer": 0,
     "explanationMm": "45 နှင့် 55 သည် ပျမ်းမျှမှ စံသွေဖည်မှု 1 အတွင်း ဖြစ်သောကြောင့် ခန့်မှန်း 68% ရှိသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-146",
@@ -5986,7 +6131,8 @@
     "answer": 1,
     "explanationMm": "(60-70)÷5 = -10÷5 = -2 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-147",
@@ -6027,7 +6173,8 @@
     "answer": 2,
     "explanationMm": "y = 2(10)+3 = 23 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-148",
@@ -6068,7 +6215,8 @@
     "answer": 3,
     "explanationMm": "ကျန်ရှိချက် = 30 - 36 = -6 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-149",
@@ -6109,7 +6257,8 @@
     "answer": 0,
     "explanationMm": "သင်္ချာတစ်ခုတည်း ကြိုက်သူမှာ 18-5=13 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-150",
@@ -6150,7 +6299,8 @@
     "answer": 1,
     "explanationMm": "တန်ဖိုးတိုင်း တူညီပမာဏ ရွှေ့သောကြောင့် ပြန့်ကျဲမှု မပြောင်းပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-151",
@@ -6191,7 +6341,8 @@
     "answer": 0,
     "explanationMm": "ဂဏန်းပေါင်းလဒ် ၄+၅+၈+၁ = ၁၈ ဖြစ်ပြီး ၁၈ သည် ၉ ဖြင့် စား၍ပြတ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-152",
@@ -6232,7 +6383,8 @@
     "answer": 1,
     "explanationMm": "(၂+၁)(၂+၁)(၁+၁) = ၃×၃×၂ = ၁၈ ခု ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-153",
@@ -6273,7 +6425,8 @@
     "answer": 2,
     "explanationMm": "(-၆)³ = -၂၁၆ ဖြစ်သောကြောင့် ကုဗအမြစ်မှာ -၆ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-154",
@@ -6314,7 +6467,8 @@
     "answer": 3,
     "explanationMm": "၄/√၂ = ၄√၂/၂ = ၂√၂ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-155",
@@ -6355,7 +6509,8 @@
     "answer": 0,
     "explanationMm": "√(၇၂÷၈) = √၉ = ၃ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-156",
@@ -6396,7 +6551,8 @@
     "answer": 1,
     "explanationMm": "၆÷၃ = ၂ ဖြစ်ပြီး ထပ်ကိန်း ၄ - (-၂) = ၆ ဖြစ်သောကြောင့် ၂ × ၁၀⁶ ရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-157",
@@ -6437,7 +6593,8 @@
     "answer": 2,
     "explanationMm": "ကွင်းတွင်း ၁၀ - ၄ = ၆ ဖြစ်ပြီး ၂ + ၃×၆ = ၂၀ ရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-158",
@@ -6478,7 +6635,8 @@
     "answer": 3,
     "explanationMm": "၈.၁² = ၆၅.၆၁ ဖြစ်ပြီး ၆၅ ထက် ကြီးသောကြောင့် ၈.၁ ပိုကြီးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-159",
@@ -6519,7 +6677,8 @@
     "answer": 0,
     "explanationMm": "အုပ်စုခွဲပုံသာ ပြောင်းပြီး အစဉ် မပြောင်းသောကြောင့် အုပ်စုပြောင်း ဂုဏ်သတ္တိ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-160",
@@ -6560,7 +6719,8 @@
     "answer": 1,
     "explanationMm": "မ + မ = စုံ ဖြစ်ပြီး စုံ + စုံ = စုံ ဖြစ်သောကြောင့် အဖြေ စုံကိန်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-161",
@@ -6601,7 +6761,8 @@
     "answer": 2,
     "explanationMm": "၃x + ၃ = ၇၂ ဖြစ်သောကြောင့် x = ၂၃ ဖြစ်ပြီး ကိန်းများမှာ ၂၃၊ ၂၄၊ ၂၅ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-162",
@@ -6642,7 +6803,8 @@
     "answer": 3,
     "explanationMm": "၂၅၂ သည် ၉ × ၂၈ ဖြစ်သောကြောင့် ၂၅၇ - ၂၅၂ = ၅ ကြွင်းသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-163",
@@ -6683,7 +6845,8 @@
     "answer": 0,
     "explanationMm": "တစ်ဂဏန်း ၄၊ ဆယ်ဂဏန်း ၈ ဖြစ်ပြီး ပေါင်းလဒ် ၁၂၊ ဆယ်ဂဏန်းသည် တစ်ဂဏန်း၏ နှစ်ဆ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-164",
@@ -6724,7 +6887,8 @@
     "answer": 1,
     "explanationMm": "၂၄၀ ၏ ၁/၄ သုံးပြီးလျှင် ၁၈၀ ကျန်ပြီး ၎င်း၏ ၁/၃ သုံးပြီးလျှင် ၁၂၀ ကျန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-165",
@@ -6765,7 +6929,8 @@
     "answer": 2,
     "explanationMm": "စားခြင်း၏ ပြောင်းပြန်မှာ မြှောက်ခြင်း ဖြစ်သောကြောင့် ၃၂ × ၁၆ = ၅၁၂ ဖြင့် စစ်ရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-166",
@@ -6806,7 +6971,8 @@
     "answer": 3,
     "explanationMm": "တစ်နှစ်အတိုး ၃၀၀၀ × ၀.၀၅ = ၁၅၀ ဖြစ်ပြီး ၄၅၀ ÷ ၁၅၀ = ၃ နှစ် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-167",
@@ -6847,7 +7013,8 @@
     "answer": 0,
     "explanationMm": "ကြိုတင်ငွေ ၂၀၀ ဖြစ်ပြီး ကျန်ငွေမှာ ၈၀၀ - ၂၀၀ = ၆၀၀ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-168",
@@ -6888,7 +7055,8 @@
     "answer": 1,
     "explanationMm": "လစဉ်နှုန်း ၁၈% ÷ ၁၂ = ၁.၅% ဖြစ်ပြီး ၅၀၀ × ၀.၀၁၅ = ၇.၅၀ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-169",
@@ -6929,7 +7097,8 @@
     "answer": 2,
     "explanationMm": "၄၀×၁၂ = ၄၈၀ ဖြစ်ပြီး အချိန်ပို ၄×၁၈ = ၇၂ ဖြစ်သောကြောင့် စုစုပေါင်း ၅၅၂ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-170",
@@ -6970,7 +7139,8 @@
     "answer": 3,
     "explanationMm": "ဖြတ်တောက်မှု ၁၅၀၀ × ၀.၁၈ = ၂၇၀ ဖြစ်ပြီး လက်ခံငွေမှာ ၁၂၃၀ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-171",
@@ -7011,7 +7181,8 @@
     "answer": 0,
     "explanationMm": "၂၄၀၀ × ၀.၂၀ = ၄၈၀ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "pie-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-172",
@@ -7052,7 +7223,8 @@
     "answer": 1,
     "explanationMm": "၂၅% လျှော့ပြီးလျှင် ၃၀ ဖြစ်ပြီး ကူပွန် ၅ နှုတ်လျှင် ၂၅ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-173",
@@ -7093,7 +7265,8 @@
     "answer": 2,
     "explanationMm": "တင်ငွေ ၂၅ ဖြစ်ပြီး ကုန်ကျစရိတ် ၅၀ ၏ ၅၀% ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-174",
@@ -7134,7 +7307,8 @@
     "answer": 3,
     "explanationMm": "၉၀၀ ÷ ၃၀ = ၃၀ ခု ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-175",
@@ -7175,7 +7349,8 @@
     "answer": 0,
     "explanationMm": "၃၀၀ × ၁.၁၀ = ၃၃၀ ဒေါ်လာ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-176",
@@ -7216,7 +7391,8 @@
     "answer": 1,
     "explanationMm": "၂၄၀ ÷ ၂၄ = ၁၀ ဂါလံ ဖြစ်ပြီး ၁၀ × ၃.၅၀ = ၃၅ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-177",
@@ -7257,7 +7433,8 @@
     "answer": 2,
     "explanationMm": "မြှောက်ကိန်း ၁၂ ÷ ၈ = ၁.၅ ဖြစ်ပြီး ၃ × ၁.၅ = ၄.၅ ခွက် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-178",
@@ -7298,7 +7475,8 @@
     "answer": 3,
     "explanationMm": "၁ စတုရန်းစင်တီမီတာသည် ၄ စတုရန်းကီလိုမီတာ ဖြစ်သောကြောင့် ၁၀ × ၄ = ၄၀ စတုရန်းကီလိုမီတာ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "compass"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-179",
@@ -7339,7 +7517,8 @@
     "answer": 0,
     "explanationMm": "အသွား ၃ နာရီ၊ အပြန် ၂ နာရီ၊ စုစုပေါင်း ၂၄၀ မိုင် ÷ ၅ နာရီ = တစ်နာရီ ၄၈ မိုင် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-180",
@@ -7380,7 +7559,8 @@
     "answer": 1,
     "explanationMm": "၉၀ ÷ ၃၀ = ၃ နာရီ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-181",
@@ -7421,7 +7601,8 @@
     "answer": 2,
     "explanationMm": "၂၀ + ၁၀၀ × ၀.၁၀ = ၂၀ + ၁၀ = ၃၀ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-182",
@@ -7462,7 +7643,8 @@
     "answer": 3,
     "explanationMm": "၄x = ၂၀ ဖြစ်သောကြောင့် x = ၅ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-183",
@@ -7503,7 +7685,8 @@
     "answer": 0,
     "explanationMm": "ဘယ်ဘက် ဖြည်လျှင် ၃x - ၆ ဖြစ်ပြီး နှစ်ဖက်လုံး တူညီသောကြောင့် အဖြေ အဆုံးမရှိ ရှိသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-184",
@@ -7544,7 +7727,8 @@
     "answer": 1,
     "explanationMm": "r² = A/π ဖြစ်သောကြောင့် r = √(A/π) ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-185",
@@ -7585,7 +7769,8 @@
     "answer": 2,
     "explanationMm": "x²(x + ၄) + ၂(x + ၄) = (x + ၄)(x² + ၂) ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-186",
@@ -7626,7 +7811,8 @@
     "answer": 3,
     "explanationMm": "(၃x + ၄)(x + ၂) = ၃x² + ၁၀x + ၈ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-187",
@@ -7667,7 +7853,8 @@
     "answer": 0,
     "explanationMm": "ပေါင်းလဒ်မှာ -(-၉) = ၉ ဖြစ်ပြီး အမြစ်များမှာ ၄ နှင့် ၅ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-188",
@@ -7708,7 +7895,8 @@
     "answer": 1,
     "explanationMm": "ထိပ်မှတ်အချိန် -၃၀ ÷ (၂ × -၅) = ၃ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-189",
@@ -7749,7 +7937,8 @@
     "answer": 2,
     "explanationMm": "slope တူပြီး intercept ကွာသောကြောင့် အပြိုင်မျဉ်းများ ဖြစ်ပြီး အဖြေ မရှိပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-190",
@@ -7790,7 +7979,8 @@
     "answer": 3,
     "explanationMm": "ကျန်ငွေ ၁၅၀ ဖြစ်ပြီး ၁၅၀ ÷ ၁၅ = ၁၀ စောင် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-191",
@@ -7831,7 +8021,8 @@
     "answer": 0,
     "explanationMm": "လက်ခံနိုင်သော အပိုင်းမှာ ၁၉.၅ မှ ၂၀.၅ အထိ ဖြစ်ပြီး ၂၀.၄ သည် အတွင်းတွင် ရှိသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-192",
@@ -7872,7 +8063,8 @@
     "answer": 1,
     "explanationMm": "၁၂၅ = ၅³ ဖြစ်သောကြောင့် x = ၃ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-193",
@@ -7913,7 +8105,8 @@
     "answer": 2,
     "explanationMm": "√x = ၂ ဖြစ်သောကြောင့် x = ၄ ဖြစ်ပြီး ၄^(၃/၂) = ၈ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-194",
@@ -7954,7 +8147,8 @@
     "answer": 3,
     "explanationMm": "အမြင့်ဆုံး ထပ်ကိန်းမှာ ၅ ဖြစ်သောကြောင့် အဆင့် ၅ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-195",
@@ -7995,7 +8189,8 @@
     "answer": 0,
     "explanationMm": "ဘုံပိုင်းခြေ ၁၂ ထားလျှင် ၃/၁၂ + ၂/၁၂ = ၅/၁၂ ရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-196",
@@ -8036,7 +8231,8 @@
     "answer": 1,
     "explanationMm": "(၃/၅) × (၁၀/၉) = ၃၀/၄၅ = ၂/၃ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-197",
@@ -8077,7 +8273,8 @@
     "answer": 2,
     "explanationMm": "x = ၆ ထည့်လျှင် နှစ်ဖက်လုံး ၃ ဖြစ်ပြီး x = ၁ ထည့်လျှင် ၂ နှင့် -၂ မတူသောကြောင့် x = ၆ သာ မှန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-198",
@@ -8118,7 +8315,8 @@
     "answer": 3,
     "explanationMm": "ကလေး x၊ မိခင် ၃x ဖြစ်ပြီး ၄x = ၄၈ ဖြစ်သောကြောင့် x = ၁၂ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-199",
@@ -8159,7 +8357,8 @@
     "answer": 0,
     "explanationMm": "၅% တွင် ၄၀၀၀ ဖြစ်သောကြောင့် ၈% တွင် ၆၀၀၀ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-200",
@@ -8200,7 +8399,8 @@
     "answer": 1,
     "explanationMm": "x - ၅ ≥ ၀ ဖြစ်ရမည်ဖြစ်သောကြောင့် x ≥ ၅ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-201",
@@ -8241,7 +8441,8 @@
     "answer": 2,
     "explanationMm": "ထိပ်မှတ်၏ y တန်ဖိုး -၄ ဖြစ်ပြီး ပါရာဘိုလာ အပေါ်သို့ ပွင့်သောကြောင့် y ≥ -၄ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-202",
@@ -8282,7 +8483,8 @@
     "answer": 3,
     "explanationMm": "ထိပ်မှတ် x = ၃ ဖြစ်ပြီး ၎င်း၏ ညာဘက်တွင် ဂရပ် တက်လာသောကြောင့် x > ၃ တွင် တိုးလာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-203",
@@ -8323,7 +8525,8 @@
     "answer": 0,
     "explanationMm": "အမြင့်ဆုံးတန်ဖိုးသည် y ကိုဩဒိနိတ် ၄၅ ဖြစ်ပြီး x = ၆ တွင် ဖြစ်ပေါ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-204",
@@ -8364,7 +8567,8 @@
     "answer": 1,
     "explanationMm": "(၂၅ - ၄)/(၅ - ၂) = ၂၁/၃ = ၇ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-205",
@@ -8405,7 +8609,8 @@
     "answer": 2,
     "explanationMm": "(၉၀ - ၅၀) ÷ ၄ = တစ်နာရီလျှင် ၁၀ လီတာ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-206",
@@ -8446,7 +8651,8 @@
     "answer": 3,
     "explanationMm": "တန်ဖိုးတိုင်း ထက်ဝက် ဖြစ်သွားသောကြောင့် မြှောက်ကိန်းမှာ ၀.၅ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-207",
@@ -8487,7 +8693,8 @@
     "answer": 0,
     "explanationMm": "၁၂ နာရီတွင် သုံးကြိမ် ထက်ဝက် ဖြစ်ပြီး ၁၆၀ → ၈၀ → ၄၀ → ၂၀ ဂရမ် ကျန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-208",
@@ -8528,7 +8735,8 @@
     "answer": 1,
     "explanationMm": "အဆင့် သုံးဆင့် ကွာသောကြောင့် ၁၀³ = ၁၀၀၀ ဆ ပိုပြင်းသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-209",
@@ -8569,7 +8777,8 @@
     "answer": 2,
     "explanationMm": "အကြွင်းမဲ့တန်ဖိုး ဖန်ရှင်၏ ဂရပ်သည် V ပုံစံ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-210",
@@ -8610,7 +8819,8 @@
     "answer": 3,
     "explanationMm": "ထိပ်မှတ်ပုံစံမှ ထိပ်မှတ်မှာ (၃, ၄) ဖြစ်ပြီး ဂရပ် အောက်သို့ ပွင့်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-211",
@@ -8651,7 +8861,8 @@
     "answer": 0,
     "explanationMm": "y = ၃x - ၆ မှ x အတွက် ဖြေလျှင် x = (y + ၆)/၃ ရသောကြောင့် ပြောင်းပြန်မှာ (x + ၆)/၃ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-212",
@@ -8692,7 +8903,8 @@
     "answer": 1,
     "explanationMm": "၁၀၀၀ × ၁၀% = ၁၀၀ ဖြစ်ပြီး ၅၀၀ × ၂၀% = ၁၀၀ ဖြစ်သောကြောင့် စုစုပေါင်း ၂၀၀ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-213",
@@ -8733,7 +8945,8 @@
     "answer": 2,
     "explanationMm": "၂.၂ နာရီကို ၃ နာရီအဖြစ် ကောက်ခံသောကြောင့် ၃ × ၃ = ၉ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-214",
@@ -8774,7 +8987,8 @@
     "answer": 3,
     "explanationMm": "အစဉ်မှာ ၄၊ ၁၁၊ ၁၈၊ ၂၅ ဖြစ်သောကြောင့် စတုတ္ထအပိုင်းမှာ ၂၅ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-215",
@@ -8815,7 +9029,8 @@
     "answer": 0,
     "explanationMm": "၃၀ × (၁ + ၃၀)/၂ = ၃၀ × ၁၅.၅ = ၄၆၅ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-216",
@@ -8856,7 +9071,8 @@
     "answer": 1,
     "explanationMm": "၂x + ၁ = -x + ၇ ဖြစ်သောကြောင့် ၃x = ၆ ဖြစ်ပြီး x = ၂ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-217",
@@ -8897,7 +9113,8 @@
     "answer": 2,
     "explanationMm": "အနားသုံးစုံလုံး တူညီလျှင် တြိဂံနှစ်ခု တူညီကြောင်း သက်သေပြနိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-218",
@@ -8938,7 +9155,8 @@
     "answer": 3,
     "explanationMm": "၆ ÷ ၄ = ၁.၅ ဖြစ်ပြီး အခြားအနားများတွင်လည်း အချိုး တူညီသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-219",
@@ -8979,7 +9197,8 @@
     "answer": 0,
     "explanationMm": "တူညီတြိဂံများ၏ သက်ဆိုင်ရာ အနားနှင့် ထောင့်အားလုံး တူညီသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-220",
@@ -9020,7 +9239,8 @@
     "answer": 1,
     "explanationMm": "သက်ဆိုင်ရာ ထောင့်များ တူညီသောကြောင့် မျဉ်းများ အပြိုင် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-221",
@@ -9061,7 +9281,8 @@
     "answer": 2,
     "explanationMm": "(၁၈၀ - ၅၀) ÷ ၂ = ၆၅° ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-222",
@@ -9102,7 +9323,8 @@
     "answer": 3,
     "explanationMm": "၅ + ၇ = ၁၂ သည် ၉ ထက် ကြီးသောကြောင့် တြိဂံ ဖွဲ့နိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-223",
@@ -9143,7 +9365,8 @@
     "answer": 0,
     "explanationMm": "(၁၀ + ၁၈) ÷ ၂ = ၁၄ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-224",
@@ -9184,7 +9407,8 @@
     "answer": 1,
     "explanationMm": "ထောင့်မှန်ခွဲမျဉ်းပေါ်ရှိ အမှတ်သည် အစွန်းနှစ်ခုမှ တူညီအကွာအဝေးတွင် ရှိသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-225",
@@ -9225,7 +9449,8 @@
     "answer": 2,
     "explanationMm": "ထောင့်ဖြတ်မျဉ်းများ အချင်းချင်း ထက်ဝက် ခွဲခြင်းသည် အပြိုင်လေးထောင့်ပုံ၏ စံနှုန်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-226",
@@ -9266,7 +9491,8 @@
     "answer": 3,
     "explanationMm": "၃၆၀ ÷ ၈ = ၄၅° ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-227",
@@ -9307,7 +9533,8 @@
     "answer": 0,
     "explanationMm": "√(၈² + ၆²) = √၁၀၀ = ၁၀ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-228",
@@ -9348,7 +9575,8 @@
     "answer": 1,
     "explanationMm": "ဗဟိုထောင့်၏ ဒီဂရီသည် ဖြတ်ထားသော အပိုင်း၏ ဒီဂရီနှင့် တူညီသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-229",
@@ -9389,7 +9617,8 @@
     "answer": 2,
     "explanationMm": "(၁၃၀ - ၅၀) ÷ ၂ = ၄၀° ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-230",
@@ -9430,7 +9659,8 @@
     "answer": 3,
     "explanationMm": "hypotenuse သည် အတိုဆုံးအနား၏ နှစ်ဆ ဖြစ်သောကြောင့် ၁၄ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-231",
@@ -9471,7 +9701,8 @@
     "answer": 0,
     "explanationMm": "tan တန်ဖိုး ၅/၅ = ၁ ဖြစ်သောကြောင့် ထောင့်မှာ ၄၅° ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-232",
@@ -9512,7 +9743,8 @@
     "answer": 1,
     "explanationMm": "၂၅ + ၄၉ - ၂×၅×၇×၀.၅ = ၇၄ - ၃၅ = ၃၉ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-233",
@@ -9553,7 +9785,8 @@
     "answer": 2,
     "explanationMm": "slope မြှောက်လဒ် ၄ × (-၁/၄) = -၁ ဖြစ်သောကြောင့် ထောင့်မှန် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-234",
@@ -9594,7 +9827,8 @@
     "answer": 3,
     "explanationMm": "အခြေခံနှင့် အပြိုင် ဖြတ်သောကြောင့် ဖြတ်ပိုင်းမှာ စက်ဝိုင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-235",
@@ -9635,7 +9869,8 @@
     "answer": 0,
     "explanationMm": "ပျမ်းမျှ ၅ ဖြစ်ပြီး သွေဖည်မှုများ ၃၊ ၁၊ ၁၊ ၃ ၏ ပျမ်းမျှမှာ ၂ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-236",
@@ -9676,7 +9911,8 @@
     "answer": 1,
     "explanationMm": "ကြီးမားသော တန်ဖိုးအနည်းငယ်က ပျမ်းမျှကို ဆွဲတင်သောကြောင့် ပျမ်းမျှ ပိုကြီးတတ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-237",
@@ -9717,7 +9953,8 @@
     "answer": 2,
     "explanationMm": "အပိုင်းအခြား ပိုကျယ်သော ဒေတာသည် ပိုပြန့်ကျဲသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-238",
@@ -9758,7 +9995,8 @@
     "answer": 3,
     "explanationMm": "ပင်စည် ၄ သည် ဆယ်ဂဏန်း ဖြစ်ပြီး အရွက်များသည် တစ်ဂဏန်း ဖြစ်သောကြောင့် ၄၁၊ ၄၃၊ ၄၃၊ ၄၇ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-239",
@@ -9799,7 +10037,8 @@
     "answer": 0,
     "explanationMm": "အဆင့်တိုင်းမှ ရွေးသောကြောင့် အလွှာခွဲနမူနာ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-240",
@@ -9840,7 +10079,8 @@
     "answer": 1,
     "explanationMm": "၅၂ - ၃ = ၄၉ ဖြစ်ပြီး ၅၂ + ၃ = ၅၅ ဖြစ်သောကြောင့် ၄၉% မှ ၅၅% အထိ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-241",
@@ -9881,7 +10121,8 @@
     "answer": 2,
     "explanationMm": "အကြွင်းမဲ့တန်ဖိုး ၀.၉၂ သည် ၁ နှင့် အနီးဆုံး ဖြစ်သောကြောင့် ဆက်စပ်မှု အအားကောင်းဆုံး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "compass"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-242",
@@ -9922,7 +10163,8 @@
     "answer": 3,
     "explanationMm": "အပူချိန်မြင့်ခြင်းဟူသော တတိယအကြောင်းရင်းက နှစ်ခုလုံးကို သက်ရောက်နေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-243",
@@ -9963,7 +10205,8 @@
     "answer": 0,
     "explanationMm": "နှစ်ခုလုံး မအောင်မြင်နိုင်ခြေ ၀.၆၄ ဖြစ်သောကြောင့် အနည်းဆုံး တစ်ခု အောင်မြင်နိုင်ခြေမှာ ၀.၃၆ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-244",
@@ -10004,7 +10247,8 @@
     "answer": 1,
     "explanationMm": "ရလဒ် ၈ မျိုးအနက် ခေါင်းနှစ်ကြိမ် ပေါ်သော အစီအစဉ် သုံးမျိုး ရှိသောကြောင့် ၃/၈ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-245",
@@ -10045,7 +10289,8 @@
     "answer": 2,
     "explanationMm": "၂၀ ÷ ၁၀၀ = ၀.၂၀ ဖြစ်သောကြောင့် ၂၀% ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-246",
@@ -10086,7 +10331,8 @@
     "answer": 3,
     "explanationMm": "၁၀,၀၀၀ × ၀.၀၁ = ၁၀၀ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-247",
@@ -10127,7 +10373,8 @@
     "answer": 0,
     "explanationMm": "၅ × ၄ × ၃ = ၆၀ မျိုး ရှိသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-248",
@@ -10168,7 +10415,8 @@
     "answer": 1,
     "explanationMm": "၁၆ ÷ ၄၀ = ၀.၄၀ ဖြစ်သောကြောင့် ၄၀% ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "fraction-bar"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-249",
@@ -10209,7 +10457,8 @@
     "answer": 2,
     "explanationMm": "လိုအပ်စုစုပေါင်း ၃၅၂ ဖြစ်ပြီး ရှိပြီးပေါင်းလဒ် ၂၅၅ ဖြစ်သောကြောင့် ၉၇ လိုအပ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-mathematical-reasoning-lesson-250",
@@ -10250,7 +10499,8 @@
     "answer": 3,
     "explanationMm": "အချိန်နှင့်အမျှ ပြောင်းလဲမှုကို မျဉ်းဂရပ်ဖြင့် အကောင်းဆုံး ပြနိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   }
  ]
 }

@@ -41,7 +41,8 @@
     "answer": 0,
     "explanationMm": "အဆင့် ၁ — စာပိုဒ်တစ်ခုလုံးကို ခြုံငုံသောအဖြေကို ရှာပါ။ အဆင့် ၂ — ရေတွင်းပြင်ခြင်းနှင့် သင်ပေးခြင်းနှစ်ခုလုံး ပါသောအဖြေမှာ ဒုတိယရွေးချယ်စရာဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-02",
@@ -82,7 +83,8 @@
     "answer": 1,
     "explanationMm": "အဆင့် ၁ — လုပ်ဆောင်ချက်များကို ကြည့်ပါ။ အဆင့် ၂ — မြေပုံကို အကြိမ်ကြိမ်စစ်ခြင်းနှင့် အပိုဓာတ်မီးထည့်ခြင်းက စေ့စပ်စွာ ပြင်ဆင်တတ်ကြောင်း ပြသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-03",
@@ -123,7 +125,8 @@
     "answer": 2,
     "explanationMm": "အဆင့် ၁ — အဆိုမှာ စာဖတ်ခြင်းက ဝေါဟာရတိုးစေခြင်းဖြစ်သည်။ အဆင့် ၂ — နေ့စဉ်စာဖတ်သူများ စကားလုံးအသစ် ပိုသင်ယူကြောင်း လေ့လာမှုက တိုက်ရိုက်ထောက်ခံသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-04",
@@ -164,7 +167,8 @@
     "answer": 3,
     "explanationMm": "အဆင့် ၁ — အကြောင်းပြချက်မှာ လူကြိုက်များခြင်းဖြစ်သည်။ အဆင့် ၂ — သင်ယူမှုအပေါ် အကျိုးသက်ရောက်မှု အထောက်အထား မပါသောကြောင့် အားနည်းသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-05",
@@ -205,7 +209,8 @@
     "answer": 0,
     "explanationMm": "အဆင့် ၁ — အဓိကနာမ်မှာ box ဖြစ်သည်။ အဆင့် ၂ — ဧကဝစနဖြစ်သောကြောင့် is သုံးရသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-06",
@@ -246,7 +251,8 @@
     "answer": 1,
     "explanationMm": "အဆင့် ၁ — စာရင်းပုံစံကို ကြည့်ပါ။ အဆင့် ၂ — reading, swimming, cycling ဟု verb-ing ပုံစံ တူညီစွာ စီထားသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-07",
@@ -287,7 +293,8 @@
     "answer": 2,
     "explanationMm": "အဆင့် ၁ — နိဒါန်း၏ ရည်ရွယ်ချက်ကို စဉ်းစားပါ။ အဆင့် ၂ — မည်သည့်ဘက် ပိုခိုင်မာကြောင်းနှင့် အကြောင်းရင်းကို ဖော်ပြရမည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-08",
@@ -328,7 +335,8 @@
     "answer": 3,
     "explanationMm": "အဆင့် ၁ — အထောက်အထား၏ အားနည်းချက်ကို ဖော်ပြသောဝါကျကို ရှာပါ။ အဆင့် ၂ — ကိန်းဂဏန်းမပါခြင်းကို ထောက်ပြသောဝါကျသည် ဆန်းစစ်မှုဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-09",
@@ -369,7 +377,8 @@
     "answer": 1,
     "explanationMm": "အလုပ်လုပ်နေသော လူကြီးများ ညနေအတန်းတက်ပြီး ဒီပလိုမာရခြင်းသည် အဓိကအတွေးကို တိုက်ရိုက်သက်သေပြသည်။ ကျန်အချက်များသည် မှန်နိုင်သော်လည်း မဆက်စပ်ပါ။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-10",
@@ -410,7 +419,8 @@
     "answer": 2,
     "explanationMm": "ကျောင်းဥယျာဉ်များက သိပ္ပံသင်ပေးပြီး အစားအစာထောက်ပံ့သည်ဟူသောဝါကျသည် စာရေးသူ၏ အချက်ကို ပြည့်စုံစွာ ဖော်ပြသည်။ ကျန်ရွေးချယ်စရာများမှာ အကြောင်းအရာအမည်များသာ ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-11",
@@ -451,7 +461,8 @@
     "answer": 3,
     "explanationMm": "လစာစုခြင်းနှင့် အပ်ချုပ်စက်စျေးနှုန်းကို လတိုင်းစစ်ခြင်းက စက်ဝယ်လိုသော ရည်ရွယ်ချက်ကို ပြသည်။ ကျန်အဖြေများအတွက် အထောက်အထား မရှိပါ။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-12",
@@ -492,7 +503,8 @@
     "answer": 0,
     "explanationMm": "ညနေဖွင့်ချိန်၊ တက်ရောက်သူ နှစ်ဆတိုးခြင်းနှင့် စောင့်ဆိုင်းစာရင်း ရှည်လာခြင်းတို့က ဝန်ဆောင်မှုတိုးချဲ့မှုကို လူထုတန်ဖိုးထားကြောင်း ပြသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-13",
@@ -533,7 +545,8 @@
     "answer": 1,
     "explanationMm": "ကျန်းမာရေးအချက်အလက်များသည် 'ယနေ့ ရေကို ရွေးပါ' ဟူသော တိုက်တွန်းချက်ကို ထောက်ခံရန် သုံးထားသောကြောင့် အဓိကရည်ရွယ်ချက်မှာ ဆွဲဆောင်ရန်ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-14",
@@ -574,7 +587,8 @@
     "answer": 2,
     "explanationMm": "'Unfortunately' နှင့် 'worried' စသော စကားလုံးများက စိုးရိမ်သော လေသံကို ပြသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-15",
@@ -615,7 +629,8 @@
     "answer": 3,
     "explanationMm": "လူမရှိသောဘူတာ၊ မှိတ်တုတ်မှိတ်တုတ်မီးနှင့် မြူဆိုင်းနေခြင်းတို့က အထီးကျန်ပြီး စိတ်မသက်မသာဖြစ်သော mood ကို ဖန်တီးသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-16",
@@ -656,7 +671,8 @@
     "answer": 0,
     "explanationMm": "မြစ်ရေကြီးခြင်းသည် cause ဖြစ်ပြီး ကူးတို့ရပ်ခြင်းသည် effect ဖြစ်ကြောင်း 'because' က ပြသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-17",
@@ -697,7 +713,8 @@
     "answer": 1,
     "explanationMm": "လယ်ပြင်ဆင်ခြင်း၊ မျိုးစေ့ချခြင်းနှင့် ပျိုးပင်ရွှေ့ခြင်းတို့ကို အစီအစဉ်အတိုင်း ဖော်ပြထားသောကြောင့် chronological sequence ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-18",
@@ -738,7 +755,8 @@
     "answer": 2,
     "explanationMm": "'Whereas' သည် ကွာခြားမှုကို ပြသော အချက်ပြစကားလုံးဖြစ်ပြီး ကျန်စကားလုံးများသည် တူညီမှု သို့မဟုတ် ထပ်ဖြည့်မှုကို ပြသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-19",
@@ -779,7 +797,8 @@
     "answer": 3,
     "explanationMm": "အပတ်စဉ် ရပ်ကွက်သန့်ရှင်းရေးလုပ်ခြင်းသည် အမှိုက်ပိတ်ဆို့မှုပြဿနာအတွက် တင်ပြထားသော ဖြေရှင်းနည်းဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-20",
@@ -820,7 +839,8 @@
     "answer": 0,
     "explanationMm": "ပြောပြသူက 'I' ဟု သုံး၍ ကိုယ်တိုင်ပြောပြနေသောကြောင့် first-person ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-21",
@@ -861,7 +881,8 @@
     "answer": 1,
     "explanationMm": "ကြောက်ရွံ့မှုမရှိဟု ဆိုသော်လည်း အန္တရာယ်တွေ့တိုင်း ပုန်းနေခြင်းက ပြောပြသူ၏ ကိုယ်တိုင်ဖော်ပြချက် မယုံကြည်ရကြောင်း ပြသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-22",
@@ -902,7 +923,8 @@
     "answer": 2,
     "explanationMm": "လူကြီးထံမှ သင်ယူသော စိတ်ရှည်မှုက အကျပ်အတည်းတွင် အထောက်အကူပြုကြောင်း ဇာတ်လမ်းက ပြသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-23",
@@ -943,7 +965,8 @@
     "answer": 3,
     "explanationMm": "ပစ္စည်းငှားရန် ငြင်းဆန်ရာမှ အိမ်နီးချင်းများ၏ ကူညီမှုနောက် မျှဝေလာခြင်းက ဇာတ်ကောင် ပြောင်းလဲသွားကြောင်း ပြသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "timeline"
   },
   {
    "id": "ged-rla-lesson-24",
@@ -984,7 +1007,8 @@
     "answer": 0,
     "explanationMm": "ပျားအုံသည် အလုပ်များပြီး လှုပ်ရှားနေသောနေရာ ဖြစ်သောကြောင့် ကျောင်းသားများ တက်ကြွစွာ လုပ်ဆောင်နေကြောင်း ဖော်ပြသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-25",
@@ -1025,7 +1049,8 @@
     "answer": 1,
     "explanationMm": "အခက်အခဲတိုင်းတွင် မီးအိမ်ထွန်းထားပြီး မိသားစုကို အိမ်ပြန်လမ်းပြခြင်းက မျှော်လင့်ချက်နှင့် လမ်းညွှန်မှုကို ကိုယ်စားပြုသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-26",
@@ -1066,7 +1091,8 @@
     "answer": 2,
     "explanationMm": "သစ်ပင်စိုက်ခြင်း၊ အပူချိန်ကျခြင်းနှင့် ဈေးဝယ်သူများလာခြင်းဟူသော အဓိကအချက်အားလုံးကို ခြုံငုံဖော်ပြထားသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-27",
@@ -1107,7 +1133,8 @@
     "answer": 3,
     "explanationMm": "ပထမစာပိုဒ်က အနိုင်ကျင့်မှု လျော့စေသည်ဟုဆိုပြီး ဒုတိယက ဈေးကြီးအဝတ်ဖိအား လျော့စေသည်ဟု သဘောတူသောကြောင့် နှစ်ဦးလုံး လူမှုဖိအား လျော့စေကြောင်း သဘောတူကြသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-28",
@@ -1148,7 +1175,8 @@
     "answer": 0,
     "explanationMm": "ခြောက်သွေ့ရာသီတစ်လျှောက် လက်မလျှော့ဘဲ စောင့်ကြည့်နေခြင်းက စိတ်ရှည်မှုကို တိုက်ရိုက်သက်သေပြသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-29",
@@ -1189,7 +1217,8 @@
     "answer": 1,
     "explanationMm": "အရိပ်၊ လေသန့်ခြင်းနှင့် အပူချိန်ကျခြင်းဟူသော အကြောင်းပြချက်များအားလုံးသည် သစ်ပင်ပိုစိုက်သင့်သည်ဟူသော အဆိုကို ထောက်ခံသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-30",
@@ -1230,7 +1259,8 @@
     "answer": 2,
     "explanationMm": "စစ်တမ်းရလဒ်ကိန်းဂဏန်းသည် အထောက်အထားဖြစ်ပြီး ကျန်ရွေးချယ်စရာများသည် အကြောင်းပြချက်များ ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-31",
@@ -1271,7 +1301,8 @@
     "answer": 3,
     "explanationMm": "နောက်ကျစသောကျောင်းများမှ ကျောင်းသားများ အမှတ်ပိုရခြင်းသည် သင်ယူမှုတိုးတက်သည်ဟူသောအဆိုနှင့် တိုက်ရိုက်ဆက်စပ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-32",
@@ -1312,7 +1343,8 @@
     "answer": 0,
     "explanationMm": "ကျောင်းသား ၂,၀၀၀ ပါဝင်သော တစ်နှစ်ကြာလေ့လာမှုသည် နမူနာကြီးမားပြီး တိုင်းတာချက်ပါသောကြောင့် အလုံလောက်ဆုံးဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-33",
@@ -1353,7 +1385,8 @@
     "answer": 1,
     "explanationMm": "ပူပြင်းသောရာသီဥတုဟူသော တတိယအကြောင်းရင်းက နှစ်ခုလုံးကို တိုးစေသောကြောင့် တစ်ခုက အခြားတစ်ခုကို ဖြစ်စေသည်ဟု မဆိုနိုင်ပါ။"
    },
-   "free": true
+   "free": true,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-34",
@@ -1394,7 +1427,8 @@
     "answer": 2,
     "explanationMm": "လူတစ်ဦး၏ အတွေ့အကြုံကို လူတိုင်းအတွက် မှန်သည်ဟု ယေဘုယျပြုထားသောကြောင့် အလျင်စလို ယေဘုယျပြုခြင်း ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-35",
@@ -1435,7 +1469,8 @@
     "answer": 3,
     "explanationMm": "အကောင်းဆုံးဖြစ်ကြောင်း သက်သေပြရန် အခြားကျောင်းများ မကောင်းဟု ပြန်ပြောထားခြင်းသည် အဆိုကိုယ်တိုင်ကို ထပ်ပြောခြင်းသာ ဖြစ်သောကြောင့် circular reasoning ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-36",
@@ -1476,7 +1511,8 @@
     "answer": 0,
     "explanationMm": "အစီအစဉ်ကို မချေပဘဲ သူမ မြို့သို့ ပြောင်းလာသည်မှာ မကြာသေးကြောင်း တိုက်ခိုက်ထားသောကြောင့် ad hominem ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-37",
@@ -1517,7 +1553,8 @@
     "answer": 1,
     "explanationMm": "မိသားစုကို ဂရုစိုက်မှုနှင့် ဝယ်ယူခြင်းကို ချိတ်ဆက်ထားပြီး အထောက်အထား မပါသောကြောင့် ခံစားချက်ဆွဲဆောင်မှု ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-38",
@@ -1558,7 +1595,8 @@
     "answer": 2,
     "explanationMm": "ကုမ္ပဏီကိုယ်တိုင် ရေးပြီး အားသာချက်များကိုသာ ဖော်ပြကာ ဈေးနှုန်းကို ချန်ထားသောကြောင့် ဘက်လိုက်နိုင်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-39",
@@ -1599,7 +1637,8 @@
     "answer": 3,
     "explanationMm": "အခက်အခဲကို ဝန်ခံပြီး ချိန်ညှိနိုင်ကြောင်းနှင့် အိပ်ချိန်တိုးကြောင်း အထောက်အထားဖြင့် ပြထားသောကြောင့် ထိရောက်သော ချေပမှု ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-40",
@@ -1640,7 +1679,8 @@
     "answer": 0,
     "explanationMm": "စစ်ဆေးအကဲဖြတ်ထားသော ဆေးပညာဂျာနယ်သည် ကျွမ်းကျင်သူများ စစ်ဆေးထားသောကြောင့် အယုံကြည်ရဆုံး ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-41",
@@ -1681,7 +1721,8 @@
     "answer": 1,
     "explanationMm": "မိုးရေချိန်ကိန်းဂဏန်းသည် တိုင်းတာစစ်ဆေးနိုင်သောအချက် ဖြစ်သောကြောင့် fact ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-42",
@@ -1722,7 +1763,8 @@
     "answer": 2,
     "explanationMm": "လူ ၅,၀၀၀ ပါဝင်သော စစ်တမ်းသည် လူတစ်ဦး၏ ဇာတ်လမ်းထက် ကျယ်ပြန့်ပြီး တိုင်းတာနိုင်သောကြောင့် Side A ပိုခိုင်မာသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-43",
@@ -1804,7 +1846,8 @@
     "answer": 0,
     "explanationMm": "'Unlike' နှင့် 'strict' ဟူသော ဆန့်ကျင်ဘက်အချက်ပြက lenient သည် မတင်းကျပ်သောဟု အဓိပ္ပာယ်ရကြောင်း ပြသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-45",
@@ -1927,7 +1970,8 @@
     "answer": 3,
     "explanationMm": "'Thrifty' သည် ချွေတာတတ်သောဟု အပြုသဘော ခံစားချက်ရှိပြီး ကျန်စကားလုံးများသည် အပျက်သဘော ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-48",
@@ -2009,7 +2053,8 @@
     "answer": 1,
     "explanationMm": "'And' ဖြင့် ချိတ်ဆက်ထားသော နာမ်နှစ်ခုသည် ဗဟုဝစနဖြစ်သောကြောင့် are သုံးရသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-50",
@@ -2050,7 +2095,8 @@
     "answer": 2,
     "explanationMm": "'Each' သည် ဧကဝစနဖြစ်သောကြောင့် has သုံးရသည်၊ workers ကို ကြည့်၍ have မသုံးရပါ။"
    },
-   "free": true
+   "free": true,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-51",
@@ -2091,7 +2137,8 @@
     "answer": 3,
     "explanationMm": "'Children' သည် ဗဟုဝစနဖြစ်သောကြောင့် their သုံးရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-52",
@@ -2132,7 +2179,8 @@
     "answer": 0,
     "explanationMm": "လာမည့်သူသည် လုပ်ဆောင်သူဖြစ်ပြီး 'he is coming' ဟု ဖြေနိုင်သောကြောင့် who သုံးရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-53",
@@ -2173,7 +2221,8 @@
     "answer": 1,
     "explanationMm": "'Last night' သည် အတိတ်အချိန်ဖြစ်သောကြောင့် ကြိယာနှစ်ခုလုံး အတိတ်ပုံစံ cooked နှင့် watched ဖြစ်ရမည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "grammar-timeline"
   },
   {
    "id": "ged-rla-lesson-54",
@@ -2214,7 +2263,8 @@
     "answer": 2,
     "explanationMm": "ရုပ်ရှင်စခြင်းက ရောက်ရှိခြင်းထက် အရင်ဖြစ်သောကြောင့် had started ဟူသော past perfect ပုံစံ သုံးရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "grammar-timeline"
   },
   {
    "id": "ged-rla-lesson-55",
@@ -2255,7 +2305,8 @@
     "answer": 3,
     "explanationMm": "'Has' နောက်တွင် past participle ဖြစ်သော written သုံးရပြီး wrote သည် simple past ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-56",
@@ -2296,7 +2347,8 @@
     "answer": 0,
     "explanationMm": "စက္ကူပန်းကန်ပေါ်တွင် ထည့်ထားသည်မှာ အသားညှပ်ပေါင်မုန့်ဖြစ်ကြောင်း modifier ကို နီးကပ်စွာ ထားခြင်းဖြင့် ရှင်းလင်းစေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-57",
@@ -2337,7 +2389,8 @@
     "answer": 1,
     "explanationMm": "'Speaks' ဟူသောကြိယာကို အထူးပြုရန် adverb ဖြစ်သော well သုံးရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-58",
@@ -2378,7 +2431,8 @@
     "answer": 2,
     "explanationMm": "Swimming, running, cycling ဟု verb-ing ပုံစံတူညီစွာ စီထားသောကြောင့် အပြိုင်ဖွဲ့စည်းပုံ မှန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-59",
@@ -2419,7 +2473,8 @@
     "answer": 3,
     "explanationMm": "နိဒါန်းစကားစု 'After the meeting' နောက်တွင် ကော်မာ ထည့်ရမည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-60",
@@ -2460,7 +2515,8 @@
     "answer": 0,
     "explanationMm": "မကြာသေးမီက ဆောက်ခဲ့ခြင်းသည် ထပ်ဖြည့်အချက်ဖြစ်သောကြောင့် ကော်မာနှစ်ခုဖြင့် ခွဲထားရမည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-61",
@@ -2501,7 +2557,8 @@
     "answer": 1,
     "explanationMm": "ကြောင်၏ ခြေဖဝါးများဟူသော ပိုင်ဆိုင်မှုဖြစ်သောကြောင့် apostrophe မပါသော its သုံးရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-62",
@@ -2583,7 +2640,8 @@
     "answer": 3,
     "explanationMm": "အဓိကနာမ်နှင့် ကြိယာပါပြီး အတွေးပြည့်စုံသောဝါကျမှာ ဆိုင်စောစောပိတ်ကြောင်း ဖော်ပြသောဝါကျ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-64",
@@ -2624,7 +2682,8 @@
     "answer": 0,
     "explanationMm": "ပြည့်စုံဝါကျနှစ်ခုကို semicolon ဖြင့် မှန်ကန်စွာ ချိတ်ဆက်ထားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-65",
@@ -2665,7 +2724,8 @@
     "answer": 1,
     "explanationMm": "နေမကောင်းသော်လည်း အလုပ်သွားခြင်းသည် ဆန့်ကျင်ဘက်ဆက်စပ်မှု ဖြစ်သောကြောင့် although သုံးရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-66",
@@ -2706,7 +2766,8 @@
     "answer": 2,
     "explanationMm": "လူကို ရည်ညွှန်းပြီး လုပ်ဆောင်သူဖြစ်သောကြောင့် who သုံးရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-67",
@@ -2747,7 +2808,8 @@
     "answer": 3,
     "explanationMm": "လွှမ်းမိုးမည်ဟူသော ကြိယာအဓိပ္ပာယ် လိုအပ်သောကြောင့် affect သုံးရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-68",
@@ -2788,7 +2850,8 @@
     "answer": 0,
     "explanationMm": "ပိုမြန်ခြင်းနှင့် ဈေးပိုကြီးခြင်းသည် ဆန့်ကျင်ဘက်အချက်များ ဖြစ်သောကြောင့် however သုံးရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-69",
@@ -2829,7 +2892,8 @@
     "answer": 1,
     "explanationMm": "နေ့တိုင်းလေ့ကျင့်ခြင်း၏ ရလဒ်အဖြစ် စာရိုက်နှုန်း နှစ်ဆတိုးလာသောကြောင့် as a result သုံးရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-70",
@@ -2870,7 +2934,8 @@
     "answer": 2,
     "explanationMm": "အတိုချုပ်ပုံစံနှင့် ဗန်းစကားမပါဘဲ တရားဝင်စကားလုံးများ သုံးထားသောဝါကျသည် အတရားဝင်ဆုံး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-71",
@@ -2911,7 +2976,8 @@
     "answer": 3,
     "explanationMm": "'Because' ဟူသော စကားလုံးတစ်ခုတည်းဖြင့် အကြောင်းကို ရှင်းလင်းစွာ ဖော်ပြထားသောကြောင့် အတိုဆုံးနှင့် အရှင်းလင်းဆုံး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-72",
@@ -2952,7 +3018,8 @@
     "answer": 0,
     "explanationMm": "အကြောင်းပြဝါကျစကားစုဖြင့် စတင်ပြီး ဝါကျများကို ချိတ်ဆက်ထားသောကြောင့် ပုံစံစုံလင်ပြီး စီးဆင်းမှုရှိသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-73",
@@ -2993,7 +3060,8 @@
     "answer": 1,
     "explanationMm": "ကော်မာကို ကိုးကားအမှတ်အတွင်း ထားခြင်းသည် မှန်ကန်သော သတ်ပုံဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-74",
@@ -3034,7 +3102,8 @@
     "answer": 2,
     "explanationMm": "ပြည့်စုံဝါကျနောက် စာရင်းကို မိတ်ဆက်ရန် colon သုံးခြင်းသည် မှန်ကန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-75",
@@ -3075,7 +3144,8 @@
     "answer": 3,
     "explanationMm": "အမြင်နှင့် အကြောင်းရင်းနှစ်ခုကို ရှင်းလင်းစွာ ဖော်ပြထားသောကြောင့် အခိုင်မာဆုံး thesis ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-76",
@@ -3116,7 +3186,8 @@
     "answer": 0,
     "explanationMm": "Thesis ၏ ပထမအကြောင်းရင်းဖြစ်သော ကျောင်းသားများ လေ့လာရန်နေရာလိုအပ်ချက်နှင့် တိုက်ရိုက်ချိတ်ဆက်ထားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-77",
@@ -3157,7 +3228,8 @@
     "answer": 1,
     "explanationMm": "ရထားသမိုင်းအကြောင်း ဝါကျသည် စက်ဘီးစီးခြင်း၏ အကျိုးကျေးဇူးနှင့် မဆက်စပ်သောကြောင့် unity ပျက်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-78",
@@ -3198,7 +3270,8 @@
     "answer": 2,
     "explanationMm": "ဈေးဝယ်သူ ၅၀၀ ကျော် လာရောက်သည်ဟူသော တိကျသောကိန်းဂဏန်းက လူကြိုက်များကြောင်း သက်သေပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-79",
@@ -3239,7 +3312,8 @@
     "answer": 3,
     "explanationMm": "ပေါင်မုန့်ပြုလုပ်နည်းသည် အဆင့်များကို အစီအစဉ်အတိုင်း ရှင်းပြရသောကြောင့် chronological structure အသင့်တော်ဆုံး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-80",
@@ -3280,7 +3354,8 @@
     "answer": 0,
     "explanationMm": "ဆန့်ကျင်ဘက်အမြင်ကို ကိုယ်ထည်စာပိုဒ်တွင် မျှတစွာ ဖော်ပြပြီး ချေပခြင်းက အဆိုပြုမှုကို ခိုင်မာစေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-81",
@@ -3321,7 +3396,8 @@
     "answer": 1,
     "explanationMm": "အိပ်ငိုက်နေသောကျောင်းသားများ၏ ပုံရိပ်က အကြောင်းအရာနှင့် တိုက်ရိုက်ဆက်စပ်ပြီး စိတ်ဝင်စားမှုကို ဖမ်းစားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-82",
@@ -3362,7 +3438,8 @@
     "answer": 2,
     "explanationMm": "အဓိကအချက်များကို ချုပ်ပြီး အကျိုးကျေးဇူးများကို ပြန်လည်အလေးပေးထားသောကြောင့် ခိုင်မာသော နိဂုံးဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-83",
@@ -3403,7 +3480,8 @@
     "answer": 3,
     "explanationMm": "စကားလုံးနှင့် ဖွဲ့စည်းပုံ ပြောင်းထားသော်လည်း မူလအဓိပ္ပာယ်ကို တိကျစွာ ထိန်းသိမ်းထားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-84",
@@ -3444,7 +3522,8 @@
     "answer": 0,
     "explanationMm": "အရင်းအမြစ်ကို မိတ်ဆက်ပြီး ကိုးကားချက်ကို ဝါကျအတွင်း ချောမွေ့စွာ ထည့်သွင်းထားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-85",
@@ -3485,7 +3564,8 @@
     "answer": 1,
     "explanationMm": "စာပိုဒ်အစီအစဉ် ပြောင်းခြင်းသည် ဖွဲ့စည်းပုံကို ပြင်ဆင်ခြင်းဖြစ်သောကြောင့် revision ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-rla-lesson-86",
@@ -3526,7 +3606,8 @@
     "answer": 2,
     "explanationMm": "ဖွဲ့စည်းပုံနှင့် အချက်အလက်ကို အရင်ပြင်ဆင်ပြီးမှ စာလုံးပေါင်းနှင့် သတ်ပုံကို နောက်ဆုံးစစ်ဆေးရမည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-rla-lesson-87",
@@ -3567,7 +3648,8 @@
     "answer": 3,
     "explanationMm": "တစ်ဖက်စီ၏ အဆိုနှင့် အထောက်အထားကို ခွဲခြားမှတ်သားခြင်းက မည်သည့်ဘက် ပိုခိုင်မာကြောင်း ဆုံးဖြတ်ရန် အခြေခံဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-88",
@@ -3608,7 +3690,8 @@
     "answer": 0,
     "explanationMm": "ကျောင်းသား ၃,၀၀၀ ပါဝင်သော လေ့လာမှုသည် လူတစ်ဦး၏ ဇာတ်လမ်းထက် ကျယ်ပြန့်ပြီး တိုင်းတာနိုင်သောကြောင့် ပိုခိုင်မာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-89",
@@ -3649,7 +3732,8 @@
     "answer": 1,
     "explanationMm": "ပိုခိုင်မာသောဘက်နှင့် အကြောင်းရင်းနှစ်ခုကို ဖော်ပြထားသောကြောင့် အကောင်းဆုံး thesis ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-90",
@@ -3690,7 +3774,8 @@
     "answer": 2,
     "explanationMm": "အထောက်အထား ဘာကြောင့် ခိုင်မာသလဲ ရှင်းပြခြင်းက ဆန်းစစ်မှုကို ပြပြီး အမှတ်ရစေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-91",
@@ -3731,7 +3816,8 @@
     "answer": 3,
     "explanationMm": "နမူနာအရွယ်အစားနှင့် တိုင်းတာမှုကို ထောက်ပြထားသောကြောင့် အထောက်အထား ဘာကြောင့် ယုံကြည်ရသလဲ ရှင်းပြထားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-92",
@@ -3772,7 +3858,8 @@
     "answer": 0,
     "explanationMm": "စိုးရိမ်မှုကို မျှတစွာ ဝန်ခံပြီး အထောက်အထားမပါခြင်းဟူသော ကန့်သတ်ချက်ကို ပြထားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-93",
@@ -3813,7 +3900,8 @@
     "answer": 1,
     "explanationMm": "နမူနာသေးငယ်ခြင်းဟူသော ကန့်သတ်ချက်ကို ထောက်ပြပြီး သင့်ဘက်၏ ကျယ်ပြန့်သောအထောက်အထားနှင့် နှိုင်းယှဉ်ထားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-94",
@@ -3854,7 +3942,8 @@
     "answer": 2,
     "explanationMm": "သုတေသနအချက်အလက်နှင့် ထင်မြင်ချက်သည် ဆန့်ကျင်ဘက်ဖြစ်သောကြောင့် in contrast သုံးရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-95",
@@ -3895,7 +3984,8 @@
     "answer": 3,
     "explanationMm": "အထောက်အထားအရည်အသွေးကို ဆန်းစစ်ထားသောဝါကျသည် တိုးချဲ့အဖြေအတွက် သင့်တော်ပြီး ကျန်ဝါကျများသည် ကိုယ်ပိုင်အမြင်များ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-96",
@@ -3936,7 +4026,8 @@
     "answer": 0,
     "explanationMm": "နိဂုံးသည် ပိုခိုင်မာသောဘက်နှင့် အကြောင်းရင်းများကို ပြန်ချုပ်ဖော်ပြရမည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-97",
@@ -3977,7 +4068,8 @@
     "answer": 1,
     "explanationMm": "နိဂုံးတိုတို ထည့်ခြင်းက ဖွဲ့စည်းပုံကို ပြည့်စုံစေပြီး အချိန်ကုန်သက်သာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-98",
@@ -4018,7 +4110,8 @@
     "answer": 2,
     "explanationMm": "ဝါကျပြည့်စုံမှုနှင့် စာပိုဒ်ခွဲခြားမှုသည် အမှတ်အပေါ် အထိခိုက်ဆုံးဖြစ်သောကြောင့် ဦးစားပေးစစ်ရမည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-99",
@@ -4059,7 +4152,8 @@
     "answer": 3,
     "explanationMm": "နောက်ဆုံး ၅ မိနစ်ခန့်ကို စစ်ဆေးရန်အတွက် ထားခြင်းက အမှားများကို ပြင်ဆင်နိုင်စေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-rla-lesson-100",
@@ -4100,7 +4194,8 @@
     "answer": 0,
     "explanationMm": "အရင်းအမြစ်နှစ်ခုလုံးမှ အထောက်အထား သုံးထားခြင်းသည် တိုးချဲ့အဖြေ၏ အဓိကလိုအပ်ချက် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-101",
@@ -4141,7 +4236,8 @@
     "answer": 0,
     "explanationMm": "အိမ်ဟောင်းက လူလို ညည်းညူသည်ဟု ဖော်ပြထားသောကြောင့် personification ဖြစ်သည်။ ပထမဝါကျမှာ အလေးချိန်ကို ချဲ့ကားသော hyperbole ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-102",
@@ -4182,7 +4278,8 @@
     "answer": 1,
     "explanationMm": "ရေကူးသင်ပေးသူကိုယ်တိုင် ရေနက်ကို ကြောက်ခြင်းသည် မျှော်လင့်ချက်နှင့် ဆန့်ကျင်နေသောကြောင့် situational irony ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-103",
@@ -4223,7 +4320,8 @@
     "answer": 2,
     "explanationMm": "'remembered the winter' ဟူသော စကားစုက အတိတ်သို့ ပြန်သွားကြောင်း ပြပြီး သူမ သေချာပြင်ဆင်ရသည့် အကြောင်းရင်းကို ရှင်းပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-rla-lesson-104",
@@ -4264,7 +4362,8 @@
     "answer": 3,
     "explanationMm": "ပျက်စီးနေသောလေယာဉ်ကို မုန်တိုင်းထဲတွင် ဆင်းသက်ခြင်းသည် အဓိကပဋိပက္ခ အပြင်းထန်ဆုံးနှင့် အဆုံးအဖြတ်အချက် ဖြစ်သောကြောင့် climax ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-rla-lesson-105",
@@ -4305,7 +4404,8 @@
     "answer": 0,
     "explanationMm": "ကလောင်ထောက်ခြင်းနှင့် တံခါးကို ကြည့်ခြင်းတို့သည် စကားနှင့် ကွဲလွဲနေပြီး စိတ်မရှည်မှုကို ပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-106",
@@ -4346,7 +4446,8 @@
     "answer": 1,
     "explanationMm": "တိုတောင်းပြတ်သားသော ဝါကျပုံစံက ရုတ်တရက်ဖြစ်မှုနှင့် တင်းမာမှုကို ဖန်တီးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-107",
@@ -4387,7 +4488,8 @@
     "answer": 2,
     "explanationMm": "၁၉၆၅ ခုနှစ်တွင် သပိတ်မှောက်အလုပ်သမားကိုယ်တိုင် ရေးသောစာသည် ထိုအချိန်က မူလမှတ်တမ်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-108",
@@ -4428,7 +4530,8 @@
     "answer": 3,
     "explanationMm": "ယူနစ်သည် ရာဂဏန်းဖြစ်သောကြောင့် ၁၂ × ၁၀၀ = ၁,၂၀၀ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-rla-lesson-109",
@@ -4469,7 +4572,8 @@
     "answer": 0,
     "explanationMm": "နှစ်အလိုက် ပြောင်းလဲမှုပုံစံကို line graph က အရှင်းလင်းဆုံး ပြနိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-110",
@@ -4510,7 +4614,8 @@
     "answer": 1,
     "explanationMm": "Glossary သည် ခက်ခဲသောစကားလုံးများ၏ အဓိပ္ပာယ်ကို စာရင်းပြုထားသောနေရာ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-111",
@@ -4551,7 +4656,8 @@
     "answer": 2,
     "explanationMm": "Subject နှင့် ပထမဝါကျက ရုံးဖွင့်ချိန်ပြောင်းလဲမှုကို အသိပေးရန် ဖြစ်ကြောင်း ရှင်းလင်းစွာ ပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-112",
@@ -4592,7 +4698,8 @@
     "answer": 3,
     "explanationMm": "သဲကန္တာရမြို့နှင့် မိုးခေါင်မှုကြောင့် ရေသည် နေ့စဉ်ဆုံးဖြတ်ချက်များ၏ ဗဟိုအချက် ဖြစ်လာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-113",
@@ -4633,7 +4740,8 @@
     "answer": 0,
     "explanationMm": "ကဗျာအတွင်း 'I' ဟု ပြောနေသူသည် speaker ဖြစ်ပြီး ကဗျာရေးသူကိုယ်တိုင် ဖြစ်ကြောင်း အတည်မပြုနိုင်ပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-114",
@@ -4674,7 +4782,8 @@
     "answer": 1,
     "explanationMm": "အဖြေထင်ရှားနေသော မေးခွန်းဖြစ်ပြီး ပရိသတ်ကို မတရားမှုကို မြင်စေရန် စိန်ခေါ်နေခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-115",
@@ -4715,7 +4824,8 @@
     "answer": 2,
     "explanationMm": "အိမ်အခြေခံနှင့် နှိုင်းယှဉ်ခြင်းက အခြေခံစွမ်းရည်ကို အရင်တည်ဆောက်ရမည့် အကြောင်းရင်းကို ရှင်းပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-116",
@@ -4756,7 +4866,8 @@
     "answer": 3,
     "explanationMm": "'may' နှင့် 'many' ပါသောကြောင့် အဆိုသည် ကန့်သတ်ချက်ရှိပြီး အထောက်အထားနှင့် ကိုက်ညီရန် လွယ်ကူသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-117",
@@ -4797,7 +4908,8 @@
     "answer": 0,
     "explanationMm": "လက်မှတ်ဈေးကြီးကြောင်း လက်ခံအသိအမှတ်ပြုခြင်းသည် concession ဖြစ်ပြီး နောက်ဝါကျတွင် မိမိအဆိုကို ပြန်အလေးပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-118",
@@ -4838,7 +4950,8 @@
     "answer": 1,
     "explanationMm": "အရင်းအမြစ်နှစ်ခုလုံး၏ အချက်များကို ပေါင်းစပ်ပြီး ကောက်ချက်တစ်ခုသို့ ရောက်ရှိထားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-119",
@@ -4879,7 +4992,8 @@
     "answer": 2,
     "explanationMm": "တနင်္ဂနွေဖွင့်ခြင်းမှ အနားမရဘဲ အလုပ်လုပ်ရသည်အထိ အထောက်အထားမရှိဘဲ ဆက်တိုက်ဆင်ခြင်ထားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-120",
@@ -4920,7 +5034,8 @@
     "answer": 3,
     "explanationMm": "'should build' ပါသောကြောင့် လုပ်ဆောင်သင့်သောအရာကို အဆိုပြုသော policy claim ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-121",
@@ -4961,7 +5076,8 @@
     "answer": 0,
     "explanationMm": "လူ ၁၂ ယောက်တည်းနှင့် အားကစားရုံအဖွဲ့ဝင်များသာ ဖြစ်သောကြောင့် နမူနာသေးပြီး မြို့တစ်ခုလုံးကို ကိုယ်စားမပြုပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-122",
@@ -5043,7 +5159,8 @@
     "answer": 2,
     "explanationMm": "'furious' သည် ဒေါသအပြင်းထန်ဆုံးကို ပြသောစကားလုံး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-124",
@@ -5289,7 +5406,8 @@
     "answer": 0,
     "explanationMm": "smells သည် linking verb ဖြစ်သောကြောင့် နာမဝိသေသန 'wonderful' ကို သုံးရမည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-130",
@@ -5330,7 +5448,8 @@
     "answer": 1,
     "explanationMm": "-ing ပုံစံသည် ဝါကျ၏ subject နာမ်အဖြစ် အလုပ်လုပ်နေသောကြောင့် gerund ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-131",
@@ -5371,7 +5490,8 @@
     "answer": 2,
     "explanationMm": "'was built' သည် be + past participle ပုံစံဖြစ်ပြီး တံတားသည် လုပ်ဆောင်ချက်ကို ခံရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-132",
@@ -5412,7 +5532,8 @@
     "answer": 3,
     "explanationMm": "အမှန်ဖြစ်နိုင်သော အနာဂတ်အခြေအနေအတွက် 'If + present simple, will + verb' ပုံစံကို သုံးရမည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-133",
@@ -5453,7 +5574,8 @@
     "answer": 0,
     "explanationMm": "'suggest that' နောက်တွင် ကြိယာမူလပုံစံ 'go' ကို သုံးခြင်းသည် subjunctive ပုံစံ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-134",
@@ -5494,7 +5616,8 @@
     "answer": 1,
     "explanationMm": "'you' မှ 'one' သို့ အကြောင်းမဲ့ ပြောင်းသွားခြင်းသည် pronoun shift ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-135",
@@ -5535,7 +5658,8 @@
     "answer": 2,
     "explanationMm": "စာဖတ်သူမှာ သတင်းမဟုတ်သောကြောင့် အထူးပြုစကားစုသည် တွဲဖက်မှုမရှိဘဲ လွဲနေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-136",
@@ -5576,7 +5700,8 @@
     "answer": 3,
     "explanationMm": "ကြိယာသည် အနီးဆုံးနာမ်ဖြစ်သော workers (အများကိန်း) နှင့် ကိုက်ညီရသောကြောင့် were မှန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-137",
@@ -5617,7 +5742,8 @@
     "answer": 0,
     "explanationMm": "နာမ်ရှေ့ရှိ ပေါင်းစပ်နာမဝိသေသန 'well-known' တွင် hyphen လိုအပ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-138",
@@ -5699,7 +5825,8 @@
     "answer": 2,
     "explanationMm": "'a surgeon' သည် Dr. Lee ကို ရှင်းပြသော appositive ဖြစ်ပြီး ကော်မာနှစ်ခုကြားတွင် မှန်ကန်စွာ ထားရှိသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-140",
@@ -5740,7 +5867,8 @@
     "answer": 3,
     "explanationMm": "hour တွင် h အသံမထွက်ဘဲ သရအသံဖြင့် စသောကြောင့် 'an hour' မှန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-141",
@@ -5781,7 +5909,8 @@
     "answer": 0,
     "explanationMm": "အဓိပ္ပာယ်မပြောင်းဘဲ အတိုဆုံးနှင့် အရှင်းလင်းဆုံး ပြင်ဆင်ချက် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-142",
@@ -5822,7 +5951,8 @@
     "answer": 1,
     "explanationMm": "'First' ဟူသောစကားလုံးက အစီအစဉ်၏ ပထမအဆင့်ဖြစ်ကြောင်း ပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-143",
@@ -5863,7 +5993,8 @@
     "answer": 2,
     "explanationMm": "ဝါကျဖွဲ့စည်းပုံနှင့် စကားလုံးများ ပြောင်းလဲထားပြီး အဓိပ္ပာယ်ကို ထိန်းထားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-144",
@@ -5904,7 +6035,8 @@
     "answer": 3,
     "explanationMm": "အချက်ကို Source A မှ လာကြောင်း ရှင်းလင်းစွာ ဖော်ပြထားပြီး ကိုယ့်အမြင် မဟုတ်ပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-145",
@@ -5945,7 +6077,8 @@
     "answer": 0,
     "explanationMm": "စကားလုံးအတိအကျကို ပြလိုလျှင် တိုက်ရိုက်ကိုးကားချက်သည် အသင့်တော်ဆုံး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-146",
@@ -5986,7 +6119,8 @@
     "answer": 1,
     "explanationMm": "အလုပ်ရှင်သည် တရားဝင်ပရိသတ်ဖြစ်သောကြောင့် တရားဝင်ယဉ်ကျေးသောလေသံကို သုံးရမည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-147",
@@ -6027,7 +6161,8 @@
     "answer": 2,
     "explanationMm": "အရင်းအမြစ်နှစ်ခုလုံးမှ တိကျသောအထောက်အထားနှင့် ဆန်းစစ်ချက်ရှင်းပြချက်သည် အမှတ်ပေးစံနှုန်း၏ အဓိကအချက် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-148",
@@ -6068,7 +6203,8 @@
     "answer": 3,
     "explanationMm": "မှတ်သားထားပြီး ဆက်သွားခြင်းက အချိန်ကို ကာကွယ်ပြီး အခြားမေးခွန်းများ ဖြေနိုင်စေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-rla-lesson-149",
@@ -6109,7 +6245,8 @@
     "answer": 0,
     "explanationMm": "အမြန်ဖတ်ခြင်းက အဆိုတစ်ခုချင်းစီကို အမြန်ရှာတွေ့စေပြီး အချိန်ချွေတာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-rla-lesson-150",
@@ -6150,7 +6287,8 @@
     "answer": 1,
     "explanationMm": "အထောက်အထားကို ရှင်းပြချက်မရှိဘဲ စာရင်းပြုခြင်းသည် ဆန်းစစ်ချက်နည်းပါးခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-151",
@@ -6191,7 +6329,8 @@
     "answer": 0,
     "explanationMm": "အရှက်ကြီးသောအဆိုတော်သည် ကျရှုံးမှုနောက်တွင် သင်ယူပြီး ဦးဆောင်လာသောကြောင့် အတွင်းပြောင်းလဲမှု ရှိသည်။ ကျန်သူများမှာ မပြောင်းလဲကြပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-152",
@@ -6232,7 +6371,8 @@
     "answer": 1,
     "explanationMm": "အစ်ကိုသည် ရည်မှန်းချက်ကို တားဆီးခြင်းမဟုတ်ဘဲ ဆန့်ကျင်ဘက်စရိုက်ဖြင့် သူရဲကောင်း၏ စိတ်လောမှုကို ထင်ရှားစေသောကြောင့် foil ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-153",
@@ -6273,7 +6413,8 @@
     "answer": 2,
     "explanationMm": "အချိန်ကွာသော ဇာတ်လမ်းနှစ်ခုကို အလှည့်ကျပြပြီး theme တူညီနေသောကြောင့် parallel plot lines ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-rla-lesson-154",
@@ -6314,7 +6455,8 @@
     "answer": 3,
     "explanationMm": "ဖုံးကွယ်ခြင်း၊ ဝန်ခံခြင်းနှင့် ယုံကြည်မှုပြန်ရခြင်းဟူသော အစီအစဉ်က ရိုးသားမှုအကြောင်း theme ကို တဖြည်းဖြည်း ဖော်ပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-rla-lesson-155",
@@ -6355,7 +6497,8 @@
     "answer": 0,
     "explanationMm": "စာအိတ်ကို ထပ်ခါပြခြင်းက ရှောင်လွှဲမှုနှင့် မပြီးသေးသောကိစ္စကို ညွှန်ပြသောကြောင့် motif ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-156",
@@ -6396,7 +6539,8 @@
     "answer": 1,
     "explanationMm": "'hissed' သည် အသံကို၊ 'smell of garlic' သည် အနံ့ကို နိုးကြားစေသောကြောင့် sound and smell ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-157",
@@ -6437,7 +6581,8 @@
     "answer": 2,
     "explanationMm": "'creaked' နှင့် 'groaned' တို့သည် တံခါးအသံကို တုပထားသောကြောင့် onomatopoeia ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-158",
@@ -6478,7 +6623,8 @@
     "answer": 3,
     "explanationMm": "sky/high ကာရန်တူပြီး sea/free ကာရန်တူသောကြောင့် ABAB ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-159",
@@ -6519,7 +6665,8 @@
     "answer": 0,
     "explanationMm": "'living' နှင့် 'death' သည် ဆန့်ကျင်ဘက်စကားလုံးတွဲ ဖြစ်သောကြောင့် oxymoron ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-160",
@@ -6560,7 +6707,8 @@
     "answer": 1,
     "explanationMm": "'small adjustment' ဟူသောစကားက စျေးတက်မှုကို နူးညံ့သေးငယ်အောင် ဖော်ပြသောကြောင့် euphemism ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-161",
@@ -6601,7 +6749,8 @@
     "answer": 2,
     "explanationMm": "နားထောင်သူအလိုက် တရားဝင်ပုံစံနှင့် ရင်းနှီးပုံစံ ပြောင်းသုံးခြင်းသည် register ချိန်ညှိခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-162",
@@ -6642,7 +6791,8 @@
     "answer": 3,
     "explanationMm": "အချိန်ပိုနေပြီး ကြောက်နေသောလူနာကို စောင့်ပေးခြင်းသည် စေတနာထားမှုကို တိုက်ရိုက်အခိုင်မာဆုံး ထောက်ခံသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-163",
@@ -6683,7 +6833,8 @@
     "answer": 0,
     "explanationMm": "တစ်ကြိမ်နောက်ကျခြင်းမှ အမြဲမယုံကြည်ရပြီး ပိတ်တော့မည်ဟု ဆိုခြင်းသည် အထောက်အထားထက် အလွန်ချဲ့ထွင်ခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-164",
@@ -6724,7 +6875,8 @@
     "answer": 1,
     "explanationMm": "ပိုဒ်သုံးပိုဒ်စလုံးကို ခြုံငုံဖုံးလွှမ်းသောအဖြေမှာ ကျောင်းသားများ ပတ်ဝန်းကျင်တိုးတက်အောင် လုပ်ဆောင်နေခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-165",
@@ -6765,7 +6917,8 @@
     "answer": 2,
     "explanationMm": "စက်ဘီးများကို အမျိုးအစားခွဲ၍ ဖော်ပြထားသောကြောင့် classification ဖွဲ့စည်းပုံ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-166",
@@ -6806,7 +6959,8 @@
     "answer": 3,
     "explanationMm": "'No' လမ်းကြောင်းက လက်မှတ်ထိုးရန်အဆင့်သို့ ပြန်သွားသောကြောင့် လက်မှတ်မထိုးဘဲ ရှေ့ဆက်မရပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-rla-lesson-167",
@@ -6847,7 +7001,8 @@
     "answer": 0,
     "explanationMm": "အစားအစာမျှဝေရန်နှင့် အလုပ်ရှာရန် တိုက်တွန်းခြင်းသည် စီးပွားရေးအကျပ်အတည်းကာလကို ဖော်ပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-rla-lesson-168",
@@ -6888,7 +7043,8 @@
     "answer": 1,
     "explanationMm": "ကိုယ်တွေ့ခံစားချက်ကို ပထမပုဂ္ဂိုလ်ဖြင့် ဖော်ပြထားသောကြောင့် memoir ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-rla-lesson-169",
@@ -6929,7 +7085,8 @@
     "answer": 2,
     "explanationMm": "အဓိကဆုံးဖြတ်ချက်ကို မပြဘဲ ချန်ထားသောကြောင့် open ending ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-170",
@@ -6970,7 +7127,8 @@
     "answer": 3,
     "explanationMm": "ဖြစ်ရပ်တစ်ခုတည်းကို ရှုထောင့်နှစ်မျိုးမှ မြင်ရခြင်းသည် ပြောပြသူများစွာသုံးခြင်း၏ အဓိကအကျိုး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-171",
@@ -7011,7 +7169,8 @@
     "answer": 0,
     "explanationMm": "လေ့လာမှုကိန်းဂဏန်းကို အခြေခံထားသောကြောင့် logos ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-172",
@@ -7052,7 +7211,8 @@
     "answer": 1,
     "explanationMm": "ရေကြီးပြီးစအချိန်တွင် ပြဿနာသည် အရေးတကြီးခံစားရသောကြောင့် အချိန်ကိုက် kairos အားကောင်းသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-173",
@@ -7093,7 +7253,8 @@
     "answer": 2,
     "explanationMm": "စျေးအကြီးဆုံးဖြစ်ခြင်းမှ အကောင်းဆုံးဟု ကောက်ချက်ချရန် စျေးနှုန်းက အရည်အသွေးကို အမြဲပြသည်ဟု ယူဆရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-174",
@@ -7134,7 +7295,8 @@
     "answer": 3,
     "explanationMm": "လွတ်လပ်သောအဖွဲ့များ၏ ပြန်လည်စစ်ဆေးမှုသည် စစ်ဆေးမှုအထောက်အထားကိုယ်တိုင်ကို ခိုင်မာစေသောကြောင့် backing ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-175",
@@ -7175,7 +7337,8 @@
     "answer": 0,
     "explanationMm": "ကုန်ကျစရိတ်များသည်ကို လက်ခံပြီး ရေရှည်ချွေတာမှုက ကျော်လွန်ကြောင်း ပြသောကြောင့် concede and outweigh ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-176",
@@ -7216,7 +7379,8 @@
     "answer": 1,
     "explanationMm": "ရောင်းသူက ကိုယ်တိုင်သက်သေမပြဘဲ ဆန့်ကျင်ဘက်ကို သက်သေပြခိုင်းသောကြောင့် burden of proof ကို လွှဲပြောင်းထားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-177",
@@ -7257,7 +7421,8 @@
     "answer": 2,
     "explanationMm": "အာဟာရသုတေသီအဖွဲ့၏ လေ့လာမှုရလဒ်သည် နယ်ပယ်ကိုက်ညီသော ကျွမ်းကျင်မှုအထောက်အထား ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-178",
@@ -7298,7 +7463,8 @@
     "answer": 3,
     "explanationMm": "လူသန်းပေါင်းများစွာ သောက်နေသည်ဟူသော အရေအတွက်ဖြင့် ဆွဲဆောင်သောကြောင့် bandwagon ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-179",
@@ -7339,7 +7505,8 @@
     "answer": 0,
     "explanationMm": "ကိုယ့်နောက်ကျမှုမေးခွန်းကို မဖြေဘဲ အခြားဌာနအကြောင်း လွှဲပြောသောကြောင့် whataboutism ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-180",
@@ -7380,7 +7547,8 @@
     "answer": 1,
     "explanationMm": "တက်သောလများကိုသာ ရွေးပြပြီး ကျသောလများကို ဖုံးထားသောကြောင့် cherry-picking ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-181",
@@ -7421,7 +7589,8 @@
     "answer": 2,
     "explanationMm": "အပူချိန်ဟူသော တတိယအချက်က နှစ်ခုလုံးကို တက်စေသောကြောင့် ဆက်စပ်မှုသည် အကြောင်းရင်း မဟုတ်ပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-rla-lesson-182",
@@ -7462,7 +7631,8 @@
     "answer": 3,
     "explanationMm": "ပိုင်ရှင်၏လစာကြီးဟူသော outlier က mean ကို ပုံမှန်လစာထက် အများကြီး ဆွဲတင်ထားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-rla-lesson-183",
@@ -7503,7 +7673,8 @@
     "answer": 0,
     "explanationMm": "'sensible' နှင့် 'wasteful' ဟူသော ဘက်လိုက်စကားလုံးများက ဖြေဆိုသူကို အဖြေတစ်ခုဆီ တွန်းပို့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-184",
@@ -7544,7 +7715,8 @@
     "answer": 1,
     "explanationMm": "ဝင်ရိုးကို ၉၀ မှ စထားသောကြောင့် သေးငယ်သောကွာခြားချက်ကို ကြီးမားသကဲ့သို့ ပြထားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-185",
@@ -7585,7 +7757,8 @@
     "answer": 2,
     "explanationMm": "အစီအစဉ်အသေးစိတ်မပါဘဲ ကောင်းသောစကားလုံးများဖြင့်သာ ဆွဲဆောင်သောကြောင့် glittering generalities ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-186",
@@ -7626,7 +7799,8 @@
     "answer": 3,
     "explanationMm": "မဲရလဒ်အချက်အလက်ကို ဘက်လိုက်စကားလုံးမပါဘဲ ဖော်ပြထားသောကြောင့် ကြားနေသတင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-187",
@@ -7667,7 +7841,8 @@
     "answer": 0,
     "explanationMm": "ငွေကြေးအရင်းအမြစ်မပြသောကြောင့် ကုန်ကျစရိတ်နှင့် ဖြစ်နိုင်ခြေကို မဖြေရှင်းထားပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-188",
@@ -7708,7 +7883,8 @@
     "answer": 1,
     "explanationMm": "ဆန့်ကျင်ဘက်၏ စိုးရိမ်မှုကို မျှတပြီး အခိုင်မာဆုံးပုံစံဖြင့် ဖော်ပြထားသောကြောင့် steelman ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-189",
@@ -7995,7 +8171,8 @@
     "answer": 0,
     "explanationMm": "'make a mistake' သည် ပုံသေတွဲဖြစ်ပြီး homework နှင့် do၊ decision နှင့် make တွဲရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-196",
@@ -8118,7 +8295,8 @@
     "answer": 3,
     "explanationMm": "'Use this door' သည် ရိုးရှင်းပြီး လူတိုင်းနားလည်သောကြောင့် plain language ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-199",
@@ -8241,7 +8419,8 @@
     "answer": 2,
     "explanationMm": "'What he said' သည် subject noun clause ဖြစ်ပြီး ဝါကျဖွဲ့စည်းပုံ မှန်ကန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-202",
@@ -8282,7 +8461,8 @@
     "answer": 3,
     "explanationMm": "Who-clause သည် အပိုအချက်ဖြစ်သောကြောင့် ကော်မာနှစ်ခုကြားတွင် ထားရမည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-203",
@@ -8323,7 +8503,8 @@
     "answer": 0,
     "explanationMm": "အစပိုင်း although-clause နောက်တွင် ကော်မာထည့်ထားသောဝါကျသာ မှန်ကန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-204",
@@ -8364,7 +8545,8 @@
     "answer": 1,
     "explanationMm": "လမ်းလျှောက်သူမှာ I ဖြစ်သောကြောင့် subject နှင့် ကိုက်ညီသောဝါကျသာ မှန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-205",
@@ -8405,7 +8587,8 @@
     "answer": 2,
     "explanationMm": "'Her heart beating fast' တွင် ကိုယ်ပိုင် noun နှင့် participle ပါသောကြောင့် absolute phrase ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-206",
@@ -8446,7 +8629,8 @@
     "answer": 3,
     "explanationMm": "Reading သည် ဝါကျ၏ subject နေရာတွင် နာမ်အဖြစ် လုပ်ဆောင်သောကြောင့် gerund ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-207",
@@ -8487,7 +8671,8 @@
     "answer": 0,
     "explanationMm": "Enjoy နောက်တွင် gerund သုံးရသောကြောင့် 'enjoy swimming' သာ မှန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-208",
@@ -8528,7 +8713,8 @@
     "answer": 1,
     "explanationMm": "Should သည် အကြံပြုချက်ကို ပြပြီး must ပါသောဝါကျများမှာ ပြင်းထန်သောတာဝန် သို့မဟုတ် တားမြစ်ချက် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-209",
@@ -8569,7 +8755,8 @@
     "answer": 2,
     "explanationMm": "Has been + -ing ပုံစံနှင့် since + စတင်ချိန်ကို မှန်ကန်စွာ သုံးထားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "grammar-timeline"
   },
   {
    "id": "ged-rla-lesson-210",
@@ -8610,7 +8797,8 @@
     "answer": 3,
     "explanationMm": "တိမ်မည်းဟူသော လက်ရှိအထောက်အထားအပေါ် အခြေခံသောခန့်မှန်းချက်အတွက် going to သင့်တော်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "grammar-timeline"
   },
   {
    "id": "ged-rla-lesson-211",
@@ -8651,7 +8839,8 @@
     "answer": 0,
     "explanationMm": "Will သည် would ဖြစ်ပြီး tomorrow သည် the next day ဖြစ်သွားသောဝါကျသာ မှန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "grammar-timeline"
   },
   {
    "id": "ged-rla-lesson-212",
@@ -8692,7 +8881,8 @@
     "answer": 1,
     "explanationMm": "Embedded question တွင် 'the station is' ဟူသော ဝါကျအစီအစဉ်သာ မှန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-213",
@@ -8733,7 +8923,8 @@
     "answer": 2,
     "explanationMm": "Heavy ၏ comparative မှာ heavier ဖြစ်ပြီး more ထပ်ထည့်ရန် မလိုပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-214",
@@ -8774,7 +8965,8 @@
     "answer": 3,
     "explanationMm": "Information သည် ရေတွက်မရသောနာမ်ဖြစ်သောကြောင့် much သုံးရမည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-215",
@@ -8815,7 +9007,8 @@
     "answer": 0,
     "explanationMm": "ရက်အတွက် on Monday၊ လအတွက် in June သုံးရမည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-216",
@@ -8856,7 +9049,8 @@
     "answer": 1,
     "explanationMm": "ဝါကျနှစ်ခုကြားတွင် semicolon ထားပြီး however နောက် ကော်မာထည့်သောပုံစံသာ မှန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-217",
@@ -8897,7 +9091,8 @@
     "answer": 2,
     "explanationMm": "-ing ပုံစံသုံးခုလုံး တူညီသောဝါကျတွင် အပြိုင်ဖွဲ့စည်းပုံ မှန်ကန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-218",
@@ -8938,7 +9133,8 @@
     "answer": 3,
     "explanationMm": "It သည် cup ကို ရှင်းလင်းစွာ ရည်ညွှန်းသောဝါကျသာ မှုန်ဝါးမှုမရှိပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-219",
@@ -8979,7 +9175,8 @@
     "answer": 0,
     "explanationMm": "အဓိက subject မှာ box (အနည်းကိန်း) ဖြစ်သောကြောင့် is သုံးရမည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-220",
@@ -9020,7 +9217,8 @@
     "answer": 1,
     "explanationMm": "Students နှင့် their ကိုက်ညီသောဝါကျတွင်သာ ပုဂ္ဂိုလ်ကိုက်ညီမှု ရှိသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "grammar-timeline"
   },
   {
    "id": "ged-rla-lesson-221",
@@ -9061,7 +9259,8 @@
     "answer": 2,
     "explanationMm": "တိကျသောစာရင်းအင်းအချက်က ပြဿနာကို ချက်ချင်းဖော်ပြပြီး စာဖတ်သူကို ဆွဲဆောင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-222",
@@ -9102,7 +9301,8 @@
     "answer": 3,
     "explanationMm": "အဆိုနှင့်အတူ အချက်သုံးခုကို ကြိုတင်ဖော်ပြထားသောကြောင့် roadmap thesis ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-223",
@@ -9143,7 +9343,8 @@
     "answer": 0,
     "explanationMm": "ဆန့်ကျင်ဘက်အချက်ပြီးနောက် ကိုယ့်အဆို ပိုခိုင်မာကြောင်း ချေပမှုဖြင့် လိုက်ရမည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-224",
@@ -9184,7 +9385,8 @@
     "answer": 1,
     "explanationMm": "ကိုးကားချက်ကို အဆိုနှင့် ချိတ်ဆက်ရှင်းပြချက်မပါသောကြောင့် အထောက်အထားတင်ပြပုံ မပြည့်စုံပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-225",
@@ -9225,7 +9427,8 @@
     "answer": 2,
     "explanationMm": "ဘတ်ဂျက်ဆုံးဖြတ်သူများအတွက် အရင်းအမြစ်ဖော်ပြထားသော ကျယ်ပြန့်စစ်တမ်းအချက်အလက်က အခိုင်မာဆုံး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-226",
@@ -9266,7 +9469,8 @@
     "answer": 3,
     "explanationMm": "အကြောင်းရင်းအားလုံးကို အရင်ဖော်ပြပြီး ရလဒ်များကို နောက်မှဖော်ပြသောကြောင့် block structure ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-227",
@@ -9307,7 +9511,8 @@
     "answer": 0,
     "explanationMm": "အချက်တစ်ခုချင်းစီအောက်တွင် ဖုန်းနှစ်လုံးလုံးကို ယှဉ်ပြထားသောကြောင့် point-by-point ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-228",
@@ -9348,7 +9553,8 @@
     "answer": 1,
     "explanationMm": "ပမာဏနှင့် အချိန်အတိအကျ ပါသောညွှန်ကြားချက်သည် အရှင်းလင်းဆုံး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-rla-lesson-229",
@@ -9389,7 +9595,8 @@
     "answer": 2,
     "explanationMm": "ဆယ်နှစ်ကာလကို စာကြောင်းတစ်ကြောင်းဖြင့် ချုံ့ဖော်ပြထားသောကြောင့် summary ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-230",
@@ -9430,7 +9637,8 @@
     "answer": 3,
     "explanationMm": "ဆူညံသောအသေးစိတ်များက ငြိမ်းချမ်းမှုဟူသော အဓိကခံစားချက်နှင့် ဆန့်ကျင်နေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-231",
@@ -9471,7 +9679,8 @@
     "answer": 0,
     "explanationMm": "အကြောင်းအရာနှင့် အချိန်အတိအကျ ပါသောခေါင်းစဉ်သည် အကောင်းဆုံး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-232",
@@ -9512,7 +9721,8 @@
     "answer": 1,
     "explanationMm": "ကြီးမားသောဖွဲ့စည်းပုံပြင်ဆင်မှုကို အရင်လုပ်လျှင် ဖယ်ရှားရမည့်အပိုင်း၏ အသေးစိတ်ပြင်ဆင်မှု အချိန်ဖြုန်းခြင်း မဖြစ်ပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-233",
@@ -9553,7 +9763,8 @@
     "answer": 2,
     "explanationMm": "When-clause ဖြင့် ပေါင်းစပ်ခြင်းက အချိန်ဆက်စပ်မှုကို ရှင်းလင်းစွာ ပြပြီး သတ်ပုံလည်း မှန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-234",
@@ -9594,7 +9805,8 @@
     "answer": 3,
     "explanationMm": "ကုန်ကျစရိတ်အချက်ကို ရည်ညွှန်းပြီး လုံခြုံရေးအချက်အသစ်ကို မိတ်ဆက်သောကြောင့် bridge sentence ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-235",
@@ -9635,7 +9847,8 @@
     "answer": 0,
     "explanationMm": "အဓိပ္ပာယ်စီးဆင်းမှုမှ ခွဲထုတ်၍ စာလုံးပုံစံကိုသာ အာရုံစိုက်နိုင်သောကြောင့် စာလုံးပေါင်းအမှား ရှာရန် ကောင်းသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-rla-lesson-236",
@@ -9676,7 +9889,8 @@
     "answer": 1,
     "explanationMm": "ညွှန်ကြားချက်က အရင်းအမြစ်နှစ်ခု၏ အထောက်အထားကို နှိုင်းယှဉ်ဆုံးဖြတ်ရန် တောင်းဆိုသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-237",
@@ -9717,7 +9931,8 @@
     "answer": 2,
     "explanationMm": "ဇယားက အဆိုနှင့် အထောက်အထားနှိုင်းယှဉ်မှုကို မြင်သာစေပြီး အစီအစဉ်ချရန် ကူညီသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-238",
@@ -9758,7 +9973,8 @@
     "answer": 3,
     "explanationMm": "ဆန့်ကျင်ဘက်အားသာချက်ကို အသိအမှတ်ပြုပြီး ခြုံငုံဆုံးဖြတ်ချက်ပေးသော qualified thesis သည် အကောင်းဆုံး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-239",
@@ -9799,7 +10015,8 @@
     "answer": 0,
     "explanationMm": "အချက်တစ်ခုချင်းစီ၌ နှစ်ဖက်လုံးကို ယှဉ်တွဲဆန်းစစ်ထားသောကြောင့် point-by-point ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-240",
@@ -9840,7 +10057,8 @@
     "answer": 1,
     "explanationMm": "Undermines သည် ဆန့်ကျင်ဘက်အဆိုကို အားနည်းစေခြင်းကို တိကျစွာ ဖော်ပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-241",
@@ -9881,7 +10099,8 @@
     "answer": 2,
     "explanationMm": "အပိုင်းငယ်ကိုးကားချက်ကို ကိုယ့်ဝါကျအတွင်း ထည့်ပြီး အထောက်အထားနှင့် ချိတ်ထားသောကြောင့် အကောင်းဆုံး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-242",
@@ -9922,7 +10141,8 @@
     "answer": 3,
     "explanationMm": "အရင်းအမြစ်ကို ရှင်းလင်းစွာ ဖော်ပြပြီး ကိန်းဂဏန်းတိကျသောဝါကျသာ မှန်ကန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-243",
@@ -9963,7 +10183,8 @@
     "answer": 0,
     "explanationMm": "အားနည်းချက်အမျိုးအစားနှင့် သက်ရောက်မှုကို တိကျစွာ ဖော်ပြထားသောကြောင့် အကောင်းဆုံး ဝေဖန်မှု ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-244",
@@ -10004,7 +10225,8 @@
     "answer": 1,
     "explanationMm": "နမူနာကြီးမားပြီး နည်းလမ်းဖော်ပြထားသောစစ်တမ်းအချက်အလက်သည် အခိုင်မာဆုံး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-rla-lesson-245",
@@ -10045,7 +10267,8 @@
     "answer": 2,
     "explanationMm": "လက်ခံခြင်း၊ ကန့်သတ်ချက်ပြခြင်းနှင့် ကျော်လွန်ကြောင်းပြခြင်း အဆင့်သုံးဆင့်လုံး ပါဝင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "paragraph-structure"
   },
   {
    "id": "ged-rla-lesson-246",
@@ -10086,7 +10309,8 @@
     "answer": 3,
     "explanationMm": "Thesis ကို နိဒါန်းနောက်ဆုံးစာကြောင်းတွင် ထားခြင်းက စာဖတ်သူကို လမ်းပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-247",
@@ -10127,7 +10351,8 @@
     "answer": 0,
     "explanationMm": "ဆုံးဖြတ်ချက်နှင့် အကြောင်းရင်းအကျဉ်းချုပ်ကို ဖော်ပြသောဝါကျသည် နိဂုံးအတွက် သင့်တော်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-248",
@@ -10168,7 +10393,8 @@
     "answer": 1,
     "explanationMm": "ဝါကျဖွဲ့စည်းပုံအမှားများက အမှတ်အများဆုံး သက်ရောက်သောကြောင့် ဦးစားပေးစစ်ဆေးရမည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "sentence-tree"
   },
   {
    "id": "ged-rla-lesson-249",
@@ -10209,7 +10435,8 @@
     "answer": 2,
     "explanationMm": "စာပိုဒ်အစီအစဉ်ရှုပ်ထွေးခြင်းသည် ဖွဲ့စည်းပုံနှင့် စီးဆင်းမှုအချက်၏ အားနည်းချက် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "essay-structure"
   },
   {
    "id": "ged-rla-lesson-250",
@@ -10250,7 +10477,8 @@
     "answer": 3,
     "explanationMm": "အဖြစ်အများဆုံးအမှားဖြစ်သော ရှင်းပြချက်ပျောက်မှုကို တိုက်ရိုက်ပစ်မှတ်ထားခြင်းက အထိရောက်ဆုံး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   }
  ]
 }
