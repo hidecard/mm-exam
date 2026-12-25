@@ -42,7 +42,17 @@
     "explanationMm": "v = u + at = 5 + 2×6 = 5 + 12 = 17 m/s ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "velocity-time",
+    "titleMm": "ရွေ့လျားမှု ညီမျှခြင်းများ",
+    "titleEn": "Equations of Motion",
+    "labels": [
+     "t (s)",
+     "v (m/s)",
+     "v = u + at",
+     "area = displacement s"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-02",
@@ -84,7 +94,20 @@
     "explanationMm": "p = mv = 5×4 = 20 kg·m/s ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Momentum နှင့် စွမ်းအင်",
+    "titleEn": "Momentum and Energy",
+    "labels": [
+     "x",
+     "y",
+     "momentum p = mv",
+     "Momentum ဆိုတာ ဘာလဲ"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-03",
@@ -126,7 +149,16 @@
     "explanationMm": "v = fλ = 25×4 = 100 m/s ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "လှိုင်းညီမျှခြင်းနှင့် အသံ",
+    "titleEn": "Wave Equation and Sound",
+    "labels": [
+     "Wave Equation and Sound",
+     "v = fλ နှင့် f = 1/T ကို အမြဲ…",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-04",
@@ -168,7 +200,16 @@
     "explanationMm": "P = 1/f = 1/0.5 = 2 dioptres ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "မှန်ဘီလူးနှင့် အလင်းယိုင်ခြင်း",
+    "titleEn": "Lenses and Refraction",
+    "labels": [
+     "Lenses and Refraction",
+     "n = c/v",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-05",
@@ -210,7 +251,16 @@
     "explanationMm": "I = V/R = 10/5 = 2 A ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Ohm နိယာမနှင့် circuit များ",
+    "titleEn": "Ohm Law and Circuits",
+    "labels": [
+     "Ohm Law and Circuits",
+     "V = IR",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-06",
@@ -252,7 +302,16 @@
     "explanationMm": "E = Pt = 1.5×2 = 3 kWh ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "လျှပ်စစ်စွမ်းအင်နှင့် လုံခြုံရေး",
+    "titleEn": "Electrical Energy and Safety",
+    "labels": [
+     "Electrical Energy and Safety",
+     "P = VI",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-07",
@@ -294,7 +353,16 @@
     "explanationMm": "6 ရက်မှာ half-life 3 ကြိမ် ဖြစ်လို့ 40 → 20 → 10 → 5 g ကျန်ပါတယ်။"
    },
    "free": true,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "ရေဒီယိုသတ္တိကြွနှင့် half-life",
+    "titleEn": "Radioactivity and Half-Life",
+    "labels": [
+     "Radioactivity and Half-Life",
+     "Radiation အမျိုးအစားများ",
+     "Half-life အဓိပ္ပာယ်"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-08",
@@ -336,7 +404,16 @@
     "explanationMm": "E = hf = 6.6×10⁻³⁴×1.0×10¹⁵ = 6.6×10⁻¹⁹ J ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Photon နှင့် photoelectric effect",
+    "titleEn": "Photons and the Photoelectric Effect",
+    "labels": [
+     "Photons and the Photoelectr…",
+     "အလင်းရဲ့ photon သဘော",
+     "Photoelectric effect (အလင်းလျှပ်စ…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-09",
@@ -378,7 +455,17 @@
     "explanationMm": "Q = mcΔT = 1×4200×2 = 8400 J ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Specific heat နှင့် latent heat",
+    "titleEn": "Specific Heat and Latent Heat",
+    "labels": [
+     "Specific heat capacity (တိကျအပူခံ…",
+     "Latent heat (ငုပ်အပူ)",
+     "စွမ်းအင် တွက်ချက်မှု အဆင့်များ",
+     "Q = mcΔT (အပူချိန် ပြောင်းလဲမှု)"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-10",
@@ -420,7 +507,20 @@
     "explanationMm": "p₁V₁ = p₂V₂ ဖြစ်လို့ V₂ = 100×8/200 = 4 litres ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Gas နိယာမများ",
+    "titleEn": "Gas Laws",
+    "labels": [
+     "x",
+     "y",
+     "Gas Laws",
+     "အမှုန်သဘောတရား"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-11",
@@ -462,7 +562,17 @@
     "answer": 2,
     "explanationMm": "mega = 10⁶ ဖြစ်လို့ 4.2 MW = 4.2 × 10⁶ W ဖြစ်ပါတယ်။"
    },
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "SI unit နှင့် prefix များ",
+    "titleEn": "SI Units and Prefixes",
+    "labels": [
+     "SI Units and Prefixes"
+    ],
+    "values": [
+     -1
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-12",
@@ -504,7 +614,23 @@
     "answer": 0,
     "explanationMm": "တတိယဂဏန်း 4 နောက်မှ 1 သည် 5 ထက် ငယ်လို့ 3.14 ဖြစ်ပါတယ်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Significant figure နှင့် အနီးစပ်ဆုံး ယူခြင်း",
+    "titleEn": "Significant Figures and Rounding",
+    "labels": [
+     "Significant Figures and…",
+     "A",
+     "B",
+     "C"
+    ],
+    "values": [
+     59,
+     88,
+     63,
+     87
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-13",
@@ -546,7 +672,23 @@
     "answer": 3,
     "explanationMm": "(1 ÷ 50) × 100% = 2% ဖြစ်ပါတယ်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Uncertainty နှင့် ရာခိုင်နှုန်း အမှား",
+    "titleEn": "Uncertainty and Percentage Error",
+    "labels": [
+     "Uncertainty and Percent…",
+     "A",
+     "B",
+     "C"
+    ],
+    "values": [
+     64,
+     66,
+     56,
+     62
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-14",
@@ -588,7 +730,15 @@
     "answer": 1,
     "explanationMm": "R = √(6² + 8²) = √100 = 10 N ဖြစ်ပါတယ်။"
    },
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "Scalar၊ vector နှင့် resultant",
+    "titleEn": "Scalars Vectors and Resultants",
+    "labels": [
+     "Scalars Vectors and Resulta…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-15",
@@ -630,7 +780,15 @@
     "answer": 1,
     "explanationMm": "20 cos 30° = 20 × 0.866 = 17.3 N ဖြစ်ပါတယ်။"
    },
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "Vector ကို component များ ခွဲခြင်း",
+    "titleEn": "Resolving Vectors into Components",
+    "labels": [
+     "component = F cos θ ဖြစ်ပါတယ်",
+     "Resolving Vectors into Comp…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-16",
@@ -672,7 +830,20 @@
     "answer": 3,
     "explanationMm": "gradient = 20 ÷ 5 = 4 m/s² ဖြစ်ပါတယ်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Graph ၏ gradient နှင့် area",
+    "titleEn": "Graphs Gradient and Area in Physics",
+    "labels": [
+     "x",
+     "y",
+     "y = mx + c",
+     "slope m"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-17",
@@ -714,7 +885,17 @@
     "answer": 0,
     "explanationMm": "area = ½ × (4 + 8) × 6 = 36 m ဖြစ်ပါတယ်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "velocity-time",
+    "titleMm": "Displacement နှင့် velocity–time graph များ",
+    "titleEn": "Displacement and Velocity Time Graphs",
+    "labels": [
+     "t (s)",
+     "v (m/s)",
+     "time gradient = velocity",
+     "area = displacement s"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-18",
@@ -756,7 +937,17 @@
     "answer": 2,
     "explanationMm": "v² = 2gs = 2 × 10 × 20 = 400၊ ထို့ကြောင့် v = 20 m/s ဖြစ်ပါတယ်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "velocity-time",
+    "titleMm": "Free fall နှင့် g တိုင်းတာခြင်း",
+    "titleEn": "Free Fall and Measuring g",
+    "labels": [
+     "t (s)",
+     "v (m/s)",
+     "s = ½gt²",
+     "area = displacement s"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-19",
@@ -798,7 +989,17 @@
     "answer": 2,
     "explanationMm": "t = √(2 × 20 ÷ 10) = 2 s၊ range = 15 × 2 = 30 m ဖြစ်ပါတယ်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "velocity-time",
+    "titleMm": "အလျားလိုက် ပစ်လွှတ်သော projectile",
+    "titleEn": "Projectile Motion Horizontal Launch",
+    "labels": [
+     "t (s)",
+     "v (m/s)",
+     "range = u × t ဖြစ်ပါတယ်",
+     "area = displacement s"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-20",
@@ -840,7 +1041,17 @@
     "answer": 0,
     "explanationMm": "ဒေါင်လိုက် component = 5 m/s၊ အမြင့်ဆုံး = 5² ÷ (2 × 10) = 1.25 m ဖြစ်ပါတယ်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "velocity-time",
+    "titleMm": "Projectile ၏ range နှင့် အမြင့်ဆုံး အမြင့်",
+    "titleEn": "Projectile Range and Maximum Height",
+    "labels": [
+     "t (s)",
+     "v (m/s)",
+     "velocity = 0",
+     "area = displacement s"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-21",
@@ -882,7 +1093,19 @@
     "answer": 3,
     "explanationMm": "a = F ÷ m = 10 ÷ 2 = 5 m/s² ဖြစ်ပါတယ်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Newton နိယာမများကို system များတွင် သုံးခြင်း",
+    "titleEn": "Newton Laws in Connected Systems",
+    "labels": [
+     "x",
+     "y",
+     "F = ma တွင် F က net force ဖြစ…"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-22",
@@ -924,7 +1147,19 @@
     "answer": 1,
     "explanationMm": "N = m(g + a) = 3 × 12 = 36 N ဖြစ်ပါတယ်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Normal reaction နှင့် ဓာတ်လှေကား",
+    "titleEn": "Normal Reaction and Lifts",
+    "labels": [
+     "x",
+     "y",
+     "N = 0 ဖြစ်ပါတယ်"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-23",
@@ -966,7 +1201,19 @@
     "answer": 1,
     "explanationMm": "အများဆုံး friction = 0.3 × 100 = 30 N ဖြစ်ပါတယ်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Static နှင့် kinetic friction",
+    "titleEn": "Static and Kinetic Friction",
+    "labels": [
+     "x",
+     "y",
+     "Static and Kinetic Friction"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-24",
@@ -1008,7 +1255,15 @@
     "answer": 3,
     "explanationMm": "mg sin θ = 4 × 10 × 0.5 = 20 N ဖြစ်ပါတယ်။"
    },
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "စောင်းမျက်နှာပြင် ပြဿနာများ",
+    "titleEn": "Inclined Planes",
+    "labels": [
+     "component = mg sin θ",
+     "Inclined Planes"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-25",
@@ -1050,7 +1305,19 @@
     "answer": 0,
     "explanationMm": "a = (5 − 3) × 10 ÷ (5 + 3) = 20 ÷ 8 = 2.5 m/s² ဖြစ်ပါတယ်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ကြိုးများနှင့် pulley များတွင် tension",
+    "titleEn": "Tension in Strings and Pulleys",
+    "labels": [
+     "x",
+     "y",
+     "Tension in Strings and Pull…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-26",
@@ -1092,7 +1359,19 @@
     "answer": 2,
     "explanationMm": "impulse = 20 × 0.5 = 10 N·s၊ Δv = 10 ÷ 2 = 5 m/s ဖြစ်ပါတယ်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Impulse နှင့် force–time graph",
+    "titleEn": "Impulse and Force Time Graphs",
+    "labels": [
+     "x",
+     "y",
+     "impulse = FΔt = Δp ဖြစ်ပါတယ်"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-27",
@@ -1134,7 +1413,19 @@
     "answer": 2,
     "explanationMm": "momentum = 4 kg·m/s၊ mass စုစုပေါင်း 2 kg၊ v = 4 ÷ 2 = 2 m/s ဖြစ်ပါတယ်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Elastic နှင့် inelastic တိုက်မိမှုများ",
+    "titleEn": "Elastic and Inelastic Collisions",
+    "labels": [
+     "time",
+     "rate",
+     "Elastic and Inelastic Col…"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-28",
@@ -1176,7 +1467,19 @@
     "answer": 0,
     "explanationMm": "W = F × s = 20 × 5 = 100 J ဖြစ်ပါတယ်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အလုပ်၊ power နှင့် efficiency",
+    "titleEn": "Work Power and Efficiency",
+    "labels": [
+     "x",
+     "y",
+     "W = Fs"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-29",
@@ -1218,7 +1521,19 @@
     "answer": 3,
     "explanationMm": "v = √(2gh) = √(2 × 10 × 20) = √400 = 20 m/s ဖြစ်ပါတယ်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ကျဆင်းသော အရာဝတ္ထုများ၏ စွမ်းအင်ပြောင်းလဲမှု",
+    "titleEn": "Energy Transfer Falling Objects",
+    "labels": [
+     "x",
+     "y",
+     "mgh = ½mv² ဖြစ်ပါတယ်"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-30",
@@ -1260,7 +1575,17 @@
     "answer": 1,
     "explanationMm": "F = kx = 100 × 0.2 = 20 N ဖြစ်ပါတယ်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "force-extension",
+    "titleMm": "Hooke နိယာမနှင့် elastic potential energy",
+    "titleEn": "Hooke Law and Elastic Potential Energy",
+    "labels": [
+     "x (m)",
+     "F (N)",
+     "F = kx",
+     "elastic limit"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-31",
@@ -1302,7 +1627,16 @@
     "answer": 1,
     "explanationMm": "a = v² ÷ r = 36 ÷ 3 = 12 m/s² ဖြစ်ပါတယ်။"
    },
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "တူညီသော စက်ဝိုင်းရွေ့လျားမှု",
+    "titleEn": "Uniform Circular Motion",
+    "labels": [
+     "r",
+     "a = v² ÷ r",
+     "Uniform Circular Motion"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-32",
@@ -1344,7 +1678,16 @@
     "answer": 3,
     "explanationMm": "F = mv² ÷ r = 2 × 16 ÷ 2 = 16 N ဖြစ်ပါတယ်။"
    },
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "Centripetal force အသုံးချမှုများ",
+    "titleEn": "Centripetal Force Applications",
+    "labels": [
+     "r",
+     "F = mv² ÷ r ဖြစ်ပါတယ်",
+     "Centripetal Force Applicati…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-33",
@@ -1386,7 +1729,16 @@
     "answer": 0,
     "explanationMm": "ω = 2πf = 2 × 3.14 × 5 = 31.4 rad/s ဖြစ်ပါတယ်။"
    },
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "Angular velocity နှင့် period",
+    "titleEn": "Angular Velocity and Period",
+    "labels": [
+     "r",
+     "f = 2π ÷ T ဖြစ်ပါတယ်",
+     "Angular Velocity and Period"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-34",
@@ -1428,7 +1780,16 @@
     "answer": 2,
     "explanationMm": "အချိုးက 2 ÷ 2² = 2 ÷ 4 = ½ ဖြစ်လို့ အား တစ်ဝက် ဖြစ်သွားပါတယ်။"
    },
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "Newton ၏ ဆွဲငင်အား နိယာမ",
+    "titleEn": "Newton Law of Gravitation",
+    "labels": [
+     "r",
+     "G = 6.67 × 10⁻¹¹ N·m²/kg² ဖြစ…",
+     "Newton Law of Gravitation"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-35",
@@ -1470,7 +1831,16 @@
     "answer": 2,
     "explanationMm": "g က mass နှင့် အချိုးကျလို့ 2 × 9.8 = 19.6 m/s² ဖြစ်ပါတယ်။"
    },
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "Gravitational field strength",
+    "titleEn": "Gravitational Field Strength",
+    "labels": [
+     "r",
+     "g = GM ÷ r² ဖြစ်ပါတယ်",
+     "Gravitational Field Strength"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-36",
@@ -1512,7 +1882,15 @@
     "answer": 0,
     "explanationMm": "v ∝ 1 ÷ √r ဖြစ်လို့ √4 = 2၊ speed တစ်ဝက် ဖြစ်သွားပါတယ်။"
    },
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "ပတ်လမ်း speed နှင့် period",
+    "titleEn": "Orbital Speed and Period",
+    "labels": [
+     "Orbital Speed and Period",
+     "orbit"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-37",
@@ -1554,7 +1932,15 @@
     "answer": 3,
     "explanationMm": "အီကွေတာအပေါ်တွင် ၂၄ နာရီ period ဖြင့် ပတ်မှ မြေပြင်နှင့် တူညီစွာ ရွေ့နိုင်ပါတယ်။"
    },
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "Geostationary satellite များ",
+    "titleEn": "Geostationary Satellites",
+    "labels": [
+     "Geostationary Satellites",
+     "orbit"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-38",
@@ -1596,7 +1982,16 @@
     "answer": 1,
     "explanationMm": "√2 × 7.9 ≈ 11.2 km/s ဖြစ်ပါတယ်။"
    },
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "Escape velocity",
+    "titleEn": "Escape Velocity",
+    "labels": [
+     "r",
+     "escape = √(2GM ÷ r) ဖြစ်ပါတယ်",
+     "Escape Velocity"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-39",
@@ -1638,7 +2033,17 @@
     "answer": 1,
     "explanationMm": "p = 300 ÷ 0.3 = 1000 Pa ဖြစ်ပါတယ်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Density နှင့် pressure",
+    "titleEn": "Density and Pressure",
+    "labels": [
+     "ρ = m ÷ V ဖြစ်ပါတယ်",
+     "p = F ÷ A၊ unit pascal ဖြစ်ပါတယ်",
+     "area သေးလျှင် pressure ကြီးပါတယ်",
+     "Density and Pressure"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-40",
@@ -1680,7 +2085,17 @@
     "answer": 3,
     "explanationMm": "p = 800 × 10 × 5 = 40000 Pa ဖြစ်ပါတယ်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အရည်များတွင် pressure",
+    "titleEn": "Pressure in Liquids",
+    "labels": [
+     "p = ρgh ဖြစ်ပါတယ်",
+     "အနက်နှင့် density ပေါ်သာ မူတည်ပါတယ်",
+     "ပုံသဏ္ဌာန်ပေါ် မမူတည်ပါ",
+     "Pressure in Liquids"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-41",
@@ -1722,7 +2137,17 @@
     "answer": 0,
     "explanationMm": "ထွက်အား = 30 × 20 = 600 N ဖြစ်ပါတယ်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Pascal နိယာမနှင့် hydraulic စနစ်",
+    "titleEn": "Pascal Principle and Hydraulics",
+    "labels": [
+     "pressure တူညီစွာ ပို့လွှတ်ပါတယ်",
+     "area အချိုးအတိုင်း အားတိုးပါတယ်",
+     "အကွာအဝေး လျော့သွားပါတယ်",
+     "Pascal Principle and Hydrauli…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-42",
@@ -1764,7 +2189,17 @@
     "answer": 2,
     "explanationMm": "ပေါ်နေပြီး ဟန်ချက်ညီလို့ upthrust က weight 500 N နှင့် တူညီပါတယ်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Archimedes နိယာမနှင့် ဖော့အား",
+    "titleEn": "Archimedes Principle and Buoyancy",
+    "labels": [
+     "upthrust = ဖယ်ထုတ်အရည် weight ဖြစ်ပါတယ်",
+     "ပေါ်နေလျှင် upthrust = weight ဖြစ်ပါတယ်",
+     "density နည်းလျှင် ပေါ်ပါတယ်",
+     "Archimedes Principle and Buoy…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-43",
@@ -1806,7 +2241,17 @@
     "answer": 2,
     "explanationMm": "area လေးပုံတစ်ပုံ ဖြစ်လို့ speed လေးဆ = 8 m/s ဖြစ်ပါတယ်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Continuity ညီမျှခြင်းနှင့် စီးဆင်းနှုန်း",
+    "titleEn": "Continuity Equation and Flow Rate",
+    "labels": [
+     "Av မပြောင်းလဲပါ",
+     "ပိုက်ကျဉ်းလျှင် speed တိုးပါတယ်",
+     "flow rate unit က m³/s ဖြစ်ပါတယ်",
+     "Continuity Equation and Flow…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-44",
@@ -1848,7 +2293,17 @@
     "answer": 0,
     "explanationMm": "0.5 × 1000 × (9 − 4) = 2500 Pa ဖြစ်ပါတယ်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Bernoulli နိယာမ",
+    "titleEn": "Bernoulli Principle",
+    "labels": [
+     "speed တိုးလျှင် pressure လျော့ပါတယ်",
+     "တောင်ပံ lift ၏ အခြေခံ ဖြစ်ပါတယ်",
+     "စွမ်းအင်ထိန်းသိမ်းမှုမှ ဆင်းသက်လာပါတယ်",
+     "Bernoulli Principle"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-45",
@@ -1890,7 +2345,16 @@
     "answer": 3,
     "explanationMm": "f = 1 ÷ 0.25 = 4 Hz ဖြစ်ပါတယ်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Simple harmonic motion အခြေခံ",
+    "titleEn": "Simple Harmonic Motion Basics",
+    "labels": [
+     "Simple Harmonic Motion Basi…",
+     "f = 1 ÷ T ဖြစ်ပါတယ်",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-46",
@@ -1932,7 +2396,17 @@
     "answer": 1,
     "explanationMm": "v_max = Aω = 0.2 × 5 = 1 m/s ဖြစ်ပါတယ်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "velocity-time",
+    "titleMm": "SHM ညီမျှခြင်းများ",
+    "titleEn": "SHM Equations Velocity and Acceleration",
+    "labels": [
+     "t (s)",
+     "v (m/s)",
+     "max = Aω",
+     "area = displacement s"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-47",
@@ -1974,7 +2448,16 @@
     "answer": 1,
     "explanationMm": "T = 2π√(1 ÷ 100) = 2π × 0.1 = 0.63 s ဖြစ်ပါတယ်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Mass–spring oscillator",
+    "titleEn": "Mass Spring Oscillator",
+    "labels": [
+     "Mass Spring Oscillator",
+     "T = 2π√(m ÷ k) ဖြစ်ပါတယ်",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-48",
@@ -2016,7 +2499,16 @@
     "answer": 3,
     "explanationMm": "T = 2π√(0.25 ÷ 10) = 2π × 0.158 ≈ 1.0 s ဖြစ်ပါတယ်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Simple pendulum",
+    "titleEn": "Simple Pendulum",
+    "labels": [
+     "Simple Pendulum",
+     "T = 2π√(L ÷ g) ဖြစ်ပါတယ်",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-49",
@@ -2058,7 +2550,16 @@
     "answer": 0,
     "explanationMm": "E ∝ A² ဖြစ်လို့ amplitude နှစ်ဆဆိုလျှင် စွမ်းအင် လေးဆ ဖြစ်ပါတယ်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "SHM စွမ်းအင်နှင့် damping",
+    "titleEn": "Energy in SHM and Damping",
+    "labels": [
+     "Energy in SHM and Damping",
+     "E = ½kA² ဖြစ်ပါတယ်",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-50",
@@ -2100,7 +2601,16 @@
     "answer": 2,
     "explanationMm": "frequency နှစ်ခု တူညီမှသာ စွမ်းအင် အထိရောက်ဆုံး လွှဲပြောင်းပြီး resonance ဖြစ်ပါတယ်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Resonance နှင့် forced oscillation",
+    "titleEn": "Resonance and Forced Oscillations",
+    "labels": [
+     "Resonance and Forced Oscill…",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-51",
@@ -2142,7 +2652,16 @@
     "answer": 2,
     "explanationMm": "အလင်းက transverse လှိုင်း ဖြစ်လို့ polarise လုပ်နိုင်ပါတယ်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Transverse၊ longitudinal လှိုင်းနှင့် polarisation",
+    "titleEn": "Transverse Longitudinal Waves and Polarisation",
+    "labels": [
+     "Transverse Longitudinal Wav…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-52",
@@ -2184,7 +2703,16 @@
     "answer": 0,
     "explanationMm": "0.75 ÷ 0.5 = 1.5λ ဖြစ်လို့ destructive interference ဖြစ်ပါတယ်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Phase ကွာခြားမှုနှင့် path ကွာခြားမှု",
+    "titleEn": "Phase Difference and Path Difference",
+    "labels": [
+     "Phase Difference and Path D…",
+     "path difference = nλ ဆိုလျှင်…",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-53",
@@ -2226,7 +2754,16 @@
     "answer": 3,
     "explanationMm": "intensity 10 ဆ တိုးတိုင်း 10 dB တိုးပါတယ်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "အသံ intensity နှင့် decibel",
+    "titleEn": "Sound Intensity and Decibels",
+    "labels": [
+     "Sound Intensity and Decibels",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-54",
@@ -2268,7 +2805,16 @@
     "answer": 1,
     "explanationMm": "f′ = 500 × 340 ÷ (340 + 34) = 500 × 340 ÷ 374 ≈ 455 Hz ဖြစ်ပါတယ်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Doppler effect",
+    "titleEn": "Doppler Effect",
+    "labels": [
+     "Doppler Effect",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-55",
@@ -2310,7 +2856,16 @@
     "answer": 1,
     "explanationMm": "λ = 2 × 0.5 = 1 m၊ f = 100 ÷ 1 = 100 Hz ဖြစ်ပါတယ်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "ကြိုးများပေါ်မှ standing wave",
+    "titleEn": "Standing Waves on Strings",
+    "labels": [
+     "Standing Waves on Strings",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-56",
@@ -2352,7 +2907,16 @@
     "answer": 3,
     "explanationMm": "λ = 2 × 0.5 = 1 m၊ f = 340 ÷ 1 = 340 Hz ဖြစ်ပါတယ်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "လေတိုင်များတွင် standing wave",
+    "titleEn": "Standing Waves in Air Columns",
+    "labels": [
+     "Standing Waves in Air Colum…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-57",
@@ -2394,7 +2958,16 @@
     "answer": 0,
     "explanationMm": "အပေါက်ကျဉ်းလေလေ လှိုင်း ပိုပြန့်ကျဲလေလေ ဖြစ်ပါတယ်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Single slit diffraction",
+    "titleEn": "Diffraction Single Slit",
+    "labels": [
+     "Diffraction Single Slit",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-58",
@@ -2436,7 +3009,16 @@
     "answer": 2,
     "explanationMm": "x = 5 × 10⁻⁷ × 2 ÷ 5 × 10⁻⁴ = 0.002 m = 2 mm ဖြစ်ပါတယ်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Double slit interference",
+    "titleEn": "Double Slit Interference",
+    "labels": [
+     "Double Slit Interference",
+     "x = λD ÷ d ဖြစ်ပါတယ်",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-59",
@@ -2478,7 +3060,16 @@
     "answer": 2,
     "explanationMm": "n အများဆုံး = d ÷ λ = 2 ÷ 0.6 = 3.33 ဖြစ်လို့ ကိန်းပြည့် 3 ဖြစ်ပါတယ်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Diffraction grating",
+    "titleEn": "Diffraction Grating",
+    "labels": [
+     "Diffraction Grating",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-60",
@@ -2520,7 +3111,16 @@
     "answer": 0,
     "explanationMm": "sin θc = 1 ÷ 1.25 = 0.8 ဖြစ်ပါတယ် (θc ≈ 53°)။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Total internal reflection",
+    "titleEn": "Total Internal Reflection",
+    "labels": [
+     "Total Internal Reflection",
+     "c = 1 ÷ n ဖြစ်ပါတယ်",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-61",
@@ -2562,7 +3162,16 @@
     "answer": 3,
     "explanationMm": "P = 1 ÷ 0.5 = 2 dioptre ဖြစ်ပါတယ်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Lens power နှင့် magnification",
+    "titleEn": "Lens Power and Magnification",
+    "labels": [
+     "Lens Power and Magnification",
+     "P = 1 ÷ f",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-62",
@@ -2604,7 +3213,16 @@
     "answer": 1,
     "explanationMm": "M = 80 ÷ 4 = 20 ဆ ဖြစ်ပါတယ်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Optical ကိရိယာများ၏ magnification",
+    "titleEn": "Optical Instruments Magnification",
+    "labels": [
+     "Optical Instruments Magnifi…",
+     "telescope M = f_o ÷ f_e ဖြစ်ပ…",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-63",
@@ -2646,7 +3264,16 @@
     "answer": 1,
     "explanationMm": "F = Eq = 2000 × 3 × 10⁻⁶ = 0.006 N ဖြစ်ပါတယ်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Electric field strength",
+    "titleEn": "Electric Field Strength",
+    "labels": [
+     "Electric Field Strength",
+     "E = F ÷ q ဖြစ်ပါတယ်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-64",
@@ -2688,7 +3315,16 @@
     "answer": 3,
     "explanationMm": "ΔE = qΔV = 0.5 × 20 = 10 J ဖြစ်ပါတယ်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Electric potential နှင့် စွမ်းအင်",
+    "titleEn": "Electric Potential and Potential Energy",
+    "labels": [
+     "Electric Potential and Pote…",
+     "E = qΔV ဖြစ်ပါတယ်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-65",
@@ -2730,7 +3366,16 @@
     "answer": 0,
     "explanationMm": "Q = CV = 10 × 10 = 100 μC ဖြစ်ပါတယ်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Capacitor ၏ charge နှင့် စွမ်းအင်",
+    "titleEn": "Capacitors Charge and Energy",
+    "labels": [
+     "Capacitors Charge and Energy",
+     "C = Q ÷ V ဖြစ်ပါတယ်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-66",
@@ -2772,7 +3417,16 @@
     "answer": 2,
     "explanationMm": "1 ÷ C = ¼ + ¼ = ½၊ ထို့ကြောင့် C = 2 μF ဖြစ်ပါတယ်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Capacitor များ series နှင့် parallel",
+    "titleEn": "Capacitors in Series and Parallel",
+    "labels": [
+     "Capacitors in Series and Pa…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-67",
@@ -2814,7 +3468,16 @@
     "answer": 2,
     "explanationMm": "R က အလျားနှင့် အချိုးကျလို့ နှစ်ဆ ဖြစ်သွားပါတယ်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Resistivity",
+    "titleEn": "Resistivity",
+    "labels": [
+     "Resistivity",
+     "R = ρL ÷ A ဖြစ်ပါတယ်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-68",
@@ -2856,7 +3519,16 @@
     "answer": 0,
     "explanationMm": "ထွက်စုစုပေါင်း 7 A ဖြစ်ရလို့ ကျန်တစ်ခု 7 − 3 = 4 A ဖြစ်ပါတယ်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Kirchhoff နိယာမများ",
+    "titleEn": "Kirchhoff Laws",
+    "labels": [
+     "Kirchhoff Laws",
+     "current = ထွက် current",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-69",
@@ -2898,7 +3570,16 @@
     "answer": 3,
     "explanationMm": "terminal voltage = 9 − 2 × 0.5 = 8 V ဖြစ်ပါတယ်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Internal resistance နှင့် emf",
+    "titleEn": "Internal Resistance and EMF",
+    "labels": [
+     "Internal Resistance and EMF",
+     "lost volts = Ir ဖြစ်ပါတယ်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-70",
@@ -2940,7 +3621,16 @@
     "answer": 1,
     "explanationMm": "စုစုပေါင်း R = 2 Ω၊ P = V² ÷ R = 64 ÷ 2 = 32 W ဖြစ်ပါတယ်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Resistor များနှင့် လျှပ်စစ် power",
+    "titleEn": "Resistors Series Parallel and Power",
+    "labels": [
+     "Resistors Series Parallel a…",
+     "P = VI = I²R ဖြစ်ပါတယ်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-71",
@@ -2982,7 +3672,16 @@
     "answer": 1,
     "explanationMm": "F = BIL = 0.2 × 5 × 0.5 = 0.5 N ဖြစ်ပါတယ်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Conductor ပေါ်မှ သံလိုက်အား",
+    "titleEn": "Magnetic Force on a Conductor",
+    "labels": [
+     "Magnetic Force on a Conduct…",
+     "F = BIL ဖြစ်ပါတယ်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-72",
@@ -3024,7 +3723,16 @@
     "answer": 3,
     "explanationMm": "r ∝ v ဖြစ်လို့ speed နှစ်ဆဆိုလျှင် radius နှစ်ဆ ဖြစ်ပါတယ်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "ရွေ့လျားနေသော charge ပေါ်မှ အား",
+    "titleEn": "Force on a Moving Charge",
+    "labels": [
+     "Force on a Moving Charge",
+     "F = qvB ဖြစ်ပါတယ်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-73",
@@ -3066,7 +3774,16 @@
     "answer": 0,
     "explanationMm": "emf = 200 × 0.005 ÷ 0.1 = 10 V ဖြစ်ပါတယ်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Faraday ၏ induction နိယာမ",
+    "titleEn": "Electromagnetic Induction Faraday Law",
+    "labels": [
+     "Electromagnetic Induction F…",
+     "emf = NΔΦ ÷ Δt ဖြစ်ပါတယ်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-74",
@@ -3108,7 +3825,16 @@
     "answer": 2,
     "explanationMm": "ဆန့်ကျင်မှုမရှိလျှင် စွမ်းအင် အလကား ရနိုင်သောကြောင့် စွမ်းအင်ထိန်းသိမ်းမှုမှ ဆင်းသက်လာပါတယ်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Lenz နိယာမနှင့် generator များ",
+    "titleEn": "Lenz Law and Generators",
+    "labels": [
+     "Lenz Law and Generators",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-75",
@@ -3150,7 +3876,16 @@
     "answer": 2,
     "explanationMm": "141 ÷ 1.414 ≈ 100 V ဖြစ်ပါတယ်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "AC နှင့် RMS တန်ဖိုးများ",
+    "titleEn": "Alternating Current RMS Values",
+    "labels": [
+     "Alternating Current RMS Val…",
+     "rms = V_peak ÷ √2 ဖြစ်ပါတယ်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-76",
@@ -3192,7 +3927,16 @@
     "answer": 0,
     "explanationMm": "240 ÷ 24 = 10 ဖြစ်လို့ အချိုး 10:1 ဖြစ်ပါတယ်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Transformer များ",
+    "titleEn": "Transformers",
+    "labels": [
+     "Transformers",
+     "p = N_s ÷ N_p ဖြစ်ပါတယ်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-77",
@@ -3234,7 +3978,16 @@
     "answer": 3,
     "explanationMm": "reverse bias တွင် current လုံးဝနီးပါး မစီးပါ။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Semiconductor နှင့် diode များ",
+    "titleEn": "Semiconductors and Diodes",
+    "labels": [
+     "Semiconductors and Diodes",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-78",
@@ -3276,7 +4029,16 @@
     "answer": 1,
     "explanationMm": "V = 10 × 2 ÷ 5 = 4 V ဖြစ်ပါတယ်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Potential divider နှင့် sensor များ",
+    "titleEn": "Potential Dividers and Sensors",
+    "labels": [
+     "Potential Dividers and Sens…",
+     "out = V × R₂ ÷ (R₁ + R₂) ဖြစ်…",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-79",
@@ -3318,7 +4080,16 @@
     "answer": 1,
     "explanationMm": "I_c = 50 × 0.2 = 10 mA ဖြစ်ပါတယ်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Transistor များ",
+    "titleEn": "Transistors as Switches and Amplifiers",
+    "labels": [
+     "Transistors as Switches and…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-80",
@@ -3360,7 +4131,16 @@
     "answer": 3,
     "explanationMm": "OR gate က input တစ်ခုခု 1 ဖြစ်လျှင် output 1 ထုတ်ပါတယ်။"
    },
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Logic gate များ",
+    "titleEn": "Logic Gates",
+    "labels": [
+     "Logic Gates",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-81",
@@ -3402,7 +4182,17 @@
     "answer": 0,
     "explanationMm": "ΔU = Q + W = 300 + (−100) = 200 J ဖြစ်ပါတယ်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Thermodynamics ပထမနိယာမ",
+    "titleEn": "First Law of Thermodynamics",
+    "labels": [
+     "ΔU = Q + W (W = gas ပေါ် အလုပ်) ဖြစ်ပါတ…",
+     "စွမ်းအင်ထိန်းသိမ်းမှုမှ ဆင်းသက်လာပါတယ်",
+     "gas ပြန့်ကားလျှင် W အနှုတ် ဖြစ်ပါတယ်",
+     "First Law of Thermodynamics"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-82",
@@ -3444,7 +4234,19 @@
     "answer": 2,
     "explanationMm": "area = ½ × 0.02 × 100000 = 1000 J ဖြစ်ပါတယ်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "PV diagram နှင့် အလုပ်လုပ်ခြင်း",
+    "titleEn": "PV Diagrams and Work Done",
+    "labels": [
+     "x",
+     "y",
+     "W = pΔV (pressure အမြဲတမ်း) ဖ…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-83",
@@ -3486,7 +4288,19 @@
     "answer": 2,
     "explanationMm": "အပူ မထွက်ဘဲ အလုပ်ထည့်သောကြောင့် internal energy တိုးပြီး အပူချိန် တက်လာပါတယ်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Isothermal နှင့် adiabatic ပြောင်းလဲမှုများ",
+    "titleEn": "Isothermal and Adiabatic Changes",
+    "labels": [
+     "x",
+     "y",
+     "U = 0 ဖြစ်ပါတယ်"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-84",
@@ -3528,7 +4342,19 @@
     "answer": 0,
     "explanationMm": "27 + 273 = 300 K ဖြစ်ပါတယ်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Gas များ၏ kinetic သီအိုရီ",
+    "titleEn": "Kinetic Theory of Gases",
+    "labels": [
+     "x",
+     "y",
+     "Kinetic Theory of Gases"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-85",
@@ -3570,7 +4396,17 @@
     "answer": 3,
     "explanationMm": "နှုန်းက အထူနှင့် ပြောင်းပြန် အချိုးကျလို့ တစ်ဝက် ဖြစ်သွားပါတယ်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အပူကူးဆက်မှုနှင့် insulation",
+    "titleEn": "Thermal Conduction and Insulation",
+    "labels": [
+     "နှုန်း = kAΔT ÷ d ဖြစ်ပါတယ်",
+     "insulator တွင် k နည်းပါတယ်",
+     "အထူနှစ်ဆဆိုလျှင် နှုန်း တစ်ဝက် ဖြစ်ပါတယ်",
+     "Thermal Conduction and Insula…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-86",
@@ -3612,7 +4448,19 @@
     "answer": 1,
     "explanationMm": "ΔS = 900 ÷ 300 = 3 J/K ဖြစ်ပါတယ်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Entropy နှင့် ဒုတိယနိယာမ",
+    "titleEn": "Entropy and Second Law",
+    "labels": [
+     "x",
+     "y",
+     "S = Q ÷ T ဖြစ်ပါတယ်"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-87",
@@ -3654,7 +4502,19 @@
     "answer": 1,
     "explanationMm": "efficiency = 1 − 300 ÷ 400 = 0.25 = 25% ဖြစ်ပါတယ်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Heat engine နှင့် Carnot efficiency",
+    "titleEn": "Heat Engines and Carnot Efficiency",
+    "labels": [
+     "x",
+     "y",
+     "Carnot efficiency = 1 − T_c ÷…"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-88",
@@ -3696,7 +4556,17 @@
     "answer": 3,
     "explanationMm": "Q_c = COP × W = 3 × 50 = 150 J ဖြစ်ပါတယ်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရေခဲသေတ္တာနှင့် heat pump များ",
+    "titleEn": "Refrigerators and Heat Pumps",
+    "labels": [
+     "COP = Q_c ÷ W ဖြစ်ပါတယ်",
+     "COP က 1 ထက် ကြီးနိုင်ပါတယ်",
+     "ထုတ်ပစ်အပူ = Q_c + W ဖြစ်ပါတယ်",
+     "Refrigerators and Heat Pumps"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-89",
@@ -3738,7 +4608,16 @@
     "answer": 0,
     "explanationMm": "λ = 1240 ÷ 2 = 620 nm ဖြစ်ပါတယ်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Atomic spectra နှင့် energy level များ",
+    "titleEn": "Atomic Spectra and Energy Levels",
+    "labels": [
+     "Atomic Spectra and Energy L…",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-90",
@@ -3780,7 +4659,16 @@
     "answer": 2,
     "explanationMm": "λ ∝ 1 ÷ p ဖြစ်လို့ momentum နှစ်ဆဆိုလျှင် wavelength တစ်ဝက် ဖြစ်ပါတယ်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "de Broglie wavelength",
+    "titleEn": "de Broglie Wavelength",
+    "labels": [
+     "de Broglie Wavelength",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-91",
@@ -3822,7 +4710,16 @@
     "answer": 2,
     "explanationMm": "တည်နေရာနှင့် momentum ကို တစ်ပြိုင်နက် တိတိကျကျ မသိနိုင်ပါ။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "လှိုင်း–အမှုန် နှစ်မျိုးသဘာဝနှင့် uncertainty",
+    "titleEn": "Wave Particle Duality and Uncertainty",
+    "labels": [
+     "Wave Particle Duality and U…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-92",
@@ -3864,7 +4761,16 @@
     "answer": 0,
     "explanationMm": "0.02 × 931 = 18.62 MeV ဖြစ်ပါတယ်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Nuclear binding energy",
+    "titleEn": "Nuclear Binding Energy",
+    "labels": [
+     "Nuclear Binding Energy",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-93",
@@ -3906,7 +4812,16 @@
     "answer": 3,
     "explanationMm": "နေအတွင်း hydrogen nucleus များ fusion ဖြစ်ပြီး စွမ်းအင် ထုတ်ပါတယ်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Nuclear fission နှင့် fusion",
+    "titleEn": "Nuclear Fission and Fusion",
+    "labels": [
+     "Nuclear Fission and Fusion",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-94",
@@ -3948,7 +4863,16 @@
     "answer": 1,
     "explanationMm": "dose = 0.06 ÷ 3 = 0.02 Gy ဖြစ်ပါတယ်။"
    },
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "ဓာတ်ရောင်ခြည် dose နှင့် ထောက်လှမ်းခြင်း",
+    "titleEn": "Radiation Dose and Detection",
+    "labels": [
+     "Radiation Dose and Detection",
+     "nucleus",
+     "electron"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-95",
@@ -3990,7 +4914,17 @@
     "answer": 1,
     "explanationMm": "γ = 1 ÷ √(1 − 0.36) = 1 ÷ 0.8 = 1.25 ဖြစ်ပါတယ်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Relativity: time dilation",
+    "titleEn": "Special Relativity Time Dilation",
+    "labels": [
+     "c က အားလုံးအတွက် တူညီပါတယ်",
+     "ရွေ့နေသော နာရီ နှေးသွားပါတယ်",
+     "GPS တွင် ထည့်တွက်ရပါတယ်",
+     "Special Relativity Time Dilat…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-96",
@@ -4032,7 +4966,17 @@
     "answer": 3,
     "explanationMm": "E = 0.001 × 9 × 10¹⁶ = 9 × 10¹³ J ဖြစ်ပါတယ်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Length contraction နှင့် E = mc²",
+    "titleEn": "Length Contraction and Mass Energy",
+    "labels": [
+     "အလျားက ရွေ့ရာဦးတည်ချက်တွင် လျော့ပါတယ်",
+     "E = mc² ဖြစ်ပါတယ်",
+     "mass အနည်းငယ်မှ စွမ်းအင်များစွာ ရနိုင်ပ…",
+     "Length Contraction and Mass E…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-97",
@@ -4074,7 +5018,23 @@
     "answer": 0,
     "explanationMm": "တောက်ပမှုက 1 ÷ d² ဖြစ်လို့ အကွာအဝေး နှစ်ဆဆိုလျှင် လေးပုံတစ်ပုံ ဖြစ်သွားပါတယ်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ကြယ်များ၏ luminosity နှင့် တောက်ပမှု",
+    "titleEn": "Star Luminosity and Brightness",
+    "labels": [
+     "Star Luminosity and Bri…",
+     "A",
+     "B",
+     "C"
+    ],
+    "values": [
+     43,
+     89,
+     64,
+     82
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-98",
@@ -4116,7 +5076,17 @@
     "answer": 2,
     "explanationMm": "နေကဲ့သို့ အလယ်အလတ် mass ကြယ်များက red giant အဆင့်ပြီးလျှင် white dwarf ဖြစ်လာပါတယ်။"
    },
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "HR diagram နှင့် ကြယ်ဆင့်ကဲဖြစ်စဉ်",
+    "titleEn": "Hertzsprung Russell Diagram and Stellar Evolution",
+    "labels": [
+     "ကြယ်အများစု main sequence တွင် ရှိပါတယ်",
+     "နေက red giant ပြီးလျှင် white dwarf ဖြစ…",
+     "လေးသောကြယ်များက supernova ပေါက်ကွဲပါတယ်",
+     "Hertzsprung Russell Diagram a…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-99",
@@ -4158,7 +5128,17 @@
     "answer": 2,
     "explanationMm": "v = 70 × 50 = 3500 km/s ဖြစ်ပါတယ်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Hubble နိယာမနှင့် redshift",
+    "titleEn": "Hubble Law and Redshift",
+    "labels": [
+     "v = H₀d ဖြစ်ပါတယ်",
+     "redshift က ဝေးသွားခြင်းကို ပြပါတယ်",
+     "စကြဝဠာ ပြန့်ကားနေပါတယ်",
+     "Hubble Law and Redshift"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-100",
@@ -4200,7 +5180,17 @@
     "answer": 0,
     "explanationMm": "CMB အပူချိန်က 2.7 K ခန့် ဖြစ်ပါတယ်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Big Bang၊ CMB နှင့် exoplanet များ",
+    "titleEn": "Big Bang CMB and Exoplanets",
+    "labels": [
+     "CMB အပူချိန် 2.7 K ဖြစ်ပါတယ်",
+     "transit နည်းဖြင့် exoplanet ရှာနိုင်ပါတ…",
+     "redshift နှင့် CMB က Big Bang အထောက်အထာ…",
+     "Big Bang CMB and Exoplanets"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-101",
@@ -4242,7 +5232,15 @@
     "explanationMm": "Moment = 30 × 0.40 = 12 N m ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "Moment နှင့် torque",
+    "titleEn": "Moments and Torque",
+    "labels": [
+     "Moment = force × perpendicula…",
+     "Moments and Torque"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-102",
@@ -4284,7 +5282,15 @@
     "explanationMm": "x = (3.0×0 + 3.0×2.0) ÷ 6.0 = 1.0 m ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "Centre of mass နှင့် တည်ငြိမ်မှု",
+    "titleEn": "Centre of Mass and Stability",
+    "labels": [
+     "Centre of Mass and Stability",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-103",
@@ -4326,7 +5332,20 @@
     "explanationMm": "Drag နှင့် weight တူညီ၍ resultant force သုညဖြစ်သောကြောင့် acceleration = 0 m/s² ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Terminal velocity နှင့် drag force",
+    "titleEn": "Terminal Velocity and Drag Forces",
+    "labels": [
+     "x",
+     "y",
+     "drag = weight ဖြစ်ပြီး accele…",
+     "Drag force တိုးလာပုံ"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-104",
@@ -4368,7 +5387,19 @@
     "explanationMm": "Parallel တွင် k = 60 + 30 = 90 N/m ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Spring များ series နှင့် parallel တွဲခြင်း",
+    "titleEn": "Springs in Series and Parallel",
+    "labels": [
+     "n",
+     "term",
+     "k = k₁ + k₂ ဖြစ်သည်"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-105",
@@ -4410,7 +5441,17 @@
     "explanationMm": "Stress = 200 ÷ 0.0010 = 200,000 Pa = 200 kPa ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "force-extension",
+    "titleMm": "Stress၊ strain နှင့် Young modulus",
+    "titleEn": "Stress Strain and Young Modulus",
+    "labels": [
+     "x (m)",
+     "F (N)",
+     "F = kx",
+     "elastic limit"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-106",
@@ -4452,7 +5493,20 @@
     "explanationMm": "E = 0.5 × 0.50 × 4.0² = 4.0 J ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Rotational kinetic energy နှင့် moment of inertia",
+    "titleEn": "Rotational Kinetic Energy and Moment of Inertia",
+    "labels": [
+     "x",
+     "y",
+     "nal kinetic energy = ½Iω² ဖြစ…",
+     "Moment of inertia"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-107",
@@ -4494,7 +5548,20 @@
     "explanationMm": "L = Iω မပြောင်းသောကြောင့် I တစ်ဝက်ဖြစ်လျှင် ω နှစ်ဆဖြစ်ရသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Angular momentum ထိန်းသိမ်းခြင်း",
+    "titleEn": "Angular Momentum Conservation",
+    "labels": [
+     "x",
+     "y",
+     "L = Iω ဖြစ်ပြီး unit မှာ kg m…",
+     "Angular momentum အဓိပ္ပာယ်"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-108",
@@ -4536,7 +5603,20 @@
     "explanationMm": "Equilibrium တွင် resultant force = 0 N ဖြစ်သောကြောင့် linear acceleration မရှိပါ။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Coplanar force များ၏ equilibrium",
+    "titleEn": "Equilibrium of Coplanar Forces",
+    "labels": [
+     "x",
+     "y",
+     "Equilibrium of Coplanar For…",
+     "Equilibrium အခြေအနေများ"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-109",
@@ -4578,7 +5658,15 @@
     "explanationMm": "T ∝ r^(3/2) ဖြစ်သောကြောင့် အချိုးမှာ 2^(3/2) = 2.83 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "Kepler ၏ ဂြိုဟ်ရွေ့လျားမှု နိယာမများ",
+    "titleEn": "Kepler Laws of Planetary Motion",
+    "labels": [
+     "Kepler Laws of Planetar…",
+     "orbit"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-110",
@@ -4620,7 +5708,16 @@
     "explanationMm": "Infinity တွင် V = 0 ဟု သတ်မှတ်ထားပြီး ဂြိုဟ်အနီးသို့ ယူလာရာတွင် gravity က အလုပ်လုပ်ပေးသောကြောင့် V အနှုတ် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "Gravitational potential နှင့် potential energy",
+    "titleEn": "Gravitational Potential and Potential Energy",
+    "labels": [
+     "r",
+     "V = −GM/r ဖြစ်ပြီး unit မှာ J…",
+     "Gravitational Potential and…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-111",
@@ -4662,7 +5759,16 @@
     "explanationMm": "Normal reaction component များမှ tanθ = v²/(rg) ရသည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Banked road နှင့် conical pendulum",
+    "titleEn": "Banked Roads and Conical Pendulum",
+    "labels": [
+     "Banked Roads and Conical Pe…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-112",
@@ -4704,7 +5810,17 @@
     "explanationMm": "F = 6πηrv ဖြစ်သောကြောင့် drag သည် r နှင့် v နှစ်ခုလုံးနှင့် အချိုးကျသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Viscosity နှင့် Stokes နိယာမ",
+    "titleEn": "Viscosity and Stokes Law",
+    "labels": [
+     "Viscosity ဆိုသည်မှာ",
+     "Stokes နိယာမ",
+     "Sphere ကျဆင်းခြင်းနှင့် terminal…",
+     "Viscosity သည် အရည်၏ အတွင်းပိုင်း fricti…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-113",
@@ -4746,7 +5862,20 @@
     "explanationMm": "Capillary rise သည် tube radius နှင့် ပြောင်းပြန် အချိုးကျသောကြောင့် tube ကျဉ်းလျှင် ပိုမြင့်စွာ တက်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Surface tension နှင့် capillary action",
+    "titleEn": "Surface Tension and Capillary Action",
+    "labels": [
+     "x",
+     "y",
+     "p = 2γ/r ဖြစ်သည်",
+     "Surface tension ၏ သဘော"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-114",
@@ -4788,7 +5917,17 @@
     "explanationMm": "Re = 10,000 သည် 4000 ထက် များစွာ ကြီးသောကြောင့် flow သည် turbulent ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Laminar၊ turbulent flow နှင့် Reynolds number",
+    "titleEn": "Laminar Turbulent Flow and Reynolds Number",
+    "labels": [
+     "Flow ပုံစံ နှစ်မျိုး",
+     "Reynolds number",
+     "အသုံးချမှုများ",
+     "Re = ρvD/η ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-115",
@@ -4830,7 +5969,16 @@
     "explanationMm": "T = 2π√(I/κ) ဖြစ်သောကြောင့် I တိုးလျှင် period တိုးလာသည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Torsional oscillation နှင့် physical pendulum",
+    "titleEn": "Torsional Oscillations and Physical Pendulum",
+    "labels": [
+     "Torsional Oscillations and…",
+     "Torsional period T = 2π√(I/κ)…",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-116",
@@ -4872,7 +6020,17 @@
     "explanationMm": "a ၏ dimension မှာ m/s²၊ t ၏ dimension မှာ s ဖြစ်သောကြောင့် at ၏ dimension မှာ m/s ဖြစ်ပြီး speed နှင့် ကိုက်ညီသည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "Dimensional analysis၊ calibration နှင့် ကိရိယာ စစ်ဆေးခြင်း",
+    "titleEn": "Dimensional Analysis Calibration and Instrument Checks",
+    "labels": [
+     "Dimensional Analysis Calibr…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-117",
@@ -4914,7 +6072,16 @@
     "explanationMm": "Apparent depth = 2.0 ÷ 1.33 = 1.5 m ခန့် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Refraction တွင် apparent depth",
+    "titleEn": "Apparent Depth in Refraction",
+    "labels": [
+     "Apparent Depth in Refraction",
+     "n = real depth / apparent dep…",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-118",
@@ -4956,7 +6123,16 @@
     "explanationMm": "1/v = 1/20 − 1/60 = 2/60 ဖြစ်သောကြောင့် v = 30 cm ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Plane နှင့် curved mirror များ",
+    "titleEn": "Plane and Curved Mirrors",
+    "labels": [
+     "Plane and Curved Mirrors",
+     "f = 1/u + 1/v ဖြစ်သည်",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-119",
@@ -4998,7 +6174,16 @@
     "explanationMm": "Gamma ray များသည် spectrum တွင် frequency အမြင့်ဆုံးနှင့် wavelength အတိုဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Electromagnetic spectrum အသုံးချမှုနှင့် အန္တရာယ်များ",
+    "titleEn": "Electromagnetic Spectrum Uses and Hazards",
+    "labels": [
+     "Electromagnetic Spectrum Us…",
+     "c = fλ ဖြစ်သည်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-120",
@@ -5040,7 +6225,16 @@
     "explanationMm": "Quarter-wave coating သည် ပြန်ဟပ်လှိုင်းများကို destructive interference ဖြစ်စေသည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Thin film interference",
+    "titleEn": "Thin Film Interference",
+    "labels": [
+     "Thin Film Interference",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-121",
@@ -5082,7 +6276,16 @@
     "explanationMm": "Critical angle ထက် ကြီးသော ထောင့်ဖြင့် ထိသောအခါ အလင်းသည် fibre အတွင်းသို့ လုံးဝ ပြန်ဟပ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Fibre optic နှင့် endoscope များ",
+    "titleEn": "Fibre Optics and Endoscopes",
+    "labels": [
+     "Fibre Optics and Endoscopes",
+     "v = c/n ဖြစ်သည်",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-122",
@@ -5124,7 +6327,16 @@
     "explanationMm": "d = ct/2 = 1500 × 40×10⁻⁶ ÷ 2 = 0.030 m = 3.0 cm ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Ultrasound ပုံရိပ်နှင့် ဆေးဘက်အသုံးချမှု",
+    "titleEn": "Ultrasound Imaging and Medical Scans",
+    "labels": [
+     "Ultrasound Imaging and Medi…",
+     "d = ct/2 ဖြစ်သည်",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-123",
@@ -5166,7 +6378,16 @@
     "explanationMm": "Field line သိပ်သည်းမှုသည် field strength ကို ပြသောကြောင့် line နီးကပ်သောနေရာတွင် field အားပြင်းသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Electric နှင့် magnetic field ပုံစံများ",
+    "titleEn": "Electric and Magnetic Field Patterns",
+    "labels": [
+     "Electric and Magnetic Field…",
+     "B = μ₀nI ဖြစ်သည်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-124",
@@ -5208,7 +6429,16 @@
     "explanationMm": "Flux သည် E × A ဖြစ်သောကြောင့် unit မှာ (N/C) × m² = N m²/C ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Gauss နိယာမနှင့် electric flux",
+    "titleEn": "Gauss Law and Electric Flux",
+    "labels": [
+     "Gauss Law and Electric Flux",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-125",
@@ -5250,7 +6480,16 @@
     "explanationMm": "Dielectric က field ကို အားနည်းစေသောကြောင့် တူညီသော voltage တွင် charge ပိုသိမ်းနိုင်ပြီး capacitance တိုးလာသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Parallel plate capacitance နှင့် dielectric များ",
+    "titleEn": "Parallel Plate Capacitance and Dielectrics",
+    "labels": [
+     "Parallel Plate Capacitance…",
+     "C = ε₀εᵣA/d ဖြစ်သည်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-126",
@@ -5292,7 +6531,16 @@
     "explanationMm": "τ = RC = 2000 × 500×10⁻⁶ = 1.0 s ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Capacitor charging၊ discharging နှင့် time constant",
+    "titleEn": "Capacitor Charging Discharging Time Constant",
+    "labels": [
+     "Capacitor Charging Discharg…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-127",
@@ -5334,7 +6582,16 @@
     "explanationMm": "X_L = 2πfL ဖြစ်သောကြောင့် frequency တိုးလျှင် inductive reactance တိုးလာသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "AC reactance: inductor နှင့် capacitor",
+    "titleEn": "AC Reactance Inductors and Capacitors",
+    "labels": [
+     "AC Reactance Inductors and…",
+     "L = 2πfL ဖြစ်ပြီး frequency န…",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-128",
@@ -5376,7 +6633,16 @@
     "explanationMm": "Power factor မှာ voltage နှင့် current ကြား phase ထောင့်၏ cosine ဖြစ်ပြီး cosφ = R/Z ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Impedance၊ phase နှင့် power factor",
+    "titleEn": "Impedance Phase and Power Factor",
+    "labels": [
+     "Impedance Phase and Power F…",
+     "Z = √(R² + (X_L − X_C)²) ဖြစ်…",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-129",
@@ -5418,7 +6684,16 @@
     "explanationMm": "X_L = X_C ဖြစ်သောအခါ reactance များ ပယ်ဖျက်သွားပြီး impedance မှာ R သာ ကျန်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Series RLC resonance circuit များ",
+    "titleEn": "Series RLC Resonance Circuits",
+    "labels": [
+     "Series RLC Resonance Circui…",
+     "Resonance အခြေအနေ",
+     "Resonant frequency"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-130",
@@ -5460,7 +6735,16 @@
     "explanationMm": "Speed တိုးလျှင် back emf တိုးလာပြီး net voltage လျော့နည်းသောကြောင့် current လျော့နည်းသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "DC motor နှင့် back emf",
+    "titleEn": "DC Motors and Back EMF",
+    "labels": [
+     "DC Motors and Back EMF",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-131",
@@ -5502,7 +6786,16 @@
     "explanationMm": "Coil အပေါ် magnetic force က cone ကို တုန်ခါစေပြီး အသံ ထုတ်ပေးသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Loudspeaker နှင့် microphone များ",
+    "titleEn": "Loudspeakers and Microphones",
+    "labels": [
+     "Loudspeakers and Microphones",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-132",
@@ -5544,7 +6837,16 @@
     "explanationMm": "V_H = BI/(nqt) ဖြစ်သောကြောင့် Hall voltage သည် B နှင့် တိုက်ရိုက် အချိုးကျသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Hall effect နှင့် အသုံးချမှုများ",
+    "titleEn": "Hall Effect and Applications",
+    "labels": [
+     "Hall Effect and Applications",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-133",
@@ -5586,7 +6888,16 @@
     "explanationMm": "Insulation ပါသော အပြားပါးများက eddy current လမ်းကြောင်းများကို ဖြတ်တောက်ပြီး ဆုံးရှုံးမှုကို လျော့ချသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Eddy current နှင့် electromagnetic braking",
+    "titleEn": "Eddy Currents and Electromagnetic Braking",
+    "labels": [
+     "Eddy Currents and Electroma…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-134",
@@ -5628,7 +6939,16 @@
     "explanationMm": "Full-wave rectification တွင် cycle တစ်ခုလျှင် pulse နှစ်ခု ထွက်သောကြောင့် frequency မှာ 100 Hz ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Rectification နှင့် smoothing circuit များ",
+    "titleEn": "Rectification and Smoothing Circuits",
+    "labels": [
+     "Rectification and Smoothing…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-135",
@@ -5670,7 +6990,16 @@
     "explanationMm": "Inverting amplifier gain မှာ −R_f/R_in ဖြစ်ပြီး အနှုတ်လက္ခဏာက phase ပြောင်းပြန်ဖြစ်သည်ကို ပြသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Operational amplifier များ",
+    "titleEn": "Operational Amplifiers Inverting and Non Inverting",
+    "labels": [
+     "Operational Amplifiers Inve…",
+     "Inverting gain = −R_f/R_in ဖြ…",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-136",
@@ -5712,7 +7041,23 @@
     "explanationMm": "Level အရေအတွက်မှာ 2¹⁰ = 1024 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Analogue မှ digital ပြောင်းခြင်း နှင့် sampling",
+    "titleEn": "Analogue Digital Conversion and Sampling",
+    "labels": [
+     "Sampling ပြုလုပ်ပုံ",
+     "Quantisation နှင့် bit အရေအတွက်",
+     "Resolution တွက်ခြင်း",
+     "Analogue Digital Conver…"
+    ],
+    "values": [
+     74,
+     52,
+     30,
+     89
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-137",
@@ -5754,7 +7099,17 @@
     "explanationMm": "ΔL = 12×10⁻⁶ × 20 × 30 = 0.0072 m = 7.2 mm ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အစိုင်အခဲနှင့် အရည်များ၏ thermal expansion",
+    "titleEn": "Thermal Expansion of Solids and Liquids",
+    "labels": [
+     "Linear expansion",
+     "Area နှင့် volume expansion",
+     "Bimetallic strip",
+     "ΔL = αLΔT ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-138",
@@ -5796,7 +7151,17 @@
     "explanationMm": "Q/t သည် d နှင့် ပြောင်းပြန် အချိုးကျသောကြောင့် အထူ နှစ်ဆဖြစ်လျှင် အပူကူးနှုန်း တစ်ဝက် ဖြစ်လာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Thermal conductivity တွက်ချက်မှုများ",
+    "titleEn": "Thermal Conductivity Calculations",
+    "labels": [
+     "အပူကူးနှုန်း ပုံသေနည်း",
+     "Insulation ၏ အကျိုးသက်",
+     "အလွှာများ ဆက်တိုက် ရှိခြင်း",
+     "Q/t = kAΔT/d ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-139",
@@ -5838,7 +7203,17 @@
     "explanationMm": "Vacuum တွင် အမှုန်များ မရှိသောကြောင့် conduction နှင့် convection ဖြစ်ပေါ်နိုင်ခြင်း မရှိပါ။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Convection၊ radiation နှင့် အပူထိန်းသိမ်းခြင်း",
+    "titleEn": "Convection Radiation Heat Transfer Applications",
+    "labels": [
+     "Convection ဖြစ်ပေါ်ပုံ",
+     "Radiation နှင့် Stefan နိယာမ",
+     "Vacuum flask ဒီဇိုင်း",
+     "Convection သည် density ကွာခြားမှုကြောင့…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-140",
@@ -5880,7 +7255,20 @@
     "explanationMm": "n = PV/(RT) = 2400 ÷ (8.31 × 300) = 0.96 mol ခန့် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Ideal gas ညီမျှခြင်းနှင့် mole ပမာဏ",
+    "titleEn": "Ideal Gas Equation and Amount of Gas",
+    "labels": [
+     "x",
+     "y",
+     "PV = nRT ဖြစ်ပြီး T ကို kelvi…",
+     "PV = nRT အသုံးချခြင်း"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-141",
@@ -5922,7 +7310,16 @@
     "explanationMm": "Electron တစ်ခု ရရှိသော စွမ်းအင်မှာ e × 60,000 V = 60 keV ဖြစ်ပြီး photon စွမ်းအင်သည် ထိုထက် မကျော်လွန်နိုင်ပါ။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "X-ray ထုတ်လုပ်ခြင်း၊ အသုံးချမှုနှင့် ဘေးကင်းမှု",
+    "titleEn": "X Rays Production Uses and Safety",
+    "labels": [
+     "X Rays Production Uses and…",
+     "X-ray ထုတ်လုပ်ပုံ",
+     "Photon စွမ်းအင်နှင့် wavelength"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-142",
@@ -5964,7 +7361,17 @@
     "explanationMm": "MRI သည် အားပြင်းသော magnetic field နှင့် radio frequency pulse များကို သုံး၍ proton များမှ အချက်ပြမှု ရယူသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "MRI အခြေခံ သဘောတရားများ",
+    "titleEn": "MRI Basics",
+    "labels": [
+     "Hydrogen nucleus များ စီတန်းခြင်း",
+     "Radio frequency pulse နှင့် reson…",
+     "ပုံရိပ် ဖြစ်ပေါ်ခြင်းနှင့် ဘေးကင်…",
+     "MRI သည် hydrogen proton များကို အသုံးချ…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-143",
@@ -6006,7 +7413,17 @@
     "explanationMm": "Magnetic force က charged particle ကို စက်ဝိုင်းပုံ လမ်းကြောင်းဖြင့် ကွေးစေပြီး ကွေးမှု ဦးတည်ချက်က charge လက္ခဏာကို ပြသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Particle detector များ",
+    "titleEn": "Particle Detectors",
+    "labels": [
+     "Detector အမျိုးအစားများ",
+     "Magnetic field တွင် လမ်းကြောင်း က…",
+     "Calorimeter ဖြင့် စွမ်းအင် တိုင်း…",
+     "Detector များသည် ionisation သို့မဟုတ် အ…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-144",
@@ -6048,7 +7465,16 @@
     "explanationMm": "Proton တွင် up quark နှစ်လုံးနှင့် down quark တစ်လုံး ပါဝင်ပြီး စုစုပေါင်း charge +1 e ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Quark၊ lepton နှင့် hadron များ",
+    "titleEn": "Quarks Leptons and Hadrons",
+    "labels": [
+     "Quarks Leptons and Hadrons",
+     "Quark များ",
+     "Hadron များ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-145",
@@ -6090,7 +7516,16 @@
     "explanationMm": "Electromagnetic အပြန်အလှန် သက်ရောက်မှုကို photon များဖြင့် သယ်ဆောင်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Standard model နှင့် အခြေခံ အပြန်အလှန် သက်ရောက်မှုများ",
+    "titleEn": "Standard Model and Fundamental Interactions",
+    "labels": [
+     "Standard Model and Fundamen…",
+     "အခြေခံ force လေးမျိုး",
+     "Force carrier များ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-146",
@@ -6132,7 +7567,20 @@
     "explanationMm": "Curve သည် iron-56 အနီးတွင် အမြင့်ဆုံး ဖြစ်သောကြောင့် ထို nucleus များသည် အတည်ငြိမ်ဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Binding energy per nucleon curve",
+    "titleEn": "Binding Energy per Nucleon Curve",
+    "labels": [
+     "x",
+     "y",
+     "Binding Energy per Nucleon…",
+     "Curve ၏ ပုံသဏ္ဌာန်"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-147",
@@ -6174,7 +7622,20 @@
     "explanationMm": "Half-life တစ်ခုစီတွင် တစ်ဝက် လျော့သောကြောင့် နှစ်ခုပြီးနောက် လေးပုံတစ်ပုံ ကျန်ရှိသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Activity နှင့် decay constant တွက်ချက်မှုများ",
+    "titleEn": "Activity and Decay Constant Calculations",
+    "labels": [
+     "x",
+     "y",
+     "A = λN ဖြစ်ပြီး unit မှာ Bq ဖ…",
+     "growth"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-148",
@@ -6216,7 +7677,17 @@
     "explanationMm": "ဂြိုဟ်သည် ကြယ်၏ ရှေ့မှ ဖြတ်သန်းသောအခါ ကြယ်၏ တောက်ပမှု လျော့နည်းသွားသည်ကို တိုင်းတာသည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "Exoplanet ရှာဖွေနည်း များ",
+    "titleEn": "Exoplanet Detection Methods",
+    "labels": [
+     "Transit နည်း",
+     "Radial velocity နည်း",
+     "အခြားနည်းများ",
+     "Transit တွင် ကြယ်၏ တောက်ပမှု အနည်းငယ် လ…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-149",
@@ -6258,7 +7729,17 @@
     "explanationMm": "d = 1/p = 1 ÷ 0.050 = 20 parsec ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "Stellar parallax နှင့် နက္ခတ်အကွာအဝေးများ",
+    "titleEn": "Stellar Parallax and Astronomical Distances",
+    "labels": [
+     "Stellar Parallax and Astron…"
+    ],
+    "values": [
+     -2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-150",
@@ -6300,7 +7781,17 @@
     "explanationMm": "Wien နိယာမ λ_max = b/T အရ အပူချိန် မြင့်လေ peak wavelength တိုလေ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Wien နှင့် Stefan နိယာမများကို ကြယ်များတွင် သုံးခြင်း",
+    "titleEn": "Wien and Stefan Laws for Stars",
+    "labels": [
+     "Wien နိယာမ",
+     "Stefan-Boltzmann နိယာမ",
+     "ကြယ် အရွယ်အစား ခန့်မှန်းခြင်း",
+     "λ_max = b/T ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-151",
@@ -6342,7 +7833,17 @@
     "explanationMm": "8.0 + 45×0.01 = 8.0 + 0.45 = 8.45 mm ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "Vernier caliper နှင့် micrometer screw gauge",
+    "titleEn": "Vernier Calipers and Micrometer Screw Gauge",
+    "labels": [
+     "Vernier Calipers and Microm…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-152",
@@ -6384,7 +7885,23 @@
     "explanationMm": "Random error သည် ဦးတည်ချက်အမျိုးမျိုးဖြင့် ပြောင်းလဲသောကြောင့် ပျမ်းမျှယူလျှင် သက်ရောက်မှု လျော့နည်းသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Systematic နှင့် random error များ",
+    "titleEn": "Systematic and Random Errors in Experiments",
+    "labels": [
+     "Random error",
+     "Systematic error",
+     "ခွဲခြားနည်း",
+     "Systematic and Random E…"
+    ],
+    "values": [
+     72,
+     70,
+     73,
+     59
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-153",
@@ -6426,7 +7943,17 @@
     "explanationMm": "ဧရိယာသည် မြှောက်ခြင်းဖြစ်သောကြောင့် percentage uncertainty များ ပေါင်းရသည်: 4 + 1 = 5% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "Product နှင့် quotient များတွင် uncertainty ပေါင်းခြင်း",
+    "titleEn": "Combining Uncertainties in Products and Quotients",
+    "labels": [
+     "Combining Uncertainties in…"
+    ],
+    "values": [
+     -2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-154",
@@ -6468,7 +7995,23 @@
     "explanationMm": "စုစည်းနေခြင်းသည် precision မြင့်ပြီး အမှန်တန်ဖိုးမှ ဝေးနေခြင်းသည် accuracy နိမ့်ကြောင်း ပြသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Precision၊ accuracy နှင့် repeatability",
+    "titleEn": "Precision Accuracy and Repeatability",
+    "labels": [
+     "Precision ဆိုသည်မှာ",
+     "Accuracy ဆိုသည်မှာ",
+     "Repeatability နှင့် reproducibili…",
+     "Precision Accuracy and…"
+    ],
+    "values": [
+     73,
+     81,
+     67,
+     79
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-155",
@@ -6510,7 +8053,23 @@
     "explanationMm": "1200 kg သည် 10³ = 1000 kg နှင့် အနီးဆုံးဖြစ်သောကြောင့် order of magnitude မှာ 10³ kg ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Order of magnitude ခန့်မှန်းတွက်ချက်ခြင်း",
+    "titleEn": "Order of Magnitude Estimation",
+    "labels": [
+     "အဓိပ္ပာယ်",
+     "ခန့်မှန်းနည်း အဆင့်ဆင့်",
+     "သင့်တော်မှု စစ်ဆေးခြင်း",
+     "Order of Magnitude Esti…"
+    ],
+    "values": [
+     61,
+     80,
+     63,
+     64
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-156",
@@ -6552,7 +8111,17 @@
     "explanationMm": "အသေးဆုံး အပိုင်းအခြားမှာ 1 mm ဖြစ်သောကြောင့် resolution မှာ 1 mm ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "Resolution၊ zero error နှင့် parallax",
+    "titleEn": "Resolution Zero Error and Parallax",
+    "labels": [
+     "Resolution Zero Error and P…"
+    ],
+    "values": [
+     -2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-157",
@@ -6594,7 +8163,20 @@
     "explanationMm": "30 − 20 = 10 m/s ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "နှစ်ဖက်မြင် relative velocity",
+    "titleEn": "Relative Velocity in Two Dimensions",
+    "labels": [
+     "x",
+     "y",
+     "AB = v_A − v_B ဖြစ်သည်",
+     "အဓိပ္ပာယ်"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-158",
@@ -6636,7 +8218,20 @@
     "explanationMm": "Velocity × time = displacement ဖြစ်သောကြောင့် graph အောက်ရှိ ဧရိယာမှာ displacement ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "မတူညီသော acceleration နှင့် calculus နည်း",
+    "titleEn": "Non Uniform Acceleration and Calculus Methods",
+    "labels": [
+     "x",
+     "y",
+     "v = ds/dt",
+     "Velocity မှ displacement"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-159",
@@ -6678,7 +8273,20 @@
     "explanationMm": "Weight သည် ကမ္ဘာမြေက စာအုပ်ကို ဆွဲခြင်းဖြစ်ပြီး အတွဲမှာ စာအုပ်က ကမ္ဘာမြေကို ဆွဲခြင်းဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Newton တတိယနိယာမ action–reaction အတွဲများ",
+    "titleEn": "Newton Third Law Action Reaction Pairs",
+    "labels": [
+     "x",
+     "y",
+     "Newton Third Law Action Rea…",
+     "နိယာမ ဖော်ပြချက်"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-160",
@@ -6720,7 +8328,15 @@
     "explanationMm": "a = 50÷(4+6) = 50÷10 = 5 m/s² ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "ရှုပ်ထွေးသော စနစ်များအတွက် free body diagram",
+    "titleEn": "Free Body Diagrams for Complex Systems",
+    "labels": [
+     "F = ma ကို ဦးတည်ချက်အလိုက် ရေ…",
+     "Free Body Diagrams for Comp…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-161",
@@ -6762,7 +8378,19 @@
     "explanationMm": "Momentum = 4 kg m/s၊ စုစုပေါင်း mass = 2 kg ဖြစ်သောကြောင့် v = 4÷2 = 2 m/s ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "နှစ်ဖက်မြင် တိုက်မိမှုများ",
+    "titleEn": "Two Body Collisions in Two Dimensions",
+    "labels": [
+     "time",
+     "rate",
+     "Two Body Collisions in Tw…"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-162",
@@ -6804,7 +8432,20 @@
     "explanationMm": "e = 3÷6 = 0.50 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Coefficient of restitution",
+    "titleEn": "Coefficient of Restitution",
+    "labels": [
+     "x",
+     "y",
+     "e = ခွဲထွက်နှုန်း ÷ ချဉ်းကပ်န…",
+     "အဓိပ္ပာယ်"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-163",
@@ -6846,7 +8487,20 @@
     "explanationMm": "Triangle ဧရိယာ = ½×0.20×40 = 4.0 J ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Force–displacement graph မှ variable force ၏ အလုပ်",
+    "titleEn": "Variable Force Work from Force Displacement Graphs",
+    "labels": [
+     "x",
+     "y",
+     "force = အလုပ် ÷ displacement…",
+     "ဧရိယာအဖြစ် အလုပ်"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-164",
@@ -6888,7 +8542,20 @@
     "explanationMm": "F = P÷v = 40,000÷20 = 2000 N ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ယာဉ်များတွင် power၊ force နှင့် velocity",
+    "titleEn": "Power Force and Velocity in Vehicles",
+    "labels": [
+     "x",
+     "y",
+     "P = Fv ဖြစ်သည်",
+     "P = Fv ဆက်စပ်မှု"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-165",
@@ -6930,7 +8597,20 @@
     "explanationMm": "ဆုံးရှုံးမှု = 8 − 6 = 2 J ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ပစ္စည်းများတွင် elastic hysteresis နှင့် စွမ်းအင်ဆုံးရှုံးမ…",
+    "titleEn": "Elastic Hysteresis and Energy Loss in Materials",
+    "labels": [
+     "x",
+     "y",
+     "Elastic Hysteresis and Ener…",
+     "Loading နှင့် unloading မျဉ်းကွေး"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-166",
@@ -6972,7 +8652,20 @@
     "explanationMm": "Working load = 60,000÷10 = 6000 N ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Breaking stress နှင့် structure များတွင် safety factor",
+    "titleEn": "Breaking Stress and Safety Factors in Structures",
+    "labels": [
+     "x",
+     "y",
+     "force = breaking stress × ဧရိ…",
+     "Breaking stress"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-167",
@@ -7014,7 +8707,15 @@
     "explanationMm": "Torque = Iα = 0.50×8.0 = 4.0 N m ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "Torque နှင့် rotational dynamics",
+    "titleEn": "Torque and Rotational Dynamics Alpha",
+    "labels": [
+     "Torque = Iα ဖြစ်သည်",
+     "Torque and Rotational Dynam…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-168",
@@ -7056,7 +8757,20 @@
     "explanationMm": "Translational energy အပြင် rotational energy ပါ ရှိသောကြောင့် စုစုပေါင်း ပိုကြီးသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "မချော်ဘဲ လိမ့်ခြင်း စွမ်းအင်ပြဿနာများ",
+    "titleEn": "Rolling Without Slipping Energy Problems",
+    "labels": [
+     "x",
+     "y",
+     "v = ωr ဖြစ်သည်",
+     "အခြေအနေ v = ωr"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-169",
@@ -7098,7 +8812,20 @@
     "explanationMm": "Angular momentum သည် လည်ပတ် axis တလျှောက် ဦးတည်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Gyroscope precession အခြေခံ",
+    "titleEn": "Gyroscopic Precession Basics",
+    "labels": [
+     "x",
+     "y",
+     "Gyroscopic Precession Basics",
+     "Angular momentum ဦးတည်ချက်"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-170",
@@ -7140,7 +8867,15 @@
     "explanationMm": "Momentum = 2×6 = 12 kg m/s ဖြစ်သောကြောင့် v = 12÷3 = 4 m/s ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "ပေါက်ကွဲသော စနစ်များတွင် centre of mass ရွေ့လျားမှု",
+    "titleEn": "Centre of Mass Motion of Exploding Systems",
+    "labels": [
+     "Centre of Mass Motion of Ex…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-171",
@@ -7182,7 +8917,16 @@
     "explanationMm": "အောက်ဆုံးတွင် T = mg + mv²/r ဖြစ်သောကြောင့် tension အကြီးဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "ဒေါင်လိုက် စက်ဝိုင်းရွေ့လျားမှုတွင် tension ပြောင်းလဲခြင်း",
+    "titleEn": "Vertical Circular Motion Tension Variation",
+    "labels": [
+     "r",
+     "C = 2πr",
+     "Vertical Circular Motion Te…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-172",
@@ -7224,7 +8968,15 @@
     "explanationMm": "KE = +GMm/(2r)၊ total = −GMm/(2r) ဖြစ်သောကြောင့် ပမာဏတူပြီး အနှုတ် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "စက်ဝိုင်းပတ်လမ်းတွင် satellite စွမ်းအင်",
+    "titleEn": "Satellite Energy in Circular Orbit",
+    "labels": [
+     "Satellite Energy in Cir…",
+     "orbit"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-173",
@@ -7266,7 +9018,16 @@
     "explanationMm": "စက်ဝိုင်းပတ်လမ်းနှစ်ခုကို ellipse ပတ်လမ်းဖြင့် ဆက်သွယ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Transfer orbit နှင့် Hohmann transfer",
+    "titleEn": "Transfer Orbits and Hohmann Transfer",
+    "labels": [
+     "Transfer Orbits and Hohmann…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-174",
@@ -7308,7 +9069,16 @@
     "explanationMm": "Tidal force ∝ 1/r³ ဖြစ်သောကြောင့် အချိုးမှာ 1/8 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "Tidal force နှင့် Roche limit အခြေခံ",
+    "titleEn": "Tidal Forces and Roche Limit Basics",
+    "labels": [
+     "r",
+     "C = 2πr",
+     "Tidal Forces and Roche Limi…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-175",
@@ -7350,7 +9120,16 @@
     "explanationMm": "ဘက်ပေါင်းစုံမှ ဆွဲငင်မှုများ ဖျက်ဆီးသောကြောင့် ဗဟိုတွင် g = 0 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "Uniform sphere အတွင်းရှိ gravitational field",
+    "titleEn": "Gravitational Field Inside a Uniform Sphere",
+    "labels": [
+     "r",
+     "g = GM/r² ဖြစ်သည်",
+     "Gravitational Field Inside…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-176",
@@ -7392,7 +9171,15 @@
     "explanationMm": "Mass ကြီးသော ကြယ်သည် centre of mass နှင့် ပိုနီးသည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "Binary star ပတ်လမ်းများ",
+    "titleEn": "Binary Star Orbits",
+    "labels": [
+     "Binary Star Orbits",
+     "orbit"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-177",
@@ -7434,7 +9221,17 @@
     "explanationMm": "ဦးတည်ချက် ပြောင်းရန် ဗဟိုသို့ centripetal force လိုအပ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Non-inertial frame နှင့် centrifugal effect",
+    "titleEn": "Non Inertial Frames and Centrifugal Effect",
+    "labels": [
+     "Inertial frame",
+     "Centrifugal pseudo force",
+     "Coriolis effect",
+     "Pseudo force များသည် accelerating frame…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-178",
@@ -7476,7 +9273,15 @@
     "explanationMm": "M ∝ r³ ဖြစ်သောကြောင့် အချိုးမှာ 2³ = 8 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "Kepler တတိယနိယာမဖြင့် ဗဟိုအရာ mass ရှာခြင်း",
+    "titleEn": "Kepler Third Law Deriving Central Mass",
+    "labels": [
+     "Kepler Third Law Derivi…",
+     "orbit"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-179",
@@ -7518,7 +9323,17 @@
     "explanationMm": "Δp = 1000×10×0.30 = 3000 Pa ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Hydrostatic paradox နှင့် manometer များ",
+    "titleEn": "Hydrostatic Paradox and Manometers",
+    "labels": [
+     "Hydrostatic paradox",
+     "U-tube manometer",
+     "Barometer",
+     "ဖိအားသည် အနက်ပေါ်တွင်သာ မူတည်သည်"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-180",
@@ -7560,7 +9375,17 @@
     "explanationMm": "နစ်မြုပ်သော အပိုင်း = 800÷1000 = 0.80 = 80% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ပေါလောပေါ်သော အရာများ၏ တည်ငြိမ်မှုနှင့် metacentre",
+    "titleEn": "Buoyancy of Floating Bodies and Metacentre Stability",
+    "labels": [
+     "ပေါလောပေါ်ခြင်း အခြေအနေ",
+     "တိမ်းစောင်းခြင်းနှင့် ပြန်တည့်ခြင…",
+     "Hydrometer",
+     "ပေါလောပေါ်လျှင် buoyancy = weight ဖြစ်သ…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-181",
@@ -7602,7 +9427,20 @@
     "explanationMm": "v = √(2×10×0.80) = √16 = 4.0 m/s ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Torricelli နိယာမ ထွက်ပေါက်အမြန်နှုန်း",
+    "titleEn": "Torricelli Law Efflux Speed",
+    "labels": [
+     "x",
+     "y",
+     "v = √(2gh) ဖြစ်သည်",
+     "နိယာမ ဖော်ပြချက်"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-182",
@@ -7644,7 +9482,20 @@
     "explanationMm": "Continuity အရ speed တိုးပြီး Bernoulli အရ ဖိအား လျော့နည်းသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Venturi meter ဖြင့် flow speed တိုင်းခြင်း",
+    "titleEn": "Venturi Meter Measuring Flow Speed",
+    "labels": [
+     "x",
+     "y",
+     "Venturi Meter Measuring Flo…",
+     "ကျဉ်းမြောင်းသော အပိုင်း"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-183",
@@ -7686,7 +9537,20 @@
     "explanationMm": "Drag ∝ v² ဖြစ်သောကြောင့် အချိုးမှာ 3² = 9 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Drag ညီမျှခြင်းနှင့် drag coefficient",
+    "titleEn": "Drag Equation and Drag Coefficient",
+    "labels": [
+     "x",
+     "y",
+     "F = ½ρv²C_dA ဖြစ်သည်",
+     "ပုံသေနည်း"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-184",
@@ -7728,7 +9592,16 @@
     "explanationMm": "5.5 km တိုင်း တစ်ဝက်ဖြစ်သောကြောင့် 11 km တွင် တစ်ဝက်၏ တစ်ဝက်ဖြစ်သော လေးပုံတစ်ပုံ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "လေထုတွင် အမြင့်နှင့်အမျှ ဖိအားပြောင်းလဲခြင်း",
+    "titleEn": "Pressure Variation with Altitude in Atmosphere",
+    "labels": [
+     "r",
+     "C = 2πr",
+     "Pressure Variation with Alt…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-185",
@@ -7770,7 +9643,17 @@
     "explanationMm": "Output force = 50×20 = 1000 N ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Hydraulic lift တွင် force နှင့် အလုပ် ထိန်းသိမ်းခြင်း",
+    "titleEn": "Hydraulic Lift Force and Work Conservation",
+    "labels": [
+     "Force တိုးပွားခြင်း",
+     "အကွာအဝေး ကွာခြားမှု",
+     "Brake စနစ်",
+     "ဖိအားတူညီပြီး force သည် ဧရိယာနှင့် အချိ…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-186",
@@ -7812,7 +9695,16 @@
     "explanationMm": "(1÷4)×360° = 90° ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "SHM တွင် phase နှင့် phase ကွာခြားမှု",
+    "titleEn": "Phase and Phase Difference in SHM",
+    "labels": [
+     "Phase and Phase Difference…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-187",
@@ -7854,7 +9746,16 @@
     "explanationMm": "v_max = Aω = 0.20×10 = 2.0 m/s ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Reference circle မှ SHM ရယူခြင်း",
+    "titleEn": "SHM from Reference Circle Projection",
+    "labels": [
+     "SHM from Reference Circle P…",
+     "x = A sin(ωt) ဖြစ်သည်",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-188",
@@ -7896,7 +9797,16 @@
     "explanationMm": "Period = 40÷20 = 2.0 s ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Pendulum period တိုင်း၍ g ရှာခြင်း",
+    "titleEn": "Pendulum Period Measurement and g Determination",
+    "labels": [
+     "Pendulum Period Measurement…",
+     "L graph gradient = 4π²/g ဖြစ်…",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-189",
@@ -7938,7 +9848,16 @@
     "explanationMm": "Critical damping သည် ကျော်လွန်ခြင်း မရှိဘဲ အမြန်ဆုံး ပြန်လာစေသည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Damped oscillation နှင့် critical damping အသုံးချမှု",
+    "titleEn": "Damped Oscillations Critical Damping Applications",
+    "labels": [
+     "Damped Oscillations Critica…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-190",
@@ -7980,7 +9899,16 @@
     "explanationMm": "Damping များလျှင် စွမ်းအင် ပိုမို ဆုံးရှုံးသောကြောင့် peak နိမ့်ပြီး ကျယ်လာသည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Driven oscillation amplitude–frequency မျဉ်းကွေး",
+    "titleEn": "Driven Oscillations Amplitude Frequency Curves",
+    "labels": [
+     "Driven Oscillations Amplitu…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-191",
@@ -8022,7 +9950,16 @@
     "explanationMm": "Normal mode ၏ အဓိပ္ပာယ်မှာ အပိုင်းအားလုံး တူညီသော frequency ဖြင့် တုန်ခါခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Coupled oscillator နှင့် normal mode များ",
+    "titleEn": "Coupled Oscillators and Normal Modes",
+    "labels": [
+     "Coupled Oscillators and Nor…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-192",
@@ -8064,7 +10001,16 @@
     "explanationMm": "ဗဟိုတွင် speed အကြီးဆုံးဖြစ်သောကြောင့် KE အကြီးဆုံးနှင့် PE အနည်းဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "SHM တွင် kinetic နှင့် potential စွမ်းအင် graph များ",
+    "titleEn": "Energy Exchange Kinetic Potential in SHM Graphs",
+    "labels": [
+     "Energy Exchange Kinetic Pot…",
+     "max = A√(k/m) ဖြစ်သည်",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-193",
@@ -8106,7 +10052,16 @@
     "explanationMm": "Ray များသည် စွမ်းအင် သွားသော ဦးတည်ချက်ဖြစ်ပြီး wavefront နှင့် ထောင့်မှန် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Wavefront၊ ray နှင့် Huygens နိယာမ",
+    "titleEn": "Wavefronts Rays and Huygens Principle",
+    "labels": [
+     "Wavefronts Rays and Huygens…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-194",
@@ -8148,7 +10103,15 @@
     "explanationMm": "sinθ_c = 1÷2.0 = 0.50 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "Snell နိယာမနှင့် critical angle တွက်ချက်မှုများ",
+    "titleEn": "Snell Law Critical Angle Calculations",
+    "labels": [
+     "c = 1/n ဖြစ်သည်",
+     "Snell Law Critical Angle Ca…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-195",
@@ -8190,7 +10153,16 @@
     "explanationMm": "ခရမ်းရောင်သည် wavelength အတိုဆုံးဖြစ်ပြီး အများဆုံး ကွေးသည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Dispersion၊ prism နှင့် သက်တံ့ဖြစ်ပေါ်မှု",
+    "titleEn": "Dispersion Prism and Rainbow Formation",
+    "labels": [
+     "Dispersion Prism and Rainbo…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-196",
@@ -8232,7 +10204,16 @@
     "explanationMm": "Δy ∝ 1/d ဖြစ်သောကြောင့် d နှစ်ဆတိုးလျှင် Δy တစ်ဝက် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Young double slit fringe အကွာအဝေး",
+    "titleEn": "Young Double Slit Fringe Spacing",
+    "labels": [
+     "Young Double Slit Fringe Sp…",
+     "y = λD/d ဖြစ်သည်",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-197",
@@ -8274,7 +10255,16 @@
     "explanationMm": "Phase ကွာခြားမှု မပြောင်းသော coherent ရင်းမြစ်များ လိုအပ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Coherence နှင့် တည်ငြိမ်သော interference အခြေအနေများ",
+    "titleEn": "Coherence and Conditions for Stable Interference",
+    "labels": [
+     "Coherence and Conditions fo…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-198",
@@ -8316,7 +10306,16 @@
     "explanationMm": "θ ∝ 1/D ဖြစ်သောကြောင့် D နှစ်ဆတိုးလျှင် θ တစ်ဝက် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Diffraction limit နှင့် telescope resolving power",
+    "titleEn": "Diffraction Limit and Resolving Power of Telescopes",
+    "labels": [
+     "Diffraction Limit and Resol…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-199",
@@ -8358,7 +10357,16 @@
     "explanationMm": "tanθ_B = 1.0 ဖြစ်သောကြောင့် θ_B = 45° ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Reflection ဖြင့် polarisation နှင့် Brewster ထောင့်",
+    "titleEn": "Polarisation by Reflection Brewster Angle",
+    "labels": [
+     "Polarisation by Reflection…",
+     "B = n ဖြစ်သည်",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-200",
@@ -8400,7 +10408,16 @@
     "explanationMm": "Beat frequency = 260 − 256 = 4 Hz ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "အသံ beats နှင့် beat frequency",
+    "titleEn": "Sound Beats and Beat Frequency",
+    "labels": [
+     "Sound Beats and Beat Freque…",
+     "Beat frequency = frequency ကွ…",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-201",
@@ -8442,7 +10459,16 @@
     "explanationMm": "တတိယ harmonic = 3×150 = 450 Hz ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Harmonics၊ timbre နှင့် ဂီတတူရိယာများ",
+    "titleEn": "Harmonics Timbre and Musical Instruments",
+    "labels": [
+     "Harmonics Timbre and Musica…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-202",
@@ -8484,7 +10510,16 @@
     "explanationMm": "I ∝ 1/r² ဖြစ်သောကြောင့် အချိုးမှာ 1÷16 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "လှိုင်းများအတွက် intensity inverse square နိယာမ",
+    "titleEn": "Intensity Inverse Square Law for Waves",
+    "labels": [
+     "Intensity Inverse Square La…",
+     "I = P/(4πr²) ဖြစ်သည်",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-203",
@@ -8526,7 +10561,16 @@
     "explanationMm": "စုစုပေါင်း power = 4 + (−1) = +3 D ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Lens ပေါင်းစပ်ခြင်းနှင့် lens နှစ်ခု စနစ်",
+    "titleEn": "Lens Combination and Two Lens Systems",
+    "labels": [
+     "Lens Combination and Two Le…",
+     "P = 1/f ဖြစ်ပြီး ယူနစ်မှာ dio…",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-204",
@@ -8568,7 +10612,16 @@
     "explanationMm": "ပုံရိပ်ကို retina ပေါ်သို့ နောက်ဆုတ်ရန် diverging lens လိုအပ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "မျက်စိချို့ယွင်းချက်များနှင့် ပြင်ဆင်သော lens များ",
+    "titleEn": "Camera Eye Defects and Correction Lenses",
+    "labels": [
+     "Camera Eye Defects and Corr…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-205",
@@ -8610,7 +10663,17 @@
     "explanationMm": "20 + 273 = 293 K ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "အပူချိန်စကေးများနှင့် absolute zero",
+    "titleEn": "Temperature Scales and Absolute Zero",
+    "labels": [
+     "Temperature Scales and Abso…"
+    ],
+    "values": [
+     -2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-206",
@@ -8652,7 +10715,20 @@
     "explanationMm": "Thermal equilibrium တွင် အပူချိန် တူညီသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Thermal equilibrium နှင့် zeroth နိယာမ",
+    "titleEn": "Thermal Equilibrium Zeroth Law",
+    "labels": [
+     "x",
+     "y",
+     "Thermal Equilibrium Zeroth…",
+     "Thermal equilibrium"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-207",
@@ -8694,7 +10770,20 @@
     "explanationMm": "Ideal gas internal energy သည် အပူချိန်ပေါ်တွင်သာ မူတည်သောကြောင့် မပြောင်းပါ။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Ideal gas internal energy နှင့် degrees of freedom",
+    "titleEn": "Internal Energy of Ideal Gas and Degrees of Freedom",
+    "labels": [
+     "x",
+     "y",
+     "Internal Energy of Ideal Ga…",
+     "Internal energy အဓိပ္ပာယ်"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-208",
@@ -8736,7 +10825,17 @@
     "explanationMm": "Cp = Cv + R = 20 + 8.3 = 28.3 J/mol K ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Molar heat capacity Cp နှင့် Cv",
+    "titleEn": "Molar Heat Capacities Cp and Cv",
+    "labels": [
+     "Cv အဓိပ္ပာယ်",
+     "Cp အဓိပ္ပာယ်",
+     "အချိုး gamma",
+     "Cp − Cv = R ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-209",
@@ -8778,7 +10877,20 @@
     "explanationMm": "အလုပ် ထည့်သွင်းပြီး အပူ မထွက်သောကြောင့် internal energy နှင့် အပူချိန် တိုးလာသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Adiabatic ဆက်စပ်မှု ဖိအား ထုထည် အပူချိန်",
+    "titleEn": "Adiabatic Relations Pressure Volume Temperature",
+    "labels": [
+     "x",
+     "y",
+     "Adiabatic Relations Pressur…",
+     "Adiabatic အခြေအနေ"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-210",
@@ -8820,7 +10932,17 @@
     "explanationMm": "အလုပ်နှင့် အပူကူးဆက်မှု မရှိသောကြောင့် internal energy နှင့် အပူချိန် မပြောင်းပါ။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Free expansion နှင့် throttling ဖြစ်စဉ်",
+    "titleEn": "Free Expansion and Throttling Process",
+    "labels": [
+     "Free expansion",
+     "Throttling",
+     "Entropy တိုးလာခြင်း",
+     "Free expansion တွင် အပူချိန် မပြောင်းပါ…"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-211",
@@ -8862,7 +10984,20 @@
     "explanationMm": "အပူ = mL = 2.0×334 = 668 kJ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Phase ပြောင်းလဲမှု heating curve တွက်ချက်မှုများ",
+    "titleEn": "Phase Change Heating Curves and Latent Heat Calculations",
+    "labels": [
+     "x",
+     "y",
+     "Phase Change Heating Curves…",
+     "Heating curve ဖတ်ခြင်း"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-212",
@@ -8904,7 +11039,17 @@
     "explanationMm": "Blackbody အတွက် emissivity e = 1 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Blackbody radiation နှင့် emissivity",
+    "titleEn": "Blackbody Radiation and Emissivity",
+    "labels": [
+     "Blackbody အဓိပ္ပာယ်",
+     "Stefan နိယာမ ယေဘုယျ",
+     "အသုံးချမှုများ",
+     "P = eσAT⁴ ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-213",
@@ -8946,7 +11091,17 @@
     "explanationMm": "COP = 600÷200 = 3.0 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Coefficient of performance တွက်ချက်မှုများ",
+    "titleEn": "Coefficient of Performance Calculations",
+    "labels": [
+     "COP အဓိပ္ပာယ်",
+     "Heat pump COP",
+     "အပူချိန် ကန့်သတ်ချက်",
+     "COP = ဖယ်ရှားသော အပူ ÷ အလုပ် ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-214",
@@ -8988,7 +11143,16 @@
     "explanationMm": "F ∝ 1/r² ဖြစ်သောကြောင့် အချိုးမှာ 1/4 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Coulomb နိယာမ တွက်ချက်မှုများ",
+    "titleEn": "Coulomb Law Calculations",
+    "labels": [
+     "Coulomb Law Calculations",
+     "F = kQ₁Q₂/r² ဖြစ်သည်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-215",
@@ -9030,7 +11194,16 @@
     "explanationMm": "Potential မပြောင်းသောကြောင့် အလုပ် သုည ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Electric field မျဉ်းများနှင့် equipotential မျက်နှာပြင်များ",
+    "titleEn": "Electric Field Lines Equipotential Surfaces",
+    "labels": [
+     "Electric Field Lines Equipo…",
+     "W = QΔV ဖြစ်သည်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-216",
@@ -9072,7 +11245,16 @@
     "explanationMm": "E = V÷d = 50÷0.010 = 5000 V/m ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Electric potential gradient နှင့် field strength",
+    "titleEn": "Electric Potential Gradient and Field Strength",
+    "labels": [
+     "Electric Potential Gradient…",
+     "E = −ΔV/Δx ဖြစ်သည်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-217",
@@ -9114,7 +11296,16 @@
     "explanationMm": "Electron အတွက် စွမ်းအင် eV တန်ဖိုးသည် voltage တန်ဖိုးနှင့် တူညီသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "တူညီသော electric field တွင် charge အမှုန် ရွေ့လျားမှု",
+    "titleEn": "Motion of Charged Particles in Uniform Electric Field",
+    "labels": [
+     "Motion of Charged Particles…",
+     "F = QE ဖြစ်သည်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-218",
@@ -9156,7 +11347,16 @@
     "explanationMm": "u ∝ E² ဖြစ်သောကြောင့် အချိုးမှာ 4 ဆ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Electric field တွင် စွမ်းအင်သိပ်သည်းမှု",
+    "titleEn": "Capacitance Energy Density in Electric Field",
+    "labels": [
+     "Capacitance Energy Density…",
+     "u = ½ε₀E² ဖြစ်သည်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-219",
@@ -9198,7 +11398,16 @@
     "explanationMm": "Capacitance သည် dielectric constant နှင့် အချိုးကျသောကြောင့် 5 ဆ တိုးသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Dielectric polarisation နှင့် breakdown voltage",
+    "titleEn": "Dielectric Polarisation and Breakdown Voltage",
+    "labels": [
+     "Dielectric Polarisation and…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-220",
@@ -9240,7 +11449,16 @@
     "explanationMm": "တူညီသော charge များ တွန်းကန်သောကြောင့် electric field သည် repulsive ဖြစ်နိုင်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "Gravitational နှင့် electric field နှိုင်းယှဉ်ခြင်း",
+    "titleEn": "Gravitational vs Electric Fields Comparison",
+    "labels": [
+     "Gravitational",
+     "Electric Fields Com…",
+     "တူညီချက်များ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-221",
@@ -9282,7 +11500,20 @@
     "explanationMm": "E = 60÷0.30 = 200 V/m ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Potential–distance graph မှ field strength ရှာခြင်း",
+    "titleEn": "Field Strength from Potential Distance Graphs",
+    "labels": [
+     "x",
+     "y",
+     "W = QΔV ဖြစ်သည်",
+     "Gradient ဖတ်ခြင်း"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-222",
@@ -9324,7 +11555,16 @@
     "explanationMm": "J = I÷A = 4÷(2×10⁻⁶) = 2×10⁶ A/m² ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Drift velocity နှင့် current density",
+    "titleEn": "Drift Velocity and Current Density",
+    "labels": [
+     "Drift Velocity and Current…",
+     "I = nAvq ဖြစ်သည်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-223",
@@ -9366,7 +11606,16 @@
     "explanationMm": "Superconducting အခြေအနေတွင် resistance သုည ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Superconductivity နှင့် resistance အပူချိန်မှီခိုမှု",
+    "titleEn": "Superconductivity and Temperature Dependence of Resistance",
+    "labels": [
+     "Superconductivity and Tempe…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-224",
@@ -9408,7 +11657,16 @@
     "explanationMm": "R₄ = R₃×R₂÷R₁ = 30×20÷10 = 60 Ω ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Wheatstone bridge နှင့် null နည်း",
+    "titleEn": "Wheatstone Bridge and Null Method",
+    "labels": [
+     "Wheatstone Bridge and Null…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-225",
@@ -9450,7 +11708,16 @@
     "explanationMm": "Shunt ဟု ခေါ်သော resistance နည်းသော resistor ကို parallel ချိတ်ရသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Ammeter voltmeter shunt နှင့် multiplier resistor များ",
+    "titleEn": "Ammeters Voltmeters Shunt and Multiplier Resistors",
+    "labels": [
+     "Ammeters Voltmeters Shunt a…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-226",
@@ -9492,7 +11759,16 @@
     "explanationMm": "Φ = BA = 2.0×0.030 = 0.060 Wb ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Magnetic flux နှင့် flux linkage",
+    "titleEn": "Magnetic Flux and Flux Linkage",
+    "labels": [
+     "Magnetic Flux and Flux Link…",
+     "Flux linkage = NΦ ဖြစ်သည်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-227",
@@ -9534,7 +11810,16 @@
     "explanationMm": "ε₀ ∝ ω ဖြစ်ပြီး frequency လည်း ω နှင့် အချိုးကျသောကြောင့် နှစ်ခုလုံး နှစ်ဆတိုးသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "လည်နေသော coil တွင် induced emf နှင့် AC generator ညီမျှခြင်း",
+    "titleEn": "Induced EMF in Rotating Coil AC Generator Equation",
+    "labels": [
+     "Induced EMF in Rotating Coi…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-228",
@@ -9576,7 +11861,16 @@
     "explanationMm": "E = 0.5×0.40×25 = 5.0 J ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Self inductance နှင့် inductor တွင် သိမ်းဆည်းသော စွမ်းအင်",
+    "titleEn": "Self Inductance and Energy Stored in Inductor",
+    "labels": [
+     "Self Inductance and Energy…",
+     "E = ½LI² ဖြစ်သည်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-229",
@@ -9618,7 +11912,16 @@
     "explanationMm": "ဆုံးရှုံးမှု ∝ I² ဖြစ်သောကြောင့် current တစ်ဝက်ဖြစ်လျှင် ဆုံးရှုံးမှု လေးပုံတစ်ပုံ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Mutual inductance နှင့် transformer ဆုံးရှုံးမှုများ",
+    "titleEn": "Mutual Inductance and Transformer Efficiency Losses",
+    "labels": [
+     "Mutual Inductance and Trans…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-230",
@@ -9660,7 +11963,16 @@
     "explanationMm": "r ∝ 1/B ဖြစ်သောကြောင့် B နှစ်ဆတိုးလျှင် r တစ်ဝက် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Magnetic field တွင် charge အမှုန် စက်ဝိုင်းလမ်းကြောင်း radi…",
+    "titleEn": "Charged Particle in Magnetic Field Circular Motion Radius",
+    "labels": [
+     "Charged Particle in Magneti…",
+     "r = mv/(BQ) ဖြစ်သည်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-231",
@@ -9702,7 +12014,20 @@
     "explanationMm": "v = E÷B = 3000÷0.010 = 3.0×10⁵ m/s ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Velocity selector နှင့် mass spectrometer",
+    "titleEn": "Velocity Selector and Mass Spectrometer",
+    "labels": [
+     "x",
+     "y",
+     "v = E/B ဖြစ်သည်",
+     "Velocity selector"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-232",
@@ -9744,7 +12069,16 @@
     "explanationMm": "f = BQ/(2πm) ဖြစ်သောကြောင့် B၊ Q နှင့် m အပေါ် မူတည်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Cyclotron frequency နှင့် အမှုန် အရှိန်မြှင့်ခြင်း",
+    "titleEn": "Cyclotron Frequency and Particle Acceleration",
+    "labels": [
+     "Cyclotron Frequency and Par…",
+     "f = BQ/(2πm) ဖြစ်သည်",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-233",
@@ -9786,7 +12120,16 @@
     "explanationMm": "R = (9−3)÷0.020 = 300 Ω ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "LED လက္ခဏာများနှင့် series resistor ဒီဇိုင်း",
+    "titleEn": "LED Characteristics and Series Resistor Design",
+    "labels": [
+     "LED Characteristics and Ser…",
+     "R = (V_supply − V_LED)/I ဖြစ်…",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-234",
@@ -9828,7 +12171,16 @@
     "explanationMm": "Reverse breakdown တွင် voltage တည်ငြိမ်သောကြောင့် regulation အတွက် သုံးသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Zener diode voltage ထိန်းညှိခြင်း",
+    "titleEn": "Zener Diode Voltage Regulation",
+    "labels": [
+     "Zener Diode Voltage Regulat…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-235",
@@ -9870,7 +12222,16 @@
     "explanationMm": "အလင်းရောင် တိုးလျှင် charge သယ်ဆောင်သူများ တိုးလာပြီး resistance လျော့နည်းသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Thermistor LDR calibration မျဉ်းကွေးများ",
+    "titleEn": "Thermistors LDRs Calibration Curves",
+    "labels": [
+     "Thermistors LDRs Calibratio…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-236",
@@ -9912,7 +12273,16 @@
     "explanationMm": "အတန်းအရေအတွက် = 2⁴ = 16 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Logic circuit truth table နှင့် Boolean ရိုးရှင်းခြင်း",
+    "titleEn": "Logic Circuits Truth Tables and Boolean Simplification",
+    "labels": [
+     "Logic Circuits Truth Tables…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-237",
@@ -9954,7 +12324,16 @@
     "explanationMm": "Byte တစ်ခုတွင် bit 8 ခု ပါဝင်သောကြောင့် flip-flop 8 ခု လိုအပ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Flip-flop နှင့် digital memory အခြေခံ",
+    "titleEn": "Flip Flops and Digital Memory Basics",
+    "labels": [
+     "Flip Flops and Digital Memo…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-238",
@@ -9996,7 +12375,16 @@
     "explanationMm": "Threshold နှစ်ခုကြား hysteresis က noise ကြောင့် ထပ်ခါပြောင်းလဲမှုကို ကာကွယ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Op-amp comparator နှင့် Schmitt trigger",
+    "titleEn": "Op Amp Comparator and Schmitt Trigger",
+    "labels": [
+     "Op Amp Comparator and Schmi…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-239",
@@ -10038,7 +12426,16 @@
     "explanationMm": "KE_max = 6 − 4 = 2 eV ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Photoelectric ညီမျှခြင်း threshold frequency တွက်ချက်မှုများ",
+    "titleEn": "Photoelectric Equation Threshold Frequency Calculations",
+    "labels": [
+     "Photoelectric Equation Thre…",
+     "hf = φ + KE_max ဖြစ်သည်",
+     "battery"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-240",
@@ -10080,7 +12477,16 @@
     "explanationMm": "Photon စွမ်းအင် ဆုံးရှုံးသောကြောင့် wavelength ရှည်လာသည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Compton scattering နှင့် photon momentum",
+    "titleEn": "Compton Scattering Photon Momentum",
+    "labels": [
+     "Compton Scattering Photon M…",
+     "Photon momentum",
+     "Compton scattering"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-241",
@@ -10122,7 +12528,16 @@
     "explanationMm": "Momentum တိုးလာသောကြောင့် λ = h/p အရ wavelength တိုလာသည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Electron diffraction နှင့် Davisson–Germer စမ်းသပ်မှု",
+    "titleEn": "Electron Diffraction and Davisson Germer Experiment",
+    "labels": [
+     "Electron Diffraction and Da…",
+     "စမ်းသပ်မှု",
+     "Wavelength တွက်ခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-242",
@@ -10164,7 +12579,16 @@
     "explanationMm": "E = −13.6÷16 = −0.85 eV ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Bohr model hydrogen energy level တွက်ချက်မှုများ",
+    "titleEn": "Bohr Model Hydrogen Energy Levels Calculations",
+    "labels": [
+     "Bohr Model Hydrogen Energy…",
+     "Energy level များ",
+     "Photon ထုတ်လွှတ်ခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-243",
@@ -10206,7 +12630,16 @@
     "explanationMm": "Daughter ထုတ်လုပ်နှုန်းနှင့် decay နှုန်း တူညီသောအခါ activity များ တူညီလာသည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Radioactive decay chain နှင့် secular equilibrium",
+    "titleEn": "Radioactive Decay Chains and Secular Equilibrium",
+    "labels": [
+     "Radioactive Decay Chains an…",
+     "Decay chain",
+     "Secular equilibrium"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-244",
@@ -10248,7 +12681,16 @@
     "explanationMm": "R ∝ A^(1/3) ဖြစ်သောကြောင့် အချိုးမှာ 8^(1/3) = 2 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Nuclear radius၊ density နှင့် mass defect တွက်ချက်မှုများ",
+    "titleEn": "Nuclear Radius Density and Mass Defect Calculations",
+    "labels": [
+     "Nuclear Radius Density and…",
+     "Nuclear radius",
+     "Nuclear density"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-245",
@@ -10290,7 +12732,16 @@
     "explanationMm": "အမှုန်နှစ်ခု rest energy ပေါင်းလဒ် = 2×0.511 = 1.022 MeV ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Antiparticle၊ pair production နှင့် annihilation",
+    "titleEn": "Antiparticles Pair Production Annihilation",
+    "labels": [
+     "Antiparticles Pair Producti…",
+     "Antiparticle များ",
+     "Pair production"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-246",
@@ -10332,7 +12783,20 @@
     "explanationMm": "γ = 1÷√(1−0.64) = 1÷0.60 ≈ 1.67 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Relativistic momentum နှင့် စုစုပေါင်း စွမ်းအင်",
+    "titleEn": "Relativistic Momentum and Total Energy",
+    "labels": [
+     "x",
+     "y",
+     "E = γmc² ဖြစ်သည်",
+     "Gamma factor"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-247",
@@ -10374,7 +12838,23 @@
     "explanationMm": "Magnitude ကွာခြားမှု 5 ဖြစ်သောကြောင့် တောက်ပမှု အချိုး 100 ဆ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Magnitude စကေး apparent နှင့် absolute magnitude",
+    "titleEn": "Magnitude Scale Apparent Absolute Magnitude",
+    "labels": [
+     "Apparent magnitude",
+     "Absolute magnitude",
+     "Distance modulus",
+     "Magnitude Scale Apparen…"
+    ],
+    "values": [
+     44,
+     55,
+     66,
+     93
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-248",
@@ -10416,7 +12896,17 @@
     "explanationMm": "Period–luminosity ဆက်စပ်မှုကြောင့် အကွာအဝေး တိုင်းနိုင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Cepheid variable နှင့် distance ladder",
+    "titleEn": "Cepheid Variables Distance Ladder",
+    "labels": [
+     "Cepheid တုန်ခါမှု",
+     "အကွာအဝေး တိုင်းခြင်း",
+     "Distance ladder",
+     "Period ရှည်လေ luminosity ကြီးလေ ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-249",
@@ -10458,7 +12948,20 @@
     "explanationMm": "အစွန်းတွင် speed မလျော့ခြင်းမှာ မြင်မရသော mass ရှိကြောင်း ပြသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Galaxy rotation curve နှင့် dark matter သက်သေ",
+    "titleEn": "Galaxy Rotation Curves Dark Matter Evidence",
+    "labels": [
+     "x",
+     "y",
+     "Galaxy Rotation Curves Dark…",
+     "မျှော်လင့်ထားသော ပုံစံ"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-phy-lesson-250",
@@ -10500,7 +13003,16 @@
     "explanationMm": "နေကဲ့သို့ mass နည်းသော ကြယ်သည် planetary nebula ပြီးနောက် white dwarf ကျန်ရှိသည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "Mass နည်းသော နှင့် များသော ကြယ်များ၏ ဘဝစက်ဝန်း နှိုင်းယှဉ်ခ…",
+    "titleEn": "Life Cycle Low Mass High Mass Stars Compared",
+    "labels": [
+     "Life Cycle Low Mass…",
+     "B",
+     "တူညီသော အစပိုင်း"
+    ]
+   }
   }
  ]
 }
