@@ -1,4 +1,5 @@
-/// Mm Exam — GED + Grade 12 mock exam app. Fully offline, no account, no API.
+/// Mm Exam — GED + Grade 12 mock exam app, part of the AtuThin Ecosystem
+/// (https://www.atuthin.com/). Fully offline, no account, no API.
 ///
 /// Startup: runApp immediately with a light loading screen, then load
 /// content + saved state asynchronously. Storage is never awaited before
@@ -56,6 +57,14 @@ class MmExamApp extends StatelessWidget {
                       Text(
                         'Mm Exam',
                         style: Theme.of(context).textTheme.headlineMedium,
+                      ),
+                      const SizedBox(height: 4),
+                      Text(
+                        state.s.appSubtitle,
+                        style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                          color: Brand.primary,
+                          fontWeight: FontWeight.w700,
+                        ),
                       ),
                       const SizedBox(height: 16),
                       const CircularProgressIndicator(),
