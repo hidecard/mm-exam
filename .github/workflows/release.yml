@@ -6,7 +6,7 @@ on:
       tag:
         description: Release tag
         required: true
-        default: v1.5.1
+        default: v1.5.2
       include_macos:
         description: Include macOS build
         required: false
@@ -98,7 +98,7 @@ jobs:
             No account, no internet needed. Android and Windows in this release;
             macOS asset follows later.
 
-            ### What's new in v1.5.1
+            ### What's new in v1.5.2
             - TI-30XS-style scientific calculator (own design, no TI branding):
               multi-line display, 2nd functions, log/ln, trig + inverses, hyp,
               fractions, data/stat, table f(x), sto/recall, DEG/RAD
@@ -106,10 +106,11 @@ jobs:
             - Extended Response practice (GED RLA): 12 own-written paired-passage
               sets, 45-minute timer, word count, rubric self-check, model outline
               + sample thesis (first 2 sets free, rest Lifetime)
-            - Lesson diagrams: 22 own-drawn diagram types in 3,116 of 3,250
-              lessons (incl. essay structure, sentence tree, paragraph
-              structure, grammar timeline, Venn, flowchart, pie chart),
-              light/dark aware, fully offline
+            - Diagram repetition fix: lesson diagrams are now lesson-specific
+              (3,053 unique of 3,116 diagram lessons) across 27 own-drawn
+              types — no repeated generic art; new types incl. force-extension,
+              velocity-time, certainty scale, tense shift, membrane transport.
+              Light/dark aware, fully offline
             - Part of the AtuThin ecosystem: https://www.atuthin.com/mm-exam/
             - 3,250 in-app lessons: 250 per subject across 13 subjects
               (GED + Grade 12), 50 free lessons per subject
