@@ -4,8 +4,10 @@ library;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show Clipboard, ClipboardData;
 
+import 'calculator.dart';
 import 'design.dart';
 import 'exam_screen.dart';
+import 'extended_response.dart';
 import 'lessons_screens.dart';
 import 'logic.dart';
 import 'models.dart';
@@ -20,6 +22,67 @@ Widget page(Widget child) => Center(
     child: child,
   ),
 );
+
+/// AtuThin Ecosystem card (Smith 2026-12-25: Mm Exam lives under the
+/// AtuThin ecosystem). Links follow the app's copy-to-clipboard pattern —
+/// no url_launcher dependency, works fully offline.
+class EcosystemCard extends StatelessWidget {
+  final AppState state;
+  final bool compact;
+  const EcosystemCard({super.key, required this.state, this.compact = false});
+
+  static const url = 'https://www.atuthin.com/';
+
+  @override
+  Widget build(BuildContext context) {
+    final s = state.s;
+    final theme = Theme.of(context);
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(18),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const Medallion(
+              icon: Icons.school_rounded,
+              color: Brand.primary,
+              size: 52,
+            ),
+            const SizedBox(width: Space.md),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(s.ecosystemTitle, style: theme.textTheme.titleMedium),
+                  const SizedBox(height: 2),
+                  Text(
+                    compact ? s.ecosystemHomeDesc : s.ecosystemDesc,
+                    style: theme.textTheme.bodySmall,
+                  ),
+                  const SizedBox(height: 8),
+                  const SelectableText(url),
+                  const SizedBox(height: 8),
+                  OutlinedButton.icon(
+                    onPressed: () async {
+                      await Clipboard.setData(const ClipboardData(text: url));
+                      if (context.mounted) {
+                        ScaffoldMessenger.of(
+                          context,
+                        ).showSnackBar(SnackBar(content: Text(s.copied)));
+                      }
+                    },
+                    icon: const Icon(Icons.copy, size: 18),
+                    label: Text(s.copyAtuThinLink),
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
 
 // ---------------------------------------------------------------------------
 // Home
@@ -86,6 +149,8 @@ class HomeScreen extends StatelessWidget {
           ),
           const SizedBox(height: Space.lg),
           _proCard(context),
+          const SizedBox(height: Space.md),
+          EcosystemCard(state: state, compact: true),
         ],
       ),
     );
@@ -114,6 +179,23 @@ class HomeScreen extends StatelessWidget {
         ),
         const SizedBox(height: Space.sm),
         Text(s.greeting, style: Theme.of(context).textTheme.headlineSmall),
+        const SizedBox(height: 2),
+        Row(
+          children: [
+            const Icon(Icons.school_rounded, size: 16, color: Brand.primary),
+            const SizedBox(width: 6),
+            Flexible(
+              child: Text(
+                s.appSubtitle,
+                style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                  color: Brand.primary,
+                  fontWeight: FontWeight.w700,
+                ),
+                overflow: TextOverflow.ellipsis,
+              ),
+            ),
+          ],
+        ),
       ],
     );
   }
@@ -585,7 +667,10 @@ class _SubjectScreenState extends State<SubjectScreen> {
       practiceQuestions = practiceQuestions.take(freePracticeLimit).toList();
 
     return Scaffold(
-      appBar: AppBar(title: Text(widget.subject.name(state.langMm))),
+      appBar: AppBar(
+        title: Text(widget.subject.name(state.langMm)),
+        actions: calculatorActions(context, s, widget.subject.id),
+      ),
       body: page(
         ListView(
           padding: const EdgeInsets.all(16),
@@ -720,6 +805,20 @@ class _SubjectScreenState extends State<SubjectScreen> {
                 ),
               ),
             ),
+            if (widget.subject.id == 'ged-rla') ...[
+              const SizedBox(height: 20),
+              SectionHeader(title: s.erTitle),
+              const SizedBox(height: 12),
+              ErEntryCard(
+                state: state,
+                onLocked: () => Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (_) => LicenceScreen(state: state),
+                  ),
+                ),
+              ),
+            ],
             const SizedBox(height: 20),
             SectionHeader(title: s.practice),
             const SizedBox(height: 8),
@@ -1218,6 +1317,11 @@ class _LicenceScreenState extends State<LicenceScreen> {
                 ),
               ),
             ),
+            const SizedBox(height: 8),
+            EcosystemCard(state: state),
+            const SizedBox(height: 8),
+            Text(s.ecosystemLifetimeNote, style: theme.textTheme.bodySmall),
+            const SizedBox(height: 8),
             Text(s.lifetimeDesc, style: theme.textTheme.bodyMedium),
             const SizedBox(height: 8),
             Text(

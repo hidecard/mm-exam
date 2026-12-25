@@ -7,6 +7,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show Clipboard, ClipboardData;
 
 import 'exam_screen.dart';
+import 'extended_response.dart';
 import 'logic.dart';
 import 'models.dart';
 import 'pro.dart';
@@ -132,6 +133,20 @@ class ProHubScreen extends StatelessWidget {
                         : _goLicence(context),
                   ),
                 ],
+              if (track == 'ged')
+                _proTile(
+                  context,
+                  icon: Icons.edit_note_rounded,
+                  title: s.erTitle,
+                  subtitle: s.erDesc,
+                  onTap: () => Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) =>
+                          ErListScreen(state: state, onLocked: () => _goLicence(context)),
+                    ),
+                  ),
+                ),
               const SizedBox(height: 8),
               _proTile(
                 context,

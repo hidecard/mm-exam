@@ -5,14 +5,29 @@ class S {
   String t(String mmText, String en) => mm ? mmText : en;
 
   String get appName => 'Mm Exam';
+  String get appSubtitle =>
+      t('AtuThin Ecosystem ၏ အစိတ်အပိုင်း', 'Part of the AtuThin Ecosystem');
+  String get ecosystemTitle => 'AtuThin Ecosystem';
+  String get ecosystemDesc => t(
+    'Mm Exam သည် AtuThin ၏ စာမေးပွဲ လေ့ကျင့်ရေး app ဖြစ်ပါတယ်။ AtuThin မှာ သင်ခန်းစာများ လေ့လာပြီး ဒီမှာ mock စာမေးပွဲဖြင့် ကိုယ့်ကိုယ်ကို စမ်းသပ်ပါ။',
+    'Mm Exam is the exam-practice app of AtuThin. Learn the lessons on AtuThin, then test yourself with mock exams here.',
+  );
+  String get ecosystemHomeDesc => t(
+    'AtuThin သင်တန်းများနှင့် တွဲဖက် လေ့လာပါ — သင်ခန်းစာ လေ့လာပြီး mock ဖြေကြည့်ပါ။',
+    'Study alongside AtuThin courses — learn the lesson, then sit a mock.',
+  );
+  String get ecosystemLifetimeNote => t(
+    'Lifetime သည် Mm Exam အတွက်သာ ဖြစ်ပြီး AtuThin သင်တန်းများကို atuthin.com မှာ အခမဲ့ လေ့လာနိုင်ပါတယ်။',
+    'Lifetime covers Mm Exam only; AtuThin courses stay free at atuthin.com.',
+  );
+  String get copyAtuThinLink => t('AtuThin link ကူးရန်', 'Copy AtuThin link');
   String get home => t('ပင်မ', 'Home');
   String get wrongBook => t('အမှားစာအုပ်', 'Wrong Book');
   String get studyPlan => t('လေ့လာမှုအစီအစဉ်', 'Study Plan');
   String get licence => t('Lifetime ဖွင့်ရန်', 'Lifetime Unlock');
   String get loading => t('ဖွင့်နေသည်…', 'Loading…');
   String get mockExam => t('Mock စာမေးပွဲ', 'Mock Exam');
-  String get oldQuestions =>
-      t('မေးခွန်းဟောင်း ပုံစံ', 'Old Question Style');
+  String get oldQuestions => t('မေးခွန်းဟောင်း ပုံစံ', 'Old Question Style');
   String get oldQuestionsDesc => t(
     'နှစ်အလိုက် (2025/2024/2023/Pilot) စာမေးပွဲ ပုံစံတူ လေ့ကျင့်ခန်း ၂၅ ခု',
     'Year sets (2025/2024/2023/Pilot), 25 questions in that year\'s paper style',
@@ -21,12 +36,43 @@ class S {
     'အစစ် မေးခွန်းဟောင်း မဟုတ်ပါ — နှစ်အလိုက် ပုံစံတူ ကိုယ်ပိုင်ရေးထားသော လေ့ကျင့်ခန်းများ ဖြစ်ပါတယ်။',
     'Not the real past papers — own-written practice matching each year\'s paper style.',
   );
-  String get oldQuestionsStructure =>
-      t('စာမေးပွဲ ပုံစံ', 'Paper structure');
+  String get oldQuestionsStructure => t('စာမေးပွဲ ပုံစံ', 'Paper structure');
   String get oldQuestionsSourceNote => t(
     'အစစ် မေးခွန်းဟောင်းများကို Scribd / Facebook တွင် exam guide တင်ထားသူများထံ တွေ့နိုင်ပါတယ် — မူပိုင်ခွင့်ကြောင့် app ထဲ ကူးမထည့်ထားပါ။',
     'Real past papers circulate as exam-guide uploads on Scribd / Facebook — not copied into the app for copyright reasons.',
   );
+  String get erTitle => t('Extended Response လေ့ကျင့်ရန်', 'Extended Response Practice');
+  String get erDesc => t(
+    'GED RLA စာစီစာကုံး — ဆန့်ကျင်ဘက် passage နှစ်ခု၊ ၄၅ မိနစ်၊ ပထမ ၂ စုံ အခမဲ့',
+    'GED RLA essay — two opposing passages, 45 minutes, first 2 sets free',
+  );
+  String get erHonestNote => t(
+    'ကိုယ်ပိုင်ရေးထားသော လေ့ကျင့်ခန်းများ ဖြစ်ပါတယ် — အစစ် စာမေးပွဲ passage မဟုတ်ပါ။',
+    'Own-written practice sets — not real exam passages.',
+  );
+  String get erGuide => t(
+    'နည်းလမ်း: passage နှစ်ခုလုံး ဖတ်ပါ (၅ မိနစ်)၊ ဘယ်ဘက်က အထောက်အထား ပိုခိုင်မာလဲ ဆုံးဖြတ်ပါ၊ outline ချပါ (၅ မိနစ်)၊ ရေးပါ (၃၀ မိနစ်)၊ ပြန်စစ်ပါ (၅ မိနစ်)။ ကိုယ့်အမြင်ထက် passage ထဲက အထောက်အထားကို သုံးပါ။',
+    'Method: read both passages (5 min), decide which side is better supported, outline (5 min), write (30 min), proofread (5 min). Use evidence from the passages, not just your opinion.',
+  );
+  String get erStartTimer => t('Timer စရန်', 'Start timer');
+  String get erPause => t('ခဏရပ်ရန်', 'Pause');
+  String get erWords => t('စကားလုံး', 'words');
+  String get erWriteHint => t('ဒီမှာ English လို ရေးပါ…', 'Write your response in English here…');
+  String get erRubric => t('Rubric ကိုယ်တိုင် စစ်ရန်', 'Rubric self-check');
+  String get erTrait1 => t('၁။ Analysis & Evidence (ခွဲခြမ်းစိတ်ဖြာမှုနှင့် အထောက်အထား)', '1. Analysis of arguments & use of evidence');
+  List<String> get erTrait1Items => mm
+      ? const ['ဘယ်ဘက် ပိုခိုင်မာလဲ ရှင်းရှင်း ဖော်ပြထားသည်', 'Passage နှစ်ခုလုံးမှ သက်ဆိုင်ရာ အထောက်အထား သုံးထားသည်', 'အထောက်အထားက ဘာကြောင့် ခိုင်မာ/အားနည်းလဲ ရှင်းပြထားသည်']
+      : const ['Clearly states which position is better supported', 'Uses relevant evidence from BOTH passages', 'Explains why the evidence is strong or weak'];
+  String get erTrait2 => t('၂။ Development & Structure (ဖွံ့ဖြိုးမှုနှင့် ဖွဲ့စည်းပုံ)', '2. Development of ideas & organisational structure');
+  List<String> get erTrait2Items => mm
+      ? const ['နိဒါန်း၊ ကိုယ်၊ နိဂုံး ရှင်းလင်းသည်', 'အပိုဒ်တိုင်းတွင် အဓိက အချက် တစ်ခုစီ ရှိသည်', 'Transition စကားလုံးများဖြင့် ချိတ်ဆက်ထားသည်']
+      : const ['Clear introduction, body and conclusion', 'Each paragraph develops one main point', 'Ideas linked with transitions'];
+  String get erTrait3 => t('၃။ Conventions (သဒ္ဒါနှင့် စာလုံးပေါင်း)', '3. Clarity & command of conventions');
+  List<String> get erTrait3Items => mm
+      ? const ['ဝါကျ အမျိုးမျိုး သုံးထားသည်', 'သဒ္ဒါ/အချိန် အမှား နည်းသည်', 'စာလုံးပေါင်း၊ ပုဒ်ဖြတ် မှန်သည်']
+      : const ['Varied, clear sentences', 'Few grammar/tense errors', 'Spelling and punctuation mostly correct'];
+  String get erModelOutline => t('Model outline ကြည့်ရန်', 'Show model outline');
+  String get erSampleThesis => t('နမူနာ thesis', 'Sample thesis');
   String get practice => t('လေ့ကျင့်ရန်', 'Practice');
   String get start => t('စရန်', 'Start');
   String get submit => t('အဖြေတင်ရန်', 'Submit');
