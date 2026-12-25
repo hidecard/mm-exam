@@ -1,7 +1,7 @@
 name: mm_exam
 description: "Mm Exam - part of the AtuThin Ecosystem (atuthin.com). GED + Grade 12 mock exam app for Myanmar students. Fully offline, Burmese explanations, lifetime. No account, no API."
 publish_to: "none"
-version: 1.5.1+10
+version: 1.5.2+11
 
 environment:
   sdk: ^3.9.2
