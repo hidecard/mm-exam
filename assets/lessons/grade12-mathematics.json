@@ -41,7 +41,8 @@
     "answer": 0,
     "explanationMm": "D=4-20=-16<0 ဖြစ်လို့ real root မရှိပါဘူး။"
    },
-   "free": true
+   "free": true,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-02",
@@ -82,7 +83,8 @@
     "answer": 1,
     "explanationMm": "g(4)=8 ဖြစ်ပြီး f(8)=11 ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-03",
@@ -123,7 +125,8 @@
     "answer": 2,
     "explanationMm": "အထူးထောင့်တန်ဖိုးအရ cos60°=1/2 ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-04",
@@ -164,7 +167,8 @@
     "answer": 3,
     "explanationMm": "180°=π radian ဖြစ်လို့ 90°=π/2 radian ပါ။"
    },
-   "free": true
+   "free": true,
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-05",
@@ -205,7 +209,8 @@
     "answer": 0,
     "explanationMm": "power rule အရ 6×2x=12x ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-06",
@@ -246,7 +251,8 @@
     "answer": 1,
     "explanationMm": "integral က 2x² ဖြစ်ပြီး 0 ကနေ 1 အထိ 2-0=2 ရပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-07",
@@ -287,7 +293,8 @@
     "answer": 2,
     "explanationMm": "1×3+2×4=3+8=11 ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-08",
@@ -328,7 +335,8 @@
     "answer": 3,
     "explanationMm": "3×4-1×2=12-2=10 ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-09",
@@ -369,7 +377,8 @@
     "answer": 0,
     "explanationMm": "200×0.5=100 kyat ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-10",
@@ -410,7 +419,8 @@
     "answer": 1,
     "explanationMm": "IQR=13-5=8 ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-11",
@@ -451,7 +461,8 @@
     "answer": 2,
     "explanationMm": "ပတ်လည်ထောင့်က အလယ်ထောင့်ရဲ့ တစ်ဝက်ဖြစ်လို့ 50° ပါ။"
    },
-   "free": true
+   "free": true,
+   "diagram": "circle"
   },
   {
    "id": "grade12-mathematics-lesson-12",
@@ -492,7 +503,8 @@
     "answer": 3,
     "explanationMm": "ထုထည်အချိုးက အလျားအချိုးရဲ့ ကုဗဖြစ်လို့ 1:8 ပါ။"
    },
-   "free": true
+   "free": true,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-13",
@@ -528,7 +540,8 @@
     ],
     "answer": 0,
     "explanationMm": "x²+4x+7=(x+2)²+3 ဖြစ်လို့ vertex က (-2,3) ပါ။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-14",
@@ -564,7 +577,8 @@
     ],
     "answer": 1,
     "explanationMm": "x=[5±√(25-12)]/2=[5±√13]/2 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-15",
@@ -600,7 +614,8 @@
     ],
     "answer": 2,
     "explanationMm": "x²+4x²=20 ဆိုတော့ x²=4၊ x=±2 ဖြစ်ပြီး y=2x ကြောင့် (2,4) နှင့် (-2,-4) ရပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-16",
@@ -636,7 +651,8 @@
     ],
     "answer": 3,
     "explanationMm": "x=-1 ထည့်ရင် -1+2+5+1=7 ဖြစ်လို့ အကြွင်းက 7 ပါ။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-17",
@@ -672,7 +688,8 @@
     ],
     "answer": 0,
     "explanationMm": "x=-2 ထည့်ရင် 4-6-4=-6 ဖြစ်လို့ အကြွင်းက -6 ပါ။"
-   }
+   },
+   "diagram": "number-line"
   },
   {
    "id": "grade12-mathematics-lesson-18",
@@ -708,7 +725,8 @@
     ],
     "answer": 1,
     "explanationMm": "x=-2 ထည့်ရင် -8+8+2-2=0 ဖြစ်လို့ (x+2) က အချက်ပါ။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-19",
@@ -744,7 +762,8 @@
     ],
     "answer": 2,
     "explanationMm": "x=1 က root ဖြစ်ပြီး စားရင် x²+x-6=(x+3)(x-2) ရလို့ root တွေက 1, 2, -3 ပါ။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-20",
@@ -780,7 +799,8 @@
     ],
     "answer": 3,
     "explanationMm": "3x+5=A(x-2)+B(x+1) မှာ x=2 ထည့်ရင် 11=3B ဖြစ်လို့ B=11/3 ပါ။"
-   }
+   },
+   "diagram": "fraction-bar"
   },
   {
    "id": "grade12-mathematics-lesson-21",
@@ -816,7 +836,8 @@
     ],
     "answer": 0,
     "explanationMm": "32^(3/5)=(⁵√32)³=2³=8 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-22",
@@ -852,7 +873,8 @@
     ],
     "answer": 1,
     "explanationMm": "125=5³ ဖြစ်လို့ x+1=3၊ x=2 ရပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-23",
@@ -888,7 +910,8 @@
     ],
     "answer": 2,
     "explanationMm": "log₁₀(200/2)=log₁₀100=2 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-24",
@@ -924,7 +947,8 @@
     ],
     "answer": 3,
     "explanationMm": "x-1=3²=9 ဖြစ်လို့ x=10 ရပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-25",
@@ -960,7 +984,8 @@
     ],
     "answer": 0,
     "explanationMm": "u₁₂=5+11×3=5+33=38 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-26",
@@ -996,7 +1021,8 @@
     ],
     "answer": 1,
     "explanationMm": "S₈=4[4+7×5]=4×39=156 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-27",
@@ -1032,7 +1058,8 @@
     ],
     "answer": 2,
     "explanationMm": "u₅=5×3⁴=5×81=405 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-28",
@@ -1068,7 +1095,8 @@
     ],
     "answer": 3,
     "explanationMm": "r=5/20=1/4 ဖြစ်လို့ S∞=20/(3/4)=80/3 ပါ။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-29",
@@ -1104,7 +1132,8 @@
     ],
     "answer": 0,
     "explanationMm": "coefficient က 5C3×(-1)³=10×(-1)=-10 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-30",
@@ -1140,7 +1169,8 @@
     ],
     "answer": 1,
     "explanationMm": "x²≥0 ဖြစ်လို့ x²+1≥1၊ range က y≥1 ပါ။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-31",
@@ -1176,7 +1206,8 @@
     ],
     "answer": 2,
     "explanationMm": "y=3x-1 ဆိုတော့ x=(y+1)/3 ဖြစ်လို့ f⁻¹(x)=(x+1)/3 ပါ။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-32",
@@ -1212,7 +1243,8 @@
     ],
     "answer": 3,
     "explanationMm": "x+1≥3 သို့မဟုတ် x+1≤-3 ဖြစ်လို့ x≥2 သို့မဟုတ် x≤-4 ပါ။"
-   }
+   },
+   "diagram": "number-line"
   },
   {
    "id": "grade12-mathematics-lesson-33",
@@ -1248,7 +1280,8 @@
     ],
     "answer": 0,
     "explanationMm": "s=rθ=10×0.6=6 cm ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "circle"
   },
   {
    "id": "grade12-mathematics-lesson-34",
@@ -1284,7 +1317,8 @@
     ],
     "answer": 1,
     "explanationMm": "A=½×36×2=36 cm² ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "circle"
   },
   {
    "id": "grade12-mathematics-lesson-35",
@@ -1320,7 +1354,8 @@
     ],
     "answer": 2,
     "explanationMm": "period=360°/3=120° ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-36",
@@ -1356,7 +1391,8 @@
     ],
     "answer": 3,
     "explanationMm": "tan225°=tan(225°-180°)=tan45°=1 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-37",
@@ -1392,7 +1428,8 @@
     ],
     "answer": 0,
     "explanationMm": "cos²x=1-25/169=144/169 ဖြစ်လို့ cosx=12/13 ပါ။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-38",
@@ -1428,7 +1465,8 @@
     ],
     "answer": 1,
     "explanationMm": "cos15°=cos(45°-30°)=cos45°cos30°+sin45°sin30°=(√6+√2)/4 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-39",
@@ -1464,7 +1502,8 @@
     ],
     "answer": 2,
     "explanationMm": "tan2x=2(1/3)/(1-1/9)=(2/3)/(8/9)=3/4 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-40",
@@ -1500,7 +1539,8 @@
     ],
     "answer": 3,
     "explanationMm": "cos120°=-1/2 ဖြစ်ပြီး symmetry အရ x=240° လည်း ရလို့ အဖြေတွေက 120° နှင့် 240° ပါ။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-41",
@@ -1536,7 +1576,8 @@
     ],
     "answer": 0,
     "explanationMm": "sinx(2sinx-1)=0 ဆိုတော့ sinx=0 (x=0°,180°) သို့မဟုတ် sinx=1/2 (x=30°,150°) ဖြစ်လို့ အဖြေ ၄ ခု ရှိပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-42",
@@ -1572,7 +1613,8 @@
     ],
     "answer": 1,
     "explanationMm": "sinB=b·sinA/a=8×0.5/10=0.4 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-43",
@@ -1608,7 +1650,8 @@
     ],
     "answer": 2,
     "explanationMm": "ဧရိယာ=½×9×10×sin30°=45×0.5=22.5 cm² ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-44",
@@ -1644,7 +1687,8 @@
     ],
     "answer": 3,
     "explanationMm": "အရှေ့ 10 km၊ တောင် 10 km သွားလို့ အကွာအဝေး=√(100+100)=10√2 km ပါ။"
-   }
+   },
+   "diagram": "compass"
   },
   {
    "id": "grade12-mathematics-lesson-45",
@@ -1680,7 +1724,8 @@
     ],
     "answer": 0,
     "explanationMm": "R=√(25+144)=√169=13 ဖြစ်လို့ အမြင့်ဆုံးတန်ဖိုးက 13 ပါ။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-46",
@@ -1716,7 +1761,8 @@
     ],
     "answer": 1,
     "explanationMm": "1-cos²x=sin²x ဖြစ်လို့ sin²x/sinx=sinx ရပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-47",
@@ -1752,7 +1798,8 @@
     ],
     "answer": 2,
     "explanationMm": "(x²-25)/(x-5)=x+5 ဖြစ်လို့ x→5 မှာ limit က 10 ပါ။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-48",
@@ -1788,7 +1835,8 @@
     ],
     "answer": 3,
     "explanationMm": "dy/dx=2x ဖြစ်လို့ x=-1 မှာ gradient က -2 ပါ။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-49",
@@ -1824,7 +1872,8 @@
     ],
     "answer": 0,
     "explanationMm": "x⁵ ရဲ့ derivative က 5x⁴၊ -2x ရဲ့ derivative က -2 ဖြစ်လို့ dy/dx=5x⁴-2 ပါ။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-50",
@@ -1860,7 +1909,8 @@
     ],
     "answer": 1,
     "explanationMm": "product rule အရ dy/dx=x·eˣ+1·eˣ=eˣ(x+1) ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-51",
@@ -1896,7 +1946,8 @@
     ],
     "answer": 2,
     "explanationMm": "dy/dx=[2(x+3)-2x]/(x+3)²=6/(x+3)² ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-52",
@@ -1932,7 +1983,8 @@
     ],
     "answer": 3,
     "explanationMm": "dy/dx=3(x²+1)²×2x=6x(x²+1)² ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-53",
@@ -1968,7 +2020,8 @@
     ],
     "answer": 0,
     "explanationMm": "dy/dx=-sin(2x)×2=-2sin(2x) ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-54",
@@ -2004,7 +2057,8 @@
     ],
     "answer": 1,
     "explanationMm": "x=2 မှာ y=4၊ gradient=4 ဖြစ်လို့ y-4=4(x-2)၊ y=4x-4 ပါ။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-55",
@@ -2040,7 +2094,8 @@
     ],
     "answer": 2,
     "explanationMm": "dy/dx=2x-6<0 ဆိုရင် x<3 ဖြစ်လို့ ထိုအပိုင်းမှာ ကျပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-56",
@@ -2076,7 +2131,8 @@
     ],
     "answer": 3,
     "explanationMm": "dy/dx=2x-4=0 ဆိုတော့ x=2၊ y=4-8+3=-1 ဖြစ်လို့ minimum တန်ဖိုးက -1 ပါ။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-57",
@@ -2112,7 +2168,8 @@
     ],
     "answer": 0,
     "explanationMm": "ဘက်တွေ x နဲ့ 12-x၊ A=x(12-x)၊ dA/dx=12-2x=0 ဆိုတော့ x=6၊ ဧရိယာ=36 cm² ပါ။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-58",
@@ -2148,7 +2205,8 @@
     ],
     "answer": 1,
     "explanationMm": "v=ds/dt=4t+3 ဖြစ်လို့ t=2 မှာ v=11 ပါ။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-59",
@@ -2184,7 +2242,8 @@
     ],
     "answer": 2,
     "explanationMm": "dA/dt=2πr·dr/dt=2π×4×3=24π cm²/s ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-60",
@@ -2220,7 +2279,8 @@
     ],
     "answer": 3,
     "explanationMm": "∫3x²dx=x³၊ ∫2dx=2x ဖြစ်လို့ အဖြေက x³+2x+C ပါ။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-61",
@@ -2256,7 +2316,8 @@
     ],
     "answer": 0,
     "explanationMm": "[x²/2+x]₀²=2+2=4 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-62",
@@ -2292,7 +2353,8 @@
     ],
     "answer": 1,
     "explanationMm": "∫₀²2x dx=[x²]₀²=4 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-63",
@@ -2328,7 +2390,8 @@
     ],
     "answer": 2,
     "explanationMm": "u=x² ဆိုရင် du=2x dx ဖြစ်လို့ integral က ∫eᵘdu=eᵘ+C=e^(x²)+C ပါ။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-64",
@@ -2364,7 +2427,8 @@
     ],
     "answer": 3,
     "explanationMm": "ယေဘုယျအဖြေက y=Ae^(-2x) ဖြစ်ပြီး y(0)=5 ဆိုတော့ A=5၊ y=5e^(-2x) ပါ။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-65",
@@ -2400,7 +2464,8 @@
     ],
     "answer": 0,
     "explanationMm": "√(36+64)=√100=10 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "compass"
   },
   {
    "id": "grade12-mathematics-lesson-66",
@@ -2436,7 +2501,8 @@
     ],
     "answer": 1,
     "explanationMm": "(3-1, -2+5)=(2,3) ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-67",
@@ -2472,7 +2538,8 @@
     ],
     "answer": 2,
     "explanationMm": "2×4+3×(-1)=8-3=5 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-68",
@@ -2508,7 +2575,8 @@
     ],
     "answer": 3,
     "explanationMm": "t=1 ဆိုရင် r=(3,5) ရလို့ (3,5) က မျဉ်းပေါ်မှာ ရှိပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-69",
@@ -2544,7 +2612,8 @@
     ],
     "answer": 0,
     "explanationMm": "((2+6)/2,(4+10)/2)=(4,7) ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-70",
@@ -2580,7 +2649,8 @@
     ],
     "answer": 1,
     "explanationMm": "အဆင့်တိုင်းကို 3 ဖြင့် မြှောက်ရင် [[3,-6],[0,9]] ရပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-71",
@@ -2616,7 +2686,8 @@
     ],
     "answer": 2,
     "explanationMm": "ပထမအတန်း (3,4)၊ ဒုတိယအတန်း (6+5,8+6)=(11,14) ဖြစ်လို့ [[3,4],[11,14]] ပါ။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-72",
@@ -2652,7 +2723,8 @@
     ],
     "answer": 3,
     "explanationMm": "det=4×5-3×2=20-6=14 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-73",
@@ -2688,7 +2760,8 @@
     ],
     "answer": 0,
     "explanationMm": "ပေါင်းလိုက်ရင် 2x=10၊ x=5 ဖြစ်ပြီး y=7-5=2 ပါ။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-74",
@@ -2724,7 +2797,8 @@
     ],
     "answer": 1,
     "explanationMm": "[[0,-1],[1,0]]×(1,0)=(0,1) ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-75",
@@ -2760,7 +2834,8 @@
     ],
     "answer": 2,
     "explanationMm": "[[1,2],[2,4]] ရဲ့ det=4-4=0 ဖြစ်လို့ singular ပါ။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-76",
@@ -2796,7 +2871,8 @@
     ],
     "answer": 3,
     "explanationMm": "√(1+4+4)=√9=3 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-77",
@@ -2832,7 +2908,8 @@
     ],
     "answer": 0,
     "explanationMm": "4P3=4×3×2=24 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "fraction-bar"
   },
   {
    "id": "grade12-mathematics-lesson-78",
@@ -2868,7 +2945,8 @@
     ],
     "answer": 1,
     "explanationMm": "7C2=(7×6)/2=21 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "fraction-bar"
   },
   {
    "id": "grade12-mathematics-lesson-79",
@@ -2904,7 +2982,8 @@
     ],
     "answer": 2,
     "explanationMm": "0.6+0.4-0.25=0.75 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "fraction-bar"
   },
   {
    "id": "grade12-mathematics-lesson-80",
@@ -2940,7 +3019,8 @@
     ],
     "answer": 3,
     "explanationMm": "P(A|B)=0.2/0.5=0.4 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "fraction-bar"
   },
   {
    "id": "grade12-mathematics-lesson-81",
@@ -2976,7 +3056,8 @@
     ],
     "answer": 0,
     "explanationMm": "1-P(ခေါင်းတစ်ခုမှ မရ)=1-(1/2)³=7/8 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "fraction-bar"
   },
   {
    "id": "grade12-mathematics-lesson-82",
@@ -3012,7 +3093,8 @@
     ],
     "answer": 1,
     "explanationMm": "(4/5)²=16/25 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-83",
@@ -3048,7 +3130,8 @@
     ],
     "answer": 2,
     "explanationMm": "E(X)=1×0.25+3×0.75=0.25+2.25=2.5 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-84",
@@ -3084,7 +3167,8 @@
     ],
     "answer": 3,
     "explanationMm": "(5+8+12+15)/4=40/4=10 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-85",
@@ -3120,7 +3204,8 @@
     ],
     "answer": 0,
     "explanationMm": "IQR=18-10=8 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-86",
@@ -3156,7 +3241,8 @@
     ],
     "answer": 1,
     "explanationMm": "တန်ဖိုးအားလုံး mean နဲ့ တူလို့ ကွာခြားချက် သုညဖြစ်ပြီး SD=0 ပါ။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-87",
@@ -3192,7 +3278,8 @@
     ],
     "answer": 2,
     "explanationMm": "median က စုစုပေါင်းရဲ့ တစ်ဝက် 40/2=20th တန်ဖိုး ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-88",
@@ -3228,7 +3315,8 @@
     ],
     "answer": 3,
     "explanationMm": "z=(60-50)/5=2 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-89",
@@ -3264,7 +3352,8 @@
     ],
     "answer": 0,
     "explanationMm": "ဆန့်ကျင်ထောင့်ပေါင်း 180° ဖြစ်လို့ 180°-72°=108° ပါ။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-90",
@@ -3300,7 +3389,8 @@
     ],
     "answer": 1,
     "explanationMm": "အပြင်မှတ်တစ်ခုကနေ ဆွဲတဲ့ tangent နှစ်ခု အလျား တူညီလို့ 9 cm ပါ။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-91",
@@ -3336,7 +3426,8 @@
     ],
     "answer": 2,
     "explanationMm": "2×6=3x ဆိုတော့ 12=3x၊ x=4 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-92",
@@ -3372,7 +3463,8 @@
     ],
     "answer": 3,
     "explanationMm": "√(36+64)=√100=10 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-93",
@@ -3408,7 +3500,8 @@
     ],
     "answer": 0,
     "explanationMm": "gradient မြှောက်လဒ် -1 ဖြစ်ရလို့ perpendicular gradient က -1/3 ပါ။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-94",
@@ -3444,7 +3537,8 @@
     ],
     "answer": 1,
     "explanationMm": "(x-(-1))²+(y-4)²=3² ပုံစံဖြစ်လို့ ဗဟိုက (-1,4) ပါ။"
-   }
+   },
+   "diagram": "circle"
   },
   {
    "id": "grade12-mathematics-lesson-95",
@@ -3480,7 +3574,8 @@
     ],
     "answer": 2,
     "explanationMm": "radius က ရေပြင်ညီဖြစ်လို့ tangent က ဒေါင်လိုက် x=5 ပါ။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-96",
@@ -3516,7 +3611,8 @@
     ],
     "answer": 3,
     "explanationMm": "ထုထည်အချိုးက အလျားအချိုးရဲ့ သုံးထပ်ကိန်း 1:8 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-97",
@@ -3552,7 +3648,8 @@
     ],
     "answer": 0,
     "explanationMm": "√(36+64)=√100=10 cm ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-98",
@@ -3588,7 +3685,8 @@
     ],
     "answer": 1,
     "explanationMm": "V=(1/3)π×9×4=12π cm³ ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-99",
@@ -3624,7 +3722,8 @@
     ],
     "answer": 2,
     "explanationMm": "(4-2,-1+3)=(2,2) ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "grade12-mathematics-lesson-100",
@@ -3660,7 +3759,8 @@
     ],
     "answer": 3,
     "explanationMm": "7×5=35 km ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "compass"
   },
   {
    "id": "grade12-mathematics-lesson-101",
@@ -3696,7 +3796,8 @@
     ],
     "answer": 0,
     "explanationMm": "√50=5√2၊ √18=3√2 ဖြစ်လို့ ပေါင်းရင် 8√2 ရပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-102",
@@ -3732,7 +3833,8 @@
     ],
     "answer": 1,
     "explanationMm": "conjugate 3+√5 နဲ့ မြှောက်ရင် အောက်ခြေက 9-5=4 ဖြစ်လို့ (3+√5)/4 ရပါတယ်။"
-   }
+   },
+   "diagram": "fraction-bar"
   },
   {
    "id": "grade12-mathematics-lesson-103",
@@ -3768,7 +3870,8 @@
     ],
     "answer": 2,
     "explanationMm": "2x-1=7 ဆိုရင် x=4၊ 2x-1=-7 ဆိုရင် x=-3 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-104",
@@ -3804,7 +3907,8 @@
     ],
     "answer": 3,
     "explanationMm": "f(x-3) က ညာဘက် 3 ရွေ့ပြီး +2 က အပေါ် 2 ရွေ့ပါတယ်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "grade12-mathematics-lesson-105",
@@ -3840,7 +3944,8 @@
     ],
     "answer": 0,
     "explanationMm": "x₁=√4=2 ဖြစ်ပြီး x₂=√(3×2+4)=√10≈3.16 ပါ။"
-   }
+   },
+   "diagram": "number-line"
   },
   {
    "id": "grade12-mathematics-lesson-106",
@@ -3876,7 +3981,8 @@
     ],
     "answer": 1,
     "explanationMm": "2Σr+Σ1=2×15+5=35 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-107",
@@ -3912,7 +4018,8 @@
     ],
     "answer": 2,
     "explanationMm": "C(8,3)×2³=56×8=448 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-108",
@@ -3948,7 +4055,8 @@
     ],
     "answer": 3,
     "explanationMm": "x-1=0 ဖြစ်တဲ့ x=1 မှာ log မသတ်မှတ်နိုင်လို့ asymptote က x=1 ပါ။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-109",
@@ -3984,7 +4092,8 @@
     ],
     "answer": 0,
     "explanationMm": "800×0.9²=800×0.81=648 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-110",
@@ -4020,7 +4129,8 @@
     ],
     "answer": 1,
     "explanationMm": "denominator သုညဖြစ်တဲ့ x=2 နဲ့ x ကြီးရင် ချဉ်းကပ်တဲ့ y=3 က asymptote တွေပါ။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-111",
@@ -4056,7 +4166,8 @@
     ],
     "answer": 2,
     "explanationMm": "tan45°=1 ဖြစ်ပြီး 45° က principal အပိုင်းအခြားထဲမှာ ရှိပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-112",
@@ -4092,7 +4203,8 @@
     ],
     "answer": 3,
     "explanationMm": "cosθ≈1-θ²/2=1-0.01/2=0.995 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-113",
@@ -4128,7 +4240,8 @@
     ],
     "answer": 0,
     "explanationMm": "အဖြေတွေက x=30° နဲ့ x=150° ဆိုပြီး နှစ်ခု ရှိပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-114",
@@ -4164,7 +4277,8 @@
     ],
     "answer": 1,
     "explanationMm": "အောက်ခြေ diagonal က 5 ဖြစ်ပြီး tanθ=12/5 ဖြစ်လို့ θ≈67.4° ပါ။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-115",
@@ -4200,7 +4314,8 @@
     ],
     "answer": 2,
     "explanationMm": "sec²θ=1+tan²θ=1+9/16=25/16 ဖြစ်ပြီး acute ဖြစ်လို့ secθ=5/4 ပါ။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-116",
@@ -4236,7 +4351,8 @@
     ],
     "answer": 3,
     "explanationMm": "sin ရဲ့ အမြင့်ဆုံးက 1 ဖြစ်လို့ y ရဲ့ အမြင့်ဆုံးက 3+1=4 ပါ။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-117",
@@ -4272,7 +4388,8 @@
     ],
     "answer": 0,
     "explanationMm": "½×36×(π/3-sin60°)≈18×0.181≈3.26 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-118",
@@ -4308,7 +4425,8 @@
     ],
     "answer": 1,
     "explanationMm": "sec x က cos x ရဲ့ reciprocal ဖြစ်လို့ period က cos လိုပဲ 360° ပါ။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-119",
@@ -4344,7 +4462,8 @@
     ],
     "answer": 2,
     "explanationMm": "dy/dx=-x/y ဖြစ်လို့ (3,4) မှာ -3/4 ရပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-120",
@@ -4380,7 +4499,8 @@
     ],
     "answer": 3,
     "explanationMm": "dy/dx=3t/2 ဖြစ်လို့ t=2 မှာ 3 ရပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-121",
@@ -4416,7 +4536,8 @@
     ],
     "answer": 0,
     "explanationMm": "V=π∫₀³x²dx=π×9=9π ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-122",
@@ -4452,7 +4573,8 @@
     ],
     "answer": 1,
     "explanationMm": "∫₀¹(x-x²)dx=1/2-1/3=1/6 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-123",
@@ -4488,7 +4610,8 @@
     ],
     "answer": 2,
     "explanationMm": "h=1၊ တန်ဖိုးတွေက 0,1,4 ဖြစ်လို့ (1/2)[0+4+2]=3 ပါ။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-124",
@@ -4524,7 +4647,8 @@
     ],
     "answer": 3,
     "explanationMm": "အထွေထွေအဖြေက y=Ae³ˣ ဖြစ်ပြီး y(0)=2 ဆိုတော့ A=2၊ y=2e³ˣ ပါ။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-125",
@@ -4560,7 +4684,8 @@
     ],
     "answer": 0,
     "explanationMm": "by parts သုံးရင် xeˣ-∫eˣdx=(x-1)eˣ+C ရပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-126",
@@ -4596,7 +4721,8 @@
     ],
     "answer": 1,
     "explanationMm": "∫1/(x-1)dx=ln|x-1| ဖြစ်လို့ 2 နဲ့ မြှောက်ရင် 2ln|x-1|+C ပါ။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-127",
@@ -4632,7 +4758,8 @@
     ],
     "answer": 2,
     "explanationMm": "f''(x)=6x ဖြစ်ပြီး x=0 မှာ လက္ခဏာ ပြောင်းလို့ inflection က x=0 ပါ။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-128",
@@ -4668,7 +4795,8 @@
     ],
     "answer": 3,
     "explanationMm": "x₁=1.5-1.375/6.75≈1.296≈1.30 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-129",
@@ -4704,7 +4832,8 @@
     ],
     "answer": 0,
     "explanationMm": "t=2 ထည့်ရင် (1+4, 2-2, 3+8)=(5,0,11) ရပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-130",
@@ -4740,7 +4869,8 @@
     ],
     "answer": 1,
     "explanationMm": "formula သုံးရင် (0×0-0×3, 0×0-2×0, 2×3-0×0)=(0,0,6) ရပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-131",
@@ -4776,7 +4906,8 @@
     ],
     "answer": 2,
     "explanationMm": "တြိဂံပုံစံဖြစ်လို့ determinant က 2×3×4=24 ပါ။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-132",
@@ -4812,7 +4943,8 @@
     ],
     "answer": 3,
     "explanationMm": "diagonal အဆင့်တစ်ခုချင်းစီရဲ့ reciprocal က diag(1/2,-1,1/4) ပါ။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-133",
@@ -4848,7 +4980,8 @@
     ],
     "answer": 0,
     "explanationMm": "det=2×3-0=6 ဖြစ်လို့ ဧရိယာက 6 ဆ ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-134",
@@ -4884,7 +5017,8 @@
     ],
     "answer": 1,
     "explanationMm": "(1,2,2) ထည့်ရင် 2-2+6=6 ဖြစ်လို့ plane ပေါ်မှာ ရှိပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-135",
@@ -4920,7 +5054,8 @@
     ],
     "answer": 2,
     "explanationMm": "z=1 ဆိုတော့ y=4-1=3၊ x=6-3-1=2 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-136",
@@ -4956,7 +5091,8 @@
     ],
     "answer": 3,
     "explanationMm": "P(X=5)=(1/2)⁵=1/32 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-137",
@@ -4992,7 +5128,8 @@
     ],
     "answer": 0,
     "explanationMm": "E(X)=1၊ E(X²)=2 ဖြစ်လို့ Var(X)=2-1²=1 ပါ။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-138",
@@ -5028,7 +5165,8 @@
     ],
     "answer": 1,
     "explanationMm": "r က -1 နဲ့ နီးလို့ အားကောင်းတဲ့ negative correlation ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-139",
@@ -5064,7 +5202,8 @@
     ],
     "answer": 2,
     "explanationMm": "y=2+0.5×10=2+5=7 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-140",
@@ -5100,7 +5239,8 @@
     ],
     "answer": 3,
     "explanationMm": "stratified random sampling က အုပ်စုခွဲတွေကနေ အချိုးကျ ကျပန်းရွေးပါတယ်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-141",
@@ -5136,7 +5276,8 @@
     ],
     "answer": 0,
     "explanationMm": "frequency density=20÷5=4 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "grade12-mathematics-lesson-142",
@@ -5172,7 +5313,8 @@
     ],
     "answer": 1,
     "explanationMm": "IQR=Q3-Q1=18-7=11 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-143",
@@ -5208,7 +5350,8 @@
     ],
     "answer": 2,
     "explanationMm": "z=(70-60)/5=10/5=2 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-144",
@@ -5244,7 +5387,8 @@
     ],
     "answer": 3,
     "explanationMm": "တစ်ဝက်က √(100-36)=8 ဖြစ်လို့ chord အလျားက 16 ပါ။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-145",
@@ -5280,7 +5424,8 @@
     ],
     "answer": 0,
     "explanationMm": "ထုထည်အချိုးက k³=3³=27 ဖြစ်လို့ 27:1 ပါ။"
-   }
+   },
+   "diagram": "fraction-bar"
   },
   {
    "id": "grade12-mathematics-lesson-146",
@@ -5316,7 +5461,8 @@
     ],
     "answer": 1,
     "explanationMm": "V=(π×4/3)(36+18+9)=(4π/3)×63=84π ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-147",
@@ -5352,7 +5498,8 @@
     ],
     "answer": 2,
     "explanationMm": "x²=25-9=16 ဖြစ်လို့ x=±4 ဆိုပြီး ဆုံမှတ် နှစ်ခု ရှိပါတယ်။"
-   }
+   },
+   "diagram": "circle"
   },
   {
    "id": "grade12-mathematics-lesson-148",
@@ -5388,7 +5535,8 @@
     ],
     "answer": 3,
     "explanationMm": "360°÷5=72° ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-149",
@@ -5424,7 +5572,8 @@
     ],
     "answer": 0,
     "explanationMm": "A နဲ့ B ကနေ အကွာအဝေး တူတဲ့မှတ်တွေက perpendicular bisector ပေါ်မှာ ရှိပါတယ်။"
-   }
+   },
+   "diagram": "circle"
   },
   {
    "id": "grade12-mathematics-lesson-150",
@@ -5460,7 +5609,8 @@
     ],
     "answer": 1,
     "explanationMm": "ဘက်နှစ်စုံနဲ့ ကြားထောင့် တူတာက SAS စံ ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-151",
@@ -5496,7 +5646,8 @@
     ],
     "answer": 3,
     "explanationMm": "f'(x)=3x²-3=0 မှ x=±1 ရပြီး f(-1)=-1+3=2 သည် local maximum ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-152",
@@ -5532,7 +5683,8 @@
     ],
     "answer": 0,
     "explanationMm": "denominator သုညဖြစ်သော x=2 သည် vertical၊ x ကြီးလာလျှင် y→3 မို့ horizontal asymptote ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-153",
@@ -5568,7 +5720,8 @@
     ],
     "answer": 1,
     "explanationMm": "base 2>1 မို့ x<2⁴=16 ဖြစ်ပြီး log အတွက် x>0 လိုအပ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-154",
@@ -5604,7 +5757,8 @@
     ],
     "answer": 2,
     "explanationMm": "32=2⁵ ဖြစ်ပြီး base 2>1 မို့ x>5 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-155",
@@ -5640,7 +5794,8 @@
     ],
     "answer": 3,
     "explanationMm": "20×21/2=210 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-156",
@@ -5676,7 +5831,8 @@
     ],
     "answer": 0,
     "explanationMm": "n=1 တွင် 8၊ n=2 တွင် 80 ရပြီး induction ဖြင့် 8 ဖြင့် အမြဲစားပြတ်ကြောင်း ပြနိုင်သည်။"
-   }
+   },
+   "diagram": "number-line"
   },
   {
    "id": "grade12-mathematics-lesson-157",
@@ -5712,7 +5868,8 @@
     ],
     "answer": 1,
     "explanationMm": "u₂=2×1+3=5၊ u₃=2×5+3=13 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-158",
@@ -5748,7 +5905,8 @@
     ],
     "answer": 2,
     "explanationMm": "6×7×13/6=91 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-159",
@@ -5784,7 +5942,8 @@
     ],
     "answer": 3,
     "explanationMm": "3(x-1)+4=3x+1 ဖြစ်၍ ပထမအဖြေ မှန်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-160",
@@ -5820,7 +5979,8 @@
     ],
     "answer": 0,
     "explanationMm": "1-x+x²-x³+... ဖြစ်၍ x³ ၏ coefficient မှာ -1 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-161",
@@ -5856,7 +6016,8 @@
     ],
     "answer": 1,
     "explanationMm": "3 မှ အကွာအဝေး 2 ထက် နည်းသောကြောင့် 1<x<5 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "number-line"
   },
   {
    "id": "grade12-mathematics-lesson-162",
@@ -5892,7 +6053,8 @@
     ],
     "answer": 2,
     "explanationMm": "အချက်နှစ်ခု လက္ခဏာတူမှသာ အပိုင်းကိန်း အပေါင်းဖြစ်သောကြောင့် x<-2 သို့မဟုတ် x>1 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "fraction-bar"
   },
   {
    "id": "grade12-mathematics-lesson-163",
@@ -5928,7 +6090,8 @@
     ],
     "answer": 3,
     "explanationMm": "domain ကန့်သတ်ထားသောကြောင့် f⁻¹(x)=√x ဖြစ်ပြီး √9=3 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-164",
@@ -5964,7 +6127,8 @@
     ],
     "answer": 0,
     "explanationMm": "f(f(x))=5-(5-x)=x ဖြစ်သောကြောင့် f(x)=5-x သည် self-inverse ဖြစ်သည်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "grade12-mathematics-lesson-165",
@@ -6000,7 +6164,8 @@
     ],
     "answer": 1,
     "explanationMm": "x ၏ coefficient ကို နှိုင်းယှဉ်လျှင် a+b=7 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-166",
@@ -6036,7 +6201,8 @@
     ],
     "answer": 2,
     "explanationMm": "α+β=5၊ αβ=6 ဖြစ်၍ α²+β²=25-2×6=13 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "number-line"
   },
   {
    "id": "grade12-mathematics-lesson-167",
@@ -6072,7 +6238,8 @@
     ],
     "answer": 3,
     "explanationMm": "pH=-log₁₀(10⁻⁴)=4 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-168",
@@ -6108,7 +6275,8 @@
     ],
     "answer": 0,
     "explanationMm": "sin(75+15)°+sin(75-15)°=sin90°+sin60°=1+√3/2 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-169",
@@ -6144,7 +6312,8 @@
     ],
     "answer": 1,
     "explanationMm": "2sin45°cos30°=2×(√2/2)×(√3/2)=√6/2 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-170",
@@ -6180,7 +6349,8 @@
     ],
     "answer": 2,
     "explanationMm": "R=√(3²+4²)=√25=5 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "grade12-mathematics-lesson-171",
@@ -6216,7 +6386,8 @@
     ],
     "answer": 3,
     "explanationMm": "R=√(25+144)=√169=13 ဖြစ်၍ maximum မှာ 13 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-172",
@@ -6252,7 +6423,8 @@
     ],
     "answer": 0,
     "explanationMm": "half-angle formula ဖြင့် √((1-cos30°)/2)=(√6-√2)/4 ရသည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-173",
@@ -6288,7 +6460,8 @@
     ],
     "answer": 1,
     "explanationMm": "sinx=2t/(1+t²)=2/2=1 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-174",
@@ -6324,7 +6497,8 @@
     ],
     "answer": 2,
     "explanationMm": "cosx=1/2 ဖြစ်သောကြောင့် x=60° သို့မဟုတ် 300° ဖြစ်သည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-175",
@@ -6360,7 +6534,8 @@
     ],
     "answer": 3,
     "explanationMm": "sinx=1/2 ၏ အဖြေများမှာ 30°၊150° ဖြစ်ပြီး အကြားတွင် sinx>1/2 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-176",
@@ -6396,7 +6571,8 @@
     ],
     "answer": 0,
     "explanationMm": "tan(45°-30°) ကို ချဲ့လျှင် 2-√3 ရသည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-177",
@@ -6432,7 +6608,8 @@
     ],
     "answer": 1,
     "explanationMm": "2R=10/sin30°=20 ဖြစ်သောကြောင့် R=10 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-178",
@@ -6468,7 +6645,8 @@
     ],
     "answer": 2,
     "explanationMm": "s=21 ဖြစ်ပြီး √(21×8×7×6)=√7056=84 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-179",
@@ -6504,7 +6682,8 @@
     ],
     "answer": 3,
     "explanationMm": "m²=(2×25+2×25-36)/4=16 ဖြစ်သောကြောင့် m=4 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-180",
@@ -6540,7 +6719,8 @@
     ],
     "answer": 0,
     "explanationMm": "period=360°/2=180° ဖြစ်သည်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "grade12-mathematics-lesson-181",
@@ -6576,7 +6756,8 @@
     ],
     "answer": 1,
     "explanationMm": "period များမှာ 180° နှင့် 120° ဖြစ်ပြီး LCM မှာ 360° ဖြစ်သည်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "grade12-mathematics-lesson-182",
@@ -6612,7 +6793,8 @@
     ],
     "answer": 2,
     "explanationMm": "sinx(2cosx+1)=0 မှ x=0°,120°,180°,240° ရပြီး 90° မပါပါ။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-183",
@@ -6648,7 +6830,8 @@
     ],
     "answer": 3,
     "explanationMm": "sin3x/x=3×sin3x/(3x) ဖြစ်ပြီး sin3x/(3x)→1 မို့ limit မှာ 3 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-184",
@@ -6684,7 +6867,8 @@
     ],
     "answer": 0,
     "explanationMm": "cos60°=1/2 ဖြစ်ပြီး cos သည် even function မို့ x=±60°+360°n ဖြစ်သည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-185",
@@ -6720,7 +6904,8 @@
     ],
     "answer": 1,
     "explanationMm": "y'=x^x(lnx+1) ဖြစ်ပြီး x=1 တွင် 1×(0+1)=1 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-186",
@@ -6756,7 +6941,8 @@
     ],
     "answer": 2,
     "explanationMm": "dy/dx=3t/2 ဖြစ်ပြီး d²y/dx²=(3/2)/(2t)=3/(4t) ဖြစ်၍ t=1 တွင် 3/4 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-187",
@@ -6792,7 +6978,8 @@
     ],
     "answer": 3,
     "explanationMm": "dy/dx=-x/y=-3/4 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-188",
@@ -6828,7 +7015,8 @@
     ],
     "answer": 0,
     "explanationMm": "1/(1+x²) တွင် x=1 ထည့်လျှင် 1/2 ရသည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-189",
@@ -6864,7 +7052,8 @@
     ],
     "answer": 1,
     "explanationMm": "2^x ln2 တွင် x=0 ထည့်လျှင် ln2 ရသည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-190",
@@ -6900,7 +7089,8 @@
     ],
     "answer": 2,
     "explanationMm": "f'(x)=e^(-x)(1-x)=0 မှ x=1 ရပြီး လက္ခဏာ + မှ - သို့ ပြောင်းသောကြောင့် maximum ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-191",
@@ -6936,7 +7126,8 @@
     ],
     "answer": 3,
     "explanationMm": "x ကြီးလာလျှင် y→2x/x=2 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-192",
@@ -6972,7 +7163,8 @@
     ],
     "answer": 0,
     "explanationMm": "[arcsin(x/2)]₀¹=arcsin(1/2)=π/6 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-193",
@@ -7008,7 +7200,8 @@
     ],
     "answer": 1,
     "explanationMm": "[x/2-sin2x/4]₀^π=π/2 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-194",
@@ -7044,7 +7237,8 @@
     ],
     "answer": 2,
     "explanationMm": "arctan1-arctan0=π/4-0=π/4 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-195",
@@ -7080,7 +7274,8 @@
     ],
     "answer": 3,
     "explanationMm": "∫₀²2t²dt=16/3 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-196",
@@ -7116,7 +7311,8 @@
     ],
     "answer": 0,
     "explanationMm": "∫₀³√(1+x)dx=(2/3)(8-1)=14/3 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "circle"
   },
   {
    "id": "grade12-mathematics-lesson-197",
@@ -7152,7 +7348,8 @@
     ],
     "answer": 1,
     "explanationMm": "V=π∫₀⁴y dy=π×8=8π ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-198",
@@ -7188,7 +7385,8 @@
     ],
     "answer": 2,
     "explanationMm": "(1/3)×[x³/3]₀³=(1/3)×9=3 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-199",
@@ -7224,7 +7422,8 @@
     ],
     "answer": 3,
     "explanationMm": "by parts နှစ်ကြိမ်သုံးလျှင် e^x(x²-2x+2)+C ရသည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-200",
@@ -7260,7 +7459,8 @@
     ],
     "answer": 0,
     "explanationMm": "P=100e¹≈100×2.718=272 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-201",
@@ -7296,7 +7496,8 @@
     ],
     "answer": 1,
     "explanationMm": "T=20+80/e≈20+29.4=49.4 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-202",
@@ -7332,7 +7533,8 @@
     ],
     "answer": 2,
     "explanationMm": "y(1-y)=0 မှ y=0 သို့မဟုတ် y=1 ရသည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-203",
@@ -7368,7 +7570,8 @@
     ],
     "answer": 3,
     "explanationMm": "L'Hôpital ဖြင့် e^x/1→1 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-204",
@@ -7404,7 +7607,8 @@
     ],
     "answer": 0,
     "explanationMm": "(1/3)[0+4(1)+4]=8/3 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-205",
@@ -7440,7 +7644,8 @@
     ],
     "answer": 1,
     "explanationMm": "d=2(1)-2+3(3)=9 ဖြစ်သောကြောင့် 2x-y+3z=9 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-206",
@@ -7476,7 +7681,8 @@
     ],
     "answer": 2,
     "explanationMm": "3+2t=6 မှ t=1.5 ရသည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-207",
@@ -7512,7 +7718,8 @@
     ],
     "answer": 3,
     "explanationMm": "|d·n|=2၊ |d|=3၊ |n|=1 ဖြစ်၍ sinθ=2/3 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-208",
@@ -7548,7 +7755,8 @@
     ],
     "answer": 0,
     "explanationMm": "cosθ=1/2 ဖြစ်သောကြောင့် θ=60° ဖြစ်သည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-209",
@@ -7584,7 +7792,8 @@
     ],
     "answer": 1,
     "explanationMm": "|0-6|/√(4+1+4)=6/3=2 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-210",
@@ -7620,7 +7829,8 @@
     ],
     "answer": 2,
     "explanationMm": "normal နှစ်ခု cross product (1,1,1)×(1,-1,0)=(1,1,-2) ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-211",
@@ -7656,7 +7866,8 @@
     ],
     "answer": 3,
     "explanationMm": "ဘုံ perpendicular သည် z direction ဖြစ်ပြီး အကွာအဝေးမှာ 2 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-212",
@@ -7692,7 +7903,8 @@
     ],
     "answer": 0,
     "explanationMm": "(2-λ)²-1=0 မှ λ=3 သို့မဟုတ် 1 ရသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-213",
@@ -7728,7 +7940,8 @@
     ],
     "answer": 1,
     "explanationMm": "(1,1) သည် eigenvector ဖြစ်သောကြောင့် y=x သည် invariant ဖြစ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-214",
@@ -7764,7 +7977,8 @@
     ],
     "answer": 2,
     "explanationMm": "diagonal အဆင့်များကို သုံးထပ်တင်လျှင် 8 နှင့် 27 ရသည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-215",
@@ -7800,7 +8014,8 @@
     ],
     "answer": 3,
     "explanationMm": "|det|=3 ဖြစ်၍ ထုထည် 3 ဆ ဖြစ်ပြီး လက္ခဏာကြောင့် orientation ပြောင်းပြန်ဖြစ်သည်။"
-   }
+   },
+   "diagram": "fraction-bar"
   },
   {
    "id": "grade12-mathematics-lesson-216",
@@ -7836,7 +8051,8 @@
     ],
     "answer": 0,
     "explanationMm": "AB ၏ ပထမတန်း: [1×2+1×0, 1×0+1×1]=[2,1] ဖြစ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-217",
@@ -7872,7 +8088,8 @@
     ],
     "answer": 1,
     "explanationMm": "မျဉ်းနှစ်ကြောင်း parallel ဖြစ်ပြီး မတူညီသောကြောင့် အဖြေ မရှိပါ။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-218",
@@ -7908,7 +8125,8 @@
     ],
     "answer": 2,
     "explanationMm": "M=(2,0)၊ N=(0,3) ဖြစ်၍ MN=N-M=(-2,3) ဖြစ်သည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-219",
@@ -7944,7 +8162,8 @@
     ],
     "answer": 3,
     "explanationMm": "b×c=(6,0,0) ဖြစ်ပြီး a နှင့် dot product မှာ 6 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-220",
@@ -7980,7 +8199,8 @@
     ],
     "answer": 0,
     "explanationMm": "P(X=0)=e⁻²≈0.135 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-221",
@@ -8016,7 +8236,8 @@
     ],
     "answer": 1,
     "explanationMm": "λ=np=100×0.02=2 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-222",
@@ -8052,7 +8273,8 @@
     ],
     "answer": 2,
     "explanationMm": "0.8²×0.2=0.64×0.2=0.128 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-223",
@@ -8088,7 +8310,8 @@
     ],
     "answer": 3,
     "explanationMm": "∫₀^0.5 2x dx=0.25 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-224",
@@ -8124,7 +8347,8 @@
     ],
     "answer": 0,
     "explanationMm": "m²=0.5 မှ m=√0.5≈0.707 ရသည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-225",
@@ -8160,7 +8384,8 @@
     ],
     "answer": 1,
     "explanationMm": "∫₀¹x×2x dx=2/3 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-226",
@@ -8196,7 +8421,8 @@
     ],
     "answer": 2,
     "explanationMm": "အလျား 1 ကို စုစုပေါင်း 4 ဖြင့် စားလျှင် 0.25 ရသည်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-227",
@@ -8232,7 +8458,8 @@
     ],
     "answer": 3,
     "explanationMm": "0.03<0.05 ဖြစ်သောကြောင့် H₀ ကို ပယ်ချသည်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-228",
@@ -8268,7 +8495,8 @@
     ],
     "answer": 0,
     "explanationMm": "P(X≥9)=(C(10,9)+C(10,10))/1024=11/1024≈0.011 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "grade12-mathematics-lesson-229",
@@ -8304,7 +8532,8 @@
     ],
     "answer": 1,
     "explanationMm": "z=(52-50)/(10/5)=2/2=1 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-230",
@@ -8340,7 +8569,8 @@
     ],
     "answer": 2,
     "explanationMm": "Type I အမှားမှာ မှန်နေသော H₀ ကို ပယ်ချမိခြင်း ဖြစ်သည်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-231",
@@ -8376,7 +8606,8 @@
     ],
     "answer": 3,
     "explanationMm": "ပြည့်စုံသော အပေါင်း linear ဆက်နွယ်မှုဖြစ်သောကြောင့် r=1 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-232",
@@ -8412,7 +8643,8 @@
     ],
     "answer": 0,
     "explanationMm": "ρ=1-6×2/(5×24)=1-0.1=0.9 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-233",
@@ -8448,7 +8680,8 @@
     ],
     "answer": 1,
     "explanationMm": "Var(2x+5)=2²×9=36 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "grade12-mathematics-lesson-234",
@@ -8484,7 +8717,8 @@
     ],
     "answer": 2,
     "explanationMm": "0.0099/(0.0099+0.0495)≈0.167 ဖြစ်သောကြောင့် 16.7% ဖြစ်သည်။"
-   }
+   },
+   "diagram": "fraction-bar"
   },
   {
    "id": "grade12-mathematics-lesson-235",
@@ -8520,7 +8754,8 @@
     ],
     "answer": 3,
     "explanationMm": "Var(3X-5)=3²×4=36 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-236",
@@ -8556,7 +8791,8 @@
     ],
     "answer": 0,
     "explanationMm": "4a=12 မှ a=3 ဖြစ်သောကြောင့် focus မှာ (3,0) ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "grade12-mathematics-lesson-237",
@@ -8592,7 +8828,8 @@
     ],
     "answer": 1,
     "explanationMm": "c=4၊ a=5 ဖြစ်သောကြောင့် e=4/5=0.8 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "circle"
   },
   {
    "id": "grade12-mathematics-lesson-238",
@@ -8628,7 +8865,8 @@
     ],
     "answer": 2,
     "explanationMm": "a=3၊ b=4 ဖြစ်သောကြောင့် asymptote များမှာ y=±(4/3)x ဖြစ်သည်။"
-   }
+   },
+   "diagram": "circle"
   },
   {
    "id": "grade12-mathematics-lesson-239",
@@ -8664,7 +8902,8 @@
     ],
     "answer": 3,
     "explanationMm": "x² နှင့် y² coefficient လက္ခဏာ ဆန့်ကျင်သောကြောင့် hyperbola ဖြစ်သည်။"
-   }
+   },
+   "diagram": "circle"
   },
   {
    "id": "grade12-mathematics-lesson-240",
@@ -8700,7 +8939,8 @@
     ],
     "answer": 0,
     "explanationMm": "(x+3)²+(y-2)²=25 ဖြစ်သောကြောင့် centre မှာ (-3,2) ဖြစ်သည်။"
-   }
+   },
+   "diagram": "circle"
   },
   {
    "id": "grade12-mathematics-lesson-241",
@@ -8736,7 +8976,8 @@
     ],
     "answer": 1,
     "explanationMm": "common chord x=3 ဖြစ်ပြီး y=±4 ရသောကြောင့် ဆုံမှတ်များမှာ (3,±4) ဖြစ်သည်။"
-   }
+   },
+   "diagram": "circle"
   },
   {
    "id": "grade12-mathematics-lesson-242",
@@ -8772,7 +9013,8 @@
     ],
     "answer": 2,
     "explanationMm": "√(100-(5+3)²)=√36=6 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-243",
@@ -8808,7 +9050,8 @@
     ],
     "answer": 3,
     "explanationMm": "|9+16|/√(9+16)=25/5=5 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-244",
@@ -8844,7 +9087,8 @@
     ],
     "answer": 0,
     "explanationMm": "gradient များ 0 နှင့် 1 ဖြစ်ပြီး tanθ=1 မှ θ=45° ရသည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-245",
@@ -8880,7 +9124,8 @@
     ],
     "answer": 1,
     "explanationMm": "ခြေရင်း 4၊ အမြင့် 3 ဖြစ်သောကြောင့် ဧရိယာ=½×4×3=6 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-246",
@@ -8916,7 +9161,8 @@
     ],
     "answer": 2,
     "explanationMm": "coordinate ပျမ်းမျှမှာ (6/3,6/3)=(2,2) ဖြစ်သည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-247",
@@ -8952,7 +9198,8 @@
     ],
     "answer": 3,
     "explanationMm": "ဆန့်ကျင်ထောင့် ပေါင်းလဒ် 180° ဖြစ်သောကြောင့် 100° ဖြစ်သည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-248",
@@ -8988,7 +9235,8 @@
     ],
     "answer": 0,
     "explanationMm": "ထုထည် အချိုးမှာ 3³=27 ဖြစ်သောကြောင့် 1:27 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "circle"
   },
   {
    "id": "grade12-mathematics-lesson-249",
@@ -9024,7 +9272,8 @@
     ],
     "answer": 1,
     "explanationMm": "2πRh=2π×5×2=20π ဖြစ်သည်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "grade12-mathematics-lesson-250",
@@ -9060,7 +9309,8 @@
     ],
     "answer": 2,
     "explanationMm": "AB ၏ perpendicular bisector မှာ x=2 မျဉ်း ဖြစ်သည်။"
-   }
+   },
+   "diagram": "circle"
   }
  ]
 }
