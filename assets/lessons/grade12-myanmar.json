@@ -48,7 +48,20 @@
     "explanationMm": "“သူတို့” သည် လူအမည်နာမ်များ၏ အစားတွင် သုံးထားသောကြောင့် နာမ်စား ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "နာမ်၊ ကြိယာနှင့် နာမ်စား",
+    "titleEn": "Nouns, Verbs and Pronouns",
+    "labels": [
+     "နာမ်၊ ကြိယာနှင့် နာမ်စား",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-grammar-02",
@@ -95,7 +108,20 @@
     "explanationMm": "“နူးညံ့စွာ” သည် သီဆိုပုံကို အထူးပြုသောကြောင့် ကြိယာဝိသေသန ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "နာမဝိသေသနနှင့် ကြိယာဝိသေသန",
+    "titleEn": "Adjectives and Adverbs",
+    "labels": [
+     "နာမဝိသေသနနှင့် ကြိယာဝိသေသန",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-grammar-03",
@@ -143,7 +169,20 @@
     "explanationMm": "ဖတ်ခံရသောအရာမှာ စာအုပ်ဖြစ်ပြီး “ကို” ဝိဘတ်က ကံကို ညွှန်းပြသောကြောင့် “စာအုပ်” သည် ကံ ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ကတ္တား၊ ကံနှင့် ဝိဘတ်",
+    "titleEn": "Subject, Object and Particles",
+    "labels": [
+     "ကတ္တား၊ ကံနှင့် ဝိဘတ်",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-grammar-04",
@@ -191,7 +230,20 @@
     "explanationMm": "နေမကောင်းခြင်းမှာ အကြောင်းရင်း၊ ကျောင်းမလာနိုင်ခြင်းမှာ အကျိုးဆက်ဖြစ်သောကြောင့် “ထို့ကြောင့်” ကို သုံးရသည်။"
    },
    "free": true,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ဝါကျအမျိုးအစားနှင့် ဆက်စပ်စကား",
+    "titleEn": "Sentence Types and Connectors",
+    "labels": [
+     "ဝါကျအမျိုးအစားနှင့် ဆက်စပ…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-vocab-01",
@@ -233,7 +285,16 @@
     "explanationMm": "မြန်ဆန်ခြင်းနှင့် ဆန့်ကျင်ဘက်မှာ နှေးကွေးခြင်းဖြစ်သောကြောင့် ဆန့်ကျင်ဘက်စကားလုံးမှာ “နှေးကွေးသည်” ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "အဓိပ္ပာယ်တူနှင့် ဆန့်ကျင်ဘက် စကားလုံး",
+    "titleEn": "Synonyms and Antonyms",
+    "labels": [
+     "Synonyms",
+     "Antonyms",
+     "အဓိပ္ပာယ်တူ စကားလုံး"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-vocab-02",
@@ -440,7 +501,16 @@
     "explanationMm": "အဓိကအကြောင်းသည် စာပိုဒ်တစ်ခုလုံးကို လွှမ်းခြုံသောကြောင့် စာပိုဒ်တစ်ခုလုံးကို ဖတ်၍ အဓိကသဘောကို စဉ်းစားရသည်။"
    },
    "free": true,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "အဓိကအကြောင်းနှင့် အသေးစိတ်အချက် ရှာနည်း",
+    "titleEn": "Main Idea and Details",
+    "labels": [
+     "အဓိကအကြောင်းဆိုသည်မှာ",
+     "အသေးစိတ်အချက်ကို ရှာနည်း",
+     "ရွေးချယ်စရာများကို စစ်ဆေးနည်း"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-comprehension-02",
@@ -482,7 +552,17 @@
     "explanationMm": "မိုးသည်းထန်စွာ ရွာခြင်းမှာ အကြောင်းရင်းဖြစ်ပြီး လမ်းများ ရေလျှံခြင်းမှာ ထိုကြောင့် ဖြစ်လာသော အကျိုးဆက် ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကောက်ချက်ချခြင်းနှင့် အကြောင်းအကျိုး",
+    "titleEn": "Inference and Cause-Effect",
+    "labels": [
+     "ကောက်ချက်ချခြင်းဆိုသည်မှာ",
+     "အကြောင်းနှင့်အကျိုး ဆက်စပ်မှု",
+     "ဝေါဟာရအဓိပ္ပာယ်ကို အခြေအနေမှ ရှာန…",
+     "ကောက်ချက်သည် စာပိုဒ်ပါ အချက်အလက်များအပေ…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-literature-01",
@@ -524,7 +604,16 @@
     "explanationMm": "“ကဲ့သို့” ဟူသော နှိုင်းယှဉ်စကားဖြင့် မျက်လုံးများကို ကြယ်များနှင့် နှိုင်းယှဉ်ထားသောကြောင့် ဥပမာအလင်္ကာ ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ဥပမာ၊ ရူပကနှင့် လူပုဂ္ဂိုလ်ပြ အလင်္ကာ",
+    "titleEn": "Simile, Metaphor and Personification",
+    "labels": [
+     "ဥပမာအလင်္ကာ",
+     "ရူပကအလင်္ကာ",
+     "လူပုဂ္ဂိုလ်ပြ အလင်္ကာ"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-literature-02",
@@ -566,7 +655,17 @@
     "explanationMm": "မိမိနေ့လယ်စာကို သူငယ်ချင်းနှင့် မျှဝေစားခြင်းသည် မျှဝေတတ်သော အရည်အသွေးကို ပြသောလုပ်ရပ် ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ခံစားချက်၊ ဇာတ်ကောင်နှင့် အဓိကသဘော",
+    "titleEn": "Mood, Character and Theme",
+    "labels": [
+     "ခံစားချက်ကို ဖတ်ရှုနည်း",
+     "ဇာတ်ကောင်၏ အရည်အသွေးကို ကောက်ချက်…",
+     "အဓိကသဘောကို ရှာနည်း",
+     "ခံစားချက်ကို စကားလုံးရွေးချယ်မှုနှင့် ဖ…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-writing-01",
@@ -608,7 +707,16 @@
     "explanationMm": "ခေါင်းစဉ်ကို နားလည်မှသာ ဆိုင်သောအချက်များကို စုဆောင်း၍ အစီအစဉ်ချနိုင်သောကြောင့် ခေါင်းစဉ်ကို နားလည်အောင် ဖတ်ခြင်းမှာ ပထမအဆင့် ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "စာစီစာကုံး ရေးသားနည်း အဆင့်ဆင့်",
+    "titleEn": "How to Write an Essay",
+    "labels": [
+     "How to Write an Essay",
+     "ခေါင်းစဉ်ကို နားလည်ခြင်းနှင့် အချ…",
+     "အစီအစဉ်အကြမ်းချခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-writing-02",
@@ -650,7 +758,16 @@
     "explanationMm": "ထောက်ပံ့ဝါကျများသည် အဓိကအချက်ကို ဥပမာ၊ အကြောင်းပြချက်နှင့် အသေးစိတ်အချက်များဖြင့် ရှင်းပြသည်။"
    },
    "free": true,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စာပိုဒ်ရေးနည်း — အဓိကဝါကျနှင့် ထောက်ပံ့ဝါကျ",
+    "titleEn": "Paragraph Writing",
+    "labels": [
+     "အဓိကဝါကျ၏အလုပ်",
+     "ထောက်ပံ့ဝါကျများ ရေးနည်း",
+     "နိဂုံးချုပ်ဝါကျ"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-writing-03",
@@ -692,7 +809,16 @@
     "explanationMm": "သူငယ်ချင်းထံ ရေးသောစာတွင် ရင်းနှီးသောအသုံးအနှုန်းကို သုံးရသောကြောင့် “ချစ်ခင်ရသော သူငယ်ချင်း၊” ဟူသော နှုတ်ဆက်စကားမှာ သင့်လျော်သည်။"
    },
    "free": true,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "စာတစ်စောင် ရေးသားနည်း",
+    "titleEn": "Letter Writing",
+    "labels": [
+     "Letter Writing",
+     "စာတစ်စောင်၏ အစိတ်အပိုင်းများ",
+     "သူငယ်ချင်းထံ ရေးသောစာ"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x17",
@@ -729,7 +855,20 @@
     "answer": 1,
     "explanationMm": "မေတ္တာကို မျက်စိဖြင့် မမြင်ရဘဲ စိတ်ဖြင့် သိရသောကြောင့် စိတ်ကူးနာမ် ဖြစ်သည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "နာမ်အမျိုးအစား ခွဲခြားနည်း",
+    "titleEn": "Classifying Nouns",
+    "labels": [
+     "နာမ်အမျိုးအစား ခွဲခြားနည်း",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x18",
@@ -766,7 +905,16 @@
     "answer": 2,
     "explanationMm": "'နေသည်' သည် ယခုဖြစ်နေဆဲ ပစ္စုပ္ပန်ကာလကို ပြသည်။"
    },
-   "diagram": "grammar-timeline"
+   "diagram": {
+    "type": "grammar-timeline",
+    "titleMm": "ကြိယာကာလပြ ပစ္စည်းများ",
+    "titleEn": "Verb Tense Markers",
+    "labels": [
+     "အတိတ်၊ ပစ္စုပ္ပန်၊ အနာဂတ်",
+     "အချိန်ပြစကားနှင့် ညှိနှိုင်းခြင်း",
+     "played"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x19",
@@ -803,7 +951,20 @@
     "answer": 3,
     "explanationMm": "'မ…နှင့်' ပုံစံသည် မလုပ်ရန် တားမြစ်သော ဝါကျ ဖြစ်သည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "အငြင်းဝါကျ တည်ဆောက်နည်း",
+    "titleEn": "Building Negative Sentences",
+    "labels": [
+     "အငြင်းဝါကျ တည်ဆောက်နည်း",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x20",
@@ -840,7 +1001,20 @@
     "answer": 0,
     "explanationMm": "'ဘာကြောင့်' သည် အကြောင်းရင်းကို မေးသော စကားလုံး ဖြစ်သည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "မေးခွန်းဝါကျ အမျိုးအစားများ",
+    "titleEn": "Types of Question Sentences",
+    "labels": [
+     "မေးခွန်းဝါကျ အမျိုးအစားမျ…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x21",
@@ -877,7 +1051,20 @@
     "answer": 1,
     "explanationMm": "'ကျေးဇူးပြု၍ … ပေးပါ' ပုံစံသည် အယဉ်ကျေးဆုံး ဖြစ်သည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "အမိန့်နှင့် တောင်းဆိုဝါကျများ",
+    "titleEn": "Command and Request Sentences",
+    "labels": [
+     "အမိန့်နှင့် တောင်းဆိုဝါကျ…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x22",
@@ -914,7 +1101,20 @@
     "answer": 2,
     "explanationMm": "သွားခြင်းသည် ဦးတည်ရာကို ပြသောကြောင့် 'သို့' သုံးရမည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ဝိဘတ် မှာ၊ က၊ ကို၊ သို့ ကွာခြားချက်",
+    "titleEn": "Distinguishing Particles: hma, ka, ko, tho",
+    "labels": [
+     "ဝိဘတ် မှာ၊ က၊ ကို၊ သို့ က…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x23",
@@ -951,7 +1151,20 @@
     "answer": 3,
     "explanationMm": "တရားဝင်စာတွင် '၏' ပုံစံကို သုံးရမည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ပိုင်ဆိုင်မှုနှင့် တည်ရှိမှုပြ ပုံစံများ",
+    "titleEn": "Possession and Existence Patterns",
+    "labels": [
+     "ပိုင်ဆိုင်မှုနှင့် တည်ရှိ…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x24",
@@ -988,7 +1201,20 @@
     "answer": 0,
     "explanationMm": "စာမေးပွဲနီးခြင်းသည် ကြိုးစားဖတ်ခြင်း၏ အကြောင်းရင်း ဖြစ်သောကြောင့် 'သောကြောင့်' သုံးရမည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ဆက်စပ်ပစ္စည်း ၍၊ ပြီး၊ သောကြောင့်၊ လျှင်",
+    "titleEn": "Connective Particles",
+    "labels": [
+     "ဆက်စပ်ပစ္စည်း ၍၊ ပြီး၊ သေ…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x25",
@@ -1025,7 +1251,20 @@
     "answer": 1,
     "explanationMm": "လူချင်း နှိုင်းယှဉ်ပြီး အမှတ်ကို စံနှုန်းအဖြစ် ပြထားသောကြောင့် မှန်သည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "နှိုင်းယှဉ်ဝါကျများ",
+    "titleEn": "Comparison Sentences",
+    "labels": [
+     "နှိုင်းယှဉ်ဝါကျများ",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x26",
@@ -1062,7 +1301,20 @@
     "answer": 2,
     "explanationMm": "'မနေ့က ဝယ်ခဲ့သော' သည် ဘောပင်ကို အထူးပြုသော အမှီဝါကျဖြစ်ပြီး အဓိကမှာ ပျောက်သွားခြင်း ဖြစ်သည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ဝါကျရှည် ခွဲဖတ်နည်း",
+    "titleEn": "Breaking Down Long Sentences",
+    "labels": [
+     "ဝါကျရှည် ခွဲဖတ်နည်း",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x27",
@@ -1099,7 +1351,18 @@
     "answer": 3,
     "explanationMm": "အဓိပ္ပာယ် မပြောင်းဘဲ နာမ်စားနှင့် အချိန်ပြစကားများကိုသာ အခြေအနေအလိုက် ပြောင်းရသည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "tense-shift",
+    "titleMm": "တိုက်ရိုက်စကားနှင့် သွယ်ဝိုက်စကား",
+    "titleEn": "Direct and Indirect Speech",
+    "labels": [
+     "\"I am busy,\" she said.",
+     "She said she was busy.",
+     "present → past",
+     "will → would",
+     "today → that day"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x28",
@@ -1136,7 +1399,18 @@
     "answer": 0,
     "explanationMm": "'တတ်' သည် လေ့လာသင်ယူ၍ တတ်မြောက်ခြင်းကို ပြသည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "certainty-scale",
+    "titleMm": "ဖြစ်နိုင်ခြေနှင့် စွမ်းရည်ပြ ပစ္စည်းများ",
+    "titleEn": "Ability and Possibility Markers",
+    "labels": [
+     "can't",
+     "might / may",
+     "should",
+     "must",
+     "Ability and Possibility Markers"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x29",
@@ -1173,7 +1447,20 @@
     "answer": 1,
     "explanationMm": "'မှ…မည်' ပုံစံသည် ထိုအခြေအနေ ပြည့်မှသာ ရလဒ် ဖြစ်မည်ဟု အလေးပေးသည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "အခြေအနေပြ ဝါကျများ",
+    "titleEn": "Conditional Sentences",
+    "labels": [
+     "အခြေအနေပြ ဝါကျများ",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x30",
@@ -1210,7 +1497,20 @@
     "answer": 2,
     "explanationMm": "'သို့သော်' သည် ဆန့်ကျင်ဘက် သို့မဟုတ် မမျှော်လင့်သော ဆက်နွယ်မှုကို ပြသည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "သမ္ဗန္ဓ၊ အာမေဍိတ်နှင့် နိပါတ်များ",
+    "titleEn": "Conjunctions, Interjections and Particles",
+    "labels": [
+     "သမ္ဗန္ဓ၊ အာမေဍိတ်နှင့် နိ…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x31",
@@ -1247,7 +1547,20 @@
     "answer": 3,
     "explanationMm": "'အလွန်' နှင့် 'အရမ်း' သည် အဓိပ္ပာယ် တူသောကြောင့် တစ်ခုသာ သုံးရမည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ဝါကျအမှား ပြင်ဆင်နည်း",
+    "titleEn": "Correcting Sentence Errors",
+    "labels": [
+     "ဝါကျအမှား ပြင်ဆင်နည်း",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x32",
@@ -1752,7 +2065,16 @@
     "answer": 1,
     "explanationMm": "'ချွေတာ' သည် ကောင်းသော သဘောကို ပြသော စကားလုံး ဖြစ်သည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "စကားလုံး ရွေးချယ်မှုနှင့် အဓိပ္ပာယ် အရိပ်အမြွက်",
+    "titleEn": "Word Choice and Connotation",
+    "labels": [
+     "Word Choice",
+     "Connotation",
+     "အဓိပ္ပာယ်တူသော်လည်း ခံစားချက် ကွာ…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x46",
@@ -2257,7 +2579,16 @@
     "answer": 3,
     "explanationMm": "ခန့်မှန်းချက်ရှိလျှင် ဖတ်ရာတွင် အဓိကအချက်များကို ပို၍ သတိပြုမိသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ခေါင်းစဉ်နှင့် ပထမစာပိုဒ်မှ ခန့်မှန်းဖတ်နည်း",
+    "titleEn": "Predicting from Title and First Paragraph",
+    "labels": [
+     "ဖတ်မည့်အကြောင်း ကြိုတင်ခန့်မှန်းခ…",
+     "မေးခွန်းများ ကြိုဖန်တီးခြင်း",
+     "Predicting from Title and Fir…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x60",
@@ -2294,7 +2625,16 @@
     "answer": 0,
     "explanationMm": "ဥပမာအသေးစိတ်များသည် ထောက်ပံ့ချက်သာဖြစ်ပြီး အကျဉ်းချုပ်တွင် ချန်ထားရသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စာပိုဒ်အလိုက် အကျဉ်းချုပ်နည်း",
+    "titleEn": "Summarising Paragraph by Paragraph",
+    "labels": [
+     "စာပိုဒ်တစ်ပိုဒ်၊ အဓိကအချက် တစ်ချက်",
+     "အသေးစိတ်နှင့် အဓိက ခွဲခြားခြင်း",
+     "Summarising Paragraph by Para…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x61",
@@ -2331,7 +2671,16 @@
     "answer": 1,
     "explanationMm": "'အကောင်းဆုံး' ဟူသော အကဲဖြတ်ချက်သည် ထင်မြင်ချက် ဖြစ်သည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "အချက်အလက်နှင့် ထင်မြင်ချက် ခွဲခြားနည်း",
+    "titleEn": "Fact versus Opinion",
+    "labels": [
+     "Fact",
+     "Opinion",
+     "သက်သေပြနိုင်ခြင်းဖြင့် ခွဲခြားခြင…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x62",
@@ -2368,7 +2717,16 @@
     "answer": 2,
     "explanationMm": "ကြော်ငြာစာသည် စာဖတ်သူကို ဝယ်ယူရန် စည်းရုံးခြင်း ဖြစ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စာရေးသူ၏ ရည်ရွယ်ချက် ရှာနည်း",
+    "titleEn": "Identifying the Author's Purpose",
+    "labels": [
+     "ရည်ရွယ်ချက် အမျိုးအစားများ",
+     "သဲလွန်စများ ရှာခြင်း",
+     "Identifying the Author's Purp…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x63",
@@ -2405,7 +2763,16 @@
     "answer": 3,
     "explanationMm": "'ထို့နောက်' သည် နောက်ဖြစ်ရပ်ကို ပြသော အချိန်ပြ စကားလုံး ဖြစ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ဖြစ်ရပ်အစီအစဉ် စီစဉ်နည်း",
+    "titleEn": "Sequencing Events",
+    "labels": [
+     "အချိန်ပြ စကားလုံးများ လိုက်ခြင်း",
+     "အစီအစဉ် ဇယားဆွဲခြင်း",
+     "Sequencing Events"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x64",
@@ -2442,7 +2809,16 @@
     "answer": 0,
     "explanationMm": "'သို့သော်' သည် ကွာခြားချက် သို့မဟုတ် ဆန့်ကျင်ဘက်ကို ပြသည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "နှိုင်းယှဉ်နှင့် ကွာခြားချက် ဖတ်နည်း",
+    "titleEn": "Reading Comparisons and Contrasts",
+    "labels": [
+     "Reading Comparisons",
+     "Contrasts",
+     "တူညီချက်နှင့် ကွာခြားချက် ရှာခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x65",
@@ -2479,7 +2855,16 @@
     "answer": 1,
     "explanationMm": "'ဘယ်လို' သည် နည်းလမ်း သို့မဟုတ် ပုံစံကို တောင်းသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "မေးခွန်းအမျိုးအစားအလိုက် ဖြေဆိုနည်း",
+    "titleEn": "Answering by Question Type",
+    "labels": [
+     "မေးခွန်းစကားလုံးကို အရင် ကြည့်ခြင…",
+     "အဖြေ၏ အရှည် ထိန်းခြင်း",
+     "Answering by Question Type"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x66",
@@ -2516,7 +2901,16 @@
     "answer": 2,
     "explanationMm": "အဖြေကို စာထဲက အထောက်အထားဖြင့် ထောက်ပံ့ရမည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "အထောက်အထား ကိုးကား၍ ဖြေဆိုနည်း",
+    "titleEn": "Answering with Textual Evidence",
+    "labels": [
+     "အဖြေတိုင်းအတွက် သက်သေ",
+     "ကိုးကားပုံ နည်းလမ်း",
+     "Answering with Textual Eviden…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x67",
@@ -2553,7 +2947,16 @@
     "answer": 3,
     "explanationMm": "အချက်တစ်ခုတည်းကို ရှာရန် အချက်ရှာ ဖတ်နည်း သုံးရမည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "အမြန်ဖတ်နှင့် အချက်ရှာ ဖတ်နည်း",
+    "titleEn": "Skimming and Scanning",
+    "labels": [
+     "နည်းနှစ်မျိုး ကွာခြားချက်",
+     "စာမေးပွဲတွင် အသုံးချခြင်း",
+     "Skimming and Scanning"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x68",
@@ -2590,7 +2993,23 @@
     "answer": 0,
     "explanationMm": "ခေါင်းစဉ်နှင့် ယူနစ်ကို သိမှသာ ကိန်းဂဏန်းများ၏ အဓိပ္ပာယ် မှန်မည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ဇယား၊ ပုံနှင့် ကိန်းဂဏန်း ဖတ်နည်း",
+    "titleEn": "Reading Tables, Charts and Numbers",
+    "labels": [
+     "ခေါင်းစဉ်နှင့် ယူနစ် အရင်ကြည့်ခြင…",
+     "ပြောင်းလဲမှု လမ်းကြောင်း ဖတ်ခြင်း",
+     "Reading Tables, Charts…",
+     "A"
+    ],
+    "values": [
+     66,
+     59,
+     73,
+     94
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x69",
@@ -2627,7 +3046,16 @@
     "answer": 1,
     "explanationMm": "နိဂုံးတွင် စာရေးသူက မိမိရပ်တည်ချက်ကို အကျဉ်းချုပ် ဖော်ပြလေ့ရှိသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "အငြင်းအခုံ စာပိုဒ် ဖတ်နည်း",
+    "titleEn": "Reading Argumentative Passages",
+    "labels": [
+     "ဘက်နှစ်ဖက် ခွဲခြားခြင်း",
+     "အကြောင်းပြချက်များ အကဲဖြတ်ခြင်း",
+     "Reading Argumentative Passages"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x70",
@@ -2664,7 +3092,16 @@
     "answer": 2,
     "explanationMm": "စာကြောင်း အရှည်သည် အဓိပ္ပာယ် သဲလွန်စ မဟုတ်ပါ။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စာကြောင်းအခြေအနေမှ စကားလုံးအဓိပ္ပာယ် ခန့်မှန်းနည်း",
+    "titleEn": "Guessing Word Meaning from Context Clues",
+    "labels": [
+     "သဲလွန်စ အမျိုးအစားများ",
+     "အစားထိုး စမ်းသပ်ခြင်း",
+     "Guessing Word Meaning from Co…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x71",
@@ -2701,7 +3138,16 @@
     "answer": 3,
     "explanationMm": "မူရင်းဝါကျများ အတိအကျ ကူးယူလျှင် အကျဉ်းချုပ် မဖြစ်ပါ။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "အကျဉ်းချုပ် ဖြေဆိုနည်း",
+    "titleEn": "Writing Summary Answers",
+    "labels": [
+     "အဓိကအချက်များသာ ရွေးချယ်ခြင်း",
+     "ကိုယ်ပိုင်စကားဖြင့် ပြန်ရေးခြင်း",
+     "Writing Summary Answers"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x72",
@@ -2738,7 +3184,16 @@
     "answer": 0,
     "explanationMm": "အဓိကစကားလုံးများကို တိုတောင်းစွာ မှတ်ခြင်းက အထိရောက်ဆုံး ဖြစ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "မှတ်စုထုတ်၍ ဖတ်နည်း",
+    "titleEn": "Note-taking While Reading",
+    "labels": [
+     "ထိရောက်သော မှတ်စု ပုံစံ",
+     "ပြန်လည် လေ့လာရာတွင် အသုံးချခြင်း",
+     "Note-taking While Reading"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x73",
@@ -2775,7 +3230,16 @@
     "answer": 1,
     "explanationMm": "ကာရန်သည် ကဗျာကြောင်းများ၏ အဆုံးသံများ တူညီခြင်း ဖြစ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ကဗျာ ကာရန်နှင့် အသံစည်းချက်",
+    "titleEn": "Rhyme and Rhythm in Poetry",
+    "labels": [
+     "ကာရန်၏ အလုပ်လုပ်ပုံ",
+     "အသံစည်းချက် ခံစားခြင်း",
+     "Rhyme and Rhythm in Poetry"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x74",
@@ -2812,7 +3276,16 @@
     "answer": 2,
     "explanationMm": "ထပ်ကြောင်းသည် အဓိကအတွေးကို အလေးပေးပြီး စိတ်တွင် စွဲမြဲစေသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ကဗျာ ပုံသဏ္ဌာန်နှင့် အပိုဒ်ဖွဲ့စည်းပုံ",
+    "titleEn": "Poem Structure and Stanzas",
+    "labels": [
+     "အပိုဒ်တစ်ပိုဒ်၏ အဓိပ္ပာယ်",
+     "ထပ်ခါထပ်ခါ ကြောင်း၏ အကျိုး",
+     "Poem Structure and Stanzas"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x75",
@@ -2849,7 +3322,17 @@
     "answer": 3,
     "explanationMm": "အမြင့်ဆုံးအချက်သည် ပဋိပက္ခ အပြင်းထန်ဆုံး သို့မဟုတ် ဆုံးဖြတ်ချက် အရေးကြီးဆုံး အချိန် ဖြစ်သည်။"
    },
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ဝတ္ထု ဇာတ်လမ်း အစ၊ အလယ်၊ အဆုံး",
+    "titleEn": "Story Plot: Beginning, Middle, End",
+    "labels": [
+     "ဇာတ်လမ်း၏ အဆင့်များ",
+     "အမြင့်ဆုံးအချက် ရှာခြင်း",
+     "အစ = မိတ်ဆက်၊ အလယ် = ပဋိပက္ခ၊ အဆုံး = ပ…",
+     "အမြင့်ဆုံးအချက်သည် ပဋိပက္ခ အပြင်းထန်ဆုံ…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x76",
@@ -2886,7 +3369,17 @@
     "answer": 0,
     "explanationMm": "စာအုပ် အဖုံးအရောင်သည် ဇာတ်ကောင် စရိုက်နှင့် မဆိုင်ပါ။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဇာတ်ကောင် စရိုက် သက်သေပြနည်း",
+    "titleEn": "Analysing Character Traits with Evidence",
+    "labels": [
+     "အပြုအမူမှ စရိုက်သိခြင်း",
+     "စရိုက်ပြောင်းလဲမှု",
+     "အပြုအမူ၊ စကားပြော၊ တုံ့ပြန်မှုမှ စရိုက်…",
+     "စရိုက်ဖော်ပြရာတွင် သက်သေ ကိုးကားရမည်"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x77",
@@ -2923,7 +3416,16 @@
     "answer": 1,
     "explanationMm": "နောက်ခံ ဖော်ပြချက်သည် စာဖတ်သူ၏ ခံစားချက်ကို ဖန်တီးပေးသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "နောက်ခံအချိန်နှင့် နေရာ၏ အရေးပါပုံ",
+    "titleEn": "Setting: Time and Place",
+    "labels": [
+     "နောက်ခံက ဇာတ်လမ်းကို သက်ရောက်ပုံ",
+     "နောက်ခံနှင့် ခံစားချက်",
+     "Setting: Time and Place"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x78",
@@ -2960,7 +3462,16 @@
     "answer": 2,
     "explanationMm": "'ကျွန်တော်' ဟု ကိုယ်တိုင် ပြောပြခြင်းသည် ပထမလူ ရှုထောင့် ဖြစ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ဇာတ်ကြောင်းပြောသူ၏ အမြင်ရှုထောင့်",
+    "titleEn": "Narrator's Point of View",
+    "labels": [
+     "ပထမလူနှင့် တတိယလူ ရှုထောင့်",
+     "ရှုထောင့်နှင့် ယုံကြည်နိုင်မှု",
+     "Narrator's Point of View"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x79",
@@ -2997,7 +3508,17 @@
     "answer": 3,
     "explanationMm": "ကိုယ်ပိုင် ဆုံးဖြတ်ချက် ခက်ခဲခြင်းသည် စိတ်တွင်း ပဋိပက္ခ ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ပဋိပက္ခ အမျိုးအစားများ",
+    "titleEn": "Types of Conflict",
+    "labels": [
+     "ပြင်ပပဋိပက္ခနှင့် အတွင်းပဋိပက္ခ",
+     "ပဋိပက္ခ ပြေလည်ပုံ",
+     "ပဋိပက္ခသည် ပြင်ပ သို့မဟုတ် စိတ်တွင်း ဖြ…",
+     "ပဋိပက္ခ မရှိလျှင် ဇာတ်လမ်း စိတ်ဝင်စားဖွ…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x80",
@@ -3034,7 +3555,16 @@
     "answer": 0,
     "explanationMm": "ထပ်သုံးခြင်းသည် အဓိကအတွေးကို အလေးပေးပြီး စွဲမြဲစေသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "အသံထပ်စကားနှင့် ထပ်ခါထပ်ခါ သုံးစွဲမှု",
+    "titleEn": "Alliteration and Repetition",
+    "labels": [
+     "အသံတူ စကားလုံးများ စီခြင်း",
+     "ထပ်ခါထပ်ခါ သုံး၍ အလေးပေးခြင်း",
+     "Alliteration and Repetition"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x81",
@@ -3071,7 +3601,16 @@
     "answer": 1,
     "explanationMm": "အလင်းသည် မျှော်လင့်ချက်နှင့် အသိပညာကို ကိုယ်စားပြုလေ့ရှိသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "သင်္ကေတနှင့် အမှတ်အသားများ",
+    "titleEn": "Symbolism in Literature",
+    "labels": [
+     "အရာဝတ္ထုက အဓိပ္ပာယ်ပို ဆောင်ခြင်း",
+     "သင်္ကေတ ရှာဖွေနည်း",
+     "Symbolism in Literature"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x82",
@@ -3108,7 +3647,16 @@
     "answer": 2,
     "explanationMm": "သရော်စာသည် ဟာသအတွင်း၌ လူမှုအားနည်းချက်များကို ဝေဖန်ခြင်း ဖြစ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ဟာသနှင့် သရော်စာ",
+    "titleEn": "Humour and Satire",
+    "labels": [
+     "သရော်စာ၏ ရည်ရွယ်ချက်",
+     "အလွန်အကျွံ ဖော်ပြခြင်း နည်းလမ်း",
+     "Humour and Satire"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x83",
@@ -3145,7 +3693,16 @@
     "answer": 3,
     "explanationMm": "ကွင်းအတွင်းစာသည် သရုပ်ဆောင်ရမည့် အပြုအမူနှင့် ခံစားချက်ကို ညွှန်ကြားသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ပြဇာတ် စကားပြောခန်းများ ဖတ်နည်း",
+    "titleEn": "Reading Drama Dialogue",
+    "labels": [
+     "စကားပြောခန်းမှ စရိုက်သိခြင်း",
+     "ဇာတ်ခန်း ပြောင်းလဲမှု",
+     "Reading Drama Dialogue"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x84",
@@ -3182,7 +3739,16 @@
     "answer": 0,
     "explanationMm": "သက်သေမပါသော ထင်မြင်ချက်သည် ဝေဖန်ချက်ကို အားနည်းစေသည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "စာပေဝေဖန်ချက် ရေးသားနည်း",
+    "titleEn": "Writing a Literary Response",
+    "labels": [
+     "Writing a Literary Response",
+     "ထင်မြင်ချက်နှင့် သက်သေ တွဲခြင်း",
+     "ဖွဲ့စည်းပုံ စီစဉ်ခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x85",
@@ -3219,7 +3785,16 @@
     "answer": 1,
     "explanationMm": "စာပေသည် ပေါ်ပေါက်ရာ ခေတ်၏ လူမှုအခြေအနေကို ထင်ဟပ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ခေတ်အလိုက် စာပေလက္ခဏာများ",
+    "titleEn": "Literary Features by Era",
+    "labels": [
+     "ခေတ်နှင့် စာပေ ဆက်နွယ်မှု",
+     "စာရေးဟန် ပြောင်းလဲမှု",
+     "Literary Features by Era"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x86",
@@ -3256,7 +3831,16 @@
     "answer": 2,
     "explanationMm": "နိဒါန်းသည် စာဖတ်သူကို ဆွဲဆောင်ပြီး အကြောင်းအရာကို မိတ်ဆက်ရန် ဖြစ်သည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "နိဒါန်း ဆွဲဆောင်မှုရှိအောင် ရေးနည်း",
+    "titleEn": "Writing an Engaging Introduction",
+    "labels": [
+     "Writing an Engaging Introduct…",
+     "ဖွင့်လှစ်နည်း အမျိုးအစားများ",
+     "အဓိကအဆိုပြုချက် ပါဝင်ခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x87",
@@ -3293,7 +3877,16 @@
     "answer": 3,
     "explanationMm": "နိဂုံးသည် အနှစ်ချုပ်ရန် ဖြစ်ပြီး အချက်အလက်အသစ် ထည့်ရန် မဟုတ်ပါ။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "နိဂုံး အနှစ်ချုပ် ရေးနည်း",
+    "titleEn": "Writing a Strong Conclusion",
+    "labels": [
+     "Writing a Strong Conclusion",
+     "အဓိကအချက်များ ပြန်ချုပ်ခြင်း",
+     "နောက်ဆုံးအဆို အားကောင်းစေခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x88",
@@ -3330,7 +3923,17 @@
     "answer": 0,
     "explanationMm": "အစီအစဉ်ရှိလျှင် အချက်များ မကျန်ဘဲ စနစ်တကျ ရေးနိုင်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အကြောင်းအရာ စုစည်းမှု (အစီအစဉ်ချနည်း)",
+    "titleEn": "Planning and Outlining",
+    "labels": [
+     "အတွေးများ စုစည်းခြင်း",
+     "အစီအစဉ်မှ စာပိုဒ်သို့",
+     "မရေးမီ အတွေးများ စုစည်းပြီး အုပ်စုခွဲပါ",
+     "အုပ်စုတစ်စုစီသည် စာပိုဒ်တစ်ပိုဒ် ဖြစ်လာ…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x89",
@@ -3367,7 +3970,16 @@
     "answer": 1,
     "explanationMm": "ဥပမာသည် ယေဘုယျအဆိုကို တိကျသော ဖြစ်ရပ်ဖြင့် ရှင်းလင်းစေသည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ဥပမာနှင့် သက်သေ ထည့်သွင်းနည်း",
+    "titleEn": "Using Examples and Evidence",
+    "labels": [
+     "Using Examples and Evidence",
+     "ဥပမာ၏ အလုပ်လုပ်ပုံ",
+     "ဥပမာ အရေအတွက် ထိန်းခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x90",
@@ -3404,7 +4016,16 @@
     "answer": 2,
     "explanationMm": "ဆန့်ကျင်ဘက်အမြင်ကို အကြောင်းပြချက်ဖြင့် တုံ့ပြန်လျှင် စာ ခိုင်မာသည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အငြင်းအခုံ စာစီစာကုံး ရေးနည်း",
+    "titleEn": "Argumentative Essay Writing",
+    "labels": [
+     "Argumentative Essay Writing",
+     "ရပ်တည်ချက် ရှင်းလင်းစွာ ဖော်ပြခြင…",
+     "ဆန့်ကျင်ဘက် အမြင်ကို တုံ့ပြန်ခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x91",
@@ -3441,7 +4062,16 @@
     "answer": 3,
     "explanationMm": "ဖော်ပြချက် စာစီသည် တိကျသော အသေးစိတ်များဖြင့် ပုံရိပ် ပေါ်စေရန် ဖြစ်သည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ဖော်ပြချက် စာစီစာကုံး ရေးနည်း",
+    "titleEn": "Descriptive Essay Writing",
+    "labels": [
+     "Descriptive Essay Writing",
+     "အာရုံငါးပါးဖြင့် ဖော်ပြခြင်း",
+     "အစီအစဉ်တကျ ဖော်ပြခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x92",
@@ -3478,7 +4108,16 @@
     "answer": 0,
     "explanationMm": "အရေးကြီးသော အခန်းများကို ရွေးချယ် အလေးပေး ရေးရမည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ဇာတ်ကြောင်း စာစီစာကုံး ရေးနည်း",
+    "titleEn": "Narrative Essay Writing",
+    "labels": [
+     "Narrative Essay Writing",
+     "ဖြစ်ရပ် အစီအစဉ် စီစဉ်ခြင်း",
+     "စကားပြောခန်း ထည့်ခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x93",
@@ -3515,7 +4154,16 @@
     "answer": 1,
     "explanationMm": "ရှင်းလင်းချက် စာစီသည် အကြောင်းအရာကို နားလည်အောင် ရှင်းပြရန် ဖြစ်သည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ရှင်းလင်းချက် စာစီစာကုံး ရေးနည်း",
+    "titleEn": "Expository Essay Writing",
+    "labels": [
+     "Expository Essay Writing",
+     "အဆင့်ဆင့် ရှင်းလင်းခြင်း",
+     "ဥပမာဖြင့် ရှင်းလင်းခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x94",
@@ -3552,7 +4200,16 @@
     "answer": 2,
     "explanationMm": "လျှောက်လွှာသည် တရားဝင်စာဖြစ်သောကြောင့် ယဉ်ကျေးသော စာပေသုံးစကား သုံးရမည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "လျှောက်လွှာ ရေးသားနည်း",
+    "titleEn": "Writing a Formal Application",
+    "labels": [
+     "Writing a Formal Application",
+     "လျှောက်လွှာ၏ အစိတ်အပိုင်းများ",
+     "အကြောင်းရင်း ဖော်ပြပုံ"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x95",
@@ -3589,7 +4246,16 @@
     "answer": 3,
     "explanationMm": "ကြေညာစာတွင် ရက်စွဲ၊ အချိန်နှင့် နေရာ အချက်များ ပြည့်စုံရမည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ကြေညာစာနှင့် ဖိတ်စာ ရေးနည်း",
+    "titleEn": "Notices and Invitations",
+    "labels": [
+     "Notices and Invitations",
+     "ကြေညာစာ၏ အချက်အလက်များ",
+     "ဖိတ်စာ ယဉ်ကျေးမှု"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x96",
@@ -3626,7 +4292,16 @@
     "answer": 0,
     "explanationMm": "အစီရင်ခံစာသည် အချက်အလက်ပေါ် အခြေခံရမည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အစီရင်ခံစာ ရေးသားနည်း",
+    "titleEn": "Report Writing",
+    "labels": [
+     "Report Writing",
+     "အစီရင်ခံစာ ဖွဲ့စည်းပုံ",
+     "အကြံပြုချက် ရေးခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x97",
@@ -3663,7 +4338,17 @@
     "answer": 1,
     "explanationMm": "အကြောင်းအရာ ပြည့်စုံမှုနှင့် အစီအစဉ်ကို အရင် စစ်ပြီး သတ်ပုံကို နောက်မှ စစ်ရမည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "စာတည်းဖြတ်ခြင်း — ပြန်လည်ပြင်ဆင်နည်း",
+    "titleEn": "Editing and Revising",
+    "labels": [
+     "အဆင့်ဆင့် ပြင်ဆင်ခြင်း",
+     "မလိုအပ်သော အပိုင်းများ ဖယ်ရှားခြင…",
+     "အကြောင်းအရာ၊ အစီအစဉ်၊ ဝါကျ၊ သတ်ပုံ အဆင့…",
+     "မလိုအပ်သော အပိုင်းများ ဖယ်ရှားပါ"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x98",
@@ -3700,7 +4385,16 @@
     "answer": 2,
     "explanationMm": "တိကျသော ကိန်းဂဏန်းနှင့် အမည်ပါသောကြောင့် ပို၍ ရှင်းလင်းသည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "စကားလုံး တိကျစွာ ရွေးချယ်နည်း",
+    "titleEn": "Precise Word Choice in Writing",
+    "labels": [
+     "Precise Word Choice in Writing",
+     "ယေဘုယျစကားမှ တိကျသောစကားသို့",
+     "စကားလုံး ထပ်ခြင်းကို ရှောင်ခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x99",
@@ -3737,7 +4431,16 @@
     "answer": 3,
     "explanationMm": "'အချုပ်အားဖြင့်' သည် အနှစ်ချုပ်ရန် သုံးသော ကူးပြောင်းစကား ဖြစ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စာပိုဒ်ကူးပြောင်းစကားများ",
+    "titleEn": "Transition Words Between Paragraphs",
+    "labels": [
+     "ကူးပြောင်းစကား အမျိုးအစားများ",
+     "ကူးပြောင်းစကား အလွန်အကျွံ မသုံးခြ…",
+     "Transition Words Between Para…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x100",
@@ -3774,7 +4477,16 @@
     "answer": 0,
     "explanationMm": "အချိန်ခွဲဝေ၍ အစီအစဉ်ချ၊ ရေး၊ ပြန်စစ်ခြင်းက အမှတ် အများဆုံး ရစေသည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "စာမေးပွဲအချိန်အတွင်း စာစီ စီမံခန့်ခွဲနည်း",
+    "titleEn": "Managing Essay Time in Exams",
+    "labels": [
+     "Managing Essay Time in Exams",
+     "အချိန် ခွဲဝေခြင်း",
+     "အမှတ်အလိုက် ဦးစားပေးခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x101",
@@ -3811,7 +4523,20 @@
     "answer": 0,
     "explanationMm": "စာအုပ်ဟူသော ကံကို ဝါကျရှေ့သို့ ရွှေ့ထားသောကြောင့် ၎င်းကို အလေးပေးထားခြင်း ဖြစ်သည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ကံကို အလေးပေးသော ဝါကျပုံစံ (ခံရပုံစံ)",
+    "titleEn": "Object-Focus (Passive-like) Sentences",
+    "labels": [
+     "ကံကို အလေးပေးသော ဝါကျပုံစ…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x102",
@@ -3848,7 +4573,20 @@
     "answer": 1,
     "explanationMm": "'သွားခိုင်း' ဟု စေခိုင်းခံရသူမှာ သား ဖြစ်သောကြောင့် သွားရသူမှာ သား ဖြစ်သည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "စေခိုင်းကြိယာ — စေ၊ ခိုင်း၊ ပေး",
+    "titleEn": "Causative Verbs: say, khaing, pay",
+    "labels": [
+     "စေခိုင်းကြိယာ — စေ၊ ခိုင်…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x103",
@@ -3885,7 +4623,18 @@
     "answer": 2,
     "explanationMm": "'သင့်' သည် အကြံပြုချက်ကို ပြသောကြောင့် အမိန့်သဘော မပါဘဲ ပျော့ပျောင်းသည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "certainty-scale",
+    "titleMm": "တာဝန်နှင့် လိုအပ်ချက်ပြ ပစ္စည်း — ရ၊ လို၊ သင့်",
+    "titleEn": "Obligation and Necessity Markers",
+    "labels": [
+     "can't",
+     "might / may",
+     "should",
+     "must",
+     "Obligation and Necessity Markers"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x104",
@@ -3922,7 +4671,20 @@
     "answer": 3,
     "explanationMm": "မြင်းသည် တိရစ္ဆာန် ဖြစ်သောကြောင့် 'ကောင်' ကို သုံးရသည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ပမာဏပြ အတိုင်းအတာစကားများ (ခု၊ ကောင်၊ လုံး၊ ယောက်)",
+    "titleEn": "Classifiers for Counting Nouns",
+    "labels": [
+     "ပမာဏပြ အတိုင်းအတာစကားများ…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x105",
@@ -3959,7 +4721,20 @@
     "answer": 0,
     "explanationMm": "'တတိယ' သည် အစဉ်တွင် သုံးခုမြောက် နေရာကို ညွှန်းသော အစဉ်ပြစကား ဖြစ်သည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ကိန်းဂဏန်းနှင့် အစဉ်ပြစကားများ",
+    "titleEn": "Numerals and Ordinal Expressions",
+    "labels": [
+     "ကိန်းဂဏန်းနှင့် အစဉ်ပြစကာ…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x106",
@@ -3996,7 +4771,20 @@
     "answer": 1,
     "explanationMm": "'နေစဉ်' သည် ဖြစ်ရပ်နှစ်ခု တစ်ချိန်တည်း ဖြစ်နေကြောင်း ပြသည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "အချိန်ပြ စကားစုများနှင့် ကာလညွှန်းများ",
+    "titleEn": "Time Expressions and Temporal Phrases",
+    "labels": [
+     "အချိန်ပြ စကားစုများနှင့်…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x107",
@@ -4033,7 +4821,20 @@
     "answer": 2,
     "explanationMm": "'သို့' ဖြင့် မှတ်သားထားသော မြို့သည် သွားရာ ဦးတည်ရာ ဖြစ်သည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ညွှန်ပြစကားများနှင့် ဦးတည်ရာပြ စကားများ",
+    "titleEn": "Demonstratives and Direction Words",
+    "labels": [
+     "ညွှန်ပြစကားများနှင့် ဦးတည…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x108",
@@ -4070,7 +4871,16 @@
     "answer": 3,
     "explanationMm": "'ထားသည်' သည် လုပ်ပြီးသား အခြေအနေ ဆက်ရှိနေကြောင်း ပြသည်။"
    },
-   "diagram": "grammar-timeline"
+   "diagram": {
+    "type": "grammar-timeline",
+    "titleMm": "အပြုအမူ အဆင့်ပြ ပစ္စည်းများ — နေ၊ ထား၊ လာ၊ သွား",
+    "titleEn": "Aspect Markers: nay, htar, lar, thwar",
+    "labels": [
+     "ဆက်ဖြစ်နေမှုနှင့် ပြီးစီးမှု",
+     "ပြောင်းလဲမှုပြ လာ၊ သွား",
+     "played"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x109",
@@ -4107,7 +4917,20 @@
     "answer": 0,
     "explanationMm": "'လည်း' သည် အခြားသူများအပြင် သူပါ ပါဝင်ကြောင်း ပြသည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "အလေးပေးနှင့် ကန့်သတ်ပြ ပစ္စည်းများ — ပဲ၊ သာ၊ တော့၊ လည်း",
+    "titleEn": "Focus and Limiting Particles",
+    "labels": [
+     "အလေးပေးနှင့် ကန့်သတ်ပြ ပစ…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x110",
@@ -4144,7 +4967,20 @@
     "answer": 1,
     "explanationMm": "'နေပူသော်လည်း' ဟူသော မှီခိုပိုင်းနှင့် အဓိကပိုင်း ပါဝင်သောကြောင့် ဝါကျရော ဖြစ်သည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ဝါကျပေါင်း၊ ဝါကျရောနှင့် ဝါကျစပ် ခွဲခြားနည်း",
+    "titleEn": "Compound, Complex and Simple Sentences",
+    "labels": [
+     "ဝါကျပေါင်း၊ ဝါကျရောနှင့်…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x111",
@@ -4613,7 +5449,16 @@
     "answer": 2,
     "explanationMm": "'ကံကောင်း' ဟု နှလုံးပေါက် ံ ဖြင့် ရေးရသည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "နှလုံးပေါက် ံ နှင့် အသတ်များ ကွာခြားချက်",
+    "titleEn": "Anusvara (ံ) versus Final Consonants",
+    "labels": [
+     "Anusvara (ံ)",
+     "Final Consonants",
+     "ံ ၏ အလုပ်"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x124",
@@ -4722,7 +5567,16 @@
     "answer": 1,
     "explanationMm": "သတင်းရေးသားပုံအရ ပထမပိုဒ်တွင် အဓိကဖြစ်ရပ်ကို အကျဉ်းချုပ် ဖော်ပြသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "သတင်းစာ ဆောင်းပါး ဖတ်နည်း",
+    "titleEn": "Reading News Articles",
+    "labels": [
+     "ခေါင်းစဉ်နှင့် အဖွင့်",
+     "အချက်အလက် စစ်ဆေးခြင်း",
+     "Reading News Articles"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x127",
@@ -4759,7 +5613,16 @@
     "answer": 2,
     "explanationMm": "အတ္ထုပ္ပတ္တိသည် အချိန်အစဉ်အလိုက် ရေးထားသောကြောင့် အစီအစဉ်အလိုက် မှတ်သားခြင်းက အထောက်အကူ ဖြစ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "အတ္ထုပ္ပတ္တိ စာပိုဒ် ဖတ်နည်း",
+    "titleEn": "Reading Biography Passages",
+    "labels": [
+     "အချိန်အစီအစဉ်အလိုက် ဖတ်ခြင်း",
+     "စရိုက်နှင့် သင်ခန်းစာ",
+     "Reading Biography Passages"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x128",
@@ -4796,7 +5659,16 @@
     "answer": 3,
     "explanationMm": "'အံ့ဩမိသည်' ဟူသော စကားက စာရေးသူ၏ ခံစားချက်ကို ပြသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ခရီးသွား မှတ်တမ်း ဖတ်နည်း",
+    "titleEn": "Reading Travelogues",
+    "labels": [
+     "နေရာနှင့် လမ်းကြောင်း",
+     "ခံစားချက်နှင့် အချက်အလက်",
+     "Reading Travelogues"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x129",
@@ -4833,7 +5705,16 @@
     "answer": 0,
     "explanationMm": "ကိုယ့်စကားဖြင့် ပြန်ပြောနိုင်လျှင် အယူအဆကို အမှန်တကယ် နားလည်ကြောင်း ပြသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "သိပ္ပံ ရှင်းလင်းချက် စာပိုဒ် ဖတ်နည်း",
+    "titleEn": "Reading Scientific Explanations",
+    "labels": [
+     "အယူအဆနှင့် ဝေါဟာရ",
+     "အဆင့်နှင့် အကြောင်းအကျိုး",
+     "Reading Scientific Explanatio…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x130",
@@ -4870,7 +5751,16 @@
     "answer": 1,
     "explanationMm": "'ထို့နောက်' သည် အဆင့်တစ်ခု ပြီးနောက် နောက်အဆင့် ဆက်လုပ်ရန် ညွှန်ပြသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ညွှန်ကြားချက်နှင့် လုပ်ထုံးလုပ်နည်း ဖတ်နည်း",
+    "titleEn": "Reading Instructions and Procedures",
+    "labels": [
+     "အဆင့်များကို လိုက်နာခြင်း",
+     "သတိပေးချက်များ",
+     "Reading Instructions and Proc…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x131",
@@ -4907,7 +5797,16 @@
     "answer": 2,
     "explanationMm": "ကြော်ငြာသည် ကုန်ပစ္စည်းကို ဝယ်ယူရန် စာဖတ်သူကို စည်းရုံးရန် ရေးသားခြင်း ဖြစ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ကြော်ငြာနှင့် စည်းရုံးစာ ဖတ်နည်း",
+    "titleEn": "Reading Advertisements and Persuasive Texts",
+    "labels": [
+     "ရည်ရွယ်ချက် သိခြင်း",
+     "နည်းလမ်းများ ခွဲခြားခြင်း",
+     "Reading Advertisements and Pe…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x132",
@@ -4944,7 +5843,16 @@
     "answer": 3,
     "explanationMm": "ပထမအကြိမ် ဖတ်၍ ယေဘုယျခံစားချက်ကို ခံစားပြီးမှ အသေးစိတ် လေ့လာသင့်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ကဗျာကို အဓိပ္ပာယ်ကောက်နည်း (နားလည်မှု)",
+    "titleEn": "Interpreting a Poem for Comprehension",
+    "labels": [
+     "အကြိမ်ကြိမ် ဖတ်ခြင်း",
+     "ပုံရိပ်နှင့် ခံစားချက်",
+     "Interpreting a Poem for Compr…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x133",
@@ -4981,7 +5889,16 @@
     "answer": 0,
     "explanationMm": "နှိုင်းယှဉ်အဖြေသည် နှစ်ပိုဒ်စလုံးမှ အထောက်အထားဖြင့် ထောက်ပံ့ထားရမည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "နှစ်ပိုဒ် နှိုင်းယှဉ်၍ ဖြေဆိုနည်း",
+    "titleEn": "Comparing Two Passages",
+    "labels": [
+     "Comparing Two Passa…",
+     "B",
+     "တူညီချက်နှင့် ကွာခြားချက်"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x134",
@@ -5018,7 +5935,16 @@
     "answer": 1,
     "explanationMm": "ရတုသည် ရာသီသဘာဝနှင့် ခံစားချက်ကို တွဲဖက်ဖွဲ့ဆိုသော ပုံစံ ဖြစ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ရတု၊ ရကန်၊ အဲချင်း ကဗျာအမျိုးအစားများ",
+    "titleEn": "Classical Poem Forms: Yadu, Yagan, Aechin",
+    "labels": [
+     "ရှေးကဗျာ ပုံစံများ",
+     "အကြောင်းအရာဖြင့် ခွဲခြားခြင်း",
+     "Classical Poem Forms: Yadu, Y…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x135",
@@ -5055,7 +5981,16 @@
     "answer": 2,
     "explanationMm": "'တြိ' သည် သုံးဟု အဓိပ္ပာယ်ရသောကြောင့် တြိချိုးတွင် အပိုဒ်သုံးပိုဒ် ပါဝင်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "လင်္ကာ၊ သံပေါက်၊ ဒွေးချိုး၊ တြိချိုး၊ လေးချိုး",
+    "titleEn": "Verse Forms: Linka, Thanbauk and Cho Poems",
+    "labels": [
+     "အပိုဒ်ဖွဲ့စည်းပုံ",
+     "မှတ်သားနည်း",
+     "Verse Forms: Linka, Thanbauk…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x136",
@@ -5092,7 +6027,16 @@
     "answer": 3,
     "explanationMm": "လွတ်လပ်ကဗျာသည် ကာရန်နှင့် အရှည် စည်းမျဉ်းများမှ လွတ်လပ်စွာ ဖွဲ့ဆိုသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ခေတ်ပေါ်ကဗျာနှင့် လွတ်လပ်ကဗျာ",
+    "titleEn": "Modern and Free Verse Poetry",
+    "labels": [
+     "ပုံစံလွတ်လပ်မှု",
+     "ခေတ်ပေါ်အကြောင်းအရာများ",
+     "Modern and Free Verse Poetry"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x137",
@@ -5129,7 +6073,17 @@
     "answer": 0,
     "explanationMm": "အထွတ်အထိပ်သည် ဇာတ်လမ်း၏ တင်းမာမှု အမြင့်ဆုံးနှင့် အရေးအကြီးဆုံး အချက် ဖြစ်သည်။"
    },
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ဇာတ်ကွက် တင်းမာမှုနှင့် အထွတ်အထိပ်",
+    "titleEn": "Plot Tension and Climax",
+    "labels": [
+     "တင်းမာမှု တည်ဆောက်ခြင်း",
+     "အထွတ်အထိပ်",
+     "ပြဿနာမှ တင်းမာမှု တိုးလာသည်",
+     "အထွတ်အထိပ် = တင်းမာမှု အမြင့်ဆုံးအချက်"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x138",
@@ -5166,7 +6120,17 @@
     "answer": 1,
     "explanationMm": "ဆန့်ကျင်ဘက်ဇာတ်ကောင်သည် ပဋိပက္ခကို ဖန်တီး၍ အဓိကဇာတ်ကောင်ကို တားဆီးသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဇာတ်ကောင်အမျိုးအစား — အဓိက၊ အရန်နှင့် ဆန့်ကျင်ဘက်",
+    "titleEn": "Protagonist, Supporting and Antagonist Characters",
+    "labels": [
+     "အဓိကဇာတ်ကောင်",
+     "ဆန့်ကျင်ဘက်ဇာတ်ကောင်",
+     "အဓိကဇာတ်ကောင် = ဇာတ်လမ်းဗဟို",
+     "အရန်ဇာတ်ကောင် = ကူညီဖြည့်စွက်သူ"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x139",
@@ -5203,7 +6167,16 @@
     "answer": 2,
     "explanationMm": "'တောက်ပ' နှင့် 'ပျော်ရွှင်' စသော စကားလုံးများက ပျော်ရွှင်သော လေသံကို ဖန်တီးသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စာရေးသူ၏ လေသံနှင့် အသံ",
+    "titleEn": "Author's Tone and Voice",
+    "labels": [
+     "လေသံ ဆိုသည်မှာ",
+     "လေသံကို သက်သေပြခြင်း",
+     "Author's Tone and Voice"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x140",
@@ -5240,7 +6213,16 @@
     "answer": 3,
     "explanationMm": "အံ့အားသင့်အဆုံးသည် ရှေ့က အရိပ်အမြွက်များနှင့် ဆက်စပ်နေမှ ကျေနပ်ဖွယ် ဖြစ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ပြောင်းပြန်အဓိပ္ပာယ်နှင့် အံ့အားသင့်ဖွယ် အဆုံး",
+    "titleEn": "Irony and Twist Endings",
+    "labels": [
+     "ပြောင်းပြန်အဓိပ္ပာယ်",
+     "အံ့အားသင့်ဖွယ် အဆုံး",
+     "Irony and Twist Endings"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x141",
@@ -5277,7 +6259,16 @@
     "answer": 0,
     "explanationMm": "သင်ခန်းစာပုံပြင်သည် တိရစ္ဆာန်ဇာတ်ကောင်များမှတစ်ဆင့် သင်ခန်းစာ ပေးသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ဝတ္ထုတို၊ ဝတ္ထုရှည်နှင့် ပုံပြင် အမျိုးအစားများ",
+    "titleEn": "Short Stories, Novels and Fables",
+    "labels": [
+     "အရှည်နှင့် ဖွဲ့စည်းပုံ",
+     "ပုံပြင်နှင့် သင်ခန်းစာ",
+     "Short Stories, Novels and Fab…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x142",
@@ -5314,7 +6305,16 @@
     "answer": 1,
     "explanationMm": "မိန့်ခွန်းကို နှုတ်ဆက်ခြင်းနှင့် အကြောင်းအရာ မိတ်ဆက်ခြင်းဖြင့် စတင်သည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "မိန့်ခွန်း ရေးသားနည်း",
+    "titleEn": "Speech Writing",
+    "labels": [
+     "Speech Writing",
+     "ဖွဲ့စည်းပုံ",
+     "ထိရောက်သော နည်းလမ်းများ"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x143",
@@ -5351,7 +6351,16 @@
     "answer": 2,
     "explanationMm": "သက်သေအထောက်အထားဖြင့် ထောက်ပံ့သော အငြင်းအခုံသည် အထိရောက်ဆုံး ဖြစ်သည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "စကားရည်လုပွဲ အငြင်းအခုံ ရေးနည်း",
+    "titleEn": "Debate Writing",
+    "labels": [
+     "Debate Writing",
+     "ဘက်ရွေးချယ်ခြင်းနှင့် အချက်များ",
+     "ဆန့်ကျင်ဘက် အချက်ကို ပြန်ချေပခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x144",
@@ -5388,7 +6397,16 @@
     "answer": 3,
     "explanationMm": "ဇာတ်သိမ်းကို ဖော်ပြလိုက်လျှင် စာဖတ်သူ၏ စိတ်ဝင်စားမှု လျော့နည်းသွားသည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "စာအုပ်နှင့် ရုပ်ရှင် သုံးသပ်ချက် ရေးနည်း",
+    "titleEn": "Writing Book and Film Reviews",
+    "labels": [
+     "Writing Book and Film Reviews",
+     "အကျဉ်းချုပ်နှင့် ထင်မြင်ချက်",
+     "အကဲဖြတ်ချက်"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x145",
@@ -5425,7 +6443,16 @@
     "answer": 0,
     "explanationMm": "နေ့စဉ်မှတ်တမ်းသည် ကိုယ်ပိုင်ဖြစ်ရပ်နှင့် ခံစားချက်များကို မှတ်တမ်းတင်ခြင်း ဖြစ်သည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "နေ့စဉ်မှတ်တမ်း ရေးနည်း",
+    "titleEn": "Diary Writing",
+    "labels": [
+     "Diary Writing",
+     "ရက်စွဲနှင့် ဖြစ်ရပ်",
+     "ခံစားချက်နှင့် ပြန်လည်သုံးသပ်မှု"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x146",
@@ -5462,7 +6489,16 @@
     "answer": 1,
     "explanationMm": "အကျယ်ဖြေရသော မေးခွန်းများက အသေးစိတ် အချက်အလက်များ ရရှိစေသည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အင်တာဗျူး မေးခွန်းနှင့် အဖြေ ရေးနည်း",
+    "titleEn": "Writing Interviews",
+    "labels": [
+     "Writing Interviews",
+     "မေးခွန်း ပြင်ဆင်ခြင်း",
+     "ရေးသားဖော်ပြခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x147",
@@ -5499,7 +6535,16 @@
     "answer": 2,
     "explanationMm": "ကြော်ငြာစာသားသည် တိုတိုရှင်းရှင်းဖြစ်ပြီး မှတ်မိလွယ်မှ ထိရောက်သည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ကြော်ငြာစာသား ရေးနည်း",
+    "titleEn": "Writing Advertising Copy",
+    "labels": [
+     "Writing Advertising Copy",
+     "အာရုံဖမ်းစားခြင်း",
+     "လုပ်ဆောင်ရန် တိုက်တွန်းခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x148",
@@ -5536,7 +6581,16 @@
     "answer": 3,
     "explanationMm": "ပြန်ရေးခြင်းတွင် စကားလုံးနှင့် ဖွဲ့စည်းပုံ ပြောင်းသော်လည်း အဓိပ္ပာယ် မပြောင်းရပါ။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ကိုယ့်စကားဖြင့် ပြန်ရေးနည်း (အဓိပ္ပာယ်မပြောင်း)",
+    "titleEn": "Paraphrasing Without Changing Meaning",
+    "labels": [
+     "Paraphrasing Without Changing…",
+     "မူရင်းကို နားလည်ခြင်း",
+     "စစ်ဆေးခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x149",
@@ -5573,7 +6627,16 @@
     "answer": 0,
     "explanationMm": "ခေါင်းစဉ်သည် စာ၏ အကြောင်းအရာကို အကျဉ်းချုပ် ဖော်ပြရမည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အီးမေးလ်နှင့် တရားဝင် စာတိုများ ရေးနည်း",
+    "titleEn": "Writing Emails and Formal Messages",
+    "labels": [
+     "Writing Emails and Formal Mes…",
+     "ခေါင်းစဉ်နှင့် နှုတ်ဆက်ခြင်း",
+     "ယဉ်ကျေးသော အဆုံးသတ်"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-x150",
@@ -5610,7 +6673,16 @@
     "answer": 1,
     "explanationMm": "နှိုင်းယှဉ်စာစီသည် အရာနှစ်ခု၏ တူညီချက်နှင့် ကွာခြားချက်ကို ဖော်ပြသည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "နှိုင်းယှဉ် စာစီစာကုံး ရေးနည်း",
+    "titleEn": "Compare-and-Contrast Essay Writing",
+    "labels": [
+     "Compare-",
+     "-Contrast Essay Wri…",
+     "နှိုင်းယှဉ်မည့် အချက်များ ရွေးခြင…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y151",
@@ -5647,7 +6719,20 @@
     "answer": 1,
     "explanationMm": "မျှော်လင့်သောအရာမှာ သူ ရောက်လာမည်ဟူသော အချက်တစ်ခုလုံး ဖြစ်သောကြောင့် နာမ်ဝါကျပိုင်းအဖြစ် ကံနေရာ ယူထားသည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "နာမ်အဖြစ် သုံးသော မှီခိုဝါကျပိုင်း",
+    "titleEn": "Noun Clauses",
+    "labels": [
+     "နာမ်အဖြစ် သုံးသော မှီခိုဝ…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y152",
@@ -5756,7 +6841,16 @@
     "answer": 2,
     "explanationMm": "ထပ်ခါထပ်ခါ လေ့ကျင့်ခြင်းသည် ကြိုးစားလိုသော ရည်ရွယ်ချက်ကို ပြသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ဇာတ်ကောင်၏ ရည်ရွယ်ချက်ကို ကောက်ချက်ချခြင်း",
+    "titleEn": "Inferring Character Motive",
+    "labels": [
+     "လုပ်ဆောင်ချက်မှ ရည်ရွယ်ချက် ခန့်မ…",
+     "အခြားဖြစ်နိုင်ခြေများကို စဉ်းစားခ…",
+     "Inferring Character Motive"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y155",
@@ -5793,7 +6887,16 @@
     "answer": 0,
     "explanationMm": "ဆက်လက်ရူပကသည် နှိုင်းယှဉ်မှုတစ်ခုကို တစ်ပုဒ်လုံး ချဲ့ထွင်သုံးစွဲသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "တစ်ပုဒ်လုံး ဆက်လက်သုံးသော ရူပကအလင်္ကာ",
+    "titleEn": "Extended Metaphor",
+    "labels": [
+     "နှိုင်းယှဉ်မှုကို ဆက်လက်ချဲ့ထွင်ခ…",
+     "နှိုင်းယှဉ်မှု ပျက်စီးခြင်း သတိပြ…",
+     "Extended Metaphor"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y156",
@@ -5830,7 +6933,16 @@
     "answer": 3,
     "explanationMm": "နည်းလမ်းသုံးမျိုး မျှတစွာ ပေါင်းစပ်ခြင်းသည် အထိရောက်ဆုံး ဖြစ်သည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "စည်းရုံးရေးသားမှုတွင် ယုံကြည်မှု၊ ခံစားချက်နှင့် အကြောင်းပြ…",
+    "titleEn": "Persuasive Appeals: Credibility, Emotion, Logic",
+    "labels": [
+     "Persuasive Appeals: Credibili…",
+     "စည်းရုံးမှုနည်းလမ်း သုံးမျိုး",
+     "မျှတမှု ထိန်းသိမ်းခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y157",
@@ -5867,7 +6979,20 @@
     "answer": 1,
     "explanationMm": "‘မည့်’ သည် မဖြစ်သေးသောအရာကို အထူးပြုရာတွင် သုံးသော ပုံစံ ဖြစ်သည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "နာမ်ကို အထူးပြုသော ဝါကျပိုင်း — သော၊ သည့်၊ မည့်",
+    "titleEn": "Relative Clauses with thaw, thi and myi",
+    "labels": [
+     "နာမ်ကို အထူးပြုသော ဝါကျပိ…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y158",
@@ -5940,7 +7065,16 @@
     "answer": 3,
     "explanationMm": "‘ခ’ သည် ‘က’ ၏ လေပြင်းအတွဲအက္ခရာ ဖြစ်သည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "လေပြင်းနှင့် လေပျော့ အက္ခရာအတွဲများ",
+    "titleEn": "Aspirated versus Unaspirated Letters",
+    "labels": [
+     "Aspirated",
+     "Unaspirated Letters",
+     "က-ခ၊ တ-ထ၊ ပ-ဖ အတွဲများ"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y160",
@@ -5977,7 +7111,16 @@
     "answer": 3,
     "explanationMm": "ကြက်တွန်သံနှင့် အရှေ့အလင်းရောင်သည် နံနက်ခင်းကို ညွှန်းသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "အချိန်နှင့် နေရာကို အရိပ်အမြွက်မှ ကောက်ချက်ချခြင်း",
+    "titleEn": "Inferring Setting from Clues",
+    "labels": [
+     "ပတ်ဝန်းကျင်ဖော်ပြချက်မှ ခန့်မှန်း…",
+     "ခေတ်ကာလကို ခန့်မှန်းခြင်း",
+     "Inferring Setting from Clues"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y161",
@@ -6014,7 +7157,16 @@
     "answer": 0,
     "explanationMm": "အလီဂေါရီတွင် ဇာတ်ကောင်နှင့် ဖြစ်ရပ်များသည် သင်္ကေတအဓိပ္ပာယ် ဆောင်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ဥပမာပုံပြင်သဘော — အလီဂေါရီ",
+    "titleEn": "Allegory",
+    "labels": [
+     "ဇာတ်လမ်းတစ်ခုလုံး သင်္ကေတဖြစ်ခြင်း",
+     "သင်္ကေတအဓိပ္ပာယ်ကို ဖော်ထုတ်နည်း",
+     "Allegory"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y162",
@@ -6051,7 +7203,16 @@
     "answer": 1,
     "explanationMm": "ဆန့်ကျင်အမြင်ကို ပုံဖျက်ခြင်းသည် မရိုးသားသောနည်းလမ်း ဖြစ်သည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ဆန့်ကျင်ဘက်အမြင်ကို ချေပရေးသားနည်း",
+    "titleEn": "Rebutting Counterarguments",
+    "labels": [
+     "Rebutting Counterarguments",
+     "ဆန့်ကျင်အမြင်ကို မျှတစွာ ဖော်ပြခြ…",
+     "ချေပချက်ဖွဲ့စည်းပုံ"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y163",
@@ -6088,7 +7249,20 @@
     "answer": 3,
     "explanationMm": "‘စေရန်’ သည် လုပ်ဆောင်ရခြင်း၏ ရည်ရွယ်ချက်ကို ဖော်ပြသည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ကြိယာကို အထူးပြုသော ဝါကျပိုင်းများ",
+    "titleEn": "Adverbial Clauses",
+    "labels": [
+     "ကြိယာကို အထူးပြုသော ဝါကျပ…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y164",
@@ -6125,7 +7299,16 @@
     "answer": 3,
     "explanationMm": "စာအုပ်ငှားခြင်းသည် စာကြည့်တိုက်နှင့် တိုက်ရိုက်ဆက်စပ်သော လုပ်ဆောင်ချက် ဖြစ်သည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "အဓိပ္ပာယ်နယ်ပယ်နှင့် စကားလုံးကွန်ရက်",
+    "titleEn": "Semantic Fields and Word Networks",
+    "labels": [
+     "Semantic Fields",
+     "Word Networks",
+     "အကြောင်းအရာတစ်ခုတည်းနှင့် ဆိုင်သေ…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y165",
@@ -6198,7 +7381,16 @@
     "answer": 3,
     "explanationMm": "အရိပ်အမြွက်သည် နောက်ပိုင်းဖြစ်ရပ်နှင့် ချိတ်ဆက်ပေးသော စာပေနည်းလမ်း ဖြစ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ကြိုတင်အရိပ်အမြွက်မှ အဆုံးသတ်ကို ခန့်မှန်းခြင်း",
+    "titleEn": "Predicting from Foreshadowing",
+    "labels": [
+     "အရိပ်အမြွက်ပေးထားသော အချက်များ",
+     "ခန့်မှန်းချက်ကို ပြန်လည်စစ်ဆေးခြင…",
+     "Predicting from Foreshadowing"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y167",
@@ -6235,7 +7427,16 @@
     "answer": 2,
     "explanationMm": "အမှန်ထက် လွန်ကဲစွာ ဖော်ပြခြင်းသည် ချဲ့ကားပြောခြင်း ဖြစ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ချဲ့ကားပြောခြင်းနှင့် လျှော့ပြောခြင်း",
+    "titleEn": "Hyperbole and Understatement",
+    "labels": [
+     "အလွန်အကျွံ ချဲ့ကားဖော်ပြခြင်း",
+     "လျှော့ပြောခြင်း၏ အကျိုးသက်ရောက်မှု",
+     "Hyperbole and Understatement"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y168",
@@ -6272,7 +7473,16 @@
     "answer": 1,
     "explanationMm": "ဆက်စပ်မှုရှိခြင်းသည် အကြောင်းရင်းဖြစ်ကြောင်း မသက်သေပြပါ။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အကြောင်းအကျိုး စာစီစာကုံး ရေးနည်း",
+    "titleEn": "Cause-and-Effect Essay Writing",
+    "labels": [
+     "Cause-and-Effect Essay Writing",
+     "အကြောင်းရင်းများကို စုစည်းစီစဉ်ခြ…",
+     "ဆက်စပ်မှုနှင့် အကြောင်းရင်း ခွဲခြ…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y169",
@@ -6309,7 +7519,20 @@
     "answer": 3,
     "explanationMm": "သံဃာများအတွက် ‘ဘုဉ်းပေးတော်မူသည်’ ဟူသော ဂုဏ်တင်ကြိယာကို သုံးရသည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ဂုဏ်တင်ကြိယာနှင့် လေးစားမှုပြ ပုံစံများ",
+    "titleEn": "Honorific Verbs and Respectful Forms",
+    "labels": [
+     "ဂုဏ်တင်ကြိယာနှင့် လေးစားမ…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y170",
@@ -6418,7 +7641,16 @@
     "answer": 0,
     "explanationMm": "အသံတုန်ခြင်းနှင့် ချွေးထွက်ခြင်းသည် စိတ်လှုပ်ရှားမှုကို သွယ်ဝိုက်ပြသည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "တိုက်ရိုက်ဖော်ပြချက်နှင့် သွယ်ဝိုက်အဓိပ္ပာယ် ခွဲခြားခြင်း",
+    "titleEn": "Stated versus Implied Meaning",
+    "labels": [
+     "Stated",
+     "Implied Meaning",
+     "စာသားတွင် တိုက်ရိုက်ပါဝင်သောအချက်"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y173",
@@ -6455,7 +7687,16 @@
     "answer": 0,
     "explanationMm": "‘တဖျပ်ဖျပ်’ သည် အသံကို တုပဖော်ပြသော စကားလုံး ဖြစ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "အသံတုစကားလုံးနှင့် အသံပုံရိပ်",
+    "titleEn": "Onomatopoeia and Sound Imagery",
+    "labels": [
+     "အသံကို စကားလုံးဖြင့် တုပဖော်ပြခြင…",
+     "အသံတုစကားလုံး ရွေးချယ်ခြင်း",
+     "Onomatopoeia and Sound Imagery"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y174",
@@ -6492,7 +7733,16 @@
     "answer": 1,
     "explanationMm": "နိဂုံးတွင် အကောင်းဆုံးဖြေရှင်းနည်းကို အကြောင်းပြချက်နှင့်တကွ အကြံပြုရမည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ပြဿနာနှင့် ဖြေရှင်းနည်း စာစီစာကုံး ရေးနည်း",
+    "titleEn": "Problem-and-Solution Essay Writing",
+    "labels": [
+     "Problem-and-Solution Essay Wr…",
+     "ပြဿနာကို တိကျစွာ သတ်မှတ်ခြင်း",
+     "အကောင်းဆုံးဖြေရှင်းနည်းကို အကြံပြ…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y175",
@@ -6529,7 +7779,20 @@
     "answer": 2,
     "explanationMm": "‘ခင်ဗျာ’ နှင့် ‘ရှင်’ တို့သည် မသိသောလူကြီးများအတွက် ယဉ်ကျေးသော ခေါ်ဝေါ်စကားများ ဖြစ်သည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ခေါ်ဝေါ်စကားနှင့် နာမ်စားရွေးချယ်မှု",
+    "titleEn": "Address Terms and Pronoun Choice",
+    "labels": [
+     "ခေါ်ဝေါ်စကားနှင့် နာမ်စား…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y176",
@@ -6638,7 +7901,16 @@
     "answer": 1,
     "explanationMm": "တစ်ဖက်သတ်ဖော်ပြခြင်းနှင့် ဆန့်ကျင်အချက်ချန်လှပ်ခြင်းသည် ဘက်လိုက်မှုလက္ခဏာ ဖြစ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စာရေးသူ၏ ဘက်လိုက်မှုကို ရှာဖွေခြင်း",
+    "titleEn": "Detecting Author Bias",
+    "labels": [
+     "စကားလုံးရွေးချယ်မှုမှ ဘက်လိုက်မှု…",
+     "ချန်လှပ်ထားသောအချက်များကို စဉ်းစာ…",
+     "Detecting Author Bias"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y179",
@@ -6675,7 +7947,16 @@
     "answer": 0,
     "explanationMm": "အာရုံများစွာ ပေါင်းစပ်ဖော်ပြခြင်းသည် စာကို သက်ဝင်စေသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "အာရုံငါးပါးပုံရိပ် ဖော်ပြခြင်း",
+    "titleEn": "Sensory Imagery",
+    "labels": [
+     "မြင်၊ ကြား၊ နံ၊ ရသာ၊ ထိတွေ့မှုပုံ…",
+     "ပုံရိပ်ရွေးချယ်မှု၏ တိကျခြင်း",
+     "Sensory Imagery"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y180",
@@ -6712,7 +7993,17 @@
     "answer": 0,
     "explanationMm": "အဆင့်တစ်ခု ကျန်ခဲ့လျှင် စာဖတ်သူ လိုက်လုပ်ရန် ခက်ခဲသောကြောင့် ပြည့်စုံမှု အရေးကြီးသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လုပ်ငန်းစဉ်နှင့် နည်းလမ်း ရှင်းပြရေးသားနည်း",
+    "titleEn": "Process and How-to Writing",
+    "labels": [
+     "အဆင့်များကို အစီအစဉ်တကျ ဖော်ပြခြင…",
+     "ရှင်းလင်းတိကျသော ညွှန်ကြားချက်",
+     "အဆင့်များကို အစီအစဉ်တကျ ဖော်ပြပါ",
+     "လိုအပ်သောပစ္စည်းများကို အစတွင် စာရင်းပြ…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y181",
@@ -6749,7 +8040,16 @@
     "answer": 2,
     "explanationMm": "စာစီစာကုံးတွင် စာပေသုံးပုံစံကို တသမတ်တည်း သုံးရသည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "စာပေသုံးနှင့် စကားပြောသုံး သဒ္ဒါကွာခြားချက်",
+    "titleEn": "Written versus Spoken Grammar",
+    "labels": [
+     "Written",
+     "Spoken Grammar",
+     "အဆုံးသတ်ပစ္စည်းများ နှိုင်းယှဉ်ခြ…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y182",
@@ -6822,7 +8122,16 @@
     "answer": 1,
     "explanationMm": "ရေကန်ကို ‘ကန်’ ဟု ‘န်’ အသတ်ဖြင့် ရေးရသည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "အသတ် န နှင့် မ် ကွာခြားချက်",
+    "titleEn": "Final na versus ma",
+    "labels": [
+     "Final na",
+     "ma",
+     "အသံဆင်တူသော အသတ်နှစ်မျိုး"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y184",
@@ -6859,7 +8168,16 @@
     "answer": 0,
     "explanationMm": "နမူနာများစွာအပေါ် အခြေခံသောကိန်းဂဏန်းသည် အခိုင်မာဆုံး ဖြစ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "အထောက်အထား၏ ခိုင်မာမှုကို အကဲဖြတ်ခြင်း",
+    "titleEn": "Evaluating Evidence Strength",
+    "labels": [
+     "အထောက်အထားအမျိုးအစားများ",
+     "အထောက်အထားနှင့် အဆိုပြုချက် ကိုက်…",
+     "Evaluating Evidence Strength"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y185",
@@ -6896,7 +8214,16 @@
     "answer": 0,
     "explanationMm": "ထပ်ခါပေါ်လာသော ပုံရိပ်ကို မိုတီဖ်ဟု ခေါ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ထပ်ခါထပ်ခါ ပေါ်လာသော ပုံရိပ်နှင့် အဓိကသဘော",
+    "titleEn": "Motif and Recurring Image",
+    "labels": [
+     "ထပ်ခါပေါ်လာသောအရာ၏ အဓိပ္ပာယ်",
+     "မိုတီဖ်နှင့် အဓိကသဘော ဆက်နွယ်မှု",
+     "Motif and Recurring Image"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y186",
@@ -6933,7 +8260,16 @@
     "answer": 3,
     "explanationMm": "စကားပြောခန်းသည် စရိုက်ဖော်ပြခြင်းနှင့် ဇာတ်လမ်းရှေ့ဆက်ခြင်း နှစ်ခုလုံး လုပ်ဆောင်ရမည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ဇာတ်ကြောင်းတွင် စကားပြောခန်း ရေးနည်း",
+    "titleEn": "Writing Dialogue in Narrative",
+    "labels": [
+     "Writing Dialogue in Narrative",
+     "စကားပြောခန်းဖြင့် စရိုက်ဖော်ပြခြင…",
+     "စကားပြောခန်း၏ ရည်ရွယ်ချက်"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y187",
@@ -6970,7 +8306,20 @@
     "answer": 1,
     "explanationMm": "စာမေးပွဲနှင့် တရားဝင်စာများတွင် စံမြန်မာဘာသာကိုသာ သုံးရသည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ဒေသိယစကား၏ သဒ္ဒါအပြောင်းအလဲများ",
+    "titleEn": "Dialect Grammar Variation",
+    "labels": [
+     "ဒေသိယစကား၏ သဒ္ဒါအပြောင်းအ…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y188",
@@ -7007,7 +8356,16 @@
     "answer": 2,
     "explanationMm": "တရားဝင်စာတွင် ခဏတာခေတ်စားစကားလုံးများကို ရှောင်ရသည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "ရှေးသုံးနှင့် ခေတ်သုံး ဝေါဟာရ",
+    "titleEn": "Archaic versus Modern Vocabulary",
+    "labels": [
+     "Archaic",
+     "Modern Vocabulary",
+     "ရှေးစာပေတွင် တွေ့ရသော စကားလုံးများ"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y189",
@@ -7080,7 +8438,16 @@
     "answer": 0,
     "explanationMm": "အဆိုသည် ကျောင်းသားတိုင်း ဖုန်းနှင့် အင်တာနက် ရှိကြောင်း ယူဆထားသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "အငြင်းအခုံတွင် ယူဆချက်များကို ရှာဖွေခြင်း",
+    "titleEn": "Identifying Assumptions",
+    "labels": [
+     "မဖော်ပြထားသော ယူဆချက်",
+     "ယူဆချက်ကို စမ်းသပ်နည်း",
+     "Identifying Assumptions"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y191",
@@ -7117,7 +8484,16 @@
     "answer": 3,
     "explanationMm": "ဆန့်ကျင်ဘက်စရိုက်သည် အဓိကဇာတ်ကောင်၏ စရိုက်ကို ပိုမိုထင်ရှားစေသည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "ဆန့်ကျင်ဘက်ဇာတ်ကောင်ဖြင့် စရိုက်ဖော်ပြခြင်း",
+    "titleEn": "Foil Characters",
+    "labels": [
+     "Foil Characters",
+     "B",
+     "စရိုက်ဆန့်ကျင်ဘက် ဇာတ်ကောင်နှစ်ဦး"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y192",
@@ -7154,7 +8530,16 @@
     "answer": 0,
     "explanationMm": "နောက်ခံအချက်များကို တဖြည်းဖြည်း ထည့်သွင်းခြင်းက စာဖတ်သူကို ပိုဆွဲဆောင်သည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ဝတ္ထုတိုအဖွင့်နှင့် အခန်းအခြေအနေ တည်ဆောက်နည်း",
+    "titleEn": "Story Openings and Scene Setting",
+    "labels": [
+     "Story Openings and Scene Sett…",
+     "စာဖတ်သူကို ဆွဲဆောင်သောအဖွင့်",
+     "အခန်းအခြေအနေ တည်ဆောက်ခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y193",
@@ -7191,7 +8576,20 @@
     "answer": 1,
     "explanationMm": "အခြေအနေမှ ကတ္တားကို သိနိုင်သောကြောင့် ချန်လှပ်ထားခြင်း ဖြစ်သည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ကတ္တားနှင့် ကံ ချန်လှပ်ခြင်း",
+    "titleEn": "Ellipsis of Subject and Object",
+    "labels": [
+     "ကတ္တားနှင့် ကံ ချန်လှပ်ခြ…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y194",
@@ -7300,7 +8698,16 @@
     "answer": 0,
     "explanationMm": "‘အချို့က ဆိုသော်လည်း’ ပုံစံသည် ဆန့်ကျင်ဘက်အမြင်ကို မိတ်ဆက်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ဆန့်ကျင်ဘက်အမြင်ကို မှတ်မိခြင်း",
+    "titleEn": "Recognising Counterarguments",
+    "labels": [
+     "ဆန့်ကျင်အမြင် ဖော်ပြပုံစံများ",
+     "ချေပချက်ကို အကဲဖြတ်ခြင်း",
+     "Recognising Counterarguments"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y197",
@@ -7337,7 +8744,17 @@
     "answer": 2,
     "explanationMm": "ယုံကြည်စိတ်ချရသော ပြောင်းလဲမှုသည် ဖြစ်ရပ်များအပေါ် အခြေခံ၍ တဖြည်းဖြည်း ဖြစ်ပေါ်သည်။"
    },
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ဇာတ်ကောင်၏ ပြောင်းလဲတိုးတက်မှု",
+    "titleEn": "Character Arc and Development",
+    "labels": [
+     "အစမှ အဆုံးသို့ စရိုက်ပြောင်းလဲခြင…",
+     "ပြောင်းလဲမှုဖြစ်စေသော အလှည့်အပြော…",
+     "ဇာတ်ကောင်သည် ဖြစ်ရပ်များကြောင့် ပြောင်း…",
+     "ပြောင်းလဲမှုသည် တဖြည်းဖြည်း ဖြစ်ပေါ်ရမည်"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y198",
@@ -7374,7 +8791,16 @@
     "answer": 2,
     "explanationMm": "နာမ်စားညွှန်းဆိုမှု မရှင်းလင်းသောကြောင့် အမည်ကို ပြန်ဖော်ပြရမည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စာပိုဒ်ဆက်စပ်မှုနှင့် နာမ်စားညွှန်းဆိုမှု တည်းဖြတ်ခြင်း",
+    "titleEn": "Editing for Cohesion and Pronoun Reference",
+    "labels": [
+     "နာမ်စား မည်သူကို ညွှန်းသည်ကို ရှင…",
+     "ဆက်စပ်စကားများဖြင့် ချိတ်ဆက်ခြင်း",
+     "Editing for Cohesion and Pron…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y199",
@@ -7411,7 +8837,20 @@
     "answer": 1,
     "explanationMm": "‘ကတော့’ သည် အကြောင်းအရာကို ရှေ့ထုတ်၍ အလေးပေးသော ပစ္စည်း ဖြစ်သည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "အကြောင်းအရာ ရှေ့ထုတ်၍ အလေးပေးခြင်း",
+    "titleEn": "Topicalisation and Focus Fronting",
+    "labels": [
+     "အကြောင်းအရာ ရှေ့ထုတ်၍ အလေ…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y200",
@@ -7448,7 +8887,16 @@
     "answer": 2,
     "explanationMm": "သရက်နှင့် ငှက်ပျောသည် သစ်သီးများဖြစ်ပြီးသားဖြစ်သောကြောင့် ထပ်နေသည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "အမျိုးအစားကြီးနှင့် အမျိုးအစားခွဲ စကားလုံးများ",
+    "titleEn": "Hypernyms and Hyponyms",
+    "labels": [
+     "Hypernyms",
+     "Hyponyms",
+     "အဆင့်ဆင့် ခွဲခြားသော စကားလုံးများ"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y201",
@@ -7521,7 +8969,17 @@
     "answer": 2,
     "explanationMm": "အကြောင်းရင်းများစွာ၏ ဆက်နွယ်မှုကို ဖော်ပြခြင်းသည် ပြည့်စုံသောအဖြေ ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အကြောင်းရင်းများစွာ၏ ဆက်နွယ်မှု",
+    "titleEn": "Multiple-Cause Chains",
+    "labels": [
+     "အကြောင်းရင်းတစ်ခုတည်း မဟုတ်ခြင်း",
+     "အကြောင်းရင်းကွင်းဆက် ရေးဆွဲနည်း",
+     "ဖြစ်ရပ်တွင် အကြောင်းရင်းများစွာ ပါဝင်တတ…",
+     "အကြောင်းရင်းအားလုံးကို စာရင်းပြုစုပါ"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y203",
@@ -7558,7 +9016,16 @@
     "answer": 3,
     "explanationMm": "စာဖတ်သူ ပိုသိနေခြင်းသည် ပြဇာတ်သရော်မှု၏ လက္ခဏာ ဖြစ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "သရော်မှုအမျိုးအစားများ — စကား၊ အခြေအနေနှင့် ပြဇာတ်",
+    "titleEn": "Types of Irony",
+    "labels": [
+     "စကားသရော်မှုနှင့် အခြေအနေသရော်မှု",
+     "ပြဇာတ်သရော်မှု — စာဖတ်သူ ပိုသိခြင…",
+     "Types of Irony"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y204",
@@ -7595,7 +9062,20 @@
     "answer": 0,
     "explanationMm": "တိုသောဝါကျသည် အချက်တစ်ခုကို အထူးအလေးပေးသည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ဝါကျအရှည်အတို မျိုးစုံသုံးစွဲခြင်း",
+    "titleEn": "Sentence Variety and Combining",
+    "labels": [
+     "ဝါကျအရှည်အတို မျိုးစုံသုံ…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y205",
@@ -7632,7 +9112,20 @@
     "answer": 0,
     "explanationMm": "ကြိယာနောက်က ‘ကြည့်’ သည် စမ်းသပ်လုပ်ကြည့်ခြင်းသဘောကို ပြသည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ကြိယာဆက်တွဲများ — ယူလာ၊ ဝယ်ပေး၊ ဖတ်ကြည့်",
+    "titleEn": "Serial Verb Constructions",
+    "labels": [
+     "ကြိယာဆက်တွဲများ — ယူလာ၊ ဝ…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y206",
@@ -7669,7 +9162,16 @@
     "answer": 2,
     "explanationMm": "ဘီးသည် စက်ဘီး၏ အစိတ်အပိုင်းတစ်ခု ဖြစ်သည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "အစိတ်အပိုင်းနှင့် တစ်ခုလုံး ဆက်နွယ်စကားလုံးများ",
+    "titleEn": "Part-Whole Vocabulary",
+    "labels": [
+     "Part-Whole Vocabula…",
+     "B",
+     "ပစ္စည်းတစ်ခု၏ အစိတ်အပိုင်းများ"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y207",
@@ -7742,7 +9244,16 @@
     "answer": 1,
     "explanationMm": "ပြဿနာကို အရင်သတ်မှတ်ပြီးမှ ဖြေရှင်းနည်းကို တင်ပြသည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ပြဿနာနှင့် ဖြေရှင်းနည်း ဖွဲ့စည်းပုံ ဖတ်နည်း",
+    "titleEn": "Problem-Solution Structure",
+    "labels": [
+     "Problem-Solution Structure",
+     "ပြဿနာကို အရင် သတ်မှတ်ခြင်း",
+     "ဖြေရှင်းနည်း၏ သင့်တော်မှုကို အကဲဖ…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y209",
@@ -7779,7 +9290,17 @@
     "answer": 0,
     "explanationMm": "အန္တရာယ်နှင့် မသေချာမှုသည် စာဖတ်သူ၏ တင်းမာမှုကို ဖြစ်ပေါ်စေသည်။"
    },
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ကြိုတင်အရိပ်အမြွက်နှင့် တင်းမာမှု တည်ဆောက်ခြင်း",
+    "titleEn": "Foreshadowing and Suspense",
+    "labels": [
+     "တင်းမာမှုကို တဖြည်းဖြည်း မြှင့်တင…",
+     "ကြိုတင်အရိပ်အမြွက်နှင့် တင်းမာမှု…",
+     "တင်းမာမှုသည် အန္တရာယ်နှင့် မသေချာမှုကြေ…",
+     "အချက်အလက်ချန်လှပ်ခြင်းသည် ဆက်ဖတ်လိုစိတ်…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y210",
@@ -7816,7 +9337,17 @@
     "answer": 0,
     "explanationMm": "‘သည်’ နှင့် ‘တယ်’ ရောနှောသုံးထားသောကြောင့် ပုံစံမတသမတ်တည်း ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရေးသားပုံစံ တသမတ်တည်း ထိန်းသိမ်းခြင်း တည်းဖြတ်နည်း",
+    "titleEn": "Editing for Register Consistency",
+    "labels": [
+     "စာပေသုံးနှင့် စကားပြောသုံး မရောနှ…",
+     "စကားပြောခန်းတွင် ခြွင်းချက်",
+     "ရေးသားပုံစံ တသမတ်တည်း ထိန်းသိမ်းပါ",
+     "အဆုံးသတ်ပစ္စည်းများကို အထူးစစ်ဆေးပါ"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y211",
@@ -7853,7 +9384,20 @@
     "answer": 1,
     "explanationMm": "‘တဲ့’ သည် ကြားသိချက်ဖြစ်ကြောင်း ဖော်ပြသော ပစ္စည်း ဖြစ်သည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ကြားသိချက်နှင့် သွယ်ဝိုက်ဖော်ပြမှု — ‘တဲ့’",
+    "titleEn": "Evidential and Hearsay Markers",
+    "labels": [
+     "ကြားသိချက်နှင့် သွယ်ဝိုက်…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y212",
@@ -7890,7 +9434,16 @@
     "answer": 3,
     "explanationMm": "ဤနေရာတွင် ‘ခြေ’ သည် စားပွဲ၏ ထောက်တိုင်ကို ဆိုလိုသည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "အသံတူအဓိပ္ပာယ်ကွဲနှင့် အဓိပ္ပာယ်များစကားလုံး ကွာခြားချက်",
+    "titleEn": "Homonymy versus Polysemy",
+    "labels": [
+     "Homonymy",
+     "Polysemy",
+     "မူလမတူဘဲ အသံတူနေသောစကားလုံးများ"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y213",
@@ -7927,7 +9480,16 @@
     "answer": 2,
     "explanationMm": "‘မင်္ဂလာ’ တွင် ကင်းစီးပုံစံ ပါဝင်သည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "ကင်းစီးနှင့် င် အသတ် ကွာခြားချက်",
+    "titleEn": "Kinzi versus Final ng",
+    "labels": [
+     "Kinzi",
+     "Final ng",
+     "ကင်းစီးပုံစံကို မှတ်မိခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y214",
@@ -7964,7 +9526,17 @@
     "answer": 0,
     "explanationMm": "‘လွန်ခဲ့သော’ ဟူသောစကားစုသည် အတိတ်သို့ ပြန်သွားကြောင်း ပြသည်။"
    },
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "နောက်ကြောင်းပြန်ဖြစ်ရပ်ပါသော ဇာတ်ကြောင်း ဖတ်နည်း",
+    "titleEn": "Non-linear Chronology and Flashback",
+    "labels": [
+     "အချိန်အစီအစဉ် ပြောင်းလဲမှု သတိပြု…",
+     "နောက်ကြောင်းပြန်၏ ရည်ရွယ်ချက်",
+     "အချိန်ညွှန်းစကားများသည် အချိန်ပြောင်းလဲ…",
+     "ဖြစ်ရပ်များကို အချိန်အစီအစဉ်အမှန် ပြန်စ…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y215",
@@ -8001,7 +9573,17 @@
     "answer": 1,
     "explanationMm": "နောက်ကြောင်းပြန်သည် လက်ရှိအပြုအမူ၏ အကြောင်းရင်းကို ရှင်းပြပေးသည်။"
    },
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "နောက်ကြောင်းပြန်နှင့် အချိန်စဉ်မမှန်သော ဇာတ်ကြောင်း",
+    "titleEn": "Flashback and Nonlinear Narrative",
+    "labels": [
+     "အတိတ်ဖြစ်ရပ်ကို ကြားဖြတ်ဖော်ပြခြင…",
+     "အချိန်စဉ်မမှန်သော ဖွဲ့စည်းပုံ၏ အက…",
+     "နောက်ကြောင်းပြန်သည် အတိတ်ဖြစ်ရပ်ကို ဖော…",
+     "အချိန်ညွှန်းစကား ထည့်သွင်းရမည်"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y216",
@@ -8038,7 +9620,16 @@
     "answer": 2,
     "explanationMm": "တိကျသောအချက်အလက်နှင့် ရှင်းလင်းသောတောင်းဆိုချက်သည် တိုင်ကြားစာ၏ အဓိကအချက် ဖြစ်သည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "တရားဝင်တိုင်ကြားစာ ရေးသားနည်း",
+    "titleEn": "Writing a Formal Complaint Letter",
+    "labels": [
+     "Writing a Formal Complaint Le…",
+     "အချက်အလက်ကို တိကျစွာ ဖော်ပြခြင်း",
+     "လိုချင်သောဖြေရှင်းနည်းကို ဖော်ပြခ…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y217",
@@ -8075,7 +9666,20 @@
     "answer": 1,
     "explanationMm": "‘မ…နဲ့’ ပုံစံသည် တားမြစ်ချက်ကို ဖော်ပြသည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "အငြင်းပစ္စည်းများ၏ အတိုင်းအတာ",
+    "titleEn": "Negation Scope and Forms",
+    "labels": [
+     "အငြင်းပစ္စည်းများ၏ အတိုင်…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y218",
@@ -8112,7 +9716,16 @@
     "answer": 3,
     "explanationMm": "‘ပူ’ နှင့် ‘အေး’ ကြားတွင် ‘နွေး’ ကဲ့သို့ အလယ်အဆင့်များ ရှိသည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "ဆန့်ကျင်ဘက်စကားလုံး အမျိုးအစားများ",
+    "titleEn": "Types of Antonyms",
+    "labels": [
+     "Types of Antonyms",
+     "B",
+     "အဆင့်ဆင့်ပြောင်းနိုင်သော ဆန့်ကျင်…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y219",
@@ -8149,7 +9762,16 @@
     "answer": 3,
     "explanationMm": "‘အစဉ်’ ကို ‘ဉ်’ အသတ်ဖြင့် ရေးရသည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "ည် နှင့် ဉ် အသတ် ကွာခြားချက်",
+    "titleEn": "Final nyi versus nyin",
+    "labels": [
+     "Final nyi",
+     "nyin",
+     "အသံဆင်တူသော အသတ်နှစ်မျိုး"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y220",
@@ -8186,7 +9808,16 @@
     "answer": 0,
     "explanationMm": "အမြင်များကို ခွဲခြားမှတ်သားခြင်းဖြင့် နှိုင်းယှဉ်ရလွယ်ကူသည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "စာပိုဒ်တစ်ခုအတွင်း အမြင်များစွာ နှိုင်းယှဉ်ခြင်း",
+    "titleEn": "Comparing Viewpoints in One Passage",
+    "labels": [
+     "Comparing Viewpoint…",
+     "B",
+     "အမြင်တစ်ခုချင်းစီကို ခွဲခြားမှတ်သ…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y221",
@@ -8223,7 +9854,16 @@
     "answer": 0,
     "explanationMm": "ပြောဆိုချက်နှင့် ဖြစ်ရပ် မကိုက်ညီခြင်းသည် ယုံကြည်စိတ်ချရမှုနည်းကြောင်း ပြသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ယုံကြည်စိတ်ချရမှုနည်းသော ဇာတ်ကြောင်းပြောသူ",
+    "titleEn": "Unreliable Narrator",
+    "labels": [
+     "ဇာတ်ကြောင်းပြောသူ၏ ပြောဆိုချက်ကို…",
+     "မကိုက်ညီမှုများကို ရှာဖွေနည်း",
+     "Unreliable Narrator"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y222",
@@ -8260,7 +9900,16 @@
     "answer": 2,
     "explanationMm": "တိုင်းတာနိုင်သောရည်ရွယ်ချက်သည် အောင်မြင်မှုကို အကဲဖြတ်နိုင်စေသည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "စီမံကိန်းအဆိုပြုလွှာ ရေးသားနည်း",
+    "titleEn": "Writing a Project Proposal",
+    "labels": [
+     "Writing a Project Proposal",
+     "ရည်ရွယ်ချက်နှင့် နောက်ခံအကြောင်းရ…",
+     "လုပ်ငန်းအစီအစဉ်နှင့် ဘတ်ဂျက်"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y223",
@@ -8297,7 +9946,20 @@
     "answer": 0,
     "explanationMm": "မည်သည့်မြို့ဟူသော အချက်အလက်ကို မေးသောကြောင့် ‘လဲ’ ကို သုံးသည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "မေးခွန်းပစ္စည်းများ၏ သိမ်မွေ့သော ကွာခြားချက်",
+    "titleEn": "Question Particle Nuances",
+    "labels": [
+     "မေးခွန်းပစ္စည်းများ၏ သိမ်…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y224",
@@ -8406,7 +10068,23 @@
     "answer": 3,
     "explanationMm": "၂ မှ ၄ သို့ တိုးခြင်းသည် မူလပမာဏ၏ နှစ်ဆဖြစ်သောကြောင့် ၁၀၀ ရာခိုင်နှုန်း တိုးခြင်း ဖြစ်သည်။"
    },
-   "diagram": "pie-chart"
+   "diagram": {
+    "type": "pie-chart",
+    "titleMm": "ကိန်းဂဏန်းပြောင်းလဲမှုနှင့် ရာခိုင်နှုန်း အဓိပ္ပာယ်ကောက်ခြင…",
+    "titleEn": "Interpreting Trends and Percentages",
+    "labels": [
+     "တိုးလာခြင်း၊ လျော့နည်းခြင်းနှင့်…",
+     "ရာခိုင်နှုန်းနှင့် အရေအတွက် ကွာခြ…",
+     "Interpreting Trends and…",
+     "A"
+    ],
+    "values": [
+     65,
+     89,
+     59,
+     76
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y227",
@@ -8443,7 +10121,16 @@
     "answer": 1,
     "explanationMm": "ရှေးကဗျာ၏ စည်းမျဉ်းနှင့် ခေတ်နောက်ခံကို နားလည်မှ အဓိပ္ပာယ် ပြည့်စုံစွာ သိနိုင်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "တေးထပ်၊ ဘောလယ်နှင့် သဖြန် ကဗျာအမျိုးအစားများ",
+    "titleEn": "Classical Forms: Tay Htat, Baw Le, Thaphan",
+    "labels": [
+     "ရှေးကဗျာအမျိုးအစားများ၏ လက္ခဏာ",
+     "ရှေးကဗျာကို ခေတ်သစ်အမြင်ဖြင့် ဖတ်…",
+     "Classical Forms: Tay Htat, Ba…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y228",
@@ -8480,7 +10167,16 @@
     "answer": 3,
     "explanationMm": "ဆုံးဖြတ်ချက်နှင့် တာဝန်များသည် မှတ်တမ်း၏ အဓိကအချက် ဖြစ်သည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အစည်းအဝေးမှတ်တမ်း ရေးသားနည်း",
+    "titleEn": "Writing Meeting Minutes",
+    "labels": [
+     "Writing Meeting Minutes",
+     "မှတ်တမ်းတွင် ပါဝင်ရမည့်အချက်များ",
+     "တာဝန်နှင့် နောက်ဆုံးရက် သတ်မှတ်ခြ…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y229",
@@ -8517,7 +10213,20 @@
     "answer": 3,
     "explanationMm": "‘ခြင်း’ ထည့်၍ နာမ်ပြောင်းထားသောကြောင့် ကတ္တားနေရာတွင် ရှိနေသည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ကြိယာကို နာမ်အဖြစ် ပြောင်းလဲခြင်း",
+    "titleEn": "Nominalisation with chin, hmu and chet",
+    "labels": [
+     "ကြိယာကို နာမ်အဖြစ် ပြောင်…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y230",
@@ -8626,7 +10335,16 @@
     "answer": 1,
     "explanationMm": "‘ရမည်’ သည် မဖြစ်မနေလုပ်ဆောင်ရမည့် တာဝန်ကို ပြသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "တရားဝင်ကြေညာစာနှင့် စည်းမျဉ်းစာ ဖတ်နည်း",
+    "titleEn": "Reading Official Notices and Regulations",
+    "labels": [
+     "အဓိကအချက်များကို အရင်ရှာခြင်း",
+     "‘ရမည်’ နှင့် ‘နိုင်သည်’ ကွာခြားချ…",
+     "Reading Official Notices and…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y233",
@@ -8663,7 +10381,16 @@
     "answer": 3,
     "explanationMm": "ပွင့်လင်းအဆုံးသတ်သည် စာဖတ်သူ၏ စဉ်းစားမှုကို နှိုးဆွရန် ရည်ရွယ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ပွင့်လင်းသောအဆုံးသတ်နှင့် အဓိပ္ပာယ်နှစ်ခွ",
+    "titleEn": "Open Endings and Ambiguity",
+    "labels": [
+     "အဆုံးသတ်ကို စာဖတ်သူ ဆုံးဖြတ်စေခြင…",
+     "အဓိပ္ပာယ်နှစ်ခွဖြစ်ခြင်း၏ တန်ဖိုး",
+     "Open Endings and Ambiguity"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y234",
@@ -8700,7 +10427,16 @@
     "answer": 2,
     "explanationMm": "တိကျသောအသေးစိတ်ဖော်ပြချက်သည် ကျေးဇူးတင်စကားကို အဓိပ္ပာယ်ရှိစေသည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ကြိုဆိုနှုတ်ခွန်းနှင့် ကျေးဇူးတင်စကား ရေးသားနည်း",
+    "titleEn": "Welcome and Thank-you Addresses",
+    "labels": [
+     "Welcome and Thank-you Address…",
+     "ကြိုဆိုစကား၏ ဖွဲ့စည်းပုံ",
+     "ကျေးဇူးတင်စကား၏ အသေးစိတ်ဖော်ပြချက်"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y235",
@@ -8737,7 +10473,20 @@
     "answer": 2,
     "explanationMm": "‘အရ’ သည် စည်းမျဉ်းကို အခြေခံ၍ ပြောဆိုကြောင်း ပြသည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ပေါင်းစပ်နောက်ဆက်ပစ္စည်းများ",
+    "titleEn": "Complex Postpositions",
+    "labels": [
+     "ပေါင်းစပ်နောက်ဆက်ပစ္စည်းမ…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y236",
@@ -8846,7 +10595,16 @@
     "answer": 3,
     "explanationMm": "အခြေအနေအရ အေးကြောင်းပြောခြင်းသည် ပြတင်းပေါက်ပိတ်ရန် သွယ်ဝိုက်တောင်းဆိုခြင်း ဖြစ်နိုင်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စကားပြောခန်းမှ သွယ်ဝိုက်အဓိပ္ပာယ် ဖတ်နည်း",
+    "titleEn": "Reading Dialogue Subtext",
+    "labels": [
+     "ပြောသောစကားနှင့် ဆိုလိုသောအဓိပ္ပာ…",
+     "တိတ်ဆိတ်မှုနှင့် မပြောသောအရာ",
+     "Reading Dialogue Subtext"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y239",
@@ -8883,7 +10641,16 @@
     "answer": 1,
     "explanationMm": "လုပ်ဆောင်ချက်ဖော်ပြခြင်းသည် စရိုက်ကို ပြသသော နည်းလမ်း ဖြစ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ပြသခြင်းနှင့် ပြောပြခြင်း ကွာခြားချက်",
+    "titleEn": "Show, Don't Tell",
+    "labels": [
+     "စရိုက်ကို လုပ်ဆောင်ချက်ဖြင့် ပြခြ…",
+     "ပြောပြခြင်းလည်း လိုအပ်သောနေရာ",
+     "Show, Don't Tell"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y240",
@@ -8920,7 +10687,16 @@
     "answer": 2,
     "explanationMm": "ခေါင်းစဉ်သည် ဆွဲဆောင်မှုနှင့် တိကျမှု နှစ်ခုလုံး ရှိရမည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ခေါင်းစဉ်၊ အမည်နှင့် ပုံစာတမ်း ရေးသားနည်း",
+    "titleEn": "Headlines, Titles and Captions",
+    "labels": [
+     "ဆွဲဆောင်မှုရှိပြီး တိကျသောခေါင်းစ…",
+     "ပုံစာတမ်း ရေးသားနည်း",
+     "Headlines, Titles and Captions"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y241",
@@ -8957,7 +10733,20 @@
     "answer": 1,
     "explanationMm": "မဖြစ်ခဲ့သောအခြေအနေကို စိတ်ကူးယဉ်ပြောဆိုသော ပုံစံ ဖြစ်သည်။"
    },
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "မဖြစ်ခဲ့သောအခြေအနေပြ ဝါကျများ",
+    "titleEn": "Counterfactual Conditionals",
+    "labels": [
+     "မဖြစ်ခဲ့သောအခြေအနေပြ ဝါကျ…",
+     "ကတ္တား",
+     "ကြိယာ",
+     "ကံ",
+     "မောင်လေး",
+     "ဖတ်သည်",
+     "စာအုပ်ကို"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y242",
@@ -9066,7 +10855,16 @@
     "answer": 3,
     "explanationMm": "အကျဉ်းချုပ်သည် မူရင်းအချက်ကိုသာ ဖော်ပြရပြီး ကိုယ့်ထင်မြင်ချက် မပါရပါ။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ကိုယ့်ထင်မြင်ချက် မပါဘဲ အကျဉ်းချုပ်ခြင်း",
+    "titleEn": "Summarising without Opinion",
+    "labels": [
+     "အဓိကအချက်များကိုသာ ရွေးချယ်ခြင်း",
+     "ကိုယ့်ထင်မြင်ချက် မထည့်ခြင်း",
+     "Summarising without Opinion"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y245",
@@ -9103,7 +10901,16 @@
     "answer": 1,
     "explanationMm": "သဘာဝပတ်ဝန်းကျင်ဖော်ပြချက်ဖြင့် ဇာတ်ကောင်၏ စိတ်ခံစားချက်ကို ပြသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "သဘာဝပတ်ဝန်းကျင်ဖြင့် စိတ်ခံစားချက် ဖော်ပြခြင်း",
+    "titleEn": "Setting as Symbol and Pathetic Fallacy",
+    "labels": [
+     "ရာသီဥတုနှင့် စိတ်ခံစားချက် ချိတ်ဆ…",
+     "နောက်ခံနေရာ၏ သင်္ကေတအဓိပ္ပာယ်",
+     "Setting as Symbol and Patheti…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y246",
@@ -9140,7 +10947,16 @@
     "answer": 0,
     "explanationMm": "ကိုယ်ရေးအကျဉ်းတွင် အချက်အလက်မှန်ကန်မှုသည် အရေးကြီးဆုံး ဖြစ်သည်။"
    },
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ကိုယ်ရေးအကျဉ်းနှင့် လူပုဂ္ဂိုလ်မိတ်ဆက် ရေးသားနည်း",
+    "titleEn": "Biography and Profile Writing",
+    "labels": [
+     "Biography and Profile Writing",
+     "အချက်အလက်များကို အချိန်အစီအစဉ်ဖြင…",
+     "လူပုဂ္ဂိုလ်၏ ထူးခြားချက်ကို ဖော်ပ…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y247",
@@ -9249,7 +11065,16 @@
     "answer": 3,
     "explanationMm": "‘အချို့’ ကို ‘အားလုံး’ ဟု ပြောင်းလဲဖော်ပြခြင်းသည် အလွန်အကျွံဖြစ်သောကြောင့် မှားယွင်းသည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ရွေးချယ်စရာအဖြေများမှ မှားယွင်းသောအဖြေ ဖယ်ရှားနည်း",
+    "titleEn": "Eliminating Distractors in Comprehension MCQs",
+    "labels": [
+     "အဖြေရွေးချယ်စရာများကို စစ်ဆေးခြင်း",
+     "အထောက်အထားဖြင့် အတည်ပြုခြင်း",
+     "Eliminating Distractors in Co…"
+    ]
+   }
   },
   {
    "id": "g12-my-lesson-y250",
@@ -9286,7 +11111,16 @@
     "answer": 2,
     "explanationMm": "လူသိများသောလက်ရာကို သွယ်ဝိုက်ညွှန်းဆိုခြင်းကို ကိုးကားညွှန်းဆိုခြင်းဟု ခေါ်သည်။"
    },
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "အခြားစာပေကို ကိုးကားညွှန်းဆိုခြင်း",
+    "titleEn": "Allusion and Intertextuality",
+    "labels": [
+     "လူသိများသောဇာတ်လမ်းကို ညွှန်းဆိုခ…",
+     "ညွှန်းဆိုချက်၏ ရည်ရွယ်ချက်ကို အကဲ…",
+     "Allusion and Intertextuality"
+    ]
+   }
   }
  ]
 }
