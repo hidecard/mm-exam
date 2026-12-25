@@ -43,7 +43,16 @@
     "explanationMm": "ပထမ ဈေးမြင့်သောအခါ ရောင်းလိုအားက ဝယ်လိုအားထက် များသည်။ မရောင်းရသောပစ္စည်းများ ကျန်သောကြောင့် surplus ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ဝယ်လိုအား၊ ရောင်းလိုအားနှင့် ဟန်ချက်ညီဈေး",
+    "titleEn": "Demand, Supply and Equilibrium",
+    "labels": [
+     "Demand, Supply and Equilibr…",
+     "ဝယ်လိုအား၏ သဘော",
+     "ရောင်းလိုအား၏ သဘော"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-02",
@@ -86,7 +95,16 @@
     "explanationMm": "ပထမ subsidy က ကုန်ကျစရိတ်ကို လျော့နည်းစေသည်။ Supply ညာဘက်သို့ ရွေ့သောကြောင့် ဈေးကျပြီး ပမာဏတိုးနိုင်သည်။"
    },
    "free": true,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "Curve ရွေ့ခြင်း၊ ထောက်ပံ့ငွေနှင့် ဈေးထိန်းချုပ်မှု",
+    "titleEn": "Shifts, Subsidies and Price Controls",
+    "labels": [
+     "Shifts, Subsidies and Price…",
+     "အစားထိုးနှင့် အတူသုံးပစ္စည်းများ",
+     "အစိုးရထောက်ပံ့ငွေ"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-03",
@@ -129,7 +147,16 @@
     "explanationMm": "ပထမ လုပ်ငန်းကြီးအနည်းငယ်က ဈေးကွက်ကို လွှမ်းမိုးနေသည်။ ထိုဖွဲ့စည်းပုံကို oligopoly ဟု ခေါ်သည်။"
    },
    "free": true,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ဈေးကွက်ဖွဲ့စည်းပုံနှင့် ယှဉ်ပြိုင်မှု",
+    "titleEn": "Market Structures and Competition",
+    "labels": [
+     "Market Structures and Compe…",
+     "ယှဉ်ပြိုင်မှုများသောဈေးကွက်",
+     "လက်ဝါးကြီးအုပ်နှင့် လုပ်ငန်းအနည်း…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-04",
@@ -172,7 +199,16 @@
     "explanationMm": "ပထမ quantity ၏ ရာခိုင်နှုန်းပြောင်းလဲမှု 30% သည် ဈေးပြောင်းလဲမှု 10% ထက် ကြီးသည်။ Elasticity မှာ 3 ဖြစ်သောကြောင့် elastic ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ကျုံ့ဆန့်နိုင်မှုနှင့် ပြင်ပသက်ရောက်မှုများ",
+    "titleEn": "Elasticity and Externalities",
+    "labels": [
+     "Elasticity and Externalities",
+     "ဈေးကျုံ့ဆန့်နိုင်မှု",
+     "ဝင်ငွေအပေါ် သက်ရောက်မှု"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-05",
@@ -215,7 +251,23 @@
     "explanationMm": "ပထမ real interest rate ≈ 10 − 4 ဖြစ်သည်။ အဖြေမှာ 6% ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ငွေ၊ ငွေကြေးဖောင်းပွမှုနှင့် စုဆောင်းခြင်း",
+    "titleEn": "Money, Inflation and Saving",
+    "labels": [
+     "ငွေ၏ လုပ်ငန်းများ",
+     "ငွေကြေးဖောင်းပွမှု",
+     "စုဆောင်းငွေ၏ အမှန်တန်ဖိုး",
+     "Money, Inflation and Sa…"
+    ],
+    "values": [
+     35,
+     76,
+     71,
+     77
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-06",
@@ -258,7 +310,17 @@
     "explanationMm": "ပထမ တစ်နှစ်အတိုးမှာ 500,000 × 10 ÷ 100 ဖြစ်သည်။ အဖြေမှာ 50,000 ကျပ် ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဘဏ်များ၊ အတိုးနှင့် ချေးငွေ",
+    "titleEn": "Banks, Interest and Borrowing",
+    "labels": [
+     "စီးပွားရေးဘဏ်များ၏ လုပ်ငန်း",
+     "ရိုးရှင်းအတိုးနှင့် ပေါင်းအတိုး",
+     "ဗဟိုဘဏ်နှင့် အတိုးနှုန်း",
+     "ဘဏ်သည် အပ်ငွေလက်ခံပြီး ချေးငွေပေးသည်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-07",
@@ -301,7 +363,17 @@
     "explanationMm": "ပထမ tariff သည် သွင်းကုန်ဈေးအပေါ် အခွန်ထပ်ပေါင်းသည်။ ထို့ကြောင့် သွင်းကုန်ဖိနပ်ဈေး မြင့်လာသည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နှိုင်းယှဉ်အားသာချက်နှင့် ကုန်သွယ်မှုကာကွယ်ခြင်း",
+    "titleEn": "Comparative Advantage and Protection",
+    "labels": [
+     "အထူးပြုလုပ်ခြင်းနှင့် ကုန်သွယ်မှု",
+     "ကာကွယ်ရေးနည်းလမ်းများ",
+     "အကျိုးနှင့် ကုန်ကျစရိတ်",
+     "Comparative advantage သည် opportunity c…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-08",
@@ -344,7 +416,23 @@
     "explanationMm": "ပထမ trade balance = 800 − 950 ဖြစ်သည်။ အဖြေမှာ −150 သန်းကျပ် ဖြစ်ပြီး deficit ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ငွေလဲနှုန်းနှင့် ကုန်သွယ်မှုလက်ကျန်",
+    "titleEn": "Exchange Rates and the Trade Balance",
+    "labels": [
+     "ငွေလဲနှုန်း",
+     "ငွေကြေးတန်ဖိုး ကျဆင်းခြင်း",
+     "ကုန်သွယ်မှုလက်ကျန်",
+     "Exchange Rates and the…"
+    ],
+    "values": [
+     69,
+     74,
+     38,
+     60
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-09",
@@ -387,7 +475,23 @@
     "explanationMm": "ပထမ HDI သည် ဖွံ့ဖြိုးမှုကို ကျယ်ပြန့်စွာ တိုင်းတာသည်။ ကျန်းမာရေး၊ ပညာရေးနှင့် ဝင်ငွေတို့ ပါဝင်သည်။"
    },
    "free": true,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "GDP၊ HDI နှင့် လူနေမှုအဆင့်အတန်း",
+    "titleEn": "GDP, HDI and Living Standards",
+    "labels": [
+     "GDP နှင့် GDP per person",
+     "HDI (လူသားဖွံ့ဖြိုးမှုညွှန်းကိန်း)",
+     "GDP ၏ ကန့်သတ်ချက်များ",
+     "GDP, HDI and Living Sta…"
+    ],
+    "values": [
+     35,
+     67,
+     53,
+     89
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-10",
@@ -430,7 +534,23 @@
     "explanationMm": "ပထမ စက်က အလုပ်ကို အစားထိုးပြီး ကျွမ်းကျင်မှု မလိုအပ်တော့ပါ။ ထို့ကြောင့် structural unemployment ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "အလုပ်လက်မဲ့မှု၊ တိုးတက်မှုနှင့် မူဝါဒ",
+    "titleEn": "Unemployment, Growth and Policy",
+    "labels": [
+     "အလုပ်လက်မဲ့မှု အမျိုးအစားများ",
+     "အလုပ်လက်မဲ့မှု၏ ကုန်ကျစရိတ်",
+     "ရေရှည်တိုးတက်မှုအတွက် မူဝါဒ",
+     "Unemployment, Growth an…"
+    ],
+    "values": [
+     46,
+     59,
+     34,
+     65
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-11",
@@ -467,7 +587,17 @@
     "answer": 0,
     "explanationMm": "ပထမ လူတို့ လိုအင်များသည် အရင်းအမြစ်ထက် များသည်။ ထို့ကြောင့် အရင်းအမြစ်သည် လိုအင်နှင့်ယှဉ်လျှင် ကန့်သတ်ထားပြီး scarcity ဖြစ်ပေါ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရှားပါးမှုနှင့် အဆုံးမဲ့ လိုအင်များ",
+    "titleEn": "Scarcity and Unlimited Wants",
+    "labels": [
+     "ရှားပါးမှု ဆိုသည်မှာ",
+     "ရွေးချယ်မှုနှင့် ခွဲဝေမှု",
+     "လိုအင်များပြီး အရင်းအမြစ် ကန့်သတ်ထားသည်",
+     "Scarcity ကြောင့် ရွေးချယ်ရသည်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-12",
@@ -504,7 +634,19 @@
     "answer": 2,
     "explanationMm": "မြေကို စပါးအတွက် သုံးသောအခါ ပဲစိုက်ခွင့်ကို စွန့်လွှတ်ရသည်။ ထို့ကြောင့် opportunity cost မှာ စိုက်နိုင်ခဲ့သော ပဲပမာဏ ဖြစ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "နေ့စဉ်ဆုံးဖြတ်ချက်များတွင် အခွင့်အလမ်းကုန်ကျစရိတ်",
+    "titleEn": "Opportunity Cost in Daily Decisions",
+    "labels": [
+     "Q",
+     "cost",
+     "Opportunity Cost in Daily…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-13",
@@ -541,7 +683,20 @@
     "answer": 0,
     "explanationMm": "မျဉ်းအတွင်းအမှတ်တွင် အရင်းအမြစ်အချို့ မသုံးဘဲ ကျန်နေသည်။ ထို့ကြောင့် ထိရောက်မှု မရှိသော အခြေအနေ ဖြစ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ထုတ်လုပ်နိုင်စွမ်းမျဉ်းကွေး အခြေခံ",
+    "titleEn": "Production Possibility Curve Basics",
+    "labels": [
+     "x",
+     "y",
+     "Production Possibility Curv…",
+     "PPC ၏ သဘော"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-14",
@@ -578,7 +733,20 @@
     "answer": 3,
     "explanationMm": "နည်းပညာ တိုးတက်လျှင် အရင်းအမြစ်တူညီစွာဖြင့် ပစ္စည်းပိုထုတ်နိုင်သည်။ ထို့ကြောင့် PPC အပြင်သို့ ရွေ့သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "PPC ရွေ့ခြင်းနှင့် စီးပွားရေး တိုးတက်မှု",
+    "titleEn": "Shifts of the Production Possibility Curve",
+    "labels": [
+     "x",
+     "y",
+     "Shifts of the Production Po…",
+     "အပြင်သို့ ရွေ့ခြင်း"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-15",
@@ -615,7 +783,17 @@
     "answer": 0,
     "explanationMm": "အရင်းအနှီးကို ချေးငှားသုံးသောအခါ အတိုး ပေးရသည်။ မြေအတွက် ငှားခ၊ လုပ်အားအတွက် လုပ်ခ ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ထုတ်လုပ်မှု အချက်များနှင့် ဆုလာဘ်များ",
+    "titleEn": "Factors of Production and Their Rewards",
+    "labels": [
+     "အချက်လေးမျိုး",
+     "ဆုလာဘ်များ",
+     "မြေ၊ လုပ်အား၊ အရင်းအနှီး၊ စွန့်ဦးတီထွင်…",
+     "ဆုလာဘ်များ — ငှားခ၊ လုပ်ခ၊ အတိုး၊ အမြတ်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-16",
@@ -652,7 +830,16 @@
     "answer": 0,
     "explanationMm": "ဈေးကွက်စီးပွားရေးတွင် ဈေးနှုန်းပြောင်းလဲမှုက ထုတ်လုပ်သူနှင့် စားသုံးသူကို လမ်းညွှန်သည်။ ယှဉ်ပြိုင်မှုကလည်း ခွဲဝေမှုကို သက်ရောက်စေသည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "စီးပွားရေးစနစ်များ နှိုင်းယှဉ်ချက်",
+    "titleEn": "Economic Systems Compared",
+    "labels": [
+     "Economic Systems Co…",
+     "B",
+     "ဈေးကွက်နှင့် အမိန့်ပေးစနစ်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-17",
@@ -689,7 +876,19 @@
     "answer": 2,
     "explanationMm": "ထပ်တိုးယူနစ်၏ အကျိုးက ကုန်ကျစရိတ်ထက် များနေလျှင် စုစုပေါင်းအကျိုး တိုးလာသည်။ ထို့ကြောင့် ဆက်လက် တိုးချဲ့သင့်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အနားသတ် အကျိုးနှင့် အနားသတ် ကုန်ကျစရိတ်",
+    "titleEn": "Marginal Benefit and Marginal Cost",
+    "labels": [
+     "Q",
+     "cost",
+     "MB = MC တွင် အကောင်းဆုံး ဖြစ်…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-18",
@@ -726,7 +925,16 @@
     "answer": 0,
     "explanationMm": "ဈေးကျလျှင် ပစ္စည်းသည် အစားထိုးပစ္စည်းများထက် စျေးသက်သာလာပြီး ဝယ်နိုင်စွမ်း တိုးလာသည်။ ထို့ကြောင့် quantity demanded တိုးလာသည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ဝယ်လိုအား နိယာမနှင့် ချွင်းချက်များ",
+    "titleEn": "Law of Demand and Its Exceptions",
+    "labels": [
+     "Law of Demand and Its Excep…",
+     "နိယာမ",
+     "ချွင်းချက်များ"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-19",
@@ -763,7 +971,16 @@
     "answer": 2,
     "explanationMm": "လက်ဖက်ရည် ဈေးတက်လျှင် စားသုံးသူအချို့ ကော်ဖီသို့ ပြောင်းသောက်ကြသည်။ ထို့ကြောင့် ကော်ဖီ demand တိုးလာသည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ဝယ်လိုအားကို ဆုံးဖြတ်သော အချက်များ",
+    "titleEn": "Determinants of Demand",
+    "labels": [
+     "Determinants of Demand",
+     "ဝင်ငွေနှင့် အစားထိုးပစ္စည်း",
+     "ဖြည့်ဖက်ပစ္စည်းနှင့် မျှော်လင့်ချ…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-20",
@@ -800,7 +1017,16 @@
     "answer": 2,
     "explanationMm": "နည်းပညာတိုးတက်လျှင် ယူနစ်ကုန်ကျစရိတ် ကျဆင်းသည်။ ထုတ်လုပ်သူများက ဈေးတိုင်းတွင် ပိုထုတ်နိုင်သောကြောင့် supply ညာဘက်သို့ ရွေ့သည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ရောင်းလိုအားကို ဆုံးဖြတ်သော အချက်များ",
+    "titleEn": "Determinants of Supply",
+    "labels": [
+     "Determinants of Supply",
+     "ကုန်ကျစရိတ်နှင့် နည်းပညာ",
+     "အခွန်၊ ထောက်ပံ့ငွေနှင့် ရာသီဥတု"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-21",
@@ -837,7 +1063,16 @@
     "answer": 1,
     "explanationMm": "သံမဏိကို ကားထုတ်လုပ်ရန် လိုအပ်သောကြောင့် ၎င်း၏ဝယ်လိုအားမှာ ကားဝယ်လိုအားမှ ဆင်းသက်လာသည်။ ထို့ကြောင့် derived demand ဖြစ်သည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ပူးတွဲ၊ ဆင်းသက်နှင့် ပေါင်းစပ် ဝယ်လိုအား",
+    "titleEn": "Joint, Derived and Composite Demand",
+    "labels": [
+     "Joint, Derived and Composit…",
+     "ပူးတွဲနှင့် ဆင်းသက် ဝယ်လိုအား",
+     "ပေါင်းစပ် ဝယ်လိုအား"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-22",
@@ -874,7 +1109,16 @@
     "answer": 2,
     "explanationMm": "ပေးလိုသောဈေး ၈,၀၀၀ မှ အမှန်ပေးရဈေး ၆,၅၀၀ ကို နုတ်ရသည်။ ကွာဟချက်မှာ ကျပ် ၁,၅၀၀ ဖြစ်သည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "စားသုံးသူနှင့် ထုတ်လုပ်သူ ပိုလျှံတန်ဖိုး",
+    "titleEn": "Consumer and Producer Surplus",
+    "labels": [
+     "Consumer and Producer Surpl…",
+     "စားသုံးသူ ပိုလျှံတန်ဖိုး",
+     "ထုတ်လုပ်သူ ပိုလျှံတန်ဖိုး"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-23",
@@ -911,7 +1155,16 @@
     "answer": 3,
     "explanationMm": "Demand မကျုံ့နိုင်လျှင် ဈေးတက်သော်လည်း ဝယ်သူများ ဆက်ဝယ်ကြသည်။ ထို့ကြောင့် အခွန်ဝန်ထုပ်အများစုကို စားသုံးသူက ခံရသည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "သွယ်ဝိုက်အခွန်နှင့် အခွန်ဝန်ထုပ် ခွဲဝေမှု",
+    "titleEn": "Indirect Tax and Tax Incidence",
+    "labels": [
+     "Indirect Tax and Tax Incide…",
+     "အခွန်၏ သက်ရောက်မှု",
+     "မည်သူ ခံရသနည်း"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-24",
@@ -948,7 +1201,16 @@
     "answer": 2,
     "explanationMm": "ငှားခနိမ့်သောကြောင့် ငှားလိုအား တိုးပြီး ငှားပေးလိုအား လျော့သည်။ လိုအပ်ချက်က ရရှိနိုင်မှုထက် များသောကြောင့် shortage ဖြစ်သည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "အနည်းဆုံးလုပ်ခနှင့် အိမ်ငှားခ ထိန်းချုပ်မှု",
+    "titleEn": "Minimum Wage and Rent Control Effects",
+    "labels": [
+     "Minimum Wage and Rent Contr…",
+     "အနည်းဆုံး လုပ်ခ",
+     "အိမ်ငှားခ ထိန်းချုပ်မှု"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-25",
@@ -985,7 +1247,16 @@
     "answer": 3,
     "explanationMm": "Demand တိုးခြင်းက ပမာဏ တိုးစေပြီး supply တိုးခြင်းကလည်း ပမာဏ တိုးစေသည်။ ထို့ကြောင့် ပမာဏ သေချာပေါက် တိုးသည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "တစ်ပြိုင်နက် ရွေ့ခြင်းများ ခွဲခြမ်းစိတ်ဖြာခြင်း",
+    "titleEn": "Analysing Simultaneous Shifts",
+    "labels": [
+     "Analysing Simultaneous Shif…",
+     "ဈေးနှင့် ပမာဏ",
+     "စာမေးပွဲ ဖြေနည်း"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-26",
@@ -1022,7 +1293,16 @@
     "answer": 3,
     "explanationMm": "Quantity demanded ပြောင်းလဲမှု ၁၅% ကို ဈေးပြောင်းလဲမှု ၅% ဖြင့် စားရသည်။ ၁၅ ÷ ၅ = ၃.၀ ဖြစ်သောကြောင့် demand မှာ elastic ဖြစ်သည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ဈေးနှုန်း ဝယ်လိုအား ကျုံ့ဆန့်မှု တွက်ချက်ခြင်း",
+    "titleEn": "Calculating Price Elasticity of Demand",
+    "labels": [
+     "Calculating Price Elasticit…",
+     "ပုံသေနည်း",
+     "အဓိပ္ပာယ်ဖော်ခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-27",
@@ -1059,7 +1339,16 @@
     "answer": 3,
     "explanationMm": "အစားထိုးပစ္စည်း များလျှင် ဈေးတက်သောအခါ ဝယ်သူများ အလွယ်တကူ ပြောင်းဝယ်နိုင်သည်။ ထို့ကြောင့် demand ပို elastic ဖြစ်သည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "PED ကို ဆုံးဖြတ်သော အချက်များ",
+    "titleEn": "Determinants of Price Elasticity of Demand",
+    "labels": [
+     "Determinants of Price Elast…",
+     "အစားထိုးပစ္စည်း ရရှိနိုင်မှု",
+     "အချိန်နှင့် ဝင်ငွေအချိုး"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-28",
@@ -1096,7 +1385,16 @@
     "answer": 0,
     "explanationMm": "Inelastic demand တွင် ဈေးတက်မှုအချိုးထက် quantity ကျဆင်းမှုအချိုး ငယ်သည်။ ထို့ကြောင့် စုစုပေါင်းဝင်ငွေ တိုးလာသည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "PED နှင့် စုစုပေါင်း ဝင်ငွေ",
+    "titleEn": "Elasticity and Total Revenue",
+    "labels": [
+     "Elasticity and Total Revenue",
+     "Elastic demand",
+     "Inelastic demand"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-29",
@@ -1133,7 +1431,16 @@
     "answer": 3,
     "explanationMm": "Quantity ပြောင်းလဲမှု −၅% ကို ဝင်ငွေပြောင်းလဲမှု +၁၀% ဖြင့် စားလျှင် −၀.၅ ရသည်။ အနှုတ်ဖြစ်သောကြောင့် inferior good ဖြစ်သည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ဝင်ငွေ ကျုံ့ဆန့်မှု",
+    "titleEn": "Income Elasticity of Demand",
+    "labels": [
+     "Income Elasticity of Demand",
+     "ပုံသေနည်းနှင့် လက္ခဏာ",
+     "ဇိမ်ခံပစ္စည်းနှင့် မရှိမဖြစ်ပစ္စည…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-30",
@@ -1170,7 +1477,16 @@
     "answer": 2,
     "explanationMm": "Printer နှင့် မှင်တောင့်မှာ တွဲသုံးရသော ဖြည့်ဖက်ပစ္စည်းများ ဖြစ်သည်။ တစ်ခုဈေးတက်လျှင် နောက်တစ်ခု demand ကျသောကြောင့် XED အနှုတ် ဖြစ်သည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ဖြတ်ကျော် ကျုံ့ဆန့်မှု",
+    "titleEn": "Cross Elasticity of Demand",
+    "labels": [
+     "Cross Elasticity of Demand",
+     "အစားထိုးနှင့် ဖြည့်ဖက်",
+     "စီးပွားရေးတွင် အသုံးချမှု"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-31",
@@ -1207,7 +1523,16 @@
     "answer": 3,
     "explanationMm": "ငါးအစိုကို ကြာရှည်သိုလှောင်၍ မရဘဲ ဖမ်းဆီးမှုလည်း တစ်ရက်အတွင်း အများကြီး တိုး၍ မရပေ။ ထို့ကြောင့် supply inelastic ဖြစ်သည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ဈေးနှုန်း ရောင်းလိုအား ကျုံ့ဆန့်မှု",
+    "titleEn": "Price Elasticity of Supply",
+    "labels": [
+     "Price Elasticity of Supply",
+     "ပုံသေနည်း",
+     "ဆုံးဖြတ်သော အချက်များ"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-32",
@@ -1244,7 +1569,16 @@
     "answer": 0,
     "explanationMm": "Demand inelastic ဖြစ်လျှင် အထွက်တိုးမှုကြောင့် ဈေးအချိုးကျ ပိုကျဆင်းသည်။ ရောင်းပမာဏ တိုးသော်လည်း စုစုပေါင်းဝင်ငွေ လျော့နိုင်သည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "အခွန်နှင့် လယ်ယာဈေးနှုန်း မူဝါဒတွင် Elasticity",
+    "titleEn": "Elasticity in Tax and Farm Price Policy",
+    "labels": [
+     "Elasticity in Tax and Farm…",
+     "အခွန် ကောက်ခံမှု",
+     "လယ်ယာထွက်ကုန် ဈေးကျခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-33",
@@ -1281,7 +1615,20 @@
     "answer": 3,
     "explanationMm": "ရေတိုတွင် စက်ရုံအရွယ်အစားကဲ့သို့ အချက်အချို့ ပုံသေဖြစ်သည်။ အလုပ်သမားနှင့် ကုန်ကြမ်းကဲ့သို့ variable factor များကိုသာ ပြောင်းနိုင်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ရေတိုနှင့် ရေရှည် ထုတ်လုပ်မှု",
+    "titleEn": "Short Run and Long Run in Production",
+    "labels": [
+     "x",
+     "y",
+     "Short Run and Long Run in P…",
+     "ရေတို"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-34",
@@ -1318,7 +1665,20 @@
     "answer": 0,
     "explanationMm": "Variable factor တိုးလာသော်လည်း ပုံသေအချက်မှာ မပြောင်းသောကြောင့် တစ်ဦးချင်း အသုံးပြုနိုင်သော ပုံသေအရင်းအမြစ် လျော့နည်းလာသည်။ ထို့ကြောင့် ထပ်တိုးထုတ်လုပ်မှု ကျဆင်းသည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ပြန်ရနှုန်း လျော့နည်းလာခြင်း နိယာမ",
+    "titleEn": "Law of Diminishing Returns",
+    "labels": [
+     "x",
+     "y",
+     "Law of Diminishing Returns",
+     "နိယာမ"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-35",
@@ -1355,7 +1715,19 @@
     "answer": 2,
     "explanationMm": "Average product ကို total product ၈၀ ကို အလုပ်သမား ၄ ဦးဖြင့် စား၍ ရသည်။ ၈၀ ÷ ၄ = ၂၀ ယူနစ် ဖြစ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "စုစုပေါင်း၊ ပျမ်းမျှနှင့် အနားသတ် ထုတ်လုပ်မှု",
+    "titleEn": "Total, Average and Marginal Product",
+    "labels": [
+     "Q",
+     "cost",
+     "AP = TP ÷ variable factor"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-36",
@@ -1392,7 +1764,19 @@
     "answer": 1,
     "explanationMm": "ဂျုံမှုန့် အသုံးပြုမှုမှာ မုန့်ထုတ်လုပ်မှု ပမာဏနှင့်အတူ တိုးလျော့ ဖြစ်ပေါ်သည်။ ထို့ကြောင့် variable cost ဖြစ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ပုံသေ၊ ပြောင်းလဲနှင့် စုစုပေါင်း ကုန်ကျစရိတ်",
+    "titleEn": "Fixed, Variable and Total Costs",
+    "labels": [
+     "Q",
+     "cost",
+     "TC = FC + VC ဖြစ်သည်"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-37",
@@ -1429,7 +1813,19 @@
     "answer": 3,
     "explanationMm": "MC နိမ့်နေစဉ် ATC ကျဆင်းပြီး MC မြင့်လာသောအခါ ATC တက်လာသည်။ နှစ်ခုတူညီသောအမှတ်မှာ ATC ၏ အနိမ့်ဆုံးအမှတ် ဖြစ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ပျမ်းမျှနှင့် အနားသတ် ကုန်ကျစရိတ် မျဉ်းကွေးများ",
+    "titleEn": "Average and Marginal Cost Curves",
+    "labels": [
+     "Q",
+     "cost",
+     "Average and Marginal Cost…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-38",
@@ -1466,7 +1862,20 @@
     "answer": 2,
     "explanationMm": "ထုတ်လုပ်မှု အတိုင်းအတာ တိုးလာပြီး ပျမ်းမျှကုန်ကျစရိတ် ကျဆင်းခြင်းမှာ economies of scale ၏ အဓိပ္ပာယ် ဖြစ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အတိုင်းအတာ စီးပွားရေး အားသာချက်များ",
+    "titleEn": "Economies of Scale",
+    "labels": [
+     "x",
+     "y",
+     "Economies of Scale",
+     "အတွင်းပိုင်း အားသာချက်"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-39",
@@ -1503,7 +1912,20 @@
     "answer": 1,
     "explanationMm": "ကုမ္ပဏီ ကြီးလွန်းလာသောအခါ ဆက်သွယ်ရေးနှင့် ထိန်းချုပ်ရေး ခက်ခဲလာသည်။ ထို့ကြောင့် ပျမ်းမျှကုန်ကျစရိတ် တက်လာသည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အတိုင်းအတာ အားနည်းချက်နှင့် အနည်းဆုံး ထိရောက်အတိုင်းအတာ",
+    "titleEn": "Diseconomies of Scale and Minimum Efficient Scale",
+    "labels": [
+     "x",
+     "y",
+     "Diseconomies of Scale and M…",
+     "Diseconomies of scale"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-40",
@@ -1540,7 +1962,19 @@
     "answer": 3,
     "explanationMm": "ယူနစ်တိုင်း ပံ့ပိုးငွေမှာ ၄,၀၀၀ − ၂,၀၀၀ = ၂,၀၀၀ ဖြစ်သည်။ Fixed cost ၂၀၀,၀၀၀ ကို ၂,၀၀၀ ဖြင့် စားလျှင် ၁၀၀ ယူနစ် ရသည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ဝင်ငွေ၊ အမြတ်နှင့် အရင်းကျေမှတ်",
+    "titleEn": "Revenue, Profit and Break-even",
+    "labels": [
+     "Q",
+     "cost",
+     "TR = TC ဖြစ်သည်"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-41",
@@ -1577,7 +2011,16 @@
     "answer": 1,
     "explanationMm": "ပစ္စည်းတူညီပြီး ရောင်းသူများစွာ ရှိသောကြောင့် ကုမ္ပဏီတစ်ခုက ဈေးတင်လျှင် ဝယ်သူများ ဆုံးရှုံးသွားသည်။ ထို့ကြောင့် ဈေးကွက်ဈေးကို လက်ခံရသည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ပြည့်စုံသော ယှဉ်ပြိုင်မှု၏ ယူဆချက်များ",
+    "titleEn": "Assumptions of Perfect Competition",
+    "labels": [
+     "Assumptions of Perfect Comp…",
+     "ယူဆချက်များ",
+     "လက်တွေ့နှင့် ကွာဟချက်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-42",
@@ -1614,7 +2057,16 @@
     "answer": 3,
     "explanationMm": "အမြတ်များလျှင် ကုမ္ပဏီအသစ်များ ဝင်လာပြီး ဈေးကျဆင်းသည်။ ရေရှည်တွင် normal profit သာ ကျန်ရှိသည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ပြည့်စုံသော ယှဉ်ပြိုင်မှုတွင် ရေတိုနှင့် ရေရှည်",
+    "titleEn": "Perfect Competition in Short and Long Run",
+    "labels": [
+     "Perfect Competition in Shor…",
+     "အမြတ် အများဆုံးရရှိမှု",
+     "ရေရှည် ဟန်ချက်ညီမှု"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-43",
@@ -1651,7 +2103,16 @@
     "answer": 0,
     "explanationMm": "Monopolist က ဈေးမြင့်စွာ သတ်မှတ်နိုင်ရန် ထုတ်လုပ်မှုကို ကန့်သတ်ထားသည်။ ထို့ကြောင့် ယှဉ်ပြိုင်ဈေးကွက်ထက် ထုတ်လုပ်မှု နည်းပြီး ဈေးမြင့်သည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "လက်ဝါးကြီးအုပ်ဈေးကွက်တွင် ဈေးနှင့် ထုတ်လုပ်မှု",
+    "titleEn": "Monopoly Price and Output",
+    "labels": [
+     "Monopoly Price and Output",
+     "လက်ဝါးကြီးအုပ်သူ၏ စွမ်းအား",
+     "ထိရောက်မှု ဆုံးရှုံးမှု"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-44",
@@ -1688,7 +2149,16 @@
     "answer": 0,
     "explanationMm": "ကုမ္ပဏီများစွာရှိပြီး ပစ္စည်းများကို ကွဲပြားစေခြင်းမှာ monopolistic competition ၏ အဓိက လက္ခဏာ ဖြစ်သည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "လက်ဝါးကြီးအုပ်ဆန်သော ယှဉ်ပြိုင်မှု",
+    "titleEn": "Monopolistic Competition",
+    "labels": [
+     "Monopolistic Competition",
+     "လက္ခဏာများ",
+     "ဈေးမဟုတ်သော ယှဉ်ပြိုင်မှု"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-45",
@@ -1725,7 +2195,16 @@
     "answer": 3,
     "explanationMm": "ကုမ္ပဏီကြီး အနည်းငယ်သာရှိသောကြောင့် တစ်ခု၏ ဈေးပြောင်းမှုက အခြားသူများ၏ ရောင်းအားကို သက်ရောက်စေသည်။ ထို့ကြောင့် အပြန်အလှန် မှီခိုမှု ရှိသည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "အိုလီဂိုပိုလီနှင့် ဂိမ်းသီအိုရီ",
+    "titleEn": "Oligopoly and Game Theory",
+    "labels": [
+     "Oligopoly and Game Theory",
+     "အပြန်အလှန် မှီခိုမှု",
+     "ပူးပေါင်းမှုနှင့် ဂိမ်း"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-46",
@@ -1762,7 +2241,16 @@
     "answer": 1,
     "explanationMm": "ဝယ်သူအုပ်စုများကို ခွဲခြားနိုင်ပြီး စျေးသက်သာစွာ ဝယ်သူများက ပြန်ရောင်း၍ မရမှသာ ဈေးခွဲခြားမှု ထိန်းထားနိုင်သည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ဈေးနှုန်း ခွဲခြားသတ်မှတ်ခြင်း",
+    "titleEn": "Price Discrimination",
+    "labels": [
+     "Price Discrimination",
+     "အခြေအနေများ",
+     "အကျိုးနှင့် ဆိုးကျိုး"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-47",
@@ -1799,7 +2287,16 @@
     "answer": 3,
     "explanationMm": "လမ်းမီးအကျိုးကို ငွေမပေးသူများလည်း ခံစားနိုင်ပြီး တားဆီးရန် ခက်ခဲသည်။ ထို့ကြောင့် public good ဖြစ်သည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ဈေးကွက် ပျက်ကွက်မှုနှင့် အများပြည်သူပစ္စည်း",
+    "titleEn": "Market Failure and Public Goods",
+    "labels": [
+     "Market Failure and Public G…",
+     "အများပြည်သူပစ္စည်း",
+     "အခမဲ့စီးနင်းသူ ပြဿနာ"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-48",
@@ -1836,7 +2333,23 @@
     "answer": 1,
     "explanationMm": "ပို့ကုန်ရောင်းရငွေမှာ ပြည်ပမှ ပြည်တွင်းသို့ ဝင်လာသော ငွေ ဖြစ်သည်။ ထို့ကြောင့် ထိုးသွင်းမှု ဖြစ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ဝင်ငွေ လည်ပတ်စီးဆင်းမှု",
+    "titleEn": "Circular Flow of Income",
+    "labels": [
+     "အိမ်ထောင်စုနှင့် ကုမ္ပဏီ",
+     "ယိုစိမ့်မှုနှင့် ထိုးသွင်းမှု",
+     "Circular Flow of Income",
+     "A"
+    ],
+    "values": [
+     69,
+     60,
+     64,
+     56
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-49",
@@ -1873,7 +2386,23 @@
     "answer": 0,
     "explanationMm": "GDP = ၅၀ + ၂၀ + ၁၅ + (၁၀ − ၁၅) ဖြစ်သည်။ တွက်လျှင် ၅၀+၂၀+၁၅−၅ = ၈၀ ရသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "အသုံးစရိတ်နည်းဖြင့် GDP",
+    "titleEn": "GDP by the Expenditure Method",
+    "labels": [
+     "GDP ၏ အဓိပ္ပာယ်",
+     "အသုံးစရိတ် အစိတ်အပိုင်းများ",
+     "GDP by the Expenditure…",
+     "A"
+    ],
+    "values": [
+     74,
+     64,
+     39,
+     81
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-50",
@@ -1910,7 +2439,23 @@
     "answer": 1,
     "explanationMm": "Value added ကို ရောင်းဈေး ၁၆၀ မှ ကုန်ကြမ်းဈေး ၁၀၀ နုတ်၍ ရသည်။ ကွာဟချက်မှာ ကျပ် ၆၀ ဖြစ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "တန်ဖိုးထည့်သွင်းမှုနှင့် GDP တိုင်းတာနည်း",
+    "titleEn": "Value Added and Measuring GDP",
+    "labels": [
+     "တန်ဖိုးထည့်သွင်းမှု",
+     "ဝင်ငွေနည်းလမ်း",
+     "Value Added and Measuri…",
+     "A"
+    ],
+    "values": [
+     63,
+     59,
+     46,
+     62
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-51",
@@ -1947,7 +2492,23 @@
     "answer": 1,
     "explanationMm": "Real GDP တွင် ဈေးနှုန်းများကို ပုံသေထားသောကြောင့် ပြောင်းလဲမှုမှာ ထုတ်လုပ်ပမာဏကြောင့်သာ ဖြစ်သည်။ ထို့ကြောင့် တိုးတက်မှုကို ပိုမှန်ကန်စွာ ပြသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "အမည်ခံနှင့် အမှန်တကယ် GDP",
+    "titleEn": "Nominal and Real GDP",
+    "labels": [
+     "အမည်ခံ GDP",
+     "အမှန်တကယ် GDP",
+     "Nominal and Real GDP",
+     "A"
+    ],
+    "values": [
+     37,
+     89,
+     79,
+     77
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-52",
@@ -1984,7 +2545,23 @@
     "answer": 0,
     "explanationMm": "NNP ကို GNP ၁၂၀ မှ depreciation ၁၅ နုတ်၍ ရသည်။ ရလဒ်မှာ ၁၀၅ ဖြစ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "GNI၊ တန်ဖိုးလျော့နှင့် အသားတင် ထုတ်လုပ်မှု",
+    "titleEn": "GNI, Depreciation and Net Product",
+    "labels": [
+     "GDP မှ GNI သို့",
+     "တန်ဖိုးလျော့",
+     "GNI, Depreciation and N…",
+     "A"
+    ],
+    "values": [
+     54,
+     79,
+     76,
+     66
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-53",
@@ -2021,7 +2598,23 @@
     "answer": 1,
     "explanationMm": "အိမ်တွင်း အခမဲ့အလုပ်မှာ ဈေးကွက်တွင် ရောင်းဝယ်ခြင်း မရှိသောကြောင့် GDP တွင် များသောအားဖြင့် မပါဝင်ပေ။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "GDP ၏ ကန့်သတ်ချက်များနှင့် လူမှုဖူလုံမှု",
+    "titleEn": "Limitations of GDP as a Welfare Measure",
+    "labels": [
+     "မရေတွက်မိသော အရာများ",
+     "အရည်အသွေးနှင့် ခွဲဝေမှု",
+     "Limitations of GDP as a…",
+     "A"
+    ],
+    "values": [
+     65,
+     77,
+     70,
+     60
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-54",
@@ -2058,7 +2651,16 @@
     "answer": 2,
     "explanationMm": "အတိုးနှုန်း ကျလျှင် ချေးငွေကုန်ကျစရိတ် လျော့ပြီး စားသုံးမှုနှင့် ရင်းနှီးမြှုပ်နှံမှု တိုးလာသည်။ ထို့ကြောင့် AD ညာဘက်သို့ ရွေ့သည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "စုစုပေါင်း ဝယ်လိုအား အစိတ်အပိုင်းများ",
+    "titleEn": "Components of Aggregate Demand",
+    "labels": [
+     "Components of Aggregate Dem…",
+     "AD ၏ အဓိပ္ပာယ်",
+     "AD ရွေ့စေသော အချက်များ"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-55",
@@ -2095,7 +2697,16 @@
     "answer": 0,
     "explanationMm": "ထုတ်လုပ်နိုင်စွမ်း တိုးတက်လျှင် အရင်းအမြစ်တူညီစွာဖြင့် ပိုထုတ်နိုင်သည်။ ထို့ကြောင့် potential output တိုးပြီး LRAS ညာဘက်သို့ ရွေ့သည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "စုစုပေါင်း ရောင်းလိုအားနှင့် မက်ခရို ဟန်ချက်ညီမှု",
+    "titleEn": "Aggregate Supply and Macroeconomic Equilibrium",
+    "labels": [
+     "Aggregate Supply and Macroe…",
+     "ရေတို AS",
+     "ရေရှည် AS"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-56",
@@ -2132,7 +2743,20 @@
     "answer": 0,
     "explanationMm": "ငွေကို ပစ္စည်းနှင့် ဝန်ဆောင်မှုများ ဝယ်ယူရာတွင် လက်ခံသောကြောင့် လဲလှယ်မှု ကြားခံပစ္စည်း ဖြစ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ငွေ၏ လုပ်ဆောင်ချက်များ",
+    "titleEn": "Functions of Money",
+    "labels": [
+     "x",
+     "y",
+     "Functions of Money",
+     "လဲလှယ်မှုနှင့် တန်ဖိုးတိုင်းတာမှု"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-57",
@@ -2169,7 +2793,17 @@
     "answer": 3,
     "explanationMm": "ဘဏ်အပ်ငွေကို ကတ်၊ လွှဲပြောင်းမှုနှင့် မိုဘိုင်းပေးချေမှုဖြင့် သုံးနိုင်သည်။ ထို့ကြောင့် ငွေ၏ အစိတ်အပိုင်းအဖြစ် ရေတွက်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ငွေအမျိုးအစားများနှင့် ဒစ်ဂျစ်တယ်ငွေ",
+    "titleEn": "Types of Money and Digital Payments",
+    "labels": [
+     "ငွေစက္ကူနှင့် အကြွေစေ့",
+     "ဒစ်ဂျစ်တယ် ပေးချေမှု",
+     "ငွေစက္ကူနှင့် ဘဏ်အပ်ငွေမှာ ငွေ ဖြစ်သည်",
+     "ဒစ်ဂျစ်တယ်ပေးချေမှုက မြန်ဆန်စေသည်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-58",
@@ -2206,7 +2840,20 @@
     "answer": 2,
     "explanationMm": "ငွေကြေးအကျပ်အတည်းတွင် စီးပွားရေးဘဏ်များကို နောက်ဆုံးအကူအညီ ပေးနိုင်သူမှာ ဗဟိုဘဏ် ဖြစ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ဗဟိုဘဏ်၏ လုပ်ဆောင်ချက်များ",
+    "titleEn": "Functions of a Central Bank",
+    "labels": [
+     "x",
+     "y",
+     "Functions of a Central Bank",
+     "ငွေကြေးထုတ်ဝေမှုနှင့် မူဝါဒ"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-59",
@@ -2243,7 +2890,17 @@
     "answer": 1,
     "explanationMm": "ချေးငွေ ထုတ်ပေးသောအခါ ချေးယူသူ၏ အကောင့်တွင် အပ်ငွေအသစ် ပေါ်လာသည်။ ထို့ကြောင့် ငွေပမာဏ တိုးလာသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "စီးပွားရေးဘဏ်များနှင့် ချေးငွေဖန်တီးမှု",
+    "titleEn": "Commercial Banks and Credit Creation",
+    "labels": [
+     "အပ်ငွေနှင့် ချေးငွေ",
+     "အရန်ငွေ ကန့်သတ်ချက်",
+     "ချေးငွေက အပ်ငွေအသစ် ဖန်တီးသည်",
+     "အရန်ငွေက ချေးငွေဖန်တီးမှုကို ကန့်သတ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-60",
@@ -2280,7 +2937,16 @@
     "answer": 1,
     "explanationMm": "ငွေသားကို ချက်ချင်း သုံးနိုင်ပြီး ပြောင်းလဲရန် မလိုအပ်ပေ။ ထို့ကြောင့် အလွန်ငွေဖြစ်လွယ်ဆုံး ဖြစ်သည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ငွေပမာဏနှင့် ငွေဖြစ်လွယ်မှု",
+    "titleEn": "Money Supply and Liquidity",
+    "labels": [
+     "Money Supply and Liquidity",
+     "ကျဉ်းမြောင်းနှင့် ကျယ်ပြန့် ငွေ",
+     "ငွေပမာဏ တိုးခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-61",
@@ -2317,7 +2983,17 @@
     "answer": 1,
     "explanationMm": "Real rate ကို nominal rate ၁၂% မှ inflation ၇% နုတ်၍ ရသည်။ ရလဒ်မှာ ၅% ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အမည်ခံနှင့် အမှန်တကယ် အတိုးနှုန်း",
+    "titleEn": "Nominal and Real Interest Rates",
+    "labels": [
+     "အဓိပ္ပာယ်",
+     "ချေးယူနှင့် စုဆောင်းမှု",
+     "Real rate = nominal rate − inflation",
+     "Real rate က ဝယ်ယူနိုင်စွမ်း ပြောင်းလဲမှ…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-62",
@@ -2354,7 +3030,17 @@
     "answer": 0,
     "explanationMm": "Bond ဝယ်သူမှာ ထုတ်ဝေသူအား ငွေချေးပေးသူ ဖြစ်သည်။ ရှယ်ယာဝယ်သူမှာမူ ပိုင်ဆိုင်မှု အစိတ်အပိုင်း ရရှိသူ ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ငွေကြေးဈေးကွက်များ — ရှယ်ယာနှင့် ငွေချေးစာချုပ်",
+    "titleEn": "Financial Markets: Shares and Bonds",
+    "labels": [
+     "ရှယ်ယာ",
+     "ငွေချေးစာချုပ်",
+     "ရှယ်ယာမှာ ပိုင်ဆိုင်မှု အစိတ်အပိုင်း ဖြ…",
+     "Bond မှာ ချေးငွေ ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-63",
@@ -2391,7 +3077,23 @@
     "answer": 0,
     "explanationMm": "CPI တိုးလာမှုမှာ ၁၄ ဖြစ်ပြီး မူလ ၂၀၀ ဖြင့် စားကာ ၁၀၀ မြှောက်ရသည်။ ၁၄ ÷ ၂၀၀ × ၁၀၀ = ၇% ဖြစ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "စားသုံးသူဈေးနှုန်း ညွှန်းကိန်းဖြင့် ဖောင်းပွမှု တိုင်းတာခြင…",
+    "titleEn": "Measuring Inflation with the Consumer Price Index",
+    "labels": [
+     "CPI တည်ဆောက်ပုံ",
+     "ဖောင်းပွမှုနှုန်း တွက်ချက်ခြင်း",
+     "Measuring Inflation wit…",
+     "A"
+    ],
+    "values": [
+     69,
+     80,
+     70,
+     94
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-64",
@@ -2428,7 +3130,16 @@
     "answer": 1,
     "explanationMm": "ရေနံဈေး တက်ခြင်းက ထုတ်လုပ်မှုနှင့် သယ်ယူစရိတ်ကို တိုးစေသည်။ ကုမ္ပဏီများ ဈေးတင်သောကြောင့် cost-push inflation ဖြစ်သည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ဝယ်လိုအားဆွဲနှင့် ကုန်ကျစရိတ်တွန်း ဖောင်းပွမှု",
+    "titleEn": "Demand-pull and Cost-push Inflation",
+    "labels": [
+     "Demand-pull and Cost-push I…",
+     "Demand-pull inflation",
+     "Cost-push inflation"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-65",
@@ -2465,7 +3176,23 @@
     "answer": 0,
     "explanationMm": "ဖောင်းပွမှုကြောင့် ပြန်ဆပ်ရသောငွေ၏ အမှန်တကယ်တန်ဖိုး လျော့နည်းသွားသည်။ ထို့ကြောင့် ပုံသေပြန်ဆပ်မှုရှိသော ချေးယူသူ အကျိုးရသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ဖောင်းပွမှု၏ အကျိုးခံစားရသူနှင့် ထိခိုက်သူ",
+    "titleEn": "Winners and Losers from Inflation",
+    "labels": [
+     "ထိခိုက်သူများ",
+     "အကျိုးခံစားရသူများ",
+     "Winners and Losers from…",
+     "A"
+    ],
+    "values": [
+     73,
+     65,
+     52,
+     71
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-66",
@@ -2502,7 +3229,23 @@
     "answer": 2,
     "explanationMm": "နည်းပညာပြောင်းလဲမှုကြောင့် ကျွမ်းကျင်မှု မလိုအပ်တော့ခြင်းမှာ structural unemployment ဖြစ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "အလုပ်လက်မဲ့မှု အမျိုးအစားများ",
+    "titleEn": "Types of Unemployment",
+    "labels": [
+     "ပွတ်တိုက်နှင့် ရာသီအလိုက်",
+     "ဖွဲ့စည်းပုံနှင့် စက်ဝန်း",
+     "Types of Unemployment",
+     "A"
+    ],
+    "values": [
+     56,
+     65,
+     63,
+     81
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-67",
@@ -2539,7 +3282,23 @@
     "answer": 3,
     "explanationMm": "အလုပ်ပြောင်းနေသူများကြောင့် frictional unemployment အနည်းငယ် ရှိနိုင်သည်။ Full employment တွင် cyclical unemployment မရှိခြင်း ဖြစ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "သဘာဝအလုပ်လက်မဲ့နှုန်းနှင့် အပြည့်အဝ အလုပ်ရရှိမှု",
+    "titleEn": "Natural Rate of Unemployment and Full Employment",
+    "labels": [
+     "အပြည့်အဝ အလုပ်ရရှိမှု",
+     "သဘာဝနှုန်း",
+     "Natural Rate of Unemplo…",
+     "A"
+    ],
+    "values": [
+     40,
+     73,
+     66,
+     56
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-68",
@@ -2576,7 +3335,20 @@
     "answer": 3,
     "explanationMm": "ရေရှည်တွင် ဖောင်းပွမှု မျှော်လင့်ချက်များ လိုက်လျောညီထွေ ဖြစ်လာပြီး အလုပ်လက်မဲ့နှုန်း natural rate သို့ ပြန်ရောက်သည်။ ထို့ကြောင့် curve ဒေါင်လိုက် ဖြစ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ဖီးလစ်မျဉ်းကွေးနှင့် အပေးအယူ",
+    "titleEn": "The Phillips Curve Trade-off",
+    "labels": [
+     "x",
+     "y",
+     "The Phillips Curve Trade-off",
+     "ရေတို အပေးအယူ"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-69",
@@ -2613,7 +3385,23 @@
     "answer": 2,
     "explanationMm": "လုပ်သားအရင်းအမြစ် အသုံးမပြုဘဲ ကျန်ရှိနေသောကြောင့် ထုတ်လုပ်မှုမှာ အများဆုံးထက် နည်းသည်။ ထို့ကြောင့် PPC အတွင်းတွင် ရှိနေသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "အလုပ်လက်မဲ့မှု၏ ကုန်ကျစရိတ်များ",
+    "titleEn": "Costs of Unemployment",
+    "labels": [
+     "ပုဂ္ဂလိကနှင့် လူမှုကုန်ကျစရိတ်",
+     "စီးပွားရေး ကုန်ကျစရိတ်",
+     "Costs of Unemployment",
+     "A"
+    ],
+    "values": [
+     57,
+     83,
+     44,
+     77
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-70",
@@ -2650,7 +3438,23 @@
     "answer": 3,
     "explanationMm": "ဆေးရုံအဆောက်အအုံမှာ ရေရှည်အသုံးပြုနိုင်သော ပိုင်ဆိုင်မှု ဖြစ်သည်။ ထို့ကြောင့် capital expenditure ဖြစ်သည်။"
    },
-   "diagram": "pie-chart"
+   "diagram": {
+    "type": "pie-chart",
+    "titleMm": "အစိုးရဘတ်ဂျက် — ဝင်ငွေနှင့် အသုံးစရိတ်",
+    "titleEn": "Government Budget: Revenue and Expenditure",
+    "labels": [
+     "အစိုးရဝင်ငွေ",
+     "အစိုးရအသုံးစရိတ်",
+     "Government Budget: Reve…",
+     "A"
+    ],
+    "values": [
+     45,
+     61,
+     36,
+     67
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-71",
@@ -2687,7 +3491,17 @@
     "answer": 3,
     "explanationMm": "Progressive tax စနစ်တွင် ဝင်ငွေတိုးလာသည်နှင့်အမျှ အခွန်နှုန်းလည်း တိုးလာသည်။ ထို့ကြောင့် ဝင်ငွေမြင့်သူများက ရာခိုင်နှုန်း ပိုပေးရသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အခွန်အမျိုးအစားများနှင့် တိုးတက်သောအခွန်",
+    "titleEn": "Types of Taxation and Progressive Tax",
+    "labels": [
+     "တိုက်ရိုက်နှင့် သွယ်ဝိုက် အခွန်",
+     "Progressive နှင့် regressive",
+     "တိုက်ရိုက်အခွန်မှာ ဝင်ငွေအပေါ် ကောက်သည်",
+     "သွယ်ဝိုက်အခွန်မှာ အသုံးစရိတ်အပေါ် ကောက်…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-72",
@@ -2724,7 +3538,17 @@
     "answer": 3,
     "explanationMm": "စီးပွားရေးကျဆင်းချိန်တွင် AD တိုးစေရန် အခွန်လျှော့ခြင်း သို့မဟုတ် အစိုးရအသုံးစရိတ် တိုးခြင်း ပြုလုပ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ချဲ့ထွင်နှင့် ကျုံ့စေသော ဘဏ္ဍာရေးမူဝါဒ",
+    "titleEn": "Expansionary and Contractionary Fiscal Policy",
+    "labels": [
+     "ချဲ့ထွင်မူဝါဒ",
+     "ကျုံ့စေသောမူဝါဒ",
+     "ချဲ့ထွင်မူဝါဒက AD တိုးစေသည်",
+     "ကျုံ့စေသောမူဝါဒက AD လျော့စေသည်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-73",
@@ -2761,7 +3585,20 @@
     "answer": 0,
     "explanationMm": "Multiplier = ၁ ÷ (၁ − ၀.၇၅) = ၁ ÷ ၀.၂၅ ဖြစ်သည်။ ရလဒ်မှာ ၄ ဖြစ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "မြှောက်ကိန်းသက်ရောက်မှုနှင့် ဖယ်ထုတ်မှု",
+    "titleEn": "The Multiplier Effect and Crowding Out",
+    "labels": [
+     "x",
+     "y",
+     "The Multiplier Effect and C…",
+     "Multiplier"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-74",
@@ -2798,7 +3635,23 @@
     "answer": 3,
     "explanationMm": "အစိုးရအသုံးစရိတ်က ဝင်ငွေထက် များသောအခါ ကွာဟချက်ကို ချေးငွေဖြင့် ဖြည့်ရသည်။ ၎င်းမှာ budget deficit ဖြစ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ဘတ်ဂျက်လိုငွေနှင့် အစိုးရကြွေး",
+    "titleEn": "Budget Deficit and Government Debt",
+    "labels": [
+     "လိုငွေနှင့် ပိုငွေ",
+     "ကြွေး၏ သက်ရောက်မှု",
+     "Budget Deficit and Gove…",
+     "A"
+    ],
+    "values": [
+     41,
+     85,
+     66,
+     77
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-75",
@@ -2835,7 +3688,17 @@
     "answer": 0,
     "explanationMm": "စီးပွားရေးကျဆင်းချိန်တွင် အလုပ်လက်မဲ့ ထောက်ပံ့မှု အလိုအလျောက် တိုးလာသည်။ ၎င်းက AD ကျဆင်းမှုကို လျော့နည်းစေသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အလိုအလျောက် တည်ငြိမ်စေမှုနှင့် ဆုံးဖြတ်ချက်အရ မူဝါဒ",
+    "titleEn": "Automatic Stabilisers and Discretionary Policy",
+    "labels": [
+     "အလိုအလျောက် တည်ငြိမ်စေမှု",
+     "ဆုံးဖြတ်ချက်အရ မူဝါဒ",
+     "အခွန်နှင့် ထောက်ပံ့မှုက အလိုအလျောက် တည်…",
+     "Discretionary policy မှာ တမင် ဆုံးဖြတ်ခ…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-76",
@@ -2872,7 +3735,17 @@
     "answer": 3,
     "explanationMm": "အတိုးနှုန်း တိုးမြှင့်လျှင် ချေးငွေ ကုန်ကျစရိတ် တက်ပြီး သုံးစွဲမှုနှင့် ရင်းနှီးမြှုပ်နှံမှု လျော့နည်းသည်။ AD ကျဆင်းသောကြောင့် ဖောင်းပွမှု ဖိအား လျော့လာသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မူဝါဒအတိုးနှုန်းနှင့် ငွေကြေးမူဝါဒ",
+    "titleEn": "Policy Interest Rate and Monetary Policy",
+    "labels": [
+     "အတိုးနှုန်း တိုးမြှင့်ခြင်း",
+     "အတိုးနှုန်း လျှော့ချခြင်း",
+     "အတိုးတိုးလျှင် AD လျော့သည်",
+     "အတိုးလျှော့လျှင် AD တိုးနိုင်သည်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-77",
@@ -2909,7 +3782,17 @@
     "answer": 3,
     "explanationMm": "စာချုပ်ဝယ်သူများ ငွေပေးချေသောကြောင့် ဘဏ်စနစ်မှ ငွေ ထွက်သွားသည်။ ထို့ကြောင့် ငွေပမာဏ လျော့နည်းသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ပွင့်လင်းဈေးကွက် လုပ်ဆောင်မှုနှင့် အရန်လိုအပ်ချက်",
+    "titleEn": "Open Market Operations and Reserve Requirements",
+    "labels": [
+     "ပွင့်လင်းဈေးကွက် လုပ်ဆောင်မှု",
+     "အရန်လိုအပ်ချက်",
+     "စာချုပ်ဝယ်လျှင် ငွေပမာဏ တိုးသည်",
+     "စာချုပ်ရောင်းလျှင် ငွေပမာဏ လျော့သည်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-78",
@@ -2946,7 +3829,17 @@
     "answer": 3,
     "explanationMm": "ချေးငွေ၊ ရင်းနှီးမြှုပ်နှံမှုနှင့် သုံးစွဲမှု ဆုံးဖြတ်ချက်များ ပြောင်းလဲရန် အချိန်လိုအပ်သည်။ ထို့ကြောင့် သက်ရောက်မှု နှောင့်နှေးသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ငွေကြေးမူဝါဒ ကူးစက်မှု ယန္တရား",
+    "titleEn": "Monetary Policy Transmission Mechanism",
+    "labels": [
+     "အတိုးနှုန်းမှ သုံးစွဲမှုသို့",
+     "ငွေလဲနှုန်း လမ်းကြောင်း",
+     "သက်ရောက်မှုမှာ အဆင့်များစွာ ဖြတ်သန်းရသည်",
+     "အချိန်နှောင့်နှေးမှု ရှိသည်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-79",
@@ -2983,7 +3876,17 @@
     "answer": 1,
     "explanationMm": "QE တွင် ဗဟိုဘဏ်က ငွေချေးစာချုပ်များကို အများအပြား ဝယ်ယူသည်။ ၎င်းက ရေရှည်အတိုးနှုန်း လျော့ကျစေရန် ရည်ရွယ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အရေအတွက် ဖြေလျှော့မှုနှင့် အစဉ်အလာမဟုတ်သော မူဝါဒ",
+    "titleEn": "Quantitative Easing and Unconventional Policy",
+    "labels": [
+     "QE ၏ သဘော",
+     "အန္တရာယ်များ",
+     "QE မှာ စာချုပ်အများအပြား ဝယ်ယူခြင်း ဖြစ…",
+     "ရေရှည်အတိုးနှုန်း လျော့ကျစေရန် ရည်ရွယ်သ…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-80",
@@ -3020,7 +3923,23 @@
     "answer": 2,
     "explanationMm": "ပစ်မှတ် ရှင်းလင်းလျှင် လုပ်ငန်းနှင့် အလုပ်သမားများက ဖောင်းပွမှု မျှော်လင့်ချက်ကို ထိုအတိုင်း သတ်မှတ်ကြသည်။ ၎င်းက ဖောင်းပွမှု တည်ငြိမ်စေသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ဖောင်းပွမှု ပစ်မှတ်ထားခြင်းနှင့် ဗဟိုဘဏ် လွတ်လပ်မှု",
+    "titleEn": "Inflation Targeting and Central Bank Independence",
+    "labels": [
+     "ဖောင်းပွမှု ပစ်မှတ်",
+     "လွတ်လပ်မှု",
+     "Inflation Targeting and…",
+     "A"
+    ],
+    "values": [
+     64,
+     69,
+     34,
+     83
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-81",
@@ -3057,7 +3976,17 @@
     "answer": 1,
     "explanationMm": "အတိုးနှုန်း အလွန်နိမ့်နေသော်လည်း လူများက သုံးစွဲခြင်းနှင့် ချေးယူခြင်း မတိုးလျှင် ငွေကြေးမူဝါဒ အားနည်းသွားသည်။ ၎င်းမှာ liquidity trap ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ငွေကြေးနှင့် ဘဏ္ဍာရေး မူဝါဒ ပေါင်းစပ်ညှိနှိုင်းမှု",
+    "titleEn": "Coordinating Monetary and Fiscal Policy",
+    "labels": [
+     "မူဝါဒ ပေါင်းစပ်မှု",
+     "ကန့်သတ်ချက်များ",
+     "မူဝါဒနှစ်ခု ပေါင်းစပ်နိုင်သည်",
+     "အတိုးသုညနီးပါးတွင် ငွေကြေးမူဝါဒ အားနည်း…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-82",
@@ -3094,7 +4023,19 @@
     "answer": 1,
     "explanationMm": "နိုင်ငံ A ၏ ဆန်အတွက် opportunity cost မှာ အထည် ၂ ထည်ဖြစ်ပြီး B ထက် နိမ့်သည်။ ထို့ကြောင့် A တွင် comparative advantage ရှိသည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ကုန်သွယ်မှုတွင် အခွင့်အလမ်း ကုန်ကျစရိတ် တွက်ချက်ခြင်း",
+    "titleEn": "Opportunity Cost Calculations in Trade",
+    "labels": [
+     "Q",
+     "cost",
+     "Opportunity Cost Calculat…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-83",
@@ -3131,7 +4072,20 @@
     "answer": 1,
     "explanationMm": "Terms of trade = ၉၀ ÷ ၁၀၀ × ၁၀၀ ဖြစ်သည်။ ရလဒ်မှာ ၉၀ ဖြစ်ပြီး ဆိုးရွားလာကြောင်း ပြသည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ကုန်သွယ်မှု အခြေအနေများ",
+    "titleEn": "Terms of Trade",
+    "labels": [
+     "x",
+     "y",
+     "Terms of trade = ပို့ကုန်ဈေးည…",
+     "အဓိပ္ပာယ်နှင့် ပုံသေနည်း"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-84",
@@ -3168,7 +4122,16 @@
     "answer": 2,
     "explanationMm": "အကောက်ခွန်က သွင်းကုန်ကုန်ကျစရိတ် တိုးစေသောကြောင့် ပြည်တွင်းဈေး တက်လာသည်။ ဝယ်လိုအား လျော့နည်းသောကြောင့် သွင်းကုန်ပမာဏလည်း ကျဆင်းသည်။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "အကောက်ခွန်၏ သက်ရောက်မှုများ",
+    "titleEn": "Effects of Tariffs",
+    "labels": [
+     "Effects of Tariffs",
+     "ဈေးနှင့် ထုတ်လုပ်မှု",
+     "ဖူလုံမှု ဆုံးရှုံးမှု"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-85",
@@ -3205,7 +4168,16 @@
     "answer": 2,
     "explanationMm": "Quota မှာ ပမာဏ ကန့်သတ်ခြင်းသာဖြစ်ပြီး အခွန် ကောက်ခံခြင်း မဟုတ်ပေ။ ထို့ကြောင့် အစိုးရမှာ တိုက်ရိုက် ဝင်ငွေ မရရှိပါ။"
    },
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ခွဲတမ်းနှင့် ပို့ကုန် ထောက်ပံ့ငွေ",
+    "titleEn": "Quotas and Export Subsidies",
+    "labels": [
+     "Quotas and Export Subsidies",
+     "သွင်းကုန် ခွဲတမ်း",
+     "ပို့ကုန် ထောက်ပံ့ငွေ"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-86",
@@ -3242,7 +4214,17 @@
     "answer": 3,
     "explanationMm": "ပြည်ပအလုပ်သမားများ ပို့သောငွေမှာ လွှဲပြောင်းငွေ ဖြစ်သည်။ ၎င်းကို current account တွင် မှတ်တမ်းတင်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ငွေပေးချေမှု လက်ကျန်နှင့် လက်ရှိအကောင့်",
+    "titleEn": "Balance of Payments and the Current Account",
+    "labels": [
+     "လက်ရှိအကောင့်",
+     "ငွေကြေးအကောင့်",
+     "Current account တွင် ကုန်သွယ်မှုနှင့် ဝ…",
+     "လိုငွေကို ချေးငွေ သို့မဟုတ် ရင်းနှီးမြှ…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-87",
@@ -3279,7 +4261,19 @@
     "answer": 1,
     "explanationMm": "Floating စနစ်တွင် ငွေကြေးဝယ်လိုအားနှင့် ရောင်းလိုအားက ငွေလဲနှုန်းကို သတ်မှတ်သည်။ အစိုးရက ပုံသေနှုန်း မသတ်မှတ်ထားပေ။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ငွေလဲနှုန်း သတ်မှတ်မှုနှင့် စနစ်များ",
+    "titleEn": "Exchange Rate Determination and Systems",
+    "labels": [
+     "time",
+     "rate",
+     "Exchange Rate Determinati…"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-88",
@@ -3316,7 +4310,23 @@
     "answer": 1,
     "explanationMm": "ငွေကြေးတန်ဖိုး ကျဆင်းလျှင် နိုင်ငံခြားငွေ ဝယ်ရန် ပြည်တွင်းငွေ ပိုလိုအပ်သည်။ ထို့ကြောင့် သွင်းကုန်ဈေး တက်လာသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ငွေကြေးတန်ဖိုး ကျဆင်းခြင်းနှင့် မြင့်တက်ခြင်း",
+    "titleEn": "Depreciation and Appreciation Effects",
+    "labels": [
+     "တန်ဖိုးကျဆင်းခြင်း",
+     "J-curve သက်ရောက်မှု",
+     "Depreciation and Apprec…",
+     "A"
+    ],
+    "values": [
+     57,
+     83,
+     76,
+     66
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-89",
@@ -3353,7 +4363,16 @@
     "answer": 1,
     "explanationMm": "ဖွံ့ဖြိုးတိုးတက်မှုတွင် ဝင်ငွေအပြင် ကျန်းမာရေး၊ ပညာရေးနှင့် လူနေမှုအဆင့်အတန်း တိုးတက်မှုများ ပါဝင်သည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "စီးပွားရေး တိုးတက်မှုနှင့် ဖွံ့ဖြိုးတိုးတက်မှု",
+    "titleEn": "Economic Growth versus Economic Development",
+    "labels": [
+     "Economic Growth",
+     "Economic Development",
+     "တိုးတက်မှု"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-90",
@@ -3390,7 +4409,17 @@
     "answer": 2,
     "explanationMm": "လုပ်သားတစ်ဦးချင်း ထုတ်လုပ်နိုင်မှု တိုးလာခြင်းမှာ labour productivity တိုးလာခြင်း ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "တိုးတက်မှု အကြောင်းရင်းများနှင့် ထုတ်လုပ်နိုင်စွမ်း",
+    "titleEn": "Causes of Growth and Productivity",
+    "labels": [
+     "အရင်းအနှီးနှင့် လုပ်သား",
+     "နည်းပညာနှင့် အဖွဲ့အစည်း",
+     "ရင်းနှီးမြှုပ်နှံမှုက ထုတ်လုပ်နိုင်စွမ်…",
+     "ပညာရေးမှာ လူ့အရင်းအနှီး ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-91",
@@ -3427,7 +4456,23 @@
     "answer": 0,
     "explanationMm": "Gini coefficient မှာ ၁ နှင့် နီးလေ ဝင်ငွေခွဲဝေမှု မမျှတလေ ဖြစ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ဆင်းရဲမှုနှင့် ဝင်ငွေမမျှတမှု",
+    "titleEn": "Poverty and Income Inequality",
+    "labels": [
+     "ဆင်းရဲမှု တိုင်းတာခြင်း",
+     "Lorenz curve နှင့် Gini",
+     "Poverty and Income Ineq…",
+     "A"
+    ],
+    "values": [
+     49,
+     50,
+     78,
+     78
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-92",
@@ -3464,7 +4509,23 @@
     "answer": 0,
     "explanationMm": "အလုပ်လုပ်နိုင်သောအရွယ် အချိုး တိုးလာပြီး အလုပ်အကိုင် ရရှိလျှင် ထုတ်လုပ်မှုနှင့် ဝင်ငွေ တိုးလာနိုင်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "လူဦးရေနှင့် လူဦးရေအချိုး အကျိုးခံစားမှု",
+    "titleEn": "Population and the Demographic Dividend",
+    "labels": [
+     "လူဦးရေ တိုးလာမှု",
+     "Demographic dividend",
+     "Population and the Demo…",
+     "A"
+    ],
+    "values": [
+     54,
+     67,
+     31,
+     86
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-93",
@@ -3501,7 +4562,17 @@
     "answer": 0,
     "explanationMm": "Carbon tax က ညစ်ညမ်းမှုကြောင့် ဖြစ်ပေါ်သော ပြင်ပကုန်ကျစရိတ်ကို ထုတ်လုပ်သူအား ခံစေသည်။ ထို့ကြောင့် ညစ်ညမ်းမှု လျော့နည်းလာနိုင်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရေရှည်တည်တံ့သော ဖွံ့ဖြိုးတိုးတက်မှု",
+    "titleEn": "Sustainable Development and the Environment",
+    "labels": [
+     "ရေရှည်တည်တံ့မှု",
+     "ပြင်ပသက်ရောက်မှု ထိန်းချုပ်ခြင်း",
+     "အနာဂတ်မျိုးဆက်ကို စဉ်းစားရသည်",
+     "ပတ်ဝန်းကျင်နှင့် စီးပွားရေး ဟန်ချက်ညီရသ…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-94",
@@ -3538,7 +4609,23 @@
     "answer": 0,
     "explanationMm": "FDI မှာ ပြည်ပကုမ္ပဏီက ပြည်တွင်းထုတ်လုပ်မှုတွင် တိုက်ရိုက် ရင်းနှီးမြှုပ်နှံခြင်း ဖြစ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "အကူအညီ၊ FDI နှင့် ပြည်ပလွှဲငွေ",
+    "titleEn": "Aid, Foreign Direct Investment and Remittances",
+    "labels": [
+     "FDI နှင့် အကူအညီ",
+     "ပြည်ပလွှဲငွေ",
+     "Aid, Foreign Direct Inv…",
+     "A"
+    ],
+    "values": [
+     44,
+     64,
+     46,
+     59
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-95",
@@ -3575,7 +4662,23 @@
     "answer": 2,
     "explanationMm": "ရေသွင်းစနစ် တိုးတက်လျှင် သီးနှံအထွက် တည်ငြိမ်ပြီး တိုးလာနိုင်သည်။ ထို့ကြောင့် လယ်သမားဝင်ငွေ တိုးလာနိုင်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မြန်မာ့စိုက်ပျိုးရေးနှင့် ကျေးလက်အသက်မွေးဝမ်းကျောင်း",
+    "titleEn": "Myanmar Agriculture and Rural Livelihoods",
+    "labels": [
+     "စိုက်ပျိုးရေး၏ အရေးပါမှု",
+     "စိန်ခေါ်မှုနှင့် တိုးတက်မှု",
+     "Myanmar Agriculture and…",
+     "A"
+    ],
+    "values": [
+     64,
+     77,
+     56,
+     83
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-96",
@@ -3612,7 +4715,23 @@
     "answer": 0,
     "explanationMm": "ပြုပြင်ထုတ်လုပ်ခြင်းက ပစ္စည်း၏ တန်ဖိုးကို တိုးစေသည်။ ထို့ကြောင့် ပို့ကုန်ဝင်ငွေ ပိုရနိုင်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မြန်မာ့စက်မှုလုပ်ငန်းနှင့် အသေးစားလုပ်ငန်းများ",
+    "titleEn": "Myanmar Industry and Small Businesses",
+    "labels": [
+     "အသေးစားလုပ်ငန်းများ",
+     "တန်ဖိုးထည့်သွင်းမှု တိုးမြှင့်ခြင…",
+     "Myanmar Industry and Sm…",
+     "A"
+    ],
+    "values": [
+     35,
+     82,
+     45,
+     81
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-97",
@@ -3649,7 +4768,23 @@
     "answer": 2,
     "explanationMm": "သွင်းကုန်ကုန်ကျစရိတ် တိုးလာပြီး ပို့ကုန်ဝင်ငွေ မတိုးလျှင် ကုန်သွယ်မှု လိုငွေ ကြီးလာသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မြန်မာ့ကုန်သွယ်မှုနှင့် အိမ်နီးချင်းနိုင်ငံများ",
+    "titleEn": "Myanmar Trade and Neighbouring Countries",
+    "labels": [
+     "ပို့ကုန်နှင့် သွင်းကုန်",
+     "အိမ်နီးချင်းကုန်သွယ်မှု",
+     "Myanmar Trade and Neigh…",
+     "A"
+    ],
+    "values": [
+     61,
+     76,
+     75,
+     72
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-98",
@@ -3686,7 +4821,23 @@
     "answer": 3,
     "explanationMm": "အလွတ်လုပ်ငန်းများမှာ မှတ်တမ်းမရှိသောကြောင့် အခွန်ကောက်ခံရန် ခက်ခဲသည်။ ထို့ကြောင့် အစိုးရဝင်ငွေ လျော့နည်းနိုင်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မြန်မာ့အများပြည်သူ ဘဏ္ဍာရေးနှင့် အလွတ်စီးပွားရေး",
+    "titleEn": "Myanmar Public Finance and the Informal Economy",
+    "labels": [
+     "အခွန်ကောက်ခံမှု",
+     "အလွတ်စီးပွားရေး",
+     "Myanmar Public Finance…",
+     "A"
+    ],
+    "values": [
+     72,
+     48,
+     48,
+     76
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-99",
@@ -3723,7 +4874,23 @@
     "answer": 1,
     "explanationMm": "ကျပ်တန်ဖိုး ကျဆင်းလျှင် နိုင်ငံခြားငွေ ဝယ်ရန် ကျပ်ပိုလိုအပ်သည်။ ထို့ကြောင့် သွင်းကုန်ဈေး တက်ပြီး ဖောင်းပွမှု ဖိအား တိုးလာသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မြန်မာ့ဖောင်းပွမှု၊ ကျပ်ငွေနှင့် ငွေလဲနှုန်း စိန်ခေါ်မှုများ",
+    "titleEn": "Myanmar Inflation, the Kyat and Exchange Rate Challenges",
+    "labels": [
+     "ဖောင်းပွမှု အကြောင်းရင်းများ",
+     "ငွေလဲနှုန်း သက်ရောက်မှု",
+     "Myanmar Inflation, the…",
+     "A"
+    ],
+    "values": [
+     58,
+     56,
+     54,
+     80
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-100",
@@ -3760,7 +4927,23 @@
     "answer": 1,
     "explanationMm": "အားလုံးပါဝင်သော တိုးတက်မှုမှာ တိုးတက်မှု၏ အကျိုးကို လူအုပ်စုအားလုံးသို့ ပြန့်နှံ့စေခြင်း ဖြစ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မြန်မာ့အားလုံးပါဝင်သော တိုးတက်မှုနှင့် အနာဂတ်",
+    "titleEn": "Inclusive Growth and Myanmar's Economic Future",
+    "labels": [
+     "အားလုံးပါဝင်သော တိုးတက်မှု",
+     "အနာဂတ် ဦးစားပေးမှုများ",
+     "Inclusive Growth and My…",
+     "A"
+    ],
+    "values": [
+     60,
+     72,
+     31,
+     76
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-101",
@@ -3802,7 +4985,17 @@
     "explanationMm": "ပထမ present bias ရှိသူသည် ယနေ့ရသော အကျိုးကို အနာဂတ်အကျိုးထက် အလွန်အလေးပေးသည်။ ထို့ကြောင့် စုဆောင်းမှုကဲ့သို့ အနာဂတ်အတွက် စီစဉ်ချက်များ ပျက်ပြားတတ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အပြုအမူဆိုင်ရာ စီးပွားရေးပညာ",
+    "titleEn": "Behavioural Economics",
+    "labels": [
+     "လူသည် အမြဲတမ်း ကျိုးကြောင်းဆီလျော…",
+     "အဓိက သွေဖည်မှုများ",
+     "မူဝါဒအတွက် အဓိပ္ပာယ်",
+     "လူများ၏ ဆုံးဖြတ်ချက်သည် အမြဲတမ်း ကျိုးက…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-102",
@@ -3844,7 +5037,17 @@
     "explanationMm": "ပထမ အလိုအလျောက် စာရင်းသွင်းခြင်းသည် ရွေးချယ်ခွင့်ကို မဖယ်ရှားဘဲ default ကို ပြောင်းလဲခြင်း ဖြစ်သည်။ ကျန်ရွေးချယ်မှုများမှာ တားမြစ်ခြင်း၊ ဒဏ်နှင့် ဈေးထိန်းချုပ်မှု ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Nudge — နူးညံ့စွာ တွန်းအားပေးခြင်း",
+    "titleEn": "Nudge Theory and Choice Architecture",
+    "labels": [
+     "Nudge ဆိုသည်မှာ အဘယ်နည်း",
+     "Default ၏ စွမ်းအား",
+     "ကန့်သတ်ချက်နှင့် ကျင့်ဝတ်",
+     "Nudge သည် ရွေးချယ်ခွင့်ကို မဖယ်ရှားဘဲ အ…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-103",
@@ -3886,7 +5089,17 @@
     "explanationMm": "ပထမ ဝယ်သူများသည် ပျမ်းမျှဈေးသာ ပေးသောကြောင့် ကောင်းသောကား ပိုင်ရှင်များအတွက် ရောင်းရန် မတန်တော့ပါ။ ထို့ကြောင့် အရည်အသွေးနိမ့်သော ကားများသာ ကျန်ရစ်နိုင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အချက်အလက် မညီမျှမှု",
+    "titleEn": "Information Asymmetry",
+    "labels": [
+     "တစ်ဖက်က ပိုသိခြင်း",
+     "ဈေးကွက် ပျက်ကွက်နိုင်ပုံ",
+     "ဖြေရှင်းနည်းများ",
+     "တစ်ဖက်က အချက်အလက် ပိုသိသောအခါ မညီမျှမှု…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-104",
@@ -3928,7 +5141,17 @@
     "explanationMm": "ပထမ အာမခံရပြီးနောက် ကုန်ကျစရိတ်ကို အခြားသူ ခံရသောကြောင့် ဂရုစိုက်မှု လျော့နည်းသွားခြင်းသည် moral hazard ဖြစ်သည်။ အန္တရာယ်မြင့်သူများသာ ဝယ်ခြင်းမှာ adverse selection ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဆိုးကျိုးရွေးချယ်မှုနှင့် ကိုယ်ကျင့်အန္တရာယ်",
+    "titleEn": "Adverse Selection and Moral Hazard",
+    "labels": [
+     "Adverse selection — စာချုပ်မချုပ်…",
+     "Moral hazard — စာချုပ်ချုပ်ပြီးနေ…",
+     "ထိန်းချုပ်နည်းများ",
+     "Adverse selection သည် စာချုပ်မချုပ်မီ ဖ…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-105",
@@ -3970,7 +5193,16 @@
     "explanationMm": "ပထမ MSC = MPC + MEC ဖြစ်သည်။ ၈,၀၀၀ + ၃,၀၀၀ = ၁၁,၀၀၀ ကျပ် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "အနုတ်လက္ခဏာ ပြင်ပသက်ရောက်မှုများ အသေးစိတ်",
+    "titleEn": "Negative Externalities in Production and Consumption",
+    "labels": [
+     "Negative Externalities in P…",
+     "ထုတ်လုပ်မှုမှ အနုတ်သက်ရောက်မှု",
+     "စားသုံးမှုမှ အနုတ်သက်ရောက်မှု"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-106",
@@ -4012,7 +5244,16 @@
     "explanationMm": "ပထမ စားသုံးသူများသည် MPB ကိုသာ စဉ်းစားပြီး MEB ကို လျစ်လျူရှုသောကြောင့် လူမှုအကောင်းဆုံးပမာဏထက် နည်းပါးစွာ စားသုံးမိသည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "အပေါင်းလက္ခဏာ ပြင်ပသက်ရောက်မှုများ",
+    "titleEn": "Positive Externalities in Production and Consumption",
+    "labels": [
+     "Positive Externalities in P…",
+     "စားသုံးမှုမှ အပေါင်းသက်ရောက်မှု",
+     "ထုတ်လုပ်မှုမှ အပေါင်းသက်ရောက်မှု"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-107",
@@ -4054,7 +5295,16 @@
     "explanationMm": "ပထမ အခွန်ကို အကောင်းဆုံးပမာဏရှိ MEC နှင့် ညီမျှအောင် သတ်မှတ်လျှင် ထုတ်လုပ်သူသည် လူမှုကုန်ကျစရိတ် အပြည့်အဝကို ရင်ဆိုင်ရသည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "Pigouvian အခွန်နှင့် ထောက်ပံ့ငွေ",
+    "titleEn": "Pigouvian Taxes and Subsidies",
+    "labels": [
+     "Pigouvian Taxes and Subsidi…",
+     "အခွန်ဖြင့် ပြင်ပကုန်ကျစရိတ်ကို အတ…",
+     "အဆင့်ဆင့် သက်ရောက်မှု"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-108",
@@ -4096,7 +5346,16 @@
     "explanationMm": "ပထမ လျှော့ချမှုကုန်ကျစရိတ်နည်းသော လုပ်ငန်းများက ပိုမိုလျှော့ချပြီး ခွင့်ပြုချက်ရောင်းသောကြောင့် စုစုပေါင်းကုန်ကျစရိတ် အနည်းဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ရောင်းဝယ်နိုင်သော ခွင့်ပြုချက်နှင့် Coase သီအိုရီ",
+    "titleEn": "Tradable Permits and the Coase Theorem",
+    "labels": [
+     "Tradable Permits and the Co…",
+     "ရောင်းဝယ်နိုင်သော ခွင့်ပြုချက်များ",
+     "Coase သီအိုရီ"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-109",
@@ -4138,7 +5397,16 @@
     "explanationMm": "ပထမ လူများသည် ပညာရေး၏ ရေရှည်အကျိုးကို လျှော့တွက်တတ်သောကြောင့် အလွန်နည်းပါးစွာ စားသုံးမိနိုင်သည်။ ထို့ကြောင့် merit good ဟု သတ်မှတ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "Merit ပစ္စည်းနှင့် Demerit ပစ္စည်းများ",
+    "titleEn": "Merit Goods and Demerit Goods",
+    "labels": [
+     "Merit Goods and Demerit Goo…",
+     "Merit ပစ္စည်းများ",
+     "Demerit ပစ္စည်းများ"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-110",
@@ -4180,7 +5448,17 @@
     "explanationMm": "ပထမ MU = TU ပြောင်းလဲမှုဖြစ်သည်။ ၄၅ − ၃၅ = ၁၀ utils ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အသုံးဝင်မှုနှင့် လျော့နည်းလာသော အနားသတ်အသုံးဝင်မှု",
+    "titleEn": "Utility and Diminishing Marginal Utility",
+    "labels": [
+     "စုစုပေါင်းနှင့် အနားသတ် အသုံးဝင်မ…",
+     "လျော့နည်းလာခြင်း နိယာမ",
+     "ဝယ်လိုအား မျဉ်းကွေးနှင့် ဆက်နွယ်မ…",
+     "MU သည် ထပ်တိုးတစ်ယူနစ်မှ ရသော ကျေနပ်မှု…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-111",
@@ -4222,7 +5500,19 @@
     "explanationMm": "ပထမ အပေါ်ဘက်ရှိ indifference curve ပေါ်တွင် ပစ္စည်းပမာဏ ပိုများသောကြောင့် ကျေနပ်မှု ပိုများသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Indifference မျဉ်းကွေးများ",
+    "titleEn": "Indifference Curves and Marginal Rate of Substitution",
+    "labels": [
+     "time",
+     "rate",
+     "Indifference Curves and M…"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-112",
@@ -4264,7 +5554,20 @@
     "explanationMm": "ပထမ ၆၀,၀၀၀ ÷ ၁၀,၀၀၀ = ၆ ယူနစ် ဖြစ်သည်။ ဝင်ငွေအားလုံးကို X တစ်ခုတည်းအတွက် သုံးလျှင် ရရှိသော ပမာဏ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Budget Line နှင့် စားသုံးသူ ဟန်ချက်ညီမှု",
+    "titleEn": "The Budget Line and Consumer Equilibrium",
+    "labels": [
+     "x",
+     "y",
+     "The Budget Line and Consume…",
+     "Budget line တည်ဆောက်ခြင်း"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-113",
@@ -4306,7 +5609,19 @@
     "explanationMm": "ပထမ isoquant ပေါ်ရှိ အတွဲတိုင်းသည် တူညီသော ထုတ်လုပ်မှုပမာဏကို ပေးသည်။ ကုန်ကျစရိတ် တူညီမှုကို ပြသည်မှာ isocost line ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Isoquant နှင့် Isocost မျဉ်းကွေးများ",
+    "titleEn": "Isoquants, Isocosts and Least-Cost Production",
+    "labels": [
+     "Q",
+     "cost",
+     "Isoquants, Isocosts and L…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-114",
@@ -4348,7 +5663,20 @@
     "explanationMm": "ပထမ သွင်းအားစု နှစ်ဆတိုးသော်လည်း ထုတ်လုပ်မှုသည် နှစ်ဆ (၂၀၀) ထက် ပိုမိုတိုးလာသောကြောင့် increasing returns to scale ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အတိုင်းအတာအလိုက် ပြန်ရနှုန်း",
+    "titleEn": "Returns to Scale",
+    "labels": [
+     "x",
+     "y",
+     "Returns to Scale",
+     "အဓိပ္ပာယ်"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-115",
@@ -4390,7 +5718,19 @@
     "explanationMm": "ပထမ MR > MC ဖြစ်နေသရွေ့ နောက်ထပ်တစ်ယူနစ်တိုင်းက အမြတ်ကို တိုးစေသည်။ MR = MC ဖြစ်သောအခါ ရပ်တန့်ရမည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "MR = MC ဖြင့် အမြတ်အများဆုံး ရှာခြင်း",
+    "titleEn": "Profit Maximisation Where MR Equals MC",
+    "labels": [
+     "Q",
+     "cost",
+     "MR = MC ဖြစ်သည်"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-116",
@@ -4432,7 +5772,20 @@
     "explanationMm": "ပထမ ဈေးသည် AVC အောက် ရောက်လျှင် ဝင်ငွေက ပြောင်းလဲကုန်ကျစရိတ်ကိုပင် မကာမိတော့ပါ။ ပိတ်လိုက်ခြင်းက ဆုံးရှုံးမှုကို ပုံသေကုန်ကျစရိတ်အထိသာ ကန့်သတ်ပေးသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ပိတ်သိမ်းရမည့် အမှတ် (Shutdown Point)",
+    "titleEn": "The Shutdown Point and Short-Run Losses",
+    "labels": [
+     "x",
+     "y",
+     "The Shutdown Point and Shor…",
+     "ရေတိုတွင် ဆုံးရှုံးမှုနှင့် ဆက်လု…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-117",
@@ -4474,7 +5827,16 @@
     "explanationMm": "ပထမ ဝင်ရောက်မှုနှင့် ထွက်ခွာမှု လွတ်လပ်ပြီး sunk cost နည်းပါးလျှင် လက်ရှိလုပ်ငန်းများသည် ဈေးအလွန်အကျွံ မတင်ရဲပါ။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ယှဉ်ပြိုင်နိုင်သော ဈေးကွက်များ (Contestable Markets)",
+    "titleEn": "Contestable Markets and Hit-and-Run Entry",
+    "labels": [
+     "Contestable Markets and Hit…",
+     "ဝင်ရောက်မှုအန္တရာယ်၏ စွမ်းအား",
+     "Sunk cost နည်းပါးခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-118",
@@ -4516,7 +5878,16 @@
     "explanationMm": "ပထမ အဖွဲ့ဝင်တစ်ဦးက လျှို့ဝှက်စွာ ပိုမိုရောင်းချလျှင် အမြတ်ပိုရနိုင်သောကြောင့် သဘောတူချက်ကို ချိုးဖောက်ရန် ဆွဲဆောင်မှု ရှိသည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ပူးပေါင်းကြံစည်မှုနှင့် ကာတဲများ",
+    "titleEn": "Collusion and Cartels",
+    "labels": [
+     "Collusion and Cartels",
+     "ကာတဲဆိုသည်မှာ အဘယ်နည်း",
+     "လိမ်လည်ရန် ဆွဲဆောင်မှု"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-119",
@@ -4558,7 +5929,16 @@
     "explanationMm": "ပထမ သဘာဝလက်ဝါးကြီးအုပ်တွင် ATC သည် MC ထက် မြင့်နေတတ်သောကြောင့် ဈေး = MC သတ်မှတ်လျှင် တစ်ယူနစ်တိုင်း ဆုံးရှုံးသည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "လက်ဝါးကြီးအုပ်လုပ်ငန်းများကို ထိန်းချုပ်ခြင်း",
+    "titleEn": "Regulation of Monopoly",
+    "labels": [
+     "Regulation of Monopoly",
+     "ဘာကြောင့် ထိန်းချုပ်ရသနည်း",
+     "ဈေးနှုန်း ထိန်းချုပ်နည်းများ"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-120",
@@ -4600,7 +5980,23 @@
     "explanationMm": "ပထမ စုဆောင်းထားသော ငွေသည် လက်ရှိ အသုံးစရိတ်မှ ထွက်ခွာသွားသောကြောင့် ယိုစိမ့်မှု ဖြစ်သည်။ ရင်းနှီးမြှုပ်နှံမှုမှာမူ ထိုးသွင်းမှု ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "စုဆောင်းမှုနှင့် ရင်းနှီးမြှုပ်နှံမှု ဆက်နွယ်ချက်",
+    "titleEn": "Saving, Investment and the Circular Flow",
+    "labels": [
+     "ယိုစိမ့်မှုနှင့် ထိုးသွင်းမှု",
+     "စုဆောင်းမှု များလျှင် အမြဲတမ်း ကေ…",
+     "ဘဏ္ဍာရေးစနစ်၏ အခန်းကဏ္ဍ",
+     "Saving, Investment and…"
+    ],
+    "values": [
+     41,
+     65,
+     65,
+     80
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-121",
@@ -4642,7 +6038,23 @@
     "explanationMm": "ပထမ MPC = ၈၀,၀၀၀ ÷ ၁၀၀,၀၀၀ = ၀.၈ ဖြစ်သည်။ ကျန် ၀.၂ သည် MPS ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "အနားသတ် စားသုံးမှုနှင့် စုဆောင်းမှု သဘောထား",
+    "titleEn": "Marginal Propensity to Consume and Save",
+    "labels": [
+     "MPC တွက်ချက်ခြင်း",
+     "MPS နှင့် ဆက်နွယ်မှု",
+     "မြှောက်ကိန်းနှင့် ဆက်နွယ်မှု",
+     "Marginal Propensity to…"
+    ],
+    "values": [
+     62,
+     63,
+     74,
+     80
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-122",
@@ -4684,7 +6096,20 @@
     "explanationMm": "ပထမ လိုအပ်သော ရင်းနှီးမြှုပ်နှံမှု = ၃ × သိန်း ၁၀၀ = သိန်း ၃၀၀ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Accelerator သီအိုရီ",
+    "titleEn": "The Accelerator Principle",
+    "labels": [
+     "x",
+     "y",
+     "The Accelerator Principle",
+     "ရင်းနှီးမြှုပ်နှံမှုသည် ဝင်ငွေတို…"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-123",
@@ -4726,7 +6151,16 @@
     "explanationMm": "ပထမ ဆီဈေးတက်ခြင်းက ထုတ်လုပ်မှု ကုန်ကျစရိတ်ကို တိုးစေသောကြောင့် SRAS ဘယ်ဘက်သို့ ရွေ့သည်။ ဈေးအဆင့် တက်ပြီး ထုတ်လုပ်မှု ကျဆင်းသည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "AD နှင့် AS မျဉ်းကွေး ရွေ့ခြင်းများ အသေးစိတ်",
+    "titleEn": "Shifts in Aggregate Demand and Aggregate Supply",
+    "labels": [
+     "Shifts in Aggregate Demand…",
+     "AD ရွေ့စေသော အချက်များ",
+     "SRAS ရွေ့စေသော အချက်များ"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-124",
@@ -4768,7 +6202,23 @@
     "explanationMm": "ပထမ ကုန်ကျစရိတ် တုန်လှုပ်မှုကြောင့် SRAS ဘယ်ဘက်သို့ ရွေ့သောအခါ ဈေးတက်ပြီး ထုတ်လုပ်မှု ကျဆင်းသောကြောင့် stagflation ဖြစ်ပေါ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Stagflation — ဖောင်းပွမှုနှင့် ရပ်တန့်မှု တွဲဖြစ်ခြင်း",
+    "titleEn": "Stagflation",
+    "labels": [
+     "အဓိပ္ပာယ်",
+     "အကြောင်းရင်း — ရောင်းလိုအား တုန်လ…",
+     "မူဝါဒ အကျပ်အတည်း",
+     "Stagflation"
+    ],
+    "values": [
+     43,
+     76,
+     48,
+     91
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-125",
@@ -4810,7 +6260,23 @@
     "explanationMm": "ပထမ ဈေးများ ကျဆင်းသောအခါ ပြန်ဆပ်ရသော ငွေပမာဏတူညီသော်လည်း ၎င်း၏ ဝယ်ယူနိုင်စွမ်း ပိုများလာသောကြောင့် ကြွေးမြီဝန်ထုပ် တိုးလာသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ငွေကြေးတန်ဖိုး တက်ခြင်း (Deflation)",
+    "titleEn": "Deflation and Its Dangers",
+    "labels": [
+     "အဓိပ္ပာယ်",
+     "အန္တရာယ်များ",
+     "မူဝါဒ တုံ့ပြန်မှု",
+     "Deflation and Its Dange…"
+    ],
+    "values": [
+     70,
+     67,
+     50,
+     83
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-126",
@@ -4852,7 +6318,23 @@
     "explanationMm": "ပထမ အစိုးရလိုငွေကို ငွေအသစ် ရိုက်နှိပ်၍ ဖြည့်ဆည်းသောအခါ ငွေပမာဏ အလွန်တိုးလာပြီး ဈေးများ လျင်မြန်စွာ တက်လာသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "အလွန်အကျွံ ငွေကြေးဖောင်းပွမှု (Hyperinflation)",
+    "titleEn": "Hyperinflation",
+    "labels": [
+     "အဓိပ္ပာယ်",
+     "အကြောင်းရင်းများ",
+     "သက်ရောက်မှုနှင့် ကုစားမှု",
+     "Hyperinflation"
+    ],
+    "values": [
+     53,
+     79,
+     41,
+     94
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-127",
@@ -4894,7 +6376,17 @@
     "explanationMm": "ပထမ တရားဝင်နှုန်းဖြင့် နိုင်ငံခြားငွေ လုံလောက်စွာ မရသောကြောင့် လူများက အလွတ်ဈေးကွက်တွင် ဈေးပိုပေးဝယ်ကြခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ငွေလဲလှယ်မှု ထိန်းချုပ်ခြင်းများ",
+    "titleEn": "Exchange Controls",
+    "labels": [
+     "အဓိပ္ပာယ်",
+     "ရည်ရွယ်ချက်များ",
+     "ဆိုးကျိုးများ",
+     "Exchange controls သည် နိုင်ငံခြားငွေ အသ…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-128",
@@ -4936,7 +6428,16 @@
     "explanationMm": "ပထမ နှုန်းကိုယ်တိုင် ပြောင်းလဲနိုင်သောကြောင့် ပြင်ပတုန်လှုပ်မှုများကို ဈေးနှုန်းနှင့် ထုတ်လုပ်မှုအပေါ် သက်ရောက်မှု နည်းနည်းဖြင့် စုပ်ယူနိုင်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "ပုံသေနှင့် လွတ်လပ်စွာ ပြောင်းလဲသော ငွေလဲနှုန်း အသေးစိတ်",
+    "titleEn": "Fixed versus Floating Exchange Rates in Detail",
+    "labels": [
+     "Fixed",
+     "Floating Exchange R…",
+     "ပုံသေငွေလဲနှုန်း စနစ်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-129",
@@ -4978,7 +6479,20 @@
     "explanationMm": "ပထမ သွင်းကုန်ဈေးများ ချက်ချင်း တက်သော်လည်း ပမာဏများ ပြောင်းလဲရန် အချိန်လိုသောကြောင့် လက်ကျန် အစပိုင်းတွင် ဆိုးရွားသွားပြီး နောက်ပိုင်းမှ ကောင်းမွန်လာသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "J-Curve သက်ရောက်မှု",
+    "titleEn": "The J-Curve Effect",
+    "labels": [
+     "x",
+     "y",
+     "The J-Curve Effect",
+     "ငွေကြေးတန်ဖိုး ကျဆင်းပြီးနောက် ဖြ…"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-130",
@@ -5020,7 +6534,17 @@
     "explanationMm": "ပထမ ၀.၇ + ၀.၅ = ၁.၂ ဖြစ်ပြီး ၁ ထက် ကြီးသောကြောင့် Marshall-Lerner အခြေအနေ ပြည့်မီပြီး လက်ကျန် ကောင်းမွန်လာမည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Marshall-Lerner အခြေအနေ",
+    "titleEn": "The Marshall-Lerner Condition",
+    "labels": [
+     "အခြေအနေ၏ အဓိပ္ပာယ်",
+     "ဘာကြောင့် လိုအပ်သနည်း",
+     "လက်တွေ့ အသုံးချမှု",
+     "|PEDx| + |PEDm| > ၁ ဖြစ်ရမည်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-131",
@@ -5062,7 +6586,17 @@
     "explanationMm": "ပထမ customs union တွင် အဖွဲ့ဝင်များသည် ပြင်ပနိုင်ငံများအပေါ် ဘုံအကောက်ခွန် သတ်မှတ်ကြသည်။ FTA တွင်မူ နိုင်ငံတစ်ခုစီ ကိုယ်ပိုင် သတ်မှတ်နိုင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "WTO၊ လွတ်လပ်သော ကုန်သွယ်မှုနှင့် အကောက်ခွန် သမဂ္ဂ",
+    "titleEn": "The WTO, Free Trade Areas and Customs Unions",
+    "labels": [
+     "WTO ၏ အခန်းကဏ္ဍ",
+     "လွတ်လပ်သော ကုန်သွယ်မှု ဧရိယာ (FTA)",
+     "အကောက်ခွန် သမဂ္ဂ (Customs Union)",
+     "WTO သည် ကုန်သွယ်မှု စည်းမျဉ်းနှင့် အငြင…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-132",
@@ -5104,7 +6638,17 @@
     "explanationMm": "ပထမ နိုင်ငံများ အချင်းချင်း ဆက်နွယ်မှု များလာသောကြောင့် တစ်နိုင်ငံရှိ စီးပွားရေး အကျပ်အတည်းသည် အခြားနိုင်ငံများသို့ ပျံ့နှံ့သွားနိုင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကမ္ဘာလုံးဆိုင်ရာ ပေါင်းစည်းမှု၏ ကောင်းကျိုးနှင့် ဆိုးကျိုး",
+    "titleEn": "Globalisation: Benefits and Costs",
+    "labels": [
+     "ကောင်းကျိုးများ",
+     "ဆိုးကျိုးများ",
+     "မျှတသော မူဝါဒ",
+     "ကုန်သွယ်မှုနှင့် ရွေးချယ်မှု တိုးပွားလာ…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-133",
@@ -5146,7 +6690,17 @@
     "explanationMm": "ပထမ ကုမ္ပဏီအတွင်း ဈေးနှုန်းများကို ပြောင်းလဲသတ်မှတ်ခြင်းဖြင့် အမြတ်များကို အခွန်နည်းသော နိုင်ငံသို့ ရွှေ့ပြောင်းပြနိုင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နိုင်ငံစုံ ကုမ္ပဏီကြီးများ (MNCs)",
+    "titleEn": "Multinational Companies",
+    "labels": [
+     "အဓိပ္ပာယ်",
+     "အိမ်ရှင်နိုင်ငံအတွက် ကောင်းကျိုး",
+     "ဆိုးကျိုးနှင့် စိုးရိမ်မှုများ",
+     "MNC များသည် နိုင်ငံပေါင်းများစွာတွင် လု…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-134",
@@ -5188,7 +6742,16 @@
     "explanationMm": "ပထမ supply-side မူဝါဒများသည် ထုတ်လုပ်နိုင်စွမ်းကို တိုးမြှင့်ပြီး LRAS ကို ညာဘက်သို့ ရွေ့စေရန် ရည်ရွယ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ရောင်းလိုအားဘက် မူဝါဒများ",
+    "titleEn": "Supply-Side Policies",
+    "labels": [
+     "Supply-Side Policies",
+     "ရည်ရွယ်ချက်",
+     "အမျိုးအစားများ"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-135",
@@ -5230,7 +6793,16 @@
     "explanationMm": "ပထမ MRP = ၅ × ၈,၀၀၀ = ကျပ် ၄၀,၀၀၀ ဖြစ်သည်။ လုပ်ခသည် ဤပမာဏထက် နည်းလျှင် လုပ်သားထပ်ခန့်ရန် တန်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "လုပ်သားဈေးကွက်နှင့် လုပ်ခသတ်မှတ်ခြင်း",
+    "titleEn": "The Labour Market and Wage Determination",
+    "labels": [
+     "The Labour Market and Wage…",
+     "လုပ်သား ဝယ်လိုအား",
+     "လုပ်သား ရောင်းလိုအား"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-136",
@@ -5272,7 +6844,16 @@
     "explanationMm": "ပထမ monopsony တွင် လုပ်ခကို ဖိနှိပ်ထားသောကြောင့် အနည်းဆုံးလုပ်ခ သတ်မှတ်ခြင်းက လုပ်ခတိုးစေသည့်အပြင် အလုပ်ခန့်ထားမှုကိုပါ တိုးစေနိုင်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "အလုပ်သမားသမဂ္ဂနှင့် အနည်းဆုံးလုပ်ခ အသေးစိတ်",
+    "titleEn": "Trade Unions and the Minimum Wage in Detail",
+    "labels": [
+     "Trade Unions and the Minimu…",
+     "အလုပ်သမားသမဂ္ဂ၏ ညှိနှိုင်းစွမ်းအား",
+     "ယှဉ်ပြိုင်မှုဈေးကွက်တွင် အနည်းဆုံ…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-137",
@@ -5314,7 +6895,23 @@
     "explanationMm": "ပထမ ၆၀၀,၀၀၀ ÷ ၁၀၀,၀၀၀ = ၆ လ ဖြစ်သည်။ ထိုကာလအတွင်း တိုးလာသော လုပ်ခဖြင့် သင်တန်းကုန်ကျစရိတ်ကို ပြန်ရသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "လူ့စွမ်းအားအရင်းအနှီး",
+    "titleEn": "Human Capital and Returns to Education",
+    "labels": [
+     "အဓိပ္ပာယ်",
+     "ပညာရေး၏ ပြန်ရနှုန်း",
+     "လူမှုအကျိုးကျေးဇူးများ",
+     "Human Capital and Retur…"
+    ],
+    "values": [
+     55,
+     53,
+     55,
+     87
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-138",
@@ -5356,7 +6953,17 @@
     "explanationMm": "ပထမ ချေးငွေပမာဏ သေးငယ်သော်လည်း စီမံခန့်ခွဲမှု ကုန်ကျစရိတ်မှာ ပုံသေနီးပါး ရှိသောကြောင့် တစ်ကျပ်လျှင် ကုန်ကျစရိတ် မြင့်မားသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အသေးစား ငွေကြေးဝန်ဆောင်မှု (Microfinance)",
+    "titleEn": "Microfinance and Financial Inclusion",
+    "labels": [
+     "အဓိပ္ပာယ်",
+     "အတိုးနှုန်း မြင့်ရခြင်း အကြောင်းရ…",
+     "အကျိုးနှင့် အန္တရာယ်",
+     "Microfinance သည် ဝင်ငွေနည်းသူများအတွက်…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-139",
@@ -5398,7 +7005,17 @@
     "explanationMm": "ပထမ မျှော်လင့်ဆုံးရှုံးမှု = ၀.၀၁ × ၁,၀၀၀,၀၀၀ = ကျပ် ၁၀,၀၀၀ ဖြစ်သည်။ ပရီမီယံသည် ဤပမာဏအပေါ် အခြေခံသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အာမခံနှင့် အန္တရာယ် မျှဝေခြင်း",
+    "titleEn": "Insurance and Risk Pooling",
+    "labels": [
+     "အန္တရာယ် မျှဝေခြင်း သဘော",
+     "ပရီမီယံ သတ်မှတ်ခြင်း",
+     "အာမခံ၍ရသော အန္တရာယ်များ",
+     "အာမခံသည် အန္တရာယ်ကို လူအများအကြား မျှဝေ…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-140",
@@ -5440,7 +7057,23 @@
     "explanationMm": "ပထမ ပင်စင်စားတစ်ဦးကို ထောက်ပံ့ရသော လုပ်သားအရေအတွက် တစ်ဝက် လျော့ကျသွားသောကြောင့် တစ်ဦးချင်း ထည့်ဝင်မှုမှာ နှစ်ဆခန့် တိုးရမည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ပင်စင်စနစ်များနှင့် အိုမင်းလာသော လူဦးရေ",
+    "titleEn": "Pensions and an Ageing Population",
+    "labels": [
+     "ပင်စင်စနစ် အမျိုးအစားများ",
+     "မှီခိုမှုအချိုး ပြဿနာ",
+     "ပြုပြင်ပြောင်းလဲမှု ရွေးချယ်စရာမျ…",
+     "Pensions and an Ageing…"
+    ],
+    "values": [
+     53,
+     81,
+     54,
+     65
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-141",
@@ -5482,7 +7115,16 @@
     "explanationMm": "ပထမ အိမ်အသစ် တည်ဆောက်ရန် အချိန်ကြာသောကြောင့် ဝယ်လိုအား တိုးလာသောအခါ ပမာဏထက် ဈေးနှုန်း ပိုမိုတက်လာသည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "အိမ်ရာဈေးကွက်",
+    "titleEn": "The Housing Market",
+    "labels": [
+     "The Housing Market",
+     "ရောင်းလိုအား ကျုံ့ဆန့်မှု နည်းပါး…",
+     "ဝယ်လိုအားကို ထိခိုက်သော အချက်များ"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-142",
@@ -5524,7 +7166,17 @@
     "explanationMm": "ပထမ သုံးစွဲသူ များလာလေလေ ပလက်ဖောင်း၏ တန်ဖိုး ပိုများလာလေလေ ဖြစ်သည်။ ဤသည်မှာ network effect ၏ အဓိပ္ပာယ် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဒစ်ဂျစ်တယ်စီးပွားရေးနှင့် ပလက်ဖောင်းဈေးကွက်များ",
+    "titleEn": "The Digital Economy and Platform Markets",
+    "labels": [
+     "ကွန်ရက်သက်ရောက်မှု (Network Effec…",
+     "အနားသတ်ကုန်ကျစရိတ် နည်းပါးခြင်း",
+     "ယှဉ်ပြိုင်မှုနှင့် ထိန်းချုပ်မှု",
+     "Network effect က ပလက်ဖောင်းတန်ဖိုးကို တ…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-143",
@@ -5566,7 +7218,16 @@
     "explanationMm": "ပထမ လျှော့ချမှုကုန်ကျစရိတ် အခွန်ထက် နည်းလျှင် လျှော့ချခြင်းက ပိုမိုသက်သာသောကြောင့် လုပ်ငန်းက လျှော့ချမည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "အစိမ်းရောင်စီးပွားရေးနှင့် ကာဗွန်အခွန်",
+    "titleEn": "The Green Economy and Carbon Taxes",
+    "labels": [
+     "The Green Economy and Carbo…",
+     "ကာဗွန်ထုတ်လွှတ်မှုသည် ပြင်ပသက်ရော…",
+     "ကာဗွန်အခွန် အလုပ်လုပ်ပုံ"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-144",
@@ -5608,7 +7269,17 @@
     "explanationMm": "ပထမ ပစ္စည်းကို ဆက်လက်သုံးစွဲခြင်းသည် တန်ဖိုးအများဆုံး ထိန်းသိမ်းပြီး စွမ်းအင်အနည်းဆုံး ကုန်ကျသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "စက်ဝန်းစီးပွားရေး (Circular Economy)",
+    "titleEn": "The Circular Economy",
+    "labels": [
+     "မျဉ်းဖြောင့်မှ စက်ဝန်းသို့",
+     "တန်ဖိုးထိန်းသိမ်းမှု အဆင့်ဆင့်",
+     "စီးပွားရေးနှင့် ပတ်ဝန်းကျင် အကျို…",
+     "Circular economy သည် တန်ဖိုးကို ကြာမြင့…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-145",
@@ -5650,7 +7321,23 @@
     "explanationMm": "ပထမ မီးပြတ်တောက်သောအခါ လုပ်ငန်းများသည် မီးစက်သုံးရပြီး ကုန်ကျစရိတ် တိုးလာကာ ထုတ်လုပ်မှု ရပ်တန့်သွားတတ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မြန်မာ့စွမ်းအင်ကဏ္ဍ",
+    "titleEn": "Myanmar's Energy Sector",
+    "labels": [
+     "စွမ်းအင် ရရှိနိုင်မှု၏ အရေးပါမှု",
+     "စွမ်းအင်အရင်းအမြစ်များ ပေါင်းစပ်မ…",
+     "ဖြန့်ဖြူးမှုနှင့် ဈေးနှုန်း",
+     "Myanmar's Energy Sector"
+    ],
+    "values": [
+     73,
+     63,
+     46,
+     59
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-146",
@@ -5692,7 +7379,23 @@
     "explanationMm": "ပထမ ခရီးသွားဝင်ငွေသည် သွင်းကုန်ဝယ်ယူမှုနှင့် အမြတ်လွှဲပြောင်းမှုတို့ဖြင့် ပြည်ပသို့ ပြန်လည်ထွက်ခွာသွားသောအခါ leakage ဖြစ်ပေါ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မြန်မာ့ခရီးသွားလုပ်ငန်း",
+    "titleEn": "Myanmar's Tourism Industry",
+    "labels": [
+     "ဝင်ငွေနှင့် အလုပ်အကိုင်",
+     "ယိုစိမ့်မှု (Leakage)",
+     "ရေရှည်တည်တံ့မှု",
+     "Myanmar's Tourism Indus…"
+    ],
+    "values": [
+     44,
+     54,
+     71,
+     81
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-147",
@@ -5734,7 +7437,23 @@
     "explanationMm": "ပထမ ထုတ်လုပ်နိုင်စွမ်း တိုးနှုန်းသည် လုပ်ခတိုးနှုန်းထက် မြင့်လျှင် တစ်ယူနစ် လုပ်သားကုန်ကျစရိတ် ကျဆင်းသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မြန်မာ့အထည်ချုပ်လုပ်ငန်း",
+    "titleEn": "Myanmar's Garment Industry",
+    "labels": [
+     "လုပ်သားအင်အား အများသုံးသော လုပ်ငန…",
+     "ယှဉ်ပြိုင်နိုင်စွမ်း",
+     "စံနှုန်းများနှင့် တန်ဖိုးမြှင့်တင…",
+     "Myanmar's Garment Indus…"
+    ],
+    "values": [
+     38,
+     64,
+     41,
+     85
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-148",
@@ -5776,7 +7495,23 @@
     "explanationMm": "ပထမ ၁,၆၀၀ ÷ ၄,၀၀၀ = ၀.၄ = ၄၀% ဖြစ်သည်။ ကျန်ပမာဏသည် ကြိတ်ခွဲမှု၊ သယ်ယူပို့ဆောင်မှုနှင့် လက်လီရောင်းချမှုတို့အတွက် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ဆန်တန်ဖိုးကွင်းဆက်",
+    "titleEn": "The Rice Value Chain",
+    "labels": [
+     "လယ်သမားမှ စားသုံးသူအထိ အဆင့်ဆင့်",
+     "ဆုံးရှုံးမှုနှင့် အရည်အသွေး",
+     "မူဝါဒနှင့် ရင်းနှီးမြှုပ်နှံမှု",
+     "The Rice Value Chain"
+    ],
+    "values": [
+     67,
+     73,
+     40,
+     94
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-149",
@@ -5818,7 +7553,23 @@
     "explanationMm": "ပထမ လုပ်ထုံးလုပ်နည်းများ လွယ်ကူလာလျှင် ကုန်သည်များသည် တရားဝင်လမ်းကြောင်းကို သုံးစွဲလာကြပြီး အစိုးရလည်း အခွန်ဝင်ငွေ ပိုမိုရရှိသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "နယ်စပ်ကုန်သွယ်မှု",
+    "titleEn": "Border Trade",
+    "labels": [
+     "အဓိပ္ပာယ်",
+     "တရားဝင်နှင့် တရားမဝင် ကုန်သွယ်မှု",
+     "အခြေခံအဆောက်အအုံနှင့် ငွေပေးချေမှု",
+     "Border Trade"
+    ],
+    "values": [
+     47,
+     62,
+     60,
+     67
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-150",
@@ -5860,7 +7611,23 @@
     "explanationMm": "ပထမ အခွန်သက်သာခွင့်ကြောင့် ဆုံးရှုံးသော ဝင်ငွေသည် အလုပ်အကိုင်နှင့် ဆက်နွယ်မှု အကျိုးကျေးဇူးထက် များသွားနိုင်သောကြောင့် သေချာစွာ အကဲဖြတ်ရမည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "အထူးစီးပွားရေးဇုန်များ (SEZ)",
+    "titleEn": "Special Economic Zones",
+    "labels": [
+     "အဓိပ္ပာယ်",
+     "အကျိုးကျေးဇူးများ",
+     "ကုန်ကျစရိတ်နှင့် အန္တရာယ်",
+     "Special Economic Zones"
+    ],
+    "values": [
+     40,
+     57,
+     41,
+     81
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-151",
@@ -5902,7 +7669,20 @@
     "explanationMm": "ပထမ မျဉ်းကွေးအတွင်းအမှတ်သည် အရင်းအမြစ်များကို အပြည့်အဝ မသုံးရသေးကြောင်း ပြသည်။ အလုပ်လက်မဲ့မှု သို့မဟုတ် ဖြုန်းတီးမှု ရှိနေသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "PPC ဖတ်ခြင်း — ထိရောက်၊ မထိရောက်နှင့် မရောက်နိုင်သော အမှတ်မ…",
+    "titleEn": "Reading a PPC: Efficient, Inefficient and Unattainable Poin…",
+    "labels": [
+     "x",
+     "y",
+     "Reading a PPC: Efficient, I…",
+     "မျဉ်းကွေးပေါ်ရှိ အမှတ်"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-152",
@@ -5944,7 +7724,19 @@
     "explanationMm": "ပထမ အဝတ်သည် ၇၀ မှ ၄၀ သို့ ၃၀ ယူနစ် လျော့သွားသည်။ ထိုလျော့သွားမှုသည် ဆန်အပို ၁၀ တန်အတွက် အခွင့်အလမ်းကုန်ကျစရိတ် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "PPC ဇယားမှ အခွင့်အလမ်းကုန်ကျစရိတ် တွက်ချက်ခြင်း",
+    "titleEn": "Opportunity Cost Calculations from a PPC Table",
+    "labels": [
+     "Q",
+     "cost",
+     "Opportunity Cost Calculat…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-153",
@@ -5986,7 +7778,17 @@
     "explanationMm": "ပထမ မည်သူ့အတွက်ဆိုသော မေးခွန်းသည် ဝင်ငွေ ခွဲဝေမှုနှင့် ဆိုင်သည်။ ဝင်ငွေရှိသူကသာ ဈေးကွက်မှ ဝယ်ယူနိုင်သောကြောင့် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အခြေခံ စီးပွားရေးမေးခွန်းများ — ဘာကို၊ မည်သို့၊ မည်သူ့အတွက်",
+    "titleEn": "The Basic Economic Questions: What, How and For Whom",
+    "labels": [
+     "ဘာကို ထုတ်လုပ်မည်နည်း",
+     "မည်သို့ ထုတ်လုပ်မည်နည်း",
+     "မည်သူ့အတွက် ထုတ်လုပ်မည်နည်း",
+     "မေးခွန်း ၃ ခုလုံးသည် ရှားပါးမှုမှ ပေါ်လ…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-154",
@@ -6028,7 +7830,17 @@
     "explanationMm": "ပထမ အဆင့်တစ်ခုတည်းကို ထပ်တလဲလဲ လုပ်ရသောကြောင့် အလုပ်သည် ငြီးငွေ့စရာ ဖြစ်လာပြီး စိတ်ဓာတ်နှင့် အရည်အသွေး ကျဆင်းနိုင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အထူးပြုခြင်းနှင့် လုပ်ငန်းခွဲဝေမှု",
+    "titleEn": "Specialisation and the Division of Labour",
+    "labels": [
+     "လုပ်ငန်းခွဲဝေမှု ဆိုသည်မှာ",
+     "အကျိုးကျေးဇူးများ",
+     "အားနည်းချက်များ",
+     "အထူးပြုခြင်းက ထုတ်လုပ်နိုင်စွမ်း မြှင့်…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-155",
@@ -6070,7 +7882,17 @@
     "explanationMm": "ပထမ နစ်မြုပ်ကုန်ကျစရိတ်သည် မည်သို့ဆုံးဖြတ်သည်ဖြစ်စေ ပြန်မရနိုင်ပါ။ ထို့ကြောင့် အနာဂတ် အကျိုးနှင့် ကုန်ကျစရိတ်ကိုသာ ကြည့်ရသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နစ်မြုပ်ကုန်ကျစရိတ်နှင့် ကျိုးကြောင်းဆီလျော်သော ဆုံးဖြတ်ချက်",
+    "titleEn": "Sunk Costs and Rational Decision-Making",
+    "labels": [
+     "နစ်မြုပ်ကုန်ကျစရိတ် ဆိုသည်မှာ",
+     "နစ်မြုပ်ကုန်ကျစရိတ် ထောင်ချောက်",
+     "မှန်ကန်သော မေးခွန်း",
+     "နစ်မြုပ်ကုန်ကျစရိတ်ကို လျစ်လျူရှုရမည်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-156",
@@ -6112,7 +7934,16 @@
     "explanationMm": "ပထမ 'သင့်သည်' ဟူသော စကားလုံးပါသော ဖော်ပြချက်သည် တန်ဖိုးဆုံးဖြတ်ချက် ဖြစ်သည်။ ကျန်ဖော်ပြချက်များကို အချက်အလက်ဖြင့် စစ်ဆေးနိုင်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "အပြုသဘောနှင့် စံသတ်မှတ်ချက် စီးပွားရေးဖော်ပြချက်များ",
+    "titleEn": "Positive versus Normative Economic Statements",
+    "labels": [
+     "Positive",
+     "Normative Economic…",
+     "အပြုသဘော ဖော်ပြချက်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-157",
@@ -6154,7 +7985,20 @@
     "explanationMm": "ပထမ ceteris paribus သည် အခြားအချက်များ မပြောင်းဟု ယူဆခြင်း ဖြစ်သည်။ အကြောင်းရင်းတစ်ခု၏ သက်ရောက်မှုကိုသာ ခွဲခြားကြည့်နိုင်ရန် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ပုံကြမ်းကျွမ်းကျင်မှု — ဝင်ရိုး၊ မျဉ်းကွေးနှင့် အခြားအရာမျာ…",
+    "titleEn": "Diagram Skills: Axes, Curves and Ceteris Paribus",
+    "labels": [
+     "x",
+     "y",
+     "Diagram Skills: Axes, Curve…",
+     "ဝင်ရိုးနှင့် အမှတ်အသား"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-158",
@@ -6196,7 +8040,16 @@
     "explanationMm": "ပထမ 120 − 3P = 20 + 2P မှ 100 = 5P ဖြစ်ပြီး P = 20 ရသည်။ ပမာဏမှာ ၆၀ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ဝယ်လိုအားနှင့် ရောင်းလိုအား ညီမျှခြင်းများမှ ဟန်ချက်ညီမှု တ…",
+    "titleEn": "Equilibrium Calculations from Demand and Supply Equations",
+    "labels": [
+     "Equilibrium Calculations fr…",
+     "ညီမျှခြင်းချခြင်း",
+     "ပမာဏ ရှာခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-159",
@@ -6238,7 +8091,16 @@
     "explanationMm": "ပထမ CS = ½ × 30 × (40 − 25) = ½ × 30 × 15 = 225 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "မျဉ်းဖြောင့် ဝယ်လိုအားဖြင့် စားသုံးသူပိုလျှံတန်ဖိုး တွက်ချက…",
+    "titleEn": "Consumer Surplus Calculations with Linear Demand",
+    "labels": [
+     "Consumer Surplus Calculatio…",
+     "တြိဂံဧရိယာ",
+     "ဈေးပြောင်းလျှင် CS ပြောင်းခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-160",
@@ -6280,7 +8142,16 @@
     "explanationMm": "ပထမ DWL = ½ × အခွန် × ပမာဏလျော့ = ½ × 200 × 200 = 20,000 ဖြစ်သည်။ အခွန်ဝင်ငွေမှာ 200 × 800 = 160,000 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ထုတ်လုပ်သူပိုလျှံတန်ဖိုးနှင့် အသားတင် ဆုံးရှုံးမှု တွက်ချက်…",
+    "titleEn": "Producer Surplus and Deadweight Loss Calculations",
+    "labels": [
+     "Producer Surplus and Deadwe…",
+     "ထုတ်လုပ်သူပိုလျှံတန်ဖိုး",
+     "အသားတင် ဆုံးရှုံးမှု"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-161",
@@ -6322,7 +8193,16 @@
     "explanationMm": "ပထမ ရှားပါးမှုမှာ Qd − Qs = 800 − 500 = 300 ယူနစ် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ဈေးနှုန်းအမြင့်ဆုံး သတ်မှတ်ချက် — ရှားပါးမှုနှင့် မှောင်ခို…",
+    "titleEn": "Price Ceilings: Shortage and Black Market Analysis",
+    "labels": [
+     "Price Ceilings: Shortage an…",
+     "အမြင့်ဆုံးဈေး သတ်မှတ်ခြင်း",
+     "ခွဲတမ်းချခြင်းနှင့် တန်းစီခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-162",
@@ -6364,7 +8244,16 @@
     "explanationMm": "ပထမ ပိုလျှံမှုမှာ Qs − Qd = 900 − 600 = 300 ယူနစ် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ဈေးနှုန်းအနိမ့်ဆုံး သတ်မှတ်ချက်နှင့် ပိုလျှံပစ္စည်း စီမံခြင…",
+    "titleEn": "Price Floors and Surplus Disposal",
+    "labels": [
+     "Price Floors and Surplus Di…",
+     "အနိမ့်ဆုံးဈေး သတ်မှတ်ခြင်း",
+     "အစိုးရ ဝယ်ယူခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-163",
@@ -6406,7 +8295,16 @@
     "explanationMm": "ပထမ အခွန်ဝင်ငွေမှာ 200 × 800 = 160,000 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ပုံကြမ်းပေါ်တွင် အခွန်ဝင်ငွေနှင့် ဖူလုံမှု ဆုံးရှုံးမှု တို…",
+    "titleEn": "Measuring Tax Revenue and Welfare Loss on a Diagram",
+    "labels": [
+     "Measuring Tax Revenue and W…",
+     "အခွန်ဝင်ငွေ စတုဂံ",
+     "ဝန်ထုပ် ခွဲဝေမှု"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-164",
@@ -6448,7 +8346,16 @@
     "explanationMm": "ပထမ အစိုးရ ကုန်ကျစရိတ်မှာ 100 × 1,200 = 120,000 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ထောက်ပံ့ငွေ ပုံကြမ်း — အစိုးရ ကုန်ကျစရိတ်နှင့် ဖူလုံမှု သက်…",
+    "titleEn": "Subsidy Diagram: Cost to Government and Welfare Effects",
+    "labels": [
+     "Subsidy Diagram: Cost to Go…",
+     "ထောက်ပံ့ငွေ၏ သက်ရောက်မှု",
+     "အစိုးရ ကုန်ကျစရိတ်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-165",
@@ -6490,7 +8397,16 @@
     "explanationMm": "ပထမ အမဲသားနှင့် သားရေသည် ထုတ်လုပ်မှု လုပ်ငန်းစဉ်တစ်ခုတည်းမှ အတူထွက်လာသောကြောင့် joint supply ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ပူးတွဲရောင်းလိုအားနှင့် ယှဉ်ပြိုင်ရောင်းလိုအား",
+    "titleEn": "Joint Supply and Competitive Supply",
+    "labels": [
+     "Joint Supply and Competitiv…",
+     "ပူးတွဲရောင်းလိုအား",
+     "ယှဉ်ပြိုင်ရောင်းလိုအား"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-166",
@@ -6532,7 +8448,16 @@
     "explanationMm": "ပထမ ကောက်ချက်တွင် အခြေအနေများပေါ် အခြေခံ၍ ဆုံးဖြတ်ချက် ချရသည်။ ပြန်လည်ဖော်ပြရုံဖြင့် အကဲဖြတ်အမှတ် မရပါ။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "စာစီစာကုံး နည်းလမ်း — ဈေးထိန်းချုပ်မှုကို အကဲဖြတ်ခြင်း",
+    "titleEn": "Essay Technique: Evaluating a Price Control",
+    "labels": [
+     "Essay Technique: Evaluating…",
+     "ဖွဲ့စည်းပုံ",
+     "အခြေအနေပေါ် မူတည်ခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-167",
@@ -6574,7 +8499,16 @@
     "explanationMm": "ပထမ PED = −20 ÷ 20 = −1 ဖြစ်ပြီး unit elastic ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "PED တွက်ချက်ခြင်း လေ့ကျင့်ခန်း — ရာခိုင်နှုန်း ပြောင်းလဲမှု…",
+    "titleEn": "PED Calculation Practice: Percentage Change Method",
+    "labels": [
+     "PED Calculation Practice: P…",
+     "ပုံသေနည်း",
+     "အဓိပ္ပာယ် ဖွင့်ဆိုခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-168",
@@ -6616,7 +8550,16 @@
     "explanationMm": "ပထမ %ΔQ = −20÷90 = −22.2%၊ %ΔP = 2÷11 = 18.2% ဖြစ်ပြီး PED ≈ −1.22 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "Arc Elasticity နှင့် အလယ်မှတ် ပုံသေနည်း",
+    "titleEn": "Arc Elasticity and the Midpoint Formula",
+    "labels": [
+     "Arc Elasticity and the Midp…",
+     "ပြဿနာ",
+     "တွက်ချက်ပုံ"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-169",
@@ -6658,7 +8601,16 @@
     "explanationMm": "ပထမ ဈေးမြင့်သော အပိုင်းတွင် ပမာဏ ရာခိုင်နှုန်း ပြောင်းလဲမှုသည် ဈေးရာခိုင်နှုန်း ပြောင်းလဲမှုထက် ကြီးသောကြောင့် PED အကြီးဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "မျဉ်းဖြောင့် ဝယ်လိုအား မျဉ်းကွေးတစ်လျှောက် PED ပြောင်းလဲခြင…",
+    "titleEn": "PED along a Straight-Line Demand Curve",
+    "labels": [
+     "PED along a Straight-Line D…",
+     "လျှောစောက် မပြောင်းသော်လည်း PED ပ…",
+     "အလယ်မှတ်တွင် unit elastic"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-170",
@@ -6700,7 +8652,16 @@
     "explanationMm": "ပထမ YED = −5 ÷ 10 = −0.5 ဖြစ်သည်။ ဝင်ငွေ တိုးသောအခါ ဝယ်လိုအား ကျသောကြောင့် inferior good ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ဝင်ငွေ ကျုံ့ဆန့်မှု — သာမန်၊ နိမ့်ကျနှင့် ဇိမ်ခံပစ္စည်း ခွဲ…",
+    "titleEn": "Income Elasticity: Normal, Inferior and Luxury Goods",
+    "labels": [
+     "Income Elasticity: Normal,…",
+     "ပုံသေနည်း",
+     "ခွဲခြားပုံ"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-171",
@@ -6742,7 +8703,16 @@
     "explanationMm": "ပထမ XED = +6 ÷ 10 = +0.6 ဖြစ်သည်။ လက္ခဏာ အပေါင်းဖြစ်သောကြောင့် အစားထိုးပစ္စည်းများ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ဖြတ်ကျော် ကျုံ့ဆန့်မှု — အစားထိုးနှင့် တွဲဖက်ပစ္စည်းများ လက…",
+    "titleEn": "Cross Elasticity: Substitutes and Complements in Practice",
+    "labels": [
+     "Cross Elasticity: Substitut…",
+     "ပုံသေနည်း",
+     "အစားထိုးနှင့် တွဲဖက်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-172",
@@ -6784,7 +8754,16 @@
     "explanationMm": "ပထမ PES = 5 ÷ 20 = 0.25 ဖြစ်ပြီး ၁ ထက် ငယ်သောကြောင့် inelastic ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "PES တွက်ချက်ခြင်းနှင့် အချိန်ကာလ",
+    "titleEn": "PES Calculation and the Time Period",
+    "labels": [
+     "PES Calculation and the Tim…",
+     "ပုံသေနည်း",
+     "အချိန်ကာလ၏ သက်ရောက်မှု"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-173",
@@ -6826,7 +8805,16 @@
     "explanationMm": "ပထမ ဈေး ၁၀% တက်သောအခါ ပမာဏ ၅% သာ ကျသောကြောင့် စုစုပေါင်း ဝင်ငွေ တိုးလာသည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ကျုံ့ဆန့်မှုနှင့် လုပ်ငန်းများ၏ ဈေးနှုန်း ဆုံးဖြတ်ချက်",
+    "titleEn": "Elasticity and Pricing Decisions for Firms",
+    "labels": [
+     "Elasticity and Pricing Deci…",
+     "Inelastic ဝယ်လိုအား",
+     "Elastic ဝယ်လိုအား"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-174",
@@ -6868,7 +8856,16 @@
     "explanationMm": "ပထမ PED ငယ်လျှင် ဈေးတက်သော်လည်း ပမာဏ အနည်းငယ်သာ ကျသောကြောင့် အခွန်ဝင်ငွေ များစွာ ရသည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "စာစီစာကုံး အကဲဖြတ်ခြင်း — Elasticity အရွယ်အစား အရေးကြီးပုံ",
+    "titleEn": "Elasticity in Essay Evaluation: When Size Matters",
+    "labels": [
+     "Elasticity in Essay Evaluat…",
+     "အခွန် မူဝါဒတွင်",
+     "တားမြစ်မူဝါဒတွင်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-175",
@@ -6910,7 +8907,19 @@
     "explanationMm": "ပထမ MP = 36 − 24 = 12 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "စုစုပေါင်း၊ ပျမ်းမျှနှင့် အနားသတ် ထုတ်လုပ်မှု တွက်ချက်ခြင်း",
+    "titleEn": "Calculating Total, Average and Marginal Product",
+    "labels": [
+     "Q",
+     "cost",
+     "AP = TP ÷ လုပ်သားအရေအတွက်"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-176",
@@ -6952,7 +8961,19 @@
     "explanationMm": "ပထမ TC = 600 + 400 = 1,000 ဖြစ်ပြီး ATC = 1,000 ÷ 100 = 10 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ကုန်ကျစရိတ် တွက်ချက်ခြင်း — AFC၊ AVC၊ ATC နှင့် MC ဇယား",
+    "titleEn": "Cost Calculations: AFC, AVC, ATC and MC Tables",
+    "labels": [
+     "Q",
+     "cost",
+     "ATC = AFC + AVC"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-177",
@@ -6994,7 +9015,19 @@
     "explanationMm": "ပထမ MC သည် AC အောက်တွင်ရှိစဉ် AC ကျဆင်းပြီး အထက်ရောက်လျှင် AC တက်သောကြောင့် ဖြတ်မှတ်သည် AC အနိမ့်ဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အနားသတ်နှင့် ပျမ်းမျှ ကုန်ကျစရိတ် ဆက်နွယ်ချက်",
+    "titleEn": "The Relationship Between Marginal and Average Cost",
+    "labels": [
+     "Q",
+     "cost",
+     "The Relationship Between…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-178",
@@ -7036,7 +9069,19 @@
     "explanationMm": "ပထမ ရေရှည်တွင် အရင်းအမြစ်အားလုံး ပြောင်းနိုင်သောကြောင့် LRAC သည် ထုတ်လုပ်မှုတိုင်းအတွက် အနိမ့်ဆုံး ကုန်ကျစရိတ်ကို ပြသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ရေရှည် ပျမ်းမျှ ကုန်ကျစရိတ်နှင့် စက်ရုံအရွယ်အစား ရွေးချယ်ခြ…",
+    "titleEn": "Long-Run Average Cost and Plant Size Choice",
+    "labels": [
+     "Q",
+     "cost",
+     "Long-Run Average Cost and…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-179",
@@ -7078,7 +9123,20 @@
     "explanationMm": "ပထမ အမြောက်အမြား ဝယ်ယူခြင်းကြောင့် တစ်ယူနစ် ကုန်ကျစရိတ် ကျဆင်းခြင်းသည် purchasing economy ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အတွင်းပိုင်း အတိုင်းအတာ စီးပွားရေး အားသာချက် အရင်းအမြစ်များ",
+    "titleEn": "Sources of Internal Economies of Scale",
+    "labels": [
+     "x",
+     "y",
+     "Sources of Internal Economi…",
+     "နည်းပညာနှင့် စီမံခန့်ခွဲမှု"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-180",
@@ -7120,7 +9178,19 @@
     "explanationMm": "ပထမ တစ်ယူနစ် ပံ့ပိုးမှုမှာ 5,000 − 3,000 = 2,000 ဖြစ်ပြီး အရင်းကျေပမာဏမှာ 1,200,000 ÷ 2,000 = 600 ယူနစ် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အရင်းကျေ တွက်ချက်ခြင်းနှင့် လုံခြုံမှု အတိုင်းအတာ",
+    "titleEn": "Break-even Calculations and Margin of Safety",
+    "labels": [
+     "Q",
+     "cost",
+     "Break-even Calculations a…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-181",
@@ -7162,7 +9232,20 @@
     "explanationMm": "ပထမ ပံ့ပိုးမှုမှာ 5,000 − 3,000 = 2,000 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "တစ်ယူနစ် ပံ့ပိုးမှုနှင့် အထူးအော်ဒါများ",
+    "titleEn": "Contribution per Unit and Special Orders",
+    "labels": [
+     "x",
+     "y",
+     "Contribution per Unit and S…",
+     "ပံ့ပိုးမှု ဆိုသည်မှာ"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-182",
@@ -7204,7 +9287,20 @@
     "explanationMm": "ပထမ P = MC ဖြစ်သောအခါ စားသုံးသူ၏ အနားသတ် အကျိုးနှင့် ထုတ်လုပ်မှု အနားသတ် ကုန်ကျစရိတ် တူညီပြီး ခွဲဝေမှု ထိရောက်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ထုတ်လုပ်မှု ထိရောက်မှုနှင့် ခွဲဝေမှု ထိရောက်မှု",
+    "titleEn": "Productive Efficiency and Allocative Efficiency",
+    "labels": [
+     "x",
+     "y",
+     "P = MC",
+     "ထုတ်လုပ်မှု ထိရောက်မှု"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-183",
@@ -7246,7 +9342,16 @@
     "explanationMm": "ပထမ အမြတ်မှာ (50 − 40) × 100 = 1,000 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ပြည့်စုံသော ယှဉ်ပြိုင်မှု ပုံကြမ်း — ပုံမှန်ထက်ပိုအမြတ်နှင့…",
+    "titleEn": "Perfect Competition Diagram: Supernormal Profit and Loss",
+    "labels": [
+     "Perfect Competition Diagram…",
+     "ဈေးလက်ခံသူ",
+     "ပုံမှန်ထက်ပိုအမြတ်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-184",
@@ -7288,7 +9393,16 @@
     "explanationMm": "ပထမ လက်ဝါးကြီးအုပ်လုပ်ငန်းသည် MR = MC ပမာဏကို ရွေးပြီး demand curve မှ ဈေးကို ယူသောကြောင့် P > MC ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "လက်ဝါးကြီးအုပ် ပုံကြမ်း — အသားတင် ဆုံးရှုံးမှုနှင့် X-မထိရေ…",
+    "titleEn": "Monopoly Diagram: Deadweight Loss and X-Inefficiency",
+    "labels": [
+     "Monopoly Diagram: Deadweigh…",
+     "ဈေးနှင့် ထုတ်လုပ်မှု",
+     "အသားတင် ဆုံးရှုံးမှု"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-185",
@@ -7330,7 +9444,16 @@
     "explanationMm": "ပထမ ATC ကျဆင်းနေသောအခါ MC သည် ATC အောက်တွင် ရှိသောကြောင့် P = MC ဈေးသည် ကုန်ကျစရိတ်ကို မကာမိပါ။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "သဘာဝ လက်ဝါးကြီးအုပ်နှင့် ပျမ်းမျှကုန်ကျစရိတ်ဈေး သတ်မှတ်ခြင်း",
+    "titleEn": "Natural Monopoly and Average-Cost Pricing",
+    "labels": [
+     "Natural Monopoly and Averag…",
+     "သဘာဝ လက်ဝါးကြီးအုပ်",
+     "MC ဈေးသတ်မှတ်မှု ပြဿနာ"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-186",
@@ -7372,7 +9495,16 @@
     "explanationMm": "ပထမ ဈေးတင်လျှင်လည်း ဆုံးရှုံး၊ လျှော့လျှင်လည်း အကျိုးနည်းသောကြောင့် လုပ်ငန်းများသည် ဈေးကို မပြောင်းဘဲ ထားကြသည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "အိုလီဂိုပိုလီ — ကွေးနေသော ဝယ်လိုအား မျဉ်းကွေး",
+    "titleEn": "Oligopoly: Kinked Demand Curve",
+    "labels": [
+     "Oligopoly: Kinked Demand Cu…",
+     "ယူဆချက်",
+     "ကွေးနေသော မျဉ်းကွေး"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-187",
@@ -7414,7 +9546,17 @@
     "explanationMm": "ပထမ ကြော်ငြာနှင့် အရည်အသွေးတို့သည် ဈေးမဟုတ်သော ယှဉ်ပြိုင်မှု ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဈေးမဟုတ်သော ယှဉ်ပြိုင်မှုနှင့် ကြော်ငြာခြင်း",
+    "titleEn": "Non-Price Competition and Advertising",
+    "labels": [
+     "ဈေးမဟုတ်သော ယှဉ်ပြိုင်မှု",
+     "ကြော်ငြာ၏ အကျိုး",
+     "ကြော်ငြာ၏ ဆိုးကျိုး",
+     "ကြော်ငြာ၊ အရည်အသွေး၊ ဝန်ဆောင်မှုဖြင့် ယ…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-188",
@@ -7456,7 +9598,16 @@
     "explanationMm": "ပထမ ဖောက်သည်အုပ်စုအလိုက် ဈေးကွဲပြားစွာ ကောက်ခြင်းသည် တတိယအဆင့် ဈေးခွဲခြားခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ပထမ၊ ဒုတိယနှင့် တတိယအဆင့် ဈေးနှုန်း ခွဲခြားသတ်မှတ်ခြင်း",
+    "titleEn": "First, Second and Third Degree Price Discrimination",
+    "labels": [
+     "First, Second and Third Deg…",
+     "တတိယအဆင့်",
+     "ဒုတိယအဆင့်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-189",
@@ -7498,7 +9649,17 @@
     "explanationMm": "ပထမ ရှိပြီးသားလုပ်ငန်းက ပြိုင်ဘက်အသစ် တားဆီးရန် ဈေးနိမ့်စွာ ထားခြင်းသည် ဗျူဟာမြောက် အတားအဆီး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဝင်ရောက်မှု အတားအဆီးများ — ဖွဲ့စည်းပုံနှင့် ဗျူဟာမြောက်",
+    "titleEn": "Barriers to Entry: Structural and Strategic",
+    "labels": [
+     "ဖွဲ့စည်းပုံ အတားအဆီး",
+     "ဗျူဟာမြောက် အတားအဆီး",
+     "အကဲဖြတ်ခြင်း",
+     "မူပိုင်ခွင့်နှင့် အတိုင်းအတာသည် ဖွဲ့စည်…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-190",
@@ -7540,7 +9701,16 @@
     "explanationMm": "ပထမ လူမှုအကျိုးနှင့် လူမှုကုန်ကျစရိတ် တူညီသောအမှတ်သည် လူမှုအကောင်းဆုံး ပမာဏ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ဈေးကွက် ပျက်ကွက်မှု ပုံကြမ်း — MSB၊ MPB၊ MSC နှင့် MPC",
+    "titleEn": "Drawing Market Failure: MSB, MPB, MSC and MPC",
+    "labels": [
+     "Drawing Market Failure: MSB…",
+     "အဓိပ္ပာယ်များ",
+     "အနုတ်လက္ခဏာ ပြင်ပသက်ရောက်မှု"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-191",
@@ -7582,7 +9752,16 @@
     "explanationMm": "ပထမ လမ်းမီးကို ငွေမပေးသူကိုလည်း ဖယ်ထုတ်၍ မရဘဲ တစ်ဦးသုံးခြင်းက အခြားသူကို မလျှော့ချပါ။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "အများပြည်သူပစ္စည်း — အခမဲ့စီးနင်းမှု ပြဿနာနှင့် ပံ့ပိုးမှု",
+    "titleEn": "Public Goods: Free-Rider Problem and Provision",
+    "labels": [
+     "Public Goods: Free-Rider Pr…",
+     "လက္ခဏာနှစ်ခု",
+     "အခမဲ့စီးနင်းမှု ပြဿနာ"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-192",
@@ -7624,7 +9803,16 @@
     "explanationMm": "ပထမ လုပ်ငန်းတစ်ခုတည်းကသာ အသက်သာဆုံး ထုတ်လုပ်နိုင်သောကြောင့် ခွဲပစ်ခြင်းထက် ဈေးထိန်းချုပ်ခြင်းက ပိုသင့်လျော်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "ထိန်းချုပ်ခြင်းနှင့် ယှဉ်ပြိုင်မှု မူဝါဒ အကဲဖြတ်ခြင်း",
+    "titleEn": "Regulation versus Competition Policy Evaluation",
+    "labels": [
+     "Regulation",
+     "Competition Policy…",
+     "ယှဉ်ပြိုင်မှု မူဝါဒ"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-193",
@@ -7666,7 +9854,16 @@
     "explanationMm": "ပထမ တန်ဖိုးထည့်သွင်းမှုများမှာ 100 + 50 + 100 = 250 ဖြစ်ပြီး နောက်ဆုံးပစ္စည်းဈေးနှင့် တူညီသည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "GDP တွက်ချက်ခြင်း — ဝင်ငွေနည်းနှင့် ထုတ်လုပ်မှုနည်း နှိုင်း…",
+    "titleEn": "GDP Calculation: Income and Output Methods Compared",
+    "labels": [
+     "GDP Calculation: In…",
+     "Output Methods Comp…",
+     "ထုတ်လုပ်မှုနည်း"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-194",
@@ -7708,7 +9905,23 @@
     "explanationMm": "ပထမ အမှန်တကယ် တိုးတက်မှုမှာ 12 − 7 = 5% ဖြစ်ပြီး တစ်ဦးချင်းအတွက် 5 − 2 = 3% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "တစ်ဦးချင်း အမှန်တကယ် GDP နှင့် တိုးတက်မှုနှုန်း တွက်ချက်ခြင…",
+    "titleEn": "Real GDP per Capita and Growth Rate Calculations",
+    "labels": [
+     "အမှန်တကယ် တိုးတက်မှု",
+     "တစ်ဦးချင်း တွက်ချက်ခြင်း",
+     "အဓိပ္ပာယ်",
+     "Real GDP per Capita and…"
+    ],
+    "values": [
+     72,
+     51,
+     62,
+     59
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-195",
@@ -7750,7 +9963,23 @@
     "explanationMm": "ပထမ deflator = 1,200 ÷ 1,000 × 100 = 120 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "GDP Deflator နှင့် ဈေးနှုန်း ညွှန်းကိန်း တွက်ချက်ခြင်း",
+    "titleEn": "The GDP Deflator and Price Index Calculations",
+    "labels": [
+     "Deflator ပုံသေနည်း",
+     "ဖောင်းပွမှုနှုန်း ရှာခြင်း",
+     "CPI နှင့် ကွာခြားချက်",
+     "The GDP Deflator and Pr…"
+    ],
+    "values": [
+     38,
+     69,
+     30,
+     90
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-196",
@@ -7792,7 +10021,20 @@
     "explanationMm": "ပထမ C = 100 + 800 = 900 ဖြစ်ပြီး စုဆောင်းမှုမှာ 1,000 − 900 = 100 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "စားသုံးမှု လုပ်ဆောင်ချက်နှင့် စုဆောင်းမှု လုပ်ဆောင်ချက်",
+    "titleEn": "The Consumption Function and Saving Function",
+    "labels": [
+     "x",
+     "y",
+     "C = a + bY",
+     "စားသုံးမှု လုပ်ဆောင်ချက်"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-197",
@@ -7834,7 +10076,20 @@
     "explanationMm": "ပထမ မြှောက်ကိန်း = 1 ÷ (1 − 0.8 + 0.1 + 0.1) = 1 ÷ 0.4 = 2.5 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ယိုစိမ့်မှုများဖြင့် မြှောက်ကိန်း တွက်ချက်ခြင်း",
+    "titleEn": "Multiplier Calculations with Leakages",
+    "labels": [
+     "x",
+     "y",
+     "Multiplier Calculations wit…",
+     "ယိုစိမ့်မှုများ"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-198",
@@ -7876,7 +10131,23 @@
     "explanationMm": "ပထမ စားသုံးမှု ကျဆင်းသောအခါ ဝင်ငွေ ကျဆင်းပြီး စုစုပေါင်း စုဆောင်းမှုပင် မတိုးလာနိုင်ပါ။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ချွေတာမှု ဝိရောဓိနှင့် ငွေကြေးကျုံ့မှု ကွာဟချက်",
+    "titleEn": "The Paradox of Thrift and the Deflationary Gap",
+    "labels": [
+     "ချွေတာမှု ဝိရောဓိ",
+     "ငွေကြေးကျုံ့မှု ကွာဟချက်",
+     "မူဝါဒ တုံ့ပြန်မှု",
+     "The Paradox of Thrift a…"
+    ],
+    "values": [
+     49,
+     87,
+     39,
+     66
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-199",
@@ -7918,7 +10189,23 @@
     "explanationMm": "ပထမ အမှန်တကယ် GDP သည် အလားအလာထက် ကျော်လွန်နေသောအခါ ဖောင်းပွမှု ဖိအား ဖြစ်ပေါ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ထုတ်လုပ်မှု ကွာဟချက်များ — ဖောင်းပွမှုနှင့် ငွေကြေးကျုံ့မှု…",
+    "titleEn": "Output Gaps: Inflationary and Deflationary Gaps",
+    "labels": [
+     "အပေါင်း ထုတ်လုပ်မှု ကွာဟချက်",
+     "အနုတ် ထုတ်လုပ်မှု ကွာဟချက်",
+     "တိုင်းတာခက်ခဲမှု",
+     "Output Gaps: Inflationa…"
+    ],
+    "values": [
+     50,
+     77,
+     44,
+     87
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-200",
@@ -7960,7 +10247,19 @@
     "explanationMm": "ပထမ မျှော်လင့်ထားသော အမြတ်နှုန်း ၁၅% သည် အတိုးနှုန်း ၁၀% ထက် မြင့်သောကြောင့် ရင်းနှီးမြှုပ်နှံသင့်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ရင်းနှီးမြှုပ်နှံမှု ဆုံးဖြတ်ချက်အချက်များနှင့် အရင်းအနှီး၏…",
+    "titleEn": "Investment Determinants and the Marginal Efficiency of Capi…",
+    "labels": [
+     "Q",
+     "cost",
+     "Investment Determinants a…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-201",
@@ -8002,7 +10301,20 @@
     "explanationMm": "ပထမ မြှောက်ကိန်းမှာ 1 ÷ 0.10 = 10 ဖြစ်ပြီး စုစုပေါင်း အပ်ငွေမှာ 1,000 × 10 = 10,000 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ငွေမြှောက်ကိန်းနှင့် ချေးငွေ ဖန်တီးမှု တွက်ချက်ခြင်း",
+    "titleEn": "The Money Multiplier and Credit Creation Calculations",
+    "labels": [
+     "x",
+     "y",
+     "The Money Multiplier and Cr…",
+     "အရန်ငွေ အချိုး"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-202",
@@ -8044,7 +10356,16 @@
     "explanationMm": "ပထမ အတိုးနှုန်း မြင့်လျှင် ငွေကိုင်ဆောင်ခြင်းကြောင့် စွန့်လွှတ်ရသော အတိုး များသောကြောင့် ငွေဝယ်လိုအား ကျဆင်းသည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ငွေဖြစ်လွယ်မှု နှစ်သက်မှုနှင့် ငွေဝယ်လိုအား",
+    "titleEn": "Liquidity Preference and the Demand for Money",
+    "labels": [
+     "Liquidity Preference and th…",
+     "ငွေကိုင်ဆောင်ရသော အကြောင်းရင်းများ",
+     "အတိုးနှုန်းနှင့် ငွေဝယ်လိုအား"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-203",
@@ -8086,7 +10407,19 @@
     "explanationMm": "ပထမ ငွေရောင်းလိုအား ညာဘက်သို့ ရွေ့သောအခါ ဟန်ချက်ညီ အတိုးနှုန်း ကျဆင်းသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ငွေဈေးကွက်တွင် အတိုးနှုန်း သတ်မှတ်ခြင်း",
+    "titleEn": "Interest Rate Determination in the Money Market",
+    "labels": [
+     "time",
+     "rate",
+     "Interest Rate Determinati…"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-204",
@@ -8128,7 +10461,19 @@
     "explanationMm": "ပထမ အထွက်နှုန်းမှာ 100 ÷ 1,250 × 100 = 8% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ငွေချေးစာချုပ် ဈေးနှုန်းနှင့် အတိုးနှုန်း — ပြောင်းပြန် ဆက်…",
+    "titleEn": "Bond Prices and Interest Rates: Inverse Relationship",
+    "labels": [
+     "time",
+     "rate",
+     "Bond Prices and Interest…"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-205",
@@ -8170,7 +10515,17 @@
     "explanationMm": "ပထမ အရင်းအနှီးမှာ ပိုင်ဆိုင်မှုမှ တာဝန် နုတ်ထားခြင်း ဖြစ်ပြီး 1,000 − 900 = 100 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဘဏ် လက်ကျန်ရှင်းတမ်း၊ အရန်ငွေနှင့် ငွေဖြစ်လွယ်မှု အချိုး",
+    "titleEn": "Bank Balance Sheets, Reserves and Liquidity Ratios",
+    "labels": [
+     "ပိုင်ဆိုင်မှုနှင့် တာဝန်",
+     "ငွေဖြစ်လွယ်မှုနှင့် အမြတ် အပေးအယူ",
+     "အရင်းအနှီး လုံလောက်မှု",
+     "ပိုင်ဆိုင်မှု = တာဝန် + အရင်းအနှီး"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-206",
@@ -8212,7 +10567,17 @@
     "explanationMm": "ပထမ ဗဟိုဘဏ်သည် အရင်းအနှီး လုံလောက်သော်လည်း ငွေသား ယာယီ လိုအပ်သော ဘဏ်များကို ချေးပေးသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဘဏ္ဍာရေး တည်ငြိမ်မှုနှင့် နောက်ဆုံး အားကိုးရာ ချေးပေးသူ",
+    "titleEn": "Financial Stability and Lender of Last Resort",
+    "labels": [
+     "ဘဏ်ပြေးမှု",
+     "နောက်ဆုံး အားကိုးရာ ချေးပေးသူ",
+     "ကိုယ်ကျင့်အန္တရာယ်",
+     "ဘဏ်ပြေးမှုသည် ကောင်းသောဘဏ်ကိုပင် ပြိုလဲ…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-207",
@@ -8254,7 +10619,17 @@
     "explanationMm": "ပထမ ကိုယ်စားလှယ်များသည် ငွေသားနှင့် မိုဘိုင်းငွေအကြား လဲလှယ်ပေးသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မိုဘိုင်းငွေနှင့် ကိုယ်စားလှယ် ကွန်ရက် — ငွေသွင်း ငွေထုတ်",
+    "titleEn": "Mobile Money, Agents and Cash-in Cash-out",
+    "labels": [
+     "မိုဘိုင်းငွေ ဆိုသည်မှာ",
+     "ကိုယ်စားလှယ် ကွန်ရက်",
+     "အကျိုးနှင့် အန္တရာယ်",
+     "ဘဏ်အကောင့်မရှိသူများကို ဝန်ဆောင်မှု ပေး…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-208",
@@ -8296,7 +10671,23 @@
     "explanationMm": "ပထမ 0.6 × 10 + 0.4 × 5 = 6 + 2 = 8% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "pie-chart"
+   "diagram": {
+    "type": "pie-chart",
+    "titleMm": "CPI ခြင်းတောင်း တွက်ချက်ခြင်းနှင့် အလေးချိန် သတ်မှတ်ခြင်း",
+    "titleEn": "CPI Basket Calculations and Weighting",
+    "labels": [
+     "အလေးချိန် ဆိုသည်မှာ",
+     "တွက်ချက်ပုံ",
+     "ကန့်သတ်ချက်များ",
+     "CPI Basket Calculations…"
+    ],
+    "values": [
+     57,
+     47,
+     38,
+     58
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-209",
@@ -8338,7 +10729,16 @@
     "explanationMm": "ပထမ core inflation သည် အတက်အကျများသော အစားအစာနှင့် စွမ်းအင်ဈေးများကို ဖယ်ထုတ်၍ တွက်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "အခြေခံ ဖောင်းပွမှုနှင့် ခေါင်းစဉ် ဖောင်းပွမှု",
+    "titleEn": "Core Inflation versus Headline Inflation",
+    "labels": [
+     "Core Inflation",
+     "Headline Inflation",
+     "ခေါင်းစဉ် ဖောင်းပွမှု"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-210",
@@ -8380,7 +10780,23 @@
     "explanationMm": "ပထမ (132 − 120) ÷ 120 × 100 = 10% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ဖောင်းပွမှုနှုန်း တွက်ချက်ခြင်းနှင့် ညွှန်းကိန်းများ",
+    "titleEn": "Inflation Rate Calculations and Index Numbers",
+    "labels": [
+     "ညွှန်းကိန်းမှ နှုန်း ရှာခြင်း",
+     "အခြေခံနှစ်",
+     "လစဉ်နှင့် နှစ်စဉ် နှုန်း",
+     "Inflation Rate Calculat…"
+    ],
+    "values": [
+     53,
+     45,
+     77,
+     55
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-211",
@@ -8422,7 +10838,23 @@
     "explanationMm": "ပထမ လုပ်သားအင်အားမှာ ၁၉ သန်း ဖြစ်ပြီး နှုန်းမှာ 1 ÷ 19 × 100 ≈ 5.3% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "အလုပ်လက်မဲ့နှုန်းနှင့် လုပ်သားအင်အား ပါဝင်မှုနှုန်း တွက်ချက…",
+    "titleEn": "Unemployment Rate and Labour Force Participation Calculatio…",
+    "labels": [
+     "အလုပ်လက်မဲ့နှုန်း",
+     "ပါဝင်မှုနှုန်း",
+     "တိုင်းတာမှု ပြဿနာ",
+     "Unemployment Rate and L…"
+    ],
+    "values": [
+     40,
+     45,
+     46,
+     91
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-212",
@@ -8464,7 +10896,23 @@
     "explanationMm": "ပထမ ကျွမ်းကျင်မှု မကိုက်ညီခြင်းသည် ဖွဲ့စည်းပုံ အလုပ်လက်မဲ့မှု၏ အကြောင်းရင်း ဖြစ်သောကြောင့် သင်တန်းဖြင့် ဖြေရှင်းရသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "အလုပ်လက်မဲ့မှု အမျိုးအစားအလိုက် မူဝါဒ တုံ့ပြန်မှုများ",
+    "titleEn": "Policies to Reduce Each Type of Unemployment",
+    "labels": [
+     "ပွတ်တိုက်မှု အလုပ်လက်မဲ့မှု",
+     "ဖွဲ့စည်းပုံ အလုပ်လက်မဲ့မှု",
+     "စက်ဝန်း အလုပ်လက်မဲ့မှု",
+     "Policies to Reduce Each…"
+    ],
+    "values": [
+     65,
+     87,
+     76,
+     78
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-213",
@@ -8506,7 +10954,20 @@
     "explanationMm": "ပထမ ရေရှည်တွင် အလုပ်လက်မဲ့မှုသည် သဘာဝနှုန်းသို့ ပြန်ရောက်သောကြောင့် မျဉ်းကွေးသည် ဒေါင်လိုက် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ရေရှည် Phillips မျဉ်းကွေးနှင့် မျှော်လင့်ချက်များ",
+    "titleEn": "The Long-Run Phillips Curve and Expectations",
+    "labels": [
+     "x",
+     "y",
+     "The Long-Run Phillips Curve…",
+     "ရေတို အပေးအယူ"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-214",
@@ -8548,7 +11009,23 @@
     "explanationMm": "ပထမ ချေးယူသူများသည် တန်ဖိုးကျဆင်းသွားသော ငွေဖြင့် ကြွေး ပြန်ဆပ်ရသောကြောင့် အကျိုးရသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ဖောင်းပွမှု ကုန်ကျစရိတ်များကို အကဲဖြတ်ခြင်း",
+    "titleEn": "Evaluating the Costs of Inflation for an Economy",
+    "labels": [
+     "ဝယ်ယူနိုင်စွမ်း ကျဆင်းခြင်း",
+     "မသေချာမှုနှင့် ရင်းနှီးမြှုပ်နှံမ…",
+     "အကဲဖြတ်ချက်",
+     "Evaluating the Costs of…"
+    ],
+    "values": [
+     60,
+     87,
+     48,
+     91
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-215",
@@ -8590,7 +11067,17 @@
     "explanationMm": "ပထမ အခွန်မှာ 10 + 20 = 30 ဖြစ်ပြီး ပျမ်းမျှနှုန်းမှာ ၁၅% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အချိုးကျ၊ တိုးတက်သောနှင့် ဆုတ်ယုတ်သော အခွန် တွက်ချက်ခြင်း",
+    "titleEn": "Proportional, Progressive and Regressive Tax Calculations",
+    "labels": [
+     "အချိုးကျ အခွန်",
+     "တိုးတက်သော အခွန်",
+     "ဆုတ်ယုတ်သော အခွန်",
+     "Proportional တွင် ပျမ်းမျှနှုန်း မပြောင…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-216",
@@ -8632,7 +11119,17 @@
     "explanationMm": "ပထမ အပြည့်အဝ အလုပ်ရရှိနေချိန်တွင်ပင် လိုငွေ ရှိနေခြင်းသည် ဖွဲ့စည်းပုံ လိုငွေ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဘတ်ဂျက် လက်ကျန် — စက်ဝန်းနှင့် ဖွဲ့စည်းပုံ လိုငွေ",
+    "titleEn": "The Budget Balance: Cyclical and Structural Deficits",
+    "labels": [
+     "စက်ဝန်း လိုငွေ",
+     "ဖွဲ့စည်းပုံ လိုငွေ",
+     "မူဝါဒ အကဲဖြတ်ခြင်း",
+     "စက်ဝန်း လိုငွေသည် အလိုအလျောက် ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-217",
@@ -8674,7 +11171,20 @@
     "explanationMm": "ပထမ အခွန်လျှော့ငွေကို တစ်စိတ်တစ်ပိုင်း စုဆောင်းထားသောကြောင့် ကနဦး စားသုံးမှု တိုးလာမှုသည် အသုံးစရိတ် တိုးလာမှုထက် နည်းသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ဘဏ္ဍာရေး မြှောက်ကိန်း တွက်ချက်ခြင်းနှင့် ဟန်ချက်ညီ ဘတ်ဂျက်…",
+    "titleEn": "Fiscal Multiplier Calculations and the Balanced Budget Mult…",
+    "labels": [
+     "x",
+     "y",
+     "Fiscal Multiplier Calculati…",
+     "အစိုးရ အသုံးစရိတ် မြှောက်ကိန်း"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-218",
@@ -8716,7 +11226,16 @@
     "explanationMm": "ပထမ ရေရှည် ပိုင်ဆိုင်မှု ဖန်တီးသော အသုံးစရိတ်သည် အရင်းအနှီး အသုံးစရိတ် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "အစိုးရ အသုံးစရိတ် — အရင်းအနှီးနှင့် လက်ရှိ အသုံးစရိတ်",
+    "titleEn": "Government Spending: Capital versus Current Expenditure",
+    "labels": [
+     "Government Spending…",
+     "Current Expenditure",
+     "လက်ရှိ အသုံးစရိတ်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-219",
@@ -8758,7 +11277,19 @@
     "explanationMm": "ပထမ နှုန်း ၀% တွင် အခွန် မကောက်ဘဲ ၁၀၀% တွင် အလုပ်လုပ်ရန် အားပေးမှု မရှိသောကြောင့် ဝင်ငွေ မရပါ။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အခွန်ဝင်ငွေ၊ Laffer မျဉ်းကွေးနှင့် အားပေးမှုများ",
+    "titleEn": "Tax Revenue, the Laffer Curve and Incentives",
+    "labels": [
+     "Q",
+     "cost",
+     "Tax Revenue, the Laffer C…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-220",
@@ -8800,7 +11331,23 @@
     "explanationMm": "ပထမ အချိုးမှာ 60 ÷ 120 × 100 = 50% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "အများပြည်သူ ကြွေး တည်တံ့မှုနှင့် ကြွေး-GDP အချိုး",
+    "titleEn": "Public Debt Sustainability and Debt-to-GDP Ratio",
+    "labels": [
+     "ကြွေး-GDP အချိုး",
+     "အတိုး ဝန်ထုပ်",
+     "တည်တံ့မှု အကဲဖြတ်ခြင်း",
+     "Public Debt Sustainabil…"
+    ],
+    "values": [
+     47,
+     64,
+     70,
+     84
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-221",
@@ -8842,7 +11389,16 @@
     "explanationMm": "ပထမ အစိုးရ ချေးငွေ များလာသောအခါ အတိုးနှုန်း တက်လာပြီး ပုဂ္ဂလိက ရင်းနှီးမြှုပ်နှံမှု ကျဆင်းသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ဘဏ္ဍာရေး မူဝါဒ စာစီစာကုံး အကဲဖြတ်ခြင်း — အချိန်နှောင့်နှေးမ…",
+    "titleEn": "Fiscal Policy Essay Evaluation: Time Lags and Crowding Out",
+    "labels": [
+     "Fiscal Policy Essay Evaluatio…",
+     "အချိန်နှောင့်နှေးမှုများ",
+     "ဖယ်ထုတ်မှု"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-222",
@@ -8884,7 +11440,17 @@
     "explanationMm": "ပထမ repo တွင် ဘဏ်များသည် စာချုပ်များကို အာမခံပေး၍ ဗဟိုဘဏ်မှ ရေတို ငွေချေးယူကြသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မူဝါဒအတိုးနှုန်း၊ Repo နှင့် ဘဏ်အချင်းချင်း ဈေးကွက်",
+    "titleEn": "The Policy Rate, Repo and Interbank Market",
+    "labels": [
+     "မူဝါဒအတိုးနှုန်း",
+     "Repo လုပ်ဆောင်မှု",
+     "ဘဏ်အချင်းချင်း ဈေးကွက်",
+     "မူဝါဒအတိုးနှုန်းက ဈေးကွက် အတိုးနှုန်းမျ…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-223",
@@ -8926,7 +11492,17 @@
     "explanationMm": "ပထမ အနာဂတ် အတိုးနှုန်း မျှော်လင့်ချက်များသည် လက်ရှိ ရေရှည် အတိုးနှုန်းနှင့် အသုံးစရိတ် ဆုံးဖြတ်ချက်များကို လွှမ်းမိုးသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အနာဂတ် လမ်းညွှန်မှုနှင့် ငွေကြေး မူဝါဒတွင် မျှော်လင့်ချက်မျ…",
+    "titleEn": "Forward Guidance and Expectations in Monetary Policy",
+    "labels": [
+     "အနာဂတ် လမ်းညွှန်မှု",
+     "ယုံကြည်မှု အရေးကြီးပုံ",
+     "အကဲဖြတ်ခြင်း",
+     "မျှော်လင့်ချက်က ရေရှည်အတိုးကို လွှမ်းမိ…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-224",
@@ -8968,7 +11544,17 @@
     "explanationMm": "ပထမ အတိုးနှုန်း တက်လျှင် အရင်းအနှီး ဝင်လာပြီး ငွေကြေး တန်ဖိုး တက်ကာ ပို့ကုန် ဈေးကြီးလာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ငွေကြေး မူဝါဒနှင့် ငွေလဲနှုန်း လမ်းကြောင်း",
+    "titleEn": "Monetary Policy and the Exchange Rate Channel",
+    "labels": [
+     "အတိုးနှုန်းနှင့် အရင်းအနှီး စီးဆင…",
+     "ကုန်သွယ်မှုအပေါ် သက်ရောက်မှု",
+     "အကဲဖြတ်ခြင်း",
+     "အတိုးတက်လျှင် ငွေကြေး တန်ဖိုး တက်တတ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-225",
@@ -9010,7 +11596,17 @@
     "explanationMm": "ပထမ လူများသည် ငွေသားကို ကိုင်ဆောင်ထားနိုင်သောကြောင့် အမည်ခံ အတိုးနှုန်းသည် သုညအောက် များစွာ ကျဆင်း၍ မရပါ။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သုည အနိမ့်ဆုံး ကန့်သတ်ချက်နှင့် အနုတ်လက္ခဏာ အတိုးနှုန်းများ",
+    "titleEn": "Zero Lower Bound and Negative Interest Rates",
+    "labels": [
+     "သုည အနိမ့်ဆုံး ကန့်သတ်ချက်",
+     "အနုတ်လက္ခဏာ အတိုးနှုန်း",
+     "အခြားနည်းလမ်းများ",
+     "အမည်ခံ အတိုးနှုန်း သုညအောက် များစွာ မကျ…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-226",
@@ -9052,7 +11648,17 @@
     "explanationMm": "ပထမ အတိုးနှုန်း သုညအနီး ရောက်နေသောအခါ ငွေပမာဏ တိုးခြင်းသည် အတိုးနှုန်းကို ထပ်မံ မလျှော့ချနိုင်ပါ။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ငွေကြေး မူဝါဒ အကဲဖြတ်ခြင်း — နှောင့်နှေးမှု၊ ယုံကြည်မှုနှင့…",
+    "titleEn": "Evaluating Monetary Policy: Lags, Confidence and Liquidity…",
+    "labels": [
+     "နှောင့်နှေးမှုများ",
+     "ယုံကြည်မှု",
+     "ငွေဖြစ်လွယ်မှု ထောင်ချောက်",
+     "သက်ရောက်မှု ဖြစ်ပေါ်ရန် လပေါင်းများစွာ…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-227",
@@ -9094,7 +11700,16 @@
     "explanationMm": "ပထမ broad money တွင် စုဆောင်းအပ်ငွေနှင့် သက်တမ်းအပ်ငွေများ ပါဝင်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ငွေပမာဏ တိုင်းတာမှုများ — M0၊ M1 နှင့် ကျယ်ပြန့်သော ငွေ",
+    "titleEn": "Money Supply Measures: M0, M1 and Broad Money",
+    "labels": [
+     "Money Supply Measures: M0,…",
+     "ကျဉ်းမြောင်းသော ငွေ",
+     "ကျယ်ပြန့်သော ငွေ"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-228",
@@ -9136,7 +11751,17 @@
     "explanationMm": "ပထမ A ၏ ဆန်တစ်တန် အခွင့်အလမ်းကုန်ကျစရိတ် ပိုနည်းသောကြောင့် A သည် ဆန်တွင် နှိုင်းယှဉ်အားသာချက် ရှိသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နှိုင်းယှဉ်အားသာချက် တွက်ချက်ခြင်း — နိုင်ငံနှစ်ခု ဇယား",
+    "titleEn": "Comparative Advantage Calculations: Two-Country Tables",
+    "labels": [
+     "အခွင့်အလမ်းကုန်ကျစရိတ် တွက်ချက်ခြ…",
+     "အထူးပြုခြင်းနှင့် ကုန်သွယ်ခြင်း",
+     "အကဲဖြတ်ခြင်း",
+     "နှိုင်းယှဉ်အားသာချက်သည် အခွင့်အလမ်းကုန်…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-229",
@@ -9178,7 +11803,20 @@
     "explanationMm": "ပထမ terms of trade = 120 ÷ 100 × 100 = 120 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ကုန်သွယ်မှု အခြေအနေ တွက်ချက်ခြင်းနှင့် အဓိပ္ပာယ် ဖွင့်ဆိုခြ…",
+    "titleEn": "Terms of Trade Calculations and Interpretation",
+    "labels": [
+     "x",
+     "y",
+     "Terms of trade = ပို့ကုန်ဈေး…",
+     "ပုံသေနည်း"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-230",
@@ -9220,7 +11858,16 @@
     "explanationMm": "ပထမ အကောက်ခွန် ဝင်ငွေမှာ 500 × 2,000 = 1,000,000 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "အကောက်ခွန် ပုံကြမ်း — ဝင်ငွေ၊ ထုတ်လုပ်သူ အကျိုးနှင့် ဖူလုံမ…",
+    "titleEn": "Tariff Diagram: Revenue, Producer Gain and Welfare Loss",
+    "labels": [
+     "Tariff Diagram: Revenue, Pr…",
+     "ဈေးနှင့် ပမာဏ ပြောင်းလဲခြင်း",
+     "အစိုးရ ဝင်ငွေ"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-231",
@@ -9262,7 +11909,16 @@
     "explanationMm": "ပထမ ခွဲတမ်းမှ ရသော အပိုအကျိုးသည် လိုင်စင်ရရှိသူများထံ ရောက်သွားပြီး အစိုးရ ဝင်ငွေ တိုက်ရိုက် မရပါ။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "ခွဲတမ်းနှင့် အကောက်ခွန် နှိုင်းယှဉ်ချက်",
+    "titleEn": "Quota versus Tariff Comparison",
+    "labels": [
+     "Quota",
+     "Tariff Comparison",
+     "တူညီသော သက်ရောက်မှု"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-232",
@@ -9304,7 +11960,19 @@
     "explanationMm": "ပထမ လိုငွေကို နိုင်ငံခြား ရင်းနှီးမြှုပ်နှံမှု၊ ချေးငွေ သို့မဟုတ် အရန်ငွေ သုံးစွဲခြင်းဖြင့် ဖြည့်ရသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "လက်ရှိအကောင့် လိုငွေ — အကြောင်းရင်းနှင့် အကျိုးဆက်များ",
+    "titleEn": "Current Account Deficit: Causes and Consequences",
+    "labels": [
+     "n",
+     "term",
+     "Current Account Deficit:…"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-233",
@@ -9346,7 +12014,23 @@
     "explanationMm": "ပထမ ဒေါ်လာဈေးမှာ (2,200 − 2,000) ÷ 2,000 × 100 = 10% တက်လာသည်။"
    },
    "free": false,
-   "diagram": "pie-chart"
+   "diagram": {
+    "type": "pie-chart",
+    "titleMm": "ငွေလဲနှုန်း တွက်ချက်ခြင်း — တန်ဖိုးတက်ခြင်းနှင့် ကျဆင်းခြင်…",
+    "titleEn": "Exchange Rate Calculations: Appreciation and Depreciation P…",
+    "labels": [
+     "ငွေလဲနှုန်း ဖတ်နည်း",
+     "ရာခိုင်နှုန်း ကွာခြားချက်",
+     "ပို့ကုန် သက်ရောက်မှု",
+     "Exchange Rate Calculati…"
+    ],
+    "values": [
+     73,
+     83,
+     76,
+     60
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-234",
@@ -9388,7 +12072,19 @@
     "explanationMm": "ပထမ PPP နှုန်းမှာ 25,000 ÷ 10 = 2,500 ကျပ် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ဝယ်ယူနိုင်စွမ်း တူညီမှုနှင့် အမှန်တကယ် ငွေလဲနှုန်း",
+    "titleEn": "Purchasing Power Parity and the Real Exchange Rate",
+    "labels": [
+     "time",
+     "rate",
+     "Purchasing Power Parity a…"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-235",
@@ -9430,7 +12126,16 @@
     "explanationMm": "ပထမ ရေရှည် အကျိုးနှင့် ရေတို ပြောင်းလဲမှု ကုန်ကျစရိတ် နှစ်ခုလုံးကို ချိန်ဆရသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ကုန်သွယ်မှု လွတ်လပ်ခွင့် စာစီစာကုံး အကဲဖြတ်ခြင်း",
+    "titleEn": "Trade Liberalisation Essay Evaluation",
+    "labels": [
+     "Trade Liberalisation Essay Ev…",
+     "အကျိုးကျေးဇူးများ",
+     "ကုန်ကျစရိတ်များ"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-236",
@@ -9472,7 +12177,20 @@
     "explanationMm": "ပထမ Gini ကိန်းဂဏန်း တိုးလာခြင်းသည် ဝင်ငွေ မညီမျှမှု တိုးလာကြောင်း ပြသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Lorenz မျဉ်းကွေးနှင့် Gini ကိန်းဂဏန်း",
+    "titleEn": "Lorenz Curve and Gini Coefficient",
+    "labels": [
+     "x",
+     "y",
+     "Lorenz Curve and Gini Coeff…",
+     "Lorenz မျဉ်းကွေး"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-237",
@@ -9514,7 +12232,23 @@
     "explanationMm": "ပထမ နှိုင်းယှဉ် ဆင်းရဲမှုသည် ထိုလူ့အဖွဲ့အစည်း၏ ပုံမှန် ဝင်ငွေနှင့် နှိုင်းယှဉ်၍ တိုင်းတာသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "လုံးဝနှင့် နှိုင်းယှဉ် ဆင်းရဲမှု တိုင်းတာမှုများ",
+    "titleEn": "Absolute and Relative Poverty Measures",
+    "labels": [
+     "လုံးဝ ဆင်းရဲမှု",
+     "နှိုင်းယှဉ် ဆင်းရဲမှု",
+     "မူဝါဒ အဓိပ္ပာယ်",
+     "Absolute and Relative P…"
+    ],
+    "values": [
+     60,
+     60,
+     38,
+     93
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-238",
@@ -9556,7 +12290,23 @@
     "explanationMm": "ပထမ HDI တွင် ကျန်းမာရေး၊ ပညာရေးနှင့် တစ်ဦးချင်း ဝင်ငွေ ပါဝင်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "လူ့ဖွံ့ဖြိုးတိုးတက်မှု ညွှန်းကိန်း — အစိတ်အပိုင်းများနှင့်…",
+    "titleEn": "Human Development Index: Components and Calculation",
+    "labels": [
+     "အစိတ်အပိုင်း သုံးခု",
+     "တွက်ချက်ပုံ",
+     "ကန့်သတ်ချက်များ",
+     "Human Development Index…"
+    ],
+    "values": [
+     47,
+     57,
+     52,
+     67
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-239",
@@ -9598,7 +12348,23 @@
     "explanationMm": "ပထမ ဝင်ငွေ နည်းသောကြောင့် စုဆောင်းမှုနှင့် ရင်းနှီးမြှုပ်နှံမှု နည်းပြီး ဝင်ငွေ ဆက်လက် နည်းနေသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ဆင်းရဲမှု ထောင်ချောက်နှင့် ကြီးမားသော တွန်းအား",
+    "titleEn": "The Poverty Trap and the Big Push",
+    "labels": [
+     "ဆင်းရဲမှု ထောင်ချောက်",
+     "ကြီးမားသော တွန်းအား",
+     "အကဲဖြတ်ခြင်း",
+     "The Poverty Trap and th…"
+    ],
+    "values": [
+     68,
+     56,
+     49,
+     67
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-240",
@@ -9640,7 +12406,16 @@
     "explanationMm": "ပထမ ပို့ကုန် ဦးဆောင်သော တိုးတက်မှုသည် ကမ္ဘာ့ ဝယ်လိုအားအပေါ် မှီခိုရသည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "သွင်းကုန် အစားထိုးခြင်းနှင့် ပို့ကုန် ဦးဆောင်သော တိုးတက်မှု",
+    "titleEn": "Import Substitution versus Export-Led Growth",
+    "labels": [
+     "Import Substitution",
+     "Export-Led Growth",
+     "သွင်းကုန် အစားထိုးခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-241",
@@ -9682,7 +12457,23 @@
     "explanationMm": "ပထမ စိုက်ပျိုးရေးတွင် ပိုလျှံ လုပ်သားများ ရှိနေသမျှ စက်မှုလုပ်ငန်းသည် လုပ်ခ နိမ့်နိမ့်ဖြင့် လုပ်သား ရနိုင်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ဖွဲ့စည်းပုံ ပြောင်းလဲမှု — Lewis ပုံစံနှင့် ကျေးလက်-မြို့ပြ…",
+    "titleEn": "Structural Change: Lewis Model and Rural-Urban Migration",
+    "labels": [
+     "Lewis ပုံစံ",
+     "အလှည့်အပြောင်း အမှတ်",
+     "အကဲဖြတ်ခြင်း",
+     "Structural Change: Lewi…"
+    ],
+    "values": [
+     53,
+     87,
+     37,
+     66
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-242",
@@ -9724,7 +12515,17 @@
     "explanationMm": "ပထမ ရေလွှမ်းမိုးမှု ကာကွယ်ရေးသည် ရာသီဥတု သက်ရောက်မှုကို ခံနိုင်ရည် ရှိစေသော adaptation ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရာသီဥတု ပြောင်းလဲမှု စီးပွားရေးပညာ — လိုက်လျောညီထွေမှုနှင့်…",
+    "titleEn": "Climate Change Economics: Adaptation and Mitigation Costs",
+    "labels": [
+     "လျှော့ချမှု",
+     "လိုက်လျောညီထွေမှု",
+     "ကုန်ကျစရိတ်-အကျိုး ချိန်ဆခြင်း",
+     "Mitigation သည် ထုတ်လွှတ်မှု လျှော့ချခြင…"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-243",
@@ -9766,7 +12567,17 @@
     "explanationMm": "ပထမ tied aid သည် အလှူရှင်နိုင်ငံမှ ပစ္စည်း ဝယ်ယူရန် လိုအပ်သောကြောင့် တန်ဖိုး နည်းတတ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အကူအညီ ထိရောက်မှုနှင့် ကြွေးလျှော့ချမှုကို အကဲဖြတ်ခြင်း",
+    "titleEn": "Evaluating Aid Effectiveness and Debt Relief",
+    "labels": [
+     "အကူအညီ အမျိုးအစားများ",
+     "ထိရောက်မှု အခြေအနေများ",
+     "ကြွေးလျှော့ချမှု",
+     "Tied aid သည် တန်ဖိုး နည်းတတ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-244",
@@ -9808,7 +12619,23 @@
     "explanationMm": "ပထမ အလွန်အကျွံ ဖမ်းဆီးခြင်းသည် ငါးအရင်းအမြစ်ကို ကုန်ခမ်းစေပြီး အနာဂတ် ဝင်ငွေကို ပျောက်ဆုံးစေသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မြန်မာ့ ရေလုပ်ငန်းနှင့် ကမ်းရိုးတန်း အသက်မွေးဝမ်းကျောင်း",
+    "titleEn": "Myanmar Fisheries and Coastal Livelihoods",
+    "labels": [
+     "အရေးပါမှု",
+     "စိန်ခေါ်မှုများ",
+     "မူဝါဒ ဦးတည်ချက်",
+     "Myanmar Fisheries and C…"
+    ],
+    "values": [
+     43,
+     85,
+     35,
+     70
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-245",
@@ -9850,7 +12677,23 @@
     "explanationMm": "ပထမ ကျောက်မျက်ရတနာ ဈေးနှုန်းနှင့် ဝယ်လိုအားသည် မတည်ငြိမ်သောကြောင့် ဝင်ငွေ လျင်မြန်စွာ ပြောင်းလဲနိုင်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မြန်မာ့ ကျောက်မျက်ရတနာ၊ ကျောက်စိမ်းနှင့် သယံဇာတ ဝင်ငွေ",
+    "titleEn": "Myanmar Gems, Jade and Resource Revenue",
+    "labels": [
+     "သယံဇာတ ဝင်ငွေ",
+     "စိန်ခေါ်မှုများ",
+     "မူဝါဒ ဦးတည်ချက်",
+     "Myanmar Gems, Jade and…"
+    ],
+    "values": [
+     66,
+     57,
+     36,
+     91
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-246",
@@ -9892,7 +12735,23 @@
     "explanationMm": "ပထမ မြို့သို့ ရွှေ့ပြောင်းလာသူများသည် အိမ်ရာ၊ သယ်ယူပို့ဆောင်ရေးနှင့် အခြေခံ ဝန်ဆောင်မှုများ လိုအပ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မြန်မာ့ ဆောက်လုပ်ရေးနှင့် မြို့ပြ ဖွံ့ဖြိုးတိုးတက်မှု",
+    "titleEn": "Myanmar Construction and Urbanisation",
+    "labels": [
+     "မြို့ပြ တိုးတက်မှု",
+     "စိန်ခေါ်မှုများ",
+     "မူဝါဒ ဦးတည်ချက်",
+     "Myanmar Construction an…"
+    ],
+    "values": [
+     65,
+     75,
+     44,
+     71
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-247",
@@ -9934,7 +12793,19 @@
     "explanationMm": "ပထမ လမ်းအခြေအနေ မကောင်းခြင်းသည် ခရီးချိန်၊ လောင်စာဆီ သုံးစွဲမှုနှင့် ပျက်စီးဆုံးရှုံးမှုကို တိုးစေသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "မြန်မာ့ သယ်ယူပို့ဆောင်ရေး၊ လမ်းများနှင့် ထောက်ပံ့ပို့ဆောင်မ…",
+    "titleEn": "Myanmar Transport, Roads and Logistics Costs",
+    "labels": [
+     "Q",
+     "cost",
+     "Myanmar Transport, Roads…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-248",
@@ -9976,7 +12847,23 @@
     "explanationMm": "ပထမ ပြည်ပလွှဲငွေသည် အိမ်ထောင်စု ဝင်ငွေ တိုးစေပြီး အခြေခံ လိုအပ်ချက်များနှင့် ပညာရေးအတွက် သုံးစွဲနိုင်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မြန်မာ အိမ်ထောင်စုများတွင် ရွှေ့ပြောင်းမှုနှင့် ပြည်ပလွှဲငွေ",
+    "titleEn": "Migration and Remittances in Myanmar Households",
+    "labels": [
+     "ရွှေ့ပြောင်းမှု အကြောင်းရင်း",
+     "အိမ်ထောင်စု အကျိုး",
+     "စိန်ခေါ်မှုများ",
+     "Migration and Remittanc…"
+    ],
+    "values": [
+     50,
+     50,
+     68,
+     73
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-249",
@@ -10018,7 +12905,23 @@
     "explanationMm": "ပထမ ပညာရေးနှင့် ကျန်းမာရေးသည် ကျွမ်းကျင်မှုနှင့် ထုတ်လုပ်နိုင်စွမ်းကို မြှင့်တင်သောကြောင့် ရေရှည် တိုးတက်မှုကို ထောက်ပံ့သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မြန်မာ့ ပညာရေး၊ ကျန်းမာရေးနှင့် လူ့စွမ်းအား အရင်းအနှီး အသုံ…",
+    "titleEn": "Myanmar Education, Health and Human Capital Spending",
+    "labels": [
+     "လူ့စွမ်းအား အရင်းအနှီး",
+     "အသုံးစရိတ် အရည်အသွေး",
+     "အကဲဖြတ်ခြင်း",
+     "Myanmar Education, Heal…"
+    ],
+    "values": [
+     47,
+     86,
+     71,
+     76
+    ]
+   }
   },
   {
    "id": "g12-eco-lesson-250",
@@ -10060,7 +12963,16 @@
     "explanationMm": "ပထမ လက်ရှိ အခြေအနေနှင့် ကိုက်ညီသော မူဝါဒ ပေါင်းစပ်မှုကို အကြောင်းပြချက်ဖြင့် ရွေးချယ်ရသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "မြန်မာ မူဝါဒ စာစီစာကုံး — တိုးတက်မှု၊ မျှတမှုနှင့် တည်ငြိမ်…",
+    "titleEn": "Myanmar Policy Essay: Balancing Growth, Equity and Stability",
+    "labels": [
+     "Myanmar Policy Essay: Balanci…",
+     "ရည်မှန်းချက် သုံးခု",
+     "အပေးအယူများ"
+    ]
+   }
   }
  ]
 }
