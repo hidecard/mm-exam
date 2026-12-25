@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show Clipboard, ClipboardData;
 
 import 'design.dart';
+import 'lesson_diagrams.dart';
 import 'lessons.dart';
 import 'models.dart';
 import 'screens.dart' show LicenceScreen, page;
@@ -624,6 +625,10 @@ class _LessonReaderScreenState extends State<LessonReaderScreen> {
             ),
             const SizedBox(height: 8),
             Text(lesson.titleFor(mm), style: theme.textTheme.headlineSmall),
+            if (lesson.diagram != null) ...[
+              const SizedBox(height: 14),
+              LessonDiagram(type: lesson.diagram!, mm: mm),
+            ],
             for (final section in lesson.sections) ...[
               if (section.headingFor(mm).isNotEmpty) ...[
                 const SizedBox(height: 20),

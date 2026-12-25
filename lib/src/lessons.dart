@@ -24,6 +24,7 @@
 ///          "body": "...", "bodyMm": "မြန်မာလို ရှင်းလင်းချက်...",
 ///          "example": "2 + 3 = 5", "exampleMm": "ဥပမာ ..."}
 ///       ],
+///       "diagram": "triangle",       // optional, see lesson_diagrams.dart
 ///       "keyPointsMm": ["အဓိကအချက် ၁", "..."],
 ///       "keyPoints": ["..."],        // optional English mirror
 ///       "check": {                   // optional mini check question
@@ -124,6 +125,10 @@ class Lesson {
   final List<LessonSection> sections;
   final List<String> keyPoints, keyPointsMm;
   final LessonCheck? check;
+
+  /// Optional own-drawn diagram type (see lesson_diagrams.dart), e.g.
+  /// "triangle". Null/absent = no diagram; unknown types render nothing.
+  final String? diagram;
   const Lesson({
     required this.id,
     this.chapterId = '',
@@ -136,6 +141,7 @@ class Lesson {
     this.keyPoints = const [],
     this.keyPointsMm = const [],
     this.check,
+    this.diagram,
   });
 
   String titleFor(bool mm) => mm && titleMm.isNotEmpty ? titleMm : title;
@@ -192,6 +198,9 @@ class Lesson {
       keyPointsMm: strings(j['keyPointsMm'] ?? j['summaryMm']),
       check: rawCheck is Map
           ? LessonCheck.fromJson(Map<String, dynamic>.from(rawCheck))
+          : null,
+      diagram: (j['diagram']?.toString().trim().isNotEmpty ?? false)
+          ? j['diagram'].toString().trim()
           : null,
     );
   }

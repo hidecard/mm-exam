@@ -250,14 +250,30 @@ const freePracticeLimit = 10; // practice questions per subject
 const freeMockLimit = 1; // mock sets per subject
 
 // ---------------------------------------------------------------------------
-// Calculator: + - * / ^ parentheses, sqrt(), %, unary minus.
+// Scientific calculator (TI-30XS-style feature set, own implementation):
+// + - * / ^ parentheses, implicit multiplication, %, factorial !,
+// pi/e constants, sqrt/cbrt/root, log/ln/10^x/e^x, trig + inverse + hyp,
+// DEG/RAD angle mode, variables (x y z a b c), ans, data functions
+// mean/median/mode/sum/min/max, nCr/nPr. Returns null on any error.
 // ---------------------------------------------------------------------------
 
-double? evaluateExpression(String input) {
+double? evaluateExpression(
+  String input, {
+  bool angleDegrees = true,
+  Map<String, double> variables = const {},
+  double? ans,
+}) {
   try {
-    final p = _CalcParser(
-      input.replaceAll('×', '*').replaceAll('÷', '/').replaceAll('−', '-'),
-    );
+    final normalized = input
+        .replaceAll('×', '*')
+        .replaceAll('÷', '/')
+        .replaceAll('−', '-')
+        .replaceAll('π', 'pi')
+        .replaceAll('√', 'sqrt')
+        .replaceAll('⁻¹', '^-1')
+        .replaceAll('²', '^2')
+        .replaceAll('³', '^3');
+    final p = _CalcParser(normalized, angleDegrees, variables, ans);
     final v = p.parseExpr();
     p.skipSpaces();
     if (!p.atEnd) return null;
@@ -268,10 +284,58 @@ double? evaluateExpression(String input) {
   }
 }
 
+/// Formats a calculator result: integers plain, else up to 10 significant
+/// decimals trimmed; very large/small magnitudes in scientific notation.
+String formatCalcResult(double v) {
+  if (v == 0) return '0';
+  final a = v.abs();
+  if (a >= 1e12 || a < 1e-9) {
+    var s = v.toStringAsExponential(6);
+    s = s.replaceAll(RegExp(r'0+e'), 'e').replaceAll('.e', 'e');
+    return s.replaceAll('e+', '×10^').replaceAll('e', '×10^');
+  }
+  if (v == v.roundToDouble() && a < 1e15) return v.toInt().toString();
+  var s = v.toStringAsFixed(10);
+  s = s.replaceAll(RegExp(r'0+$'), '').replaceAll(RegExp(r'\.$'), '');
+  return s;
+}
+
+/// Best rational approximation p/q (q <= [maxDenominator]) for f<>d display,
+/// or null when no close fraction exists.
+({int numerator, int denominator})? toFraction(
+  double v, {
+  int maxDenominator = 10000,
+}) {
+  if (v.isNaN || v.isInfinite) return null;
+  final sign = v < 0 ? -1 : 1;
+  var x = v.abs();
+  var h1 = 1, h2 = 0, k1 = 0, k2 = 1;
+  for (var iter = 0; iter < 64; iter++) {
+    final a = x.floor();
+    final h = a * h1 + h2;
+    final k = a * k1 + k2;
+    if (k > maxDenominator) break;
+    h2 = h1;
+    h1 = h;
+    k2 = k1;
+    k1 = k;
+    final frac = x - a;
+    if (frac < 1e-12) break;
+    x = 1 / frac;
+  }
+  if (k1 == 0) return null;
+  final approx = h1 / k1;
+  if ((approx - v.abs()).abs() > 1e-9) return null;
+  return (numerator: sign * h1, denominator: k1);
+}
+
 class _CalcParser {
   final String s;
+  final bool angleDegrees;
+  final Map<String, double> variables;
+  final double? ans;
   int i = 0;
-  _CalcParser(this.s);
+  _CalcParser(this.s, this.angleDegrees, this.variables, this.ans);
   bool get atEnd => i >= s.length;
   void skipSpaces() {
     while (!atEnd && s[i] == ' ') {
@@ -287,6 +351,9 @@ class _CalcParser {
     }
     return false;
   }
+
+  double _toRad(double v) => angleDegrees ? v * math.pi / 180 : v;
+  double _fromRad(double v) => angleDegrees ? v * 180 / math.pi : v;
 
   double parseExpr() {
     var v = _term();
@@ -308,23 +375,153 @@ class _CalcParser {
         v *= _factor();
       } else if (_eat('/')) {
         v /= _factor();
+      } else if (_startsAtom()) {
+        v *= _factor(); // implicit multiplication: 2pi, 3(4), 2sin(30)
       } else {
         return v;
       }
     }
   }
 
-  double _factor() {
-    var v = _unary();
-    if (_eat('^')) v = math.pow(v, _factor()).toDouble();
-    if (_eat('%')) v = v / 100;
-    return v;
+  bool _startsAtom() {
+    skipSpaces();
+    if (atEnd) return false;
+    final c = s[i];
+    return c == '(' || RegExp(r'[A-Za-z]').hasMatch(c);
   }
 
-  double _unary() {
-    if (_eat('-')) return -_unary();
-    if (_eat('+')) return _unary();
-    return _atom();
+  double _factor() {
+    if (_eat('-')) return -_factor();
+    if (_eat('+')) return _factor();
+    var v = _atom();
+    if (_eat('^')) v = math.pow(v, _factor()).toDouble();
+    while (true) {
+      if (_eat('%')) {
+        v = v / 100;
+      } else if (_eat('!')) {
+        v = _factorial(v);
+      } else {
+        return v;
+      }
+    }
+  }
+
+  double _factorial(double v) {
+    if (v < 0 || v != v.roundToDouble() || v > 170) {
+      throw const FormatException('factorial domain');
+    }
+    var r = 1.0;
+    for (var n = 2; n <= v.toInt(); n++) {
+      r *= n;
+    }
+    return r;
+  }
+
+  List<double> _args() {
+    if (!_eat('(')) throw const FormatException('expected (');
+    final args = <double>[parseExpr()];
+    while (_eat(',')) {
+      args.add(parseExpr());
+    }
+    if (!_eat(')')) throw const FormatException('missing )');
+    return args;
+  }
+
+  double _one(List<double> a) {
+    if (a.length != 1) throw const FormatException('one argument');
+    return a.single;
+  }
+
+  double _applyFunction(String name, List<double> a) {
+    switch (name) {
+      case 'sqrt':
+        return math.sqrt(_one(a));
+      case 'cbrt':
+        final v = _one(a);
+        return v < 0
+            ? -math.pow(-v, 1 / 3).toDouble()
+            : math.pow(v, 1 / 3).toDouble();
+      case 'root': // root(n, x) = x^(1/n)
+        if (a.length != 2 || a[0] == 0) {
+          throw const FormatException('root(n,x)');
+        }
+        return math.pow(a[1], 1 / a[0]).toDouble();
+      case 'log':
+        return math.log(_one(a)) / math.ln10;
+      case 'ln':
+        return math.log(_one(a));
+      case 'sin':
+        return math.sin(_toRad(_one(a)));
+      case 'cos':
+        return math.cos(_toRad(_one(a)));
+      case 'tan':
+        return math.tan(_toRad(_one(a)));
+      case 'asin':
+        return _fromRad(math.asin(_one(a)));
+      case 'acos':
+        return _fromRad(math.acos(_one(a)));
+      case 'atan':
+        return _fromRad(math.atan(_one(a)));
+      case 'sinh':
+        final v = _one(a);
+        return (math.exp(v) - math.exp(-v)) / 2;
+      case 'cosh':
+        final v = _one(a);
+        return (math.exp(v) + math.exp(-v)) / 2;
+      case 'tanh':
+        final v = _one(a);
+        final e = math.exp(2 * v);
+        return (e - 1) / (e + 1);
+      case 'asinh':
+        final v = _one(a);
+        return math.log(v + math.sqrt(v * v + 1));
+      case 'acosh':
+        final v = _one(a);
+        return math.log(v + math.sqrt(v * v - 1));
+      case 'atanh':
+        final v = _one(a);
+        return 0.5 * math.log((1 + v) / (1 - v));
+      case 'abs':
+        return _one(a).abs();
+      case 'mean':
+        return a.reduce((x, y) => x + y) / a.length;
+      case 'sum':
+        return a.reduce((x, y) => x + y);
+      case 'min':
+        return a.reduce(math.min);
+      case 'max':
+        return a.reduce(math.max);
+      case 'median':
+        final sorted = [...a]..sort();
+        final mid = sorted.length ~/ 2;
+        return sorted.length.isOdd
+            ? sorted[mid]
+            : (sorted[mid - 1] + sorted[mid]) / 2;
+      case 'mode':
+        final counts = <double, int>{};
+        for (final v in a) {
+          counts[v] = (counts[v] ?? 0) + 1;
+        }
+        var best = a.first, bestCount = 0;
+        counts.forEach((v, c) {
+          if (c > bestCount) {
+            best = v;
+            bestCount = c;
+          }
+        });
+        return best;
+      case 'ncr':
+      case 'npr':
+        if (a.length != 2) throw const FormatException('nCr(n,r)');
+        final n = a[0], r = a[1];
+        if (n < 0 || r < 0 || r > n || n != n.roundToDouble()) {
+          throw const FormatException('nCr domain');
+        }
+        final perm = _factorial(n) / _factorial(n - r);
+        return name == 'npr' ? perm : perm / _factorial(r);
+      default:
+        throw FormatException('unknown function $name');
+    }
   }
 
   double _atom() {
@@ -334,19 +531,56 @@ class _CalcParser {
       if (!_eat(')')) throw const FormatException('missing )');
       return v;
     }
-    if (s.startsWith('sqrt', i)) {
-      i += 4;
-      if (!_eat('(')) throw const FormatException('sqrt(');
-      final v = parseExpr();
-      if (!_eat(')')) throw const FormatException('missing )');
-      return math.sqrt(v);
+    // Identifier: function, constant, ans, or stored variable.
+    if (!atEnd && RegExp(r'[A-Za-z]').hasMatch(s[i])) {
+      final start = i;
+      while (!atEnd && RegExp(r'[A-Za-z0-9]').hasMatch(s[i])) {
+        i++;
+      }
+      final name = s.substring(start, i).toLowerCase();
+      skipSpaces();
+      if (!atEnd && s[i] == '(') {
+        return _applyFunction(name, _args());
+      }
+      switch (name) {
+        case 'pi':
+          return math.pi;
+        case 'e':
+          return math.e;
+        case 'ans':
+          if (ans == null) throw const FormatException('no ans yet');
+          return ans!;
+        default:
+          final v = variables[name];
+          if (v == null) throw FormatException('unknown variable $name');
+          return v;
+      }
     }
     final start = i;
+    var dot = false;
     while (!atEnd && RegExp(r'[0-9.]').hasMatch(s[i])) {
+      if (s[i] == '.') {
+        if (dot) throw const FormatException('bad number');
+        dot = true;
+      }
       i++;
     }
     if (start == i) throw const FormatException('number expected');
-    return double.parse(s.substring(start, i));
+    var value = double.parse(s.substring(start, i));
+    // Scientific notation typed as 1.2e3 / 1.2e-3 (but not 2e = 2 * e).
+    if (!atEnd && (s[i] == 'e' || s[i] == 'E')) {
+      var j = i + 1;
+      if (j < s.length && (s[j] == '+' || s[j] == '-')) j++;
+      if (j < s.length && RegExp(r'[0-9]').hasMatch(s[j])) {
+        var k = j;
+        while (k < s.length && RegExp(r'[0-9]').hasMatch(s[k])) {
+          k++;
+        }
+        value *= math.pow(10, int.parse(s.substring(i + 1, k))).toDouble();
+        i = k;
+      }
+    }
+    return value;
   }
 }
 
