@@ -42,7 +42,8 @@
     "answer": 0,
     "explanationMm": "သမ္မတ၏ veto သည် Congress ၏ အာဏာကို ထိန်းညှိသော နည်းလမ်းတစ်ခု ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-02",
@@ -84,7 +85,8 @@
     "answer": 2,
     "explanationMm": "ဆယ့်ကိုးခုမြောက် ပြင်ဆင်ချက်က အမျိုးသမီးများ မဲပေးခွင့် ပေးခဲ့သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-03",
@@ -126,7 +128,8 @@
     "answer": 3,
     "explanationMm": "1776 လွတ်လပ်ရေးကြေညာခြင်းသည် အစောဆုံး ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-04",
@@ -168,7 +171,8 @@
     "answer": 3,
     "explanationMm": "New Deal သည် အလုပ်အကိုင်ဖန်တီးရန်နှင့် စီးပွားပြန်လည်ထူထောင်ရန် ရည်ရွယ်ခဲ့သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-05",
@@ -210,7 +214,8 @@
     "answer": 1,
     "explanationMm": "ဝယ်လိုအား တိုးပြီး ရောင်းလိုအား မပြောင်းလျှင် ဈေးနှုန်း တက်တတ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "supply-demand"
   },
   {
    "id": "ged-ss-lesson-06",
@@ -252,7 +257,8 @@
     "answer": 1,
     "explanationMm": "300×4÷100=12 dollars ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-07",
@@ -294,7 +300,8 @@
     "answer": 1,
     "explanationMm": "Legend သည် မြေပုံသင်္ကေတများ၏ အဓိပ္ပာယ်ကို ရှင်းပြသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "compass"
   },
   {
    "id": "ged-ss-lesson-08",
@@ -336,7 +343,8 @@
     "answer": 2,
     "explanationMm": "အလုပ်အကိုင်ပိုများခြင်းသည် မြို့သို့ ဆွဲဆောင်သော pull factor ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-ss-lesson-09",
@@ -377,7 +385,8 @@
     "answer": 0,
     "explanationMm": "အာဏာသည် ပြည်သူထံမှ လာသည်ဟူသော အယူအဆကို ပြသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-10",
@@ -418,7 +427,8 @@
     "answer": 2,
     "explanationMm": "အစိုးရက သတင်းစာကို ပိတ်ခြင်းသည် သတင်းစာလွတ်လပ်ခွင့်ကို တိုက်ရိုက် ထိခိုက်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-11",
@@ -459,7 +469,8 @@
     "answer": 3,
     "explanationMm": "ဝရမ်းမရှိ အိမ်ရှာခြင်းသည် စတုတ္ထပြင်ဆင်ချက်နှင့် သက်ဆိုင်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-12",
@@ -500,7 +511,8 @@
     "answer": 0,
     "explanationMm": "ဆဋ္ဌမပြင်ဆင်ချက်သည် ရှေ့နေအကူအညီ ရခွင့်ကို အာမခံသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-13",
@@ -541,7 +553,8 @@
     "answer": 3,
     "explanationMm": "ဆယ့်သုံးခုမြောက် ပြင်ဆင်ချက်က ကျွန်စနစ်ကို ဖျက်သိမ်းခဲ့သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-14",
@@ -582,7 +595,8 @@
     "answer": 2,
     "explanationMm": "နှစ်ဆယ့်နှစ်ခုမြောက် ပြင်ဆင်ချက်က သက်တမ်းနှစ်ကြိမ် ကန့်သတ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-15",
@@ -623,7 +637,8 @@
     "answer": 2,
     "explanationMm": "လေးပုံသုံးပုံမှာ ပြည်နယ် 38 ခု ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-16",
@@ -664,7 +679,8 @@
     "answer": 1,
     "explanationMm": "အခွန်ကောက်ခြင်းသည် ပူးတွဲအာဏာ ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-ss-lesson-17",
@@ -705,7 +721,8 @@
     "answer": 0,
     "explanationMm": "Supremacy Clause အရ ဖက်ဒရယ်ဥပဒေက အနိုင်ရသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-18",
@@ -746,7 +763,8 @@
     "answer": 3,
     "explanationMm": "ပြည်နယ်တိုင်းမှ Senate အမတ်နှစ်ဦးစီ ရှိသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "venn"
   },
   {
    "id": "ged-ss-lesson-19",
@@ -787,7 +805,8 @@
     "answer": 3,
     "explanationMm": "နှစ်ရပ်စလုံးက တူညီသော စာသားကို အတည်ပြုရမည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-20",
@@ -828,7 +847,8 @@
     "answer": 1,
     "explanationMm": "စစ်ကြေညာခွင့်သည် Congress ၏ အာဏာ ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-ss-lesson-21",
@@ -869,7 +889,8 @@
     "answer": 0,
     "explanationMm": "တရားရုံးသည် ဖွဲ့စည်းပုံနှင့် မညီသော ဥပဒေကို ပယ်ဖျက်နိုင်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-22",
@@ -910,7 +931,8 @@
     "answer": 1,
     "explanationMm": "538 ၏ ထက်ဝက်ကျော်မှာ 270 ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-23",
@@ -951,7 +973,8 @@
     "answer": 2,
     "explanationMm": "သမ္မတရွေးကောက်ပွဲတွင် မဲပေးသူ အများဆုံး ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-24",
@@ -992,7 +1015,8 @@
     "answer": 1,
     "explanationMm": "Platform သည် ပါတီ၏ မူဝါဒရပ်တည်ချက်များ ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-25",
@@ -1033,7 +1057,8 @@
     "answer": 3,
     "explanationMm": "Primary သည် ပါတီ၏ ကိုယ်စားလှယ်လောင်းကို ရွေးချယ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-26",
@@ -1074,7 +1099,8 @@
     "answer": 2,
     "explanationMm": "လူမျိုးအရ မတန်းတူ ဆက်ဆံခြင်းသည် civil rights ပြဿနာ ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "venn"
   },
   {
    "id": "ged-ss-lesson-27",
@@ -1115,7 +1141,8 @@
     "answer": 1,
     "explanationMm": "ဂျူရီတာဝန် ထမ်းဆောင်ခြင်းသည် နိုင်ငံသားတာဝန် ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-28",
@@ -1156,7 +1183,8 @@
     "answer": 1,
     "explanationMm": "Initiative ဖြင့် ပြည်သူများက ဥပဒေကို တိုက်ရိုက် အဆိုပြုနိုင်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-29",
@@ -1197,7 +1225,8 @@
     "answer": 0,
     "explanationMm": "Senate က စစ်ဆေးစီရင်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-30",
@@ -1238,7 +1267,8 @@
     "answer": 0,
     "explanationMm": "'အကောင်းဆုံး' ဆိုသည်မှာ တန်ဖိုးဆုံးဖြတ်ချက် ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-31",
@@ -1279,7 +1309,8 @@
     "answer": 2,
     "explanationMm": "1863 စစ်သားစာသည် မူရင်းမှတ်တမ်း ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-32",
@@ -1320,7 +1351,8 @@
     "answer": 0,
     "explanationMm": "အုပ်ချုပ်ရေးဌာနများက ဥပဒေကို အကောင်အထည်ဖော်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-33",
@@ -1361,7 +1393,8 @@
     "answer": 0,
     "explanationMm": "ဖက်ဒရယ်ဝင်ငွေခွန်သည် progressive ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-34",
@@ -1402,7 +1435,8 @@
     "answer": 3,
     "explanationMm": "စာချုပ်များအတွက် Senate သုံးပုံနှစ်ပုံ သဘောတူညီချက် လိုသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-ss-lesson-35",
@@ -1443,7 +1477,8 @@
     "answer": 2,
     "explanationMm": "အကြမ်းမဖက် လူသိရှင်ကြား ဥပဒေချိုးဖောက်ခြင်း ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-36",
@@ -1484,7 +1519,8 @@
     "answer": 1,
     "explanationMm": "အရာရှိများအပါအဝင် လူတိုင်း ဥပဒေကို လိုက်နာရမည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-37",
@@ -1525,7 +1561,8 @@
     "answer": 0,
     "explanationMm": "အပင်၊ တိရစ္ဆာန်နှင့် ရောဂါများ ဖလှယ်မှုကို ဆိုလိုသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-38",
@@ -1566,7 +1603,8 @@
     "answer": 0,
     "explanationMm": "တောင်ပိုင်းစိုက်ခင်းများသည် ကျွန်လုပ်အားအပေါ် မှီခိုခဲ့သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-39",
@@ -1607,7 +1645,8 @@
     "answer": 1,
     "explanationMm": "ကိုယ်စားလှယ်မရှိဘဲ အခွန်ကောက်ခြင်းကို ဆန့်ကျင်ခဲ့သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-40",
@@ -1648,7 +1687,8 @@
     "answer": 1,
     "explanationMm": "အုပ်ချုပ်ခံရသူများ၏ သဘောတူညီချက်မှ လာသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-41",
@@ -1689,7 +1729,8 @@
     "answer": 0,
     "explanationMm": "ပြင်သစ်ကို မဟာမိတ်ဝင်ရန် ယုံကြည်စေခဲ့သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-42",
@@ -1730,7 +1771,8 @@
     "answer": 3,
     "explanationMm": "အခွန်ကောက်ခွင့် မရှိခြင်းသည် အဓိကအားနည်းချက် ဖြစ်ခဲ့သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-43",
@@ -1771,7 +1813,8 @@
     "answer": 2,
     "explanationMm": "အမေရိကတိုက်တွင် ကိုလိုနီအသစ် မတည်ထောင်ရန် သတိပေးခဲ့သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-44",
@@ -1812,7 +1855,8 @@
     "answer": 1,
     "explanationMm": "တိုက်ကြီးတစ်လျှောက် ချဲ့ထွင်ရန် ကံကြမ္မာဖြစ်သည်ဟူသော အယူအဆ ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-45",
@@ -1853,7 +1897,8 @@
     "answer": 0,
     "explanationMm": "ဝါဂွမ်းအမြတ်များလာသဖြင့် ကျွန်လုပ်အား လိုအပ်ချက် တိုးခဲ့သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-46",
@@ -1894,7 +1939,8 @@
     "answer": 3,
     "explanationMm": "အမျိုးသမီးအခွင့်အရေးကို အဓိက ဆွေးနွေးခဲ့သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-47",
@@ -1935,7 +1981,8 @@
     "answer": 2,
     "explanationMm": "ကျွန်စနစ် ပျံ့နှံ့မှုသည် အဓိကအငြင်းပွားချက် ဖြစ်ခဲ့သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-48",
@@ -1976,7 +2023,8 @@
     "answer": 1,
     "explanationMm": "ပုန်ကန်သောပြည်နယ်များရှိ ကျွန်များကို လွတ်လပ်စေခဲ့သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-49",
@@ -2017,7 +2065,8 @@
     "answer": 0,
     "explanationMm": "လူမျိုးခွဲခြားမှုကို ဥပဒေဖြင့် အတည်ပြုခဲ့သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-50",
@@ -2058,7 +2107,8 @@
     "answer": 3,
     "explanationMm": "ပြိုင်ဆိုင်မှုကို တားဆီးသော လုပ်ရပ်များကို ကန့်သတ်ရန် ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-51",
@@ -2099,7 +2149,8 @@
     "answer": 2,
     "explanationMm": "လုပ်ခနှင့် အလုပ်အခြေအနေ တိုးတက်စေရန် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-52",
@@ -2140,7 +2191,8 @@
     "answer": 1,
     "explanationMm": "မွေးဖွားနိုင်ငံသားများကို ရွှေ့ပြောင်းသူများထက် ဦးစားပေးခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-ss-lesson-53",
@@ -2181,7 +2233,8 @@
     "answer": 0,
     "explanationMm": "အဂတိနှင့် လူမှုပြဿနာများကို ဖော်ထုတ်ခဲ့ကြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-54",
@@ -2222,7 +2275,8 @@
     "answer": 1,
     "explanationMm": "1917 ခုနှစ်တွင် ဝင်ရောက်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-55",
@@ -2263,7 +2317,8 @@
     "answer": 2,
     "explanationMm": "လူမည်းအမေရိကန်များ မြောက်ပိုင်းမြို့များသို့ ပြောင်းရွှေ့ခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-56",
@@ -2304,7 +2359,8 @@
     "answer": 1,
     "explanationMm": "အလယ်ပိုင်းလွင်ပြင် လယ်သမားများကို အဓိက ထိခိုက်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-57",
@@ -2345,7 +2401,8 @@
     "answer": 0,
     "explanationMm": "အငြိမ်းစားနှင့် အလုပ်လက်မဲ့အာမခံအတွက် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-58",
@@ -2386,7 +2443,8 @@
     "answer": 3,
     "explanationMm": "ပြင်သစ်ကမ်းခြေသို့ တက်ရောက်တိုက်ခိုက်ခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-59",
@@ -2427,7 +2485,8 @@
     "answer": 2,
     "explanationMm": "ကွန်မြူနစ်ဝါဒ ပျံ့နှံ့မှုကို တားဆီးရန် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-60",
@@ -2468,7 +2527,8 @@
     "answer": 1,
     "explanationMm": "ကျူးဘားတွင် ထားရှိသော ဆိုဗီယက်ဒုံးကျည်များ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-61",
@@ -2509,7 +2569,8 @@
     "answer": 3,
     "explanationMm": "Rosa Parks ဖမ်းဆီးခံရမှုအပြီး စတင်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-62",
@@ -2550,7 +2611,8 @@
     "answer": 3,
     "explanationMm": "သက်ကြီးရွယ်အိုများအတွက် ကျန်းမာရေးအာမခံ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-63",
@@ -2591,7 +2653,8 @@
     "answer": 2,
     "explanationMm": "Watergate အရှုပ်တော်ပုံကြောင့် နှုတ်ထွက်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-64",
@@ -2632,7 +2695,8 @@
     "answer": 1,
     "explanationMm": "1991 ဆိုဗီယက်ပြိုကွဲမှုဖြင့် ပြီးဆုံးခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-65",
@@ -2673,7 +2737,8 @@
     "answer": 0,
     "explanationMm": "မျဉ်းအတွင်းရှိ အမှတ်သည် အရင်းအမြစ် အလဟဿဖြစ်နေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-66",
@@ -2714,7 +2779,8 @@
     "answer": 3,
     "explanationMm": "ဈေးကွက်နှင့် အစိုးရအခန်းကဏ္ဍ ရောနှောထားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-67",
@@ -2755,7 +2821,8 @@
     "answer": 2,
     "explanationMm": "ဝင်ငွေတိုးလျှင် ပုံမှန်ပစ္စည်း ဝယ်လိုအား တိုးတတ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "supply-demand"
   },
   {
    "id": "ged-ss-lesson-68",
@@ -2796,7 +2863,8 @@
     "answer": 1,
     "explanationMm": "ကုန်ကျစရိတ်ကျလျှင် ရောင်းလိုအား တိုးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "supply-demand"
   },
   {
    "id": "ged-ss-lesson-69",
@@ -2837,7 +2905,8 @@
     "answer": 0,
     "explanationMm": "အမြင့်ဆုံးဈေးကြောင့် ပစ္စည်းရှားပါးမှု ဖြစ်ပေါ်တတ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "supply-demand"
   },
   {
    "id": "ged-ss-lesson-70",
@@ -2878,7 +2947,8 @@
     "answer": 3,
     "explanationMm": "ရောင်းချသူတစ်ဦးတည်းရှိခြင်းကို monopoly ဟု ခေါ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "supply-demand"
   },
   {
    "id": "ged-ss-lesson-71",
@@ -2919,7 +2989,8 @@
     "answer": 2,
     "explanationMm": "Bond သည် ထုတ်ဝေသူကို ငွေချေးခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-72",
@@ -2960,7 +3031,8 @@
     "answer": 1,
     "explanationMm": "Real GDP သည် ငွေကြေးဖောင်းပွမှုကို ချိန်ညှိသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-ss-lesson-73",
@@ -3001,7 +3073,8 @@
     "answer": 0,
     "explanationMm": "ထုတ်လုပ်မှုနှင့် အလုပ်အကိုင် ကျဆင်းသော ကာလ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-74",
@@ -3042,7 +3115,8 @@
     "answer": 0,
     "explanationMm": "စီးပွားကျဆင်းမှုကြောင့် ဖြစ်ခြင်းကို cyclical ဟု ခေါ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-ss-lesson-75",
@@ -3083,7 +3157,8 @@
     "answer": 2,
     "explanationMm": "ဈေးနှုန်းတက်နှုန်းက လစာတက်နှုန်းထက် များသဖြင့် အမှန်ဝင်ငွေ ကျဆင်းသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-ss-lesson-76",
@@ -3124,7 +3199,8 @@
     "answer": 1,
     "explanationMm": "အစိုးရအသုံးစရိတ်နှင့် အခွန်ပြောင်းလဲမှု ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-77",
@@ -3165,7 +3241,8 @@
     "answer": 0,
     "explanationMm": "ဖောင်းပွမှုကို တိုက်ဖျက်ရန် အတိုးနှုန်း မြှင့်တတ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-78",
@@ -3206,7 +3283,8 @@
     "answer": 3,
     "explanationMm": "ဘဏ်ပြေးမှုများကို တားဆီးရန် ကူညီသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-79",
@@ -3247,7 +3325,8 @@
     "answer": 2,
     "explanationMm": "Tariff သည် သွင်းကုန်အပေါ် အခွန် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-80",
@@ -3288,7 +3367,8 @@
     "answer": 1,
     "explanationMm": "သွင်းကုန်သည် ပို့ကုန်ထက် များသောအခါ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "supply-demand"
   },
   {
    "id": "ged-ss-lesson-81",
@@ -3329,7 +3409,8 @@
     "answer": 0,
     "explanationMm": "မမျှော်လင့်သော အသုံးစရိတ်များအတွက် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-82",
@@ -3370,7 +3451,8 @@
     "answer": 3,
     "explanationMm": "အန္တရာယ်ကို လူများစွာအကြား မျှဝေခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-83",
@@ -3411,7 +3493,8 @@
     "answer": 2,
     "explanationMm": "Mercator တွင် ဝင်ရိုးစွန်းအနီး ဧရိယာများ ကြီးမားပုံ ပေါ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "compass"
   },
   {
    "id": "ged-ss-lesson-84",
@@ -3452,7 +3535,8 @@
     "answer": 1,
     "explanationMm": "အရောင်ရင့်လေ တန်ဖိုးများလေ ဖြစ်တတ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "compass"
   },
   {
    "id": "ged-ss-lesson-85",
@@ -3493,7 +3577,8 @@
     "answer": 0,
     "explanationMm": "စိုက်ပျိုးရေးနှင့် မွေးမြူရေး ထွန်းကားသော ဒေသ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "compass"
   },
   {
    "id": "ged-ss-lesson-86",
@@ -3534,7 +3619,8 @@
     "answer": 3,
     "explanationMm": "တောင်ကမ္ဘာခြမ်းတွင် နွေရာသီ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "compass"
   },
   {
    "id": "ged-ss-lesson-87",
@@ -3575,7 +3661,8 @@
     "answer": 2,
     "explanationMm": "အမြင့်တက်လေ အပူချိန် ကျဆင်းလေ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-88",
@@ -3616,7 +3703,8 @@
     "answer": 1,
     "explanationMm": "အပူပိုင်းမိုးသစ်တောသည် မိုးအများဆုံးနှင့် ဇီဝမျိုးစုံအများဆုံး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-89",
@@ -3657,7 +3745,8 @@
     "answer": 0,
     "explanationMm": "မြစ်သို့ ရေစီးဝင်သော မြေဧရိယာ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "water-cycle"
   },
   {
    "id": "ged-ss-lesson-90",
@@ -3698,7 +3787,8 @@
     "answer": 3,
     "explanationMm": "လူဦးရေကို ဧရိယာဖြင့် စားခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-ss-lesson-91",
@@ -3739,7 +3829,8 @@
     "answer": 2,
     "explanationMm": "ကလေးများပြားပြီး အနာဂတ်တိုးပွားမှု မြန်မည်ဟု ပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-92",
@@ -3780,7 +3871,8 @@
     "answer": 1,
     "explanationMm": "မြို့ပြင် ဧရိယာများသို့ သိပ်သည်းမှုနည်းစွာ ပျံ့နှံ့ဖွံ့ဖြိုးခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-ss-lesson-93",
@@ -3821,7 +3913,8 @@
     "answer": 0,
     "explanationMm": "မိသားစုစားသုံးရန်အတွက် စိုက်ပျိုးခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-94",
@@ -3862,7 +3955,8 @@
     "answer": 0,
     "explanationMm": "ကျောက်မီးသွေးသည် အကန့်အသတ်ရှိသော အရင်းအမြစ် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-95",
@@ -3903,7 +3997,8 @@
     "answer": 2,
     "explanationMm": "ဖန်လုံအိမ်ဓာတ်ငွေ့များက ကမ္ဘာ့အပူချိန်ကို တက်စေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-96",
@@ -3944,7 +4039,8 @@
     "answer": 1,
     "explanationMm": "မြေလွှာပြားနယ်နိမိတ်များတစ်လျှောက် အများဆုံး ဖြစ်ပေါ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-97",
@@ -3985,7 +4081,8 @@
     "answer": 0,
     "explanationMm": "ရွှေ့ပြောင်းသူများ မိသားစုထံ ပို့သော ငွေလွှဲမှုများ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-ss-lesson-98",
@@ -4026,7 +4123,8 @@
     "answer": 3,
     "explanationMm": "ယဉ်ကျေးမှုလက္ခဏာများ ဒေသများအကြား ပျံ့နှံ့ခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-99",
@@ -4067,7 +4165,8 @@
     "answer": 2,
     "explanationMm": "ကမ္ဘာလည်ပတ်မှုကြောင့် အချိန်ဇုန်များ ဖြစ်ပေါ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "compass"
   },
   {
    "id": "ged-ss-lesson-100",
@@ -4108,7 +4207,8 @@
     "answer": 1,
     "explanationMm": "မြေပုံအလွှာများကို ပေါင်းစပ်ခွဲခြမ်းသော ကွန်ပျူတာစနစ် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-ss-lesson-101",
@@ -4149,7 +4249,8 @@
     "answer": 1,
     "explanationMm": "Montesquieu က အာဏာကို ဌာနများ ခွဲဝေထားရန် အကြံပြုခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-102",
@@ -4190,7 +4291,8 @@
     "answer": 3,
     "explanationMm": "Magna Carta က ဘုရင်၏ အာဏာကို ကန့်သတ်ပြီး ဥပဒေအောက်တွင် ထားခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-103",
@@ -4231,7 +4333,8 @@
     "answer": 2,
     "explanationMm": "Anti-Federalist များက အခွင့်အရေးစာရင်း မပါခြင်းနှင့် နိုင်ငံတော်အာဏာ ကြီးမားမှုကို စိုးရိမ်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-104",
@@ -4272,7 +4375,8 @@
     "answer": 1,
     "explanationMm": "Miranda ဆုံးဖြတ်ချက်အရ ဖမ်းဆီးခံရသူကို တိတ်ဆိတ်နေခွင့်နှင့် ရှေ့နေရခွင့်ကို အသိပေးရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-105",
@@ -4313,7 +4417,8 @@
     "answer": 3,
     "explanationMm": "အသိပေးခြင်းနှင့် ကြားနာခွင့်ပေးခြင်းသည် procedural due process ၏ ဥပမာ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-106",
@@ -4354,7 +4459,8 @@
     "answer": 2,
     "explanationMm": "Brown ဆုံးဖြတ်ချက်က လူမျိုးအလိုက် ခွဲခြားထားသော ကျောင်းများသည် မတန်းတူကြောင်း ဆိုသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-107",
@@ -4395,7 +4501,8 @@
     "answer": 2,
     "explanationMm": "1965 ဥပဒေက စာတတ်မြောက်မှုစစ်ဆေးမှုကဲ့သို့ ခွဲခြားသော အတားအဆီးများကို တားမြစ်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-108",
@@ -4436,7 +4543,8 @@
     "answer": 3,
     "explanationMm": "Citizens United က လွတ်လပ်သော နိုင်ငံရေးသုံးစွဲမှုကို ဖော်ပြခွင့်အဖြစ် ကာကွယ်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-109",
@@ -4477,7 +4585,8 @@
     "answer": 3,
     "explanationMm": "အေဂျင်စီများ၏ အဓိကအလုပ်မှာ Congress ချမှတ်သော ဥပဒေများကို အကောင်အထည်ဖော်ရန် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-110",
@@ -4518,7 +4627,8 @@
     "answer": 0,
     "explanationMm": "အမျိုးသားကြွေးမြီသည် စုဆောင်းလာသော လိုငွေများ၏ စုစုပေါင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-111",
@@ -4559,7 +4669,8 @@
     "answer": 3,
     "explanationMm": "စာချုပ်များအတွက် Senate ၏ သုံးပုံနှစ်ပုံ သဘောတူညီမှု လိုအပ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-112",
@@ -4600,7 +4711,8 @@
     "answer": 2,
     "explanationMm": "1965 ဥပဒေက မူရင်းနိုင်ငံအလိုက် ခွဲတမ်းစနစ်ကို ဖျက်သိမ်းခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-ss-lesson-113",
@@ -4641,7 +4753,8 @@
     "answer": 3,
     "explanationMm": "မျိုးနွယ်စုအချုပ်အခြာအာဏာဆိုသည်မှာ ကိုယ်ပိုင်အုပ်ချုပ်ခွင့် ရှိခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-114",
@@ -4682,7 +4795,8 @@
     "answer": 3,
     "explanationMm": "ရာဇဝတ်မှုတွင် သံသယအားလုံး ကင်းရှင်းသည်အထိ သက်သေပြရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-115",
@@ -4723,7 +4837,8 @@
     "answer": 0,
     "explanationMm": "Gerrymandering သည် ပါတီတစ်ခုကို အားသာစေရန် နယ်နိမိတ်များ ရေးဆွဲခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-116",
@@ -4764,7 +4879,8 @@
     "answer": 3,
     "explanationMm": "19th ပြင်ဆင်ချက်က လိင်အပေါ် အခြေခံ၍ မဲပေးခွင့် ငြင်းပယ်ခြင်းကို တားမြစ်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-117",
@@ -4805,7 +4921,8 @@
     "answer": 0,
     "explanationMm": "1938 ဥပဒေက အနည်းဆုံးလုပ်ခလစာနှင့် ကလေးအလုပ်သမား ကန့်သတ်ချက်များကို သတ်မှတ်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-118",
@@ -4846,7 +4963,8 @@
     "answer": 2,
     "explanationMm": "NAACP သည် တရားရုံးများမှတစ်ဆင့် ခွဲခြားမှုကို စိန်ခေါ်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-119",
@@ -4887,7 +5005,8 @@
     "answer": 0,
     "explanationMm": "Missouri Compromise က လွတ်လပ်သောပြည်နယ်နှင့် ကျွန်ပြည်နယ်အကြား ဟန်ချက်ထိန်းရန် ကြိုးပမ်းခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-120",
@@ -4928,7 +5047,8 @@
     "answer": 2,
     "explanationMm": "1877 နောက်တွင် ဖက်ဒရယ်တပ်ဖွဲ့များ ဆုတ်ခွာပြီး Jim Crow ဥပဒေများ ကျယ်ပြန့်လာခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-121",
@@ -4969,7 +5089,8 @@
     "answer": 3,
     "explanationMm": "စစ်ပွဲနောက်တွင် Puerto Rico၊ Guam နှင့် Philippines ကို ရရှိခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-122",
@@ -5010,7 +5131,8 @@
     "answer": 1,
     "explanationMm": "Great Migration သည် လူမည်းအမေရိကန်များ တောင်ပိုင်းမှ မြောက်ပိုင်းမြို့များသို့ ရွှေ့ပြောင်းခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-ss-lesson-123",
@@ -5051,7 +5173,8 @@
     "answer": 1,
     "explanationMm": "Executive Order 9066 က ဂျပန်အမေရိကန်များကို အတင်းအကျပ် ရွှေ့ပြောင်းစေခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-124",
@@ -5092,7 +5215,8 @@
     "answer": 1,
     "explanationMm": "ကိုရီးယားစစ်ပွဲသည် တောင်ကိုရီးယားသို့ ကွန်မြူနစ်ဝါဒ ပျံ့နှံ့မှုကို တားဆီးရန် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-125",
@@ -5133,7 +5257,8 @@
     "answer": 2,
     "explanationMm": "Sputnik နောက်တွင် NASA တည်ထောင်ပြီး သိပ္ပံပညာရေးကို အားပေးခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-126",
@@ -5174,7 +5299,8 @@
     "answer": 3,
     "explanationMm": "Silent Spring က ပိုးသတ်ဆေးများ၏ အန္တရာယ်ကို လူသိများစေခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-127",
@@ -5215,7 +5341,8 @@
     "answer": 1,
     "explanationMm": "အင်တာနက်က အွန်လိုင်းဈေးဝယ်ခြင်းနှင့် အဝေးမှ အလုပ်လုပ်ခြင်းကို ကျယ်ပြန့်စေခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-128",
@@ -5256,7 +5383,8 @@
     "answer": 0,
     "explanationMm": "Title IX က ပညာရေးတွင် လိင်ခွဲခြားမှုကို တားမြစ်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-129",
@@ -5297,7 +5425,8 @@
     "answer": 1,
     "explanationMm": "ADA က မသန်စွမ်းသူများအပေါ် ခွဲခြားမှုကို တားမြစ်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-130",
@@ -5338,7 +5467,8 @@
     "answer": 1,
     "explanationMm": "စက်တင်ဘာ 11 နောက်တွင် Department of Homeland Security ကို တည်ထောင်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-131",
@@ -5379,7 +5509,8 @@
     "answer": 3,
     "explanationMm": "အခွင့်အလမ်းကုန်ကျစရိတ်တွင် စွန့်လွှတ်ရသော ဝင်ငွေ $200 ပါဝင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-ss-lesson-132",
@@ -5420,7 +5551,8 @@
     "answer": 3,
     "explanationMm": "ဈေးနှုန်းပြောင်းလဲမှုက ဝယ်လိုပမာဏကို ကြီးမားစွာ ပြောင်းလဲစေလျှင် elastic ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "supply-demand"
   },
   {
    "id": "ged-ss-lesson-133",
@@ -5461,7 +5593,8 @@
     "answer": 2,
     "explanationMm": "စက်ရုံညစ်ညမ်းမှုသည် negative externality ၏ ဥပမာ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "supply-demand"
   },
   {
    "id": "ged-ss-lesson-134",
@@ -5502,7 +5635,8 @@
     "answer": 1,
     "explanationMm": "အမျိုးသားကာကွယ်ရေးသည် လူအားလုံးကို ကာကွယ်ပြီး တစ်ဦးသုံးစွဲမှုက အခြားသူကို မလျှော့ချပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "supply-demand"
   },
   {
    "id": "ged-ss-lesson-135",
@@ -5543,7 +5677,8 @@
     "answer": 3,
     "explanationMm": "Progressive tax တွင် ဝင်ငွေများသူများက ဝင်ငွေ၏ ရာခိုင်နှုန်း ပိုများစွာ ပေးရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-136",
@@ -5584,7 +5719,8 @@
     "answer": 3,
     "explanationMm": "Medicare သည် အသက် 65 နှစ်နှင့်အထက်သူများအတွက် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-137",
@@ -5625,7 +5761,8 @@
     "answer": 2,
     "explanationMm": "ဒေါ်လာအားနည်းလျှင် အမေရိကန်ပို့ကုန်များသည် နိုင်ငံခြားဝယ်သူများအတွက် ဈေးသက်သာလာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-138",
@@ -5666,7 +5803,8 @@
     "answer": 2,
     "explanationMm": "Tariff သည် သွင်းကုန်အပေါ် ကောက်ခံသော အခွန် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "supply-demand"
   },
   {
    "id": "ged-ss-lesson-139",
@@ -5707,7 +5845,8 @@
     "answer": 0,
     "explanationMm": "နှိုင်းယှဉ်အားသာချက်ဆိုသည်မှာ အခွင့်အလမ်းကုန်ကျစရိတ် ပိုနည်းစွာ ထုတ်လုပ်နိုင်ခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-140",
@@ -5748,7 +5887,8 @@
     "answer": 3,
     "explanationMm": "လူသားအရင်းအနှီးဆိုသည်မှာ ပညာရေးနှင့် လေ့ကျင့်မှုမှ ရရှိသော ကျွမ်းကျင်မှုများ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-141",
@@ -5789,7 +5929,8 @@
     "answer": 1,
     "explanationMm": "Longitude သည် Prime Meridian မှ အရှေ့ သို့မဟုတ် အနောက် အကွာအဝေးကို တိုင်းတာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "compass"
   },
   {
    "id": "ged-ss-lesson-142",
@@ -5830,7 +5971,8 @@
     "answer": 3,
     "explanationMm": "ရာသီများသည် ကမ္ဘာမြေဝင်ရိုး တိမ်းစောင်းမှုကြောင့် ဖြစ်ပေါ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-143",
@@ -5871,7 +6013,8 @@
     "answer": 2,
     "explanationMm": "Situation ဆိုသည်မှာ အခြားနေရာများနှင့် ဆက်နွယ်မှုအရ တည်နေရာ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "compass"
   },
   {
    "id": "ged-ss-lesson-144",
@@ -5912,7 +6055,8 @@
     "answer": 0,
     "explanationMm": "Megacity ဆိုသည်မှာ လူဦးရေ 10 သန်းနှင့်အထက် ရှိသော မြို့ပြဒေသ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-ss-lesson-145",
@@ -5953,7 +6097,8 @@
     "answer": 3,
     "explanationMm": "အထက်ပိုင်းအသုံးပြုမှုက အောက်ပိုင်းရေကို လျှော့ချလျှင် ပဋိပက္ခ ဖြစ်ပေါ်နိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-146",
@@ -5994,7 +6139,8 @@
     "answer": 1,
     "explanationMm": "ရေကြီးကာကွယ်ရေး တည်ဆောက်ခြင်းသည် adaptation ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-147",
@@ -6035,7 +6181,8 @@
     "answer": 1,
     "explanationMm": "1 စင်တီမီတာသည် 1 ကီလိုမီတာဖြစ်သောကြောင့် 3 စင်တီမီတာသည် 3 ကီလိုမီတာ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "compass"
   },
   {
    "id": "ged-ss-lesson-148",
@@ -6076,7 +6223,8 @@
     "answer": 2,
     "explanationMm": "Himalaya တောင်တန်းများသည် plate နှစ်ခု တိုက်မိခြင်းကြောင့် ဖြစ်ပေါ်လာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-149",
@@ -6117,7 +6265,8 @@
     "answer": 2,
     "explanationMm": "Gulf Stream က ဥရောပအနောက်ပိုင်းကို ပိုမိုနွေးထွေးစေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-150",
@@ -6158,7 +6307,8 @@
     "answer": 2,
     "explanationMm": "Nation-state တွင် နိုင်ငံရေးနယ်နိမိတ်နှင့် ယဉ်ကျေးမှုအုပ်စု အနီးစပ်ဆုံး ကိုက်ညီသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "compass"
   },
   {
    "id": "ged-ss-lesson-151",
@@ -6199,7 +6349,8 @@
     "answer": 0,
     "explanationMm": "ဤအချက်က စာရင်းပါအာဏာများကို အကောင်အထည်ဖော်ရန် လိုအပ်သော ဥပဒေများ ပြုလုပ်ခွင့် ပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-ss-lesson-152",
@@ -6240,7 +6391,8 @@
     "answer": 1,
     "explanationMm": "ပြည်နယ်ခြားခရီးသွားများကို ဝန်ဆောင်မှုပေးခြင်းသည် ပြည်နယ်အချင်းချင်း ကုန်သွယ်မှုနှင့် ဆက်စပ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-153",
@@ -6281,7 +6433,8 @@
     "answer": 2,
     "explanationMm": "သမ္မတ၏ pardon အာဏာသည် ဖက်ဒရယ်ရာဇဝတ်မှုများအတွက်သာ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-154",
@@ -6322,7 +6475,8 @@
     "answer": 3,
     "explanationMm": "ဒုတိယသမ္မတသည် acting president ဖြစ်လာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-155",
@@ -6363,7 +6517,8 @@
     "answer": 0,
     "explanationMm": "Oversight သည် ဥပဒေနှင့် ရန်ပုံငွေ အကောင်အထည်ဖော်ပုံကို စောင့်ကြည့်ခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-156",
@@ -6404,7 +6559,8 @@
     "answer": 1,
     "explanationMm": "Cloture အတွက် ပုံမှန်အားဖြင့် Senator 60 ဦး လိုအပ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-157",
@@ -6445,7 +6601,8 @@
     "answer": 2,
     "explanationMm": "House နေရာများကို သန်းခေါင်စာရင်း လူဦးရေအပေါ် အခြေခံ၍ ခွဲဝေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-158",
@@ -6486,7 +6643,8 @@
     "answer": 3,
     "explanationMm": "တစ်သက်တာ သက်တမ်းသည် တရားသူကြီးများကို နိုင်ငံရေးဖိအားမှ ကာကွယ်ရန် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-159",
@@ -6527,7 +6685,8 @@
     "answer": 0,
     "explanationMm": "District court သည် သက်သေနှင့် အထောက်အထားများကို စတင်ကြားနာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-160",
@@ -6568,7 +6727,8 @@
     "answer": 1,
     "explanationMm": "Stare decisis သည် ယခင်စီရင်ထုံးများကို လိုက်နာခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-161",
@@ -6609,7 +6769,8 @@
     "answer": 2,
     "explanationMm": "Incorporation က Bill of Rights အကာအကွယ်များကို ပြည်နယ်များအပေါ် သက်ရောက်စေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-162",
@@ -6650,7 +6811,8 @@
     "answer": 3,
     "explanationMm": "Prior restraint သည် ထုတ်ဝေခြင်းမပြုမီ ပိတ်ပင်ခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-ss-lesson-163",
@@ -6691,7 +6853,8 @@
     "answer": 0,
     "explanationMm": "Establishment Clause က တရားဝင်ဘာသာ သတ်မှတ်ခြင်းကို တားမြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-164",
@@ -6732,7 +6895,8 @@
     "answer": 1,
     "explanationMm": "Probable cause သည် ရာဇဝတ်မှု သို့မဟုတ် သက်သေရှိကြောင်း ယုံကြည်ရန် ကျိုးကြောင်းရှိသော အခြေခံ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-165",
@@ -6773,7 +6937,8 @@
     "answer": 2,
     "explanationMm": "ထိန်းသိမ်းခံရပြီး မေးမြန်းခံရသောအခါ Miranda warning လိုအပ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-166",
@@ -6814,7 +6979,8 @@
     "answer": 3,
     "explanationMm": "Double jeopardy က တူညီသော မှုအတွက် နှစ်ကြိမ် စီရင်ခြင်းမှ တားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-167",
@@ -6855,7 +7021,8 @@
     "answer": 0,
     "explanationMm": "Plurality စနစ်တွင် မဲအများဆုံးရသူ အနိုင်ရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-168",
@@ -6896,7 +7063,8 @@
     "answer": 1,
     "explanationMm": "Recall သည် သက်တမ်းမကုန်မီ အရာရှိကို ဖယ်ရှားရန် မဲခွဲခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-169",
@@ -6937,7 +7105,8 @@
     "answer": 2,
     "explanationMm": "Super PAC သည် ကိုယ်စားလှယ်လောင်းနှင့် လွတ်လပ်စွာ လုပ်ဆောင်ရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-170",
@@ -6978,7 +7147,8 @@
     "answer": 3,
     "explanationMm": "52% ±3 ဆိုသည်မှာ 49% မှ 55% အတွင်း ဖြစ်နိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-ss-lesson-171",
@@ -7019,7 +7189,8 @@
     "answer": 0,
     "explanationMm": "အစိုးရကျောင်းများကို ပြည်နယ်နှင့် ဒေသအစိုးရများက အဓိက လည်ပတ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-ss-lesson-172",
@@ -7060,7 +7231,8 @@
     "answer": 1,
     "explanationMm": "Rulemaking တွင် အဆိုပြုချက်ထုတ်ပြန်ပြီး ပြည်သူ့မှတ်ချက် လက်ခံရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-173",
@@ -7101,7 +7273,8 @@
     "answer": 2,
     "explanationMm": "Habeas corpus က ထိန်းသိမ်းမှုကို တရားရုံးတွင် စိန်ခေါ်ခွင့် ပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-ss-lesson-174",
@@ -7142,7 +7315,8 @@
     "answer": 3,
     "explanationMm": "ဖက်ဒရယ်ရွေးကောက်ပွဲ မဲပေးခွင့်သည် နိုင်ငံသားများအတွက်သာ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-ss-lesson-175",
@@ -7183,7 +7357,8 @@
     "answer": 0,
     "explanationMm": "'Shall' သည် လိုအပ်ချက် သို့မဟုတ် တာဝန်ကို ပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-176",
@@ -7224,7 +7399,8 @@
     "answer": 1,
     "explanationMm": "Mayflower Compact သည် ကိုယ်ပိုင်အုပ်ချုပ်မှုအတွက် သဘောတူညီချက် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-ss-lesson-177",
@@ -7265,7 +7441,8 @@
     "answer": 2,
     "explanationMm": "Great Awakening က ရိုးရာအာဏာကို မေးခွန်းထုတ်ရန် အားပေးခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-178",
@@ -7306,7 +7483,8 @@
     "answer": 3,
     "explanationMm": "ဗြိတိန်သည် စစ်အကြွေးနှင့် ကာကွယ်ရေးကုန်ကျစရိတ်အတွက် အခွန်ကောက်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-ss-lesson-179",
@@ -7347,7 +7525,8 @@
     "answer": 0,
     "explanationMm": "Tea Party သည် ကိုယ်စားပြုမှုမရှိဘဲ အခွန်ကောက်ခြင်းကို ဆန့်ကျင်ခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-180",
@@ -7388,7 +7567,8 @@
     "answer": 1,
     "explanationMm": "Common Sense က ဗြိတိန်မှ လွတ်လပ်ရေးကို ထောက်ခံခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-181",
@@ -7429,7 +7609,8 @@
     "answer": 2,
     "explanationMm": "Washington သည် သက်တမ်းနှစ်ကြိမ်သာ ထမ်းဆောင်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-182",
@@ -7470,7 +7651,8 @@
     "answer": 3,
     "explanationMm": "Louisiana Purchase က နိုင်ငံနယ်မြေကို နှစ်ဆခန့် ကျယ်ပြန့်စေခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-183",
@@ -7511,7 +7693,8 @@
     "answer": 0,
     "explanationMm": "ဗြိတိန်၏ သင်္ဘောသားအတင်းခေါ်ယူမှုသည် စစ်အကြောင်းရင်းတစ်ခု ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-184",
@@ -7552,7 +7735,8 @@
     "answer": 1,
     "explanationMm": "Jackson က ဘဏ်ကို အခွင့်ထူးခံအဖွဲ့အဖြစ် မြင်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-185",
@@ -7593,7 +7777,8 @@
     "answer": 2,
     "explanationMm": "Manifest Destiny သည် တိုက်တစ်ဝန်း ကျယ်ပြန့်ရန် အယူအဆ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-186",
@@ -7634,7 +7819,8 @@
     "answer": 3,
     "explanationMm": "Kansas တွင် ကျွန်စနစ်ကျယ်ပြန့်မှုအပေါ် ပဋိပက္ခ ဖြစ်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-187",
@@ -7675,7 +7861,8 @@
     "answer": 0,
     "explanationMm": "Lincoln က တန်းတူညီမျှမှုနှင့် ဒီမိုကရေစီကို အလေးပေးခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-188",
@@ -7716,7 +7903,8 @@
     "answer": 1,
     "explanationMm": "Bureau က ပညာရေး၊ အစားအစာ၊ ဆေးကုသမှုနှင့် အလုပ်အကိုင် ကူညီခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-189",
@@ -7757,7 +7945,8 @@
     "answer": 2,
     "explanationMm": "တိုက်ဖြတ်မီးရထားက အရှေ့နှင့် အနောက်ကို ဆက်သွယ်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-190",
@@ -7798,7 +7987,8 @@
     "answer": 3,
     "explanationMm": "Pendleton Act က အရည်အချင်းအခြေပြု ခန့်အပ်မှုစနစ် ဖန်တီးခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-191",
@@ -7839,7 +8029,8 @@
     "answer": 0,
     "explanationMm": "The Jungle က အစားအစာနှင့် အသားဘေးကင်းရေး ဥပဒေများ ဖြစ်စေခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-192",
@@ -7880,7 +8071,8 @@
     "answer": 1,
     "explanationMm": "နှစ်ဆယ့်တစ်ခုမြောက် ပြင်ဆင်ချက်က Prohibition ကို ပယ်ဖျက်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-193",
@@ -7921,7 +8113,8 @@
     "answer": 2,
     "explanationMm": "အပ်ငွေရှင်များ အပြိုင်ထုတ်ယူခြင်းက ဘဏ်အကျပ်အတည်း ဖြစ်စေခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-194",
@@ -7962,7 +8155,8 @@
     "answer": 3,
     "explanationMm": "Pearl Harbor တိုက်ခိုက်မှုအပြီးတွင် အမေရိကသည် ဂျပန်ကို စစ်ကြေညာခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-195",
@@ -8003,7 +8197,8 @@
     "answer": 0,
     "explanationMm": "Marshall Plan က အနောက်ဥရောပ ပြန်လည်တည်ဆောက်ရန် စီးပွားရေးအကူအညီ ပေးခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-196",
@@ -8044,7 +8239,8 @@
     "answer": 1,
     "explanationMm": "မြစ်များက စိုက်ပျိုးရေးနှင့် သယ်ယူပို့ဆောင်ရေးအတွက် ရေပေးခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "ged-ss-lesson-197",
@@ -8085,7 +8281,8 @@
     "answer": 2,
     "explanationMm": "Athens သည် နိုင်ငံသားများ တိုက်ရိုက်မဲပေးသော ဒီမိုကရေစီကို ဖော်ဆောင်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-198",
@@ -8126,7 +8323,8 @@
     "answer": 3,
     "explanationMm": "အနောက်ရောမအင်ပါယာသည် 476 တွင် ကျဆင်းခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-199",
@@ -8167,7 +8365,8 @@
     "answer": 0,
     "explanationMm": "Silk Road သည် အာရှနှင့် ဥရောပကို ဆက်သွယ်သော လမ်းကြောင်းကွန်ရက် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-200",
@@ -8208,7 +8407,8 @@
     "answer": 1,
     "explanationMm": "မြေပေးခြင်းအစား သစ္စာနှင့် စစ်မှုထမ်းခြင်းကို ရယူခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-201",
@@ -8249,7 +8449,8 @@
     "answer": 2,
     "explanationMm": "Pax Mongolica သည် မွန်ဂိုအုပ်ချုပ်မှုအောက် ကုန်သွယ်မှုလုံခြုံခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-202",
@@ -8290,7 +8491,8 @@
     "answer": 3,
     "explanationMm": "ပုံနှိပ်စက်က စာအုပ်များကို ဈေးသက်သာပြီး ကျယ်ပြန့်စေခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-203",
@@ -8331,7 +8533,8 @@
     "answer": 0,
     "explanationMm": "95 Theses က ကက်သလစ်ဘုရားကျောင်း၏ လုပ်ဆောင်မှုများကို ဝေဖန်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-204",
@@ -8372,7 +8575,8 @@
     "answer": 1,
     "explanationMm": "Columbian Exchange သည် အပင်၊ တိရစ္ဆာန်၊ လူနှင့် ရောဂါများ ဖလှယ်ခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-205",
@@ -8413,7 +8617,8 @@
     "answer": 2,
     "explanationMm": "Middle Passage သည် ကျွန်ခံရသော အာဖရိကလူမျိုးများ၏ အတ္တလန္တိတ်ဖြတ်ခရီး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-206",
@@ -8454,7 +8659,8 @@
     "answer": 3,
     "explanationMm": "Haiti တော်လှန်ရေးကို ကျွန်ခံရသူများက အဓိက ဦးဆောင်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-207",
@@ -8495,7 +8701,8 @@
     "answer": 0,
     "explanationMm": "စက်မှုတော်လှန်ရေးသည် ဗြိတိန်တွင် စတင်ခဲ့သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-208",
@@ -8536,7 +8743,8 @@
     "answer": 1,
     "explanationMm": "ကုန်ကြမ်းနှင့် ဈေးကွက်လိုအပ်ချက်သည် နယ်ချဲ့စနစ်၏ အကြောင်းရင်းတစ်ခု ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-209",
@@ -8577,7 +8785,8 @@
     "answer": 2,
     "explanationMm": "စစ်အင်အား၊ မဟာမိတ်၊ နယ်ချဲ့စနစ်နှင့် အမျိုးသားရေးတို့သည် အဓိကအကြောင်းရင်းများ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-210",
@@ -8618,7 +8827,8 @@
     "answer": 3,
     "explanationMm": "ကိုလိုနီဖျက်သိမ်းမှုသည် ကိုလိုနီများ လွတ်လပ်ရေးရခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "ged-ss-lesson-211",
@@ -8659,7 +8869,8 @@
     "answer": 0,
     "explanationMm": "ဘတ်ဂျက်ကန့်သတ်ချက်သည် ဝင်ငွေနှင့် ဈေးနှုန်းအရ ဝယ်နိုင်သော ပေါင်းစပ်မှုများကို ပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-ss-lesson-212",
@@ -8700,7 +8911,8 @@
     "answer": 1,
     "explanationMm": "ပုံသေအရင်းအမြစ်အပေါ် အလုပ်သမားထပ်ထည့်လျှင် ထပ်တိုးထုတ်လုပ်မှု လျော့လာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-213",
@@ -8741,7 +8953,8 @@
     "answer": 2,
     "explanationMm": "ဝင်ရောက်မှုကြောင့် ရေရှည်စီးပွားရေးအမြတ်သည် သုညခန့် ဖြစ်လာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "supply-demand"
   },
   {
    "id": "ged-ss-lesson-214",
@@ -8782,7 +8995,8 @@
     "answer": 3,
     "explanationMm": "Monopoly သည် ဈေးနှုန်းမြင့်ပြီး ပမာဏနည်းစွာ ရောင်းသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "supply-demand"
   },
   {
    "id": "ged-ss-lesson-215",
@@ -8823,7 +9037,8 @@
     "answer": 0,
     "explanationMm": "Oligopoly တွင် လုပ်ငန်းကြီးအနည်းငယ်က လွှမ်းမိုးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "supply-demand"
   },
   {
    "id": "ged-ss-lesson-216",
@@ -8864,7 +9079,8 @@
     "answer": 1,
     "explanationMm": "လုပ်ငန်းများစွာသည် အလားတူသော်လည်း ကွဲပြားသောပစ္စည်းများ ရောင်းသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "supply-demand"
   },
   {
    "id": "ged-ss-lesson-217",
@@ -8905,7 +9121,8 @@
     "answer": 2,
     "explanationMm": "စုပေါင်းညှိနှိုင်းမှုသည် သမဂ္ဂနှင့် အလုပ်ရှင်အကြား ညှိနှိုင်းခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-218",
@@ -8946,7 +9163,8 @@
     "answer": 3,
     "explanationMm": "အသင့်အတင့်တိုးမြှင့်မှုများ၏ အလုပ်အကိုင်သက်ရောက်မှုသည် ပုံမှန်အားဖြင့် နည်းပါးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "supply-demand"
   },
   {
    "id": "ged-ss-lesson-219",
@@ -8987,7 +9205,8 @@
     "answer": 0,
     "explanationMm": "ဈေးကွက်ဈေးထက် နိမ့်သော ငှားခထိန်းချုပ်မှုက ရှားပါးမှု ဖြစ်စေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "supply-demand"
   },
   {
    "id": "ged-ss-lesson-220",
@@ -9028,7 +9247,8 @@
     "answer": 1,
     "explanationMm": "GDP သည် ဝင်ငွေဖြန့်ဝေမှုနှင့် ပတ်ဝန်းကျင်ပျက်စီးမှုကို တိုက်ရိုက်မတိုင်းပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-ss-lesson-221",
@@ -9069,7 +9289,8 @@
     "answer": 2,
     "explanationMm": "တောင်းဆိုမှုတိုးလျှင် ထုတ်လုပ်မှုနှင့် ဈေးနှုန်းများ တိုးလာနိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "supply-demand"
   },
   {
    "id": "ged-ss-lesson-222",
@@ -9110,7 +9331,8 @@
     "answer": 3,
     "explanationMm": "Stagflation သည် ငွေဖောင်းပွမှုမြင့်၊ အလုပ်လက်မဲ့မြင့်ပြီး ကြီးထွားမှုနှေးခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-ss-lesson-223",
@@ -9151,7 +9373,8 @@
     "answer": 0,
     "explanationMm": "အလုပ်လက်မဲ့ထောက်ပံ့မှုတိုးခြင်းသည် automatic stabilizer ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-224",
@@ -9192,7 +9415,8 @@
     "answer": 1,
     "explanationMm": "စာချုပ်ဝယ်ယူခြင်းက ဘဏ်စနစ်ထဲသို့ ငွေထည့်ပြီး အတိုးနှုန်း ကျဆင်းစေနိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-225",
@@ -9233,7 +9457,8 @@
     "answer": 2,
     "explanationMm": "Velocity သည် ငွေကို ကာလတစ်ခုအတွင်း အသုံးပြုသော အကြိမ်ရေကို တိုင်းတာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "supply-demand"
   },
   {
    "id": "ged-ss-lesson-226",
@@ -9274,7 +9499,8 @@
     "answer": 3,
     "explanationMm": "အစိုးရချေးယူမှုက အတိုးနှုန်းမြင့်စေပြီး ပုဂ္ဂလိကရင်းနှီးမြှုပ်နှံမှုကို လျှော့နိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-227",
@@ -9315,7 +9541,8 @@
     "answer": 0,
     "explanationMm": "Trade deficit သည် သွင်းကုန်ပို့ကုန်ထက် ပိုများခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-228",
@@ -9356,7 +9583,8 @@
     "answer": 1,
     "explanationMm": "WTO သည် ကုန်သွယ်မှုစည်းမျဉ်းများ သတ်မှတ်ပြီး အငြင်းပွားမှုဖြေရှင်းရန် ကူညီသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-229",
@@ -9397,7 +9625,8 @@
     "answer": 2,
     "explanationMm": "အဖွဲ့အစည်းကောင်းများက ပိုင်ဆိုင်မှုအခွင့်အရေးကို ကာကွယ်ပြီး အဂတိလျှော့ချသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-ss-lesson-230",
@@ -9438,7 +9667,8 @@
     "answer": 3,
     "explanationMm": "5% မှ 6% သို့ တိုးခြင်းသည် တစ်ရာခိုင်နှုန်းအမှတ် တိုးခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "ged-ss-lesson-231",
@@ -9479,7 +9709,8 @@
     "answer": 0,
     "explanationMm": "Contour line များ နီးကပ်လျှင် တောင်စောင်း မတ်စောက်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "compass"
   },
   {
    "id": "ged-ss-lesson-232",
@@ -9520,7 +9751,8 @@
     "answer": 1,
     "explanationMm": "ဇန်နဝါရီတွင် အပူချိန်မြင့်ခြင်းသည် တောင်ကမ္ဘာခြမ်း၏ နွေရာသီ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "water-cycle"
   },
   {
    "id": "ged-ss-lesson-233",
@@ -9561,7 +9793,8 @@
     "answer": 2,
     "explanationMm": "El Niño သည် ပစိဖိတ်အရှေ့ပိုင်း ရေမျက်နှာပြင် ပူနွေးလာခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-234",
@@ -9602,7 +9835,8 @@
     "answer": 3,
     "explanationMm": "မုတ်သုံသည် ရာသီအလိုက် လေဦးတည်ချက် ပြောင်းလဲခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "water-cycle"
   },
   {
    "id": "ged-ss-lesson-235",
@@ -9643,7 +9877,8 @@
     "answer": 0,
     "explanationMm": "တောင်တစ်ဘက်တွင် မိုးရွာပြီး အခြားဘက်တွင် ခြောက်သွေ့ခြင်းသည် rain shadow ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-236",
@@ -9684,7 +9919,8 @@
     "answer": 1,
     "explanationMm": "စိုက်ပျိုးမြေနှင့် မွေးမြူရေးအတွက် မြေရှင်းလင်းမှုသည် အဓိကအကြောင်းရင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-237",
@@ -9725,7 +9961,8 @@
     "answer": 2,
     "explanationMm": "ဒီရေတောများသည် လှိုင်းအင်အားနှင့် တိုက်စားမှုကို လျှော့ချပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-238",
@@ -9766,7 +10003,8 @@
     "answer": 3,
     "explanationMm": "Ring of Fire သည် ပစိဖိတ်သမုဒ္ဒရာပတ်ဝန်းကျင်တွင် တည်ရှိသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-239",
@@ -9807,7 +10045,8 @@
     "answer": 0,
     "explanationMm": "အဆင့်ဆင့်စိုက်ပျိုးမှုက မြေဆီလွှာတိုက်စားမှု လျှော့ချသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-ss-lesson-240",
@@ -9848,7 +10087,8 @@
     "answer": 1,
     "explanationMm": "အစက်ချစနစ်သည် ရေကို အပင်အမြစ်သို့ တိုက်ရိုက်ပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "water-cycle"
   },
   {
    "id": "ged-ss-lesson-241",
@@ -9889,7 +10129,8 @@
     "answer": 2,
     "explanationMm": "မီးတောင်လှုပ်ရှားမှုရှိသော ဒေသများတွင် မြေအပူစွမ်းအင် ရရှိနိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-242",
@@ -9930,7 +10171,8 @@
     "answer": 3,
     "explanationMm": "အစားအစာလုံခြုံမှုသည် လုံလောက်ပြီး အာဟာရရှိသော အစားအစာကို ပုံမှန်ရရှိနိုင်ခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-243",
@@ -9971,7 +10213,8 @@
     "answer": 0,
     "explanationMm": "အောက်ခြေကျယ်ခြင်းသည် ကလေးများပြားခြင်းကို ပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-ss-lesson-244",
@@ -10012,7 +10255,8 @@
     "answer": 1,
     "explanationMm": "Brain drain သည် ကျွမ်းကျင်ပညာရှင်များ နိုင်ငံမှ ထွက်ခွာခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "ged-ss-lesson-245",
@@ -10053,7 +10297,8 @@
     "answer": 2,
     "explanationMm": "Informal settlement များတွင် မြေပိုင်ဆိုင်မှုသေချာမှုနှင့် အခြေခံဝန်ဆောင်မှုများ နည်းပါးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-246",
@@ -10094,7 +10339,8 @@
     "answer": 3,
     "explanationMm": "ယဉ်ကျေးမှုမြေမျက်နှာသွင်ပြင်သည် လူသားယဉ်ကျေးမှုက မြေကို ပုံဖော်ထားခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-247",
@@ -10135,7 +10381,8 @@
     "answer": 0,
     "explanationMm": "Chokepoint သည် ကုန်သွယ်သင်္ဘောများစွာ ဖြတ်သန်းရသော ကျဉ်းမြောင်းသော ရေလမ်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "compass"
   },
   {
    "id": "ged-ss-lesson-248",
@@ -10176,7 +10423,8 @@
     "answer": 1,
     "explanationMm": "Antarctic Treaty က အန္တာတိကကို ငြိမ်းချမ်းသော သိပ္ပံသုတေသနအတွက် သတ်မှတ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "ged-ss-lesson-249",
@@ -10217,7 +10465,8 @@
     "answer": 2,
     "explanationMm": "Remote sensing သည် ဂြိုဟ်တု သို့မဟုတ် လေယာဉ်မှ အချက်အလက် စုဆောင်းခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "compass"
   },
   {
    "id": "ged-ss-lesson-250",
@@ -10258,7 +10507,8 @@
     "answer": 3,
     "explanationMm": "အညွှန်းသည် မြေပုံသင်္ကေတနှင့် အရောင်များကို ရှင်းပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "compass"
   }
  ]
 }
