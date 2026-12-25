@@ -445,6 +445,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text(widget.title, overflow: TextOverflow.ellipsis),
+        actions: calculatorActions(context, s, widget.pack.subject),
       ),
       body: _page(
         context,
