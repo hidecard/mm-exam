@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
 
@@ -47,6 +48,44 @@ void main() {
     expect(withDiagram.diagram, 'triangle');
     final without = Lesson.fromJson({'id': 'x2', 'titleEn': 'Reading'});
     expect(without.diagram, isNull);
+    final object = Lesson.fromJson({
+      'id': 'x3',
+      'titleEn': 'Hooke',
+      'diagram': {
+        'type': 'force-extension',
+        'titleMm': 'Hooke',
+        'titleEn': 'Hooke Law',
+        'labels': ['x (m)', 'F (N)', 'F = kx'],
+        'values': [1, 2],
+      },
+    });
+    expect(object.diagram, 'force-extension');
+    expect(object.diagramLabels, contains('F = kx'));
+    expect(object.diagramValues, [1, 2]);
+    expect(object.diagramTitleEn, 'Hooke Law');
+  });
+
+  test('diagram content does not repeat across lessons (v1.5.2 audit)', () {
+    final counts = <String, int>{};
+    var tagged = 0;
+    for (final file in Directory('assets/lessons').listSync()) {
+      if (!file.path.endsWith('.json') || file.path.endsWith('index.json')) {
+        continue;
+      }
+      final data = jsonDecode(File(file.path).readAsStringSync()) as Map;
+      for (final raw in data['lessons'] as List) {
+        final lesson = Lesson.fromJson(Map<String, dynamic>.from(raw as Map));
+        if (lesson.diagram == null) continue;
+        tagged++;
+        final key =
+            '${lesson.diagram}|${lesson.diagramLabels.join('~')}|${lesson.diagramValues.join(',')}';
+        counts[key] = (counts[key] ?? 0) + 1;
+      }
+    }
+    expect(tagged, 3116);
+    final worst = counts.values.reduce((a, b) => a > b ? a : b);
+    expect(worst, lessThanOrEqualTo(20),
+        reason: 'no identical diagram content in >20 lessons');
   });
 
   test('writing/grammar diagram types are registered', () {
@@ -62,7 +101,7 @@ void main() {
         'pie-chart',
       ]),
     );
-    expect(lessonDiagramTypes, hasLength(22));
+    expect(lessonDiagramTypes, hasLength(27));
   });
 
   testWidgets('every diagram type renders at phone width, light and dark', (
@@ -178,6 +217,61 @@ void main() {
       name: 'diagrams-writing-dark',
       brightness: Brightness.dark,
       types: const ['venn', 'flowchart', 'pie-chart'],
+    );
+  });
+
+  // v1.5.2 preview: exact lessons from Smith's screenshots, phone dark.
+  testWidgets('golden smith diagram examples dark', (tester) async {
+    await loadRealFonts();
+    tester.view.physicalSize = const Size(400, 1600);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    Lesson load(String pack, String id) {
+      final data = jsonDecode(
+        File('assets/lessons/$pack.json').readAsStringSync(),
+      ) as Map;
+      final raw = (data['lessons'] as List).firstWhere(
+        (l) => (l as Map)['id'] == id,
+      );
+      return Lesson.fromJson(Map<String, dynamic>.from(raw as Map));
+    }
+
+    final lessons = [
+      load('grade12-physics', 'g12-phy-lesson-30'), // Hooke
+      load('grade12-physics', 'g12-phy-lesson-01'), // motion
+      load('grade12-myanmar', 'g12-my-lesson-grammar-01'), // nouns/verbs
+      load('grade12-english', 'grade12-english-lesson-25'), // reported
+      load('grade12-english', 'grade12-english-lesson-19'), // modal
+      load('grade12-biology', 'g12-bio-lesson-18'), // bulk transport
+      load('grade12-english', 'grade12-english-lesson-14'), // past simple
+    ];
+    expect(lessons.map((l) => l.diagram).toSet(), hasLength(7));
+    await tester.pumpWidget(
+      app(
+        Brightness.dark,
+        ListView(
+          padding: const EdgeInsets.all(16),
+          children: [
+            for (final lesson in lessons) ...[
+              LessonDiagram(
+                type: lesson.diagram!,
+                mm: true,
+                labels: lesson.diagramLabels,
+                values: lesson.diagramValues,
+                titleMm: lesson.diagramTitleMm,
+                titleEn: lesson.diagramTitleEn,
+              ),
+              const SizedBox(height: 14),
+            ],
+          ],
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+    await expectLater(
+      find.byType(MaterialApp),
+      matchesGoldenFile('goldens/diagrams-smith-examples-dark.png'),
     );
   });
 }
