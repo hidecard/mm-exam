@@ -42,7 +42,16 @@
     "explanationMm": "အဆင့် ၁ — စာပိုဒ်တစ်ခုလုံးကို ခြုံငုံသောအဖြေကို ရှာပါ။ အဆင့် ၂ — ရေတွင်းပြင်ခြင်းနှင့် သင်ပေးခြင်းနှစ်ခုလုံး ပါသောအဖြေမှာ ဒုတိယရွေးချယ်စရာဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "အဓိကအတွေးကို ရှာဖွေခြင်း",
+    "titleEn": "Finding the Main Idea",
+    "labels": [
+     "အဓိကအတွေးဆိုသည်မှာ အဘယ်နည်း",
+     "အဆင့်ဆင့် ရှာဖွေနည်း",
+     "အဖြစ်များသော အမှားများ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-02",
@@ -84,7 +93,16 @@
     "explanationMm": "အဆင့် ၁ — လုပ်ဆောင်ချက်များကို ကြည့်ပါ။ အဆင့် ၂ — မြေပုံကို အကြိမ်ကြိမ်စစ်ခြင်းနှင့် အပိုဓာတ်မီးထည့်ခြင်းက စေ့စပ်စွာ ပြင်ဆင်တတ်ကြောင်း ပြသည်။"
    },
    "free": true,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ကောက်ချက်ချခြင်းနှင့် စကားလုံးအဓိပ္ပာယ်",
+    "titleEn": "Inference and Vocabulary in Context",
+    "labels": [
+     "ကောက်ချက်ချခြင်းဆိုသည်မှာ",
+     "အထောက်အထားဖြင့် စစ်ဆေးခြင်း",
+     "စကားလုံးအဓိပ္ပာယ်ကို အခြေအနေမှ ရှ…"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-03",
@@ -126,7 +144,16 @@
     "explanationMm": "အဆင့် ၁ — အဆိုမှာ စာဖတ်ခြင်းက ဝေါဟာရတိုးစေခြင်းဖြစ်သည်။ အဆင့် ၂ — နေ့စဉ်စာဖတ်သူများ စကားလုံးအသစ် ပိုသင်ယူကြောင်း လေ့လာမှုက တိုက်ရိုက်ထောက်ခံသည်။"
    },
    "free": true,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အဆိုနှင့် အထောက်အထား",
+    "titleEn": "Claim and Evidence",
+    "labels": [
+     "Claim and Evidence",
+     "အဆိုကို ခွဲခြားခြင်း",
+     "ခိုင်မာသော အထောက်အထား"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-04",
@@ -168,7 +195,16 @@
     "explanationMm": "အဆင့် ၁ — အကြောင်းပြချက်မှာ လူကြိုက်များခြင်းဖြစ်သည်။ အဆင့် ၂ — သင်ယူမှုအပေါ် အကျိုးသက်ရောက်မှု အထောက်အထား မပါသောကြောင့် အားနည်းသည်။"
    },
    "free": true,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အားနည်းသော ဆင်ခြင်မှုနှင့် ဆန့်ကျင်ဘက်အမြင်",
+    "titleEn": "Weak Arguments and Counterarguments",
+    "labels": [
+     "Weak Arguments and Counterarg…",
+     "အဖြစ်များသော အားနည်းချက်များ",
+     "ဆန့်ကျင်ဘက်အမြင်ကို ကိုင်တွယ်ခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-05",
@@ -210,7 +246,20 @@
     "explanationMm": "အဆင့် ၁ — အဓိကနာမ်မှာ box ဖြစ်သည်။ အဆင့် ၂ — ဧကဝစနဖြစ်သောကြောင့် is သုံးရသည်။"
    },
    "free": true,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "နာမ်ကြိယာ ကိုက်ညီမှုနှင့် နာမ်စား",
+    "titleEn": "Agreement and Pronouns",
+    "labels": [
+     "Agreement and Pronouns",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "checks",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-06",
@@ -252,7 +301,20 @@
     "explanationMm": "အဆင့် ၁ — စာရင်းပုံစံကို ကြည့်ပါ။ အဆင့် ၂ — reading, swimming, cycling ဟု verb-ing ပုံစံ တူညီစွာ စီထားသည်။"
    },
    "free": true,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "သတ်ပုံနှင့် ဝါကျဖွဲ့စည်းပုံ",
+    "titleEn": "Punctuation and Sentence Structure",
+    "labels": [
+     "Punctuation and Sentence…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "reads",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-07",
@@ -294,7 +356,16 @@
     "explanationMm": "အဆင့် ၁ — နိဒါန်း၏ ရည်ရွယ်ချက်ကို စဉ်းစားပါ။ အဆင့် ၂ — မည်သည့်ဘက် ပိုခိုင်မာကြောင်းနှင့် အကြောင်းရင်းကို ဖော်ပြရမည်။"
    },
    "free": true,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "တိုးချဲ့အဖြေ စီစဉ်ရေးသားခြင်း",
+    "titleEn": "Planning the Extended Response",
+    "labels": [
+     "Planning the Extended Response",
+     "မေးခွန်းကို နားလည်ခြင်း",
+     "စာစီစာကုံး ဖွဲ့စည်းပုံ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-08",
@@ -336,7 +407,16 @@
     "explanationMm": "အဆင့် ၁ — အထောက်အထား၏ အားနည်းချက်ကို ဖော်ပြသောဝါကျကို ရှာပါ။ အဆင့် ၂ — ကိန်းဂဏန်းမပါခြင်းကို ထောက်ပြသောဝါကျသည် ဆန်းစစ်မှုဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အထောက်အထားကို ဆန်းစစ်ခြင်း",
+    "titleEn": "Analysing Evidence in Your Essay",
+    "labels": [
+     "Analysing Evidence in Your Es…",
+     "အကျဉ်းချုပ်နှင့် ဆန်းစစ်မှု ကွာခြ…",
+     "တိကျသော အသေးစိတ် သုံးခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-09",
@@ -378,7 +458,16 @@
     "explanationMm": "အလုပ်လုပ်နေသော လူကြီးများ ညနေအတန်းတက်ပြီး ဒီပလိုမာရခြင်းသည် အဓိကအတွေးကို တိုက်ရိုက်သက်သေပြသည်။ ကျန်အချက်များသည် မှန်နိုင်သော်လည်း မဆက်စပ်ပါ။"
    },
    "free": true,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "အဓိကအတွေးကို ထောက်ခံသော အသေးစိတ်အချက်များ",
+    "titleEn": "Supporting Details: Evidence for the Main Idea",
+    "labels": [
+     "အထောက်ခံအချက် ဆိုသည်မှာ",
+     "အဆင့်ဆင့် ခွဲခြားနည်း",
+     "အဖြစ်များသော အမှား"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-10",
@@ -420,7 +509,16 @@
     "explanationMm": "ကျောင်းဥယျာဉ်များက သိပ္ပံသင်ပေးပြီး အစားအစာထောက်ပံ့သည်ဟူသောဝါကျသည် စာရေးသူ၏ အချက်ကို ပြည့်စုံစွာ ဖော်ပြသည်။ ကျန်ရွေးချယ်စရာများမှာ အကြောင်းအရာအမည်များသာ ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "အကြောင်းအရာနှင့် ဗဟိုအတွေးအခေါ် ကွာခြားချက်",
+    "titleEn": "Central Idea versus Topic",
+    "labels": [
+     "Central Idea",
+     "Topic",
+     "အကြောင်းအရာသည် စကားလုံးအနည်းငယ်သာ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-11",
@@ -462,7 +560,16 @@
     "explanationMm": "လစာစုခြင်းနှင့် အပ်ချုပ်စက်စျေးနှုန်းကို လတိုင်းစစ်ခြင်းက စက်ဝယ်လိုသော ရည်ရွယ်ချက်ကို ပြသည်။ ကျန်အဖြေများအတွက် အထောက်အထား မရှိပါ။"
    },
    "free": true,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ဇာတ်ကောင်၏ ရည်ရွယ်ချက်ကို ကောက်ချက်ချခြင်း",
+    "titleEn": "Inferring Character Motivation",
+    "labels": [
+     "ရည်ရွယ်ချက်ဆိုသည်မှာ",
+     "အဆင့်ဆင့် ရှာဖွေနည်း",
+     "အဖြစ်များသော အမှား"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-12",
@@ -504,7 +611,16 @@
     "explanationMm": "ညနေဖွင့်ချိန်၊ တက်ရောက်သူ နှစ်ဆတိုးခြင်းနှင့် စောင့်ဆိုင်းစာရင်း ရှည်လာခြင်းတို့က ဝန်ဆောင်မှုတိုးချဲ့မှုကို လူထုတန်ဖိုးထားကြောင်း ပြသည်။"
    },
    "free": true,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အချက်အလက်များစွာမှ ကောက်ချက်ထုတ်ခြင်း",
+    "titleEn": "Drawing Conclusions from Multiple Clues",
+    "labels": [
+     "Drawing Conclusions from Mult…",
+     "ကောက်ချက်သည် အချက်များ၏ ပေါင်းစပ်…",
+     "အဆင့်ဆင့် နည်းလမ်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-13",
@@ -546,7 +662,16 @@
     "explanationMm": "ကျန်းမာရေးအချက်အလက်များသည် 'ယနေ့ ရေကို ရွေးပါ' ဟူသော တိုက်တွန်းချက်ကို ထောက်ခံရန် သုံးထားသောကြောင့် အဓိကရည်ရွယ်ချက်မှာ ဆွဲဆောင်ရန်ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စာရေးသူ၏ ရည်ရွယ်ချက်",
+    "titleEn": "Author's Purpose: Inform, Persuade, Entertain",
+    "labels": [
+     "ရည်ရွယ်ချက် သုံးမျိုး",
+     "အဆင့်ဆင့် ခွဲခြားနည်း",
+     "ရည်ရွယ်ချက် ရောနှောခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-14",
@@ -588,7 +713,16 @@
     "explanationMm": "'Unfortunately' နှင့် 'worried' စသော စကားလုံးများက စိုးရိမ်သော လေသံကို ပြသည်။"
    },
    "free": true,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စာရေးသူ၏ လေသံနှင့် စကားလုံးရွေးချယ်မှု",
+    "titleEn": "Tone and Word Choice in Nonfiction",
+    "labels": [
+     "လေသံ ဆိုသည်မှာ",
+     "အဆင့်ဆင့် ဖတ်ရှုနည်း",
+     "အကြောင်းအရာနှင့် လေသံ မရောပါနှင့်"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-15",
@@ -630,7 +764,16 @@
     "explanationMm": "လူမရှိသောဘူတာ၊ မှိတ်တုတ်မှိတ်တုတ်မီးနှင့် မြူဆိုင်းနေခြင်းတို့က အထီးကျန်ပြီး စိတ်မသက်မသာဖြစ်သော mood ကို ဖန်တီးသည်။"
    },
    "free": true,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ဝတ္ထုနှင့် ကဗျာတွင် စိတ်ခံစားမှုအငွေ့အသက်",
+    "titleEn": "Mood in Fiction and Poetry",
+    "labels": [
+     "Mood နှင့် Tone ကွာခြားချက်",
+     "အဆင့်ဆင့် ရှာဖွေနည်း",
+     "အဖြစ်များသော အမှား"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-16",
@@ -672,7 +815,16 @@
     "explanationMm": "မြစ်ရေကြီးခြင်းသည် cause ဖြစ်ပြီး ကူးတို့ရပ်ခြင်းသည် effect ဖြစ်ကြောင်း 'because' က ပြသည်။"
    },
    "free": true,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စာပိုဒ်ဖွဲ့စည်းပုံ — အကြောင်းနှင့် အကျိုး",
+    "titleEn": "Text Structure: Cause and Effect",
+    "labels": [
+     "အကြောင်းအကျိုး ဆက်စပ်မှု",
+     "အဆင့်ဆင့် ခွဲခြားနည်း",
+     "အချိန်ဆက်စပ်မှုနှင့် အကြောင်းအကျိ…"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-17",
@@ -714,7 +866,16 @@
     "explanationMm": "လယ်ပြင်ဆင်ခြင်း၊ မျိုးစေ့ချခြင်းနှင့် ပျိုးပင်ရွှေ့ခြင်းတို့ကို အစီအစဉ်အတိုင်း ဖော်ပြထားသောကြောင့် chronological sequence ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စာပိုဒ်ဖွဲ့စည်းပုံ — အချိန်အစီအစဉ်",
+    "titleEn": "Text Structure: Chronological Order and Sequence",
+    "labels": [
+     "အချိန်အစီအစဉ်ဖြင့် ရေးသားခြင်း",
+     "အဆင့်ဆင့် ဖတ်ရှုနည်း",
+     "အဖြစ်များသော အမှား"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-18",
@@ -756,7 +917,16 @@
     "explanationMm": "'Whereas' သည် ကွာခြားမှုကို ပြသော အချက်ပြစကားလုံးဖြစ်ပြီး ကျန်စကားလုံးများသည် တူညီမှု သို့မဟုတ် ထပ်ဖြည့်မှုကို ပြသည်။"
    },
    "free": true,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "စာပိုဒ်ဖွဲ့စည်းပုံ — နှိုင်းယှဉ်ခြင်း",
+    "titleEn": "Text Structure: Compare and Contrast",
+    "labels": [
+     "Text Structure: Com…",
+     "Contrast",
+     "တူညီမှုနှင့် ကွာခြားမှု"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-19",
@@ -798,7 +968,16 @@
     "explanationMm": "အပတ်စဉ် ရပ်ကွက်သန့်ရှင်းရေးလုပ်ခြင်းသည် အမှိုက်ပိတ်ဆို့မှုပြဿနာအတွက် တင်ပြထားသော ဖြေရှင်းနည်းဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စာပိုဒ်ဖွဲ့စည်းပုံ — ပြဿနာနှင့် ဖြေရှင်းနည်း",
+    "titleEn": "Text Structure: Problem and Solution",
+    "labels": [
+     "ပြဿနာနှင့် ဖြေရှင်းနည်း ဖွဲ့စည်းပ…",
+     "အဆင့်ဆင့် ခွဲခြားနည်း",
+     "အဖြစ်များသော အမှား"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-20",
@@ -840,7 +1019,16 @@
     "explanationMm": "ပြောပြသူက 'I' ဟု သုံး၍ ကိုယ်တိုင်ပြောပြနေသောကြောင့် first-person ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ရှုထောင့် — ပထမပုဂ္ဂိုလ်နှင့် တတိယပုဂ္ဂိုလ်",
+    "titleEn": "Point of View: First and Third Person",
+    "labels": [
+     "ပြောပြသူ မည်သူလဲ",
+     "အဆင့်ဆင့် စစ်ဆေးနည်း",
+     "ရှုထောင့်၏ အကျိုးသက်ရောက်မှု"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-21",
@@ -882,7 +1070,16 @@
     "explanationMm": "ကြောက်ရွံ့မှုမရှိဟု ဆိုသော်လည်း အန္တရာယ်တွေ့တိုင်း ပုန်းနေခြင်းက ပြောပြသူ၏ ကိုယ်တိုင်ဖော်ပြချက် မယုံကြည်ရကြောင်း ပြသည်။"
    },
    "free": true,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ပြောပြသူ၏ ယုံကြည်ရမှုနှင့် ရှုထောင့်",
+    "titleEn": "Narrator Reliability and Perspective",
+    "labels": [
+     "မယုံကြည်ရသော ပြောပြသူ",
+     "အဆင့်ဆင့် အကဲဖြတ်နည်း",
+     "ရှုထောင့်ပြောင်းလဲမှု"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-22",
@@ -924,7 +1121,16 @@
     "explanationMm": "လူကြီးထံမှ သင်ယူသော စိတ်ရှည်မှုက အကျပ်အတည်းတွင် အထောက်အကူပြုကြောင်း ဇာတ်လမ်းက ပြသည်။"
    },
    "free": true,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ဝတ္ထုတွင် အဓိကသင်ခန်းစာ (Theme)",
+    "titleEn": "Theme in Fiction",
+    "labels": [
+     "Theme ဆိုသည်မှာ",
+     "အဆင့်ဆင့် ရှာဖွေနည်း",
+     "အဖြစ်များသော အမှား"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-23",
@@ -966,7 +1172,17 @@
     "explanationMm": "ပစ္စည်းငှားရန် ငြင်းဆန်ရာမှ အိမ်နီးချင်းများ၏ ကူညီမှုနောက် မျှဝေလာခြင်းက ဇာတ်ကောင် ပြောင်းလဲသွားကြောင်း ပြသည်။"
    },
    "free": true,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ဇာတ်ကောင် ပြောင်းလဲမှုနှင့် ပဋိပက္ခ",
+    "titleEn": "Character Development and Conflict",
+    "labels": [
+     "ပဋိပက္ခ အမျိုးအစားများ",
+     "ဇာတ်ကောင် ပြောင်းလဲမှု ခြေရာခံခြင…",
+     "ငြိမ်သက်သောဇာတ်ကောင်နှင့် ပြောင်း…",
+     "ပဋိပက္ခသည် ဇာတ်လမ်းကို ရှေ့တွန်းပို့သည်"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-24",
@@ -1008,7 +1224,16 @@
     "explanationMm": "ပျားအုံသည် အလုပ်များပြီး လှုပ်ရှားနေသောနေရာ ဖြစ်သောကြောင့် ကျောင်းသားများ တက်ကြွစွာ လုပ်ဆောင်နေကြောင်း ဖော်ပြသည်။"
    },
    "free": true,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စာပေနည်းလမ်း — နှိုင်းယှဉ်ဖော်ပြချက်များ",
+    "titleEn": "Literary Devices: Simile and Metaphor",
+    "labels": [
+     "Simile နှင့် Metaphor",
+     "အဆင့်ဆင့် အဓိပ္ပာယ်ဖော်နည်း",
+     "အဖြစ်များသော အမှား"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-25",
@@ -1050,7 +1275,16 @@
     "explanationMm": "အခက်အခဲတိုင်းတွင် မီးအိမ်ထွန်းထားပြီး မိသားစုကို အိမ်ပြန်လမ်းပြခြင်းက မျှော်လင့်ချက်နှင့် လမ်းညွှန်မှုကို ကိုယ်စားပြုသည်။"
    },
    "free": true,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "သင်္ကေတနှင့် ပုံရိပ်ဖော်ဖော်ပြချက်",
+    "titleEn": "Symbolism and Imagery",
+    "labels": [
+     "သင်္ကေတ ဆိုသည်မှာ",
+     "Imagery ဖတ်ရှုနည်း",
+     "အဖြစ်များသော အမှား"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-26",
@@ -1092,7 +1326,16 @@
     "explanationMm": "သစ်ပင်စိုက်ခြင်း၊ အပူချိန်ကျခြင်းနှင့် ဈေးဝယ်သူများလာခြင်းဟူသော အဓိကအချက်အားလုံးကို ခြုံငုံဖော်ပြထားသည်။"
    },
    "free": true,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စာပိုဒ်ကို တိကျစွာ အကျဉ်းချုပ်ခြင်း",
+    "titleEn": "Summarising a Passage Accurately",
+    "labels": [
+     "ကောင်းမွန်သော အကျဉ်းချုပ်",
+     "အဆင့်ဆင့် ရေးသားနည်း",
+     "အဖြစ်များသော အမှား"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-27",
@@ -1134,7 +1377,16 @@
     "explanationMm": "ပထမစာပိုဒ်က အနိုင်ကျင့်မှု လျော့စေသည်ဟုဆိုပြီး ဒုတိယက ဈေးကြီးအဝတ်ဖိအား လျော့စေသည်ဟု သဘောတူသောကြောင့် နှစ်ဦးလုံး လူမှုဖိအား လျော့စေကြောင်း သဘောတူကြသည်။"
    },
    "free": true,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "အကြောင်းအရာတူ စာပိုဒ်နှစ်ပိုဒ် နှိုင်းယှဉ်ခြင်း",
+    "titleEn": "Comparing Two Texts on the Same Topic",
+    "labels": [
+     "Comparing Two Texts…",
+     "B",
+     "နှိုင်းယှဉ်ဖတ်ရှုခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-28",
@@ -1176,7 +1428,16 @@
     "explanationMm": "ခြောက်သွေ့ရာသီတစ်လျှောက် လက်မလျှော့ဘဲ စောင့်ကြည့်နေခြင်းက စိတ်ရှည်မှုကို တိုက်ရိုက်သက်သေပြသည်။"
    },
    "free": true,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ဝတ္ထုနှင့် အချက်အလက်စာပေမှ အထောက်အထား သုံးခြင်း",
+    "titleEn": "Using Evidence from Fiction and Nonfiction",
+    "labels": [
+     "အထောက်အထား ကိုးကားခြင်း",
+     "အဆင့်ဆင့် စစ်ဆေးနည်း",
+     "အချက်အလက်စာပေတွင် အထောက်အထား"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-29",
@@ -1218,7 +1479,16 @@
     "explanationMm": "အရိပ်၊ လေသန့်ခြင်းနှင့် အပူချိန်ကျခြင်းဟူသော အကြောင်းပြချက်များအားလုံးသည် သစ်ပင်ပိုစိုက်သင့်သည်ဟူသော အဆိုကို ထောက်ခံသည်။"
    },
    "free": true,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အယ်ဒီတာ့အာဘော်တွင် အဆိုကို ရှာဖွေခြင်း",
+    "titleEn": "Identifying the Claim in Editorials",
+    "labels": [
+     "Identifying the Claim in Edit…",
+     "Editorial ၏ အဆို",
+     "အဆင့်ဆင့် ရှာဖွေနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-30",
@@ -1260,7 +1530,16 @@
     "explanationMm": "စစ်တမ်းရလဒ်ကိန်းဂဏန်းသည် အထောက်အထားဖြစ်ပြီး ကျန်ရွေးချယ်စရာများသည် အကြောင်းပြချက်များ ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "အကြောင်းပြချက်နှင့် အထောက်အထား ကွာခြားချက်",
+    "titleEn": "Reasons versus Evidence",
+    "labels": [
+     "Reasons",
+     "Evidence",
+     "အကြောင်းပြချက် ဆိုသည်မှာ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-31",
@@ -1302,7 +1581,16 @@
     "explanationMm": "နောက်ကျစသောကျောင်းများမှ ကျောင်းသားများ အမှတ်ပိုရခြင်းသည် သင်ယူမှုတိုးတက်သည်ဟူသောအဆိုနှင့် တိုက်ရိုက်ဆက်စပ်သည်။"
    },
    "free": true,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အထောက်အထား သက်ဆိုင်မှု အကဲဖြတ်ခြင်း",
+    "titleEn": "Evaluating Relevance of Evidence",
+    "labels": [
+     "Evaluating Relevance of Evide…",
+     "သက်ဆိုင်မှု ဆိုသည်မှာ",
+     "အဆင့်ဆင့် စစ်ဆေးနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-32",
@@ -1344,7 +1632,16 @@
     "explanationMm": "ကျောင်းသား ၂,၀၀၀ ပါဝင်သော တစ်နှစ်ကြာလေ့လာမှုသည် နမူနာကြီးမားပြီး တိုင်းတာချက်ပါသောကြောင့် အလုံလောက်ဆုံးဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အထောက်အထား လုံလောက်မှု အကဲဖြတ်ခြင်း",
+    "titleEn": "Evaluating Sufficiency of Evidence",
+    "labels": [
+     "Evaluating Sufficiency of Evi…",
+     "လုံလောက်မှု ဆိုသည်မှာ",
+     "အဆင့်ဆင့် အကဲဖြတ်နည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-33",
@@ -1386,7 +1683,16 @@
     "explanationMm": "ပူပြင်းသောရာသီဥတုဟူသော တတိယအကြောင်းရင်းက နှစ်ခုလုံးကို တိုးစေသောကြောင့် တစ်ခုက အခြားတစ်ခုကို ဖြစ်စေသည်ဟု မဆိုနိုင်ပါ။"
    },
    "free": true,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ဆင်ခြင်မှုတွင် အကြောင်းအကျိုး ဆက်စပ်မှု",
+    "titleEn": "Cause-and-Effect Reasoning in Arguments",
+    "labels": [
+     "Cause-and-Effect Reasoning in…",
+     "အကြောင်းအကျိုး အဆိုပြုမှု",
+     "အဆင့်ဆင့် စစ်ဆေးနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-34",
@@ -1428,7 +1734,16 @@
     "explanationMm": "လူတစ်ဦး၏ အတွေ့အကြုံကို လူတိုင်းအတွက် မှန်သည်ဟု ယေဘုယျပြုထားသောကြောင့် အလျင်စလို ယေဘုယျပြုခြင်း ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အလျင်စလို ယေဘုယျပြုခြင်းနှင့် ကိုယ်တွေ့အထောက်အထား",
+    "titleEn": "Hasty Generalisation and Anecdotal Evidence",
+    "labels": [
+     "Hasty Generalisation and Anec…",
+     "အလျင်စလို ယေဘုယျပြုခြင်း",
+     "ကိုယ်တွေ့အထောက်အထား၏ ကန့်သတ်ချက်"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-35",
@@ -1470,7 +1785,16 @@
     "explanationMm": "အကောင်းဆုံးဖြစ်ကြောင်း သက်သေပြရန် အခြားကျောင်းများ မကောင်းဟု ပြန်ပြောထားခြင်းသည် အဆိုကိုယ်တိုင်ကို ထပ်ပြောခြင်းသာ ဖြစ်သောကြောင့် circular reasoning ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "မှားယွင်းသောအကြောင်းရင်းနှင့် စက်ဝိုင်းဆင်ခြင်မှု",
+    "titleEn": "False Cause and Circular Reasoning",
+    "labels": [
+     "False Cause and Circular Reas…",
+     "False Cause အမှား",
+     "Circular Reasoning အမှား"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-36",
@@ -1512,7 +1836,16 @@
     "explanationMm": "အစီအစဉ်ကို မချေပဘဲ သူမ မြို့သို့ ပြောင်းလာသည်မှာ မကြာသေးကြောင်း တိုက်ခိုက်ထားသောကြောင့် ad hominem ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ကောက်ရိုးလူနှင့် လူပုဂ္ဂိုလ်တိုက်ခိုက်မှု",
+    "titleEn": "Straw Man and Ad Hominem Attacks",
+    "labels": [
+     "Straw Man and Ad Hominem Atta…",
+     "Straw Man အမှား",
+     "Ad Hominem အမှား"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-37",
@@ -1554,7 +1887,16 @@
     "explanationMm": "မိသားစုကို ဂရုစိုက်မှုနှင့် ဝယ်ယူခြင်းကို ချိတ်ဆက်ထားပြီး အထောက်အထား မပါသောကြောင့် ခံစားချက်ဆွဲဆောင်မှု ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ခံစားချက်ဆွဲဆောင်မှုနှင့် ဘက်လိုက်သောစကားလုံး",
+    "titleEn": "Emotional Appeals and Loaded Language",
+    "labels": [
+     "Emotional Appeals and Loaded…",
+     "ခံစားချက်ကို ဆွဲဆောင်ခြင်း",
+     "Loaded Language"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-38",
@@ -1596,7 +1938,16 @@
     "explanationMm": "ကုမ္ပဏီကိုယ်တိုင် ရေးပြီး အားသာချက်များကိုသာ ဖော်ပြကာ ဈေးနှုန်းကို ချန်ထားသောကြောင့် ဘက်လိုက်နိုင်သည်။"
    },
    "free": true,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ဘက်လိုက်မှုနှင့် တစ်ဖက်သတ်ရွေးချယ်ဖော်ပြခြင်း",
+    "titleEn": "Bias and One-Sided Selection of Facts",
+    "labels": [
+     "Bias and One-Sided Selection…",
+     "ဘက်လိုက်မှု ဆိုသည်မှာ",
+     "အဆင့်ဆင့် စစ်ဆေးနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-39",
@@ -1638,7 +1989,16 @@
     "explanationMm": "အခက်အခဲကို ဝန်ခံပြီး ချိန်ညှိနိုင်ကြောင်းနှင့် အိပ်ချိန်တိုးကြောင်း အထောက်အထားဖြင့် ပြထားသောကြောင့် ထိရောက်သော ချေပမှု ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ဆန့်ကျင်ဘက်အဆိုနှင့် ထိရောက်သော ချေပမှု",
+    "titleEn": "Counterclaim and Effective Rebuttal",
+    "labels": [
+     "Counterclaim and Effective Re…",
+     "Counterclaim ကို ဖော်ပြခြင်း",
+     "ထိရောက်သော ချေပမှု ရေးနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-40",
@@ -1680,7 +2040,16 @@
     "explanationMm": "စစ်ဆေးအကဲဖြတ်ထားသော ဆေးပညာဂျာနယ်သည် ကျွမ်းကျင်သူများ စစ်ဆေးထားသောကြောင့် အယုံကြည်ရဆုံး ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အရင်းအမြစ် ယုံကြည်ရမှု အကဲဖြတ်ခြင်း",
+    "titleEn": "Evaluating Source Credibility",
+    "labels": [
+     "Evaluating Source Credibility",
+     "ယုံကြည်ရသော အရင်းအမြစ်",
+     "အဆင့်ဆင့် စစ်ဆေးနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-41",
@@ -1722,7 +2091,16 @@
     "explanationMm": "မိုးရေချိန်ကိန်းဂဏန်းသည် တိုင်းတာစစ်ဆေးနိုင်သောအချက် ဖြစ်သောကြောင့် fact ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "အချက်အလက်နှင့် ထင်မြင်ချက် ခွဲခြားခြင်း",
+    "titleEn": "Fact versus Opinion in Argumentative Texts",
+    "labels": [
+     "Fact",
+     "Opinion in Argument…",
+     "Fact နှင့် Opinion"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-42",
@@ -1764,7 +2142,16 @@
     "explanationMm": "လူ ၅,၀၀၀ ပါဝင်သော စစ်တမ်းသည် လူတစ်ဦး၏ ဇာတ်လမ်းထက် ကျယ်ပြန့်ပြီး တိုင်းတာနိုင်သောကြောင့် Side A ပိုခိုင်မာသည်။"
    },
    "free": true,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "အဆိုပြုချက်နှစ်ခု နှိုင်းယှဉ်၍ ပိုခိုင်မာသောဘက် ရွေးခြင်း",
+    "titleEn": "Comparing Arguments: Which Is Better Supported?",
+    "labels": [
+     "Comparing Arguments…",
+     "B",
+     "နှိုင်းယှဉ်အကဲဖြတ်ခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-43",
@@ -1847,7 +2234,16 @@
     "explanationMm": "'Unlike' နှင့် 'strict' ဟူသော ဆန့်ကျင်ဘက်အချက်ပြက lenient သည် မတင်းကျပ်သောဟု အဓိပ္ပာယ်ရကြောင်း ပြသည်။"
    },
    "free": true,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "အခြေအနေမှ အဓိပ္ပာယ် — ဆန့်ကျင်ဘက်နှင့် ဥပမာ",
+    "titleEn": "Context Clues: Contrast and Example",
+    "labels": [
+     "Context Clues: Cont…",
+     "Example",
+     "ဆန့်ကျင်ဘက် အချက်ပြ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-45",
@@ -1971,7 +2367,16 @@
     "explanationMm": "'Thrifty' သည် ချွေတာတတ်သောဟု အပြုသဘော ခံစားချက်ရှိပြီး ကျန်စကားလုံးများသည် အပျက်သဘော ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "တိုက်ရိုက်အဓိပ္ပာယ်နှင့် ခံစားချက်အဓိပ္ပာယ်",
+    "titleEn": "Connotation versus Denotation",
+    "labels": [
+     "Connotation",
+     "Denotation",
+     "Denotation နှင့် Connotation"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-48",
@@ -2054,7 +2459,20 @@
     "explanationMm": "'And' ဖြင့် ချိတ်ဆက်ထားသော နာမ်နှစ်ခုသည် ဗဟုဝစနဖြစ်သောကြောင့် are သုံးရသည်။"
    },
    "free": true,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ပေါင်းစပ်နာမ်နှင့် ကြိယာ ကိုက်ညီမှု",
+    "titleEn": "Subject-Verb Agreement with Compound Subjects",
+    "labels": [
+     "Subject-Verb Agreement wi…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "reads",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-50",
@@ -2096,7 +2514,20 @@
     "explanationMm": "'Each' သည် ဧကဝစနဖြစ်သောကြောင့် has သုံးရသည်၊ workers ကို ကြည့်၍ have မသုံးရပါ။"
    },
    "free": true,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "မသတ်မှတ်သောနာမ်စားနှင့် ကြိယာ ကိုက်ညီမှု",
+    "titleEn": "Agreement with Indefinite Pronouns",
+    "labels": [
+     "Agreement with Indefinite…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "teaches",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-51",
@@ -2138,7 +2569,20 @@
     "explanationMm": "'Children' သည် ဗဟုဝစနဖြစ်သောကြောင့် their သုံးရသည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "နာမ်စားနှင့် ရည်ညွှန်းနာမ် ကိုက်ညီမှု",
+    "titleEn": "Pronoun-Antecedent Agreement",
+    "labels": [
+     "Pronoun-Antecedent Agreem…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "explains",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-52",
@@ -2180,7 +2624,20 @@
     "explanationMm": "လာမည့်သူသည် လုပ်ဆောင်သူဖြစ်ပြီး 'he is coming' ဟု ဖြေနိုင်သောကြောင့် who သုံးရသည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "နှိုင်းယှဉ်မှုတွင် နာမ်စားပုံစံနှင့် who/whom",
+    "titleEn": "Pronoun Case in Comparisons and Who/Whom",
+    "labels": [
+     "Pronoun Case in Compariso…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "reads",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-53",
@@ -2222,7 +2679,16 @@
     "explanationMm": "'Last night' သည် အတိတ်အချိန်ဖြစ်သောကြောင့် ကြိယာနှစ်ခုလုံး အတိတ်ပုံစံ cooked နှင့် watched ဖြစ်ရမည်။"
    },
    "free": false,
-   "diagram": "grammar-timeline"
+   "diagram": {
+    "type": "grammar-timeline",
+    "titleMm": "ကြိယာအချိန် ကိုက်ညီမှု",
+    "titleEn": "Verb Tense Consistency",
+    "labels": [
+     "အချိန်တစ်မျိုးတည်း ထိန်းသိမ်းခြင်း",
+     "အချိန်ပြောင်းသင့်သော အခြေအနေ",
+     "အဆင့်ဆင့် စစ်ဆေးနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-54",
@@ -2264,7 +2730,16 @@
     "explanationMm": "ရုပ်ရှင်စခြင်းက ရောက်ရှိခြင်းထက် အရင်ဖြစ်သောကြောင့် had started ဟူသော past perfect ပုံစံ သုံးရသည်။"
    },
    "free": false,
-   "diagram": "grammar-timeline"
+   "diagram": {
+    "type": "grammar-timeline",
+    "titleMm": "အတိတ်ပြီးစီးကြိယာနှင့် ဖြစ်ရပ်အစီအစဉ်",
+    "titleEn": "Past Perfect and Sequence of Events",
+    "labels": [
+     "was playing",
+     "rang",
+     "while / when"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-55",
@@ -2306,7 +2781,20 @@
     "explanationMm": "'Has' နောက်တွင် past participle ဖြစ်သော written သုံးရပြီး wrote သည် simple past ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ပုံမှန်မဟုတ်သောကြိယာနှင့် အတိတ်ပုံစံများ",
+    "titleEn": "Irregular Verbs and Past Participles",
+    "labels": [
+     "Irregular Verbs and Past…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "answers",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-56",
@@ -2348,7 +2836,20 @@
     "explanationMm": "စက္ကူပန်းကန်ပေါ်တွင် ထည့်ထားသည်မှာ အသားညှပ်ပေါင်မုန့်ဖြစ်ကြောင်း modifier ကို နီးကပ်စွာ ထားခြင်းဖြင့် ရှင်းလင်းစေသည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "နေရာလွဲနေသော အထူးပြုစကားလုံးများ",
+    "titleEn": "Misplaced Modifiers",
+    "labels": [
+     "Misplaced Modifiers",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "learns",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-57",
@@ -2390,7 +2891,20 @@
     "explanationMm": "'Speaks' ဟူသောကြိယာကို အထူးပြုရန် adverb ဖြစ်သော well သုံးရသည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "နာမဝိသေသန၊ ကြိယာဝိသေသနနှင့် နှိုင်းယှဉ်ပုံစံများ",
+    "titleEn": "Adjectives, Adverbs and Comparisons",
+    "labels": [
+     "Adjectives, Adverbs and C…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "checks",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-58",
@@ -2432,7 +2946,20 @@
     "explanationMm": "Swimming, running, cycling ဟု verb-ing ပုံစံတူညီစွာ စီထားသောကြောင့် အပြိုင်ဖွဲ့စည်းပုံ မှန်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "စာရင်းနှင့် စကားစုများတွင် အပြိုင်ဖွဲ့စည်းပုံ",
+    "titleEn": "Parallel Structure in Lists and Pairs",
+    "labels": [
+     "Parallel Structure in Lis…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "checks",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-59",
@@ -2474,7 +3001,20 @@
     "explanationMm": "နိဒါန်းစကားစု 'After the meeting' နောက်တွင် ကော်မာ ထည့်ရမည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "စာရင်းနှင့် နိဒါန်းစကားစုများတွင် ကော်မာ",
+    "titleEn": "Commas in Series and Introductory Phrases",
+    "labels": [
+     "Commas in Series and Intr…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "learns",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-60",
@@ -2516,7 +3056,20 @@
     "explanationMm": "မကြာသေးမီက ဆောက်ခဲ့ခြင်းသည် ထပ်ဖြည့်အချက်ဖြစ်သောကြောင့် ကော်မာနှစ်ခုဖြင့် ခွဲထားရမည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "မရှိမဖြစ်မဟုတ်သောစကားစုများနှင့် ကော်မာ",
+    "titleEn": "Commas with Nonessential Clauses",
+    "labels": [
+     "Commas with Nonessential…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "checks",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-61",
@@ -2558,7 +3111,16 @@
     "explanationMm": "ကြောင်၏ ခြေဖဝါးများဟူသော ပိုင်ဆိုင်မှုဖြစ်သောကြောင့် apostrophe မပါသော its သုံးရသည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "Apostrophe — ပိုင်ဆိုင်မှုနှင့် အတိုချုပ်ပုံစံ",
+    "titleEn": "Apostrophes: Possessives versus Contractions",
+    "labels": [
+     "Apostrophes: Posses…",
+     "Contractions",
+     "ပိုင်ဆိုင်မှုပြ apostrophe"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-62",
@@ -2641,7 +3203,20 @@
     "explanationMm": "အဓိကနာမ်နှင့် ကြိယာပါပြီး အတွေးပြည့်စုံသောဝါကျမှာ ဆိုင်စောစောပိတ်ကြောင်း ဖော်ပြသောဝါကျ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "မပြည့်စုံသောဝါကျ (Sentence Fragment)",
+    "titleEn": "Sentence Fragments",
+    "labels": [
+     "Sentence Fragments",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "reads",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-64",
@@ -2683,7 +3258,20 @@
     "explanationMm": "ပြည့်စုံဝါကျနှစ်ခုကို semicolon ဖြင့် မှန်ကန်စွာ ချိတ်ဆက်ထားသည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ဝါကျဆက်တိုက်ရေးခြင်းနှင့် ကော်မာအမှား",
+    "titleEn": "Run-on Sentences and Comma Splices",
+    "labels": [
+     "Run-on Sentences and Comm…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "teaches",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-65",
@@ -2725,7 +3313,20 @@
     "explanationMm": "နေမကောင်းသော်လည်း အလုပ်သွားခြင်းသည် ဆန့်ကျင်ဘက်ဆက်စပ်မှု ဖြစ်သောကြောင့် although သုံးရသည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "အဓိကမဟုတ်သောဝါကျဖြင့် ဝါကျပေါင်းစပ်ခြင်း",
+    "titleEn": "Combining Sentences with Subordination",
+    "labels": [
+     "Combining Sentences with…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "teaches",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-66",
@@ -2767,7 +3368,20 @@
     "explanationMm": "လူကို ရည်ညွှန်းပြီး လုပ်ဆောင်သူဖြစ်သောကြောင့် who သုံးရသည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ဆက်စပ်ဝါကျစကားစု — who, which, that",
+    "titleEn": "Relative Clauses: Who, Which and That",
+    "labels": [
+     "Relative Clauses: Who, Wh…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "explains",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-67",
@@ -2809,7 +3423,20 @@
     "explanationMm": "လွှမ်းမိုးမည်ဟူသော ကြိယာအဓိပ္ပာယ် လိုအပ်သောကြောင့် affect သုံးရသည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ရောထွေးတတ်သောစကားလုံးများ ရွေးချယ်ခြင်း",
+    "titleEn": "Word Choice: Commonly Confused Words",
+    "labels": [
+     "Word Choice: Commonly Con…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "reads",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-68",
@@ -2851,7 +3478,16 @@
     "explanationMm": "ပိုမြန်ခြင်းနှင့် ဈေးပိုကြီးခြင်းသည် ဆန့်ကျင်ဘက်အချက်များ ဖြစ်သောကြောင့် however သုံးရသည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "ထပ်ဖြည့်ခြင်းနှင့် ဆန့်ကျင်ဘက်ပြသော ဆက်စပ်စကားလုံးများ",
+    "titleEn": "Transitions for Addition and Contrast",
+    "labels": [
+     "Transitions for Add…",
+     "Contrast",
+     "ထပ်ဖြည့်ဆက်စပ်စကားလုံး"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-69",
@@ -2893,7 +3529,16 @@
     "explanationMm": "နေ့တိုင်းလေ့ကျင့်ခြင်း၏ ရလဒ်အဖြစ် စာရိုက်နှုန်း နှစ်ဆတိုးလာသောကြောင့် as a result သုံးရသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အကြောင်းအကျိုးနှင့် နိဂုံးပြသော ဆက်စပ်စကားလုံးများ",
+    "titleEn": "Transitions for Cause, Result and Conclusion",
+    "labels": [
+     "Transitions for Cause, Result…",
+     "အကြောင်းနှင့် ရလဒ်ဆက်စပ်စကားလုံး",
+     "နိဂုံးဆက်စပ်စကားလုံး"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-70",
@@ -2935,7 +3580,16 @@
     "explanationMm": "အတိုချုပ်ပုံစံနှင့် ဗန်းစကားမပါဘဲ တရားဝင်စကားလုံးများ သုံးထားသောဝါကျသည် အတရားဝင်ဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "တရားဝင်နှင့် နေ့စဉ်သုံး ဘာသာစကားပုံစံ",
+    "titleEn": "Formal versus Informal Language",
+    "labels": [
+     "Formal",
+     "Informal Language",
+     "Register ဆိုသည်မှာ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-71",
@@ -2977,7 +3631,20 @@
     "explanationMm": "'Because' ဟူသော စကားလုံးတစ်ခုတည်းဖြင့် အကြောင်းကို ရှင်းလင်းစွာ ဖော်ပြထားသောကြောင့် အတိုဆုံးနှင့် အရှင်းလင်းဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "တိုတိုရှင်းရှင်း ရေးသားခြင်း — ထပ်နေသောစကားလုံး ဖယ်ရှားခြင်း",
+    "titleEn": "Conciseness: Removing Redundancy",
+    "labels": [
+     "Conciseness: Removing Red…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "checks",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-72",
@@ -3019,7 +3686,20 @@
     "explanationMm": "အကြောင်းပြဝါကျစကားစုဖြင့် စတင်ပြီး ဝါကျများကို ချိတ်ဆက်ထားသောကြောင့် ပုံစံစုံလင်ပြီး စီးဆင်းမှုရှိသည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ဝါကျပုံစံ စုံလင်မှုနှင့် စကားလုံးအစီအစဉ်",
+    "titleEn": "Sentence Variety and Word Order",
+    "labels": [
+     "Sentence Variety and Word…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "checks",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-73",
@@ -3061,7 +3741,20 @@
     "explanationMm": "ကော်မာကို ကိုးကားအမှတ်အတွင်း ထားခြင်းသည် မှန်ကန်သော သတ်ပုံဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ကိုးကားအမှတ်အသားနှင့် စကားပြောသတ်ပုံ",
+    "titleEn": "Quotation Marks and Dialogue Punctuation",
+    "labels": [
+     "Quotation Marks and Dialo…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "studies",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-74",
@@ -3103,7 +3796,20 @@
     "explanationMm": "ပြည့်စုံဝါကျနောက် စာရင်းကို မိတ်ဆက်ရန် colon သုံးခြင်းသည် မှန်ကန်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "Semicolon, Colon နှင့် Dash အသုံးပြုမှု",
+    "titleEn": "Semicolons, Colons and Dashes",
+    "labels": [
+     "Semicolons, Colons and Da…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "checks",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-75",
@@ -3145,7 +3851,16 @@
     "explanationMm": "အမြင်နှင့် အကြောင်းရင်းနှစ်ခုကို ရှင်းလင်းစွာ ဖော်ပြထားသောကြောင့် အခိုင်မာဆုံး thesis ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ရှင်းလင်းသော အဓိကအဆိုဝါကျ ရေးသားခြင်း",
+    "titleEn": "Writing a Clear Thesis Statement",
+    "labels": [
+     "Writing a Clear Thesis Statem…",
+     "Thesis statement ဆိုသည်မှာ",
+     "ခိုင်မာသော thesis ၏ လက္ခဏာ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-76",
@@ -3187,7 +3902,16 @@
     "explanationMm": "Thesis ၏ ပထမအကြောင်းရင်းဖြစ်သော ကျောင်းသားများ လေ့လာရန်နေရာလိုအပ်ချက်နှင့် တိုက်ရိုက်ချိတ်ဆက်ထားသည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ကိုယ်ထည်စာပိုဒ်အတွက် အဓိကဝါကျ",
+    "titleEn": "Topic Sentences for Body Paragraphs",
+    "labels": [
+     "Topic sentence ဆိုသည်မှာ",
+     "အဆင့်ဆင့် ရေးသားနည်း",
+     "အဖြစ်များသော အမှား"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-77",
@@ -3229,7 +3953,16 @@
     "explanationMm": "ရထားသမိုင်းအကြောင်း ဝါကျသည် စက်ဘီးစီးခြင်း၏ အကျိုးကျေးဇူးနှင့် မဆက်စပ်သောကြောင့် unity ပျက်သည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စာပိုဒ်၏ စည်းလုံးမှုနှင့် ဆက်စပ်စီးဆင်းမှု",
+    "titleEn": "Paragraph Unity and Coherence",
+    "labels": [
+     "Unity ဆိုသည်မှာ",
+     "Coherence ဆိုသည်မှာ",
+     "အဆင့်ဆင့် စစ်ဆေးနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-78",
@@ -3271,7 +4004,16 @@
     "explanationMm": "ဈေးဝယ်သူ ၅၀၀ ကျော် လာရောက်သည်ဟူသော တိကျသောကိန်းဂဏန်းက လူကြိုက်များကြောင်း သက်သေပြသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "တိကျသောအသေးစိတ်ဖြင့် အချက်များကို ဖွံ့ဖြိုးစေခြင်း",
+    "titleEn": "Developing Ideas with Specific Details",
+    "labels": [
+     "Developing Ideas with Specifi…",
+     "တိကျသောအသေးစိတ်၏ အရေးပါမှု",
+     "အဆင့်ဆင့် ဖွံ့ဖြိုးစေနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-79",
@@ -3313,7 +4055,16 @@
     "explanationMm": "ပေါင်မုန့်ပြုလုပ်နည်းသည် အဆင့်များကို အစီအစဉ်အတိုင်း ရှင်းပြရသောကြောင့် chronological structure အသင့်တော်ဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အသိပေးစာစီစာကုံး စီစဉ်ဖွဲ့စည်းခြင်း",
+    "titleEn": "Organising an Informative Essay",
+    "labels": [
+     "Organising an Informative Ess…",
+     "အသိပေးစာစီစာကုံး၏ ရည်ရွယ်ချက်",
+     "ဖွဲ့စည်းပုံ ရွေးချယ်ခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-80",
@@ -3355,7 +4106,16 @@
     "explanationMm": "ဆန့်ကျင်ဘက်အမြင်ကို ကိုယ်ထည်စာပိုဒ်တွင် မျှတစွာ ဖော်ပြပြီး ချေပခြင်းက အဆိုပြုမှုကို ခိုင်မာစေသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ဆွဲဆောင်စာစီစာကုံး စီစဉ်ဖွဲ့စည်းခြင်း",
+    "titleEn": "Organising a Persuasive Essay",
+    "labels": [
+     "Organising a Persuasive Essay",
+     "ဆွဲဆောင်စာစီစာကုံး၏ ဖွဲ့စည်းပုံ",
+     "စာဖတ်သူကို စဉ်းစားခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-81",
@@ -3397,7 +4157,16 @@
     "explanationMm": "အိပ်ငိုက်နေသောကျောင်းသားများ၏ ပုံရိပ်က အကြောင်းအရာနှင့် တိုက်ရိုက်ဆက်စပ်ပြီး စိတ်ဝင်စားမှုကို ဖမ်းစားသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အကြောင်းအရာကို မိတ်ဆက်သော နိဒါန်း",
+    "titleEn": "Introductions that Frame the Issue",
+    "labels": [
+     "Introductions that Frame the…",
+     "နိဒါန်း၏ အခန်းကဏ္ဍ",
+     "Hook အမျိုးအစားများ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-82",
@@ -3439,7 +4208,16 @@
     "explanationMm": "အဓိကအချက်များကို ချုပ်ပြီး အကျိုးကျေးဇူးများကို ပြန်လည်အလေးပေးထားသောကြောင့် ခိုင်မာသော နိဂုံးဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ထပ်ခါပြောရုံမဟုတ်သော နိဂုံး",
+    "titleEn": "Conclusions that Do More than Repeat",
+    "labels": [
+     "Conclusions that Do More than…",
+     "နိဂုံး၏ အခန်းကဏ္ဍ",
+     "ထိရောက်သော နိဂုံးနည်းလမ်းများ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-83",
@@ -3481,7 +4259,16 @@
     "explanationMm": "စကားလုံးနှင့် ဖွဲ့စည်းပုံ ပြောင်းထားသော်လည်း မူလအဓိပ္ပာယ်ကို တိကျစွာ ထိန်းသိမ်းထားသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ကူးမချဘဲ အထောက်အထား ကိုးကားခြင်း",
+    "titleEn": "Citing Evidence without Copying",
+    "labels": [
+     "Citing Evidence without Copyi…",
+     "Paraphrase ဆိုသည်မှာ",
+     "အဆင့်ဆင့် ပြန်ရေးနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-84",
@@ -3523,7 +4310,16 @@
     "explanationMm": "အရင်းအမြစ်ကို မိတ်ဆက်ပြီး ကိုးကားချက်ကို ဝါကျအတွင်း ချောမွေ့စွာ ထည့်သွင်းထားသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ကိုးကားချက်များကို ချောမွေ့စွာ ထည့်သွင်းခြင်း",
+    "titleEn": "Integrating Quotations Smoothly",
+    "labels": [
+     "Integrating Quotations Smooth…",
+     "ကိုးကားချက် မိတ်ဆက်ခြင်း",
+     "ကိုးကားချက်နောက် ရှင်းပြခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-85",
@@ -3565,7 +4361,17 @@
     "explanationMm": "စာပိုဒ်အစီအစဉ် ပြောင်းခြင်းသည် ဖွဲ့စည်းပုံကို ပြင်ဆင်ခြင်းဖြစ်သောကြောင့် revision ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရှင်းလင်းမှုနှင့် စီးဆင်းမှုအတွက် ပြန်လည်ပြင်ဆင်ခြင်း",
+    "titleEn": "Revising for Clarity and Flow",
+    "labels": [
+     "Revision နှင့် Editing ကွာခြားချက်",
+     "ရှင်းလင်းမှု စစ်ဆေးနည်း",
+     "စီးဆင်းမှု တိုးတက်စေခြင်း",
+     "Revision ကို editing မတိုင်မီ လုပ်ပါ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-86",
@@ -3607,7 +4413,17 @@
     "explanationMm": "ဖွဲ့စည်းပုံနှင့် အချက်အလက်ကို အရင်ပြင်ဆင်ပြီးမှ စာလုံးပေါင်းနှင့် သတ်ပုံကို နောက်ဆုံးစစ်ဆေးရမည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "စစ်ဆေးစာရင်း — သဒ္ဒါ၊ သတ်ပုံနှင့် စာလုံးပေါင်း",
+    "titleEn": "Editing Checklist: Grammar, Punctuation and Spelling",
+    "labels": [
+     "စနစ်တကျ စစ်ဆေးခြင်း",
+     "အဖြစ်များသော အမှားများ",
+     "အဆင့်ဆင့် စစ်ဆေးနည်း",
+     "အချက်တစ်ခုချင်းစီ သီးခြားစစ်ဆေးပါ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-87",
@@ -3649,7 +4465,16 @@
     "explanationMm": "တစ်ဖက်စီ၏ အဆိုနှင့် အထောက်အထားကို ခွဲခြားမှတ်သားခြင်းက မည်သည့်ဘက် ပိုခိုင်မာကြောင်း ဆုံးဖြတ်ရန် အခြေခံဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အရင်းအမြစ်နှစ်ခုကို ဖတ်ရှုမှတ်သားခြင်း",
+    "titleEn": "Reading the Two Sources: Annotating Claims",
+    "labels": [
+     "Reading the Two Sources: Anno…",
+     "အရင်းအမြစ်ဖတ်ရှုနည်း",
+     "အဆင့်ဆင့် မှတ်သားနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-88",
@@ -3691,7 +4516,16 @@
     "explanationMm": "ကျောင်းသား ၃,၀၀၀ ပါဝင်သော လေ့လာမှုသည် လူတစ်ဦး၏ ဇာတ်လမ်းထက် ကျယ်ပြန့်ပြီး တိုင်းတာနိုင်သောကြောင့် ပိုခိုင်မာသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "မည်သည့်အရင်းအမြစ် ပိုခိုင်မာကြောင်း ဆုံးဖြတ်ခြင်း",
+    "titleEn": "Deciding Which Source Is Better Supported",
+    "labels": [
+     "Deciding Which Source Is Bett…",
+     "ဆုံးဖြတ်ချက်ချမှတ်ခြင်း",
+     "အဆင့်ဆင့် အကဲဖြတ်နည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-89",
@@ -3733,7 +4567,16 @@
     "explanationMm": "ပိုခိုင်မာသောဘက်နှင့် အကြောင်းရင်းနှစ်ခုကို ဖော်ပြထားသောကြောင့် အကောင်းဆုံး thesis ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အရင်းအမြစ်အခြေပြု အဓိကအဆိုဝါကျ ရေးသားခြင်း",
+    "titleEn": "Writing a Source-Based Thesis",
+    "labels": [
+     "Writing a Source-Based Thesis",
+     "Source-based thesis",
+     "အကြောင်းရင်း ကြိုတင်ဖော်ပြခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-90",
@@ -3775,7 +4618,16 @@
     "explanationMm": "အထောက်အထား ဘာကြောင့် ခိုင်မာသလဲ ရှင်းပြခြင်းက ဆန်းစစ်မှုကို ပြပြီး အမှတ်ရစေသည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ကိုယ်ထည်စာပိုဒ် — အခိုင်မာဆုံးအထောက်အထားကို အရင်ဖော်ပြခြင်း",
+    "titleEn": "Body Paragraph: Strongest Evidence First",
+    "labels": [
+     "ကိုယ်ထည်စာပိုဒ် ဖွဲ့စည်းပုံ",
+     "အဆင့်ဆင့် ရေးသားနည်း",
+     "အဖြစ်များသော အမှား"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-91",
@@ -3817,7 +4669,16 @@
     "explanationMm": "နမူနာအရွယ်အစားနှင့် တိုင်းတာမှုကို ထောက်ပြထားသောကြောင့် အထောက်အထား ဘာကြောင့် ယုံကြည်ရသလဲ ရှင်းပြထားသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အထောက်အထားက အဆိုကို မည်သို့ ထောက်ခံသလဲ ရှင်းပြခြင်း",
+    "titleEn": "Explaining How Evidence Supports Your Position",
+    "labels": [
+     "Explaining How Evidence Suppo…",
+     "ဆန်းစစ်မှုဝါကျ ရေးသားခြင်း",
+     "ဆန်းစစ်မှုအတွက် မေးခွန်းများ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-92",
@@ -3859,7 +4720,16 @@
     "explanationMm": "စိုးရိမ်မှုကို မျှတစွာ ဝန်ခံပြီး အထောက်အထားမပါခြင်းဟူသော ကန့်သတ်ချက်ကို ပြထားသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အားနည်းသောဘက်ကို မျှတစွာ ဖော်ပြခြင်း",
+    "titleEn": "Addressing the Weaker Source Fairly",
+    "labels": [
+     "Addressing the Weaker Source…",
+     "မျှတစွာ ဖော်ပြခြင်း၏ အရေးပါမှု",
+     "အဆင့်ဆင့် ရေးသားနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-93",
@@ -3901,7 +4771,16 @@
     "explanationMm": "နမူနာသေးငယ်ခြင်းဟူသော ကန့်သတ်ချက်ကို ထောက်ပြပြီး သင့်ဘက်၏ ကျယ်ပြန့်သောအထောက်အထားနှင့် နှိုင်းယှဉ်ထားသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ချေပမှု — ဆန့်ကျင်ဘက်အထောက်အထား၏ ကန့်သတ်ချက် ပြခြင်း",
+    "titleEn": "Rebuttal: Showing Limits of Opposing Evidence",
+    "labels": [
+     "Rebuttal: Showing Limits of O…",
+     "ကန့်သတ်ချက် အမျိုးအစားများ",
+     "အဆင့်ဆင့် ချေပနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-94",
@@ -3943,7 +4822,16 @@
     "explanationMm": "သုတေသနအချက်အလက်နှင့် ထင်မြင်ချက်သည် ဆန့်ကျင်ဘက်ဖြစ်သောကြောင့် in contrast သုံးရသည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "တိုးချဲ့အဖြေတွင် ဆက်စပ်စကားလုံးများ သုံးခြင်း",
+    "titleEn": "Using Transition Words in the Extended Response",
+    "labels": [
+     "ဆက်စပ်စကားလုံး၏ အခန်းကဏ္ဍ",
+     "အဆင့်ဆင့် အသုံးချနည်း",
+     "အဖြစ်များသော အမှား"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-95",
@@ -3985,7 +4873,16 @@
     "explanationMm": "အထောက်အထားအရည်အသွေးကို ဆန်းစစ်ထားသောဝါကျသည် တိုးချဲ့အဖြေအတွက် သင့်တော်ပြီး ကျန်ဝါကျများသည် ကိုယ်ပိုင်အမြင်များ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အရင်းအမြစ်အခြေပြုစာရေးသားမှုတွင် ကိုယ်ပိုင်အမြင် ရှောင်ရှား…",
+    "titleEn": "Avoiding Personal Opinion in Source-Based Writing",
+    "labels": [
+     "Avoiding Personal Opinion in…",
+     "ကိုယ်ပိုင်အမြင်၏ ပြဿနာ",
+     "အစားထိုးဖော်ပြချက်များ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-96",
@@ -4027,7 +4924,16 @@
     "explanationMm": "နိဂုံးသည် ပိုခိုင်မာသောဘက်နှင့် အကြောင်းရင်းများကို ပြန်ချုပ်ဖော်ပြရမည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "တိုးချဲ့အဖြေအတွက် နိဂုံး",
+    "titleEn": "Conclusion for the Extended Response",
+    "labels": [
+     "Conclusion for the Extended R…",
+     "နိဂုံး၏ ဖွဲ့စည်းပုံ",
+     "Thesis ကို ပြန်ဖော်ပြခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-97",
@@ -4069,7 +4975,16 @@
     "explanationMm": "နိဂုံးတိုတို ထည့်ခြင်းက ဖွဲ့စည်းပုံကို ပြည့်စုံစေပြီး အချိန်ကုန်သက်သာသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "တိုးချဲ့အဖြေကို ဖွဲ့စည်းပုံအတွက် ပြန်လည်ပြင်ဆင်ခြင်း",
+    "titleEn": "Revising an Extended Response for Organisation",
+    "labels": [
+     "Revising an Extended Response…",
+     "ဖွဲ့စည်းပုံ စစ်ဆေးခြင်း",
+     "အဆင့်ဆင့် ပြင်ဆင်နည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-98",
@@ -4111,7 +5026,16 @@
     "explanationMm": "ဝါကျပြည့်စုံမှုနှင့် စာပိုဒ်ခွဲခြားမှုသည် အမှတ်အပေါ် အထိခိုက်ဆုံးဖြစ်သောကြောင့် ဦးစားပေးစစ်ရမည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အချိန်ဖိအားအောက်တွင် တိုးချဲ့အဖြေ စစ်ဆေးပြင်ဆင်ခြင်း",
+    "titleEn": "Editing an Extended Response under Time Pressure",
+    "labels": [
+     "Editing an Extended Response…",
+     "ဦးစားပေး စစ်ဆေးရမည့်အချက်များ",
+     "အဆင့်ဆင့် စစ်ဆေးနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-99",
@@ -4153,7 +5077,17 @@
     "explanationMm": "နောက်ဆုံး ၅ မိနစ်ခန့်ကို စစ်ဆေးရန်အတွက် ထားခြင်းက အမှားများကို ပြင်ဆင်နိုင်စေသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အချိန်စီမံမှု — ၄၅ မိနစ် အစီအစဉ်",
+    "titleEn": "Timed Strategy: The 45-Minute Plan",
+    "labels": [
+     "အချိန်ခွဲဝေမှု",
+     "အဆင့်ဆင့် လုပ်ဆောင်နည်း",
+     "အချိန်နောက်ကျလျှင်",
+     "ဖတ်ရှု ၅၊ စီစဉ် ၅၊ ရေးသား ၃၀၊ စစ်ဆေး ၅…"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-100",
@@ -4195,7 +5129,16 @@
     "explanationMm": "အရင်းအမြစ်နှစ်ခုလုံးမှ အထောက်အထား သုံးထားခြင်းသည် တိုးချဲ့အဖြေ၏ အဓိကလိုအပ်ချက် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "တိုးချဲ့အဖြေ နောက်ဆုံးစစ်ဆေးစာရင်းနှင့် လေ့ကျင့်နည်း",
+    "titleEn": "Final Extended Response Checklist and Practice Approach",
+    "labels": [
+     "Final Extended Response Check…",
+     "နောက်ဆုံးစစ်ဆေးစာရင်း",
+     "ထိရောက်သော လေ့ကျင့်နည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-101",
@@ -4237,7 +5180,16 @@
     "explanationMm": "အိမ်ဟောင်းက လူလို ညည်းညူသည်ဟု ဖော်ပြထားသောကြောင့် personification ဖြစ်သည်။ ပထမဝါကျမှာ အလေးချိန်ကို ချဲ့ကားသော hyperbole ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "လူသားကဲ့သို့ ဖော်ပြခြင်းနှင့် အလွန်အကျွံ ဖော်ပြခြင်း",
+    "titleEn": "Personification and Hyperbole",
+    "labels": [
+     "Personification ဆိုသည်မှာ",
+     "Hyperbole ဆိုသည်မှာ",
+     "နှစ်ခုကို ခွဲခြားနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-102",
@@ -4279,7 +5231,16 @@
     "explanationMm": "ရေကူးသင်ပေးသူကိုယ်တိုင် ရေနက်ကို ကြောက်ခြင်းသည် မျှော်လင့်ချက်နှင့် ဆန့်ကျင်နေသောကြောင့် situational irony ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "သရော်ခြင်းနှင့် ရည်ညွှန်းဖော်ပြချက်",
+    "titleEn": "Irony and Allusion",
+    "labels": [
+     "Irony အမျိုးအစားများ",
+     "Allusion ဆိုသည်မှာ",
+     "အဆင့်ဆင့် ဖြေဆိုနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-103",
@@ -4321,7 +5282,17 @@
     "explanationMm": "'remembered the winter' ဟူသော စကားစုက အတိတ်သို့ ပြန်သွားကြောင်း ပြပြီး သူမ သေချာပြင်ဆင်ရသည့် အကြောင်းရင်းကို ရှင်းပြသည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ကြိုတင်အရိပ်အယောင်နှင့် အတိတ်ပြန်ပြောချက်",
+    "titleEn": "Foreshadowing and Flashback",
+    "labels": [
+     "Foreshadowing ဆိုသည်မှာ",
+     "Flashback ဆိုသည်မှာ",
+     "မေးခွန်းဖြေနည်း",
+     "Foreshadowing က နောက်ဖြစ်ရပ်ကို ကြိုတင်…"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-104",
@@ -4363,7 +5334,17 @@
     "explanationMm": "ပျက်စီးနေသောလေယာဉ်ကို မုန်တိုင်းထဲတွင် ဆင်းသက်ခြင်းသည် အဓိကပဋိပက္ခ အပြင်းထန်ဆုံးနှင့် အဆုံးအဖြတ်အချက် ဖြစ်သောကြောင့် climax ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ဇာတ်လမ်းဖွဲ့စည်းပုံ — အထွတ်အထိပ်နှင့် အဆုံးသတ်",
+    "titleEn": "Plot Structure: Climax and Resolution",
+    "labels": [
+     "ဇာတ်လမ်းအဆင့်များ",
+     "Climax ကို ရှာနည်း",
+     "Resolution နှင့် ကွာခြားချက်",
+     "Climax သည် ပဋိပက္ခ အပြင်းထန်ဆုံး အဆုံးအ…"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-105",
@@ -4405,7 +5386,16 @@
     "explanationMm": "ကလောင်ထောက်ခြင်းနှင့် တံခါးကို ကြည့်ခြင်းတို့သည် စကားနှင့် ကွဲလွဲနေပြီး စိတ်မရှည်မှုကို ပြသည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စကားပြောချက်မှ အဓိပ္ပာယ်ကောက်ယူခြင်း",
+    "titleEn": "Inferring Meaning from Dialogue",
+    "labels": [
+     "Dialogue က ဘာကို ပြသလဲ",
+     "အဆင့်ဆင့် ကောက်ယူနည်း",
+     "အဖြစ်များသော အမှား"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-106",
@@ -4447,7 +5437,16 @@
     "explanationMm": "တိုတောင်းပြတ်သားသော ဝါကျပုံစံက ရုတ်တရက်ဖြစ်မှုနှင့် တင်းမာမှုကို ဖန်တီးသည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စာရေးသူ၏ လက်ရာ — စကားလုံးရွေးချယ်မှုနှင့် ဝါကျဖွဲ့စည်းပုံ",
+    "titleEn": "Author's Craft: Diction and Syntax",
+    "labels": [
+     "Diction ဆိုသည်မှာ",
+     "Syntax ဆိုသည်မှာ",
+     "Craft မေးခွန်းဖြေနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-107",
@@ -4489,7 +5488,16 @@
     "explanationMm": "၁၉၆၅ ခုနှစ်တွင် သပိတ်မှောက်အလုပ်သမားကိုယ်တိုင် ရေးသောစာသည် ထိုအချိန်က မူလမှတ်တမ်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "မူလအရင်းအမြစ်နှင့် ဒုတိယအရင်းအမြစ်",
+    "titleEn": "Primary versus Secondary Sources",
+    "labels": [
+     "Primary",
+     "Secondary Sources",
+     "Primary source ဆိုသည်မှာ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-108",
@@ -4531,7 +5539,23 @@
     "explanationMm": "ယူနစ်သည် ရာဂဏန်းဖြစ်သောကြောင့် ၁၂ × ၁၀၀ = ၁,၂၀၀ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "RLA စာပိုဒ်များတွင် ဇယားနှင့် ဂရပ်ဖတ်ခြင်း",
+    "titleEn": "Reading Charts, Tables and Graphs in RLA Passages",
+    "labels": [
+     "ခေါင်းစဉ်နှင့် အညွှန်းများ အရင်ဖတ…",
+     "ပုံစံနှင့် နှိုင်းယှဉ်ချက် ရှာပါ",
+     "စာသားနှင့် ဂရပ်ကို ချိတ်ဆက်ပါ",
+     "Reading Charts, Tables…"
+    ],
+    "values": [
+     56,
+     47,
+     72,
+     62
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-109",
@@ -4573,7 +5597,16 @@
     "explanationMm": "နှစ်အလိုက် ပြောင်းလဲမှုပုံစံကို line graph က အရှင်းလင်းဆုံး ပြနိုင်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "မီဒီယာပုံစံအမျိုးမျိုးတွင် သတင်းအချက်အလက် နှိုင်းယှဉ်ခြင်း",
+    "titleEn": "Comparing Information Across Media Formats",
+    "labels": [
+     "Comparing Informati…",
+     "B",
+     "ပုံစံတစ်ခုချင်းစီ၏ အားသာချက်"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-110",
@@ -4615,7 +5648,16 @@
     "explanationMm": "Glossary သည် ခက်ခဲသောစကားလုံးများ၏ အဓိပ္ပာယ်ကို စာရင်းပြုထားသောနေရာ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "အချက်အလက်စာပေအင်္ဂါရပ်များ — ခေါင်းစဉ်ခွဲ၊ ပုံစာနှင့် ဘေးမှ…",
+    "titleEn": "Informational Text Features: Headings, Captions and Sidebars",
+    "labels": [
+     "Headings ၏ လုပ်ဆောင်ချက်",
+     "Captions နှင့် labels",
+     "Sidebars နှင့် glossary"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-111",
@@ -4657,7 +5699,16 @@
     "explanationMm": "Subject နှင့် ပထမဝါကျက ရုံးဖွင့်ချိန်ပြောင်းလဲမှုကို အသိပေးရန် ဖြစ်ကြောင်း ရှင်းလင်းစွာ ပြသည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "လုပ်ငန်းခွင်စာရွက်စာတမ်းများ — Memo, Email နှင့် ညွှန်ကြားခ…",
+    "titleEn": "Workplace Documents: Memos, Emails and Instructions",
+    "labels": [
+     "Memo နှင့် email ဖတ်နည်း",
+     "Instructions လိုက်နာနည်း",
+     "ရည်ရွယ်ချက်နှင့် လေသံ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-112",
@@ -4699,7 +5750,16 @@
     "explanationMm": "သဲကန္တာရမြို့နှင့် မိုးခေါင်မှုကြောင့် ရေသည် နေ့စဉ်ဆုံးဖြတ်ချက်များ၏ ဗဟိုအချက် ဖြစ်လာသည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "နောက်ခံအခြေအနေနှင့် ဇာတ်ကောင်အပေါ် သက်ရောက်မှု",
+    "titleEn": "Setting and Its Influence on Characters",
+    "labels": [
+     "Setting ဆိုသည်မှာ",
+     "သက်ရောက်မှု ရှာနည်း",
+     "Setting နှင့် mood ကွာခြားချက်"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-113",
@@ -4741,7 +5801,16 @@
     "explanationMm": "ကဗျာအတွင်း 'I' ဟု ပြောနေသူသည် speaker ဖြစ်ပြီး ကဗျာရေးသူကိုယ်တိုင် ဖြစ်ကြောင်း အတည်မပြုနိုင်ပါ။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ကဗျာတွင် ပြောသူ၊ အပိုဒ်နှင့် စာကြောင်း",
+    "titleEn": "Speaker, Stanza and Line in Poetry",
+    "labels": [
+     "Speaker ဆိုသည်မှာ",
+     "Stanza နှင့် line",
+     "ကဗျာဖတ်နည်း အဆင့်များ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-114",
@@ -4783,7 +5852,16 @@
     "explanationMm": "အဖြေထင်ရှားနေသော မေးခွန်းဖြစ်ပြီး ပရိသတ်ကို မတရားမှုကို မြင်စေရန် စိန်ခေါ်နေခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အဖြေမလိုသောမေးခွန်းနှင့် ထပ်ခါပြောဆိုမှု",
+    "titleEn": "Rhetorical Questions and Repetition",
+    "labels": [
+     "Rhetorical Questions and Repe…",
+     "Rhetorical question ဆိုသည်မှာ",
+     "Repetition ၏ အကျိုးသက်ရောက်မှု"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-115",
@@ -4825,7 +5903,16 @@
     "explanationMm": "အိမ်အခြေခံနှင့် နှိုင်းယှဉ်ခြင်းက အခြေခံစွမ်းရည်ကို အရင်တည်ဆောက်ရမည့် အကြောင်းရင်းကို ရှင်းပြသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "နှိုင်းယှဉ်ဥပမာဖြင့် ဆင်ခြင်ခြင်း",
+    "titleEn": "Analogy as Argument Evidence",
+    "labels": [
+     "Analogy as Argument Evidence",
+     "Analogy ဆိုသည်မှာ",
+     "အားနည်းသော analogy"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-116",
@@ -4867,7 +5954,16 @@
     "explanationMm": "'may' နှင့် 'many' ပါသောကြောင့် အဆိုသည် ကန့်သတ်ချက်ရှိပြီး အထောက်အထားနှင့် ကိုက်ညီရန် လွယ်ကူသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "သတိထားသောစကားလုံးဖြင့် အဆိုကို ကန့်သတ်ခြင်း",
+    "titleEn": "Qualifying Claims with Careful Language",
+    "labels": [
+     "Qualifying Claims with Carefu…",
+     "Qualifying language ဆိုသည်မှာ",
+     "အဆိုခိုင်မာမှု အကဲဖြတ်နည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-117",
@@ -4909,7 +6005,16 @@
     "explanationMm": "လက်မှတ်ဈေးကြီးကြောင်း လက်ခံအသိအမှတ်ပြုခြင်းသည် concession ဖြစ်ပြီး နောက်ဝါကျတွင် မိမိအဆိုကို ပြန်အလေးပေးသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ဆန့်ကျင်ဘက်အချက်ကို လက်ခံအသိအမှတ်ပြုခြင်း",
+    "titleEn": "Concession: Acknowledging the Other Side",
+    "labels": [
+     "Concession: Acknowledging the…",
+     "Concession ဆိုသည်မှာ",
+     "Concession နှင့် rebuttal တွဲသုံး…"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-118",
@@ -4951,7 +6056,16 @@
     "explanationMm": "အရင်းအမြစ်နှစ်ခုလုံး၏ အချက်များကို ပေါင်းစပ်ပြီး ကောက်ချက်တစ်ခုသို့ ရောက်ရှိထားသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အရင်းအမြစ်များစွာမှ အထောက်အထား ပေါင်းစပ်ခြင်း",
+    "titleEn": "Synthesising Evidence from Multiple Sources",
+    "labels": [
+     "Synthesising Evidence from Mu…",
+     "Synthesis ဆိုသည်မှာ",
+     "အဆင့်ဆင့် ပေါင်းစပ်နည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-119",
@@ -4993,7 +6107,16 @@
     "explanationMm": "တနင်္ဂနွေဖွင့်ခြင်းမှ အနားမရဘဲ အလုပ်လုပ်ရသည်အထိ အထောက်အထားမရှိဘဲ ဆက်တိုက်ဆင်ခြင်ထားသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ချော်လဲသော ဆင်ခြင်မှုနှင့် မှားယွင်းသော ရွေးချယ်စရာနှစ်ခု",
+    "titleEn": "Slippery Slope and False Dilemma",
+    "labels": [
+     "Slippery Slope and False Dile…",
+     "Slippery slope ဆိုသည်မှာ",
+     "False dilemma ဆိုသည်မှာ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-120",
@@ -5035,7 +6158,16 @@
     "explanationMm": "'should build' ပါသောကြောင့် လုပ်ဆောင်သင့်သောအရာကို အဆိုပြုသော policy claim ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အဆိုအမျိုးအစားများ — အချက်အလက်၊ တန်ဖိုးနှင့် မူဝါဒ",
+    "titleEn": "Types of Claims: Fact, Value and Policy",
+    "labels": [
+     "Types of Claims: Fact, Value…",
+     "Fact claim",
+     "Value claim နှင့် policy claim"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-121",
@@ -5077,7 +6209,16 @@
     "explanationMm": "လူ ၁၂ ယောက်တည်းနှင့် အားကစားရုံအဖွဲ့ဝင်များသာ ဖြစ်သောကြောင့် နမူနာသေးပြီး မြို့တစ်ခုလုံးကို ကိုယ်စားမပြုပါ။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "စာရင်းအင်းနှင့် နမူနာအရွယ်အစား အကဲဖြတ်ခြင်း",
+    "titleEn": "Evaluating Statistics and Sample Size in Arguments",
+    "labels": [
+     "Evaluating Statistics and Sam…",
+     "Sample size ၏ အရေးပါမှု",
+     "ဘယ်သူတွေကို မေးထားသလဲ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-122",
@@ -5160,7 +6301,16 @@
     "explanationMm": "'furious' သည် ဒေါသအပြင်းထန်ဆုံးကို ပြသောစကားလုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "အဓိပ္ပာယ်တူ၊ ဆန့်ကျင်ဘက်နှင့် အဓိပ္ပာယ်အရိပ်အယောင်",
+    "titleEn": "Synonyms, Antonyms and Shades of Meaning",
+    "labels": [
+     "Synonyms",
+     "Antonyms",
+     "Synonym နှင့် antonym"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-124",
@@ -5407,7 +6557,20 @@
     "explanationMm": "smells သည် linking verb ဖြစ်သောကြောင့် နာမဝိသေသန 'wonderful' ကို သုံးရမည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "နာမ်အဖြည့်နှင့် ချိတ်ဆက်ကြိယာများ",
+    "titleEn": "Subject Complements and Linking Verbs",
+    "labels": [
+     "Subject Complements and L…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "learns",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-130",
@@ -5449,7 +6612,20 @@
     "explanationMm": "-ing ပုံစံသည် ဝါကျ၏ subject နာမ်အဖြစ် အလုပ်လုပ်နေသောကြောင့် gerund ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ကြိယာဆင်းသက်ပုံစံများ — Gerund, Participle နှင့် Infinitive",
+    "titleEn": "Verbals: Gerunds, Participles and Infinitives",
+    "labels": [
+     "Verbals: Gerunds, Partici…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "learns",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-131",
@@ -5491,7 +6667,16 @@
     "explanationMm": "'was built' သည် be + past participle ပုံစံဖြစ်ပြီး တံတားသည် လုပ်ဆောင်ချက်ကို ခံရသည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "လုပ်ဆောင်သူအဓိကနှင့် ခံရသူအဓိက ဝါကျပုံစံ",
+    "titleEn": "Active versus Passive Voice",
+    "labels": [
+     "Active",
+     "Passive Voice",
+     "Active voice ဆိုသည်မှာ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-132",
@@ -5533,7 +6718,20 @@
     "explanationMm": "အမှန်ဖြစ်နိုင်သော အနာဂတ်အခြေအနေအတွက် 'If + present simple, will + verb' ပုံစံကို သုံးရမည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "အခြေအနေပြ If ဝါကျများ",
+    "titleEn": "Conditional Mood: If Clauses",
+    "labels": [
+     "Conditional Mood: If Clau…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "writes",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-133",
@@ -5575,7 +6773,20 @@
     "explanationMm": "'suggest that' နောက်တွင် ကြိယာမူလပုံစံ 'go' ကို သုံးခြင်းသည် subjunctive ပုံစံ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "Subjunctive နှင့် Imperative ပုံစံအခြေခံ",
+    "titleEn": "Subjunctive and Imperative Mood Basics",
+    "labels": [
+     "Subjunctive and Imperativ…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "explains",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-134",
@@ -5617,7 +6828,18 @@
     "explanationMm": "'you' မှ 'one' သို့ အကြောင်းမဲ့ ပြောင်းသွားခြင်းသည် pronoun shift ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "tense-shift",
+    "titleMm": "နာမ်စားပြောင်းလဲမှုနှင့် အရေအတွက်ကိုက်ညီမှု",
+    "titleEn": "Pronoun Shift and Number Consistency",
+    "labels": [
+     "\"I am busy,\" she said.",
+     "She said she was busy.",
+     "present → past",
+     "will → would",
+     "today → that day"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-135",
@@ -5659,7 +6881,20 @@
     "explanationMm": "စာဖတ်သူမှာ သတင်းမဟုတ်သောကြောင့် အထူးပြုစကားစုသည် တွဲဖက်မှုမရှိဘဲ လွဲနေသည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "တွဲဖက်မှုမရှိသော အထူးပြုစကားစု",
+    "titleEn": "Dangling Modifiers",
+    "labels": [
+     "Dangling Modifiers",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "checks",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-136",
@@ -5701,7 +6936,20 @@
     "explanationMm": "ကြိယာသည် အနီးဆုံးနာမ်ဖြစ်သော workers (အများကိန်း) နှင့် ကိုက်ညီရသောကြောင့် were မှန်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "အတွဲလိုက် ဆက်စပ်စကားလုံးများ",
+    "titleEn": "Correlative Conjunctions: Either/Or and Neither/Nor",
+    "labels": [
+     "Correlative Conjunctions:…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "explains",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-137",
@@ -5743,7 +6991,20 @@
     "explanationMm": "နာမ်ရှေ့ရှိ ပေါင်းစပ်နာမဝိသေသန 'well-known' တွင် hyphen လိုအပ်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "Hyphen, Parentheses နှင့် Ellipsis အသုံးပြုမှု",
+    "titleEn": "Hyphens, Parentheses and Ellipses",
+    "labels": [
+     "Hyphens, Parentheses and…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "learns",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-138",
@@ -5826,7 +7087,20 @@
     "explanationMm": "'a surgeon' သည် Dr. Lee ကို ရှင်းပြသော appositive ဖြစ်ပြီး ကော်မာနှစ်ခုကြားတွင် မှန်ကန်စွာ ထားရှိသည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ပေါင်းစပ်ဝါကျနှင့် အမည်ထပ်ဖော်ပြချက်ဖြင့် ဝါကျပေါင်းစပ်ခြင်း",
+    "titleEn": "Sentence Combining with Coordination and Appositives",
+    "labels": [
+     "Sentence Combining with C…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "checks",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-140",
@@ -5868,7 +7142,20 @@
     "explanationMm": "hour တွင် h အသံမထွက်ဘဲ သရအသံဖြင့် စသောကြောင့် 'an hour' မှန်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "Article နှင့် အရေအတွက်ပြစကားလုံးများ",
+    "titleEn": "Articles and Determiners: a, an, the and Quantifiers",
+    "labels": [
+     "Articles and Determiners:…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "reads",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-141",
@@ -5910,7 +7197,20 @@
     "explanationMm": "အဓိပ္ပာယ်မပြောင်းဘဲ အတိုဆုံးနှင့် အရှင်းလင်းဆုံး ပြင်ဆင်ချက် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "စကားလုံးများလွန်းသောဝါကျများကို တည်းဖြတ်ခြင်း",
+    "titleEn": "Editing Wordy Sentences for Clarity",
+    "labels": [
+     "Editing Wordy Sentences f…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "teaches",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-142",
@@ -5952,7 +7252,16 @@
     "explanationMm": "'First' ဟူသောစကားလုံးက အစီအစဉ်၏ ပထမအဆင့်ဖြစ်ကြောင်း ပြသည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စာပိုဒ်နှင့် ဝါကျများကို ယုတ္တိရှိစွာ စီစဉ်ခြင်း",
+    "titleEn": "Ordering Paragraphs and Sentences Logically",
+    "labels": [
+     "ယုတ္တိရှိသော အစီအစဉ်",
+     "အရိပ်အယောင်စကားလုံးများ",
+     "စီစဉ်နည်း အဆင့်များ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-143",
@@ -5994,7 +7303,16 @@
     "explanationMm": "ဝါကျဖွဲ့စည်းပုံနှင့် စကားလုံးများ ပြောင်းလဲထားပြီး အဓိပ္ပာယ်ကို ထိန်းထားသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ကူးချခြင်းမရှိဘဲ ကိုယ့်စကားဖြင့် ပြန်ရေးခြင်း",
+    "titleEn": "Paraphrasing without Plagiarism",
+    "labels": [
+     "Paraphrasing without Plagiari…",
+     "Plagiarism ဆိုသည်မှာ",
+     "Paraphrase လုပ်နည်း အဆင့်များ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-144",
@@ -6036,7 +7354,16 @@
     "explanationMm": "အချက်ကို Source A မှ လာကြောင်း ရှင်းလင်းစွာ ဖော်ပြထားပြီး ကိုယ့်အမြင် မဟုတ်ပါ။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အရင်းအမြစ်အခြေပြုစာရေးသားမှုအတွက် ကိုးကားမှုအခြေခံ",
+    "titleEn": "Citation Basics for Source-Based Writing",
+    "labels": [
+     "Citation Basics for Source-Ba…",
+     "Citation ၏ ရည်ရွယ်ချက်",
+     "အရင်းအမြစ်ဖော်ပြနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-145",
@@ -6078,7 +7405,20 @@
     "explanationMm": "စကားလုံးအတိအကျကို ပြလိုလျှင် တိုက်ရိုက်ကိုးကားချက်သည် အသင့်တော်ဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "တိကျသောအထောက်အထား ရွေးချယ်ခြင်း — ကိုးကားချက်၊ ပြန်ရေးချက်…",
+    "titleEn": "Choosing Precise Evidence: Quote, Paraphrase or Summary",
+    "labels": [
+     "Choosing Precise Evidence…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "reads",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-146",
@@ -6120,7 +7460,16 @@
     "explanationMm": "အလုပ်ရှင်သည် တရားဝင်ပရိသတ်ဖြစ်သောကြောင့် တရားဝင်ယဉ်ကျေးသောလေသံကို သုံးရမည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "စာရေးသားမှုလုပ်ငန်းတွင် ပရိသတ်နှင့် ရည်ရွယ်ချက်",
+    "titleEn": "Audience and Purpose in Writing Tasks",
+    "labels": [
+     "Audience and Purpose in Writi…",
+     "Audience ဆိုသည်မှာ",
+     "Purpose ဆိုသည်မှာ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-147",
@@ -6162,7 +7511,16 @@
     "explanationMm": "အရင်းအမြစ်နှစ်ခုလုံးမှ တိကျသောအထောက်အထားနှင့် ဆန်းစစ်ချက်ရှင်းပြချက်သည် အမှတ်ပေးစံနှုန်း၏ အဓိကအချက် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "တိုးချဲ့အဖြေ အမှတ်ပေးစံနှုန်း — အကဲဖြတ်သူ ရှာဖွေသောအချက်များ",
+    "titleEn": "Extended Response Scoring Rubric: What Graders Look For",
+    "labels": [
+     "Extended Response Scoring Rub…",
+     "အမှတ်ပေးနယ်ပယ်များ",
+     "အမြင့်ဆုံးအဆင့်၏ လက္ခဏာများ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-148",
@@ -6204,7 +7562,17 @@
     "explanationMm": "မှတ်သားထားပြီး ဆက်သွားခြင်းက အချိန်ကို ကာကွယ်ပြီး အခြားမေးခွန်းများ ဖြေနိုင်စေသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "RLA စာမေးပွဲတစ်ခုလုံးအတွက် အချိန်စီမံမှု",
+    "titleEn": "Time Management Across the Whole RLA Test",
+    "labels": [
+     "စာမေးပွဲဖွဲ့စည်းပုံ သိထားပါ",
+     "အချိန်ခွဲဝေနည်း",
+     "စာပိုဒ်ဖတ်နည်း အချိန်ချွေတာခြင်း",
+     "ခက်ခဲသောမေးခွန်းတွင် အချိန်အလွန်အကျွံ မ…"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-149",
@@ -6246,7 +7614,17 @@
     "explanationMm": "အမြန်ဖတ်ခြင်းက အဆိုတစ်ခုချင်းစီကို အမြန်ရှာတွေ့စေပြီး အချိန်ချွေတာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အရင်းအမြစ်ရှည်လျားသော သို့မဟုတ် ခက်ခဲသောအခါ စီစဉ်ခြင်း",
+    "titleEn": "Planning When Sources Are Long or Difficult",
+    "labels": [
+     "ပထမအကြိမ် အမြန်ဖတ်ခြင်း",
+     "မှတ်သားနည်း",
+     "ခက်ခဲသောစကားလုံးများ ကိုင်တွယ်နည်း",
+     "ခေါင်းစဉ်၊ ပထမနှင့် နောက်ဆုံးစာပိုဒ်ကို…"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-150",
@@ -6288,7 +7666,16 @@
     "explanationMm": "အထောက်အထားကို ရှင်းပြချက်မရှိဘဲ စာရင်းပြုခြင်းသည် ဆန်းစစ်ချက်နည်းပါးခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ကိုယ့်တိုးချဲ့အဖြေ၏ အမှားများကို ကိုယ်တိုင်ရှာဖွေခြင်း",
+    "titleEn": "Self-Review: Diagnosing Your Own Extended Response Errors",
+    "labels": [
+     "Self-Review: Diagnosing Your…",
+     "အမှားအမျိုးအစားများ",
+     "ပြန်လည်စစ်ဆေးနည်း အဆင့်များ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-151",
@@ -6330,7 +7717,16 @@
     "explanationMm": "အရှက်ကြီးသောအဆိုတော်သည် ကျရှုံးမှုနောက်တွင် သင်ယူပြီး ဦးဆောင်လာသောကြောင့် အတွင်းပြောင်းလဲမှု ရှိသည်။ ကျန်သူများမှာ မပြောင်းလဲကြပါ။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "ပြောင်းလဲသောဇာတ်ကောင်နှင့် မပြောင်းလဲသောဇာတ်ကောင်",
+    "titleEn": "Dynamic and Static Characters: Round and Flat",
+    "labels": [
+     "Dynamic",
+     "Static Characters:…",
+     "Dynamic နှင့် static"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-152",
@@ -6372,7 +7768,16 @@
     "explanationMm": "အစ်ကိုသည် ရည်မှန်းချက်ကို တားဆီးခြင်းမဟုတ်ဘဲ ဆန့်ကျင်ဘက်စရိုက်ဖြင့် သူရဲကောင်း၏ စိတ်လောမှုကို ထင်ရှားစေသောကြောင့် foil ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "အဓိကဇာတ်ကောင်၊ ဆန့်ကျင်ဘက်ဇာတ်ကောင်နှင့် နှိုင်းယှဉ်ဇာတ်ကော…",
+    "titleEn": "Protagonist, Antagonist and Foil Characters",
+    "labels": [
+     "Protagonist",
+     "Antagonist",
+     "Protagonist နှင့် antagonist"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-153",
@@ -6414,7 +7819,17 @@
     "explanationMm": "အချိန်ကွာသော ဇာတ်လမ်းနှစ်ခုကို အလှည့်ကျပြပြီး theme တူညီနေသောကြောင့် parallel plot lines ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ဇာတ်လမ်းခွဲနှင့် အပြိုင်ဇာတ်လမ်းများ",
+    "titleEn": "Subplots and Parallel Plot Lines",
+    "labels": [
+     "Subplot ဆိုသည်မှာ",
+     "Parallel plot",
+     "ဆက်စပ်မှုကို ရှာနည်း",
+     "Subplot — အဓိကဇာတ်လမ်းနှင့် ဆက်စပ်သော ဇ…"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-154",
@@ -6456,7 +7871,17 @@
     "explanationMm": "ဖုံးကွယ်ခြင်း၊ ဝန်ခံခြင်းနှင့် ယုံကြည်မှုပြန်ရခြင်းဟူသော အစီအစဉ်က ရိုးသားမှုအကြောင်း theme ကို တဖြည်းဖြည်း ဖော်ပြသည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "Theme ကို ဇာတ်လမ်းတစ်လျှောက် ခြေရာခံခြင်း",
+    "titleEn": "Tracing How a Theme Develops Across a Text",
+    "labels": [
+     "Theme သည် တစ်ကြောင်းတည်း မဟုတ်",
+     "ခြေရာခံနည်း အဆင့်များ",
+     "Moral နှင့် ကွာခြားချက်",
+     "Theme သည် ဝါကျပြည့်ဖြင့် ဖော်ပြရသော ယေဘ…"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-155",
@@ -6498,7 +7923,16 @@
     "explanationMm": "စာအိတ်ကို ထပ်ခါပြခြင်းက ရှောင်လွှဲမှုနှင့် မပြီးသေးသောကိစ္စကို ညွှန်ပြသောကြောင့် motif ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ထပ်ခါပုံရိပ် (Motif) နှင့် ၎င်း၏ အဓိပ္ပာယ်",
+    "titleEn": "Motifs: Recurring Images and Their Meaning",
+    "labels": [
+     "Motif ဆိုသည်မှာ",
+     "အဓိပ္ပာယ် စုစည်းလာပုံ",
+     "Theme နှင့် ဆက်စပ်မှု"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-156",
@@ -6540,7 +7974,16 @@
     "explanationMm": "'hissed' သည် အသံကို၊ 'smell of garlic' သည် အနံ့ကို နိုးကြားစေသောကြောင့် sound and smell ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "အာရုံငါးပါးပုံရိပ်ဖော်ပြချက်၏ အကျိုးသက်ရောက်မှု",
+    "titleEn": "Sensory Imagery and Its Effect on the Reader",
+    "labels": [
+     "အာရုံအမျိုးအစားများ",
+     "အကျိုးသက်ရောက်မှုကို ဆန်းစစ်ခြင်း",
+     "အဖြစ်များသော ထောင်ချောက်"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-157",
@@ -6582,7 +8025,16 @@
     "explanationMm": "'creaked' နှင့် 'groaned' တို့သည် တံခါးအသံကို တုပထားသောကြောင့် onomatopoeia ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "အသံနည်းလမ်းများ — Alliteration နှင့် Onomatopoeia",
+    "titleEn": "Sound Devices: Alliteration, Assonance and Onomatopoeia",
+    "labels": [
+     "Alliteration နှင့် assonance",
+     "Onomatopoeia",
+     "ရည်ရွယ်ချက်ကို ဖြေဆိုနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-158",
@@ -6624,7 +8076,16 @@
     "explanationMm": "sky/high ကာရန်တူပြီး sea/free ကာရန်တူသောကြောင့် ABAB ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ကဗျာ၏ ကာရန်နှင့် စည်းချက်",
+    "titleEn": "Rhyme Scheme, Rhythm and Meter in Poetry",
+    "labels": [
+     "Rhyme scheme မှတ်နည်း",
+     "Rhythm နှင့် meter",
+     "ပုံစံပျက်ခြင်းကို သတိပြုခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-159",
@@ -6666,7 +8127,16 @@
     "explanationMm": "'living' နှင့် 'death' သည် ဆန့်ကျင်ဘက်စကားလုံးတွဲ ဖြစ်သောကြောင့် oxymoron ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ဆန့်ကျင်ဘက်စကားတွဲနှင့် Paradox",
+    "titleEn": "Oxymoron, Paradox and Understatement",
+    "labels": [
+     "Oxymoron ဆိုသည်မှာ",
+     "Paradox နှင့် understatement",
+     "ခွဲခြားနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-160",
@@ -6708,7 +8178,16 @@
     "explanationMm": "'small adjustment' ဟူသောစကားက စျေးတက်မှုကို နူးညံ့သေးငယ်အောင် ဖော်ပြသောကြောင့် euphemism ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "နူးညံ့အောင်ပြောခြင်းနှင့် ပြင်းထန်အောင်ပြောခြင်း",
+    "titleEn": "Euphemism and Dysphemism: Softening and Sharpening Language",
+    "labels": [
+     "Euphemism ဆိုသည်မှာ",
+     "Dysphemism ဆိုသည်မှာ",
+     "ရည်ရွယ်ချက်ကို အကဲဖြတ်နည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-161",
@@ -6750,7 +8229,16 @@
     "explanationMm": "နားထောင်သူအလိုက် တရားဝင်ပုံစံနှင့် ရင်းနှီးပုံစံ ပြောင်းသုံးခြင်းသည် register ချိန်ညှိခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ဒေသိယစကားနှင့် စကားပြောပုံစံမှ ဇာတ်ကောင်ဖော်ပြချက်",
+    "titleEn": "Dialect and Speech Patterns in Characterisation",
+    "labels": [
+     "စကားပြောပုံစံက ဖော်ပြသောအချက်",
+     "Register ပြောင်းလဲမှု",
+     "သတိထားရမည့်အချက်"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-162",
@@ -6792,7 +8280,16 @@
     "explanationMm": "အချိန်ပိုနေပြီး ကြောက်နေသောလူနာကို စောင့်ပေးခြင်းသည် စေတနာထားမှုကို တိုက်ရိုက်အခိုင်မာဆုံး ထောက်ခံသည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "အခိုင်မာဆုံးအထောက်အထားကို ရွေးချယ်ခြင်း",
+    "titleEn": "Choosing the Strongest Textual Evidence",
+    "labels": [
+     "အထောက်အထား အဆင့်အတန်း",
+     "အားနည်းသောအထောက်အထား",
+     "အဆင့်ဆင့် ရွေးချယ်နည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-163",
@@ -6834,7 +8331,16 @@
     "explanationMm": "တစ်ကြိမ်နောက်ကျခြင်းမှ အမြဲမယုံကြည်ရပြီး ပိတ်တော့မည်ဟု ဆိုခြင်းသည် အထောက်အထားထက် အလွန်ချဲ့ထွင်ခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ကောက်ချက်ချမှု၏ ကန့်သတ်ချက် — စာပိုဒ်က မထောက်ခံသောအချက်",
+    "titleEn": "Limits of Inference: What the Text Does Not Support",
+    "labels": [
+     "ကောက်ချက်သည် အထောက်အထားအတွင်းသာ",
+     "မထောက်ခံသောအချက်ကို ရှာနည်း",
+     "ကိုယ့်အမြင် ထည့်သွင်းခြင်းကို ရှေ…"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-164",
@@ -6876,7 +8382,16 @@
     "explanationMm": "ပိုဒ်သုံးပိုဒ်စလုံးကို ခြုံငုံဖုံးလွှမ်းသောအဖြေမှာ ကျောင်းသားများ ပတ်ဝန်းကျင်တိုးတက်အောင် လုပ်ဆောင်နေခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စာပိုဒ်များစွာတွင် အဓိကအတွေးအဆင့်ဆင့်",
+    "titleEn": "Main Ideas at Paragraph and Whole-Text Level",
+    "labels": [
+     "အဆင့်နှစ်ဆင့်",
+     "မြေပုံဆွဲနည်း",
+     "ထောင်ချောက်အဖြေများ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-165",
@@ -6918,7 +8433,16 @@
     "explanationMm": "စက်ဘီးများကို အမျိုးအစားခွဲ၍ ဖော်ပြထားသောကြောင့် classification ဖွဲ့စည်းပုံ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စာပိုဒ်ဖွဲ့စည်းပုံ — ဖော်ပြချက်နှင့် အမျိုးအစားခွဲခြားခြင်း",
+    "titleEn": "Text Structure: Description and Classification",
+    "labels": [
+     "Description ဖွဲ့စည်းပုံ",
+     "Classification ဖွဲ့စည်းပုံ",
+     "အခြားဖွဲ့စည်းပုံများနှင့် ခွဲခြား…"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-166",
@@ -6960,7 +8484,17 @@
     "explanationMm": "'No' လမ်းကြောင်းက လက်မှတ်ထိုးရန်အဆင့်သို့ ပြန်သွားသောကြောင့် လက်မှတ်မထိုးဘဲ ရှေ့ဆက်မရပါ။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လုပ်ငန်းခွင်ပုံစံများ — လုပ်ငန်းစဉ်ပုံနှင့် အချိန်ဇယား",
+    "titleEn": "Reading Process Diagrams and Timelines at Work",
+    "labels": [
+     "Process diagram ဖတ်နည်း",
+     "Timeline ဖတ်နည်း",
+     "စာသားနှင့် ပုံ ပေါင်းစပ်ခြင်း",
+     "မြှားဦးတည်ရာအတိုင်း လုပ်ငန်းစဉ်ကို လိုက…"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-167",
@@ -7002,7 +8536,17 @@
     "explanationMm": "အစားအစာမျှဝေရန်နှင့် အလုပ်ရှာရန် တိုက်တွန်းခြင်းသည် စီးပွားရေးအကျပ်အတည်းကာလကို ဖော်ပြသည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "သမိုင်းနောက်ခံနှင့် စာရေးသူ၏ အခြေအနေ",
+    "titleEn": "Historical Context and the Author's Situation",
+    "labels": [
+     "နောက်ခံက အဓိပ္ပာယ်ကို ပြောင်းလဲပုံ",
+     "စာရေးသူ၏ ရည်ရွယ်ချက်နှင့် ဆက်စပ်မ…",
+     "ထောင်ချောက်များကို ရှောင်ခြင်း",
+     "ရေးသားချိန်က အခြေအနေသည် အဓိပ္ပာယ်ကို သက…"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-168",
@@ -7044,7 +8588,17 @@
     "explanationMm": "ကိုယ်တွေ့ခံစားချက်ကို ပထမပုဂ္ဂိုလ်ဖြင့် ဖော်ပြထားသောကြောင့် memoir ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ဖြစ်ရပ်တစ်ခုကို စာပေအမျိုးအစားအမျိုးမျိုးဖြင့် ဖော်ပြခြင်း",
+    "titleEn": "The Same Event in Fiction, Memoir and News",
+    "labels": [
+     "အမျိုးအစားအလိုက် ကွာခြားချက်",
+     "ရည်ရွယ်ချက်ကို နှိုင်းယှဉ်ခြင်း",
+     "ယုံကြည်ရမှုကို အကဲဖြတ်ခြင်း",
+     "သတင်း — အချက်အလက်၊ memoir — ကိုယ်တွေ့ခံ…"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-169",
@@ -7086,7 +8640,16 @@
     "explanationMm": "အဓိကဆုံးဖြတ်ချက်ကို မပြဘဲ ချန်ထားသောကြောင့် open ending ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "ပွင့်လင်းအဆုံးသတ်နှင့် ပိတ်သိမ်းအဆုံးသတ်",
+    "titleEn": "Open Endings versus Closed Endings",
+    "labels": [
+     "Open Endings",
+     "Closed Endings",
+     "Closed ending"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-170",
@@ -7128,7 +8691,16 @@
     "explanationMm": "ဖြစ်ရပ်တစ်ခုတည်းကို ရှုထောင့်နှစ်မျိုးမှ မြင်ရခြင်းသည် ပြောပြသူများစွာသုံးခြင်း၏ အဓိကအကျိုး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ရှုထောင့်ပြောင်းလဲမှုနှင့် ပြောပြသူများစွာ",
+    "titleEn": "Shifting Point of View and Multiple Narrators",
+    "labels": [
+     "ပြောပြသူပြောင်းလဲခြင်း",
+     "အမြင်ကွာခြားချက်ကို အသုံးချခြင်း",
+     "ထောင်ချောက်များ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-171",
@@ -7170,7 +8742,16 @@
     "explanationMm": "လေ့လာမှုကိန်းဂဏန်းကို အခြေခံထားသောကြောင့် logos ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "Ethos, Pathos, Logos — ဆွဲဆောင်မှုသုံးမျိုး",
+    "titleEn": "Ethos, Pathos and Logos: The Three Appeals",
+    "labels": [
+     "Ethos, Pathos and Logos: The…",
+     "Ethos နှင့် logos",
+     "Pathos ဆိုသည်မှာ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-172",
@@ -7212,7 +8793,16 @@
     "explanationMm": "ရေကြီးပြီးစအချိန်တွင် ပြဿနာသည် အရေးတကြီးခံစားရသောကြောင့် အချိန်ကိုက် kairos အားကောင်းသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "Rhetorical Situation — ပရိသတ်၊ အချိန်နှင့် အခြေအနေ",
+    "titleEn": "The Rhetorical Situation: Audience, Timing and Context",
+    "labels": [
+     "The Rhetorical Situation: Aud…",
+     "အစိတ်အပိုင်းသုံးခု",
+     "ပရိသတ်အလိုက် ချိန်ညှိခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-173",
@@ -7254,7 +8844,16 @@
     "explanationMm": "စျေးအကြီးဆုံးဖြစ်ခြင်းမှ အကောင်းဆုံးဟု ကောက်ချက်ချရန် စျေးနှုန်းက အရည်အသွေးကို အမြဲပြသည်ဟု ယူဆရသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ဝှက်ထားသောယူဆချက် (Warrant) ကို ရှာဖွေခြင်း",
+    "titleEn": "Finding the Warrant: The Hidden Assumption",
+    "labels": [
+     "Finding the Warrant: The Hidd…",
+     "Warrant ဆိုသည်မှာ",
+     "ရှာဖွေနည်း အဆင့်များ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-174",
@@ -7296,7 +8895,16 @@
     "explanationMm": "လွတ်လပ်သောအဖွဲ့များ၏ ပြန်လည်စစ်ဆေးမှုသည် စစ်ဆေးမှုအထောက်အထားကိုယ်တိုင်ကို ခိုင်မာစေသောကြောင့် backing ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အထောက်အထားအခြေခံနှင့် ကျောထောက်နောက်ခံ",
+    "titleEn": "Grounds and Backing: Supporting the Support",
+    "labels": [
+     "Grounds and Backing: Supporti…",
+     "Grounds ဆိုသည်မှာ",
+     "Backing ဆိုသည်မှာ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-175",
@@ -7338,7 +8946,16 @@
     "explanationMm": "ကုန်ကျစရိတ်များသည်ကို လက်ခံပြီး ရေရှည်ချွေတာမှုက ကျော်လွန်ကြောင်း ပြသောကြောင့် concede and outweigh ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ချေပမှုနည်းလမ်းများ — လက်ခံခြင်း၊ တုံ့ပြန်ခြင်းနှင့် မသက်ဆိ…",
+    "titleEn": "Refutation Strategies: Concede, Counter, Show Irrelevance",
+    "labels": [
+     "Refutation Strategies: Conced…",
+     "နည်းလမ်းသုံးမျိုး",
+     "နည်းလမ်းရွေးချယ်ခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-176",
@@ -7380,7 +8997,16 @@
     "explanationMm": "ရောင်းသူက ကိုယ်တိုင်သက်သေမပြဘဲ ဆန့်ကျင်ဘက်ကို သက်သေပြခိုင်းသောကြောင့် burden of proof ကို လွှဲပြောင်းထားသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "သက်သေပြရမည့်တာဝန် (Burden of Proof)",
+    "titleEn": "Burden of Proof: Who Must Provide the Evidence?",
+    "labels": [
+     "Burden of Proof: Who Must Pro…",
+     "အဓိပ္ပာယ်",
+     "တာဝန်လွှဲပြောင်းမှု ထောင်ချောက်"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-177",
@@ -7422,7 +9048,16 @@
     "explanationMm": "အာဟာရသုတေသီအဖွဲ့၏ လေ့လာမှုရလဒ်သည် နယ်ပယ်ကိုက်ညီသော ကျွမ်းကျင်မှုအထောက်အထား ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "ကျွမ်းကျင်သူကို ကိုးကားခြင်း — အမှန်နှင့် အတု",
+    "titleEn": "Appeals to Authority: Real Expertise versus Celebrity",
+    "labels": [
+     "Appeals to Authorit…",
+     "Celebrity",
+     "မှန်ကန်သော ကျွမ်းကျင်သူကိုးကားမှု"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-178",
@@ -7464,7 +9099,16 @@
     "explanationMm": "လူသန်းပေါင်းများစွာ သောက်နေသည်ဟူသော အရေအတွက်ဖြင့် ဆွဲဆောင်သောကြောင့် bandwagon ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "လူအများကြိုက်ခြင်းနှင့် ရိုးရာအစဉ်အလာကို ကိုးကားခြင်း",
+    "titleEn": "Bandwagon, Tradition and Novelty Appeals",
+    "labels": [
+     "Bandwagon, Tradition and Nove…",
+     "Bandwagon ဆွဲဆောင်မှု",
+     "ရိုးရာနှင့် အသစ်အဆန်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-179",
@@ -7506,7 +9150,16 @@
     "explanationMm": "ကိုယ့်နောက်ကျမှုမေးခွန်းကို မဖြေဘဲ အခြားဌာနအကြောင်း လွှဲပြောသောကြောင့် whataboutism ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "မှားယွင်းသောတန်းတူညီမျှမှုနှင့် အကြောင်းလွှဲတုံ့ပြန်မှု",
+    "titleEn": "False Equivalence and Whataboutism",
+    "labels": [
+     "False Equivalence and Whatabo…",
+     "False equivalence",
+     "Whataboutism"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-180",
@@ -7548,7 +9201,16 @@
     "explanationMm": "တက်သောလများကိုသာ ရွေးပြပြီး ကျသောလများကို ဖုံးထားသောကြောင့် cherry-picking ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အချက်အလက်ရွေးချယ်ဖော်ပြခြင်းနှင့် ကိုးကားချက်ဖြတ်တောက်ခြင်း",
+    "titleEn": "Cherry-Picking Data and Quoting Out of Context",
+    "labels": [
+     "Cherry-Picking Data and Quoti…",
+     "Cherry-picking ဆိုသည်မှာ",
+     "ကိုးကားချက်ဖြတ်တောက်ခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-181",
@@ -7590,7 +9252,17 @@
     "explanationMm": "အပူချိန်ဟူသော တတိယအချက်က နှစ်ခုလုံးကို တက်စေသောကြောင့် ဆက်စပ်မှုသည် အကြောင်းရင်း မဟုတ်ပါ။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဆက်စပ်မှုနှင့် အကြောင်းရင်း — ရောထွေးသောအချက်များ",
+    "titleEn": "Correlation, Causation and Confounding Factors",
+    "labels": [
+     "ဆက်စပ်မှုသည် အကြောင်းရင်း မဟုတ်",
+     "Confounding factor",
+     "အကြောင်းရင်းကို သက်သေပြနည်း",
+     "Correlation သည် causation ကို မသက်သေပြပါ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-182",
@@ -7632,7 +9304,23 @@
     "explanationMm": "ပိုင်ရှင်၏လစာကြီးဟူသော outlier က mean ကို ပုံမှန်လစာထက် အများကြီး ဆွဲတင်ထားသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ပျမ်းမျှကိန်းထောင်ချောက်များ — Mean, Median နှင့် Outlier",
+    "titleEn": "Averages That Mislead: Mean, Median and Outliers",
+    "labels": [
+     "Mean နှင့် median",
+     "ရာခိုင်နှုန်းထောင်ချောက်",
+     "စစ်ဆေးနည်း",
+     "Averages That Mislead:…"
+    ],
+    "values": [
+     48,
+     63,
+     34,
+     72
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-183",
@@ -7674,7 +9362,16 @@
     "explanationMm": "'sensible' နှင့် 'wasteful' ဟူသော ဘက်လိုက်စကားလုံးများက ဖြေဆိုသူကို အဖြေတစ်ခုဆီ တွန်းပို့သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "စစ်တမ်းမေးခွန်းပုံစံ၏ သက်ရောက်မှု",
+    "titleEn": "Survey Design: Leading Questions and Wording Effects",
+    "labels": [
+     "Survey Design: Leading Questi…",
+     "Leading question ဆိုသည်မှာ",
+     "ရွေးချယ်စရာပုံစံ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-184",
@@ -7716,7 +9413,16 @@
     "explanationMm": "ဝင်ရိုးကို ၉၀ မှ စထားသောကြောင့် သေးငယ်သောကွာခြားချက်ကို ကြီးမားသကဲ့သို့ ပြထားသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ပုံရိပ်ဖြင့် ဆွဲဆောင်ခြင်း — ဓာတ်ပုံနှင့် ဂရပ်လှည့်ဖြားမှု",
+    "titleEn": "Visual Rhetoric: Cropped Photos and Misleading Graphs",
+    "labels": [
+     "Visual Rhetoric: Cropped Phot…",
+     "ဓာတ်ပုံဖြတ်တောက်မှု",
+     "ဂရပ်လှည့်ဖြားမှုများ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-185",
@@ -7758,7 +9464,16 @@
     "explanationMm": "အစီအစဉ်အသေးစိတ်မပါဘဲ ကောင်းသောစကားလုံးများဖြင့်သာ ဆွဲဆောင်သောကြောင့် glittering generalities ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ဝါဒဖြန့်နည်းလမ်းများကို မှတ်မိခြင်း",
+    "titleEn": "Recognising Propaganda Techniques",
+    "labels": [
+     "Recognising Propaganda Techni…",
+     "အသုံးများသော နည်းလမ်းများ",
+     "Transfer နှင့် testimonial"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-186",
@@ -7800,7 +9515,16 @@
     "explanationMm": "မဲရလဒ်အချက်အလက်ကို ဘက်လိုက်စကားလုံးမပါဘဲ ဖော်ပြထားသောကြောင့် ကြားနေသတင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "ထောက်ခံစာနှင့် ကြားနေသတင်းကို ခွဲခြားခြင်း",
+    "titleEn": "Advocacy versus Neutral Reporting",
+    "labels": [
+     "Advocacy",
+     "Neutral Reporting",
+     "ထောက်ခံစာ၏ လက္ခဏာများ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-187",
@@ -7842,7 +9566,16 @@
     "explanationMm": "ငွေကြေးအရင်းအမြစ်မပြသောကြောင့် ကုန်ကျစရိတ်နှင့် ဖြစ်နိုင်ခြေကို မဖြေရှင်းထားပါ။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "မူဝါဒအဆိုကို အကဲဖြတ်ခြင်း — ကုန်ကျစရိတ်နှင့် မမျှော်လင့်သော…",
+    "titleEn": "Evaluating Policy Arguments: Costs, Trade-offs and Side Eff…",
+    "labels": [
+     "Evaluating Policy Arguments:…",
+     "အကျိုးနှင့် ကုန်ကျစရိတ်",
+     "မမျှော်လင့်သောရလဒ်များ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-188",
@@ -7884,7 +9617,16 @@
     "explanationMm": "ဆန့်ကျင်ဘက်၏ စိုးရိမ်မှုကို မျှတပြီး အခိုင်မာဆုံးပုံစံဖြင့် ဖော်ပြထားသောကြောင့် steelman ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ဆန့်ကျင်ဘက်အမြင်ကို အခိုင်မာဆုံးပုံစံဖြင့် နားလည်ခြင်း",
+    "titleEn": "Steelmanning: Understanding the Strongest Opposing View",
+    "labels": [
+     "Steelmanning: Understanding t…",
+     "Steelman ဆိုသည်မှာ",
+     "ဘုံသဘောတူညီချက်ရှာခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-189",
@@ -8172,7 +9914,16 @@
     "explanationMm": "'make a mistake' သည် ပုံသေတွဲဖြစ်ပြီး homework နှင့် do၊ decision နှင့် make တွဲရသည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "Make နှင့် Do ၏ အသုံးအနှုန်းတွဲများ",
+    "titleEn": "Make versus Do: Choosing the Right Collocation",
+    "labels": [
+     "Make",
+     "Do: Choosing the Ri…",
+     "Make ၏ အသုံးများ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-196",
@@ -8296,7 +10047,16 @@
     "explanationMm": "'Use this door' သည် ရိုးရှင်းပြီး လူတိုင်းနားလည်သောကြောင့် plain language ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "နယ်ပယ်အသုံးအနှုန်းနှင့် ရှင်းလင်းသောဘာသာစကား",
+    "titleEn": "Jargon versus Plain Language",
+    "labels": [
+     "Jargon",
+     "Plain Language",
+     "Jargon ဆိုသည်မှာ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-199",
@@ -8420,7 +10180,20 @@
     "explanationMm": "'What he said' သည် subject noun clause ဖြစ်ပြီး ဝါကျဖွဲ့စည်းပုံ မှန်ကန်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "နာမ်ဝါကျခွဲ (Noun Clause) အသုံးပြုမှု",
+    "titleEn": "Noun Clauses: That, What and Whether Clauses",
+    "labels": [
+     "Noun Clauses: That, What…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "learns",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-202",
@@ -8462,7 +10235,20 @@
     "explanationMm": "Who-clause သည် အပိုအချက်ဖြစ်သောကြောင့် ကော်မာနှစ်ခုကြားတွင် ထားရမည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ကန့်သတ်သောနှင့် မကန့်သတ်သော Adjective Clause သတ်ပုံ",
+    "titleEn": "Restrictive and Nonrestrictive Adjective Clauses",
+    "labels": [
+     "Restrictive and Nonrestri…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "writes",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-203",
@@ -8504,7 +10290,16 @@
     "explanationMm": "အစပိုင်း although-clause နောက်တွင် ကော်မာထည့်ထားသောဝါကျသာ မှန်ကန်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "Adverb Clause များ — အချိန်၊ အခြေအနေနှင့် ရည်ရွယ်ချက်",
+    "titleEn": "Adverb Clauses of Time, Condition, Concession and Purpose",
+    "labels": [
+     "Adverb Clauses of Time, Condi…",
+     "အမျိုးအစားများ",
+     "သတ်ပုံစည်းမျဉ်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-204",
@@ -8546,7 +10341,20 @@
     "explanationMm": "လမ်းလျှောက်သူမှာ I ဖြစ်သောကြောင့် subject နှင့် ကိုက်ညီသောဝါကျသာ မှန်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "Participial Phrase သတ်ပုံနှင့် နေရာချထားမှု",
+    "titleEn": "Participial Phrases: Placement and Punctuation",
+    "labels": [
+     "Participial Phrases: Plac…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "answers",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-205",
@@ -8588,7 +10396,20 @@
     "explanationMm": "'Her heart beating fast' တွင် ကိုယ်ပိုင် noun နှင့် participle ပါသောကြောင့် absolute phrase ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "Absolute Phrase အသုံးပြုမှု",
+    "titleEn": "Absolute Phrases: Adding Background Detail",
+    "labels": [
+     "Absolute Phrases: Adding…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "studies",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-206",
@@ -8630,7 +10451,16 @@
     "explanationMm": "Reading သည် ဝါကျ၏ subject နေရာတွင် နာမ်အဖြစ် လုပ်ဆောင်သောကြောင့် gerund ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "Gerund နှင့် Participle ၏ လုပ်ဆောင်ချက်ခွဲခြားခြင်း",
+    "titleEn": "Gerund versus Participle: Same Form, Different Jobs",
+    "labels": [
+     "Gerund",
+     "Participle: Same Fo…",
+     "Gerund ၏ လုပ်ဆောင်ချက်"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-207",
@@ -8672,7 +10502,20 @@
     "explanationMm": "Enjoy နောက်တွင် gerund သုံးရသောကြောင့် 'enjoy swimming' သာ မှန်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "Infinitive Phrase ၏ လုပ်ဆောင်ချက်များ",
+    "titleEn": "Infinitive Phrases as Nouns, Adjectives and Adverbs",
+    "labels": [
+     "Infinitive Phrases as Nou…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "writes",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-208",
@@ -8714,7 +10557,18 @@
     "explanationMm": "Should သည် အကြံပြုချက်ကို ပြပြီး must ပါသောဝါကျများမှာ ပြင်းထန်သောတာဝန် သို့မဟုတ် တားမြစ်ချက် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "certainty-scale",
+    "titleMm": "Modal Verb များ၏ အဓိပ္ပာယ်နူးညံ့ချက်",
+    "titleEn": "Modal Verbs: Can, Could, May, Might, Must and Should",
+    "labels": [
+     "can't",
+     "might / may",
+     "should",
+     "must",
+     "Modal Verbs: Can, Could, May, Mig…"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-209",
@@ -8756,7 +10610,16 @@
     "explanationMm": "Has been + -ing ပုံစံနှင့် since + စတင်ချိန်ကို မှန်ကန်စွာ သုံးထားသည်။"
    },
    "free": false,
-   "diagram": "grammar-timeline"
+   "diagram": {
+    "type": "grammar-timeline",
+    "titleMm": "Perfect Continuous Tense များ",
+    "titleEn": "Perfect Continuous Tenses: Duration up to a Point",
+    "labels": [
+     "had played",
+     "has played",
+     "will have played"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-210",
@@ -8798,7 +10661,16 @@
     "explanationMm": "တိမ်မည်းဟူသော လက်ရှိအထောက်အထားအပေါ် အခြေခံသောခန့်မှန်းချက်အတွက် going to သင့်တော်သည်။"
    },
    "free": false,
-   "diagram": "grammar-timeline"
+   "diagram": {
+    "type": "grammar-timeline",
+    "titleMm": "အနာဂတ်ပုံစံများ — Will, Going to နှင့် အချိန်ဇယား",
+    "titleEn": "Future Forms: Will, Going To and Scheduled Present",
+    "labels": [
+     "played",
+     "plays",
+     "will play"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-211",
@@ -8840,7 +10712,18 @@
     "explanationMm": "Will သည် would ဖြစ်ပြီး tomorrow သည် the next day ဖြစ်သွားသောဝါကျသာ မှန်သည်။"
    },
    "free": false,
-   "diagram": "grammar-timeline"
+   "diagram": {
+    "type": "tense-shift",
+    "titleMm": "သွယ်ဝိုက်စကားပြော (Reported Speech) ပြောင်းလဲမှုများ",
+    "titleEn": "Reported Speech: Tense, Pronoun and Time Shifts",
+    "labels": [
+     "\"I am busy,\" she said.",
+     "She said she was busy.",
+     "present → past",
+     "will → would",
+     "today → that day"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-212",
@@ -8882,7 +10765,20 @@
     "explanationMm": "Embedded question တွင် 'the station is' ဟူသော ဝါကျအစီအစဉ်သာ မှန်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "အမြှုပ်မေးခွန်းနှင့် အဆုံးမေးခွန်းတွဲများ",
+    "titleEn": "Embedded Questions and Question Tags",
+    "labels": [
+     "Embedded Questions and Qu…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "explains",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-213",
@@ -8924,7 +10820,20 @@
     "explanationMm": "Heavy ၏ comparative မှာ heavier ဖြစ်ပြီး more ထပ်ထည့်ရန် မလိုပါ။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "နှိုင်းယှဉ်ပုံစံအဆင့်မြင့် — Irregular နှင့် Double Compara…",
+    "titleEn": "Comparatives and Superlatives: Irregular Forms and Errors",
+    "labels": [
+     "Comparatives and Superlat…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "learns",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-214",
@@ -8966,7 +10875,20 @@
     "explanationMm": "Information သည် ရေတွက်မရသောနာမ်ဖြစ်သောကြောင့် much သုံးရမည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "အရေအတွက်ပြစကားလုံးများ — Much, Many, Few, Little",
+    "titleEn": "Quantifiers: Much, Many, Few, Little and Countability",
+    "labels": [
+     "Quantifiers: Much, Many,…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "answers",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-215",
@@ -9008,7 +10930,20 @@
     "explanationMm": "ရက်အတွက် on Monday၊ လအတွက် in June သုံးရမည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ရှေ့ဆက်စကားလုံးများ — အချိန်၊ နေရာနှင့် ရွေ့လျားမှု",
+    "titleEn": "Prepositions of Time, Place and Movement",
+    "labels": [
+     "Prepositions of Time, Pla…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "answers",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-216",
@@ -9050,7 +10985,20 @@
     "explanationMm": "ဝါကျနှစ်ခုကြားတွင် semicolon ထားပြီး however နောက် ကော်မာထည့်သောပုံစံသာ မှန်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "Conjunctive Adverb သတ်ပုံ — However, Therefore, Moreover",
+    "titleEn": "Conjunctive Adverbs: However, Therefore and Moreover",
+    "labels": [
+     "Conjunctive Adverbs: Howe…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "teaches",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-217",
@@ -9092,7 +11040,20 @@
     "explanationMm": "-ing ပုံစံသုံးခုလုံး တူညီသောဝါကျတွင် အပြိုင်ဖွဲ့စည်းပုံ မှန်ကန်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ရှုပ်ထွေးသောစာရင်းများတွင် အပြိုင်ဖွဲ့စည်းပုံ အမှားများ",
+    "titleEn": "Faulty Parallelism in Complex Lists and Comparisons",
+    "labels": [
+     "Faulty Parallelism in Com…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "answers",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-218",
@@ -9134,7 +11095,20 @@
     "explanationMm": "It သည် cup ကို ရှင်းလင်းစွာ ရည်ညွှန်းသောဝါကျသာ မှုန်ဝါးမှုမရှိပါ။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "နာမ်စားရည်ညွှန်းမှု မှုန်ဝါးခြင်း — Vague This, Which, It",
+    "titleEn": "Vague Pronoun Reference: This, Which and It",
+    "labels": [
+     "Vague Pronoun Reference:…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "learns",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-219",
@@ -9176,7 +11150,20 @@
     "explanationMm": "အဓိက subject မှာ box (အနည်းကိန်း) ဖြစ်သောကြောင့် is သုံးရမည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ကြားခံစကားစုနှင့် စုပေါင်းနာမ်များတွင် ကိုက်ညီမှု",
+    "titleEn": "Agreement with Intervening Phrases and Collective Nouns",
+    "labels": [
+     "Agreement with Intervenin…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "checks",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-220",
@@ -9218,7 +11205,16 @@
     "explanationMm": "Students နှင့် their ကိုက်ညီသောဝါကျတွင်သာ ပုဂ္ဂိုလ်ကိုက်ညီမှု ရှိသည်။"
    },
    "free": false,
-   "diagram": "grammar-timeline"
+   "diagram": {
+    "type": "grammar-timeline",
+    "titleMm": "စာပိုဒ်အတွင်း ကိုက်ညီမှုစစ်ဆေးခြင်း — ပုဂ္ဂိုလ်၊ အချိန်နှင့…",
+    "titleEn": "Editing for Consistency: Person, Tense and Voice",
+    "labels": [
+     "ပုဂ္ဂိုလ်ကိုက်ညီမှု",
+     "အချိန်နှင့် အသံကိုက်ညီမှု",
+     "စစ်ဆေးနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-221",
@@ -9260,7 +11256,16 @@
     "explanationMm": "တိကျသောစာရင်းအင်းအချက်က ပြဿနာကို ချက်ချင်းဖော်ပြပြီး စာဖတ်သူကို ဆွဲဆောင်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "နိဒါန်းဆွဲဆောင်မှုအဖွင့်များ — မေးခွန်း၊ ပုံပြင်နှင့် စာရင်…",
+    "titleEn": "Hook Types: Question, Anecdote, Statistic and Quotation",
+    "labels": [
+     "Hook Types: Question, Anecdot…",
+     "Hook အမျိုးအစားများ",
+     "အကြောင်းအရာနှင့် ချိတ်ဆက်ခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-222",
@@ -9302,7 +11307,16 @@
     "explanationMm": "အဆိုနှင့်အတူ အချက်သုံးခုကို ကြိုတင်ဖော်ပြထားသောကြောင့် roadmap thesis ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "Thesis တွင် လမ်းပြအချက်များ ဖော်ပြခြင်း",
+    "titleEn": "Thesis with a Roadmap: Forecasting Your Main Points",
+    "labels": [
+     "Thesis with a Roadmap: Foreca…",
+     "Roadmap thesis ဆိုသည်မှာ",
+     "အပြိုင်ပုံစံ ထိန်းသိမ်းခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-223",
@@ -9344,7 +11358,16 @@
     "explanationMm": "ဆန့်ကျင်ဘက်အချက်ပြီးနောက် ကိုယ့်အဆို ပိုခိုင်မာကြောင်း ချေပမှုဖြင့် လိုက်ရမည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ဆွဲဆောင်စာတွင် ဆန့်ကျင်ဘက်အချက်စာပိုဒ် နေရာချထားမှု",
+    "titleEn": "Placing the Counterargument Paragraph in Persuasive Writing",
+    "labels": [
+     "နေရာရွေးချယ်မှု",
+     "ဖွဲ့စည်းပုံ",
+     "အဖြစ်များသော အမှားများ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-224",
@@ -9386,7 +11409,16 @@
     "explanationMm": "ကိုးကားချက်ကို အဆိုနှင့် ချိတ်ဆက်ရှင်းပြချက်မပါသောကြောင့် အထောက်အထားတင်ပြပုံ မပြည့်စုံပါ။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အထောက်အထားတင်ပြပုံ — မိတ်ဆက်၊ အထောက်အထား၊ ရှင်းပြချက်",
+    "titleEn": "The Evidence Sandwich: Introduce, Present, Explain",
+    "labels": [
+     "The Evidence Sandwich: Introd…",
+     "အလွှာသုံးလွှာ",
+     "ရှင်းပြချက်၏ အရေးပါမှု"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-225",
@@ -9428,7 +11460,16 @@
     "explanationMm": "ဘတ်ဂျက်ဆုံးဖြတ်သူများအတွက် အရင်းအမြစ်ဖော်ပြထားသော ကျယ်ပြန့်စစ်တမ်းအချက်အလက်က အခိုင်မာဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "ပုံပြင်အထောက်အထားနှင့် ကိန်းဂဏန်းအထောက်အထား ရွေးချယ်ခြင်း",
+    "titleEn": "Choosing Support: Anecdote versus Data for Your Audience",
+    "labels": [
+     "Choosing Support: A…",
+     "Data for Your Audie…",
+     "Anecdote ၏ အားသာချက်"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-226",
@@ -9470,7 +11511,16 @@
     "explanationMm": "အကြောင်းရင်းအားလုံးကို အရင်ဖော်ပြပြီး ရလဒ်များကို နောက်မှဖော်ပြသောကြောင့် block structure ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အကြောင်းအကျိုးစာစီစာကုံး ဖွဲ့စည်းပုံ",
+    "titleEn": "Organising a Cause-and-Effect Essay",
+    "labels": [
+     "Organising a Cause-and-Effect…",
+     "Chain ဖွဲ့စည်းပုံ",
+     "Block ဖွဲ့စည်းပုံ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-227",
@@ -9512,7 +11562,16 @@
     "explanationMm": "အချက်တစ်ခုချင်းစီအောက်တွင် ဖုန်းနှစ်လုံးလုံးကို ယှဉ်ပြထားသောကြောင့် point-by-point ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "နှိုင်းယှဉ်စာစီစာကုံး ဖွဲ့စည်းပုံနှစ်မျိုး",
+    "titleEn": "Compare-and-Contrast Essay: Point-by-Point versus Block",
+    "labels": [
+     "Compare-",
+     "-Contrast Essay: Po…",
+     "Point-by-point ဖွဲ့စည်းပုံ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-228",
@@ -9554,7 +11613,17 @@
     "explanationMm": "ပမာဏနှင့် အချိန်အတိအကျ ပါသောညွှန်ကြားချက်သည် အရှင်းလင်းဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လုပ်ငန်းစဉ်ညွှန်ကြားချက် ရေးသားခြင်း",
+    "titleEn": "Process Writing: Clear Steps, Signals and Warnings",
+    "labels": [
+     "အဆင့်များ ရှင်းလင်းမှု",
+     "အစီအစဉ်ညွှန်ပြစကားလုံးများ",
+     "သတိပေးချက်များ",
+     "အဆင့်တစ်ခုတွင် လုပ်ဆောင်ချက်တစ်ခု ထည့်ပါ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-229",
@@ -9596,7 +11665,16 @@
     "explanationMm": "ဆယ်နှစ်ကာလကို စာကြောင်းတစ်ကြောင်းဖြင့် ချုံ့ဖော်ပြထားသောကြောင့် summary ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "ဇာတ်လမ်းရေးသားမှု — မြင်ကွင်းနှင့် အကျဉ်းချုပ် အရှိန်ထိန်းခ…",
+    "titleEn": "Narrative Pacing: Scene versus Summary",
+    "labels": [
+     "Narrative Pacing: S…",
+     "Summary",
+     "Scene ဆိုသည်မှာ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-230",
@@ -9638,7 +11716,16 @@
     "explanationMm": "ဆူညံသောအသေးစိတ်များက ငြိမ်းချမ်းမှုဟူသော အဓိကခံစားချက်နှင့် ဆန့်ကျင်နေသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ဖော်ပြချက်စာရေးသားမှု — အဓိကခံစားချက်နှင့် နေရာအစီအစဉ်",
+    "titleEn": "Descriptive Writing: Dominant Impression and Spatial Order",
+    "labels": [
+     "Descriptive Writing: Dominant…",
+     "Dominant impression",
+     "Spatial order"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-231",
@@ -9680,7 +11767,16 @@
     "explanationMm": "အကြောင်းအရာနှင့် အချိန်အတိအကျ ပါသောခေါင်းစဉ်သည် အကောင်းဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "လုပ်ငန်းခွင်အီးမေးလ်ရေးသားခြင်း — အကြောင်းအရာနှင့် လုပ်ဆောင…",
+    "titleEn": "Workplace Email: Subject Line, Tone and Call to Action",
+    "labels": [
+     "Workplace Email: Subject Line…",
+     "Subject line",
+     "လေသံနှင့် ဖွဲ့စည်းပုံ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-232",
@@ -9722,7 +11818,20 @@
     "explanationMm": "ကြီးမားသောဖွဲ့စည်းပုံပြင်ဆင်မှုကို အရင်လုပ်လျှင် ဖယ်ရှားရမည့်အပိုင်း၏ အသေးစိတ်ပြင်ဆင်မှု အချိန်ဖြုန်းခြင်း မဖြစ်ပါ။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "ကြီးမားသောပြင်ဆင်မှုမှ သေးငယ်သောပြင်ဆင်မှုသို့",
+    "titleEn": "Revision from Macro to Micro: Purpose, Structure, Sentences…",
+    "labels": [
+     "Revision from Macro to Mi…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "studies",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-233",
@@ -9764,7 +11873,20 @@
     "explanationMm": "When-clause ဖြင့် ပေါင်းစပ်ခြင်းက အချိန်ဆက်စပ်မှုကို ရှင်းလင်းစွာ ပြပြီး သတ်ပုံလည်း မှန်သည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "တိုတောင်းပြတ်တောက်သောဝါကျများကို ပေါင်းစပ်ခြင်း",
+    "titleEn": "Sentence Combining: Fixing Choppy Style",
+    "labels": [
+     "Sentence Combining: Fixin…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "answers",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-234",
@@ -9806,7 +11928,16 @@
     "explanationMm": "ကုန်ကျစရိတ်အချက်ကို ရည်ညွှန်းပြီး လုံခြုံရေးအချက်အသစ်ကို မိတ်ဆက်သောကြောင့် bridge sentence ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "စာပိုဒ်များကြား ကူးပြောင်းစာကြောင်းများ",
+    "titleEn": "Bridge Sentences Between Paragraphs",
+    "labels": [
+     "Bridge sentence ဆိုသည်မှာ",
+     "တည်ဆောက်နည်း",
+     "အဖြစ်များသော အားနည်းချက်"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-235",
@@ -9848,7 +11979,17 @@
     "explanationMm": "အဓိပ္ပာယ်စီးဆင်းမှုမှ ခွဲထုတ်၍ စာလုံးပုံစံကိုသာ အာရုံစိုက်နိုင်သောကြောင့် စာလုံးပေါင်းအမှား ရှာရန် ကောင်းသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သက်သေစစ်ဆေးနည်းများ — အသံထွက်ဖတ်ခြင်းနှင့် နောက်ပြန်ဖတ်ခြင်း",
+    "titleEn": "Proofreading Strategies: Read Aloud and Read Backwards",
+    "labels": [
+     "အသံထွက်ဖတ်ခြင်း",
+     "နောက်ပြန်ဖတ်ခြင်း",
+     "အမှားအမျိုးအစားအလိုက် စစ်ဆေးခြင်း",
+     "အသံထွက်ဖတ်ခြင်းက ပျောက်စကားလုံးနှင့် ထပ…"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-236",
@@ -9890,7 +12031,16 @@
     "explanationMm": "ညွှန်ကြားချက်က အရင်းအမြစ်နှစ်ခု၏ အထောက်အထားကို နှိုင်းယှဉ်ဆုံးဖြတ်ရန် တောင်းဆိုသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "တိုးချဲ့အဖြေမေးခွန်းညွှန်ကြားချက်ကို ဖော်ထုတ်ဖတ်ခြင်း",
+    "titleEn": "Decoding the Extended Response Prompt",
+    "labels": [
+     "Decoding the Extended Respons…",
+     "ညွှန်ကြားချက်ကြိယာများ",
+     "မေးခွန်းကို အပိုင်းခွဲခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-237",
@@ -9932,7 +12082,16 @@
     "explanationMm": "ဇယားက အဆိုနှင့် အထောက်အထားနှိုင်းယှဉ်မှုကို မြင်သာစေပြီး အစီအစဉ်ချရန် ကူညီသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အရင်းအမြစ်မြေပုံဇယား ပြုလုပ်ခြင်း",
+    "titleEn": "Mapping the Sources: Claim, Evidence and Reasoning Table",
+    "labels": [
+     "Mapping the Sources: Claim, E…",
+     "ဇယားဖွဲ့စည်းပုံ",
+     "ဖြည့်သွင်းနည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-238",
@@ -9974,7 +12133,16 @@
     "explanationMm": "ဆန့်ကျင်ဘက်အားသာချက်ကို အသိအမှတ်ပြုပြီး ခြုံငုံဆုံးဖြတ်ချက်ပေးသော qualified thesis သည် အကောင်းဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "နှစ်ဖက်လုံး တစ်စိတ်တစ်ပိုင်းခိုင်မာသောအခါ ရပ်တည်ချက်ရွေးခြင…",
+    "titleEn": "Choosing a Position When Both Sides Are Partly Strong",
+    "labels": [
+     "Choosing a Position When Both…",
+     "အပြည့်အဝမှန်သောဘက် မရှိခြင်း",
+     "Qualified thesis"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-239",
@@ -10016,7 +12184,16 @@
     "explanationMm": "အချက်တစ်ခုချင်းစီ၌ နှစ်ဖက်လုံးကို ယှဉ်တွဲဆန်းစစ်ထားသောကြောင့် point-by-point ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "ကိုယ်ထည်ဖွဲ့စည်းပုံနှစ်မျိုး — အရင်းအမြစ်အလိုက် နှင့် အချက်…",
+    "titleEn": "Body Organisation: Source-by-Source versus Point-by-Point",
+    "labels": [
+     "Body Organisation:…",
+     "Point-by-Point",
+     "Source-by-source ဖွဲ့စည်းပုံ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-240",
@@ -10058,7 +12235,16 @@
     "explanationMm": "Undermines သည် ဆန့်ကျင်ဘက်အဆိုကို အားနည်းစေခြင်းကို တိကျစွာ ဖော်ပြသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ဆန်းစစ်မှုကြိယာများ တိကျစွာ သုံးခြင်း",
+    "titleEn": "Precise Analysis Verbs: Shows, Suggests, Undermines, Reveals",
+    "labels": [
+     "Precise Analysis Verbs: Shows…",
+     "ကြိယာရွေးချယ်မှု၏ အရေးပါမှု",
+     "အားနည်းသောကြိယာများ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-241",
@@ -10100,7 +12286,16 @@
     "explanationMm": "အပိုင်းငယ်ကိုးကားချက်ကို ကိုယ့်ဝါကျအတွင်း ထည့်ပြီး အထောက်အထားနှင့် ချိတ်ထားသောကြောင့် အကောင်းဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ကိုးကားချက်အပိုင်းငယ်များ ထည့်သွင်းခြင်း",
+    "titleEn": "Embedding Short Quoted Phrases in Your Sentences",
+    "labels": [
+     "Embedding Short Quoted Phrase…",
+     "အပိုင်းငယ်ကိုးကားခြင်း",
+     "သဒ္ဒါကိုက်ညီမှု"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-242",
@@ -10142,7 +12337,16 @@
     "explanationMm": "အရင်းအမြစ်ကို ရှင်းလင်းစွာ ဖော်ပြပြီး ကိန်းဂဏန်းတိကျသောဝါကျသာ မှန်ကန်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အထောက်အထားကို ကိုယ့်စကားဖြင့် ပြန်ရေးပြီး အရင်းအမြစ်ဖော်ပြခ…",
+    "titleEn": "Paraphrasing Evidence with Attribution",
+    "labels": [
+     "Paraphrasing Evidence with At…",
+     "Attribution ဆိုသည်မှာ",
+     "ပြန်ရေးရာတွင် တိကျမှု"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-243",
@@ -10184,7 +12388,16 @@
     "explanationMm": "အားနည်းချက်အမျိုးအစားနှင့် သက်ရောက်မှုကို တိကျစွာ ဖော်ပြထားသောကြောင့် အကောင်းဆုံး ဝေဖန်မှု ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "အရင်းအမြစ်၏ ဆင်ခြင်မှုအားနည်းချက်ကို ဖော်ပြခြင်း",
+    "titleEn": "Critiquing Flawed Reasoning in a Source",
+    "labels": [
+     "Critiquing Flawed Reasoning i…",
+     "အားနည်းချက်အမျိုးအစားများ",
+     "ဖော်ပြနည်း ဖွဲ့စည်းပုံ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-244",
@@ -10226,7 +12439,16 @@
     "explanationMm": "နမူနာကြီးမားပြီး နည်းလမ်းဖော်ပြထားသောစစ်တမ်းအချက်အလက်သည် အခိုင်မာဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "အထောက်အထားအရည်အသွေး နှိုင်းယှဉ်ခြင်း — ကိန်းဂဏန်း၊ ကျွမ်းကျ…",
+    "titleEn": "Comparing Evidence Quality: Statistics, Experts and Anecdot…",
+    "labels": [
+     "Comparing Evidence…",
+     "Experts",
+     "အထောက်အထားအဆင့်အတန်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-245",
@@ -10268,7 +12490,16 @@
     "explanationMm": "လက်ခံခြင်း၊ ကန့်သတ်ချက်ပြခြင်းနှင့် ကျော်လွန်ကြောင်းပြခြင်း အဆင့်သုံးဆင့်လုံး ပါဝင်သည်။"
    },
    "free": false,
-   "diagram": "paragraph-structure"
+   "diagram": {
+    "type": "paragraph-structure",
+    "titleMm": "ချေပမှုစာပိုဒ် တည်ဆောက်ခြင်း — လက်ခံ၊ ကန့်သတ်၊ ကျော်လွန်",
+    "titleEn": "Building a Rebuttal Paragraph: Concede, Limit, Outweigh",
+    "labels": [
+     "အဆင့်သုံးဆင့်",
+     "စကားလုံးအသုံးအနှုန်းများ",
+     "အဖြစ်များသော အမှားများ"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-246",
@@ -10310,7 +12541,16 @@
     "explanationMm": "Thesis ကို နိဒါန်းနောက်ဆုံးစာကြောင်းတွင် ထားခြင်းက စာဖတ်သူကို လမ်းပြသည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "တိုးချဲ့အဖြေနိဒါန်း — နောက်ခံ၊ ပြဿနာနှင့် Thesis",
+    "titleEn": "Extended Response Introduction: Context, Issue and Thesis",
+    "labels": [
+     "Extended Response Introductio…",
+     "နိဒါန်းဖွဲ့စည်းပုံ",
+     "အကျဉ်းချုပ်လွန်ကဲမှုကို ရှောင်ခြင…"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-247",
@@ -10352,7 +12592,16 @@
     "explanationMm": "ဆုံးဖြတ်ချက်နှင့် အကြောင်းရင်းအကျဉ်းချုပ်ကို ဖော်ပြသောဝါကျသည် နိဂုံးအတွက် သင့်တော်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "တိုးချဲ့အဖြေနိဂုံး — ဆုံးဖြတ်ချက်အလေးပေးခြင်းနှင့် သက်ရောက်…",
+    "titleEn": "Extended Response Conclusion: Judgement and Implication",
+    "labels": [
+     "Extended Response Conclusion:…",
+     "နိဂုံးလုပ်ဆောင်ချက်",
+     "ထပ်ခါပြောခြင်းကို ရှောင်ခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-248",
@@ -10394,7 +12643,20 @@
     "explanationMm": "ဝါကျဖွဲ့စည်းပုံအမှားများက အမှတ်အများဆုံး သက်ရောက်သောကြောင့် ဦးစားပေးစစ်ဆေးရမည်။"
    },
    "free": false,
-   "diagram": "sentence-tree"
+   "diagram": {
+    "type": "sentence-tree",
+    "titleMm": "အချိန်ဖိအားအောက်တွင် ဝါကျအဆင့်တည်းဖြတ်ခြင်း",
+    "titleEn": "Sentence-Level Editing under Time Pressure",
+    "labels": [
+     "Sentence-Level Editing un…",
+     "Subject",
+     "Verb",
+     "Object",
+     "She",
+     "reads",
+     "a book"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-249",
@@ -10436,7 +12698,16 @@
     "explanationMm": "စာပိုဒ်အစီအစဉ်ရှုပ်ထွေးခြင်းသည် ဖွဲ့စည်းပုံနှင့် စီးဆင်းမှုအချက်၏ အားနည်းချက် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "essay-structure"
+   "diagram": {
+    "type": "essay-structure",
+    "titleMm": "ကိုယ့်စာကို အမှတ်ပေးစံနှုန်းအလိုက် အကဲဖြတ်ခြင်း",
+    "titleEn": "Scoring Your Own Essay Trait by Trait",
+    "labels": [
+     "Scoring Your Own Essay Trait…",
+     "အမှတ်ပေးအချက်များ",
+     "ကိုယ်တိုင်အကဲဖြတ်နည်း"
+    ]
+   }
   },
   {
    "id": "ged-rla-lesson-250",
@@ -10478,7 +12749,17 @@
     "explanationMm": "အဖြစ်အများဆုံးအမှားဖြစ်သော ရှင်းပြချက်ပျောက်မှုကို တိုက်ရိုက်ပစ်မှတ်ထားခြင်းက အထိရောက်ဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အချိန်ပြည့်လေ့ကျင့်မှုနှင့် အမှားမှတ်တမ်းဖြင့် နောက်ပစ်မှတ်…",
+    "titleEn": "Full Timed Simulation and Setting the Next Target",
+    "labels": [
+     "စာမေးပွဲအခြေအနေတုပခြင်း",
+     "အမှားမှတ်တမ်းပြုလုပ်ခြင်း",
+     "နောက်ပစ်မှတ်ချမှတ်ခြင်း",
+     "စာမေးပွဲအခြေအနေအတိုင်း အချိန်ထား၍ လေ့ကျ…"
+    ]
+   }
   }
  ]
 }

@@ -42,7 +42,18 @@
     "explanationMm": "-7 ကနေ 12 ပေါင်းရင် သုညကို ကျော်ပြီး 5 မှာ ရောက်ပါတယ်။ ဒါကြောင့် အဖြေက 5 ပါ။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အနှုတ်ကိန်းနှင့် အပိုင်းကိန်း တွက်ချက်မှု",
+    "titleEn": "Integers and Fractions",
+    "labels": [
+     "Integers and Fractions"
+    ],
+    "values": [
+     2,
+     4
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-02",
@@ -84,7 +95,17 @@
     "explanationMm": "အခြေတူမြှောက်ရင် ထပ်ကိန်းပေါင်းပါ။ 2+3=5 ဖြစ်လို့ 3⁵ ပါ။"
    },
    "free": true,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "ထပ်ကိန်း၊ နှစ်ထပ်ကိန်းရင်းနှင့် သိပ္ပံနည်းကျ ရေးသားမှု",
+    "titleEn": "Exponents, Roots and Scientific Notation",
+    "labels": [
+     "Exponents, Roots and Scient…"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-03",
@@ -126,7 +147,18 @@
     "explanationMm": "300 km အတွက် 24 လီတာဆိုရင် 100 km အတွက် 24÷3=8 လီတာ ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ယူနစ်နှုန်းနှင့် အချိုးကျမှု",
+    "titleEn": "Unit Rates and Proportions",
+    "labels": [
+     "Unit Rates and Proportions"
+    ],
+    "values": [
+     5,
+     8
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-04",
@@ -168,7 +200,18 @@
     "explanationMm": "တိုးတာ 6 ဖြစ်ပြီး မူလ 40 နဲ့ စားရင် 6÷40=0.15၊ ဒါကြောင့် 15% တိုးပါတယ်။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ရာခိုင်နှုန်း ပြောင်းလဲမှုနှင့် အတိုး",
+    "titleEn": "Percent Change and Interest",
+    "labels": [
+     "Percent Change and Interest"
+    ],
+    "values": [
+     2,
+     4
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-05",
@@ -210,7 +253,20 @@
     "explanationMm": "4 ပေါင်းရင် 3x=15 ရပြီး 3 နဲ့ စားရင် x=5 ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "မျဉ်းဖြောင့် ညီမျှခြင်းနှင့် မညီမျှခြင်း",
+    "titleEn": "Linear Equations and Inequalities",
+    "labels": [
+     "x",
+     "y",
+     "y = mx + c",
+     "slope m"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-06",
@@ -252,7 +308,20 @@
     "explanationMm": "နှစ်ထပ်ကိန်း ကွာခြားချက်ပုံစံ သုံးပါ။ x²-4²=(x-4)(x+4) ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "နှစ်ထပ်ကိန်း ညီမျှခြင်းနှင့် အချက်ခွဲခြင်း",
+    "titleEn": "Quadratic Equations and Factoring",
+    "labels": [
+     "x",
+     "y",
+     "y = ax² + bx + c",
+     "vertex"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-07",
@@ -294,7 +363,20 @@
     "explanationMm": "y=mx+c ပုံစံမှာ c=-9 ဖြစ်လို့ y-intercept က -9 ပါ။"
    },
    "free": true,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "slope၊ intercept နှင့် မျဉ်းဖြောင့်ဂရပ်",
+    "titleEn": "Slope, Intercept and Line Graphs",
+    "labels": [
+     "x",
+     "y",
+     "slope = y ပြောင်းလဲမှု ÷ x ပြ…",
+     "slope m"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-08",
@@ -336,7 +418,20 @@
     "explanationMm": "x=5 အစားထိုးပါ။ 2×5+7=17 ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "function သင်္ကေတနှင့် ကြီးထွားမှုပုံစံများ",
+    "titleEn": "Function Notation and Growth Patterns",
+    "labels": [
+     "x",
+     "y",
+     "y=kx ဂရပ်က မူလအမှတ်ကို ဖြတ်သည်",
+     "growth"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-09",
@@ -378,7 +473,15 @@
     "explanationMm": "ဧရိယာက အလျား×အနံ ပါ။ 8×3=24 cm² ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "ဧရိယာ၊ ပတ်လည်နှင့် စက်ဝိုင်း",
+    "titleEn": "Area, Perimeter and Circles",
+    "labels": [
+     "r",
+     "A = πr²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-10",
@@ -420,7 +523,15 @@
     "explanationMm": "√(36+64)=√100=10 m ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "Pythagoras၊ ထုထည်နှင့် တူညီပုံများ",
+    "titleEn": "Pythagoras, Volume and Similar Figures",
+    "labels": [
+     "Pythagoras, Volume and Simi…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-11",
@@ -462,7 +573,23 @@
     "explanationMm": "5 က နှစ်ကြိမ် ထပ်လို့ mode က 5 ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ပျမ်းမျှ၊ အလယ်တန်ဖိုးနှင့် ပျံ့နှံ့မှု",
+    "titleEn": "Mean, Median and Spread",
+    "labels": [
+     "mean၊ median၊ mode",
+     "range နှင့် ပျံ့နှံ့မှု",
+     "အလေးချိန်ပါ ပျမ်းမျှ",
+     "Mean, Median and Spread"
+    ],
+    "values": [
+     58,
+     86,
+     62,
+     62
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-12",
@@ -504,7 +631,23 @@
     "explanationMm": "စုစုပေါင်း 10 လုံးမှာ အစိမ်း 2 လုံးဖြစ်လို့ 2/10=1/5 ပါ။"
    },
    "free": true,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ဖြစ်နိုင်ခြေနှင့် နမူနာ",
+    "titleEn": "Probability and Sampling",
+    "labels": [
+     "ဖြစ်နိုင်ခြေ အခြေခံ",
+     "ပေါင်းစပ် ဖြစ်နိုင်ခြေ",
+     "ကိုယ်စားပြု နမူနာ",
+     "Probability and Sampling"
+    ],
+    "values": [
+     39,
+     62,
+     71,
+     89
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-13",
@@ -546,7 +689,17 @@
     "explanationMm": "ဆယ်ပုံတစ်ပုံနေရာက 3 ဖြစ်ပြီး ညာဘက်ဂဏန်း 6 က 5 ထက်ကြီးလို့ တစ်တိုးကာ 8.4 ရပါတယ်။"
    },
    "free": true,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "ဒသမကိန်း နေရာတန်ဖိုးနှင့် အနီးစပ်ဆုံး ယူခြင်း",
+    "titleEn": "Place Value and Rounding Decimals",
+    "labels": [
+     "Place Value and Rounding De…"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-14",
@@ -588,7 +741,17 @@
     "explanationMm": "9.40 - 2.75 ကို ချေးနှုတ်ရင် 6.65 ရပါတယ်။"
    },
    "free": true,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "ဒသမကိန်း ပေါင်းခြင်းနှင့် နှုတ်ခြင်း",
+    "titleEn": "Adding and Subtracting Decimals",
+    "labels": [
+     "Adding and Subtracting Deci…"
+    ],
+    "values": [
+     -2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-15",
@@ -630,7 +793,17 @@
     "explanationMm": "125×4=500 ဖြစ်ပြီး ဒသမနေရာ 3 နေရာမို့ 0.500 = 0.5 ရပါတယ်။"
    },
    "free": true,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "ဒသမကိန်း မြှောက်ခြင်းနှင့် စားခြင်း",
+    "titleEn": "Multiplying and Dividing Decimals",
+    "labels": [
+     "Multiplying and Dividing De…"
+    ],
+    "values": [
+     -3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-16",
@@ -672,7 +845,18 @@
     "explanationMm": "ကွင်းထဲ 4 ရပြီး 3×4=12၊ 18-12=6 ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "တွက်ချက်မှု အစီအစဉ် (PEMDAS)",
+    "titleEn": "Order of Operations",
+    "labels": [
+     "Order of Operations"
+    ],
+    "values": [
+     2,
+     4
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-17",
@@ -714,7 +898,17 @@
     "explanationMm": "|-12|=12၊ |5|=5 ဖြစ်လို့ 12-5=7 ရပါတယ်။"
    },
    "free": true,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "အကြွင်းမဲ့တန်ဖိုးနှင့် ကိန်းတန်း အကွာအဝေး",
+    "titleEn": "Absolute Value and Distance on a Number Line",
+    "labels": [
+     "Absolute Value and Distance…"
+    ],
+    "values": [
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-18",
@@ -756,7 +950,17 @@
     "explanationMm": "29 မှာ အချက် 1 နဲ့ 29 ပဲ ရှိလို့ သုဒ္ဓကိန်း ဖြစ်ပါတယ်။ ကျန်တာတွေ 3 နဲ့ စားရပါတယ်။"
    },
    "free": true,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "အချက်များ၊ ဆတိုးကိန်းများနှင့် သုဒ္ဓကိန်းများ",
+    "titleEn": "Factors, Multiples and Prime Numbers",
+    "labels": [
+     "Factors, Multiples and Prim…"
+    ],
+    "values": [
+     -3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-19",
@@ -798,7 +1002,17 @@
     "explanationMm": "8 ရဲ့ ဆတိုးကိန်း 8,16,24 နဲ့ 12 ရဲ့ 12,24 မှာ ပထမတူတာက 24 ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "အကြီးဆုံး ဘုံအချက်နှင့် အငယ်ဆုံး ဘုံဆတိုးကိန်း",
+    "titleEn": "GCF and LCM",
+    "labels": [
+     "GCF and LCM"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-20",
@@ -840,7 +1054,18 @@
     "explanationMm": "23÷6 က 3 အကြွင်း 5 မို့ 3 5/6 ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အပိုင်းကိန်းအပြည့်နှင့် မသင့်လျော်သော အပိုင်းကိန်း",
+    "titleEn": "Mixed Numbers and Improper Fractions",
+    "labels": [
+     "Mixed Numbers and Improper…"
+    ],
+    "values": [
+     2,
+     4
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-21",
@@ -882,7 +1107,18 @@
     "explanationMm": "7÷20=0.35 ဖြစ်ပြီး 100 နဲ့ မြှောက်ရင် 35% ရပါတယ်။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အပိုင်းကိန်း၊ ဒသမနှင့် ရာခိုင်နှုန်း ပြောင်းလဲခြင်း",
+    "titleEn": "Fraction, Decimal and Percent Conversions",
+    "labels": [
+     "Fraction, Decimal and Perce…"
+    ],
+    "values": [
+     4,
+     6
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-22",
@@ -924,7 +1160,18 @@
     "explanationMm": "4/9≈0.444၊ 44%=0.44 ဖြစ်လို့ 0.45 က အကြီးဆုံး ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ဆင်ခြင်ကိန်းများ နှိုင်းယှဉ်ခြင်းနှင့် အစဉ်စီခြင်း",
+    "titleEn": "Comparing and Ordering Rational Numbers",
+    "labels": [
+     "Comparing and Ordering Rati…"
+    ],
+    "values": [
+     5,
+     7
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-23",
@@ -966,7 +1213,17 @@
     "explanationMm": "လက္ခဏာတူမို့ အပေါင်းဖြစ်ပြီး 48÷6=8 ရပါတယ်။"
    },
    "free": true,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "အနှုတ်ကိန်း မြှောက်စားခြင်းနှင့် လက္ခဏာ စည်းမျဉ်း",
+    "titleEn": "Multiplying and Dividing Signed Numbers",
+    "labels": [
+     "Multiplying and Dividing Si…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-24",
@@ -1008,7 +1265,17 @@
     "explanationMm": "-6 + 11 = 5 ဖြစ်လို့ အပူချိန်အသစ်က 5°C ပါ။"
    },
    "free": true,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "အပူချိန်နှင့် အမြင့်အနိမ့် ကိန်းပြည့်ပြဿနာများ",
+    "titleEn": "Temperature and Elevation Integer Problems",
+    "labels": [
+     "Temperature and Elevation I…"
+    ],
+    "values": [
+     -3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-25",
@@ -1050,7 +1317,23 @@
     "explanationMm": "600×4=2,400 လို့ ခန့်မှန်းနိုင်ပြီး တကယ့်အဖြေက အဲဒီနားမှာ ရှိပါတယ်။"
    },
    "free": true,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ခန့်မှန်းခြင်းနှင့် အဖြေ သင့်တော်မှု စစ်ဆေးခြင်း",
+    "titleEn": "Estimation and Checking Reasonableness",
+    "labels": [
+     "အနီးစပ်ဆုံး ကိန်းများဖြင့် ခန့်မှ…",
+     "ရှေ့ဂဏန်းဖြင့် ခန့်မှန်းခြင်း",
+     "ယူနစ်နှင့် အရွယ်စစ်ခြင်း",
+     "Estimation and Checking…"
+    ],
+    "values": [
+     72,
+     73,
+     69,
+     68
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-26",
@@ -1092,7 +1375,17 @@
     "explanationMm": "2⁻³ = 1/2³ = 1/8 ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "သုညနှင့် အနှုတ် ထပ်ကိန်းများ",
+    "titleEn": "Zero and Negative Exponents",
+    "labels": [
+     "Zero and Negative Exponents"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-27",
@@ -1134,7 +1427,17 @@
     "explanationMm": "49 < 55 < 64 ဖြစ်လို့ 7 < √55 < 8 ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "နှစ်ထပ်ကိန်းရင်း ခန့်မှန်းခြင်းနှင့် ရိုးရှင်းအောင် လုပ်ခြင…",
+    "titleEn": "Estimating and Simplifying Square Roots",
+    "labels": [
+     "Estimating and Simplifying…"
+    ],
+    "values": [
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-28",
@@ -1176,7 +1479,18 @@
     "explanationMm": "12:18 ကို 6 နဲ့ စားရင် 2:3 ရပါတယ်။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အချိုး ရေးသားခြင်းနှင့် ရိုးရှင်းအောင် လုပ်ခြင်း",
+    "titleEn": "Writing and Simplifying Ratios",
+    "labels": [
+     "Writing and Simplifying Rat…"
+    ],
+    "values": [
+     3,
+     6
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-29",
@@ -1218,7 +1532,18 @@
     "explanationMm": "ဂျုံ 5 ကနေ 20 က 4 ဆ တိုးလို့ သကြား 2×4=8 ခွက် လိုပါတယ်။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "တူညီအချိုးများနှင့် အချိုးဇယား",
+    "titleEn": "Equivalent Ratios and Ratio Tables",
+    "labels": [
+     "Equivalent Ratios and Ratio…"
+    ],
+    "values": [
+     3,
+     5
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-30",
@@ -1260,7 +1585,14 @@
     "explanationMm": "3.5×25=87.5 မိုင် ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "အတိုင်းအတာပုံနှင့် မြေပုံ အတိုင်းအတာ",
+    "titleEn": "Scale Drawings and Map Scales",
+    "labels": [
+     "Scale Drawings and Map Scales"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-31",
@@ -1302,7 +1634,18 @@
     "explanationMm": "200×0.35=70 ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ကိန်းတစ်ခု၏ ရာခိုင်နှုန်း ရှာခြင်း",
+    "titleEn": "Finding a Percent of a Number",
+    "labels": [
+     "Finding a Percent of a Numb…"
+    ],
+    "values": [
+     2,
+     4
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-32",
@@ -1344,7 +1687,18 @@
     "explanationMm": "27÷0.45=60 ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အပိုင်းမှ စုစုပေါင်းကို ရာခိုင်နှုန်းဖြင့် ရှာခြင်း",
+    "titleEn": "Finding the Whole from a Percent Part",
+    "labels": [
+     "Finding the Whole from a Pe…"
+    ],
+    "values": [
+     2,
+     8
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-33",
@@ -1386,7 +1740,18 @@
     "explanationMm": "75×1.06=79.50 ဖြစ်လို့ စုစုပေါင်း $79.50 ပါ။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အရောင်းခွန်နှင့် စုစုပေါင်း ကုန်ကျစရိတ်",
+    "titleEn": "Sales Tax and Total Cost",
+    "labels": [
+     "Sales Tax and Total Cost"
+    ],
+    "values": [
+     5,
+     6
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-34",
@@ -1428,7 +1793,18 @@
     "explanationMm": "85×0.20=17 ဖြစ်လို့ tip က $17 ပါ။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အပိုဆုငွေ (tip) ခန့်မှန်းတွက်ခြင်း",
+    "titleEn": "Calculating Tips",
+    "labels": [
+     "Calculating Tips"
+    ],
+    "values": [
+     3,
+     5
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-35",
@@ -1470,7 +1846,18 @@
     "explanationMm": "12,000×0.03=360 ဖြစ်လို့ ကော်မရှင် $360 ရပါတယ်။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ကော်မရှင်နှင့် ရောင်းအားဝင်ငွေ",
+    "titleEn": "Commission and Sales Earnings",
+    "labels": [
+     "Commission and Sales Earnin…"
+    ],
+    "values": [
+     5,
+     7
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-36",
@@ -1512,7 +1899,18 @@
     "explanationMm": "အတိုး 4000×0.06×2=480၊ စုစုပေါင်း 4,480 ကို 24 လနဲ့ စားရင် $186.67 ဝန်းကျင် ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ချေးငွေ ပြန်ဆပ်ရမည့် စုစုပေါင်းနှင့် လစဉ်ပေးချေမှု",
+    "titleEn": "Loan Repayment and Monthly Payments",
+    "labels": [
+     "Loan Repayment and Monthly…"
+    ],
+    "values": [
+     3,
+     8
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-37",
@@ -1554,7 +1952,18 @@
     "explanationMm": "4.2×100=420 cm ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အလျား ယူနစ် ပြောင်းလဲခြင်း",
+    "titleEn": "Converting Length Units",
+    "labels": [
+     "Converting Length Units"
+    ],
+    "values": [
+     2,
+     4
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-38",
@@ -1596,7 +2005,18 @@
     "explanationMm": "64÷16=4 pounds ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အလေးချိန်နှင့် ထုထည်ပမာဏ ယူနစ် ပြောင်းလဲခြင်း",
+    "titleEn": "Converting Weight and Capacity Units",
+    "labels": [
+     "Converting Weight and Capac…"
+    ],
+    "values": [
+     5,
+     7
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-39",
@@ -1638,7 +2058,20 @@
     "explanationMm": "54÷3=18 km/h ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အချိန်၊ အကွာအဝေးနှင့် အမြန်နှုန်း",
+    "titleEn": "Time, Distance and Speed",
+    "labels": [
+     "x",
+     "y",
+     "Time, Distance and Speed",
+     "အမြန်နှုန်း ပုံသေနည်း"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-40",
@@ -1680,7 +2113,18 @@
     "explanationMm": "တစ်ချောင်းစျေးတွေက $1.50၊ $1.40၊ $1.50၊ $1.60 ဖြစ်လို့ 6 ချောင်း $8.40 က အတန်ဆုံး ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အကောင်းဆုံး ဝယ်ယူမှု နှိုင်းယှဉ်ခြင်း",
+    "titleEn": "Comparing Best Buys",
+    "labels": [
+     "Comparing Best Buys"
+    ],
+    "values": [
+     1,
+     8
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-41",
@@ -1722,7 +2166,18 @@
     "explanationMm": "အပြာ 3 ပိုင်း = 15 လီတာမို့ တစ်ပိုင်း 5 လီတာ၊ အဖြူ 2 ပိုင်း = 10 လီတာ ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အရောအနှောနှင့် အချိုးကျ ပြဿနာများ",
+    "titleEn": "Mixture and Ratio Word Problems",
+    "labels": [
+     "Mixture and Ratio Word Prob…"
+    ],
+    "values": [
+     4,
+     8
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-42",
@@ -1764,7 +2219,17 @@
     "explanationMm": "ကိန်းရှင်မပါတဲ့ အပိုင်းက 9 ဖြစ်လို့ ကိန်းသေအပိုင်း ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကိန်းရှင်နှင့် အက္ခရာသင်္ချာ ဖော်ပြချက်",
+    "titleEn": "Variables and Algebraic Expressions",
+    "labels": [
+     "ကိန်းရှင် ဆိုတာ",
+     "အပိုင်းများ ခွဲခြားခြင်း",
+     "ဖော်ပြချက်နှင့် ညီမျှခြင်း ကွာခြာ…",
+     "ကိန်းရှင်က မသိပမာဏကို ကိုယ်စားပြုသည်"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-43",
@@ -1806,7 +2271,17 @@
     "explanationMm": "4×3 - (-5) = 12 + 5 = 17 ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဖော်ပြချက်တွင် တန်ဖိုး အစားထိုး တွက်ခြင်း",
+    "titleEn": "Evaluating Expressions by Substitution",
+    "labels": [
+     "အစားထိုး နည်းလမ်း",
+     "ကိန်းရှင်နှစ်ခု ပါခြင်း",
+     "ပုံသေနည်းတွင် အသုံးပြုခြင်း",
+     "ကွင်းခတ်ပြီး အစားထိုးပါ"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-44",
@@ -1848,7 +2323,17 @@
     "explanationMm": "m အပိုင်းတွေ 8+2=10m၊ n အပိုင်းတွေ -3+5=2n ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "တူညီအပိုင်းများ ပေါင်းစည်းခြင်း",
+    "titleEn": "Combining Like Terms",
+    "labels": [
+     "တူညီအပိုင်း ဆိုတာ",
+     "မြှောက်ကိန်း ပေါင်းခြင်း",
+     "နှုတ်ခြင်းတွင် လက္ခဏာ",
+     "ကိန်းရှင်အပိုင်းတူမှသာ ပေါင်းစည်းနိုင်သ…"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-45",
@@ -1890,7 +2375,17 @@
     "explanationMm": "-5×x=-5x၊ -5×(-2)=+10 မို့ -5x+10 ရပါတယ်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဖြန့်ဝေဂုဏ်သတ္တိဖြင့် ကွင်းဖြည်ခြင်း",
+    "titleEn": "The Distributive Property",
+    "labels": [
+     "ကွင်းပြင်ကိန်းကို ဖြန့်ခြင်း",
+     "အနှုတ်လက္ခဏာ ဖြန့်ခြင်း",
+     "ဘုံအချက် ထုတ်ခြင်း",
+     "ကွင်းပြင်ကိန်းကို အပိုင်းတိုင်းနဲ့ မြှေ…"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-46",
@@ -1932,7 +2427,17 @@
     "explanationMm": "သုံးဆဆိုတာ 3n ဖြစ်ပြီး 8 နည်းတာမို့ 3n-8 ဖြစ်ပါတယ်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "စကားလုံးများကို အက္ခရာဖော်ပြချက်သို့ ပြောင်းခြင်း",
+    "titleEn": "Translating Words into Expressions",
+    "labels": [
+     "လုပ်ဆောင်ချက် စကားလုံးများ",
+     "အစဉ်ပြောင်းတဲ့ စကားစုများ",
+     "လက်တွေ့အခြေအနေ ပုံစံချခြင်း",
+     "စကားလုံးကို သင်္ကေတပြောင်းပါ"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-47",
@@ -1974,7 +2479,17 @@
     "explanationMm": "နှစ်ဖက်လုံး 5 နဲ့ မြှောက်ရင် x=45 ရပါတယ်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "တစ်ဆင့်တည်း ညီမျှခြင်းများ",
+    "titleEn": "One-Step Equations",
+    "labels": [
+     "ပြောင်းပြန် လုပ်ဆောင်ချက်",
+     "စားခြင်းနှင့် အပိုင်းကိန်း မြှောက…",
+     "အနှုတ်မြှောက်ကိန်း",
+     "ပြောင်းပြန်လုပ်ဆောင်ချက်ကို နှစ်ဖက်လုံး…"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-48",
@@ -2016,7 +2531,17 @@
     "explanationMm": "7 ပေါင်းရင် 5x=35၊ 5 နဲ့ စားရင် x=7 ရပါတယ်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နှစ်ဆင့် ညီမျှခြင်းများ",
+    "titleEn": "Two-Step Equations",
+    "labels": [
+     "အစဉ် ပြောင်းပြန် ဖြေခြင်း",
+     "ကွင်းပါသော ညီမျှခြင်း",
+     "လက်တွေ့ ပြဿနာ",
+     "ပေါင်းနှုတ်အရင် ဖယ်၊ မြှောက်စားနောက်မှ"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-49",
@@ -2058,7 +2583,18 @@
     "explanationMm": "3 နှုတ်ရင် x/4=6၊ 4 နဲ့ မြှောက်ရင် x=24 ရပါတယ်။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အပိုင်းကိန်းနှင့် ဒသမ မြှောက်ကိန်းပါ ညီမျှခြင်းများ",
+    "titleEn": "Equations with Fraction and Decimal Coefficients",
+    "labels": [
+     "Equations with Fraction and…"
+    ],
+    "values": [
+     3,
+     6
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-50",
@@ -2100,7 +2636,17 @@
     "explanationMm": "40=(1/2)×8×h=4h ဖြစ်လို့ h=10 ရပါတယ်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ပုံသေနည်းများကို ပြန်စီခြင်း",
+    "titleEn": "Rearranging Formulas",
+    "labels": [
+     "ကိန်းရှင်တစ်ခုကို ခွဲထုတ်ခြင်း",
+     "အမြန်နှုန်း ပုံသေနည်း",
+     "အပူချိန် ပြောင်းလဲမှု",
+     "လိုချင်တဲ့ ကိန်းရှင်ကို တစ်ဖက်တည်း ထားပါ"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-51",
@@ -2142,7 +2688,17 @@
     "explanationMm": "x+(x+2)=10 မို့ 2x=8၊ x=4 ရပါတယ်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ညီမျှခြင်းအတွဲကို အစားထိုးနည်းဖြင့် ဖြေခြင်း",
+    "titleEn": "Solving Systems by Substitution",
+    "labels": [
+     "အတွဲ ဆိုတာ",
+     "အစားထိုး အဆင့်ဆင့်",
+     "အထူးအခြေအနေများ",
+     "အဖြေက မျဉ်းနှစ်ခု ဆုံမှတ်"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-52",
@@ -2184,7 +2740,17 @@
     "explanationMm": "ပေါင်းရင် 4x=16၊ x=4 ဖြစ်ပြီး y=4-2=2 ရပါတယ်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ညီမျှခြင်းအတွဲကို ဖယ်ထုတ်နည်းဖြင့် ဖြေခြင်း",
+    "titleEn": "Solving Systems by Elimination",
+    "labels": [
+     "ပေါင်းပြီး ဖယ်ထုတ်ခြင်း",
+     "မြှောက်ပြီး ညီအောင်လုပ်ခြင်း",
+     "နည်းလမ်း ရွေးချယ်ခြင်း",
+     "ဆန့်ကျင်မြှောက်ကိန်းဆို ပေါင်းပြီး ဖယ်ထ…"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-53",
@@ -2226,7 +2792,17 @@
     "explanationMm": "a+c=10၊ 9a+5c=74 ဖြေရင် a=6၊ c=4 ရပါတယ်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လက်မှတ်နှင့် ဒင်္ဂါး အတွဲပြဿနာများ",
+    "titleEn": "Ticket and Coin System Problems",
+    "labels": [
+     "ညီမျှခြင်းနှစ်ခု ချခြင်း",
+     "ဒင်္ဂါး တန်ဖိုး",
+     "အဖြေ သင့်တော်မှု",
+     "အရေအတွက်နဲ့ တန်ဖိုး ညီမျှခြင်းနှစ်ခု ချ…"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-54",
@@ -2268,7 +2844,17 @@
     "explanationMm": "အပိုင်းသုံးခုလုံး 3 နှုတ်ရင် -5 < x ≤ 3 ရပါတယ်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "ပေါင်းစပ်မညီမျှခြင်းများ",
+    "titleEn": "Compound Inequalities",
+    "labels": [
+     "Compound Inequalities"
+    ],
+    "values": [
+     -2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-55",
@@ -2310,7 +2896,17 @@
     "explanationMm": "x-4=6 ဆို x=10၊ x-4=-6 ဆို x=-2 ရပါတယ်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "အကြွင်းမဲ့တန်ဖိုး ညီမျှခြင်းနှင့် မညီမျှခြင်း",
+    "titleEn": "Absolute Value Equations and Inequalities",
+    "labels": [
+     "Absolute Value Equations an…"
+    ],
+    "values": [
+     -1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-56",
@@ -2352,7 +2948,17 @@
     "explanationMm": "လက္ခဏာပြောင်းပြီး ပေါင်းရင် 3x²+5x-6 ရပါတယ်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဗဟုအပိုင်းကိန်း ပေါင်းခြင်းနှင့် နှုတ်ခြင်း",
+    "titleEn": "Adding and Subtracting Polynomials",
+    "labels": [
+     "တူညီအပိုင်း စုစည်းခြင်း",
+     "နှုတ်ခြင်းတွင် လက္ခဏာပြောင်းခြင်း",
+     "ပတ်လည်ပြဿနာတွင် သုံးခြင်း",
+     "ထပ်ကိန်းတူအပိုင်းချင်း ပေါင်းပါ"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-57",
@@ -2394,7 +3000,17 @@
     "explanationMm": "x²-3x-4x+12=x²-7x+12 ရပါတယ်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နှစ်အပိုင်းကိန်း မြှောက်ခြင်း (FOIL)",
+    "titleEn": "Multiplying Binomials",
+    "labels": [
+     "အပိုင်းတိုင်း မြှောက်ခြင်း",
+     "အနှုတ်လက္ခဏာ သတိထားခြင်း",
+     "အထူးပုံစံ ပြန်သုံးခြင်း",
+     "FOIL- First Outer Inner Last"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-58",
@@ -2436,7 +3052,20 @@
     "explanationMm": "ခွဲခြားကိန်း 36-36=0 မို့ အဖြေတစ်ခု (x=3) ပဲ ရှိပါတယ်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "နှစ်ထပ်ကိန်း ညီမျှခြင်းကို ပုံသေနည်းဖြင့် ဖြေခြင်း",
+    "titleEn": "Solving Quadratics with the Formula",
+    "labels": [
+     "x",
+     "y",
+     "x=(-b±√(b²-4ac))/(2a)",
+     "vertex"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-59",
@@ -2478,7 +3107,20 @@
     "explanationMm": "output တန်ဖိုးတွေက 5 နဲ့ 9 ဖြစ်ပြီး 5 ထပ်နေလို့ တစ်ခါပဲ ရေးပါတယ်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ဆက်နွယ်မှု၊ domain နှင့် range",
+    "titleEn": "Relations, Domain and Range",
+    "labels": [
+     "x",
+     "y",
+     "domain = input အားလုံး",
+     "domain နှင့် range"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-60",
@@ -2520,7 +3162,20 @@
     "explanationMm": "input တွေ 2,3,4 မတူကြလို့ function ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "function ဟုတ် မဟုတ် စစ်ဆေးခြင်း",
+    "titleEn": "Identifying Functions",
+    "labels": [
+     "x",
+     "y",
+     "Identifying Functions",
+     "function အဓိပ္ပာယ်"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-61",
@@ -2562,7 +3217,20 @@
     "explanationMm": "ကွာခြားချက် 4 အမြဲတူလို့ မျဉ်းဖြောင့် ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "မျဉ်းဖြောင့်နှင့် မျဉ်းဖြောင့်မဟုတ်သော ဆက်နွယ်မှု",
+    "titleEn": "Linear and Nonlinear Relationships",
+    "labels": [
+     "x",
+     "y",
+     "y=x² က မျဉ်းမဟုတ်ပါ",
+     "slope m"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-62",
@@ -2604,7 +3272,19 @@
     "explanationMm": "ပြောင်းလဲမှု -60 လီတာကို 4 နာရီနဲ့ စားရင် တစ်နာရီ -15 လီတာ ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ပြောင်းလဲမှုနှုန်းနှင့် ဂရပ်မှ slope ရှာခြင်း",
+    "titleEn": "Rate of Change and Slope from a Graph",
+    "labels": [
+     "time",
+     "rate",
+     "slope = အတက် ÷ အလျား"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-63",
@@ -2646,7 +3326,20 @@
     "explanationMm": "slope -3 တူပြီး intercept မတူလို့ အပြိုင် ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အပြိုင်နှင့် ထောင့်မှန် မျဉ်းများ၏ slope",
+    "titleEn": "Slopes of Parallel and Perpendicular Lines",
+    "labels": [
+     "x",
+     "y",
+     "y = mx + c",
+     "slope m"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-64",
@@ -2688,7 +3381,20 @@
     "explanationMm": "intercept က -3 မို့ y=4x-3 ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "slope နှင့် အမှတ်မှ မျဉ်းညီမျှခြင်း ရေးခြင်း",
+    "titleEn": "Writing a Line Equation from Slope and a Point",
+    "labels": [
+     "x",
+     "y",
+     "y = mx + c",
+     "slope m"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-65",
@@ -2730,7 +3436,20 @@
     "explanationMm": "m=0 ဖြစ်တဲ့အခါ ကုန်ကျစရိတ် $30 မို့ ပုံသေလစဉ်ကြေး ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "intercept များ၏ လက်တွေ့အဓိပ္ပာယ်",
+    "titleEn": "Intercepts in Context",
+    "labels": [
+     "x",
+     "y",
+     "y=0",
+     "y-intercept အဓိပ္ပာယ်"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-66",
@@ -2772,7 +3491,19 @@
     "explanationMm": "a₈=3+7×4=31 ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ဂဏန်းသင်္ချာ အစဉ်များ",
+    "titleEn": "Arithmetic Sequences",
+    "labels": [
+     "n",
+     "term",
+     "Arithmetic Sequences"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-67",
@@ -2814,7 +3545,19 @@
     "explanationMm": "မြှောက်ကိန်း 3 မို့ နောက်အပိုင်းက 45×3=135 ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ဂျီဩမေတြီ အစဉ်များ",
+    "titleEn": "Geometric Sequences",
+    "labels": [
+     "n",
+     "term",
+     "Geometric Sequences"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-68",
@@ -2856,7 +3599,19 @@
     "explanationMm": "n=1 မှာ 6၊ n=2 မှာ 10 ရလို့ aₙ=4n+2 မှန်ပါတယ်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အစဉ် ပုံသေနည်း ရေးသားခြင်း",
+    "titleEn": "Writing Sequence Formulas",
+    "labels": [
+     "n",
+     "term",
+     "n=1,2 ထိုးပြီး ပုံသေနည်း စစ်ပါ"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-69",
@@ -2898,7 +3653,20 @@
     "explanationMm": "500×1.1²=500×1.21=605 ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ထပ်ကိန်း ကြီးထွားမှုနှင့် လျော့ကျမှု ညီမျှခြင်း",
+    "titleEn": "Exponential Growth and Decay Equations",
+    "labels": [
+     "x",
+     "y",
+     "y=a×bˣ မှာ a က စတင်တန်ဖိုး",
+     "growth"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-70",
@@ -2940,7 +3708,20 @@
     "explanationMm": "2000×1.05²=2000×1.1025=$2,205 ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ပေါင်းစပ် အတိုးနှင့် ထပ်ကိန်းကြီးထွားမှု",
+    "titleEn": "Compound Interest",
+    "labels": [
+     "x",
+     "y",
+     "A=P(1+r)ᵗ",
+     "growth"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-71",
@@ -2982,7 +3763,20 @@
     "explanationMm": "10+2x=5x မို့ 10=3x၊ x=10/3 ရပါတယ်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "function ဇယားနှင့် နှိုင်းယှဉ်ခြင်း",
+    "titleEn": "Function Tables and Comparing Functions",
+    "labels": [
+     "x",
+     "y",
+     "Function Tables and Compari…",
+     "ဇယား ဖြည့်ခြင်း"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-72",
@@ -3024,7 +3818,20 @@
     "explanationMm": "ပုံစံ y=(x-h)²+k မှာ vertex က (h,k)=(5,1) ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "နှစ်ထပ်ကိန်း function နှင့် parabola",
+    "titleEn": "Quadratic Functions and Parabolas",
+    "labels": [
+     "x",
+     "y",
+     "y = ax² + bx + c",
+     "vertex"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-73",
@@ -3066,7 +3873,15 @@
     "explanationMm": "90° နဲ့ 180° ကြားမို့ ထောင့်ကျယ် ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "ထောင့်အမျိုးအစားများနှင့် တိုင်းတာခြင်း",
+    "titleEn": "Angle Types and Measurement",
+    "labels": [
+     "Angle Types and Measurement",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-74",
@@ -3108,7 +3923,15 @@
     "explanationMm": "180-57=123 ဒီဂရီ ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "ဖြည့်ထောင့်၊ ပေါင်းထောင့်နှင့် ဆန့်ကျင်ထောင့်",
+    "titleEn": "Complementary, Supplementary and Vertical Angles",
+    "labels": [
+     "Complementary, Supplementar…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-75",
@@ -3150,7 +3973,15 @@
     "explanationMm": "အစားထိုးအတွင်းထောင့်တွေ တူညီလို့ 65° ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "အပြိုင်မျဉ်းများကို ဖြတ်မျဉ်းဖြတ်ခြင်း",
+    "titleEn": "Parallel Lines Cut by a Transversal",
+    "labels": [
+     "Parallel Lines Cut by a Tra…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-76",
@@ -3192,7 +4023,15 @@
     "explanationMm": "180-48-73=59 ဒီဂရီ ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "တြိဂံ ထောင့်ပေါင်းလဒ်နှင့် ပြင်ပထောင့်",
+    "titleEn": "Triangle Angle Sum and Exterior Angles",
+    "labels": [
+     "Triangle Angle Sum and Exte…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-77",
@@ -3234,7 +4073,15 @@
     "explanationMm": "5+6=11 က 10 ထက် ကြီးလို့ တြိဂံ ဖွဲ့နိုင်ပါတယ်။ ကျန်တာတွေမှာ အတိုနှစ်ခု ပေါင်းက အရှည်နဲ့ တူ သို့မဟုတ် ငယ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "တြိဂံ အမျိုးအစားများနှင့် အနားဆက်နွယ်မှု",
+    "titleEn": "Triangle Types and Side Relationships",
+    "labels": [
+     "Triangle Types and Side Rel…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-78",
@@ -3276,7 +4123,15 @@
     "explanationMm": "360-85-95-110=70 ဒီဂရီ ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "လေးထောင့်ပုံများ၏ ဂုဏ်သတ္တိ",
+    "titleEn": "Properties of Quadrilaterals",
+    "labels": [
+     "Properties of Quadrilaterals",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-79",
@@ -3318,7 +4173,15 @@
     "explanationMm": "(6-2)×180=720 ဒီဂရီ ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "ဗဟုထောင့်ပုံ အတွင်းထောင့် ပေါင်းလဒ်",
+    "titleEn": "Polygon Interior Angle Sum",
+    "labels": [
+     "Polygon Interior Angle Sum",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-80",
@@ -3360,7 +4223,15 @@
     "explanationMm": "စက်ဝိုင်းဧရိယာ 3.14×16=50.24 ရဲ့ လေးပုံတစ်ပုံမို့ 12.56 ယူနစ်² ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "စက်ဝိုင်း အပိုင်းနှင့် အချင်းဝက် အပိုင်းဧရိယာ",
+    "titleEn": "Circle Arcs and Sector Area",
+    "labels": [
+     "r",
+     "A = πr²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-81",
@@ -3402,7 +4273,15 @@
     "explanationMm": "(7+13)/2×5=10×5=50 m² ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "အပြိုင်လေးထောင့်နှင့် trapezoid ဧရိယာ",
+    "titleEn": "Area of Parallelograms and Trapezoids",
+    "labels": [
+     "Area of Parallelograms and…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-82",
@@ -3444,7 +4323,16 @@
     "explanationMm": "မျက်နှာတစ်ခု 25 cm²၊ မျက်နှာ 6 ခုမို့ 150 cm² ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "prism မျက်နှာပြင် ဧရိယာ",
+    "titleEn": "Surface Area of Prisms",
+    "labels": [
+     "Surface Area of Prisms",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-83",
@@ -3486,7 +4374,15 @@
     "explanationMm": "4π×3²=4π×9=36π ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "cylinder နှင့် စက်ဝိုင်းလုံး မျက်နှာပြင်",
+    "titleEn": "Surface Area of Cylinders and Spheres",
+    "labels": [
+     "r",
+     "A = πr²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-84",
@@ -3528,7 +4424,15 @@
     "explanationMm": "(1/3)π×9×4=12π ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "pyramid၊ cone နှင့် စက်ဝိုင်းလုံး ထုထည်",
+    "titleEn": "Volume of Pyramids, Cones and Spheres",
+    "labels": [
+     "Volume of Pyramids, Cones a…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-85",
@@ -3570,7 +4474,20 @@
     "explanationMm": "((1+7)/2, (2+10)/2)=(4,6) ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ကိုဩဒိနိတ်ပြင်တွင် အကွာအဝေးနှင့် အလယ်မှတ်",
+    "titleEn": "Distance and Midpoint in the Coordinate Plane",
+    "labels": [
+     "x",
+     "y",
+     "Distance and Midpoint in th…",
+     "အလယ်မှတ်"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-86",
@@ -3612,7 +4529,16 @@
     "explanationMm": "x-ဝင်ရိုးရောင်ပြန်မှာ y လက္ခဏာပြောင်းလို့ (4,2) ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "ရွှေ့ခြင်း၊ ရောင်ပြန်ခြင်းနှင့် လှည့်ခြင်း",
+    "titleEn": "Translations, Reflections and Rotations",
+    "labels": [
+     "Translations, Reflections a…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-87",
@@ -3654,7 +4580,18 @@
     "explanationMm": "ဧရိယာအချိုးက 1:16 မို့ 5×16=80 cm² ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "တူညီမှုနှင့် အတိုင်းအတာ မြှောက်ကိန်း အသုံးချခြင်း",
+    "titleEn": "Similarity and Scale Factor Applications",
+    "labels": [
+     "Similarity and Scale Factor…"
+    ],
+    "values": [
+     1,
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-88",
@@ -3696,7 +4633,20 @@
     "explanationMm": "4.5×20=90 ကျောင်းသား ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "တိုင်ဂရပ်နှင့် ပုံဂရပ် ဖတ်ခြင်း",
+    "titleEn": "Reading Bar Graphs and Pictographs",
+    "labels": [
+     "x",
+     "y",
+     "Reading Bar Graphs and Pict…",
+     "တိုင်ဂရပ် ဖတ်ခြင်း"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-89",
@@ -3738,7 +4688,20 @@
     "explanationMm": "350-200=$150 တိုးလာပါတယ်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "မျဉ်းဂရပ်နှင့် လမ်းကြောင်း ဖတ်ခြင်း",
+    "titleEn": "Reading Line Graphs and Trends",
+    "labels": [
+     "x",
+     "y",
+     "Reading Line Graphs and Tre…",
+     "ပြောင်းလဲမှု လမ်းကြောင်း"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-90",
@@ -3780,7 +4743,23 @@
     "explanationMm": "600×0.30=180 လူ ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "pie-chart"
+   "diagram": {
+    "type": "pie-chart",
+    "titleMm": "စက်ဝိုင်းဂရပ်နှင့် ရာခိုင်နှုန်း အပိုင်းများ",
+    "titleEn": "Circle Graphs and Percent Sectors",
+    "labels": [
+     "အပိုင်းများ ရာခိုင်နှုန်း",
+     "ထောင့်မှ ရာခိုင်နှုန်း",
+     "ပျောက်နေသော အပိုင်း",
+     "Circle Graphs and Perce…"
+    ],
+    "values": [
+     72,
+     46,
+     37,
+     67
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-91",
@@ -3822,7 +4801,16 @@
     "explanationMm": "ကြိမ်နှုန်းပေါင်း 4+6+2=12 ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "histogram နှင့် ကြိမ်နှုန်းဇယား",
+    "titleEn": "Histograms and Frequency Tables",
+    "labels": [
+     "Histograms and Frequency Ta…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-92",
@@ -3864,7 +4852,20 @@
     "explanationMm": "တစ်ခု တိုးပြီး နောက်တစ်ခု လျော့လို့ အနှုတ်ဆက်စပ်မှု ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "scatter plot နှင့် ဆက်စပ်မှု",
+    "titleEn": "Scatter Plots and Correlation",
+    "labels": [
+     "x",
+     "y",
+     "Scatter Plots and Correlati…",
+     "အပေါင်းနှင့် အနှုတ် ဆက်စပ်မှု"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-93",
@@ -3906,7 +4907,23 @@
     "explanationMm": "18÷40=0.45 မို့ 45% ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "နှစ်လမ်းသွား ဇယား ဖတ်ခြင်း",
+    "titleEn": "Two-Way Tables",
+    "labels": [
+     "အတန်းနှင့် ကော်လံ",
+     "အချိုးအစား ရှာခြင်း",
+     "ဇယား စစ်ဆေးခြင်း",
+     "Two-Way Tables"
+    ],
+    "values": [
+     61,
+     58,
+     62,
+     69
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-94",
@@ -3948,7 +4965,23 @@
     "explanationMm": "စုစုပေါင်း 12×4=48၊ သိတာ 30 မို့ x=18 ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ပျောက်နေသော တန်ဖိုးနှင့် အစွန်းတန်ဖိုး သက်ရောက်မှု",
+    "titleEn": "Missing Values and Effects of Outliers",
+    "labels": [
+     "ပျောက်တန်ဖိုး ရှာခြင်း",
+     "အစွန်းတန်ဖိုး သက်ရောက်မှု",
+     "တန်ဖိုးအသစ် ပေါင်းခြင်း",
+     "Missing Values and Effe…"
+    ],
+    "values": [
+     59,
+     67,
+     45,
+     91
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-95",
@@ -3990,7 +5023,23 @@
     "explanationMm": "IQR=29-14=15 ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "quartile၊ IQR နှင့် box plot",
+    "titleEn": "Quartiles, IQR and Box Plots",
+    "labels": [
+     "quartile ဆိုတာ",
+     "IQR အဓိပ္ပာယ်",
+     "box plot ဖတ်ခြင်း",
+     "Quartiles, IQR and Box…"
+    ],
+    "values": [
+     55,
+     78,
+     36,
+     90
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-96",
@@ -4032,7 +5081,18 @@
     "explanationMm": "18/50 ကို ရိုးရှင်းအောင်လုပ်ရင် 9/25 ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "သီအိုရီနှင့် စမ်းသပ် ဖြစ်နိုင်ခြေ",
+    "titleEn": "Theoretical and Experimental Probability",
+    "labels": [
+     "Theoretical and Experimenta…"
+    ],
+    "values": [
+     5,
+     7
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-97",
@@ -4074,7 +5134,23 @@
     "explanationMm": "3/8×2/7=6/56=3/28 ဖြစ်ပါတယ်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "သီးခြားနှင့် မသီးခြား ဖြစ်ရပ်များ",
+    "titleEn": "Independent and Dependent Events",
+    "labels": [
+     "သီးခြားဖြစ်ရပ်",
+     "မသီးခြားဖြစ်ရပ်",
+     "ပြန်ထည့်ခြင်း ကွာခြားချက်",
+     "Independent and Depende…"
+    ],
+    "values": [
+     64,
+     62,
+     61,
+     84
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-98",
@@ -4116,7 +5192,17 @@
     "explanationMm": "4×5=20 ကုဒ် ဖြစ်နိုင်ပါတယ်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရေတွက်ခြင်း သဘောတရားနှင့် သစ်ပင်ပုံ",
+    "titleEn": "Counting Principle and Tree Diagrams",
+    "labels": [
+     "ရေတွက်ခြင်း သဘောတရား",
+     "သစ်ပင်ပုံ",
+     "နမူနာနေရာ စာရင်း",
+     "နည်းလမ်းအရေအတွက်တွေ မြှောက်ပါ"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-99",
@@ -4158,7 +5244,18 @@
     "explanationMm": "ပထမနေရာ 6 နည်း၊ ဒုတိယ 5 နည်းမို့ 6×5=30 နည်း ရှိပါတယ်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "permutation နှင့် combination အခြေခံ",
+    "titleEn": "Permutations and Combinations Basics",
+    "labels": [
+     "Permutations and Combinatio…"
+    ],
+    "values": [
+     1,
+     6
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-100",
@@ -4200,7 +5297,23 @@
     "explanationMm": "10,000×0.55=5,500 ဝန်းကျင် မျှော်လင့်နိုင်ပါတယ်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ဒေတာမှ ကောက်ချက်ချခြင်းနှင့် ဘက်လိုက်မှု",
+    "titleEn": "Drawing Conclusions and Bias in Data",
+    "labels": [
+     "နမူနာမှ လူဦးရေသို့",
+     "ဘက်လိုက်မှု အမျိုးအစား",
+     "ရာခိုင်နှုန်းဖြင့် ခန့်မှန်းခြင်း",
+     "Drawing Conclusions and…"
+    ],
+    "values": [
+     57,
+     53,
+     53,
+     61
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-101",
@@ -4242,7 +5355,18 @@
     "explanationMm": "ရှေ့ကိန်း 4×2=8၊ ထပ်ကိန်း 5+(-3)=2 ဖြစ်သောကြောင့် အဖြေမှာ 8×10^2 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "သိပ္ပံနည်းကျ ကိန်းရေးသားမှုဖြင့် တွက်ချက်ခြင်း",
+    "titleEn": "Operations in Scientific Notation",
+    "labels": [
+     "Operations in Scientific No…"
+    ],
+    "values": [
+     2,
+     4
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-102",
@@ -4284,7 +5408,18 @@
     "explanationMm": "Cube root 27 = 3 ဖြစ်ပြီး 3^2 = 9 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အပိုင်းကိန်း ထပ်ကိန်းများ",
+    "titleEn": "Rational Exponents",
+    "labels": [
+     "Rational Exponents"
+    ],
+    "values": [
+     1,
+     5
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-103",
@@ -4326,7 +5461,17 @@
     "explanationMm": "√18 = 3√2၊ √8 = 2√2 ဖြစ်သောကြောင့် ပေါင်းလျှင် 5√2 ရသည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "အမြစ်ပါသော ကိန်းများ ပေါင်းခြင်းနှင့် မြှောက်ခြင်း",
+    "titleEn": "Adding and Multiplying Radical Expressions",
+    "labels": [
+     "Adding and Multiplying Radi…"
+    ],
+    "values": [
+     -1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-104",
@@ -4368,7 +5513,17 @@
     "explanationMm": "(a^4)^2 = a^8 ဖြစ်ပြီး a^8 ÷ a^3 = a^5 ရသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကိန်းရှင်များနှင့် ထပ်ကိန်း စည်းမျဉ်းများ",
+    "titleEn": "Exponent Rules with Variables",
+    "labels": [
+     "မြှောက်ခြင်းနှင့် စားခြင်း",
+     "ထပ်ကိန်း၏ ထပ်ကိန်း",
+     "အဖြစ်များသော အမှား",
+     "မြှောက်လျှင် ထပ်ကိန်းပေါင်း၊ စားလျှင် န…"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-105",
@@ -4410,7 +5565,18 @@
     "explanationMm": "√7 ၏ ဒဿမသည် မရပ်တန့်ဘဲ ပုံစံလည်း မထပ်သောကြောင့် အချိုးမကျကိန်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အစစ်ကိန်းများ ခွဲခြားခြင်းနှင့် အချိုးမကျကိန်းများ",
+    "titleEn": "Classifying Real Numbers and Irrational Numbers",
+    "labels": [
+     "Classifying Real Numbers an…"
+    ],
+    "values": [
+     6,
+     8
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-106",
@@ -4452,7 +5618,18 @@
     "explanationMm": "0.666… = 6/9 ဖြစ်ပြီး ရိုးရှင်းအောင် လုပ်လျှင် 2/3 ရသည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ထပ်ခါဒဿမများနှင့် အချိုးကျကိန်းများ",
+    "titleEn": "Repeating Decimals and Rational Numbers",
+    "labels": [
+     "Repeating Decimals and Rati…"
+    ],
+    "values": [
+     5,
+     7
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-107",
@@ -4494,7 +5671,18 @@
     "explanationMm": "45 × 5280 ÷ 3600 = 66 ဖြစ်သောကြောင့် 66 feet per second ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အတိုင်းအတာ ခွဲခြမ်းခြင်းနှင့် အဆင့်ဆင့် ယူနစ်ပြောင်းခြင်း",
+    "titleEn": "Dimensional Analysis and Multi-Step Unit Conversion",
+    "labels": [
+     "Dimensional Analysis and Mu…"
+    ],
+    "values": [
+     1,
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-108",
@@ -4536,7 +5724,18 @@
     "explanationMm": "$200 × 0.75 = $150၊ ထို့နောက် $150 × 0.90 = $135 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အဆင့်ဆင့် ရာခိုင်နှုန်း လျှော့စျေးနှင့် စျေးတင်ခြင်း",
+    "titleEn": "Successive Percent Discounts and Markups",
+    "labels": [
+     "Successive Percent Discount…"
+    ],
+    "values": [
+     1,
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-109",
@@ -4578,7 +5777,18 @@
     "explanationMm": "(70×2 + 100×1) ÷ 3 = 240 ÷ 3 = 80 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အလေးချိန်ပါ ပျမ်းမျှများ",
+    "titleEn": "Weighted Averages",
+    "labels": [
+     "Weighted Averages"
+    ],
+    "values": [
+     1,
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-110",
@@ -4620,7 +5830,18 @@
     "explanationMm": "ပေါင်းနှုန်း 1/4 + 1/12 = 1/3 ဖြစ်သောကြောင့် အချိန်သည် 3 နာရီ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အလုပ်နှုန်း ပြဿနာများ",
+    "titleEn": "Work Rate Problems",
+    "labels": [
+     "Work Rate Problems"
+    ],
+    "values": [
+     3,
+     5
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-111",
@@ -4662,7 +5883,18 @@
     "explanationMm": "ပေါင်းနှုန်း 100 mph ဖြစ်ပြီး 300 ÷ 100 = 3 နာရီ ကြာသည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အကွာအဝေး-နှုန်း-အချိန် စနစ်များ",
+    "titleEn": "Distance-Rate-Time Systems",
+    "labels": [
+     "Distance-Rate-Time Systems"
+    ],
+    "values": [
+     2,
+     6
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-112",
@@ -4704,7 +5936,18 @@
     "explanationMm": "|105-100| ÷ 100 × 100% = 5% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ရာခိုင်နှုန်း အမှား",
+    "titleEn": "Percent Error",
+    "labels": [
+     "Percent Error"
+    ],
+    "values": [
+     1,
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-113",
@@ -4746,7 +5989,18 @@
     "explanationMm": "k = 4×5 = 20 ဖြစ်ပြီး y = 20÷10 = 2 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "တိုက်ရိုက်နှင့် ပြောင်းပြန် အချိုးကျမှု",
+    "titleEn": "Direct and Inverse Variation",
+    "labels": [
+     "Direct and Inverse Variation"
+    ],
+    "values": [
+     2,
+     6
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-114",
@@ -4788,7 +6042,18 @@
     "explanationMm": "အပိုင်းပေါင်း 6၊ တစ်ပိုင်း 36÷6=6 ဖြစ်ပြီး အလယ်ပမာဏ 2×6=12 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ပမာဏသုံးခု၏ အချိုးများ",
+    "titleEn": "Ratios of Three Quantities",
+    "labels": [
+     "Ratios of Three Quantities"
+    ],
+    "values": [
+     2,
+     4
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-115",
@@ -4830,7 +6095,17 @@
     "explanationMm": "x^2-9 = (x-3)(x+3) ဖြစ်သောကြောင့် (x-3) ပယ်ဖျက်လျှင် x+3 ရသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ပိုလီနိုမီယယ် စားခြင်း",
+    "titleEn": "Polynomial Division",
+    "labels": [
+     "အခြေခံ နည်း",
+     "အချက်ခွဲဖြင့် စားခြင်း",
+     "စစ်ဆေးခြင်း",
+     "အပိုင်းတစ်ခုချင်းစီ စားပါ"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-116",
@@ -4872,7 +6147,18 @@
     "explanationMm": "6÷3=2 ဖြစ်ပြီး x^2÷x=x ဖြစ်သောကြောင့် အဖြေမှာ 2x ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အချိုးကျ ကိန်းဖော်ပြချက်များ ရိုးရှင်းအောင်လုပ်ခြင်း",
+    "titleEn": "Simplifying Rational Expressions",
+    "labels": [
+     "Simplifying Rational Expres…"
+    ],
+    "values": [
+     2,
+     6
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-117",
@@ -4914,7 +6200,18 @@
     "explanationMm": "ကန့်လန့်မြှောက်လျှင် x = 2×3 = 6 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အချိုးကျ ညီမျှခြင်းများ ဖြေရှင်းခြင်း",
+    "titleEn": "Solving Rational Equations",
+    "labels": [
+     "Solving Rational Equations"
+    ],
+    "values": [
+     1,
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-118",
@@ -4956,7 +6253,17 @@
     "explanationMm": "နှစ်ဘက် စတုရန်းတင်လျှင် x-1=16 ဖြစ်ပြီး x=17 ရသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အမြစ်ပါ ညီမျှခြင်းများ ဖြေရှင်းခြင်း",
+    "titleEn": "Solving Radical Equations",
+    "labels": [
+     "အမြစ်ကို သီးခြားထားခြင်း",
+     "အဆင့်ဆင့် ဖြေရှင်းခြင်း",
+     "အပိုအဖြေ စစ်ခြင်း",
+     "အမြစ်ကို သီးခြားထားပါ"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-119",
@@ -4998,7 +6305,17 @@
     "explanationMm": "8 ၏ တစ်ဝက် 4 ဖြစ်ပြီး 4^2 = 16 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "စတုရန်းပြည့်အောင် လုပ်ခြင်း",
+    "titleEn": "Completing the Square",
+    "labels": [
+     "နည်းလမ်း",
+     "ညီမျှခြင်း ဖြေရှင်းခြင်း",
+     "အဖြစ်များသော အမှား",
+     "b ၏ တစ်ဝက်ကို စတုရန်းတင်ပါ"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-120",
@@ -5040,7 +6357,17 @@
     "explanationMm": "ခွဲခြားကိန်း 2^2-4(1)(5) = -16 အနှုတ်ဖြစ်သောကြောင့် အစစ်အဖြေ မရှိပါ။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ခွဲခြားကိန်းနှင့် အဖြေအရေအတွက်",
+    "titleEn": "Discriminant and Number of Solutions",
+    "labels": [
+     "အဓိပ္ပာယ်",
+     "သုံးမျိုး",
+     "ဂရပ်နှင့် ဆက်စပ်မှု",
+     "ခွဲခြားကိန်း = b^2 - 4ac"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-121",
@@ -5082,7 +6409,20 @@
     "explanationMm": "y = a(x-h)^2+k ပုံစံနှင့် နှိုင်းလျှင် h=-1၊ k=-4 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ထိပ်မှတ်ပုံစံ စတုရန်းဖော်ပြချက်",
+    "titleEn": "Vertex Form of a Quadratic",
+    "labels": [
+     "x",
+     "y",
+     "y = ax² + bx + c",
+     "vertex"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-122",
@@ -5124,7 +6464,17 @@
     "explanationMm": "(2,3) တွင် 3>2 မှန်ပြီး 2+3=5<6 လည်း မှန်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "မညီမျှခြင်း စနစ်များ ဂရပ်ဆွဲခြင်း",
+    "titleEn": "Graphing Systems of Inequalities",
+    "labels": [
+     "Graphing Systems of Inequal…"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-123",
@@ -5166,7 +6516,17 @@
     "explanationMm": "9x^2 = (3x)^2၊ 16 = 4^2 ဖြစ်သောကြောင့် စတုရန်းကွာခြားချက် ပုံစံအတိုင်း (3x-4)(3x+4) ရသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "စတုရန်းကွာခြားချက်နှင့် ပြည့်စုံစတုရန်း အချက်ခွဲခြင်း",
+    "titleEn": "Factoring Difference of Squares and Perfect Squares",
+    "labels": [
+     "စတုရန်းကွာခြားချက်",
+     "ပြည့်စုံသော စတုရန်း",
+     "ဘုံအချက် အရင်",
+     "a^2-b^2 = (a-b)(a+b)"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-124",
@@ -5208,7 +6568,20 @@
     "explanationMm": "အမြစ်များ -2 နှင့် 2 ဖြစ်ပြီး အပေါ်ဖွင့် ပါရာဘိုလာသည် အမြစ်များအပြင်ဘက်တွင် အပေါင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "စတုရန်း မညီမျှခြင်းများ ဖြေရှင်းခြင်း",
+    "titleEn": "Solving Quadratic Inequalities",
+    "labels": [
+     "x",
+     "y",
+     "y = ax² + bx + c",
+     "vertex"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-125",
@@ -5250,7 +6623,20 @@
     "explanationMm": "ဖန်ရှင်တန်ဖိုးတိုင်းသို့ 3 ပေါင်းသောကြောင့် ဂရပ်တစ်ခုလုံး အပေါ်သို့ 3 ယူနစ် ရွှေ့သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ဖန်ရှင် ပြောင်းလဲမှုများ",
+    "titleEn": "Function Transformations",
+    "labels": [
+     "x",
+     "y",
+     "Function Transformations",
+     "ဒေါင်လိုက် ရွှေ့ခြင်း"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-126",
@@ -5292,7 +6678,20 @@
     "explanationMm": "5 နှုတ်ခြင်းကို ပြန်ဖျက်ရန် 5 ပေါင်းရသောကြောင့် ပြောင်းပြန်မှာ x + 5 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ပြောင်းပြန် ဖန်ရှင်များ",
+    "titleEn": "Inverse Functions",
+    "labels": [
+     "x",
+     "y",
+     "Inverse Functions",
+     "အဓိပ္ပာယ်"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-127",
@@ -5334,7 +6733,20 @@
     "explanationMm": "x=-3 သည် x<0 အပိုင်းတွင် ရှိသောကြောင့် f(-3) = -3+1 = -2 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အပိုင်းလိုက် သတ်မှတ်သော ဖန်ရှင်များ",
+    "titleEn": "Piecewise Functions",
+    "labels": [
+     "x",
+     "y",
+     "Piecewise Functions",
+     "အဓိပ္ပာယ်"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-128",
@@ -5376,7 +6788,20 @@
     "explanationMm": "10^3 = 1000 ဖြစ်သောကြောင့် log(1000) = 3 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "လော့ဂရစ်သမ်များနှင့် ထပ်ကိန်း ညီမျှခြင်းများ",
+    "titleEn": "Logarithms and Exponential Equations",
+    "labels": [
+     "x",
+     "y",
+     "c=a",
+     "growth"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-129",
@@ -5418,7 +6843,20 @@
     "explanationMm": "ထပ်ကိန်း ကြီးထွားမှုသည် နောက်ဆုံးတွင် မည်သည့် မျဉ်းဖြောင့် ကြီးထွားမှုကိုမဆို ကျော်လွန်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "မျဉ်းဖြောင့်နှင့် ထပ်ကိန်း မော်ဒယ်များ နှိုင်းယှဉ်ခြင်း",
+    "titleEn": "Comparing Linear and Exponential Models",
+    "labels": [
+     "x",
+     "y",
+     "y = a·bˣ",
+     "growth"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-130",
@@ -5460,7 +6898,20 @@
     "explanationMm": "x=0 ဖြစ်သောအခါ C=15 ဖြစ်သောကြောင့် 15 သည် အစခ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "လျှောစောက်နှင့် ဖြတ်မှတ် စကားလုံးပြဿနာများ",
+    "titleEn": "Slope-Intercept Word Problems",
+    "labels": [
+     "x",
+     "y",
+     "b = အစတန်ဖိုး",
+     "slope m"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-131",
@@ -5502,7 +6953,20 @@
     "explanationMm": "f(2)=3 ဖြစ်ပြီး g(3)=2×3=6 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ပေါင်းစပ် ဖန်ရှင်များ တန်ဖိုးရှာခြင်း",
+    "titleEn": "Evaluating Composite Functions",
+    "labels": [
+     "x",
+     "y",
+     "Evaluating Composite Functi…",
+     "အဓိပ္ပာယ်"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-132",
@@ -5544,7 +7008,20 @@
     "explanationMm": "1000 × 2^4 = 1000 × 16 = 16,000 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ဂဏန်းနှင့် ဂျီဩမေတြီ အစဉ်များ အသုံးချခြင်း",
+    "titleEn": "Arithmetic and Geometric Applications",
+    "labels": [
+     "x",
+     "y",
+     "Arithmetic and Geometric Ap…",
+     "ဂဏန်းအစဉ် အသုံးချမှု"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-133",
@@ -5586,7 +7063,15 @@
     "explanationMm": "10×4=40 နှင့် 6×3=18 ပေါင်းလျှင် 58 စတုရန်းယူနစ် ရသည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "ပေါင်းစပ် ဧရိယာ",
+    "titleEn": "Composite Area",
+    "labels": [
+     "Composite Area",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-134",
@@ -5628,7 +7113,15 @@
     "explanationMm": "သေတ္တာ 4×3×2=24၊ ကုဗတုံး 8 ပေါင်းလျှင် 32 ကုဗယူနစ် ရသည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "ပေါင်းစပ် ထုထည်",
+    "titleEn": "Composite Volume",
+    "labels": [
+     "Composite Volume",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-135",
@@ -5670,7 +7163,23 @@
     "explanationMm": "50,000 ÷ 25 = 2,000 ဖြစ်သောကြောင့် တစ်စတုရန်းမိုင်လျှင် လူ 2,000 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "သိပ်သည်းဆနှင့် လူဦးရေ သိပ်သည်းဆ",
+    "titleEn": "Density and Population Density",
+    "labels": [
+     "ဖော်မြူလာ",
+     "ပြန်စီခြင်း",
+     "ယူနစ်",
+     "Density and Population…"
+    ],
+    "values": [
+     52,
+     78,
+     62,
+     63
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-136",
@@ -5712,7 +7221,18 @@
     "explanationMm": "မျက်နှာပြင်ဧရိယာ အချိုးသည် အနားအချိုး၏ စတုရန်း ဖြစ်သောကြောင့် 1:9 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ဆင်တူ အစိုင်အခဲများ: မျက်နှာပြင်ဧရိယာနှင့် ထုထည် အချိုးများ",
+    "titleEn": "Similar Solids: Surface Area and Volume Ratios",
+    "labels": [
+     "Similar Solids: Surface Are…"
+    ],
+    "values": [
+     4,
+     6
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-137",
@@ -5754,7 +7274,15 @@
     "explanationMm": "ဝက်စက်ဝိုင်း အရှည်သည် (1/2)×2π(10) = 10π ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "စက်ဝိုင်းအပိုင်း အရှည်",
+    "titleEn": "Arc Length",
+    "labels": [
+     "r",
+     "arc = rθ"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-138",
@@ -5796,7 +7324,15 @@
     "explanationMm": "အတွင်းထောင့်သည် အပိုင်း၏ တစ်ဝက် ဖြစ်သောကြောင့် အပိုင်းမှာ 35×2 = 70° ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "စက်ဝိုင်းအတွင်း ထောင့်များ",
+    "titleEn": "Inscribed Angles",
+    "labels": [
+     "Inscribed Angles",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-139",
@@ -5838,7 +7374,20 @@
     "explanationMm": "ကိုဩဒိနိတ်တိုင်းကို 1/2 ဖြင့် မြှောက်လျှင် (4, 3) ရသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အရွယ်ချဲ့ခြင်းနှင့် ကိုဩဒိနိတ် ပြောင်းလဲမှုများ",
+    "titleEn": "Dilations and Coordinate Transformations",
+    "labels": [
+     "x",
+     "y",
+     "Dilations and Coordinate Tr…",
+     "အရွယ်ချဲ့ခြင်း"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-140",
@@ -5880,7 +7429,16 @@
     "explanationMm": "r^2 = 49 ဖြစ်သောကြောင့် r = 7 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "ကိုဩဒိနိတ်ပြင်ပေါ်ရှိ စက်ဝိုင်း ညီမျှခြင်း",
+    "titleEn": "Equation of a Circle in the Coordinate Plane",
+    "labels": [
+     "r",
+     "C = 2πr",
+     "Equation of a Circle in the…"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-141",
@@ -5922,7 +7480,15 @@
     "explanationMm": "tan = ဆန့်ကျင်အနား ÷ ကပ်လျက်အနား = 3/4 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "ထောင့်မှန်တြိဂံ တြိဂိုနိုမေတြီ အချိုးများ",
+    "titleEn": "Right-Triangle Trigonometric Ratios",
+    "labels": [
+     "sin = ဆန့်ကျင် ÷ ခံအနား",
+     "Right-Triangle Trigonometri…"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-142",
@@ -5964,7 +7530,16 @@
     "explanationMm": "y = x^2 - 4 တွင် x^2 အပိုင်းသာ ပါသောကြောင့် ပါရာဘိုလာ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "ကွန်နစ်အပိုင်းများ အခြေခံ: ပါရာဘိုလာနှင့် စက်ဝိုင်းများ",
+    "titleEn": "Conic Sections Basics: Parabolas and Circles",
+    "labels": [
+     "r",
+     "y = ax^2+... : ပါရာဘိုလာ",
+     "Conic Sections Basics: Para…"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-143",
@@ -6006,7 +7581,18 @@
     "explanationMm": "ပိုင်းခြေသည် မိန်းကလေး 18 ဖြစ်ပြီး 9/18 = 1/2 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အခြေအနေပါ ဖြစ်နိုင်ခြေ",
+    "titleEn": "Conditional Probability",
+    "labels": [
+     "Conditional Probability"
+    ],
+    "values": [
+     5,
+     7
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-144",
@@ -6048,7 +7634,23 @@
     "explanationMm": "0.5×10 + 0.5×0 = 5 ဖြစ်သောကြောင့် မျှော်လင့်တန်ဖိုး $5 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မျှော်လင့်တန်ဖိုး",
+    "titleEn": "Expected Value",
+    "labels": [
+     "အဓိပ္ပာယ်",
+     "ဂိမ်းများ အကဲဖြတ်ခြင်း",
+     "ဖြစ်နိုင်ခြေ ပေါင်း",
+     "Expected Value"
+    ],
+    "values": [
+     59,
+     48,
+     70,
+     88
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-145",
@@ -6090,7 +7692,23 @@
     "explanationMm": "45 နှင့် 55 သည် ပျမ်းမျှမှ စံသွေဖည်မှု 1 အတွင်း ဖြစ်သောကြောင့် ခန့်မှန်း 68% ရှိသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ပုံမှန်ဖြန့်ဝေမှုနှင့် စံသွေဖည်မှု",
+    "titleEn": "Normal Distribution and Standard Deviation",
+    "labels": [
+     "ခေါင်းလောင်းပုံ",
+     "68-95-99.7 စည်းမျဉ်း",
+     "အဓိပ္ပာယ် ဖော်ခြင်း",
+     "Normal Distribution and…"
+    ],
+    "values": [
+     53,
+     79,
+     60,
+     65
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-146",
@@ -6132,7 +7750,23 @@
     "explanationMm": "(60-70)÷5 = -10÷5 = -2 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Z-အမှတ်များနှင့် ရာခိုင်နှုန်းအဆင့်များ",
+    "titleEn": "Z-Scores and Percentiles",
+    "labels": [
+     "ဖော်မြူလာ",
+     "လက္ခဏာ အဓိပ္ပာယ်",
+     "နှိုင်းယှဉ်ခြင်း",
+     "Z-Scores and Percentiles"
+    ],
+    "values": [
+     74,
+     86,
+     46,
+     92
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-147",
@@ -6174,7 +7808,20 @@
     "explanationMm": "y = 2(10)+3 = 23 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "မျဉ်းဖြောင့် ဆုတ်ယုတ်မှုနှင့် အကောင်းဆုံး ကိုက်ညီမျဉ်း",
+    "titleEn": "Linear Regression and Line of Best Fit",
+    "labels": [
+     "x",
+     "y",
+     "y = mx + c",
+     "slope m"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-148",
@@ -6216,7 +7863,23 @@
     "explanationMm": "ကျန်ရှိချက် = 30 - 36 = -6 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ကျန်ရှိချက်များနှင့် ခန့်မှန်းအမှား",
+    "titleEn": "Residuals and Prediction Error",
+    "labels": [
+     "အဓိပ္ပာယ်",
+     "လက္ခဏာ",
+     "ကိုက်ညီမှု အကဲဖြတ်ခြင်း",
+     "Residuals and Predictio…"
+    ],
+    "values": [
+     53,
+     84,
+     42,
+     72
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-149",
@@ -6258,7 +7921,18 @@
     "explanationMm": "သင်္ချာတစ်ခုတည်း ကြိုက်သူမှာ 18-5=13 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ဗင် ပုံများနှင့် အစု ဖြစ်နိုင်ခြေ",
+    "titleEn": "Venn Diagrams and Set Probability",
+    "labels": [
+     "Venn Diagrams and Set Proba…"
+    ],
+    "values": [
+     4,
+     6
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-150",
@@ -6300,7 +7974,23 @@
     "explanationMm": "တန်ဖိုးတိုင်း တူညီပမာဏ ရွှေ့သောကြောင့် ပြန့်ကျဲမှု မပြောင်းပါ။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "စံသွေဖည်မှုနှင့် ကွဲလွဲမှု အခြေခံ",
+    "titleEn": "Standard Deviation and Variance Basics",
+    "labels": [
+     "အဓိပ္ပာယ်",
+     "တွက်နည်း အကြမ်း",
+     "ပြောင်းလဲမှု သက်ရောက်ချက်",
+     "Standard Deviation and…"
+    ],
+    "values": [
+     67,
+     48,
+     75,
+     83
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-151",
@@ -6342,7 +8032,17 @@
     "explanationMm": "ဂဏန်းပေါင်းလဒ် ၄+၅+၈+၁ = ၁၈ ဖြစ်ပြီး ၁၈ သည် ၉ ဖြင့် စား၍ပြတ်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "၃၊ ၄၊ ၆၊ ၈၊ ၉၊ ၁၁ ဖြင့် စား၍ပြတ်မှု စမ်းသပ်ခြင်း",
+    "titleEn": "Divisibility Tests for 3, 4, 6, 8, 9 and 11",
+    "labels": [
+     "Divisibility Tests for 3, 4…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-152",
@@ -6384,7 +8084,17 @@
     "explanationMm": "(၂+၁)(၂+၁)(၁+၁) = ၃×၃×၂ = ၁၈ ခု ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "ထပ်ကိန်းပုံစံ သုဒ္ဓအချက်ခွဲခြင်း အသုံးချမှု",
+    "titleEn": "Prime Factorization with Exponents and Its Uses",
+    "labels": [
+     "Prime Factorization with Ex…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-153",
@@ -6426,7 +8136,17 @@
     "explanationMm": "(-၆)³ = -၂၁၆ ဖြစ်သောကြောင့် ကုဗအမြစ်မှာ -၆ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "ကုဗအမြစ်နှင့် ပြည့်စုံကုဗကိန်းများ",
+    "titleEn": "Cube Roots and Perfect Cubes",
+    "labels": [
+     "Cube Roots and Perfect Cubes"
+    ],
+    "values": [
+     -2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-154",
@@ -6468,7 +8188,18 @@
     "explanationMm": "၄/√၂ = ၄√၂/၂ = ၂√၂ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ပိုင်းခြေရှိ အမြစ်ကို ဖယ်ရှားခြင်း",
+    "titleEn": "Rationalizing a Denominator",
+    "labels": [
+     "Rationalizing a Denominator"
+    ],
+    "values": [
+     1,
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-155",
@@ -6510,7 +8241,17 @@
     "explanationMm": "√(၇၂÷၈) = √၉ = ၃ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "အမြစ်ပါသော ကိန်းများ စားခြင်း",
+    "titleEn": "Dividing Radical Expressions",
+    "labels": [
+     "Dividing Radical Expressions"
+    ],
+    "values": [
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-156",
@@ -6552,7 +8293,17 @@
     "explanationMm": "၆÷၃ = ၂ ဖြစ်ပြီး ထပ်ကိန်း ၄ - (-၂) = ၆ ဖြစ်သောကြောင့် ၂ × ၁၀⁶ ရသည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "ဂဏန်းတွက်စက်တွင် သိပ္ပံနည်းကျ ကိန်းများ ထည့်သွင်းခြင်း",
+    "titleEn": "Calculator Strategies: Scientific Notation Entry",
+    "labels": [
+     "Calculator Strategies: Scie…"
+    ],
+    "values": [
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-157",
@@ -6594,7 +8345,18 @@
     "explanationMm": "ကွင်းတွင်း ၁၀ - ၄ = ၆ ဖြစ်ပြီး ၂ + ၃×၆ = ၂၀ ရသည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အထပ်ထပ် ကွင်းနှင့် အပိုင်းမျဉ်းပါ တွက်ချက်မှု အစီအစဉ်",
+    "titleEn": "Order of Operations with Nested Grouping and Fraction Bars",
+    "labels": [
+     "Order of Operations with Ne…"
+    ],
+    "values": [
+     1,
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-158",
@@ -6636,7 +8398,17 @@
     "explanationMm": "၈.၁² = ၆၅.၆၁ ဖြစ်ပြီး ၆၅ ထက် ကြီးသောကြောင့် ၈.၁ ပိုကြီးသည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "ဂဏန်းတွက်စက်မပါဘဲ အမြစ်တန်ဖိုးများ နှိုင်းယှဉ်ခြင်း",
+    "titleEn": "Comparing Radical Values without a Calculator",
+    "labels": [
+     "Comparing Radical Values wi…"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-159",
@@ -6678,7 +8450,17 @@
     "explanationMm": "အုပ်စုခွဲပုံသာ ပြောင်းပြီး အစဉ် မပြောင်းသောကြောင့် အုပ်စုပြောင်း ဂုဏ်သတ္တိ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "အစစ်ကိန်းများ၏ ဂုဏ်သတ္တိများ",
+    "titleEn": "Properties of Real Numbers",
+    "labels": [
+     "Properties of Real Numbers"
+    ],
+    "values": [
+     -3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-160",
@@ -6720,7 +8502,17 @@
     "explanationMm": "မ + မ = စုံ ဖြစ်ပြီး စုံ + စုံ = စုံ ဖြစ်သောကြောင့် အဖြေ စုံကိန်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "စုံကိန်း မကိန်း ပုံစံများ",
+    "titleEn": "Even and Odd Number Patterns",
+    "labels": [
+     "Even and Odd Number Patterns"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-161",
@@ -6762,7 +8554,17 @@
     "explanationMm": "၃x + ၃ = ၇၂ ဖြစ်သောကြောင့် x = ၂၃ ဖြစ်ပြီး ကိန်းများမှာ ၂၃၊ ၂၄၊ ၂၅ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "အစဉ်လိုက် ကိန်းပြည့်ပြဿနာများ",
+    "titleEn": "Consecutive Integer Word Problems",
+    "labels": [
+     "Consecutive Integer Word Pr…"
+    ],
+    "values": [
+     -2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-162",
@@ -6804,7 +8606,17 @@
     "explanationMm": "၂၅၂ သည် ၉ × ၂၈ ဖြစ်သောကြောင့် ၂၅၇ - ၂၅၂ = ၅ ကြွင်းသည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "အကြွင်းနှင့် ထပ်ခါပုံစံ ပြဿနာများ",
+    "titleEn": "Remainder and Repeating Pattern Problems",
+    "labels": [
+     "Remainder and Repeating Pat…"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-163",
@@ -6846,7 +8658,17 @@
     "explanationMm": "တစ်ဂဏန်း ၄၊ ဆယ်ဂဏန်း ၈ ဖြစ်ပြီး ပေါင်းလဒ် ၁၂၊ ဆယ်ဂဏန်းသည် တစ်ဂဏန်း၏ နှစ်ဆ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "ဂဏန်းနေရာတန်ဖိုး စကားလုံးပြဿနာများ",
+    "titleEn": "Digit and Place-Value Word Problems",
+    "labels": [
+     "Digit and Place-Value Word…"
+    ],
+    "values": [
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-164",
@@ -6888,7 +8710,18 @@
     "explanationMm": "၂၄၀ ၏ ၁/၄ သုံးပြီးလျှင် ၁၈၀ ကျန်ပြီး ၎င်း၏ ၁/၃ သုံးပြီးလျှင် ၁၂၀ ကျန်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ကျန်ရှိပမာဏ၏ အပိုင်းကိန်း အဆင့်ဆင့် ပြဿနာ",
+    "titleEn": "Fraction of a Remainder: Multi-Step Problems",
+    "labels": [
+     "Fraction of a Remainder: Mu…"
+    ],
+    "values": [
+     1,
+     5
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-165",
@@ -6930,7 +8763,18 @@
     "explanationMm": "စားခြင်း၏ ပြောင်းပြန်မှာ မြှောက်ခြင်း ဖြစ်သောကြောင့် ၃၂ × ၁၆ = ၅၁၂ ဖြင့် စစ်ရသည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ပြောင်းပြန်လုပ်ဆောင်ချက်ဖြင့် စစ်ဆေးခြင်းနှင့် တွက်စက် အမှာ…",
+    "titleEn": "Checking with Inverse Operations and Calculator Traps",
+    "labels": [
+     "Checking with Inverse Opera…"
+    ],
+    "values": [
+     1,
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-166",
@@ -6972,7 +8816,18 @@
     "explanationMm": "တစ်နှစ်အတိုး ၃၀၀၀ × ၀.၀၅ = ၁၅၀ ဖြစ်ပြီး ၄၅၀ ÷ ၁၅၀ = ၃ နှစ် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ရိုးရိုးအတိုး: မူလငွေ၊ နှုန်းနှင့် အချိန် ရှာခြင်း",
+    "titleEn": "Simple Interest: Finding Principal, Rate or Time",
+    "labels": [
+     "Simple Interest: Finding Pr…"
+    ],
+    "values": [
+     1,
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-167",
@@ -7014,7 +8869,18 @@
     "explanationMm": "ကြိုတင်ငွေ ၂၀၀ ဖြစ်ပြီး ကျန်ငွေမှာ ၈၀၀ - ၂၀၀ = ၆၀၀ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အရစ်ကျပေးချေမှုနှင့် ကြိုတင်ငွေ",
+    "titleEn": "Installment Plans and Down Payments",
+    "labels": [
+     "Installment Plans and Down…"
+    ],
+    "values": [
+     2,
+     4
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-168",
@@ -7056,7 +8922,18 @@
     "explanationMm": "လစဉ်နှုန်း ၁၈% ÷ ၁၂ = ၁.၅% ဖြစ်ပြီး ၅၀၀ × ၀.၀၁၅ = ၇.၅၀ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ခရက်ဒစ်ကတ် အတိုးနှင့် အနည်းဆုံးပေးချေမှု",
+    "titleEn": "Credit Card Interest and Minimum Payments",
+    "labels": [
+     "Credit Card Interest and Mi…"
+    ],
+    "values": [
+     2,
+     4
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-169",
@@ -7098,7 +8975,18 @@
     "explanationMm": "၄၀×၁၂ = ၄၈၀ ဖြစ်ပြီး အချိန်ပို ၄×၁၈ = ၇၂ ဖြစ်သောကြောင့် စုစုပေါင်း ၅၅၂ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အချိန်ပိုလုပ်ခဖြင့် စုစုပေါင်းဝင်ငွေ တွက်ခြင်း",
+    "titleEn": "Gross Pay with Overtime",
+    "labels": [
+     "Gross Pay with Overtime"
+    ],
+    "values": [
+     1,
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-170",
@@ -7140,7 +9028,18 @@
     "explanationMm": "ဖြတ်တောက်မှု ၁၅၀၀ × ၀.၁၈ = ၂၇၀ ဖြစ်ပြီး လက်ခံငွေမှာ ၁၂၃၀ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "လစာဖြတ်တောက်မှုများနှင့် လက်ခံရရှိငွေ",
+    "titleEn": "Payroll Deductions and Net Pay",
+    "labels": [
+     "Payroll Deductions and Net…"
+    ],
+    "values": [
+     5,
+     6
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-171",
@@ -7182,7 +9081,23 @@
     "explanationMm": "၂၄၀၀ × ၀.၂၀ = ၄၈၀ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "pie-chart"
+   "diagram": {
+    "type": "pie-chart",
+    "titleMm": "ဝင်ငွေအချိုးဖြင့် ဘတ်ဂျက် ခွဲဝေခြင်း",
+    "titleEn": "Budgeting by Percent of Income",
+    "labels": [
+     "အမျိုးအစားအလိုက် ရာခိုင်နှုန်း",
+     "အသုံးစရိတ်မှ ရာခိုင်နှုန်း ရှာခြင…",
+     "ကျန်ရှိငွေ တွက်ခြင်း",
+     "Budgeting by Percent of…"
+    ],
+    "values": [
+     52,
+     76,
+     71,
+     61
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-172",
@@ -7224,7 +9139,18 @@
     "explanationMm": "၂၅% လျှော့ပြီးလျှင် ၃၀ ဖြစ်ပြီး ကူပွန် ၅ နှုတ်လျှင် ၂၅ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ကူပွန်နှင့် တစ်ခုဝယ် တစ်ခုအခမဲ့ လျှော့စျေး အမှန်တကယ် အချိုး",
+    "titleEn": "Coupons and Buy-One-Get-One Effective Discounts",
+    "labels": [
+     "Coupons and Buy-One-Get-One…"
+    ],
+    "values": [
+     1,
+     5
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-173",
@@ -7266,7 +9192,18 @@
     "explanationMm": "တင်ငွေ ၂၅ ဖြစ်ပြီး ကုန်ကျစရိတ် ၅၀ ၏ ၅၀% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "စျေးတင်နှုန်း၊ အမြတ်အချိုးနှင့် အမြတ်ရာခိုင်နှုန်း ကွာခြားခ…",
+    "titleEn": "Markup, Margin and Profit Percent",
+    "labels": [
+     "Markup, Margin and Profit P…"
+    ],
+    "values": [
+     5,
+     6
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-174",
@@ -7308,7 +9245,19 @@
     "explanationMm": "၉၀၀ ÷ ၃၀ = ၃၀ ခု ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အရင်းကြေမှတ် တွက်ချက်ခြင်း",
+    "titleEn": "Break-Even Quantity",
+    "labels": [
+     "Q",
+     "cost",
+     "Break-Even Quantity"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-175",
@@ -7350,7 +9299,18 @@
     "explanationMm": "၃၀၀ × ၁.၁၀ = ၃၃၀ ဒေါ်လာ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ငွေလဲနှုန်းနှင့် ဝန်ဆောင်ခ အဆင့်ဆင့် တွက်ခြင်း",
+    "titleEn": "Currency Exchange with Fees",
+    "labels": [
+     "Currency Exchange with Fees"
+    ],
+    "values": [
+     1,
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-176",
@@ -7392,7 +9352,18 @@
     "explanationMm": "၂၄၀ ÷ ၂၄ = ၁၀ ဂါလံ ဖြစ်ပြီး ၁၀ × ၃.၅၀ = ၃၅ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ဆီစားနှုန်းနှင့် ခရီးစရိတ်",
+    "titleEn": "Fuel Economy and Trip Cost",
+    "labels": [
+     "Fuel Economy and Trip Cost"
+    ],
+    "values": [
+     1,
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-177",
@@ -7434,7 +9405,18 @@
     "explanationMm": "မြှောက်ကိန်း ၁၂ ÷ ၈ = ၁.၅ ဖြစ်ပြီး ၃ × ၁.၅ = ၄.၅ ခွက် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အပိုင်းကိန်းပမာဏပါ ချက်ပြုတ်နည်းကို အချိုးကျ ချဲ့ခြင်း",
+    "titleEn": "Scaling Recipes with Fractional Amounts",
+    "labels": [
+     "Scaling Recipes with Fracti…"
+    ],
+    "values": [
+     1,
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-178",
@@ -7476,7 +9458,14 @@
     "explanationMm": "၁ စတုရန်းစင်တီမီတာသည် ၄ စတုရန်းကီလိုမီတာ ဖြစ်သောကြောင့် ၁၀ × ၄ = ၄၀ စတုရန်းကီလိုမီတာ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "မြေပုံအတိုင်းအတာနှင့် ဧရိယာ အချိုး",
+    "titleEn": "Map Scale and Area Scaling",
+    "labels": [
+     "Map Scale and Area Scaling"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-179",
@@ -7518,7 +9507,20 @@
     "explanationMm": "အသွား ၃ နာရီ၊ အပြန် ၂ နာရီ၊ စုစုပေါင်း ၂၄၀ မိုင် ÷ ၅ နာရီ = တစ်နာရီ ၄၈ မိုင် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အသွားအပြန် ခရီး၏ ပျမ်းမျှအမြန်နှုန်း",
+    "titleEn": "Average Speed on a Round Trip",
+    "labels": [
+     "x",
+     "y",
+     "Average Speed on a Round Tr…",
+     "ပျမ်းမျှအမြန်နှုန်း၏ အဓိပ္ပာယ်"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-180",
@@ -7560,7 +9562,18 @@
     "explanationMm": "၉၀ ÷ ၃၀ = ၃ နာရီ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "လိုက်မီခြင်းနှင့် တွေ့ဆုံခြင်း ပြဿနာများ",
+    "titleEn": "Catch-Up and Meeting Problems",
+    "labels": [
+     "Catch-Up and Meeting Proble…"
+    ],
+    "values": [
+     5,
+     7
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-181",
@@ -7602,7 +9615,18 @@
     "explanationMm": "၂၀ + ၁၀၀ × ၀.၁၀ = ၂၀ + ၁၀ = ၃၀ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ပုံသေခ ပါသော အချိုးမကျ ဆက်နွယ်မှုများ",
+    "titleEn": "Proportional vs Nonproportional with a Fixed Fee",
+    "labels": [
+     "Proportional vs Nonproporti…"
+    ],
+    "values": [
+     1,
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-182",
@@ -7644,7 +9668,17 @@
     "explanationMm": "၄x = ၂၀ ဖြစ်သောကြောင့် x = ၅ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နှစ်ဖက်လုံးတွင် ကိန်းရှင်ပါသော အဆင့်ဆင့် ညီမျှခြင်းများ",
+    "titleEn": "Multi-Step Equations with Variables on Both Sides",
+    "labels": [
+     "ကိန်းရှင်အပိုင်းများ စုစည်းခြင်း",
+     "ကွင်း အရင် ဖြည်ခြင်း",
+     "အစားထိုး စစ်ဆေးခြင်း",
+     "ကိန်းရှင်ကို တစ်ဖက်တည်း စုပါ"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-183",
@@ -7686,7 +9720,17 @@
     "explanationMm": "ဘယ်ဘက် ဖြည်လျှင် ၃x - ၆ ဖြစ်ပြီး နှစ်ဖက်လုံး တူညီသောကြောင့် အဖြေ အဆုံးမရှိ ရှိသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အဖြေမရှိခြင်းနှင့် အဖြေအဆုံးမရှိခြင်း",
+    "titleEn": "Equations with No Solution or Infinitely Many Solutions",
+    "labels": [
+     "ကိန်းရှင် ပျောက်သွားသောအခါ",
+     "အဖြေမရှိသော ညီမျှခြင်း",
+     "ဂရပ်ဖြင့် အဓိပ္ပာယ်",
+     "၆ = ၆ ဖြစ်လျှင် အဖြေ အဆုံးမရှိ"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-184",
@@ -7728,7 +9772,18 @@
     "explanationMm": "r² = A/π ဖြစ်သောကြောင့် r = √(A/π) ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အပိုင်းကိန်းနှင့် အမြစ်ပါ ပုံသေနည်းများ ပြန်စီခြင်း အဆင့်မြ…",
+    "titleEn": "Rearranging Formulas with Fractions and Roots",
+    "labels": [
+     "Rearranging Formulas with F…"
+    ],
+    "values": [
+     1,
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-185",
@@ -7770,7 +9825,17 @@
     "explanationMm": "x²(x + ၄) + ၂(x + ၄) = (x + ၄)(x² + ၂) ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အုပ်စုခွဲ၍ အချက်ခွဲခြင်း",
+    "titleEn": "Factoring by Grouping",
+    "labels": [
+     "အပိုင်းလေးခု အုပ်စုခွဲခြင်း",
+     "တူညီသော ကွင်း ပေါ်လာခြင်း",
+     "ဖြည်၍ စစ်ဆေးခြင်း",
+     "နှစ်ခုစီ အုပ်စုခွဲပါ"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-186",
@@ -7812,7 +9877,17 @@
     "explanationMm": "(၃x + ၄)(x + ၂) = ၃x² + ၁၀x + ၈ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဦးဆောင်မြှောက်ကိန်း တစ်မဟုတ်သော သုံးအပိုင်းကိန်း အချက်ခွဲခြ…",
+    "titleEn": "Factoring Trinomials When a Is Not 1",
+    "labels": [
+     "ac နည်းလမ်း",
+     "အုပ်စုခွဲ အချက်ခွဲခြင်း",
+     "အနှုတ်လက္ခဏာများ",
+     "မြှောက်လဒ် ac၊ ပေါင်းလဒ် b ရှာပါ"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-187",
@@ -7854,7 +9929,17 @@
     "explanationMm": "ပေါင်းလဒ်မှာ -(-၉) = ၉ ဖြစ်ပြီး အမြစ်များမှာ ၄ နှင့် ၅ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "အမြစ်များ၏ ပေါင်းလဒ်နှင့် မြှောက်လဒ်",
+    "titleEn": "Sum and Product of Roots",
+    "labels": [
+     "Sum and Product of Roots"
+    ],
+    "values": [
+     -2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-188",
@@ -7896,7 +9981,20 @@
     "explanationMm": "ထိပ်မှတ်အချိန် -၃၀ ÷ (၂ × -၅) = ၃ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "နှစ်ထပ်ကိန်း မော်ဒယ်ဖြင့် အမြင့်ဆုံးနှင့် အနိမ့်ဆုံး တန်ဖိုး",
+    "titleEn": "Quadratic Models: Maximum and Minimum in Context",
+    "labels": [
+     "x",
+     "y",
+     "x = -b/(၂a)",
+     "vertex"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-189",
@@ -7938,7 +10036,17 @@
     "explanationMm": "slope တူပြီး intercept ကွာသောကြောင့် အပြိုင်မျဉ်းများ ဖြစ်ပြီး အဖြေ မရှိပါ။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ညီမျှခြင်းအတွဲ၏ အထူးအဖြေများ",
+    "titleEn": "Systems: One, None or Infinitely Many Solutions",
+    "labels": [
+     "ဆုံသောမျဉ်းများ",
+     "အပြိုင်မျဉ်းများ",
+     "တူညီသောမျဉ်း",
+     "slope မတူ: အဖြေ တစ်ခု"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-190",
@@ -7980,7 +10088,20 @@
     "explanationMm": "ကျန်ငွေ ၁၅၀ ဖြစ်ပြီး ၁၅၀ ÷ ၁၅ = ၁၀ စောင် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ဘတ်ဂျက်အခြေအနေပါ မညီမျှခြင်း စကားလုံးပြဿနာ",
+    "titleEn": "Linear Inequality Word Problems with Budget Constraints",
+    "labels": [
+     "x",
+     "y",
+     "y = mx + c",
+     "slope m"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-191",
@@ -8022,7 +10143,17 @@
     "explanationMm": "လက်ခံနိုင်သော အပိုင်းမှာ ၁၉.၅ မှ ၂၀.၅ အထိ ဖြစ်ပြီး ၂၀.၄ သည် အတွင်းတွင် ရှိသည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "အကြွင်းမဲ့တန်ဖိုးဖြင့် ခွင့်ပြုအတိုင်းအတာ ဖော်ပြခြင်း",
+    "titleEn": "Absolute Value Tolerance in Manufacturing",
+    "labels": [
+     "Absolute Value Tolerance in…"
+    ],
+    "values": [
+     -1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-192",
@@ -8064,7 +10195,20 @@
     "explanationMm": "၁၂၅ = ၅³ ဖြစ်သောကြောင့် x = ၃ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "တူညီသော အခြေခံဖြင့် ထပ်ကိန်းညီမျှခြင်းများ ဖြေခြင်း",
+    "titleEn": "Exponential Equations with the Same Base",
+    "labels": [
+     "x",
+     "y",
+     "y = a·bˣ",
+     "growth"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-193",
@@ -8106,7 +10250,18 @@
     "explanationMm": "√x = ၂ ဖြစ်သောကြောင့် x = ၄ ဖြစ်ပြီး ၄^(၃/၂) = ၈ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အပိုင်းကိန်း ထပ်ကိန်းပါ ညီမျှခြင်းများ",
+    "titleEn": "Equations with Rational Exponents",
+    "labels": [
+     "Equations with Rational Exp…"
+    ],
+    "values": [
+     2,
+     4
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-194",
@@ -8148,7 +10303,17 @@
     "explanationMm": "အမြင့်ဆုံး ထပ်ကိန်းမှာ ၅ ဖြစ်သောကြောင့် အဆင့် ၅ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဗဟုအပိုင်းကိန်း၏ အဆင့်နှင့် ဦးဆောင်မြှောက်ကိန်း",
+    "titleEn": "Polynomial Degree, Leading Coefficient and End Behavior",
+    "labels": [
+     "အဆင့် သတ်မှတ်ခြင်း",
+     "စုံအဆင့် ဂရပ် အစွန်းများ",
+     "မအဆင့် ဂရပ် အစွန်းများ",
+     "အဆင့် = အမြင့်ဆုံး ထပ်ကိန်း"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-195",
@@ -8190,7 +10355,18 @@
     "explanationMm": "ဘုံပိုင်းခြေ ၁၂ ထားလျှင် ၃/၁၂ + ၂/၁၂ = ၅/၁၂ ရသည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ပိုင်းခြေမတူသော အချိုးကျကိန်းများ ပေါင်းခြင်း",
+    "titleEn": "Adding Rational Expressions with Unlike Denominators",
+    "labels": [
+     "Adding Rational Expressions…"
+    ],
+    "values": [
+     2,
+     4
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-196",
@@ -8232,7 +10408,18 @@
     "explanationMm": "(၃/၅) × (၁၀/၉) = ၃၀/၄၅ = ၂/၃ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ရှုပ်ထွေးသော အပိုင်းကိန်းများ ရိုးရှင်းအောင် လုပ်ခြင်း",
+    "titleEn": "Simplifying Complex Fractions",
+    "labels": [
+     "Simplifying Complex Fractio…"
+    ],
+    "values": [
+     2,
+     8
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-197",
@@ -8274,7 +10461,18 @@
     "explanationMm": "x = ၆ ထည့်လျှင် နှစ်ဖက်လုံး ၃ ဖြစ်ပြီး x = ၁ ထည့်လျှင် ၂ နှင့် -၂ မတူသောကြောင့် x = ၆ သာ မှန်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ပိုလျှံအဖြေများ စစ်ဆေးခြင်း",
+    "titleEn": "Extraneous Solutions in Radical and Rational Equations",
+    "labels": [
+     "Extraneous Solutions in Rad…"
+    ],
+    "values": [
+     5,
+     6
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-198",
@@ -8316,7 +10514,17 @@
     "explanationMm": "ကလေး x၊ မိခင် ၃x ဖြစ်ပြီး ၄x = ၄၈ ဖြစ်သောကြောင့် x = ၁၂ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အသက်ပြဿနာများ မော်ဒယ်တည်ဆောက်ခြင်း",
+    "titleEn": "Age Problems",
+    "labels": [
+     "ယခုအသက်ကို ကိန်းရှင်ထားခြင်း",
+     "အနာဂတ်နှင့် အတိတ် အသက်",
+     "အသက်ကွာခြားချက် မပြောင်းခြင်း",
+     "ငယ်သူ့အသက်ကို x ထားပါ"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-199",
@@ -8358,7 +10566,17 @@
     "explanationMm": "၅% တွင် ၄၀၀၀ ဖြစ်သောကြောင့် ၈% တွင် ၆၀၀၀ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရင်းနှီးမြှုပ်နှံမှု ခွဲဝေခြင်း စနစ်ပြဿနာ",
+    "titleEn": "Investment Split System Problems",
+    "labels": [
+     "ပမာဏနှင့် အတိုး ညီမျှခြင်းနှစ်ခု",
+     "တစ်ကိန်းရှင်တည်း ညီမျှခြင်း",
+     "အတိုးဖြင့် စစ်ဆေးခြင်း",
+     "ပမာဏညီမျှခြင်းနှင့် အတိုးညီမျှခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-200",
@@ -8400,7 +10618,20 @@
     "explanationMm": "x - ၅ ≥ ၀ ဖြစ်ရမည်ဖြစ်သောကြောင့် x ≥ ၅ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အမြစ်နှင့် အပိုင်းကိန်းပါသော ဖန်ရှင်၏ domain ကန့်သတ်ချက်",
+    "titleEn": "Domain Restrictions for Radical and Rational Functions",
+    "labels": [
+     "x",
+     "y",
+     "Domain Restrictions for Rad…",
+     "ပိုင်းခြေ သုည မဖြစ်ရ"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-201",
@@ -8442,7 +10673,20 @@
     "explanationMm": "ထိပ်မှတ်၏ y တန်ဖိုး -၄ ဖြစ်ပြီး ပါရာဘိုလာ အပေါ်သို့ ပွင့်သောကြောင့် y ≥ -၄ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ဂရပ်နှင့် ညီမျှခြင်းမှ range ရှာခြင်း",
+    "titleEn": "Finding the Range from a Graph or Equation",
+    "labels": [
+     "x",
+     "y",
+     "range = ဖြစ်နိုင်သော y တန်ဖို…",
+     "range ဆိုသည်မှာ y တန်ဖိုးများ"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-202",
@@ -8484,7 +10728,20 @@
     "explanationMm": "ထိပ်မှတ် x = ၃ ဖြစ်ပြီး ၎င်း၏ ညာဘက်တွင် ဂရပ် တက်လာသောကြောင့် x > ၃ တွင် တိုးလာသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ဖန်ရှင် တိုးလာသော လျော့ကျသော အပိုင်းများ",
+    "titleEn": "Increasing and Decreasing Intervals",
+    "labels": [
+     "x",
+     "y",
+     "Increasing and Decreasing I…",
+     "ဘယ်မှ ညာသို့ ဖတ်ခြင်း"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-203",
@@ -8526,7 +10783,20 @@
     "explanationMm": "အမြင့်ဆုံးတန်ဖိုးသည် y ကိုဩဒိနိတ် ၄၅ ဖြစ်ပြီး x = ၆ တွင် ဖြစ်ပေါ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ဂရပ်နှင့် ဇယားမှ အမြင့်ဆုံး အနိမ့်ဆုံး တန်ဖိုး ဖတ်ခြင်း",
+    "titleEn": "Maximum and Minimum Values from Graphs and Tables",
+    "labels": [
+     "x",
+     "y",
+     "Maximum and Minimum Values…",
+     "အမြင့်ဆုံးအမှတ်"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-204",
@@ -8568,7 +10838,19 @@
     "explanationMm": "(၂၅ - ၄)/(၅ - ၂) = ၂၁/၃ = ၇ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အပိုင်းတစ်ခုအပေါ် ပျမ်းမျှ ပြောင်းလဲမှုနှုန်း",
+    "titleEn": "Average Rate of Change over an Interval",
+    "labels": [
+     "time",
+     "rate",
+     "Average Rate of Change ov…"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-205",
@@ -8610,7 +10892,20 @@
     "explanationMm": "(၉၀ - ၅၀) ÷ ၄ = တစ်နာရီလျှင် ၁၀ လီတာ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အမှတ်နှစ်ခုမှ မျဉ်းဖြောင့် မော်ဒယ် တည်ဆောက်ခြင်း",
+    "titleEn": "Building a Linear Model from Two Points in Context",
+    "labels": [
+     "x",
+     "y",
+     "slope = Δy ÷ Δx",
+     "slope m"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-206",
@@ -8652,7 +10947,20 @@
     "explanationMm": "တန်ဖိုးတိုင်း ထက်ဝက် ဖြစ်သွားသောကြောင့် မြှောက်ကိန်းမှာ ၀.၅ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ဇယားမှ ထပ်ကိန်း မော်ဒယ်၏ စတင်တန်ဖိုးနှင့် မြှောက်ကိန်း ရှာခ…",
+    "titleEn": "Exponential Models from a Table",
+    "labels": [
+     "x",
+     "y",
+     "y = စတင်တန်ဖိုး × မြှောက်ကိန်…",
+     "growth"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-207",
@@ -8694,7 +11002,20 @@
     "explanationMm": "၁၂ နာရီတွင် သုံးကြိမ် ထက်ဝက် ဖြစ်ပြီး ၁၆၀ → ၈၀ → ၄၀ → ၂၀ ဂရမ် ကျန်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ထက်ဝက်သက်တမ်းနှင့် နှစ်ဆဖြစ်ချိန်",
+    "titleEn": "Half-Life and Doubling Time",
+    "labels": [
+     "x",
+     "y",
+     "y = a·bˣ",
+     "growth"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-208",
@@ -8736,7 +11057,19 @@
     "explanationMm": "အဆင့် သုံးဆင့် ကွာသောကြောင့် ၁၀³ = ၁၀၀၀ ဆ ပိုပြင်းသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "လော့ဂရစ်သမ် အတိုင်းအတာ: pH နှင့် ငလျင်အဆင့်",
+    "titleEn": "Logarithmic Scales: pH and Richter",
+    "labels": [
+     "x",
+     "y",
+     "y = log x"
+    ],
+    "values": [
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-209",
@@ -8778,7 +11111,20 @@
     "explanationMm": "အကြွင်းမဲ့တန်ဖိုး ဖန်ရှင်၏ ဂရပ်သည် V ပုံစံ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အခြေခံ ဖန်ရှင်မိသားစုများ နှိုင်းယှဉ်ခြင်း",
+    "titleEn": "Parent Function Families Compared",
+    "labels": [
+     "x",
+     "y",
+     "Parent Function Families Co…",
+     "မျဉ်းဖြောင့်နှင့် နှစ်ထပ်ကိန်း"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-210",
@@ -8820,7 +11166,20 @@
     "explanationMm": "ထိပ်မှတ်ပုံစံမှ ထိပ်မှတ်မှာ (၃, ၄) ဖြစ်ပြီး ဂရပ် အောက်သို့ ပွင့်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ပေါင်းစပ် ဖန်ရှင်ပြောင်းလဲမှုများ",
+    "titleEn": "Combined Function Transformations",
+    "labels": [
+     "x",
+     "y",
+     "Combined Function Transform…",
+     "အလျားလိုက် ရွှေ့ခြင်း"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-211",
@@ -8862,7 +11221,20 @@
     "explanationMm": "y = ၃x - ၆ မှ x အတွက် ဖြေလျှင် x = (y + ၆)/၃ ရသောကြောင့် ပြောင်းပြန်မှာ (x + ၆)/၃ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ပြောင်းပြန်ဖန်ရှင်ကို ပေါင်းစပ်၍ စစ်ဆေးခြင်းနှင့် ဂရပ်",
+    "titleEn": "Verifying Inverse Functions and Their Graphs",
+    "labels": [
+     "x",
+     "y",
+     "y = x ပေါ်တွင် ရောင်ပြန်",
+     "ပေါင်းစပ်၍ စစ်ခြင်း"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-212",
@@ -8904,7 +11276,20 @@
     "explanationMm": "၁၀၀၀ × ၁၀% = ၁၀၀ ဖြစ်ပြီး ၅၀၀ × ၂၀% = ၁၀၀ ဖြစ်သောကြောင့် စုစုပေါင်း ၂၀၀ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အပိုင်းလိုက် ဖန်ရှင်ကို အခြေအနေတွင် ဖတ်ခြင်း: အခွန်အဆင့်များ",
+    "titleEn": "Piecewise Functions in Context: Tax Brackets",
+    "labels": [
+     "x",
+     "y",
+     "Piecewise Functions in Cont…",
+     "အပိုင်းအလိုက် စည်းမျဉ်း"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-213",
@@ -8946,7 +11331,20 @@
     "explanationMm": "၂.၂ နာရီကို ၃ နာရီအဖြစ် ကောက်ခံသောကြောင့် ၃ × ၃ = ၉ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အဆင့်လိုက် ဖန်ရှင်များ: စာပို့ခနှင့် ကားရပ်ခ",
+    "titleEn": "Step Functions: Postage and Parking Fees",
+    "labels": [
+     "x",
+     "y",
+     "Step Functions: Postage and…",
+     "တစ်ပိုင်းတစ်စ ယူနစ်ကို အပြည့်ယူခြ…"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-214",
@@ -8988,7 +11386,19 @@
     "explanationMm": "အစဉ်မှာ ၄၊ ၁၁၊ ၁၈၊ ၂၅ ဖြစ်သောကြောင့် စတုတ္ထအပိုင်းမှာ ၂၅ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အစဉ်များ၏ ထပ်ခါပုံသေနည်း",
+    "titleEn": "Recursive Formulas for Sequences",
+    "labels": [
+     "n",
+     "term",
+     "Recursive Formulas for Se…"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-215",
@@ -9030,7 +11440,19 @@
     "explanationMm": "၃၀ × (၁ + ၃၀)/၂ = ၃၀ × ၁၅.၅ = ၄၆၅ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အစဉ်များ၏ ပေါင်းလဒ်: ဂဏန်းနှင့် ဂျီဩမေတြီ စီးရီး",
+    "titleEn": "Sums of Arithmetic and Geometric Series",
+    "labels": [
+     "n",
+     "term",
+     "Sums of Arithmetic and Ge…"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-216",
@@ -9072,7 +11494,19 @@
     "explanationMm": "၂x + ၁ = -x + ၇ ဖြစ်သောကြောင့် ၃x = ၆ ဖြစ်ပြီး x = ၂ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ဂဏန်းတွက်စက် ဂရပ်ဖြင့် ဆုံမှတ်နှင့် အမြစ် ရှာခြင်း",
+    "titleEn": "Calculator Strategies: Graphing Intersections and Zeros",
+    "labels": [
+     "time",
+     "rate",
+     "x = စနစ်အဖြေ"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-217",
@@ -9114,7 +11548,15 @@
     "explanationMm": "အနားသုံးစုံလုံး တူညီလျှင် တြိဂံနှစ်ခု တူညီကြောင်း သက်သေပြနိုင်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "တြိဂံ တူညီမှု စံနှုန်းများ",
+    "titleEn": "Triangle Congruence Criteria",
+    "labels": [
+     "Triangle Congruence Criteria",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-218",
@@ -9156,7 +11598,15 @@
     "explanationMm": "၆ ÷ ၄ = ၁.၅ ဖြစ်ပြီး အခြားအနားများတွင်လည်း အချိုး တူညီသည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "တြိဂံ ဆင်တူမှု စံနှုန်းများ",
+    "titleEn": "Triangle Similarity Criteria",
+    "labels": [
+     "Triangle Similarity Criteria",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-219",
@@ -9198,7 +11648,15 @@
     "explanationMm": "တူညီတြိဂံများ၏ သက်ဆိုင်ရာ အနားနှင့် ထောင့်အားလုံး တူညီသည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "သက်သေပြချက် အကြောင်းပြချက်နှင့် သက်ဆိုင်ရာအပိုင်းများ",
+    "titleEn": "Proof Reasoning and Corresponding Parts",
+    "labels": [
+     "Proof Reasoning and Corresp…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-220",
@@ -9240,7 +11698,15 @@
     "explanationMm": "သက်ဆိုင်ရာ ထောင့်များ တူညီသောကြောင့် မျဉ်းများ အပြိုင် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "အပြိုင်ဖြစ်ကြောင်း သက်သေပြခြင်း: ပြောင်းပြန်စည်းမျဉ်းများ",
+    "titleEn": "Proving Lines Parallel: Converse Theorems",
+    "labels": [
+     "Proving Lines Parallel: Con…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-221",
@@ -9282,7 +11748,15 @@
     "explanationMm": "(၁၈၀ - ၅၀) ÷ ၂ = ၆၅° ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "နှစ်နားတူတြိဂံနှင့် သုံးနားတူတြိဂံ သီအိုရမ်များ",
+    "titleEn": "Isosceles and Equilateral Triangle Theorems",
+    "labels": [
+     "Isosceles and Equilateral T…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-222",
@@ -9324,7 +11798,15 @@
     "explanationMm": "၅ + ၇ = ၁၂ သည် ၉ ထက် ကြီးသောကြောင့် တြိဂံ ဖွဲ့နိုင်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "တြိဂံ မညီမျှခြင်းနှင့် အနား-ထောင့် အစဉ်",
+    "titleEn": "Triangle Inequality and Side-Angle Order",
+    "labels": [
+     "Triangle Inequality and Sid…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-223",
@@ -9366,7 +11848,15 @@
     "explanationMm": "(၁၀ + ၁၈) ÷ ၂ = ၁၄ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "အလယ်မျဉ်း သီအိုရမ်: တြိဂံနှင့် trapezoid",
+    "titleEn": "Midsegment Theorem: Triangles and Trapezoids",
+    "labels": [
+     "Midsegment Theorem: Triangl…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-224",
@@ -9408,7 +11898,15 @@
     "explanationMm": "ထောင့်မှန်ခွဲမျဉ်းပေါ်ရှိ အမှတ်သည် အစွန်းနှစ်ခုမှ တူညီအကွာအဝေးတွင် ရှိသည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "ထောင့်မှန်ခွဲမျဉ်း၊ ထောင့်ခွဲမျဉ်းနှင့် တြိဂံဗဟိုများ",
+    "titleEn": "Perpendicular Bisectors, Angle Bisectors and Triangle Cente…",
+    "labels": [
+     "Perpendicular Bisectors, An…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-225",
@@ -9450,7 +11948,15 @@
     "explanationMm": "ထောင့်ဖြတ်မျဉ်းများ အချင်းချင်း ထက်ဝက် ခွဲခြင်းသည် အပြိုင်လေးထောင့်ပုံ၏ စံနှုန်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "အပြိုင်လေးထောင့်ပုံ ဖြစ်ကြောင်း သက်သေပြခြင်း",
+    "titleEn": "Proving a Quadrilateral Is a Parallelogram",
+    "labels": [
+     "Proving a Quadrilateral Is…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-226",
@@ -9492,7 +11998,15 @@
     "explanationMm": "၃၆၀ ÷ ၈ = ၄၅° ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "ပုံမှန်ဗဟုထောင့်ပုံ: ပြင်ပထောင့်နှင့် apothem ဧရိယာ",
+    "titleEn": "Regular Polygons: Exterior Angles and Apothem Area",
+    "labels": [
+     "Regular Polygons: Exterior…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-227",
@@ -9534,7 +12048,15 @@
     "explanationMm": "√(၈² + ၆²) = √၁၀၀ = ၁၀ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "စက်ဝိုင်း ထိမျဉ်းများ၏ ဂုဏ်သတ္တိ",
+    "titleEn": "Tangent Lines to a Circle",
+    "labels": [
+     "Tangent Lines to a Circle",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-228",
@@ -9576,7 +12098,15 @@
     "explanationMm": "ဗဟိုထောင့်၏ ဒီဂရီသည် ဖြတ်ထားသော အပိုင်း၏ ဒီဂရီနှင့် တူညီသည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "စက်ဝိုင်း ကြိုးမျဉ်းများနှင့် ဗဟိုထောင့်များ",
+    "titleEn": "Chords and Central Angles",
+    "labels": [
+     "Chords and Central Angles",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-229",
@@ -9618,7 +12148,15 @@
     "explanationMm": "(၁၃၀ - ၅၀) ÷ ၂ = ၄၀° ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "ဖြတ်မျဉ်းနှင့် ထိမျဉ်းကြောင့် ဖြစ်သော ထောင့်များ",
+    "titleEn": "Angles Formed by Secants and Tangents",
+    "labels": [
+     "Angles Formed by Secants an…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-230",
@@ -9660,7 +12198,15 @@
     "explanationMm": "hypotenuse သည် အတိုဆုံးအနား၏ နှစ်ဆ ဖြစ်သောကြောင့် ၁၄ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "အထူး ထောင့်မှန်တြိဂံများ: ၄၅-၄၅-၉၀ နှင့် ၃၀-၆၀-၉၀",
+    "titleEn": "Special Right Triangles: 45-45-90 and 30-60-90",
+    "labels": [
+     "hypotenuse = အနား × √၂",
+     "Special Right Triangles: 45…"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-231",
@@ -9702,7 +12248,15 @@
     "explanationMm": "tan တန်ဖိုး ၅/၅ = ၁ ဖြစ်သောကြောင့် ထောင့်မှာ ၄၅° ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "ပြောင်းပြန် တြိဂိုနိုမေတြီဖြင့် ထောင့်ရှာခြင်းနှင့် အမြင့်ထ…",
+    "titleEn": "Inverse Trigonometry, Elevation and Depression",
+    "labels": [
+     "Inverse Trigonometry, Eleva…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-232",
@@ -9744,7 +12298,15 @@
     "explanationMm": "၂၅ + ၄၉ - ၂×၅×၇×၀.၅ = ၇၄ - ၃၅ = ၃၉ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "ထောင့်မှန်မဟုတ်သော တြိဂံများ: sine နှင့် cosine စည်းမျဉ်း",
+    "titleEn": "Law of Sines and Law of Cosines",
+    "labels": [
+     "Law of Sines and Law of Cos…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-233",
@@ -9786,7 +12348,20 @@
     "explanationMm": "slope မြှောက်လဒ် ၄ × (-၁/၄) = -၁ ဖြစ်သောကြောင့် ထောင့်မှန် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ကိုဩဒိနိတ်ဖြင့် ပုံသဏ္ဌာန် သက်သေပြခြင်း",
+    "titleEn": "Coordinate Geometry Proofs: Slope, Distance and Midpoint",
+    "labels": [
+     "x",
+     "y",
+     "y = mx + c",
+     "slope m"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-234",
@@ -9828,7 +12403,15 @@
     "explanationMm": "အခြေခံနှင့် အပြိုင် ဖြတ်သောကြောင့် ဖြတ်ပိုင်းမှာ စက်ဝိုင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "အစိုင်အခဲများ၏ ဖြန့်ပုံနှင့် ဖြတ်ပိုင်းများ",
+    "titleEn": "Nets and Cross-Sections of Solids",
+    "labels": [
+     "Nets and Cross-Sections of…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-235",
@@ -9870,7 +12453,23 @@
     "explanationMm": "ပျမ်းမျှ ၅ ဖြစ်ပြီး သွေဖည်မှုများ ၃၊ ၁၊ ၁၊ ၃ ၏ ပျမ်းမျှမှာ ၂ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ပျမ်းမျှမှ ပျမ်းမျှ သွေဖည်မှု",
+    "titleEn": "Mean Absolute Deviation",
+    "labels": [
+     "အဓိပ္ပာယ်",
+     "တွက်နည်း",
+     "အဓိပ္ပာယ်ဖော်ခြင်း",
+     "Mean Absolute Deviation"
+    ],
+    "values": [
+     38,
+     53,
+     62,
+     71
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-236",
@@ -9912,7 +12511,23 @@
     "explanationMm": "ကြီးမားသော တန်ဖိုးအနည်းငယ်က ပျမ်းမျှကို ဆွဲတင်သောကြောင့် ပျမ်းမျှ ပိုကြီးတတ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ဖြန့်ဝေမှုပုံသဏ္ဌာန်နှင့် စောင်းနေမှု",
+    "titleEn": "Distribution Shape and Skewness",
+    "labels": [
+     "ညာဘက် စောင်းခြင်း",
+     "ဘယ်ဘက် စောင်းခြင်း",
+     "မည်သည့်အလယ်တိုင်းတာ သုံးရမည်",
+     "Distribution Shape and…"
+    ],
+    "values": [
+     37,
+     48,
+     60,
+     55
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-237",
@@ -9954,7 +12569,23 @@
     "explanationMm": "အပိုင်းအခြား ပိုကျယ်သော ဒေတာသည် ပိုပြန့်ကျဲသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "histogram နှစ်ခု နှိုင်းယှဉ်ခြင်း: ဗဟို၊ ပြန့်ကျဲမှုနှင့် ပ…",
+    "titleEn": "Comparing Histograms: Center, Spread and Shape",
+    "labels": [
+     "ဗဟို နှိုင်းယှဉ်ခြင်း",
+     "ပြန့်ကျဲမှု နှိုင်းယှဉ်ခြင်း",
+     "အပိုင်းအကျယ် သတိပြုခြင်း",
+     "Comparing Histograms: C…"
+    ],
+    "values": [
+     47,
+     86,
+     59,
+     88
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-238",
@@ -9996,7 +12627,23 @@
     "explanationMm": "ပင်စည် ၄ သည် ဆယ်ဂဏန်း ဖြစ်ပြီး အရွက်များသည် တစ်ဂဏန်း ဖြစ်သောကြောင့် ၄၁၊ ၄၃၊ ၄၃၊ ၄၇ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "အမှတ်ဂရပ်နှင့် ပင်စည်အရွက် ပုံ ဖတ်ခြင်း",
+    "titleEn": "Dot Plots and Stem-and-Leaf Plots",
+    "labels": [
+     "အမှတ်ဂရပ်",
+     "ပင်စည်အရွက် ပုံ",
+     "အလယ်တန်ဖိုးနှင့် ပုံစံ ရှာခြင်း",
+     "Dot Plots and Stem-and-…"
+    ],
+    "values": [
+     39,
+     57,
+     71,
+     67
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-239",
@@ -10038,7 +12685,23 @@
     "explanationMm": "အဆင့်တိုင်းမှ ရွေးသောကြောင့် အလွှာခွဲနမူနာ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "နမူနာရွေးချယ်နည်း အမျိုးအစားများ",
+    "titleEn": "Sampling Methods: Random, Stratified, Cluster and Convenien…",
+    "labels": [
+     "ကျပန်းနမူနာ",
+     "အလွှာခွဲနှင့် အုပ်စုလိုက် နမူနာ",
+     "အဆင်ပြေသလို ရွေးခြင်း",
+     "Sampling Methods: Rando…"
+    ],
+    "values": [
+     73,
+     78,
+     79,
+     64
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-240",
@@ -10080,7 +12743,23 @@
     "explanationMm": "၅၂ - ၃ = ၄၉ ဖြစ်ပြီး ၅၂ + ၃ = ၅၅ ဖြစ်သောကြောင့် ၄၉% မှ ၅၅% အထိ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "အမှားအတိုင်းအတာနှင့် ယုံကြည်မှုအပိုင်းအခြား အဓိပ္ပာယ်ဖော်ခြ…",
+    "titleEn": "Margin of Error and Confidence Intervals",
+    "labels": [
+     "အပိုင်းအခြား တည်ဆောက်ခြင်း",
+     "အများစု ဖြစ်ကြောင်း မသေချာခြင်း",
+     "နမူနာအရွယ်နှင့် အမှား",
+     "Margin of Error and Con…"
+    ],
+    "values": [
+     51,
+     71,
+     30,
+     67
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-241",
@@ -10122,7 +12801,14 @@
     "explanationMm": "အကြွင်းမဲ့တန်ဖိုး ၀.၉၂ သည် ၁ နှင့် အနီးဆုံး ဖြစ်သောကြောင့် ဆက်စပ်မှု အအားကောင်းဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "ဆက်စပ်ကိန်း၏ ဦးတည်ချက်နှင့် အားကောင်းမှု",
+    "titleEn": "Correlation Coefficient: Direction and Strength",
+    "labels": [
+     "Correlation Coefficient: Dire…"
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-242",
@@ -10164,7 +12850,20 @@
     "explanationMm": "အပူချိန်မြင့်ခြင်းဟူသော တတိယအကြောင်းရင်းက နှစ်ခုလုံးကို သက်ရောက်နေသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ဆက်စပ်မှုနှင့် အကြောင်းရင်းခံ ကွာခြားချက်",
+    "titleEn": "Correlation versus Causation and Confounding",
+    "labels": [
+     "x",
+     "y",
+     "Correlation versus Causatio…",
+     "အတူပြောင်းတိုင်း အကြောင်းမဟုတ်"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-243",
@@ -10206,7 +12905,18 @@
     "explanationMm": "နှစ်ခုလုံး မအောင်မြင်နိုင်ခြေ ၀.၆၄ ဖြစ်သောကြောင့် အနည်းဆုံး တစ်ခု အောင်မြင်နိုင်ခြေမှာ ၀.၃၆ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ဖြည့်စွက်ဖြစ်နိုင်ခြေနှင့် အနည်းဆုံး တစ်ခုဖြစ်ခြင်း",
+    "titleEn": "Complement Probability and At Least One",
+    "labels": [
+     "Complement Probability and…"
+    ],
+    "values": [
+     1,
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-244",
@@ -10248,7 +12958,18 @@
     "explanationMm": "ရလဒ် ၈ မျိုးအနက် ခေါင်းနှစ်ကြိမ် ပေါ်သော အစီအစဉ် သုံးမျိုး ရှိသောကြောင့် ၃/၈ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "နှစ်မျိုးရလဒ် ထပ်ခါစမ်းသပ်မှု ဖြစ်နိုင်ခြေ အခြေခံ",
+    "titleEn": "Binomial Probability Basics",
+    "labels": [
+     "Binomial Probability Basics"
+    ],
+    "values": [
+     5,
+     7
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-245",
@@ -10290,7 +13011,18 @@
     "explanationMm": "၂၀ ÷ ၁၀၀ = ၀.၂၀ ဖြစ်သောကြောင့် ၂၀% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ဧရိယာပုံစံဖြင့် ဂျီဩမေတြီ ဖြစ်နိုင်ခြေ",
+    "titleEn": "Geometric Probability with Area Models",
+    "labels": [
+     "Geometric Probability with…"
+    ],
+    "values": [
+     1,
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-246",
@@ -10332,7 +13064,23 @@
     "explanationMm": "၁၀,၀၀၀ × ၀.၀၁ = ၁၀၀ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မျှော်လင့်တန်ဖိုးဖြင့် ဆုံးဖြတ်ချက်ချခြင်း: အာမခံနှင့် တရား…",
+    "titleEn": "Expected Value in Decisions: Insurance and Fair Games",
+    "labels": [
+     "တရားမျှတသော ကစားနည်း",
+     "အာမခံ အယူအဆ",
+     "ရေရှည် ပျမ်းမျှ",
+     "Expected Value in Decis…"
+    ],
+    "values": [
+     52,
+     76,
+     69,
+     85
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-247",
@@ -10374,7 +13122,18 @@
     "explanationMm": "၅ × ၄ × ၃ = ၆၀ မျိုး ရှိသည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ကန့်သတ်ချက်ပါ ရေတွက်ခြင်း: အစီအစဉ်ချခြင်း",
+    "titleEn": "Counting with Restrictions and Arrangements",
+    "labels": [
+     "Counting with Restrictions…"
+    ],
+    "values": [
+     5,
+     8
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-248",
@@ -10416,7 +13175,18 @@
     "explanationMm": "၁၆ ÷ ၄၀ = ၀.၄၀ ဖြစ်သောကြောင့် ၄၀% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "နှစ်လမ်းသွားဇယားမှ ပြောင်းပြန် အခြေအနေပါ ဖြစ်နိုင်ခြေ",
+    "titleEn": "Reverse Conditional Probability from Two-Way Tables",
+    "labels": [
+     "Reverse Conditional Probabi…"
+    ],
+    "values": [
+     1,
+     3
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-249",
@@ -10458,7 +13228,23 @@
     "explanationMm": "လိုအပ်စုစုပေါင်း ၃၅၂ ဖြစ်ပြီး ရှိပြီးပေါင်းလဒ် ၂၅၅ ဖြစ်သောကြောင့် ၉၇ လိုအပ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ပစ်မှတ်ပျမ်းမျှရောက်ရန် လိုအပ်သောအမှတ် ရှာခြင်း",
+    "titleEn": "Finding a Needed Score to Reach a Target Average",
+    "labels": [
+     "လိုအပ်သော စုစုပေါင်း",
+     "ရှိပြီးအမှတ် နှုတ်ခြင်း",
+     "ဖြစ်နိုင်မှု စစ်ဆေးခြင်း",
+     "Finding a Needed Score…"
+    ],
+    "values": [
+     40,
+     62,
+     55,
+     88
+    ]
+   }
   },
   {
    "id": "ged-mathematical-reasoning-lesson-250",
@@ -10500,7 +13286,20 @@
     "explanationMm": "အချိန်နှင့်အမျှ ပြောင်းလဲမှုကို မျဉ်းဂရပ်ဖြင့် အကောင်းဆုံး ပြနိုင်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "လွဲမှားစေသော ဂရပ်များနှင့် သင့်တော်သော ပြသနည်း ရွေးချယ်ခြင်း",
+    "titleEn": "Misleading Graphs and Choosing the Best Display",
+    "labels": [
+     "x",
+     "y",
+     "Misleading Graphs and Choos…",
+     "ဝင်ရိုး ဖြတ်ထားခြင်း"
+    ],
+    "values": [
+     2
+    ]
+   }
   }
  ]
 }
