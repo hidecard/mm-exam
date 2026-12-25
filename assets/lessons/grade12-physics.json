@@ -41,7 +41,8 @@
     "answer": 0,
     "explanationMm": "v = u + at = 5 + 2×6 = 5 + 12 = 17 m/s ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-02",
@@ -82,7 +83,8 @@
     "answer": 1,
     "explanationMm": "p = mv = 5×4 = 20 kg·m/s ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-03",
@@ -123,7 +125,8 @@
     "answer": 2,
     "explanationMm": "v = fλ = 25×4 = 100 m/s ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-04",
@@ -164,7 +167,8 @@
     "answer": 3,
     "explanationMm": "P = 1/f = 1/0.5 = 2 dioptres ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-05",
@@ -205,7 +209,8 @@
     "answer": 2,
     "explanationMm": "I = V/R = 10/5 = 2 A ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-06",
@@ -246,7 +251,8 @@
     "answer": 0,
     "explanationMm": "E = Pt = 1.5×2 = 3 kWh ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-07",
@@ -287,7 +293,8 @@
     "answer": 3,
     "explanationMm": "6 ရက်မှာ half-life 3 ကြိမ် ဖြစ်လို့ 40 → 20 → 10 → 5 g ကျန်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "atom"
   },
   {
    "id": "g12-phy-lesson-08",
@@ -328,7 +335,8 @@
     "answer": 1,
     "explanationMm": "E = hf = 6.6×10⁻³⁴×1.0×10¹⁵ = 6.6×10⁻¹⁹ J ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "atom"
   },
   {
    "id": "g12-phy-lesson-09",
@@ -369,7 +377,8 @@
     "answer": 1,
     "explanationMm": "Q = mcΔT = 1×4200×2 = 8400 J ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-10",
@@ -410,7 +419,8 @@
     "answer": 3,
     "explanationMm": "p₁V₁ = p₂V₂ ဖြစ်လို့ V₂ = 100×8/200 = 4 litres ဖြစ်ပါတယ်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-11",
@@ -451,7 +461,8 @@
     ],
     "answer": 2,
     "explanationMm": "mega = 10⁶ ဖြစ်လို့ 4.2 MW = 4.2 × 10⁶ W ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "number-line"
   },
   {
    "id": "g12-phy-lesson-12",
@@ -492,7 +503,8 @@
     ],
     "answer": 0,
     "explanationMm": "တတိယဂဏန်း 4 နောက်မှ 1 သည် 5 ထက် ငယ်လို့ 3.14 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "g12-phy-lesson-13",
@@ -533,7 +545,8 @@
     ],
     "answer": 3,
     "explanationMm": "(1 ÷ 50) × 100% = 2% ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "g12-phy-lesson-14",
@@ -574,7 +587,8 @@
     ],
     "answer": 1,
     "explanationMm": "R = √(6² + 8²) = √100 = 10 N ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "g12-phy-lesson-15",
@@ -615,7 +629,8 @@
     ],
     "answer": 1,
     "explanationMm": "20 cos 30° = 20 × 0.866 = 17.3 N ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "g12-phy-lesson-16",
@@ -656,7 +671,8 @@
     ],
     "answer": 3,
     "explanationMm": "gradient = 20 ÷ 5 = 4 m/s² ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-17",
@@ -697,7 +713,8 @@
     ],
     "answer": 0,
     "explanationMm": "area = ½ × (4 + 8) × 6 = 36 m ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-18",
@@ -738,7 +755,8 @@
     ],
     "answer": 2,
     "explanationMm": "v² = 2gs = 2 × 10 × 20 = 400၊ ထို့ကြောင့် v = 20 m/s ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-19",
@@ -779,7 +797,8 @@
     ],
     "answer": 2,
     "explanationMm": "t = √(2 × 20 ÷ 10) = 2 s၊ range = 15 × 2 = 30 m ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-20",
@@ -820,7 +839,8 @@
     ],
     "answer": 0,
     "explanationMm": "ဒေါင်လိုက် component = 5 m/s၊ အမြင့်ဆုံး = 5² ÷ (2 × 10) = 1.25 m ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-21",
@@ -861,7 +881,8 @@
     ],
     "answer": 3,
     "explanationMm": "a = F ÷ m = 10 ÷ 2 = 5 m/s² ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-22",
@@ -902,7 +923,8 @@
     ],
     "answer": 1,
     "explanationMm": "N = m(g + a) = 3 × 12 = 36 N ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-23",
@@ -943,7 +965,8 @@
     ],
     "answer": 1,
     "explanationMm": "အများဆုံး friction = 0.3 × 100 = 30 N ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-24",
@@ -984,7 +1007,8 @@
     ],
     "answer": 3,
     "explanationMm": "mg sin θ = 4 × 10 × 0.5 = 20 N ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "triangle"
   },
   {
    "id": "g12-phy-lesson-25",
@@ -1025,7 +1049,8 @@
     ],
     "answer": 0,
     "explanationMm": "a = (5 − 3) × 10 ÷ (5 + 3) = 20 ÷ 8 = 2.5 m/s² ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-26",
@@ -1066,7 +1091,8 @@
     ],
     "answer": 2,
     "explanationMm": "impulse = 20 × 0.5 = 10 N·s၊ Δv = 10 ÷ 2 = 5 m/s ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-27",
@@ -1107,7 +1133,8 @@
     ],
     "answer": 2,
     "explanationMm": "momentum = 4 kg·m/s၊ mass စုစုပေါင်း 2 kg၊ v = 4 ÷ 2 = 2 m/s ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-28",
@@ -1148,7 +1175,8 @@
     ],
     "answer": 0,
     "explanationMm": "W = F × s = 20 × 5 = 100 J ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-29",
@@ -1189,7 +1217,8 @@
     ],
     "answer": 3,
     "explanationMm": "v = √(2gh) = √(2 × 10 × 20) = √400 = 20 m/s ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-30",
@@ -1230,7 +1259,8 @@
     ],
     "answer": 1,
     "explanationMm": "F = kx = 100 × 0.2 = 20 N ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-31",
@@ -1271,7 +1301,8 @@
     ],
     "answer": 1,
     "explanationMm": "a = v² ÷ r = 36 ÷ 3 = 12 m/s² ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "circle"
   },
   {
    "id": "g12-phy-lesson-32",
@@ -1312,7 +1343,8 @@
     ],
     "answer": 3,
     "explanationMm": "F = mv² ÷ r = 2 × 16 ÷ 2 = 16 N ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "circle"
   },
   {
    "id": "g12-phy-lesson-33",
@@ -1353,7 +1385,8 @@
     ],
     "answer": 0,
     "explanationMm": "ω = 2πf = 2 × 3.14 × 5 = 31.4 rad/s ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "circle"
   },
   {
    "id": "g12-phy-lesson-34",
@@ -1394,7 +1427,8 @@
     ],
     "answer": 2,
     "explanationMm": "အချိုးက 2 ÷ 2² = 2 ÷ 4 = ½ ဖြစ်လို့ အား တစ်ဝက် ဖြစ်သွားပါတယ်။"
-   }
+   },
+   "diagram": "circle"
   },
   {
    "id": "g12-phy-lesson-35",
@@ -1435,7 +1469,8 @@
     ],
     "answer": 2,
     "explanationMm": "g က mass နှင့် အချိုးကျလို့ 2 × 9.8 = 19.6 m/s² ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "circle"
   },
   {
    "id": "g12-phy-lesson-36",
@@ -1476,7 +1511,8 @@
     ],
     "answer": 0,
     "explanationMm": "v ∝ 1 ÷ √r ဖြစ်လို့ √4 = 2၊ speed တစ်ဝက် ဖြစ်သွားပါတယ်။"
-   }
+   },
+   "diagram": "circle"
   },
   {
    "id": "g12-phy-lesson-37",
@@ -1517,7 +1553,8 @@
     ],
     "answer": 3,
     "explanationMm": "အီကွေတာအပေါ်တွင် ၂၄ နာရီ period ဖြင့် ပတ်မှ မြေပြင်နှင့် တူညီစွာ ရွေ့နိုင်ပါတယ်။"
-   }
+   },
+   "diagram": "circle"
   },
   {
    "id": "g12-phy-lesson-38",
@@ -1558,7 +1595,8 @@
     ],
     "answer": 1,
     "explanationMm": "√2 × 7.9 ≈ 11.2 km/s ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "circle"
   },
   {
    "id": "g12-phy-lesson-39",
@@ -1599,7 +1637,8 @@
     ],
     "answer": 1,
     "explanationMm": "p = 300 ÷ 0.3 = 1000 Pa ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-40",
@@ -1640,7 +1679,8 @@
     ],
     "answer": 3,
     "explanationMm": "p = 800 × 10 × 5 = 40000 Pa ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-41",
@@ -1681,7 +1721,8 @@
     ],
     "answer": 0,
     "explanationMm": "ထွက်အား = 30 × 20 = 600 N ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-42",
@@ -1722,7 +1763,8 @@
     ],
     "answer": 2,
     "explanationMm": "ပေါ်နေပြီး ဟန်ချက်ညီလို့ upthrust က weight 500 N နှင့် တူညီပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-43",
@@ -1763,7 +1805,8 @@
     ],
     "answer": 2,
     "explanationMm": "area လေးပုံတစ်ပုံ ဖြစ်လို့ speed လေးဆ = 8 m/s ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-44",
@@ -1804,7 +1847,8 @@
     ],
     "answer": 0,
     "explanationMm": "0.5 × 1000 × (9 − 4) = 2500 Pa ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-45",
@@ -1845,7 +1889,8 @@
     ],
     "answer": 3,
     "explanationMm": "f = 1 ÷ 0.25 = 4 Hz ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-46",
@@ -1886,7 +1931,8 @@
     ],
     "answer": 1,
     "explanationMm": "v_max = Aω = 0.2 × 5 = 1 m/s ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-47",
@@ -1927,7 +1973,8 @@
     ],
     "answer": 1,
     "explanationMm": "T = 2π√(1 ÷ 100) = 2π × 0.1 = 0.63 s ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-48",
@@ -1968,7 +2015,8 @@
     ],
     "answer": 3,
     "explanationMm": "T = 2π√(0.25 ÷ 10) = 2π × 0.158 ≈ 1.0 s ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-49",
@@ -2009,7 +2057,8 @@
     ],
     "answer": 0,
     "explanationMm": "E ∝ A² ဖြစ်လို့ amplitude နှစ်ဆဆိုလျှင် စွမ်းအင် လေးဆ ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-50",
@@ -2050,7 +2099,8 @@
     ],
     "answer": 2,
     "explanationMm": "frequency နှစ်ခု တူညီမှသာ စွမ်းအင် အထိရောက်ဆုံး လွှဲပြောင်းပြီး resonance ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "atom"
   },
   {
    "id": "g12-phy-lesson-51",
@@ -2091,7 +2141,8 @@
     ],
     "answer": 2,
     "explanationMm": "အလင်းက transverse လှိုင်း ဖြစ်လို့ polarise လုပ်နိုင်ပါတယ်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-52",
@@ -2132,7 +2183,8 @@
     ],
     "answer": 0,
     "explanationMm": "0.75 ÷ 0.5 = 1.5λ ဖြစ်လို့ destructive interference ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-53",
@@ -2173,7 +2225,8 @@
     ],
     "answer": 3,
     "explanationMm": "intensity 10 ဆ တိုးတိုင်း 10 dB တိုးပါတယ်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-54",
@@ -2214,7 +2267,8 @@
     ],
     "answer": 1,
     "explanationMm": "f′ = 500 × 340 ÷ (340 + 34) = 500 × 340 ÷ 374 ≈ 455 Hz ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-55",
@@ -2255,7 +2309,8 @@
     ],
     "answer": 1,
     "explanationMm": "λ = 2 × 0.5 = 1 m၊ f = 100 ÷ 1 = 100 Hz ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-56",
@@ -2296,7 +2351,8 @@
     ],
     "answer": 3,
     "explanationMm": "λ = 2 × 0.5 = 1 m၊ f = 340 ÷ 1 = 340 Hz ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-57",
@@ -2337,7 +2393,8 @@
     ],
     "answer": 0,
     "explanationMm": "အပေါက်ကျဉ်းလေလေ လှိုင်း ပိုပြန့်ကျဲလေလေ ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-58",
@@ -2378,7 +2435,8 @@
     ],
     "answer": 2,
     "explanationMm": "x = 5 × 10⁻⁷ × 2 ÷ 5 × 10⁻⁴ = 0.002 m = 2 mm ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-59",
@@ -2419,7 +2477,8 @@
     ],
     "answer": 2,
     "explanationMm": "n အများဆုံး = d ÷ λ = 2 ÷ 0.6 = 3.33 ဖြစ်လို့ ကိန်းပြည့် 3 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-60",
@@ -2460,7 +2519,8 @@
     ],
     "answer": 0,
     "explanationMm": "sin θc = 1 ÷ 1.25 = 0.8 ဖြစ်ပါတယ် (θc ≈ 53°)။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-61",
@@ -2501,7 +2561,8 @@
     ],
     "answer": 3,
     "explanationMm": "P = 1 ÷ 0.5 = 2 dioptre ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-62",
@@ -2542,7 +2603,8 @@
     ],
     "answer": 1,
     "explanationMm": "M = 80 ÷ 4 = 20 ဆ ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-63",
@@ -2583,7 +2645,8 @@
     ],
     "answer": 1,
     "explanationMm": "F = Eq = 2000 × 3 × 10⁻⁶ = 0.006 N ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-64",
@@ -2624,7 +2687,8 @@
     ],
     "answer": 3,
     "explanationMm": "ΔE = qΔV = 0.5 × 20 = 10 J ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-65",
@@ -2665,7 +2729,8 @@
     ],
     "answer": 0,
     "explanationMm": "Q = CV = 10 × 10 = 100 μC ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-66",
@@ -2706,7 +2771,8 @@
     ],
     "answer": 2,
     "explanationMm": "1 ÷ C = ¼ + ¼ = ½၊ ထို့ကြောင့် C = 2 μF ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-67",
@@ -2747,7 +2813,8 @@
     ],
     "answer": 2,
     "explanationMm": "R က အလျားနှင့် အချိုးကျလို့ နှစ်ဆ ဖြစ်သွားပါတယ်။"
-   }
+   },
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-68",
@@ -2788,7 +2855,8 @@
     ],
     "answer": 0,
     "explanationMm": "ထွက်စုစုပေါင်း 7 A ဖြစ်ရလို့ ကျန်တစ်ခု 7 − 3 = 4 A ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-69",
@@ -2829,7 +2897,8 @@
     ],
     "answer": 3,
     "explanationMm": "terminal voltage = 9 − 2 × 0.5 = 8 V ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-70",
@@ -2870,7 +2939,8 @@
     ],
     "answer": 1,
     "explanationMm": "စုစုပေါင်း R = 2 Ω၊ P = V² ÷ R = 64 ÷ 2 = 32 W ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-71",
@@ -2911,7 +2981,8 @@
     ],
     "answer": 1,
     "explanationMm": "F = BIL = 0.2 × 5 × 0.5 = 0.5 N ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-72",
@@ -2952,7 +3023,8 @@
     ],
     "answer": 3,
     "explanationMm": "r ∝ v ဖြစ်လို့ speed နှစ်ဆဆိုလျှင် radius နှစ်ဆ ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-73",
@@ -2993,7 +3065,8 @@
     ],
     "answer": 0,
     "explanationMm": "emf = 200 × 0.005 ÷ 0.1 = 10 V ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-74",
@@ -3034,7 +3107,8 @@
     ],
     "answer": 2,
     "explanationMm": "ဆန့်ကျင်မှုမရှိလျှင် စွမ်းအင် အလကား ရနိုင်သောကြောင့် စွမ်းအင်ထိန်းသိမ်းမှုမှ ဆင်းသက်လာပါတယ်။"
-   }
+   },
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-75",
@@ -3075,7 +3149,8 @@
     ],
     "answer": 2,
     "explanationMm": "141 ÷ 1.414 ≈ 100 V ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-76",
@@ -3116,7 +3191,8 @@
     ],
     "answer": 0,
     "explanationMm": "240 ÷ 24 = 10 ဖြစ်လို့ အချိုး 10:1 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-77",
@@ -3157,7 +3233,8 @@
     ],
     "answer": 3,
     "explanationMm": "reverse bias တွင် current လုံးဝနီးပါး မစီးပါ။"
-   }
+   },
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-78",
@@ -3198,7 +3275,8 @@
     ],
     "answer": 1,
     "explanationMm": "V = 10 × 2 ÷ 5 = 4 V ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-79",
@@ -3239,7 +3317,8 @@
     ],
     "answer": 1,
     "explanationMm": "I_c = 50 × 0.2 = 10 mA ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-80",
@@ -3280,7 +3359,8 @@
     ],
     "answer": 3,
     "explanationMm": "OR gate က input တစ်ခုခု 1 ဖြစ်လျှင် output 1 ထုတ်ပါတယ်။"
-   }
+   },
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-81",
@@ -3321,7 +3401,8 @@
     ],
     "answer": 0,
     "explanationMm": "ΔU = Q + W = 300 + (−100) = 200 J ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-82",
@@ -3362,7 +3443,8 @@
     ],
     "answer": 2,
     "explanationMm": "area = ½ × 0.02 × 100000 = 1000 J ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-83",
@@ -3403,7 +3485,8 @@
     ],
     "answer": 2,
     "explanationMm": "အပူ မထွက်ဘဲ အလုပ်ထည့်သောကြောင့် internal energy တိုးပြီး အပူချိန် တက်လာပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-84",
@@ -3444,7 +3527,8 @@
     ],
     "answer": 0,
     "explanationMm": "27 + 273 = 300 K ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-85",
@@ -3485,7 +3569,8 @@
     ],
     "answer": 3,
     "explanationMm": "နှုန်းက အထူနှင့် ပြောင်းပြန် အချိုးကျလို့ တစ်ဝက် ဖြစ်သွားပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-86",
@@ -3526,7 +3611,8 @@
     ],
     "answer": 1,
     "explanationMm": "ΔS = 900 ÷ 300 = 3 J/K ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-87",
@@ -3567,7 +3653,8 @@
     ],
     "answer": 1,
     "explanationMm": "efficiency = 1 − 300 ÷ 400 = 0.25 = 25% ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-88",
@@ -3608,7 +3695,8 @@
     ],
     "answer": 3,
     "explanationMm": "Q_c = COP × W = 3 × 50 = 150 J ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-89",
@@ -3649,7 +3737,8 @@
     ],
     "answer": 0,
     "explanationMm": "λ = 1240 ÷ 2 = 620 nm ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "atom"
   },
   {
    "id": "g12-phy-lesson-90",
@@ -3690,7 +3779,8 @@
     ],
     "answer": 2,
     "explanationMm": "λ ∝ 1 ÷ p ဖြစ်လို့ momentum နှစ်ဆဆိုလျှင် wavelength တစ်ဝက် ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-91",
@@ -3731,7 +3821,8 @@
     ],
     "answer": 2,
     "explanationMm": "တည်နေရာနှင့် momentum ကို တစ်ပြိုင်နက် တိတိကျကျ မသိနိုင်ပါ။"
-   }
+   },
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-92",
@@ -3772,7 +3863,8 @@
     ],
     "answer": 0,
     "explanationMm": "0.02 × 931 = 18.62 MeV ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "atom"
   },
   {
    "id": "g12-phy-lesson-93",
@@ -3813,7 +3905,8 @@
     ],
     "answer": 3,
     "explanationMm": "နေအတွင်း hydrogen nucleus များ fusion ဖြစ်ပြီး စွမ်းအင် ထုတ်ပါတယ်။"
-   }
+   },
+   "diagram": "atom"
   },
   {
    "id": "g12-phy-lesson-94",
@@ -3854,7 +3947,8 @@
     ],
     "answer": 1,
     "explanationMm": "dose = 0.06 ÷ 3 = 0.02 Gy ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "atom"
   },
   {
    "id": "g12-phy-lesson-95",
@@ -3895,7 +3989,8 @@
     ],
     "answer": 1,
     "explanationMm": "γ = 1 ÷ √(1 − 0.36) = 1 ÷ 0.8 = 1.25 ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-96",
@@ -3936,7 +4031,8 @@
     ],
     "answer": 3,
     "explanationMm": "E = 0.001 × 9 × 10¹⁶ = 9 × 10¹³ J ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-97",
@@ -3977,7 +4073,8 @@
     ],
     "answer": 0,
     "explanationMm": "တောက်ပမှုက 1 ÷ d² ဖြစ်လို့ အကွာအဝေး နှစ်ဆဆိုလျှင် လေးပုံတစ်ပုံ ဖြစ်သွားပါတယ်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "g12-phy-lesson-98",
@@ -4018,7 +4115,8 @@
     ],
     "answer": 2,
     "explanationMm": "နေကဲ့သို့ အလယ်အလတ် mass ကြယ်များက red giant အဆင့်ပြီးလျှင် white dwarf ဖြစ်လာပါတယ်။"
-   }
+   },
+   "diagram": "timeline"
   },
   {
    "id": "g12-phy-lesson-99",
@@ -4059,7 +4157,8 @@
     ],
     "answer": 2,
     "explanationMm": "v = 70 × 50 = 3500 km/s ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-100",
@@ -4100,7 +4199,8 @@
     ],
     "answer": 0,
     "explanationMm": "CMB အပူချိန်က 2.7 K ခန့် ဖြစ်ပါတယ်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-101",
@@ -4141,7 +4241,8 @@
     "answer": 0,
     "explanationMm": "Moment = 30 × 0.40 = 12 N m ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "g12-phy-lesson-102",
@@ -4182,7 +4283,8 @@
     "answer": 1,
     "explanationMm": "x = (3.0×0 + 3.0×2.0) ÷ 6.0 = 1.0 m ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "g12-phy-lesson-103",
@@ -4223,7 +4325,8 @@
     "answer": 2,
     "explanationMm": "Drag နှင့် weight တူညီ၍ resultant force သုညဖြစ်သောကြောင့် acceleration = 0 m/s² ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-104",
@@ -4264,7 +4367,8 @@
     "answer": 3,
     "explanationMm": "Parallel တွင် k = 60 + 30 = 90 N/m ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-105",
@@ -4305,7 +4409,8 @@
     "answer": 0,
     "explanationMm": "Stress = 200 ÷ 0.0010 = 200,000 Pa = 200 kPa ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-106",
@@ -4346,7 +4451,8 @@
     "answer": 1,
     "explanationMm": "E = 0.5 × 0.50 × 4.0² = 4.0 J ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-107",
@@ -4387,7 +4493,8 @@
     "answer": 2,
     "explanationMm": "L = Iω မပြောင်းသောကြောင့် I တစ်ဝက်ဖြစ်လျှင် ω နှစ်ဆဖြစ်ရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-108",
@@ -4428,7 +4535,8 @@
     "answer": 3,
     "explanationMm": "Equilibrium တွင် resultant force = 0 N ဖြစ်သောကြောင့် linear acceleration မရှိပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-109",
@@ -4469,7 +4577,8 @@
     "answer": 0,
     "explanationMm": "T ∝ r^(3/2) ဖြစ်သောကြောင့် အချိုးမှာ 2^(3/2) = 2.83 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circle"
   },
   {
    "id": "g12-phy-lesson-110",
@@ -4510,7 +4619,8 @@
     "answer": 1,
     "explanationMm": "Infinity တွင် V = 0 ဟု သတ်မှတ်ထားပြီး ဂြိုဟ်အနီးသို့ ယူလာရာတွင် gravity က အလုပ်လုပ်ပေးသောကြောင့် V အနှုတ် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circle"
   },
   {
    "id": "g12-phy-lesson-111",
@@ -4551,7 +4661,8 @@
     "answer": 2,
     "explanationMm": "Normal reaction component များမှ tanθ = v²/(rg) ရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-112",
@@ -4592,7 +4703,8 @@
     "answer": 3,
     "explanationMm": "F = 6πηrv ဖြစ်သောကြောင့် drag သည် r နှင့် v နှစ်ခုလုံးနှင့် အချိုးကျသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-113",
@@ -4633,7 +4745,8 @@
     "answer": 0,
     "explanationMm": "Capillary rise သည် tube radius နှင့် ပြောင်းပြန် အချိုးကျသောကြောင့် tube ကျဉ်းလျှင် ပိုမြင့်စွာ တက်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-114",
@@ -4674,7 +4787,8 @@
     "answer": 1,
     "explanationMm": "Re = 10,000 သည် 4000 ထက် များစွာ ကြီးသောကြောင့် flow သည် turbulent ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-115",
@@ -4715,7 +4829,8 @@
     "answer": 2,
     "explanationMm": "T = 2π√(I/κ) ဖြစ်သောကြောင့် I တိုးလျှင် period တိုးလာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-116",
@@ -4756,7 +4871,8 @@
     "answer": 3,
     "explanationMm": "a ၏ dimension မှာ m/s²၊ t ၏ dimension မှာ s ဖြစ်သောကြောင့် at ၏ dimension မှာ m/s ဖြစ်ပြီး speed နှင့် ကိုက်ညီသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "g12-phy-lesson-117",
@@ -4797,7 +4913,8 @@
     "answer": 0,
     "explanationMm": "Apparent depth = 2.0 ÷ 1.33 = 1.5 m ခန့် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-118",
@@ -4838,7 +4955,8 @@
     "answer": 1,
     "explanationMm": "1/v = 1/20 − 1/60 = 2/60 ဖြစ်သောကြောင့် v = 30 cm ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-119",
@@ -4879,7 +4997,8 @@
     "answer": 2,
     "explanationMm": "Gamma ray များသည် spectrum တွင် frequency အမြင့်ဆုံးနှင့် wavelength အတိုဆုံး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-120",
@@ -4920,7 +5039,8 @@
     "answer": 3,
     "explanationMm": "Quarter-wave coating သည် ပြန်ဟပ်လှိုင်းများကို destructive interference ဖြစ်စေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-121",
@@ -4961,7 +5081,8 @@
     "answer": 0,
     "explanationMm": "Critical angle ထက် ကြီးသော ထောင့်ဖြင့် ထိသောအခါ အလင်းသည် fibre အတွင်းသို့ လုံးဝ ပြန်ဟပ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-122",
@@ -5002,7 +5123,8 @@
     "answer": 1,
     "explanationMm": "d = ct/2 = 1500 × 40×10⁻⁶ ÷ 2 = 0.030 m = 3.0 cm ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-123",
@@ -5043,7 +5165,8 @@
     "answer": 2,
     "explanationMm": "Field line သိပ်သည်းမှုသည် field strength ကို ပြသောကြောင့် line နီးကပ်သောနေရာတွင် field အားပြင်းသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-124",
@@ -5084,7 +5207,8 @@
     "answer": 3,
     "explanationMm": "Flux သည် E × A ဖြစ်သောကြောင့် unit မှာ (N/C) × m² = N m²/C ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-125",
@@ -5125,7 +5249,8 @@
     "answer": 0,
     "explanationMm": "Dielectric က field ကို အားနည်းစေသောကြောင့် တူညီသော voltage တွင် charge ပိုသိမ်းနိုင်ပြီး capacitance တိုးလာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-126",
@@ -5166,7 +5291,8 @@
     "answer": 1,
     "explanationMm": "τ = RC = 2000 × 500×10⁻⁶ = 1.0 s ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-127",
@@ -5207,7 +5333,8 @@
     "answer": 2,
     "explanationMm": "X_L = 2πfL ဖြစ်သောကြောင့် frequency တိုးလျှင် inductive reactance တိုးလာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-128",
@@ -5248,7 +5375,8 @@
     "answer": 3,
     "explanationMm": "Power factor မှာ voltage နှင့် current ကြား phase ထောင့်၏ cosine ဖြစ်ပြီး cosφ = R/Z ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-129",
@@ -5289,7 +5417,8 @@
     "answer": 0,
     "explanationMm": "X_L = X_C ဖြစ်သောအခါ reactance များ ပယ်ဖျက်သွားပြီး impedance မှာ R သာ ကျန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "atom"
   },
   {
    "id": "g12-phy-lesson-130",
@@ -5330,7 +5459,8 @@
     "answer": 1,
     "explanationMm": "Speed တိုးလျှင် back emf တိုးလာပြီး net voltage လျော့နည်းသောကြောင့် current လျော့နည်းသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-131",
@@ -5371,7 +5501,8 @@
     "answer": 2,
     "explanationMm": "Coil အပေါ် magnetic force က cone ကို တုန်ခါစေပြီး အသံ ထုတ်ပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-132",
@@ -5412,7 +5543,8 @@
     "answer": 3,
     "explanationMm": "V_H = BI/(nqt) ဖြစ်သောကြောင့် Hall voltage သည် B နှင့် တိုက်ရိုက် အချိုးကျသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-133",
@@ -5453,7 +5585,8 @@
     "answer": 0,
     "explanationMm": "Insulation ပါသော အပြားပါးများက eddy current လမ်းကြောင်းများကို ဖြတ်တောက်ပြီး ဆုံးရှုံးမှုကို လျော့ချသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-134",
@@ -5494,7 +5627,8 @@
     "answer": 1,
     "explanationMm": "Full-wave rectification တွင် cycle တစ်ခုလျှင် pulse နှစ်ခု ထွက်သောကြောင့် frequency မှာ 100 Hz ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-135",
@@ -5535,7 +5669,8 @@
     "answer": 2,
     "explanationMm": "Inverting amplifier gain မှာ −R_f/R_in ဖြစ်ပြီး အနှုတ်လက္ခဏာက phase ပြောင်းပြန်ဖြစ်သည်ကို ပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-136",
@@ -5576,7 +5711,8 @@
     "answer": 3,
     "explanationMm": "Level အရေအတွက်မှာ 2¹⁰ = 1024 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "g12-phy-lesson-137",
@@ -5617,7 +5753,8 @@
     "answer": 0,
     "explanationMm": "ΔL = 12×10⁻⁶ × 20 × 30 = 0.0072 m = 7.2 mm ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-138",
@@ -5658,7 +5795,8 @@
     "answer": 1,
     "explanationMm": "Q/t သည် d နှင့် ပြောင်းပြန် အချိုးကျသောကြောင့် အထူ နှစ်ဆဖြစ်လျှင် အပူကူးနှုန်း တစ်ဝက် ဖြစ်လာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-139",
@@ -5699,7 +5837,8 @@
     "answer": 2,
     "explanationMm": "Vacuum တွင် အမှုန်များ မရှိသောကြောင့် conduction နှင့် convection ဖြစ်ပေါ်နိုင်ခြင်း မရှိပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-140",
@@ -5740,7 +5879,8 @@
     "answer": 3,
     "explanationMm": "n = PV/(RT) = 2400 ÷ (8.31 × 300) = 0.96 mol ခန့် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-141",
@@ -5781,7 +5921,8 @@
     "answer": 0,
     "explanationMm": "Electron တစ်ခု ရရှိသော စွမ်းအင်မှာ e × 60,000 V = 60 keV ဖြစ်ပြီး photon စွမ်းအင်သည် ထိုထက် မကျော်လွန်နိုင်ပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "atom"
   },
   {
    "id": "g12-phy-lesson-142",
@@ -5822,7 +5963,8 @@
     "answer": 1,
     "explanationMm": "MRI သည် အားပြင်းသော magnetic field နှင့် radio frequency pulse များကို သုံး၍ proton များမှ အချက်ပြမှု ရယူသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-143",
@@ -5863,7 +6005,8 @@
     "answer": 2,
     "explanationMm": "Magnetic force က charged particle ကို စက်ဝိုင်းပုံ လမ်းကြောင်းဖြင့် ကွေးစေပြီး ကွေးမှု ဦးတည်ချက်က charge လက္ခဏာကို ပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-144",
@@ -5904,7 +6047,8 @@
     "answer": 3,
     "explanationMm": "Proton တွင် up quark နှစ်လုံးနှင့် down quark တစ်လုံး ပါဝင်ပြီး စုစုပေါင်း charge +1 e ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "atom"
   },
   {
    "id": "g12-phy-lesson-145",
@@ -5945,7 +6089,8 @@
     "answer": 0,
     "explanationMm": "Electromagnetic အပြန်အလှန် သက်ရောက်မှုကို photon များဖြင့် သယ်ဆောင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "atom"
   },
   {
    "id": "g12-phy-lesson-146",
@@ -5986,7 +6131,8 @@
     "answer": 1,
     "explanationMm": "Curve သည် iron-56 အနီးတွင် အမြင့်ဆုံး ဖြစ်သောကြောင့် ထို nucleus များသည် အတည်ငြိမ်ဆုံး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-147",
@@ -6027,7 +6173,8 @@
     "answer": 2,
     "explanationMm": "Half-life တစ်ခုစီတွင် တစ်ဝက် လျော့သောကြောင့် နှစ်ခုပြီးနောက် လေးပုံတစ်ပုံ ကျန်ရှိသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-148",
@@ -6068,7 +6215,8 @@
     "answer": 3,
     "explanationMm": "ဂြိုဟ်သည် ကြယ်၏ ရှေ့မှ ဖြတ်သန်းသောအခါ ကြယ်၏ တောက်ပမှု လျော့နည်းသွားသည်ကို တိုင်းတာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "g12-phy-lesson-149",
@@ -6109,7 +6257,8 @@
     "answer": 0,
     "explanationMm": "d = 1/p = 1 ÷ 0.050 = 20 parsec ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "g12-phy-lesson-150",
@@ -6150,7 +6299,8 @@
     "answer": 1,
     "explanationMm": "Wien နိယာမ λ_max = b/T အရ အပူချိန် မြင့်လေ peak wavelength တိုလေ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-151",
@@ -6191,7 +6341,8 @@
     "answer": 0,
     "explanationMm": "8.0 + 45×0.01 = 8.0 + 0.45 = 8.45 mm ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "g12-phy-lesson-152",
@@ -6232,7 +6383,8 @@
     "answer": 1,
     "explanationMm": "Random error သည် ဦးတည်ချက်အမျိုးမျိုးဖြင့် ပြောင်းလဲသောကြောင့် ပျမ်းမျှယူလျှင် သက်ရောက်မှု လျော့နည်းသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "g12-phy-lesson-153",
@@ -6273,7 +6425,8 @@
     "answer": 2,
     "explanationMm": "ဧရိယာသည် မြှောက်ခြင်းဖြစ်သောကြောင့် percentage uncertainty များ ပေါင်းရသည်: 4 + 1 = 5% ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "g12-phy-lesson-154",
@@ -6314,7 +6467,8 @@
     "answer": 3,
     "explanationMm": "စုစည်းနေခြင်းသည် precision မြင့်ပြီး အမှန်တန်ဖိုးမှ ဝေးနေခြင်းသည် accuracy နိမ့်ကြောင်း ပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "g12-phy-lesson-155",
@@ -6355,7 +6509,8 @@
     "answer": 0,
     "explanationMm": "1200 kg သည် 10³ = 1000 kg နှင့် အနီးဆုံးဖြစ်သောကြောင့် order of magnitude မှာ 10³ kg ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "g12-phy-lesson-156",
@@ -6396,7 +6551,8 @@
     "answer": 1,
     "explanationMm": "အသေးဆုံး အပိုင်းအခြားမှာ 1 mm ဖြစ်သောကြောင့် resolution မှာ 1 mm ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "g12-phy-lesson-157",
@@ -6437,7 +6593,8 @@
     "answer": 2,
     "explanationMm": "30 − 20 = 10 m/s ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-158",
@@ -6478,7 +6635,8 @@
     "answer": 3,
     "explanationMm": "Velocity × time = displacement ဖြစ်သောကြောင့် graph အောက်ရှိ ဧရိယာမှာ displacement ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-159",
@@ -6519,7 +6677,8 @@
     "answer": 0,
     "explanationMm": "Weight သည် ကမ္ဘာမြေက စာအုပ်ကို ဆွဲခြင်းဖြစ်ပြီး အတွဲမှာ စာအုပ်က ကမ္ဘာမြေကို ဆွဲခြင်းဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-160",
@@ -6560,7 +6719,8 @@
     "answer": 1,
     "explanationMm": "a = 50÷(4+6) = 50÷10 = 5 m/s² ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "g12-phy-lesson-161",
@@ -6601,7 +6761,8 @@
     "answer": 2,
     "explanationMm": "Momentum = 4 kg m/s၊ စုစုပေါင်း mass = 2 kg ဖြစ်သောကြောင့် v = 4÷2 = 2 m/s ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-162",
@@ -6642,7 +6803,8 @@
     "answer": 3,
     "explanationMm": "e = 3÷6 = 0.50 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-163",
@@ -6683,7 +6845,8 @@
     "answer": 0,
     "explanationMm": "Triangle ဧရိယာ = ½×0.20×40 = 4.0 J ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-164",
@@ -6724,7 +6887,8 @@
     "answer": 1,
     "explanationMm": "F = P÷v = 40,000÷20 = 2000 N ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-165",
@@ -6765,7 +6929,8 @@
     "answer": 2,
     "explanationMm": "ဆုံးရှုံးမှု = 8 − 6 = 2 J ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-166",
@@ -6806,7 +6971,8 @@
     "answer": 3,
     "explanationMm": "Working load = 60,000÷10 = 6000 N ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-167",
@@ -6847,7 +7013,8 @@
     "answer": 0,
     "explanationMm": "Torque = Iα = 0.50×8.0 = 4.0 N m ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "g12-phy-lesson-168",
@@ -6888,7 +7055,8 @@
     "answer": 1,
     "explanationMm": "Translational energy အပြင် rotational energy ပါ ရှိသောကြောင့် စုစုပေါင်း ပိုကြီးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-169",
@@ -6929,7 +7097,8 @@
     "answer": 2,
     "explanationMm": "Angular momentum သည် လည်ပတ် axis တလျှောက် ဦးတည်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-170",
@@ -6970,7 +7139,8 @@
     "answer": 3,
     "explanationMm": "Momentum = 2×6 = 12 kg m/s ဖြစ်သောကြောင့် v = 12÷3 = 4 m/s ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "g12-phy-lesson-171",
@@ -7011,7 +7181,8 @@
     "answer": 0,
     "explanationMm": "အောက်ဆုံးတွင် T = mg + mv²/r ဖြစ်သောကြောင့် tension အကြီးဆုံး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circle"
   },
   {
    "id": "g12-phy-lesson-172",
@@ -7052,7 +7223,8 @@
     "answer": 1,
     "explanationMm": "KE = +GMm/(2r)၊ total = −GMm/(2r) ဖြစ်သောကြောင့် ပမာဏတူပြီး အနှုတ် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circle"
   },
   {
    "id": "g12-phy-lesson-173",
@@ -7093,7 +7265,8 @@
     "answer": 2,
     "explanationMm": "စက်ဝိုင်းပတ်လမ်းနှစ်ခုကို ellipse ပတ်လမ်းဖြင့် ဆက်သွယ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-174",
@@ -7134,7 +7307,8 @@
     "answer": 3,
     "explanationMm": "Tidal force ∝ 1/r³ ဖြစ်သောကြောင့် အချိုးမှာ 1/8 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circle"
   },
   {
    "id": "g12-phy-lesson-175",
@@ -7175,7 +7349,8 @@
     "answer": 0,
     "explanationMm": "ဘက်ပေါင်းစုံမှ ဆွဲငင်မှုများ ဖျက်ဆီးသောကြောင့် ဗဟိုတွင် g = 0 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circle"
   },
   {
    "id": "g12-phy-lesson-176",
@@ -7216,7 +7391,8 @@
     "answer": 1,
     "explanationMm": "Mass ကြီးသော ကြယ်သည် centre of mass နှင့် ပိုနီးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circle"
   },
   {
    "id": "g12-phy-lesson-177",
@@ -7257,7 +7433,8 @@
     "answer": 2,
     "explanationMm": "ဦးတည်ချက် ပြောင်းရန် ဗဟိုသို့ centripetal force လိုအပ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-178",
@@ -7298,7 +7475,8 @@
     "answer": 3,
     "explanationMm": "M ∝ r³ ဖြစ်သောကြောင့် အချိုးမှာ 2³ = 8 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circle"
   },
   {
    "id": "g12-phy-lesson-179",
@@ -7339,7 +7517,8 @@
     "answer": 0,
     "explanationMm": "Δp = 1000×10×0.30 = 3000 Pa ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-180",
@@ -7380,7 +7559,8 @@
     "answer": 1,
     "explanationMm": "နစ်မြုပ်သော အပိုင်း = 800÷1000 = 0.80 = 80% ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-181",
@@ -7421,7 +7601,8 @@
     "answer": 2,
     "explanationMm": "v = √(2×10×0.80) = √16 = 4.0 m/s ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-182",
@@ -7462,7 +7643,8 @@
     "answer": 3,
     "explanationMm": "Continuity အရ speed တိုးပြီး Bernoulli အရ ဖိအား လျော့နည်းသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-183",
@@ -7503,7 +7685,8 @@
     "answer": 0,
     "explanationMm": "Drag ∝ v² ဖြစ်သောကြောင့် အချိုးမှာ 3² = 9 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-184",
@@ -7544,7 +7727,8 @@
     "answer": 1,
     "explanationMm": "5.5 km တိုင်း တစ်ဝက်ဖြစ်သောကြောင့် 11 km တွင် တစ်ဝက်၏ တစ်ဝက်ဖြစ်သော လေးပုံတစ်ပုံ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circle"
   },
   {
    "id": "g12-phy-lesson-185",
@@ -7585,7 +7769,8 @@
     "answer": 2,
     "explanationMm": "Output force = 50×20 = 1000 N ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-186",
@@ -7626,7 +7811,8 @@
     "answer": 3,
     "explanationMm": "(1÷4)×360° = 90° ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-187",
@@ -7667,7 +7853,8 @@
     "answer": 0,
     "explanationMm": "v_max = Aω = 0.20×10 = 2.0 m/s ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-188",
@@ -7708,7 +7895,8 @@
     "answer": 1,
     "explanationMm": "Period = 40÷20 = 2.0 s ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-189",
@@ -7749,7 +7937,8 @@
     "answer": 2,
     "explanationMm": "Critical damping သည် ကျော်လွန်ခြင်း မရှိဘဲ အမြန်ဆုံး ပြန်လာစေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-190",
@@ -7790,7 +7979,8 @@
     "answer": 3,
     "explanationMm": "Damping များလျှင် စွမ်းအင် ပိုမို ဆုံးရှုံးသောကြောင့် peak နိမ့်ပြီး ကျယ်လာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-191",
@@ -7831,7 +8021,8 @@
     "answer": 0,
     "explanationMm": "Normal mode ၏ အဓိပ္ပာယ်မှာ အပိုင်းအားလုံး တူညီသော frequency ဖြင့် တုန်ခါခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-192",
@@ -7872,7 +8063,8 @@
     "answer": 1,
     "explanationMm": "ဗဟိုတွင် speed အကြီးဆုံးဖြစ်သောကြောင့် KE အကြီးဆုံးနှင့် PE အနည်းဆုံး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-193",
@@ -7913,7 +8105,8 @@
     "answer": 2,
     "explanationMm": "Ray များသည် စွမ်းအင် သွားသော ဦးတည်ချက်ဖြစ်ပြီး wavefront နှင့် ထောင့်မှန် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-194",
@@ -7954,7 +8147,8 @@
     "answer": 3,
     "explanationMm": "sinθ_c = 1÷2.0 = 0.50 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "triangle"
   },
   {
    "id": "g12-phy-lesson-195",
@@ -7995,7 +8189,8 @@
     "answer": 0,
     "explanationMm": "ခရမ်းရောင်သည် wavelength အတိုဆုံးဖြစ်ပြီး အများဆုံး ကွေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-196",
@@ -8036,7 +8231,8 @@
     "answer": 1,
     "explanationMm": "Δy ∝ 1/d ဖြစ်သောကြောင့် d နှစ်ဆတိုးလျှင် Δy တစ်ဝက် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-197",
@@ -8077,7 +8273,8 @@
     "answer": 2,
     "explanationMm": "Phase ကွာခြားမှု မပြောင်းသော coherent ရင်းမြစ်များ လိုအပ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-198",
@@ -8118,7 +8315,8 @@
     "answer": 3,
     "explanationMm": "θ ∝ 1/D ဖြစ်သောကြောင့် D နှစ်ဆတိုးလျှင် θ တစ်ဝက် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-199",
@@ -8159,7 +8357,8 @@
     "answer": 0,
     "explanationMm": "tanθ_B = 1.0 ဖြစ်သောကြောင့် θ_B = 45° ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-200",
@@ -8200,7 +8399,8 @@
     "answer": 1,
     "explanationMm": "Beat frequency = 260 − 256 = 4 Hz ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-201",
@@ -8241,7 +8441,8 @@
     "answer": 2,
     "explanationMm": "တတိယ harmonic = 3×150 = 450 Hz ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-202",
@@ -8282,7 +8483,8 @@
     "answer": 3,
     "explanationMm": "I ∝ 1/r² ဖြစ်သောကြောင့် အချိုးမှာ 1÷16 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-203",
@@ -8323,7 +8525,8 @@
     "answer": 0,
     "explanationMm": "စုစုပေါင်း power = 4 + (−1) = +3 D ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-204",
@@ -8364,7 +8567,8 @@
     "answer": 1,
     "explanationMm": "ပုံရိပ်ကို retina ပေါ်သို့ နောက်ဆုတ်ရန် diverging lens လိုအပ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-205",
@@ -8405,7 +8609,8 @@
     "answer": 2,
     "explanationMm": "20 + 273 = 293 K ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "g12-phy-lesson-206",
@@ -8446,7 +8651,8 @@
     "answer": 3,
     "explanationMm": "Thermal equilibrium တွင် အပူချိန် တူညီသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-207",
@@ -8487,7 +8693,8 @@
     "answer": 0,
     "explanationMm": "Ideal gas internal energy သည် အပူချိန်ပေါ်တွင်သာ မူတည်သောကြောင့် မပြောင်းပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-208",
@@ -8528,7 +8735,8 @@
     "answer": 1,
     "explanationMm": "Cp = Cv + R = 20 + 8.3 = 28.3 J/mol K ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-209",
@@ -8569,7 +8777,8 @@
     "answer": 2,
     "explanationMm": "အလုပ် ထည့်သွင်းပြီး အပူ မထွက်သောကြောင့် internal energy နှင့် အပူချိန် တိုးလာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-210",
@@ -8610,7 +8819,8 @@
     "answer": 3,
     "explanationMm": "အလုပ်နှင့် အပူကူးဆက်မှု မရှိသောကြောင့် internal energy နှင့် အပူချိန် မပြောင်းပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-211",
@@ -8651,7 +8861,8 @@
     "answer": 0,
     "explanationMm": "အပူ = mL = 2.0×334 = 668 kJ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-212",
@@ -8692,7 +8903,8 @@
     "answer": 1,
     "explanationMm": "Blackbody အတွက် emissivity e = 1 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-213",
@@ -8733,7 +8945,8 @@
     "answer": 2,
     "explanationMm": "COP = 600÷200 = 3.0 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-214",
@@ -8774,7 +8987,8 @@
     "answer": 3,
     "explanationMm": "F ∝ 1/r² ဖြစ်သောကြောင့် အချိုးမှာ 1/4 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-215",
@@ -8815,7 +9029,8 @@
     "answer": 0,
     "explanationMm": "Potential မပြောင်းသောကြောင့် အလုပ် သုည ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-216",
@@ -8856,7 +9071,8 @@
     "answer": 1,
     "explanationMm": "E = V÷d = 50÷0.010 = 5000 V/m ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-217",
@@ -8897,7 +9113,8 @@
     "answer": 2,
     "explanationMm": "Electron အတွက် စွမ်းအင် eV တန်ဖိုးသည် voltage တန်ဖိုးနှင့် တူညီသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-218",
@@ -8938,7 +9155,8 @@
     "answer": 3,
     "explanationMm": "u ∝ E² ဖြစ်သောကြောင့် အချိုးမှာ 4 ဆ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-219",
@@ -8979,7 +9197,8 @@
     "answer": 0,
     "explanationMm": "Capacitance သည် dielectric constant နှင့် အချိုးကျသောကြောင့် 5 ဆ တိုးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-220",
@@ -9020,7 +9239,8 @@
     "answer": 1,
     "explanationMm": "တူညီသော charge များ တွန်းကန်သောကြောင့် electric field သည် repulsive ဖြစ်နိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "g12-phy-lesson-221",
@@ -9061,7 +9281,8 @@
     "answer": 2,
     "explanationMm": "E = 60÷0.30 = 200 V/m ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-222",
@@ -9102,7 +9323,8 @@
     "answer": 3,
     "explanationMm": "J = I÷A = 4÷(2×10⁻⁶) = 2×10⁶ A/m² ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-223",
@@ -9143,7 +9365,8 @@
     "answer": 0,
     "explanationMm": "Superconducting အခြေအနေတွင် resistance သုည ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-224",
@@ -9184,7 +9407,8 @@
     "answer": 1,
     "explanationMm": "R₄ = R₃×R₂÷R₁ = 30×20÷10 = 60 Ω ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-225",
@@ -9225,7 +9449,8 @@
     "answer": 2,
     "explanationMm": "Shunt ဟု ခေါ်သော resistance နည်းသော resistor ကို parallel ချိတ်ရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-226",
@@ -9266,7 +9491,8 @@
     "answer": 3,
     "explanationMm": "Φ = BA = 2.0×0.030 = 0.060 Wb ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-227",
@@ -9307,7 +9533,8 @@
     "answer": 0,
     "explanationMm": "ε₀ ∝ ω ဖြစ်ပြီး frequency လည်း ω နှင့် အချိုးကျသောကြောင့် နှစ်ခုလုံး နှစ်ဆတိုးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-228",
@@ -9348,7 +9575,8 @@
     "answer": 1,
     "explanationMm": "E = 0.5×0.40×25 = 5.0 J ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-229",
@@ -9389,7 +9617,8 @@
     "answer": 2,
     "explanationMm": "ဆုံးရှုံးမှု ∝ I² ဖြစ်သောကြောင့် current တစ်ဝက်ဖြစ်လျှင် ဆုံးရှုံးမှု လေးပုံတစ်ပုံ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-230",
@@ -9430,7 +9659,8 @@
     "answer": 3,
     "explanationMm": "r ∝ 1/B ဖြစ်သောကြောင့် B နှစ်ဆတိုးလျှင် r တစ်ဝက် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-231",
@@ -9471,7 +9701,8 @@
     "answer": 0,
     "explanationMm": "v = E÷B = 3000÷0.010 = 3.0×10⁵ m/s ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-232",
@@ -9512,7 +9743,8 @@
     "answer": 1,
     "explanationMm": "f = BQ/(2πm) ဖြစ်သောကြောင့် B၊ Q နှင့် m အပေါ် မူတည်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "wave"
   },
   {
    "id": "g12-phy-lesson-233",
@@ -9553,7 +9785,8 @@
     "answer": 2,
     "explanationMm": "R = (9−3)÷0.020 = 300 Ω ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-234",
@@ -9594,7 +9827,8 @@
     "answer": 3,
     "explanationMm": "Reverse breakdown တွင် voltage တည်ငြိမ်သောကြောင့် regulation အတွက် သုံးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-235",
@@ -9635,7 +9869,8 @@
     "answer": 0,
     "explanationMm": "အလင်းရောင် တိုးလျှင် charge သယ်ဆောင်သူများ တိုးလာပြီး resistance လျော့နည်းသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-236",
@@ -9676,7 +9911,8 @@
     "answer": 1,
     "explanationMm": "အတန်းအရေအတွက် = 2⁴ = 16 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-237",
@@ -9717,7 +9953,8 @@
     "answer": 2,
     "explanationMm": "Byte တစ်ခုတွင် bit 8 ခု ပါဝင်သောကြောင့် flip-flop 8 ခု လိုအပ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-238",
@@ -9758,7 +9995,8 @@
     "answer": 3,
     "explanationMm": "Threshold နှစ်ခုကြား hysteresis က noise ကြောင့် ထပ်ခါပြောင်းလဲမှုကို ကာကွယ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-239",
@@ -9799,7 +10037,8 @@
     "answer": 0,
     "explanationMm": "KE_max = 6 − 4 = 2 eV ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circuit"
   },
   {
    "id": "g12-phy-lesson-240",
@@ -9840,7 +10079,8 @@
     "answer": 1,
     "explanationMm": "Photon စွမ်းအင် ဆုံးရှုံးသောကြောင့် wavelength ရှည်လာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "atom"
   },
   {
    "id": "g12-phy-lesson-241",
@@ -9881,7 +10121,8 @@
     "answer": 2,
     "explanationMm": "Momentum တိုးလာသောကြောင့် λ = h/p အရ wavelength တိုလာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "atom"
   },
   {
    "id": "g12-phy-lesson-242",
@@ -9922,7 +10163,8 @@
     "answer": 3,
     "explanationMm": "E = −13.6÷16 = −0.85 eV ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "atom"
   },
   {
    "id": "g12-phy-lesson-243",
@@ -9963,7 +10205,8 @@
     "answer": 0,
     "explanationMm": "Daughter ထုတ်လုပ်နှုန်းနှင့် decay နှုန်း တူညီသောအခါ activity များ တူညီလာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "atom"
   },
   {
    "id": "g12-phy-lesson-244",
@@ -10004,7 +10247,8 @@
     "answer": 1,
     "explanationMm": "R ∝ A^(1/3) ဖြစ်သောကြောင့် အချိုးမှာ 8^(1/3) = 2 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "atom"
   },
   {
    "id": "g12-phy-lesson-245",
@@ -10045,7 +10289,8 @@
     "answer": 2,
     "explanationMm": "အမှုန်နှစ်ခု rest energy ပေါင်းလဒ် = 2×0.511 = 1.022 MeV ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "atom"
   },
   {
    "id": "g12-phy-lesson-246",
@@ -10086,7 +10331,8 @@
     "answer": 3,
     "explanationMm": "γ = 1÷√(1−0.64) = 1÷0.60 ≈ 1.67 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-247",
@@ -10127,7 +10373,8 @@
     "answer": 0,
     "explanationMm": "Magnitude ကွာခြားမှု 5 ဖြစ်သောကြောင့် တောက်ပမှု အချိုး 100 ဆ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "g12-phy-lesson-248",
@@ -10168,7 +10415,8 @@
     "answer": 1,
     "explanationMm": "Period–luminosity ဆက်စပ်မှုကြောင့် အကွာအဝေး တိုင်းနိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-phy-lesson-249",
@@ -10209,7 +10457,8 @@
     "answer": 2,
     "explanationMm": "အစွန်းတွင် speed မလျော့ခြင်းမှာ မြင်မရသော mass ရှိကြောင်း ပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-phy-lesson-250",
@@ -10250,7 +10499,8 @@
     "answer": 3,
     "explanationMm": "နေကဲ့သို့ mass နည်းသော ကြယ်သည် planetary nebula ပြီးနောက် white dwarf ကျန်ရှိသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   }
  ]
 }
