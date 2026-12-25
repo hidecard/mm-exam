@@ -43,7 +43,17 @@
     "explanationMm": "သမ္မတ၏ veto သည် Congress ၏ အာဏာကို ထိန်းညှိသော နည်းလမ်းတစ်ခု ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အစိုးရဌာနသုံးရပ်နှင့် အပြန်အလှန် ထိန်းညှိမှု",
+    "titleEn": "Three Branches and Checks and Balances",
+    "labels": [
+     "ဌာနသုံးရပ်၏ အလုပ်များ",
+     "အပြန်အလှန် ထိန်းညှိမှု (checks an…",
+     "ဖက်ဒရယ်စနစ်",
+     "ဥပဒေပြုက ဥပဒေလုပ်၊ အုပ်ချုပ်ရေးက အကောင်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-02",
@@ -86,7 +96,17 @@
     "explanationMm": "ဆယ့်ကိုးခုမြောက် ပြင်ဆင်ချက်က အမျိုးသမီးများ မဲပေးခွင့် ပေးခဲ့သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အခွင့်အရေးများနှင့် ဖွဲ့စည်းပုံ ပြင်ဆင်ချက်များ",
+    "titleEn": "Rights and Constitutional Amendments",
+    "labels": [
+     "Bill of Rights ဆိုသည်မှာ",
+     "မဲပေးခွင့် ကျယ်ပြန့်လာပုံ",
+     "တရားမျှတသော လုပ်ထုံးလုပ်နည်း (due…",
+     "ပထမပြင်ဆင်ချက်သည် စကားပြော၊ ကိုးကွယ်မှု…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-03",
@@ -129,7 +149,17 @@
     "explanationMm": "1776 လွတ်လပ်ရေးကြေညာခြင်းသည် အစောဆုံး ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "အမေရိကန်သမိုင်း အရေးပါသော အလှည့်အပြောင်းများ",
+    "titleEn": "Turning Points in United States History",
+    "labels": [
+     "လွတ်လပ်ရေးနှင့် ဖွဲ့စည်းပုံ",
+     "ပြည်တွင်းစစ် (1861–1865)",
+     "စက်မှုနှင့် မြို့ကြီးများ ကြီးထွာ…",
+     "1776 လွတ်လပ်ရေး၊ 1787 ဖွဲ့စည်းပုံ၊ 1803…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-04",
@@ -172,7 +202,17 @@
     "explanationMm": "New Deal သည် အလုပ်အကိုင်ဖန်တီးရန်နှင့် စီးပွားပြန်လည်ထူထောင်ရန် ရည်ရွယ်ခဲ့သည်။"
    },
    "free": true,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "စီးပွားပျက်ကပ်၊ ကမ္ဘာစစ်နှင့် နိုင်ငံသားအခွင့်အရေး လှုပ်ရှာ…",
+    "titleEn": "Depression, World War and Civil Rights",
+    "labels": [
+     "မဟာစီးပွားပျက်ကပ် (Great Depressi…",
+     "ဒုတိယကမ္ဘာစစ်နှင့် ပြည်တွင်းအခြေအ…",
+     "နိုင်ငံသားအခွင့်အရေး လှုပ်ရှားမှု",
+     "1929 နောက်ပိုင်း စီးပွားပျက်ကပ်တွင် New…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-05",
@@ -215,7 +255,16 @@
     "explanationMm": "ဝယ်လိုအား တိုးပြီး ရောင်းလိုအား မပြောင်းလျှင် ဈေးနှုန်း တက်တတ်သည်။"
    },
    "free": true,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ရောင်းလိုအားနှင့် ဝယ်လိုအား",
+    "titleEn": "Supply, Demand and Price",
+    "labels": [
+     "Supply, Demand and Price",
+     "ဝယ်လိုအား (demand)",
+     "ရောင်းလိုအား (supply)"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-06",
@@ -258,7 +307,17 @@
     "explanationMm": "300×4÷100=12 dollars ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ငွေ၊ စုဆောင်းမှုနှင့် အတိုး",
+    "titleEn": "Money, Saving and Interest",
+    "labels": [
+     "ဘတ်ဂျက်နှင့် ရွေးချယ်မှု",
+     "စုဆောင်းမှုနှင့် အတိုး",
+     "ငွေကြေးဖောင်းပွမှုနှင့် အလုပ်လက်မ…",
+     "ဘတ်ဂျက်သည် ဝင်ငွေနှင့် အသုံးစရိတ် အစီအစ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-07",
@@ -301,7 +360,14 @@
     "explanationMm": "Legend သည် မြေပုံသင်္ကေတများ၏ အဓိပ္ပာယ်ကို ရှင်းပြသည်။"
    },
    "free": true,
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "မြေပုံအတတ်ပညာနှင့် တည်နေရာ",
+    "titleEn": "Map Skills and Location",
+    "labels": [
+     "Map Skills and Location"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-08",
@@ -344,7 +410,23 @@
     "explanationMm": "အလုပ်အကိုင်ပိုများခြင်းသည် မြို့သို့ ဆွဲဆောင်သော pull factor ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ရာသီဥတု၊ မြေမျက်နှာသွင်ပြင်နှင့် ရွှေ့ပြောင်းနေထိုင်မှု",
+    "titleEn": "Climate, Landforms and Migration",
+    "labels": [
+     "ရာသီဥတုနှင့် မိုးလေဝသ",
+     "မြစ်များ၊ မြစ်ဝကျွန်းပေါ်နှင့် ကမ…",
+     "ရွှေ့ပြောင်းနေထိုင်မှု အကြောင်းရင…",
+     "Climate, Landforms and…"
+    ],
+    "values": [
+     63,
+     60,
+     76,
+     83
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-09",
@@ -386,7 +468,17 @@
     "explanationMm": "အာဏာသည် ပြည်သူထံမှ လာသည်ဟူသော အယူအဆကို ပြသည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဖွဲ့စည်းပုံ၏ ဖွဲ့စည်းပုံနှင့် နိဒါန်း",
+    "titleEn": "Structure and Preamble of the Constitution",
+    "labels": [
+     "နိဒါန်း (Preamble) ၏ ရည်ရွယ်ချက်မ…",
+     "အပိုဒ် ခုနစ်ပိုဒ် (Articles I–VII)",
+     "အဖြစ်များသော အမှား — နိဒါန်းနှင့်…",
+     "နိဒါန်းသည် ရည်ရွယ်ချက်ခြောက်ခုကို ဖော်ပ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-10",
@@ -428,7 +520,17 @@
     "explanationMm": "အစိုးရက သတင်းစာကို ပိတ်ခြင်းသည် သတင်းစာလွတ်လပ်ခွင့်ကို တိုက်ရိုက် ထိခိုက်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ပထမပြင်ဆင်ချက် — စကား၊ သတင်းစာနှင့် ကိုးကွယ်မှု",
+    "titleEn": "First Amendment Freedoms",
+    "labels": [
+     "ကာကွယ်ထားသော လွတ်လပ်ခွင့်ငါးခု",
+     "ကန့်သတ်ချက်များ မည်သို့ ဆုံးဖြတ်သ…",
+     "အဖြစ်များသော အမှား — ပုဂ္ဂလိကကုမ္…",
+     "လွတ်လပ်ခွင့်ငါးခု — ကိုးကွယ်မှု၊ စကား၊…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-11",
@@ -470,7 +572,17 @@
     "explanationMm": "ဝရမ်းမရှိ အိမ်ရှာခြင်းသည် စတုတ္ထပြင်ဆင်ချက်နှင့် သက်ဆိုင်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဒုတိယမှ စတုတ္ထပြင်ဆင်ချက် — လက်နက်၊ အိမ်နှင့် ရှာဖွေမှု",
+    "titleEn": "Second to Fourth Amendments",
+    "labels": [
+     "လက်နက်နှင့် စစ်သား တည်းခိုမှု",
+     "ရှာဖွေမှုနှင့် ဖမ်းဆီးမှု (search…",
+     "စာမေးပွဲတွင် အသုံးချခြင်း",
+     "ဒုတိယ — လက်နက်၊ တတိယ — စစ်သားတည်းခိုမှု…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-12",
@@ -512,7 +624,17 @@
     "explanationMm": "ဆဋ္ဌမပြင်ဆင်ချက်သည် ရှေ့နေအကူအညီ ရခွင့်ကို အာမခံသည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရာဇဝတ်မှုဆိုင်ရာ အခွင့်အရေးများ (ပဉ္စမမှ အဋ္ဌမ)",
+    "titleEn": "Rights of the Accused",
+    "labels": [
+     "မိမိကိုယ်ကို စွပ်စွဲရန် ငြင်းခွင့်",
+     "မြန်ဆန်သော တရားစီရင်မှုနှင့် ရှေ့…",
+     "အာမခံနှင့် ပြစ်ဒဏ်",
+     "ပဉ္စမ — ဆိတ်ဆိတ်နေခွင့်နှင့် double jeo…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-13",
@@ -554,7 +676,17 @@
     "explanationMm": "ဆယ့်သုံးခုမြောက် ပြင်ဆင်ချက်က ကျွန်စနစ်ကို ဖျက်သိမ်းခဲ့သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ပြန်လည်တည်ဆောက်ရေးကာလ ပြင်ဆင်ချက်များ (13–15)",
+    "titleEn": "Reconstruction Amendments",
+    "labels": [
+     "ကျွန်စနစ် ဖျက်သိမ်းခြင်းနှင့် နို…",
+     "မဲပေးခွင့် ကာကွယ်ချက်",
+     "အစဉ်လိုက် မှတ်သားနည်း",
+     "13 က ကျွန်စနစ် ဖျက်သိမ်းသည်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-14",
@@ -596,7 +728,17 @@
     "explanationMm": "နှစ်ဆယ့်နှစ်ခုမြောက် ပြင်ဆင်ချက်က သက်တမ်းနှစ်ကြိမ် ကန့်သတ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နောက်ပိုင်း ပြင်ဆင်ချက်များ (16–27)",
+    "titleEn": "Later Amendments",
+    "labels": [
+     "အခွန်နှင့် အထက်လွှတ်တော် ရွေးကောက…",
+     "အရက်ပိတ်ပင်မှုနှင့် ပြန်ရုပ်သိမ်း…",
+     "သမ္မတသက်တမ်းနှင့် မဲပေးအသက်",
+     "16 — ဝင်ငွေခွန်၊ 17 — Senate တိုက်ရိုက်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-15",
@@ -638,7 +780,17 @@
     "explanationMm": "လေးပုံသုံးပုံမှာ ပြည်နယ် 38 ခု ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဖွဲ့စည်းပုံ ပြင်ဆင်နည်း (Article V)",
+    "titleEn": "How Amendments Are Made",
+    "labels": [
+     "အဆိုပြုခြင်းနှင့် အတည်ပြုခြင်း အဆ…",
+     "အခြားနည်းလမ်း",
+     "အဖြစ်များသော အမှား",
+     "အဆိုပြုရန် Congress တွင် သုံးပုံနှစ်ပုံ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-16",
@@ -680,7 +832,20 @@
     "explanationMm": "အခွန်ကောက်ခြင်းသည် ပူးတွဲအာဏာ ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ဖက်ဒရယ်စနစ် — အာဏာအမျိုးအစားများ",
+    "titleEn": "Types of Powers in Federalism",
+    "labels": [
+     "x",
+     "y",
+     "Types of Powers in Federali…",
+     "ဖော်ပြထားသော အာဏာများ (enumerated…"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-17",
@@ -722,7 +887,17 @@
     "explanationMm": "Supremacy Clause အရ ဖက်ဒရယ်ဥပဒေက အနိုင်ရသည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အမြင့်ဆုံးဥပဒေ စည်းမျဉ်း (Supremacy Clause)",
+    "titleEn": "Supremacy Clause and Conflicts",
+    "labels": [
+     "ပဋိပက္ခဖြစ်လျှင် ဖက်ဒရယ်ဥပဒေ အနို…",
+     "Nullification အယူအဆ",
+     "စာမေးပွဲ ခွဲခြားနည်း",
+     "ဖွဲ့စည်းပုံနှင့် ဖက်ဒရယ်ဥပဒေများသည် အမြ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-18",
@@ -764,7 +939,16 @@
     "explanationMm": "ပြည်နယ်တိုင်းမှ Senate အမတ်နှစ်ဦးစီ ရှိသည်။"
    },
    "free": true,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "Congress — လွှတ်တော်နှစ်ရပ် ကွာခြားချက်",
+    "titleEn": "House and Senate Compared",
+    "labels": [
+     "House",
+     "Senate Compared",
+     "ကိုယ်စားပြုမှု ကွာခြားချက်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-19",
@@ -806,7 +990,17 @@
     "explanationMm": "နှစ်ရပ်စလုံးက တူညီသော စာသားကို အတည်ပြုရမည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဥပဒေကြမ်း ဥပဒေဖြစ်လာပုံ",
+    "titleEn": "How a Bill Becomes Law",
+    "labels": [
+     "ကော်မတီအဆင့်",
+     "နှစ်ရပ်စလုံး အတည်ပြုရခြင်း",
+     "သမ္မတ လက်မှတ် သို့မဟုတ် veto",
+     "ကော်မတီသည် ဥပဒေကြမ်းကို စစ်ဆေး၊ ပြင်ဆင်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-20",
@@ -848,7 +1042,20 @@
     "explanationMm": "စစ်ကြေညာခွင့်သည် Congress ၏ အာဏာ ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "သမ္မတ၏ အာဏာများ",
+    "titleEn": "Powers of the President",
+    "labels": [
+     "x",
+     "y",
+     "Powers of the President",
+     "အမှုဆောင်နှင့် စစ်ဦးစီးချုပ်"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-21",
@@ -890,7 +1097,17 @@
     "explanationMm": "တရားရုံးသည် ဖွဲ့စည်းပုံနှင့် မညီသော ဥပဒေကို ပယ်ဖျက်နိုင်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "တရားရုံးများနှင့် Judicial Review",
+    "titleEn": "Courts and Judicial Review",
+    "labels": [
+     "ဖက်ဒရယ်တရားရုံး အဆင့်များ",
+     "Judicial review ဆိုသည်မှာ",
+     "စံထုံးဟောင်း (precedent)",
+     "District → appeals → Supreme Court အဆင့…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-22",
@@ -932,7 +1149,17 @@
     "explanationMm": "538 ၏ ထက်ဝက်ကျော်မှာ 270 ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရွေးကောက်ပွဲကောလိပ် (Electoral College)",
+    "titleEn": "The Electoral College",
+    "labels": [
+     "မဲပေးပုံ အဆင့်ဆင့်",
+     "အနိုင်ရသူအားလုံးယူ စနစ်",
+     "ဝေဖန်မှုနှင့် ထောက်ခံမှု",
+     "Electors စုစုပေါင်း 538၊ အနိုင်ရရန် 270…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-23",
@@ -974,7 +1201,17 @@
     "explanationMm": "သမ္မတရွေးကောက်ပွဲတွင် မဲပေးသူ အများဆုံး ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မဲပေးခြင်း — မှတ်ပုံတင်မှု၊ ပါဝင်မှုနှင့် အတားအဆီးများ",
+    "titleEn": "Voting and Turnout",
+    "labels": [
+     "မဲပေးရန် အရည်အချင်း",
+     "ပါဝင်မှုနှုန်း (turnout) ကို သက်ရ…",
+     "အတားအဆီးများနှင့် ဖြေရှင်းနည်းများ",
+     "မဲပေးအသက် 18 နှစ်ဖြစ်ပြီး စည်းမျဉ်းများ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-24",
@@ -1016,7 +1253,17 @@
     "explanationMm": "Platform သည် ပါတီ၏ မူဝါဒရပ်တည်ချက်များ ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နိုင်ငံရေးပါတီများ၏ အခန်းကဏ္ဍ",
+    "titleEn": "Role of Political Parties",
+    "labels": [
+     "ပါတီများ ဘာလုပ်သနည်း",
+     "ပါတီနှစ်ခုစနစ်",
+     "ပါတီခွဲခြားမှုနှင့် ပူးပေါင်းမှု",
+     "ပါတီများသည် ကိုယ်စားလှယ်လောင်း ရွေးချယ်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-25",
@@ -1058,7 +1305,17 @@
     "explanationMm": "Primary သည် ပါတီ၏ ကိုယ်စားလှယ်လောင်းကို ရွေးချယ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကနဦးရွေးကောက်ပွဲ၊ မဲဆွယ်ငွေနှင့် အကျိုးစီးပွားအုပ်စုများ",
+    "titleEn": "Primaries, Campaigns and Interest Groups",
+    "labels": [
+     "Primary နှင့် အထွေထွေရွေးကောက်ပွဲ",
+     "မဲဆွယ်ရန်ပုံငွေ",
+     "အကျိုးစီးပွားအုပ်စုများနှင့် lobb…",
+     "Primary က ပါတီအတွင်း ကိုယ်စားလှယ်လောင်း…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-26",
@@ -1100,7 +1357,16 @@
     "explanationMm": "လူမျိုးအရ မတန်းတူ ဆက်ဆံခြင်းသည် civil rights ပြဿနာ ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "နိုင်ငံသားလွတ်လပ်ခွင့်နှင့် နိုင်ငံသားအခွင့်အရေး ကွာခြားချက်",
+    "titleEn": "Civil Liberties vs Civil Rights",
+    "labels": [
+     "Civil Liberties",
+     "Civil Rights",
+     "Civil liberties ဆိုသည်မှာ"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-27",
@@ -1142,7 +1408,17 @@
     "explanationMm": "ဂျူရီတာဝန် ထမ်းဆောင်ခြင်းသည် နိုင်ငံသားတာဝန် ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နိုင်ငံသားဖြစ်မှု၊ နိုင်ငံသားအဖြစ် ခံယူမှုနှင့် တာဝန်များ",
+    "titleEn": "Citizenship and Responsibilities",
+    "labels": [
+     "နိုင်ငံသားဖြစ်လာပုံ",
+     "အခွင့်အရေးနှင့် တာဝန်",
+     "နိုင်ငံသားမဟုတ်သူများ",
+     "မွေးဖွားခြင်းနှင့် naturalization ဖြင့်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-28",
@@ -1184,7 +1460,17 @@
     "explanationMm": "Initiative ဖြင့် ပြည်သူများက ဥပဒေကို တိုက်ရိုက် အဆိုပြုနိုင်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ပြည်နယ်နှင့် ဒေသခံအစိုးရ",
+    "titleEn": "State and Local Government",
+    "labels": [
+     "ပြည်နယ်အစိုးရ ဖွဲ့စည်းပုံ",
+     "မြို့နှင့် ခရိုင်အစိုးရ",
+     "တိုက်ရိုက်ဒီမိုကရေစီ နည်းလမ်းများ",
+     "Governor သည် ပြည်နယ်အုပ်ချုပ်ရေးကို ဦးဆ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-29",
@@ -1226,7 +1512,17 @@
     "explanationMm": "Senate က စစ်ဆေးစီရင်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Impeachment နှင့် ကြီးကြပ်မှု",
+    "titleEn": "Impeachment and Oversight",
+    "labels": [
+     "Impeachment လုပ်ငန်းစဉ်",
+     "Congress ၏ ကြီးကြပ်မှု",
+     "အဖြစ်များသော အမှား",
+     "House က စွပ်စွဲ၊ Senate က စီရင်သည်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-30",
@@ -1268,7 +1564,17 @@
     "explanationMm": "'အကောင်းဆုံး' ဆိုသည်မှာ တန်ဖိုးဆုံးဖြတ်ချက် ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မီဒီယာ၊ ဝါဒဖြန့်ချိမှုနှင့် အချက်အလက် စစ်ဆေးခြင်း",
+    "titleEn": "Media, Propaganda and Bias",
+    "labels": [
+     "မီဒီယာ၏ စောင့်ကြည့်အခန်းကဏ္ဍ",
+     "ဝါဒဖြန့်ချိမှု နည်းလမ်းများ",
+     "အရင်းအမြစ် စစ်ဆေးနည်း",
+     "မီဒီယာသည် အစိုးရကို စောင့်ကြည့်သည်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-31",
@@ -1310,7 +1616,17 @@
     "explanationMm": "1863 စစ်သားစာသည် မူရင်းမှတ်တမ်း ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နိုင်ငံရေးအရင်းအမြစ်များ ဖတ်ရှုခြင်း",
+    "titleEn": "Reading Primary Sources in Civics",
+    "labels": [
+     "Primary source ဆိုသည်မှာ",
+     "စာသားကို ခွဲခြမ်းစိတ်ဖြာနည်း",
+     "အဖြစ်များသော ထောင်ချောက်",
+     "Primary source သည် မူရင်းမှတ်တမ်း ဖြစ်သ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-32",
@@ -1352,7 +1668,17 @@
     "explanationMm": "အုပ်ချုပ်ရေးဌာနများက ဥပဒေကို အကောင်အထည်ဖော်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အများပြည်သူမူဝါဒ လုပ်ငန်းစဉ်",
+    "titleEn": "Public Policy Process",
+    "labels": [
+     "ပြဿနာ သတ်မှတ်ခြင်းနှင့် အစီအစဉ်",
+     "ချမှတ်ခြင်းနှင့် အကောင်အထည်ဖော်ခြ…",
+     "အကဲဖြတ်ခြင်းနှင့် ပြင်ဆင်ခြင်း",
+     "ပြဿနာသည် agenda ပေါ် ရောက်မှ ဆွေးနွေးမှ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-33",
@@ -1394,7 +1720,17 @@
     "explanationMm": "ဖက်ဒရယ်ဝင်ငွေခွန်သည် progressive ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အခွန်အမျိုးအစားနှင့် အစိုးရဝန်ဆောင်မှုများ",
+    "titleEn": "Taxes and Government Services",
+    "labels": [
+     "တိုက်ရိုက်နှင့် သွယ်ဝိုက်အခွန်",
+     "Progressive နှင့် regressive အခွန်",
+     "အခွန်ငွေ ဘယ်ကိုသွားသနည်း",
+     "ဝင်ငွေခွန်၊ အရောင်းခွန်၊ ပိုင်ဆိုင်မှုခ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-34",
@@ -1436,7 +1772,20 @@
     "explanationMm": "စာချုပ်များအတွက် Senate သုံးပုံနှစ်ပုံ သဘောတူညီချက် လိုသည်။"
    },
    "free": true,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "နိုင်ငံခြားရေးမူဝါဒနှင့် စစ်အာဏာ ခွဲဝေမှု",
+    "titleEn": "Foreign Policy and War Powers",
+    "labels": [
+     "x",
+     "y",
+     "Foreign Policy and War Powe…",
+     "သံတမန်ရေးနှင့် စာချုပ်များ"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-35",
@@ -1478,7 +1827,17 @@
     "explanationMm": "အကြမ်းမဖက် လူသိရှင်ကြား ဥပဒေချိုးဖောက်ခြင်း ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဆန္ဒပြခွင့်နှင့် အကြမ်းမဖက် မနာခံမှု",
+    "titleEn": "Protest Rights and Civil Disobedience",
+    "labels": [
+     "ငြိမ်းချမ်းစွာ စုဝေးခွင့်",
+     "Civil disobedience ဆိုသည်မှာ",
+     "ခွင့်ပြုချက်နှင့် ကန့်သတ်ချက်",
+     "ငြိမ်းချမ်းစွာ စုဝေးခွင့်ကို ပထမပြင်ဆင်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-36",
@@ -1520,7 +1879,17 @@
     "explanationMm": "အရာရှိများအပါအဝင် လူတိုင်း ဥပဒေကို လိုက်နာရမည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဥပဒေစိုးမိုးမှု၊ ကန့်သတ်အစိုးရနှင့် သမ္မတနိုင်ငံစနစ်",
+    "titleEn": "Rule of Law and Limited Government",
+    "labels": [
+     "ဥပဒေစိုးမိုးမှု (rule of law)",
+     "ကန့်သတ်အစိုးရ (limited government)",
+     "ကိုယ်စားပြုဒီမိုကရေစီ",
+     "လူတိုင်းသည် ဥပဒေအောက်တွင် ရှိသည်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-37",
@@ -1562,7 +1931,17 @@
     "explanationMm": "အပင်၊ တိရစ္ဆာန်နှင့် ရောဂါများ ဖလှယ်မှုကို ဆိုလိုသည်။"
    },
    "free": true,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "မူရင်းနေထိုင်သူများနှင့် ဥရောပသားများ ရောက်ရှိလာခြင်း",
+    "titleEn": "Native Peoples and European Arrival",
+    "labels": [
+     "မူရင်းလူမျိုးများ၏ လူ့အဖွဲ့အစည်းမ…",
+     "ဥရောပသားများ လာရသော အကြောင်းရင်းမ…",
+     "အကျိုးဆက်များ — ရောဂါနှင့် ပဋိပက္ခ",
+     "မူရင်းလူမျိုးများသည် ကွဲပြားသော လူ့အဖွဲ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-38",
@@ -1604,7 +1983,17 @@
     "explanationMm": "တောင်ပိုင်းစိုက်ခင်းများသည် ကျွန်လုပ်အားအပေါ် မှီခိုခဲ့သည်။"
    },
    "free": true,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ကိုလိုနီနယ် 13 ခု၏ ဒေသသုံးခု",
+    "titleEn": "Three Colonial Regions",
+    "labels": [
+     "New England ဒေသ",
+     "အလယ်ပိုင်းဒေသ (Middle Colonies)",
+     "တောင်ပိုင်းဒေသ (Southern Colonies)",
+     "New England — ငါးဖမ်း၊ သင်္ဘောဆောက်၊ လယ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-39",
@@ -1646,7 +2035,17 @@
     "explanationMm": "ကိုယ်စားလှယ်မရှိဘဲ အခွန်ကောက်ခြင်းကို ဆန့်ကျင်ခဲ့သည်။"
    },
    "free": true,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ကိုလိုနီသားများ၏ ဆန့်ကျင်မှု — အခွန်မှ တော်လှန်ရေးသို့",
+    "titleEn": "Colonial Resistance to British Taxes",
+    "labels": [
+     "အခွန်အသစ်များ",
+     "ဆန့်ကျင်မှု ပုံစံများ",
+     "ပထမဆုံး တိုက်ပွဲများ",
+     "အခွန်များသည် ဆန့်ကျင်မှု၏ အဓိကအကြောင်းရ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-40",
@@ -1688,7 +2087,17 @@
     "explanationMm": "အုပ်ချုပ်ခံရသူများ၏ သဘောတူညီချက်မှ လာသည်။"
    },
    "free": true,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "လွတ်လပ်ရေးကြေညာချက်နှင့် အတွေးအခေါ်များ",
+    "titleEn": "Declaration of Independence and Its Ideas",
+    "labels": [
+     "ကြေညာချက်၏ အဓိကအယူအဆများ",
+     "အလင်းပွင့်ခေတ် (Enlightenment) လွ…",
+     "ကန့်သတ်ချက်များကို သတိပြုခြင်း",
+     "သဘာဝအခွင့်အရေးနှင့် သဘောတူညီချက်သည် အဓိ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-41",
@@ -1730,7 +2139,17 @@
     "explanationMm": "ပြင်သစ်ကို မဟာမိတ်ဝင်ရန် ယုံကြည်စေခဲ့သည်။"
    },
    "free": true,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "တော်လှန်ရေးစစ်ပွဲ အလှည့်အပြောင်းများ",
+    "titleEn": "Revolutionary War Turning Points",
+    "labels": [
+     "အစပိုင်း အခက်အခဲများ",
+     "Saratoga နှင့် ပြင်သစ်အကူအညီ",
+     "Yorktown နှင့် ငြိမ်းချမ်းရေး",
+     "Saratoga က ပြင်သစ်မဟာမိတ်ကို ယူဆောင်လာခ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-42",
@@ -1772,7 +2191,17 @@
     "explanationMm": "အခွန်ကောက်ခွင့် မရှိခြင်းသည် အဓိကအားနည်းချက် ဖြစ်ခဲ့သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Articles of Confederation မှ ဖွဲ့စည်းပုံသို့",
+    "titleEn": "From Articles to Constitution",
+    "labels": [
+     "Articles ၏ အားနည်းချက်များ",
+     "ဖွဲ့စည်းပုံရေးဆွဲပွဲ ညှိနှိုင်းမှ…",
+     "အတည်ပြုရေး အငြင်းပွားမှု",
+     "Articles အောက်တွင် နိုင်ငံတော်အစိုးရ အာ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-43",
@@ -1814,7 +2243,17 @@
     "explanationMm": "အမေရိကတိုက်တွင် ကိုလိုနီအသစ် မတည်ထောင်ရန် သတိပေးခဲ့သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အစောပိုင်းသမ္မတနိုင်ငံနှင့် ပါတီများ ပေါ်ပေါက်လာခြင်း",
+    "titleEn": "Early Republic and First Parties",
+    "labels": [
+     "Washington ၏ စံနမူနာများ",
+     "Federalists နှင့် Democratic-Repu…",
+     "Monroe Doctrine",
+     "Washington က စံနမူနာများစွာ တည်ထောင်ခဲ့…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-44",
@@ -1856,7 +2295,17 @@
     "explanationMm": "တိုက်ကြီးတစ်လျှောက် ချဲ့ထွင်ရန် ကံကြမ္မာဖြစ်သည်ဟူသော အယူအဆ ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "အနောက်ဘက် ချဲ့ထွင်မှုနှင့် မူရင်းလူမျိုးများ ဖယ်ရှားခံရခြင်း",
+    "titleEn": "Westward Expansion and Indian Removal",
+    "labels": [
+     "Louisiana Purchase နှင့် ချဲ့ထွင်…",
+     "Indian Removal နှင့် Trail of Tea…",
+     "Texas နှင့် မက္ကဆီကိုစစ်ပွဲ",
+     "Louisiana Purchase က နယ်မြေကို နှစ်ဆတို…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-45",
@@ -1898,7 +2347,17 @@
     "explanationMm": "ဝါဂွမ်းအမြတ်များလာသဖြင့် ကျွန်လုပ်အား လိုအပ်ချက် တိုးခဲ့သည်။"
    },
    "free": true,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ဈေးကွက်တော်လှန်ရေးနှင့် ဝါဂွမ်းစီးပွား",
+    "titleEn": "Market Revolution and Cotton Economy",
+    "labels": [
+     "သယ်ယူပို့ဆောင်ရေး တိုးတက်မှု",
+     "ဝါဂွမ်းဂျင်နှင့် ကျွန်စနစ် ပျံ့နှ…",
+     "စက်ရုံစနစ် အစပြုခြင်း",
+     "တူးမြောင်းနှင့် မီးရထားက ဈေးကွက်များကို…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-46",
@@ -1940,7 +2399,17 @@
     "explanationMm": "အမျိုးသမီးအခွင့်အရေးကို အဓိက ဆွေးနွေးခဲ့သည်။"
    },
    "free": true,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ပြုပြင်ပြောင်းလဲရေးလှုပ်ရှားမှုများ",
+    "titleEn": "Reform Movements",
+    "labels": [
+     "ကျွန်စနစ် ဖျက်သိမ်းရေး လှုပ်ရှားမ…",
+     "အမျိုးသမီးအခွင့်အရေး",
+     "အခြားပြုပြင်မှုများ",
+     "Abolitionists များသည် ကျွန်စနစ် ဖျက်သိမ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-47",
@@ -1982,7 +2451,17 @@
     "explanationMm": "ကျွန်စနစ် ပျံ့နှံ့မှုသည် အဓိကအငြင်းပွားချက် ဖြစ်ခဲ့သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ပြည်တွင်းစစ် အကြောင်းရင်းများ",
+    "titleEn": "Causes of the Civil War",
+    "labels": [
+     "ကျွန်စနစ် ပျံ့နှံ့မှု အငြင်းပွားခ…",
+     "ပြည်နယ်အခွင့်အရေးနှင့် စီးပွားကွာ…",
+     "ခွဲထွက်မှုနှင့် စစ်စတင်ခြင်း",
+     "နယ်မြေအသစ်များရှိ ကျွန်စနစ်သည် အဓိကအငြင…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-48",
@@ -2024,7 +2503,17 @@
     "explanationMm": "ပုန်ကန်သောပြည်နယ်များရှိ ကျွန်များကို လွတ်လပ်စေခဲ့သည်။"
    },
    "free": true,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ပြည်တွင်းစစ် တိုက်ပွဲများနှင့် Emancipation",
+    "titleEn": "Civil War Battles and Emancipation",
+    "labels": [
+     "မြောက်ပိုင်း၏ အားသာချက်များ",
+     "Gettysburg အလှည့်အပြောင်း",
+     "Emancipation Proclamation ၏ အကျို…",
+     "မြောက်ပိုင်းတွင် လူဦးရေနှင့် စက်မှုအားသ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-49",
@@ -2066,7 +2555,17 @@
     "explanationMm": "လူမျိုးခွဲခြားမှုကို ဥပဒေဖြင့် အတည်ပြုခဲ့သည်။"
    },
    "free": true,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ပြန်လည်တည်ဆောက်ရေးနှင့် Jim Crow",
+    "titleEn": "Reconstruction and Jim Crow",
+    "labels": [
+     "ပြန်လည်တည်ဆောက်ရေး ရည်ရွယ်ချက်များ",
+     "ဆန့်ကျင်မှုနှင့် Black Codes",
+     "Jim Crow ခွဲခြားမှုစနစ်",
+     "ပြန်လည်တည်ဆောက်ရေးက အခွင့်အရေးကာကွယ်ရန်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-50",
@@ -2108,7 +2607,17 @@
     "explanationMm": "ပြိုင်ဆိုင်မှုကို တားဆီးသော လုပ်ရပ်များကို ကန့်သတ်ရန် ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "စက်မှုထွန်းကားမှု၊ ကော်ပိုရေးရှင်းနှင့် လက်ဝါးကြီးအုပ်မှု",
+    "titleEn": "Industrialization and Monopolies",
+    "labels": [
+     "မီးရထားနှင့် သံမဏိ",
+     "Trust နှင့် လက်ဝါးကြီးအုပ်မှု",
+     "အလုပ်သမားများအပေါ် အကျိုးသက်ရောက်…",
+     "မီးရထား၊ သံမဏိ၊ ရေနံလုပ်ငန်းများ ကြီးထွ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-51",
@@ -2150,7 +2659,17 @@
     "explanationMm": "လုပ်ခနှင့် အလုပ်အခြေအနေ တိုးတက်စေရန် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "အလုပ်သမားလှုပ်ရှားမှု",
+    "titleEn": "Labor Movement",
+    "labels": [
+     "သမဂ္ဂများ ဖွဲ့စည်းခြင်း",
+     "သပိတ်များနှင့် ပဋိပက္ခ",
+     "နောက်ပိုင်း တိုးတက်မှုများ",
+     "သမဂ္ဂများသည် လုပ်ခနှင့် အလုပ်ချိန်အတွက်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-52",
@@ -2192,7 +2711,23 @@
     "explanationMm": "မွေးဖွားနိုင်ငံသားများကို ရွှေ့ပြောင်းသူများထက် ဦးစားပေးခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ရွှေ့ပြောင်းနေထိုင်မှု လှိုင်းကြီးနှင့် ဆန့်ကျင်မှု",
+    "titleEn": "Immigration Wave and Nativism",
+    "labels": [
+     "1880–1920 ရွှေ့ပြောင်းမှု",
+     "မူရင်းနေထိုင်သူဦးစားပေး အယူအဆ (na…",
+     "ပံ့ပိုးမှုများ",
+     "Immigration Wave and Na…"
+    ],
+    "values": [
+     60,
+     59,
+     67,
+     86
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-53",
@@ -2234,7 +2769,17 @@
     "explanationMm": "အဂတိနှင့် လူမှုပြဿနာများကို ဖော်ထုတ်ခဲ့ကြသည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "Progressive Era ပြုပြင်ပြောင်းလဲမှုများ",
+    "titleEn": "Progressive Era Reforms",
+    "labels": [
+     "ပြဿနာများ ဖော်ထုတ်ခြင်း",
+     "ဒီမိုကရေစီ ပြုပြင်မှုများ",
+     "စီးပွားနှင့် သဘာဝထိန်းသိမ်းမှု",
+     "Muckrakers များသည် ပြဿနာများကို ဖော်ထုတ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-54",
@@ -2276,7 +2821,17 @@
     "explanationMm": "1917 ခုနှစ်တွင် ဝင်ရောက်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "နယ်ချဲ့ဝါဒနှင့် ပထမကမ္ဘာစစ်",
+    "titleEn": "Imperialism and World War I",
+    "labels": [
+     "Spanish-American War",
+     "ပထမကမ္ဘာစစ်သို့ ဝင်ရောက်ခြင်း",
+     "စစ်အပြီး အခြေအနေ",
+     "1898 အပြီး အမေရိကန်သည် နယ်မြေများ ရရှိခ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-55",
@@ -2318,7 +2873,17 @@
     "explanationMm": "လူမည်းအမေရိကန်များ မြောက်ပိုင်းမြို့များသို့ ပြောင်းရွှေ့ခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "1920 ပြည့်လွန်နှစ်များ — ကြီးပွားမှုနှင့် ယဉ်ကျေးမှုပြောင်း…",
+    "titleEn": "The Roaring Twenties",
+    "labels": [
+     "စီးပွားကြီးပွားမှုနှင့် နည်းပညာ",
+     "ယဉ်ကျေးမှုနှင့် Great Migration",
+     "Prohibition နှင့် ပဋိပက္ခ",
+     "ကား၊ ရေဒီယိုနှင့် အရစ်ကျစနစ် ကျယ်ပြန့်လ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-56",
@@ -2360,7 +2925,17 @@
     "explanationMm": "အလယ်ပိုင်းလွင်ပြင် လယ်သမားများကို အဓိက ထိခိုက်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မဟာစီးပွားပျက်ကပ် အကြောင်းရင်းများ",
+    "titleEn": "Causes of the Great Depression",
+    "labels": [
+     "စတော့ဈေးကွက် ပျက်ကျမှု",
+     "ဘဏ်များ ပျက်ကျမှု",
+     "မိုးခေါင်မှုနှင့် Dust Bowl",
+     "စတော့ပျက်ကျမှုနှင့် ချေးငွေရင်းနှီးမြှု…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-57",
@@ -2402,7 +2977,17 @@
     "explanationMm": "အငြိမ်းစားနှင့် အလုပ်လက်မဲ့အာမခံအတွက် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "New Deal အစီအစဉ်များ",
+    "titleEn": "New Deal Programs",
+    "labels": [
+     "Relief၊ Recovery၊ Reform",
+     "ဘဏ်နှင့် လူမှုဖူလုံရေး ပြုပြင်မှု",
+     "ဝေဖန်မှုနှင့် အကျိုးသက်ရောက်မှု",
+     "Relief၊ recovery၊ reform သုံးမျိုး ရှိသ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-58",
@@ -2444,7 +3029,17 @@
     "explanationMm": "ပြင်သစ်ကမ်းခြေသို့ တက်ရောက်တိုက်ခိုက်ခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ဒုတိယကမ္ဘာစစ် — ပြည်တွင်းနှင့် စစ်မျက်နှာများ",
+    "titleEn": "World War II Home Front and Fronts",
+    "labels": [
+     "စစ်ထုတ်လုပ်မှုနှင့် အလုပ်အကိုင်",
+     "ဂျပန်အမေရိကန်များ ထိန်းသိမ်းခံရခြ…",
+     "D-Day နှင့် ပစိဖိတ်စစ်မျက်နှာ",
+     "စစ်ထုတ်လုပ်မှုက အလုပ်လက်မဲ့ကို လျှော့ချ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-59",
@@ -2486,7 +3081,17 @@
     "explanationMm": "ကွန်မြူနစ်ဝါဒ ပျံ့နှံ့မှုကို တားဆီးရန် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "စစ်အေးတိုက်ပွဲ အစပြုခြင်း",
+    "titleEn": "Origins of the Cold War",
+    "labels": [
+     "မဟာအင်အားနှစ်ခု",
+     "Containment မူဝါဒ",
+     "ကိုရီးယားစစ်ပွဲ",
+     "အမေရိကန်နှင့် ဆိုဗီယက်သည် မဟာအင်အားကြီး…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-60",
@@ -2528,7 +3133,17 @@
     "explanationMm": "ကျူးဘားတွင် ထားရှိသော ဆိုဗီယက်ဒုံးကျည်များ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "စစ်အေးကာလ ပြည်တွင်းအခြေအနေနှင့် အကျပ်အတည်းများ",
+    "titleEn": "Cold War at Home and Crises",
+    "labels": [
+     "ကွန်မြူနစ်ကြောက်ရွံ့မှုနှင့် McCa…",
+     "အာကာသပြိုင်ပွဲနှင့် ပညာရေး",
+     "Cuban Missile Crisis",
+     "McCarthyism ကြောင့် အထောက်အထားမရှိ စွပ်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-61",
@@ -2570,7 +3185,17 @@
     "explanationMm": "Rosa Parks ဖမ်းဆီးခံရမှုအပြီး စတင်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နိုင်ငံသားအခွင့်အရေး လှုပ်ရှားမှု နည်းဗျူဟာများ",
+    "titleEn": "Civil Rights Movement Tactics",
+    "labels": [
+     "Montgomery ဘတ်စ်ကားသပိတ်",
+     "ထိုင်သပိတ်နှင့် လွတ်လပ်ရေးခရီးများ",
+     "March on Washington",
+     "Montgomery သပိတ်သည် တစ်နှစ်ကျော် ကြာခဲ့…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-62",
@@ -2612,7 +3237,17 @@
     "explanationMm": "သက်ကြီးရွယ်အိုများအတွက် ကျန်းမာရေးအာမခံ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အခွင့်အရေးဥပဒေများနှင့် Great Society",
+    "titleEn": "Civil Rights Laws and Great Society",
+    "labels": [
+     "Civil Rights Act 1964",
+     "Voting Rights Act 1965",
+     "Great Society အစီအစဉ်များ",
+     "1964 ဥပဒေက ခွဲခြားမှုကို တားမြစ်ခဲ့သည်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-63",
@@ -2654,7 +3289,17 @@
     "explanationMm": "Watergate အရှုပ်တော်ပုံကြောင့် နှုတ်ထွက်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ဗီယက်နမ်စစ်ပွဲနှင့် Watergate",
+    "titleEn": "Vietnam War and Watergate",
+    "labels": [
+     "ဗီယက်နမ်စစ်ပွဲ တိုးချဲ့မှု",
+     "စစ်အဆုံးသတ်နှင့် အကျိုးဆက်",
+     "Watergate အရှုပ်တော်ပုံ",
+     "ဗီယက်နမ်စစ်ပွဲသည် ပြည်တွင်းဆန့်ကျင်မှု…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-64",
@@ -2696,7 +3341,17 @@
     "explanationMm": "1991 ဆိုဗီယက်ပြိုကွဲမှုဖြင့် ပြီးဆုံးခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ခေတ်သစ်အမေရိကန် — စစ်အေးအဆုံးမှ ယနေ့အထိ",
+    "titleEn": "Modern Era",
+    "labels": [
+     "စစ်အေးတိုက်ပွဲ အဆုံးသတ်ခြင်း",
+     "နည်းပညာနှင့် ကမ္ဘာလုံးဆိုင်ရာ စီး…",
+     "9/11 နှင့် လုံခြုံရေးမူဝါဒ",
+     "1991 တွင် ဆိုဗီယက်ပြိုကွဲ၍ စစ်အေးတိုက်ပ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-65",
@@ -2738,7 +3393,17 @@
     "explanationMm": "မျဉ်းအတွင်းရှိ အမှတ်သည် အရင်းအမြစ် အလဟဿဖြစ်နေသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရှားပါးမှု၊ ရွေးချယ်မှုနှင့် ထုတ်လုပ်မှုဖြစ်နိုင်ခြေမျဉ်း",
+    "titleEn": "Scarcity and Production Possibilities",
+    "labels": [
+     "ရှားပါးမှု ဆိုသည်မှာ",
+     "ထုတ်လုပ်မှုဖြစ်နိုင်ခြေမျဉ်း ဖတ်န…",
+     "အခွင့်အလမ်းကုန်ကျ တွက်ချက်ခြင်း",
+     "ရှားပါးမှုကြောင့် ရွေးချယ်မှု လိုအပ်သည်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-66",
@@ -2780,7 +3445,17 @@
     "explanationMm": "ဈေးကွက်နှင့် အစိုးရအခန်းကဏ္ဍ ရောနှောထားသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "စီးပွားရေးစနစ်များ",
+    "titleEn": "Economic Systems",
+    "labels": [
+     "ဈေးကွက်စီးပွား (market economy)",
+     "အမိန့်ပေးစီးပွား (command economy)",
+     "ရောနှောစီးပွား (mixed economy)",
+     "ဈေးကွက်စနစ်တွင် ဈေးနှုန်းက ဆုံးဖြတ်ချက်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-67",
@@ -2822,7 +3497,16 @@
     "explanationMm": "ဝင်ငွေတိုးလျှင် ပုံမှန်ပစ္စည်း ဝယ်လိုအား တိုးတတ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ဝယ်လိုအား ရွေ့လျားမှု အကြောင်းရင်းများ",
+    "titleEn": "Shifts in Demand",
+    "labels": [
+     "Shifts in Demand",
+     "မျဉ်းတစ်လျှောက် ရွေ့ခြင်းနှင့် မျ…",
+     "ဝယ်လိုအားကို ရွေ့စေသောအချက်များ"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-68",
@@ -2864,7 +3548,16 @@
     "explanationMm": "ကုန်ကျစရိတ်ကျလျှင် ရောင်းလိုအား တိုးသည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ရောင်းလိုအား ရွေ့လျားမှု အကြောင်းရင်းများ",
+    "titleEn": "Shifts in Supply",
+    "labels": [
+     "Shifts in Supply",
+     "ထုတ်လုပ်မှုကုန်ကျစရိတ်",
+     "နည်းပညာနှင့် အခွန်/ထောက်ပံ့မှု"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-69",
@@ -2906,7 +3599,16 @@
     "explanationMm": "အမြင့်ဆုံးဈေးကြောင့် ပစ္စည်းရှားပါးမှု ဖြစ်ပေါ်တတ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ဈေးနှုန်းထိန်းချုပ်မှု — အမြင့်ဆုံးနှင့် အနိမ့်ဆုံးဈေး",
+    "titleEn": "Price Ceilings and Floors",
+    "labels": [
+     "Price Ceilings and Floors",
+     "အမြင့်ဆုံးဈေး (price ceiling)",
+     "အနိမ့်ဆုံးဈေး (price floor)"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-70",
@@ -2948,7 +3650,16 @@
     "explanationMm": "ရောင်းချသူတစ်ဦးတည်းရှိခြင်းကို monopoly ဟု ခေါ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ဈေးကွက်ဖွဲ့စည်းပုံများ",
+    "titleEn": "Market Structures",
+    "labels": [
+     "Market Structures",
+     "ပြည့်စုံပြိုင်ဆိုင်မှု (perfect c…",
+     "လက်ဝါးကြီးအုပ်မှုနှင့် oligopoly"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-71",
@@ -2990,7 +3701,17 @@
     "explanationMm": "Bond သည် ထုတ်ဝေသူကို ငွေချေးခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လုပ်ငန်းပုံစံများနှင့် ရှယ်ယာ၊ ငွေချေးစာချုပ်",
+    "titleEn": "Business Forms, Stocks and Bonds",
+    "labels": [
+     "တစ်ဦးပိုင်နှင့် အစုစပ်လုပ်ငန်း",
+     "ကော်ပိုရေးရှင်းနှင့် ကန့်သတ်တာဝန်",
+     "ရှယ်ယာနှင့် ငွေချေးစာချုပ် ကွာခြာ…",
+     "တစ်ဦးပိုင်လုပ်ငန်းတွင် ပိုင်ရှင်တာဝန် အ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-72",
@@ -3032,7 +3753,23 @@
     "explanationMm": "Real GDP သည် ငွေကြေးဖောင်းပွမှုကို ချိန်ညှိသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "GDP တိုင်းတာခြင်းနှင့် ကန့်သတ်ချက်များ",
+    "titleEn": "Measuring GDP",
+    "labels": [
+     "GDP ၏ အစိတ်အပိုင်းများ",
+     "Nominal နှင့် real GDP",
+     "GDP ၏ ကန့်သတ်ချက်များ",
+     "Measuring GDP"
+    ],
+    "values": [
+     59,
+     72,
+     37,
+     66
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-73",
@@ -3074,7 +3811,17 @@
     "explanationMm": "ထုတ်လုပ်မှုနှင့် အလုပ်အကိုင် ကျဆင်းသော ကာလ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "စီးပွားသံသရာနှင့် ညွှန်ကိန်းများ",
+    "titleEn": "Business Cycle",
+    "labels": [
+     "သံသရာအဆင့်များ",
+     "ညွှန်ကိန်းများ ဖတ်နည်း",
+     "အဖြစ်များသော အမှား",
+     "Expansion → peak → contraction → trough…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-74",
@@ -3116,7 +3863,23 @@
     "explanationMm": "စီးပွားကျဆင်းမှုကြောင့် ဖြစ်ခြင်းကို cyclical ဟု ခေါ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "အလုပ်လက်မဲ့ အမျိုးအစားများ",
+    "titleEn": "Types of Unemployment",
+    "labels": [
+     "Frictional နှင့် structural",
+     "Cyclical unemployment",
+     "နှုန်း တွက်ချက်ခြင်း",
+     "Types of Unemployment"
+    ],
+    "values": [
+     44,
+     78,
+     54,
+     62
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-75",
@@ -3158,7 +3921,23 @@
     "explanationMm": "ဈေးနှုန်းတက်နှုန်းက လစာတက်နှုန်းထက် များသဖြင့် အမှန်ဝင်ငွေ ကျဆင်းသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ငွေကြေးဖောင်းပွမှု အကြောင်းရင်းနှင့် အကျိုးသက်ရောက်မှု",
+    "titleEn": "Inflation Causes and Effects",
+    "labels": [
+     "ဖောင်းပွမှု အကြောင်းရင်းများ",
+     "အနိုင်ရသူနှင့် အရှုံးသူ",
+     "Deflation ၏ အန္တရာယ်",
+     "Inflation Causes and Ef…"
+    ],
+    "values": [
+     70,
+     82,
+     78,
+     89
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-76",
@@ -3200,7 +3979,17 @@
     "explanationMm": "အစိုးရအသုံးစရိတ်နှင့် အခွန်ပြောင်းလဲမှု ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဘဏ္ဍာရေးမူဝါဒ (Fiscal Policy)",
+    "titleEn": "Fiscal Policy",
+    "labels": [
+     "အစိုးရအသုံးစရိတ်နှင့် အခွန်",
+     "အလိုအလျောက် တည်ငြိမ်စေသည့်အရာများ",
+     "လိုငွေနှင့် အကြွေးအပေါ် အငြင်းပွာ…",
+     "Fiscal policy သည် အသုံးစရိတ်နှင့် အခွန်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-77",
@@ -3242,7 +4031,17 @@
     "explanationMm": "ဖောင်းပွမှုကို တိုက်ဖျက်ရန် အတိုးနှုန်း မြှင့်တတ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ငွေကြေးမူဝါဒနှင့် Federal Reserve",
+    "titleEn": "Monetary Policy and the Fed",
+    "labels": [
+     "Federal Reserve ၏ အခန်းကဏ္ဍ",
+     "အတိုးနှုန်း ပြောင်းလဲမှု အကျိုးသက…",
+     "Open market operations",
+     "Fed သည် ဗဟိုဘဏ် ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-78",
@@ -3284,7 +4083,17 @@
     "explanationMm": "ဘဏ်ပြေးမှုများကို တားဆီးရန် ကူညီသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဘဏ်စနစ်နှင့် ငွေဖန်တီးမှု",
+    "titleEn": "Banking and Money Creation",
+    "labels": [
+     "အပ်ငွေနှင့် ချေးငွေ",
+     "ငွေပမာဏ တိုးပွားပုံ",
+     "ဘဏ်ပြေးမှု ကာကွယ်ခြင်း",
+     "ဘဏ်များသည် အပ်ငွေကို ချေးငွေအဖြစ် ပြောင…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-79",
@@ -3326,7 +4135,17 @@
     "explanationMm": "Tariff သည် သွင်းကုန်အပေါ် အခွန် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နိုင်ငံတကာကုန်သွယ်မှုနှင့် နှိုင်းယှဉ်အားသာချက်",
+    "titleEn": "International Trade",
+    "labels": [
+     "နှိုင်းယှဉ်အားသာချက် (comparative…",
+     "အခွန်နှင့် ကန့်သတ်ချက်များ",
+     "ငွေလဲနှုန်း (exchange rate)",
+     "အထူးပြုခြင်းနှင့် ကုန်သွယ်မှုက စုစုပေါင…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-80",
@@ -3368,7 +4187,16 @@
     "explanationMm": "သွင်းကုန်သည် ပို့ကုန်ထက် များသောအခါ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ကမ္ဘာလုံးဆိုင်ရာစီးပွားနှင့် ထောက်ပံ့ရေးကွင်းဆက်",
+    "titleEn": "Globalization and Supply Chains",
+    "labels": [
+     "Globalization and Supply Ch…",
+     "ထောက်ပံ့ရေးကွင်းဆက် ဆိုသည်မှာ",
+     "အလုပ်များ ရွှေ့ပြောင်းမှု"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-81",
@@ -3410,7 +4238,17 @@
     "explanationMm": "မမျှော်လင့်သော အသုံးစရိတ်များအတွက် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကိုယ်ပိုင်ဘဏ္ဍာ — ဘတ်ဂျက်၊ အရေးပေါ်ရန်ပုံငွေ",
+    "titleEn": "Personal Finance Planning",
+    "labels": [
+     "လိုအပ်ချက်နှင့် လိုချင်မှု ခွဲခြာ…",
+     "အရေးပေါ်ရန်ပုံငွေ",
+     "အတိုးပေါင်း (compound interest) ၏…",
+     "လိုအပ်ချက်ကို ဦးစားပေး၍ အရင် စုဆောင်းပါ"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-82",
@@ -3452,7 +4290,17 @@
     "explanationMm": "အန္တရာယ်ကို လူများစွာအကြား မျှဝေခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အကြွေး၊ ခရက်ဒစ်ရမှတ်နှင့် အာမခံ",
+    "titleEn": "Credit, Credit Scores and Insurance",
+    "labels": [
+     "ခရက်ဒစ်ကတ် အတိုးနှုန်း (APR)",
+     "ခရက်ဒစ်ရမှတ် (credit score)",
+     "အာမခံ၏ အခြေခံမူ",
+     "ခရက်ဒစ်ကတ်အကြွေးကို လစဉ် အပြည့်ဆပ်ပါ"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-83",
@@ -3494,7 +4342,14 @@
     "explanationMm": "Mercator တွင် ဝင်ရိုးစွန်းအနီး ဧရိယာများ ကြီးမားပုံ ပေါ်သည်။"
    },
    "free": false,
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "မြေပုံပုံရိပ်ဖော်နည်းနှင့် ပုံပျက်မှု",
+    "titleEn": "Map Projections and Distortion",
+    "labels": [
+     "Map Projections and Distortion"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-84",
@@ -3536,7 +4391,14 @@
     "explanationMm": "အရောင်ရင့်လေ တန်ဖိုးများလေ ဖြစ်တတ်သည်။"
    },
    "free": false,
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "အကြောင်းအရာမြေပုံများ ဖတ်ရှုခြင်း",
+    "titleEn": "Reading Thematic Maps",
+    "labels": [
+     "Reading Thematic Maps"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-85",
@@ -3578,7 +4440,14 @@
     "explanationMm": "စိုက်ပျိုးရေးနှင့် မွေးမြူရေး ထွန်းကားသော ဒေသ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "အမေရိကန်၏ ရုပ်ပိုင်းဒေသများ",
+    "titleEn": "Physical Regions of the United States",
+    "labels": [
+     "Physical Regions of the Unite…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-86",
@@ -3620,7 +4489,14 @@
     "explanationMm": "တောင်ကမ္ဘာခြမ်းတွင် နွေရာသီ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "ကမ္ဘာ့ဒေသများနှင့် တိုက်ကြီးများ",
+    "titleEn": "World Regions and Continents",
+    "labels": [
+     "World Regions and Continents"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-87",
@@ -3662,7 +4538,17 @@
     "explanationMm": "အမြင့်တက်လေ အပူချိန် ကျဆင်းလေ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရာသီဥတုကို သက်ရောက်သောအချက်များ",
+    "titleEn": "Factors Affecting Climate",
+    "labels": [
+     "လတ္တီကျုဒ်နှင့် အမြင့်",
+     "ပင်လယ်ရေစီးကြောင်းနှင့် လေ",
+     "မိုးအရိပ်အကျိုးသက်ရောက်မှု (rain…",
+     "အီကွေတာအနီး ပူနွေး၊ ဝင်ရိုးစွန်းအနီး အေ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-88",
@@ -3704,7 +4590,17 @@
     "explanationMm": "အပူပိုင်းမိုးသစ်တောသည် မိုးအများဆုံးနှင့် ဇီဝမျိုးစုံအများဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဇီဝဒေသများ (Biomes)",
+    "titleEn": "Biomes of the World",
+    "labels": [
+     "သစ်တောဇီဝဒေသများ",
+     "သဲကန္တာရနှင့် မြက်ခင်းလွင်ပြင်",
+     "တန်ဒရာနှင့် ရေခဲဒေသ",
+     "မိုးသစ်တောတွင် ဇီဝမျိုးစုံ အများဆုံး ဖြ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-89",
@@ -3746,7 +4642,16 @@
     "explanationMm": "မြစ်သို့ ရေစီးဝင်သော မြေဧရိယာ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "မြစ်များ၊ ရေဝေကုန်းတန်းနှင့် ရေအရင်းအမြစ်",
+    "titleEn": "Rivers, Watersheds and Water",
+    "labels": [
+     "Rivers, Watersheds and Water",
+     "ရေသံသရာ",
+     "Watershed ဆိုသည်မှာ"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-90",
@@ -3788,7 +4693,23 @@
     "explanationMm": "လူဦးရေကို ဧရိယာဖြင့် စားခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "လူဦးရေတိုးပွားမှုနှင့် ဖြန့်ဖြူးမှု",
+    "titleEn": "Population Growth and Distribution",
+    "labels": [
+     "လူဦးရေ ပြောင်းလဲမှု ညီမျှခြင်း",
+     "လူဦးရေ ထူထပ်သောနေရာများ",
+     "လူဦးရေသိပ်သည်းမှု တွက်ချက်ခြင်း",
+     "Population Growth and D…"
+    ],
+    "values": [
+     39,
+     69,
+     66,
+     77
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-91",
@@ -3830,7 +4751,17 @@
     "explanationMm": "ကလေးများပြားပြီး အနာဂတ်တိုးပွားမှု မြန်မည်ဟု ပြသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လူဦးရေအသက်ဖွဲ့စည်းပုံနှင့် demographic transition",
+    "titleEn": "Age Structure and Demographic Transition",
+    "labels": [
+     "လူဦးရေပိရမစ် ဖတ်နည်း",
+     "Demographic transition အဆင့်များ",
+     "သက်ကြီးလူဦးရေ စိန်ခေါ်မှု",
+     "ပိရမစ်အောက်ခြေကျယ်လျှင် ကလေးများပြားသည်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-92",
@@ -3872,7 +4803,23 @@
     "explanationMm": "မြို့ပြင် ဧရိယာများသို့ သိပ်သည်းမှုနည်းစွာ ပျံ့နှံ့ဖွံ့ဖြိုးခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မြို့ပြဖြစ်ထွန်းမှု၏ အကြောင်းရင်းနှင့် အကျိုးဆက်",
+    "titleEn": "Urbanization",
+    "labels": [
+     "မြို့များသို့ ပြောင်းရွှေ့ရသော အက…",
+     "မြို့ပြပြဿနာများ",
+     "ဖြေရှင်းနည်းများ",
+     "Urbanization"
+    ],
+    "values": [
+     69,
+     53,
+     54,
+     67
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-93",
@@ -3914,7 +4861,17 @@
     "explanationMm": "မိသားစုစားသုံးရန်အတွက် စိုက်ပျိုးခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကျေးလက်မြေအသုံးချမှုနှင့် စိုက်ပျိုးရေး",
+    "titleEn": "Agriculture and Land Use",
+    "labels": [
+     "စိုက်ပျိုးရေးအမျိုးအစားများ",
+     "အစားအစာ ထောက်ပံ့ရေးကွင်းဆက်",
+     "မြေဆီလွှာ ပျက်စီးမှု",
+     "Subsistence သည် မိသားစုအတွက်၊ commercia…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-94",
@@ -3956,7 +4913,17 @@
     "explanationMm": "ကျောက်မီးသွေးသည် အကန့်အသတ်ရှိသော အရင်းအမြစ် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သဘာဝအရင်းအမြစ်နှင့် စွမ်းအင်",
+    "titleEn": "Natural Resources and Energy",
+    "labels": [
+     "ပြန်လည်ပြည့်ဖြိုးမြဲနှင့် မပြည့်ဖ…",
+     "စွမ်းအင် ဖြန့်ဖြူးမှုနှင့် ကုန်သွ…",
+     "အရင်းအမြစ် စီမံခန့်ခွဲမှု",
+     "နေရောင်နှင့် လေသည် ပြန်လည်ပြည့်ဖြိုးမြဲ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-95",
@@ -3998,7 +4965,17 @@
     "explanationMm": "ဖန်လုံအိမ်ဓာတ်ငွေ့များက ကမ္ဘာ့အပူချိန်ကို တက်စေသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ပတ်ဝန်းကျင်ပြဿနာများနှင့် ရေရှည်တည်တံ့မှု",
+    "titleEn": "Environmental Issues",
+    "labels": [
+     "လေထုနှင့် ရေညစ်ညမ်းမှု",
+     "သစ်တောပြုန်းတီးမှုနှင့် မြေပျက်စီ…",
+     "ရာသီဥတုပြောင်းလဲမှု",
+     "ညစ်ညမ်းမှုသည် ကျန်းမာရေးနှင့် ဂေဟစနစ်ကိ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-96",
@@ -4040,7 +5017,17 @@
     "explanationMm": "မြေလွှာပြားနယ်နိမိတ်များတစ်လျှောက် အများဆုံး ဖြစ်ပေါ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သဘာဝဘေးအန္တရာယ်များ",
+    "titleEn": "Natural Hazards",
+    "labels": [
+     "မြေလွှာပြားများနှင့် ငလျင်",
+     "ဟာရီကိန်းနှင့် ရေကြီးမှု",
+     "အန္တရာယ်မြေပုံ ဖတ်နည်း",
+     "မြေလွှာပြားဆုံရာတွင် ငလျင်နှင့် မီးတောင…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-97",
@@ -4082,7 +5069,23 @@
     "explanationMm": "ရွှေ့ပြောင်းသူများ မိသားစုထံ ပို့သော ငွေလွှဲမှုများ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ရွှေ့ပြောင်းမှုပုံစံများနှင့် ဒုက္ခသည်များ",
+    "titleEn": "Migration Patterns and Refugees",
+    "labels": [
+     "ပြည်တွင်းနှင့် နိုင်ငံတကာ ရွှေ့ပြ…",
+     "ဒုက္ခသည်နှင့် ခိုလှုံခွင့်တောင်းခ…",
+     "ရွှေ့ပြောင်းမှု အချက်အလက် ဖတ်နည်း",
+     "Migration Patterns and…"
+    ],
+    "values": [
+     48,
+     45,
+     67,
+     67
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-98",
@@ -4124,7 +5127,17 @@
     "explanationMm": "ယဉ်ကျေးမှုလက္ခဏာများ ဒေသများအကြား ပျံ့နှံ့ခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "membrane-transport",
+    "titleMm": "ယဉ်ကျေးမှုပျံ့နှံ့မှုနှင့် ဘာသာစကားဒေသများ",
+    "titleEn": "Cultural Diffusion",
+    "labels": [
+     "diffusion →",
+     "high concentration",
+     "low concentration",
+     "cell membrane"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-99",
@@ -4166,7 +5179,14 @@
     "explanationMm": "ကမ္ဘာလည်ပတ်မှုကြောင့် အချိန်ဇုန်များ ဖြစ်ပေါ်သည်။"
    },
    "free": false,
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "သယ်ယူပို့ဆောင်ရေးကွန်ရက်နှင့် ကုန်သွယ်လမ်းကြောင်းများ",
+    "titleEn": "Transport Networks and Trade Routes",
+    "labels": [
+     "Transport Networks and Trade…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-100",
@@ -4208,7 +5228,23 @@
     "explanationMm": "မြေပုံအလွှာများကို ပေါင်းစပ်ခွဲခြမ်းသော ကွန်ပျူတာစနစ် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "GIS၊ အဝေးမှ အာရုံခံခြင်းနှင့် ပထဝီအချက်အလက်",
+    "titleEn": "GIS and Geographic Data",
+    "labels": [
+     "GIS ဆိုသည်မှာ",
+     "ဂြိုဟ်တုဓာတ်ပုံများ",
+     "စာမေးပွဲအတွက် အကျဉ်းချုပ်",
+     "GIS and Geographic Data"
+    ],
+    "values": [
+     41,
+     53,
+     52,
+     89
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-101",
@@ -4250,7 +5286,17 @@
     "explanationMm": "Montesquieu က အာဏာကို ဌာနများ ခွဲဝေထားရန် အကြံပြုခဲ့သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဉာဏ်အလင်းခေတ် ပညာရှင်များနှင့် လူမှုစာချုပ်",
+    "titleEn": "Enlightenment Thinkers and the Social Contract",
+    "labels": [
+     "John Locke — သဘာဝအခွင့်အရေး",
+     "Montesquieu နှင့် Rousseau",
+     "စာမေးပွဲတွင် ခွဲခြားခြင်း",
+     "Locke — အသက်၊ လွတ်လပ်ခွင့်၊ ပိုင်ဆိုင်မ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-102",
@@ -4292,7 +5338,17 @@
     "explanationMm": "Magna Carta က ဘုရင်၏ အာဏာကို ကန့်သတ်ပြီး ဥပဒေအောက်တွင် ထားခဲ့သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Magna Carta၊ အင်္ဂလိပ်အခွင့်အရေးဥပဒေနှင့် Common Law",
+    "titleEn": "Magna Carta, English Bill of Rights and Common Law",
+    "labels": [
+     "Magna Carta (1215)",
+     "အင်္ဂလိပ်အခွင့်အရေးဥပဒေ (1689)",
+     "Common law နှင့် စီရင်ထုံး",
+     "Magna Carta က ဘုရင်ကိုလည်း ဥပဒေအောက်ထား…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-103",
@@ -4334,7 +5390,17 @@
     "explanationMm": "Anti-Federalist များက အခွင့်အရေးစာရင်း မပါခြင်းနှင့် နိုင်ငံတော်အာဏာ ကြီးမားမှုကို စိုးရိမ်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Federalist နှင့် Anti-Federalist တို့၏ အငြင်းပွားမှု",
+    "titleEn": "Federalists and Anti-Federalists",
+    "labels": [
+     "Federalist တို့၏ ရပ်တည်ချက်",
+     "Anti-Federalist တို့၏ စိုးရိမ်မှု",
+     "ရလဒ်နှင့် အမွေအနှစ်",
+     "Federalist များက ခိုင်မာသော နိုင်ငံတော်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-104",
@@ -4376,7 +5442,17 @@
     "explanationMm": "Miranda ဆုံးဖြတ်ချက်အရ ဖမ်းဆီးခံရသူကို တိတ်ဆိတ်နေခွင့်နှင့် ရှေ့နေရခွင့်ကို အသိပေးရသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အခွင့်အရေးများကို ကာကွယ်သော ထင်ရှားသည့် တရားရုံးအမှုများ",
+    "titleEn": "Landmark Supreme Court Cases on Rights",
+    "labels": [
+     "စကားပြောခွင့်နှင့် ကျောင်းသားအခွင…",
+     "ရှာဖွေမှုနှင့် စွပ်စွဲခံရသူအခွင့်",
+     "အမှုများကို ဖတ်ရှုနည်း",
+     "Tinker — ကျောင်းသားများ၏ ဖော်ပြခွင့်ကို…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-105",
@@ -4418,7 +5494,17 @@
     "explanationMm": "အသိပေးခြင်းနှင့် ကြားနာခွင့်ပေးခြင်းသည် procedural due process ၏ ဥပမာ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "တရားမျှတသော လုပ်ထုံးလုပ်နည်း (Due Process)",
+    "titleEn": "Due Process of Law",
+    "labels": [
+     "အဓိပ္ပာယ်နှင့် အရင်းအမြစ်",
+     "လုပ်ထုံးလုပ်နည်းဆိုင်ရာနှင့် အနှစ…",
+     "နေ့စဉ်ဘဝတွင် အသုံးချမှု",
+     "Due process က တရားမျှတသော လုပ်ထုံးမပါဘဲ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-106",
@@ -4460,7 +5546,17 @@
     "explanationMm": "Brown ဆုံးဖြတ်ချက်က လူမျိုးအလိုက် ခွဲခြားထားသော ကျောင်းများသည် မတန်းတူကြောင်း ဆိုသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "တန်းတူညီမျှသော ကာကွယ်မှု (Equal Protection)",
+    "titleEn": "Equal Protection and Landmark Cases",
+    "labels": [
+     "ဆယ့်လေးခုမြောက် ပြင်ဆင်ချက်",
+     "Plessy မှ Brown သို့",
+     "နောက်ပိုင်းအမှုများနှင့် စံနှုန်း…",
+     "Equal protection က အစိုးရခွဲခြားဆက်ဆံမှ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-107",
@@ -4502,7 +5598,17 @@
     "explanationMm": "1965 ဥပဒေက စာတတ်မြောက်မှုစစ်ဆေးမှုကဲ့သို့ ခွဲခြားသော အတားအဆီးများကို တားမြစ်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မဲပေးခွင့် ဥပဒေများနှင့် အကောင်အထည်ဖော်မှု",
+    "titleEn": "Voting Rights Legislation and Enforcement",
+    "labels": [
+     "မဲပေးခွင့် တိုးချဲ့လာပုံ",
+     "Voting Rights Act (1965)",
+     "ခေတ်သစ်အငြင်းပွားမှုများ",
+     "15th၊ 19th၊ 26th ပြင်ဆင်ချက်များက မဲပေး…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-108",
@@ -4544,7 +5650,17 @@
     "explanationMm": "Citizens United က လွတ်လပ်သော နိုင်ငံရေးသုံးစွဲမှုကို ဖော်ပြခွင့်အဖြစ် ကာကွယ်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မဲဆွယ်ငွေကြေးနှင့် ရွေးကောက်ပွဲဥပဒေ",
+    "titleEn": "Campaign Finance and Election Law",
+    "labels": [
+     "ငွေကြေးနှင့် မဲဆွယ်စည်းရုံးမှု",
+     "PAC နှင့် Super PAC",
+     "အငြင်းပွားမှုနှင့် ပြုပြင်ရေး",
+     "FEC က မဲဆွယ်ငွေကြေးဥပဒေများကို ကြီးကြပ်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-109",
@@ -4586,7 +5702,17 @@
     "explanationMm": "အေဂျင်စီများ၏ အဓိကအလုပ်မှာ Congress ချမှတ်သော ဥပဒေများကို အကောင်အထည်ဖော်ရန် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဖက်ဒရယ်ဗျူရိုကရေစီနှင့် အမှုဆောင်ဌာနများ",
+    "titleEn": "Federal Bureaucracy and Executive Agencies",
+    "labels": [
+     "ဗျူရိုကရေစီဆိုသည်မှာ",
+     "ဝန်ကြီးဌာနများနှင့် လွတ်လပ်သောအေဂ…",
+     "ကြီးကြပ်မှုနှင့် တာဝန်ခံမှု",
+     "ဗျူရိုကရေစီက ဥပဒေများကို အကောင်အထည်ဖော်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-110",
@@ -4628,7 +5754,17 @@
     "explanationMm": "အမျိုးသားကြွေးမြီသည် စုဆောင်းလာသော လိုငွေများ၏ စုစုပေါင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဖက်ဒရယ်ဘတ်ဂျက်၊ လိုငွေနှင့် အမျိုးသားကြွေးမြီ",
+    "titleEn": "Federal Budget, Deficit and National Debt",
+    "labels": [
+     "ဝင်ငွေနှင့် အသုံးစရိတ်",
+     "လိုငွေနှင့် ကြွေးမြီ ကွာခြားချက်",
+     "ဘတ်ဂျက်လုပ်ငန်းစဉ်",
+     "Deficit သည် တစ်နှစ်တာ ကွာဟချက် ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-111",
@@ -4670,7 +5806,17 @@
     "explanationMm": "စာချုပ်များအတွက် Senate ၏ သုံးပုံနှစ်ပုံ သဘောတူညီမှု လိုအပ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သံတမန်ရေးရာ၊ စာချုပ်များနှင့် နိုင်ငံတကာအဖွဲ့အစည်းများ",
+    "titleEn": "Diplomacy, Treaties and International Organizations",
+    "labels": [
+     "သံတမန်ရေးရာ၏ အခန်းကဏ္ဍ",
+     "စာချုပ်များနှင့် အတည်ပြုမှု",
+     "နိုင်ငံတကာအဖွဲ့အစည်းများ",
+     "သံတမန်ရေးရာသည် ညှိနှိုင်းခြင်းဖြင့် ပြဿ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-112",
@@ -4712,7 +5858,23 @@
     "explanationMm": "1965 ဥပဒေက မူရင်းနိုင်ငံအလိုက် ခွဲတမ်းစနစ်ကို ဖျက်သိမ်းခဲ့သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ရွှေ့ပြောင်းနေထိုင်မှုဥပဒေ သမိုင်းနှင့် မူဝါဒ",
+    "titleEn": "Immigration Law History and Policy",
+    "labels": [
+     "အစောပိုင်း ကန့်သတ်ချက်များ",
+     "1965 ခုနှစ် ပြုပြင်ပြောင်းလဲမှု",
+     "ခေတ်သစ်မူဝါဒအငြင်းပွားမှုများ",
+     "Immigration Law History…"
+    ],
+    "values": [
+     70,
+     55,
+     54,
+     81
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-113",
@@ -4754,7 +5916,17 @@
     "explanationMm": "မျိုးနွယ်စုအချုပ်အခြာအာဏာဆိုသည်မှာ ကိုယ်ပိုင်အုပ်ချုပ်ခွင့် ရှိခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မူရင်းတိုင်းရင်းသား နိုင်ငံများ၏ အချုပ်အခြာအာဏာ",
+    "titleEn": "Native Nations Sovereignty and Tribal Government",
+    "labels": [
+     "အချုပ်အခြာအာဏာ၏ အဓိပ္ပာယ်",
+     "စာချုပ်များနှင့် ယုံကြည်မှုတာဝန်",
+     "ယနေ့ခေတ် ကိုယ်ပိုင်ဆုံးဖြတ်ခွင့်",
+     "မျိုးနွယ်စုအစိုးရများတွင် ကိုယ်ပိုင်အုပ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-114",
@@ -4796,7 +5968,17 @@
     "explanationMm": "ရာဇဝတ်မှုတွင် သံသယအားလုံး ကင်းရှင်းသည်အထိ သက်သေပြရသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ပြည်နယ်တရားရုံးများ၊ ဂျူရီအဖွဲ့နှင့် တရားခွင်လုပ်ထုံး",
+    "titleEn": "State Courts, Juries and the Trial Process",
+    "labels": [
+     "တရားရုံးအဆင့်များ",
+     "ဂျူရီအဖွဲ့၏ အခန်းကဏ္ဍ",
+     "အမှုတစ်ခု၏ အဆင့်များ",
+     "အမှုအများစုသည် ပြည်နယ်တရားရုံးများတွင်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-115",
@@ -4838,7 +6020,17 @@
     "explanationMm": "Gerrymandering သည် ပါတီတစ်ခုကို အားသာစေရန် နယ်နိမိတ်များ ရေးဆွဲခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သန်းခေါင်စာရင်း၊ မဲဆန္ဒနယ်ပြန်လည်ခွဲဝေမှုနှင့် Gerrymanderi…",
+    "titleEn": "Census, Redistricting and Gerrymandering",
+    "labels": [
+     "သန်းခေါင်စာရင်း၏ ရည်ရွယ်ချက်",
+     "မဲဆန္ဒနယ်ပြန်လည်ခွဲဝေမှု",
+     "Gerrymandering",
+     "သန်းခေါင်စာရင်းကို ဆယ်နှစ်တစ်ကြိမ် ကောက…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-116",
@@ -4880,7 +6072,17 @@
     "explanationMm": "19th ပြင်ဆင်ချက်က လိင်အပေါ် အခြေခံ၍ မဲပေးခွင့် ငြင်းပယ်ခြင်းကို တားမြစ်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "အမျိုးသမီးများ မဲပေးခွင့်ရရေး လှုပ်ရှားမှု",
+    "titleEn": "The Women's Suffrage Movement",
+    "labels": [
+     "Seneca Falls မှ စတင်ခြင်း",
+     "နည်းဗျူဟာများနှင့် ခေါင်းဆောင်များ",
+     "19th ပြင်ဆင်ချက် (1920)",
+     "Seneca Falls (1848) က လှုပ်ရှားမှုကို စ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-117",
@@ -4922,7 +6124,17 @@
     "explanationMm": "1938 ဥပဒေက အနည်းဆုံးလုပ်ခလစာနှင့် ကလေးအလုပ်သမား ကန့်သတ်ချက်များကို သတ်မှတ်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "အလုပ်သမားဥပဒေများနှင့် လုပ်ငန်းခွင်ပြုပြင်ရေး",
+    "titleEn": "Labor Laws and Workplace Reform",
+    "labels": [
+     "ကလေးအလုပ်သမားနှင့် အလုပ်ချိန်",
+     "သမဂ္ဂများနှင့် စုပေါင်းညှိနှိုင်း…",
+     "လုပ်ငန်းခွင်ဘေးကင်းရေး",
+     "Fair Labor Standards Act က အနည်းဆုံးလုပ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-118",
@@ -4964,7 +6176,17 @@
     "explanationMm": "NAACP သည် တရားရုံးများမှတစ်ဆင့် ခွဲခြားမှုကို စိန်ခေါ်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နိုင်ငံသားအခွင့်အရေး ခေါင်းဆောင်များနှင့် အဖွဲ့အစည်းများ",
+    "titleEn": "Civil Rights Leaders and Organizations",
+    "labels": [
+     "အဖွဲ့အစည်းများ၏ အခန်းကဏ္ဍ",
+     "ခေါင်းဆောင်များ၏ နည်းလမ်းများ",
+     "အမွေအနှစ်နှင့် ဆက်လက်လုပ်ဆောင်မှု",
+     "NAACP က တရားရုံးလမ်းကြောင်းကို အသုံးပြု…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-119",
@@ -5006,7 +6228,17 @@
     "explanationMm": "Missouri Compromise က လွတ်လပ်သောပြည်နယ်နှင့် ကျွန်ပြည်နယ်အကြား ဟန်ချက်ထိန်းရန် ကြိုးပမ်းခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ကျွန်စနစ်ချဲ့ထွင်မှုနှင့် ညှိနှိုင်းသဘောတူညီချက်များ",
+    "titleEn": "Slavery Expansion and Compromises",
+    "labels": [
+     "မေးခွန်းအသစ် ပေါ်ပေါက်လာခြင်း",
+     "အဓိကညှိနှိုင်းမှုများ",
+     "Dred Scott နှင့် လမ်းခွဲခြင်း",
+     "နယ်မြေအသစ်များတွင် ကျွန်စနစ်မေးခွန်းက ပ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-120",
@@ -5048,7 +6280,17 @@
     "explanationMm": "1877 နောက်တွင် ဖက်ဒရယ်တပ်ဖွဲ့များ ဆုတ်ခွာပြီး Jim Crow ဥပဒေများ ကျယ်ပြန့်လာခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ပြန်လည်တည်ဆောက်ရေး ပြင်ဆင်ချက်များ အကောင်အထည်ဖော်မှုနှင့် ဆ…",
+    "titleEn": "Reconstruction Enforcement and Retreat",
+    "labels": [
+     "လွတ်မြောက်သူများအတွက် အစီအစဉ်များ",
+     "အကောင်အထည်ဖော်ရေး ဥပဒေများ",
+     "1877 ညှိနှိုင်းမှုနှင့် နောက်ဆက်တ…",
+     "Freedmen's Bureau က လွတ်မြောက်သူများကို…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-121",
@@ -5090,7 +6332,17 @@
     "explanationMm": "စစ်ပွဲနောက်တွင် Puerto Rico၊ Guam နှင့် Philippines ကို ရရှိခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "စပိန်-အမေရိကန်စစ်ပွဲနှင့် ပင်လယ်ရပ်ခြား ချဲ့ထွင်မှု",
+    "titleEn": "Spanish-American War and Overseas Expansion",
+    "labels": [
+     "စစ်ပွဲ၏ အကြောင်းရင်းများ",
+     "နယ်မြေအပြောင်းအလဲများ",
+     "အငြင်းပွားမှုများ",
+     "1898 စစ်ပွဲနောက်တွင် အမေရိကန်သည် ပင်လယ်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-122",
@@ -5132,7 +6384,23 @@
     "explanationMm": "Great Migration သည် လူမည်းအမေရိကန်များ တောင်ပိုင်းမှ မြောက်ပိုင်းမြို့များသို့ ရွှေ့ပြောင်းခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မဟာရွှေ့ပြောင်းမှုကြီးနှင့် Harlem Renaissance",
+    "titleEn": "Great Migration and Harlem Renaissance",
+    "labels": [
+     "မြောက်ဘက်သို့ ရွှေ့ပြောင်းခြင်း",
+     "မြို့ပြဘဝနှင့် စိန်ခေါ်မှုများ",
+     "Harlem Renaissance",
+     "Great Migration and Har…"
+    ],
+    "values": [
+     67,
+     46,
+     76,
+     80
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-123",
@@ -5174,7 +6442,17 @@
     "explanationMm": "Executive Order 9066 က ဂျပန်အမေရိကန်များကို အတင်းအကျပ် ရွှေ့ပြောင်းစေခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ဒုတိယကမ္ဘာစစ်အတွင်း ဂျပန်အမေရိကန်များ ချုပ်နှောင်ခံရခြင်း",
+    "titleEn": "Japanese American Incarceration in World War II",
+    "labels": [
+     "Executive Order 9066",
+     "တရားရုံးအမှုနှင့် ဝေဖန်မှုများ",
+     "တောင်းပန်မှုနှင့် လျော်ကြေး",
+     "Executive Order 9066 က အတင်းအကျပ်ရွှေ့ပ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-124",
@@ -5216,7 +6494,17 @@
     "explanationMm": "ကိုရီးယားစစ်ပွဲသည် တောင်ကိုရီးယားသို့ ကွန်မြူနစ်ဝါဒ ပျံ့နှံ့မှုကို တားဆီးရန် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ကိုရီးယားစစ်ပွဲနှင့် အာရှတွင် ထိန်းချုပ်ရေးမူဝါဒ",
+    "titleEn": "Korean War and Containment in Asia",
+    "labels": [
+     "စစ်ပွဲစတင်ခြင်း",
+     "စစ်ပွဲ၏ အလှည့်အပြောင်းများ",
+     "အပစ်အခတ်ရပ်စဲမှုနှင့် အမွေအနှစ်",
+     "ကိုရီးယားစစ်ပွဲသည် containment မူဝါဒ၏ ဥ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-125",
@@ -5258,7 +6546,17 @@
     "explanationMm": "Sputnik နောက်တွင် NASA တည်ထောင်ပြီး သိပ္ပံပညာရေးကို အားပေးခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "အာကာသပြိုင်ပွဲနှင့် စစ်အေးကာလ နည်းပညာ",
+    "titleEn": "Space Race and Cold War Technology",
+    "labels": [
+     "Sputnik နှင့် တုံ့ပြန်မှု",
+     "လပေါ်သို့ ရောက်ရှိခြင်း",
+     "နည်းပညာ၏ ဘေးထွက်အကျိုးများ",
+     "Sputnik (1957) က အာကာသပြိုင်ပွဲကို စတင်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-126",
@@ -5300,7 +6598,17 @@
     "explanationMm": "Silent Spring က ပိုးသတ်ဆေးများ၏ အန္တရာယ်ကို လူသိများစေခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ပတ်ဝန်းကျင်လှုပ်ရှားမှု သမိုင်း",
+    "titleEn": "History of the Environmental Movement",
+    "labels": [
+     "အစောပိုင်း ထိန်းသိမ်းရေး",
+     "Silent Spring နှင့် ခေတ်သစ်လှုပ်ရ…",
+     "ယနေ့ခေတ် စိန်ခေါ်မှုများ",
+     "Silent Spring (1962) က ပိုးသတ်ဆေးအန္တရာ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-127",
@@ -5342,7 +6650,17 @@
     "explanationMm": "အင်တာနက်က အွန်လိုင်းဈေးဝယ်ခြင်းနှင့် အဝေးမှ အလုပ်လုပ်ခြင်းကို ကျယ်ပြန့်စေခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "နည်းပညာခေတ်နှင့် သတင်းအချက်အလက် တော်လှန်ရေး",
+    "titleEn": "Technology Era and Information Revolution",
+    "labels": [
+     "ကွန်ပျူတာမှ အင်တာနက်သို့",
+     "စီးပွားရေးနှင့် အလုပ်အကိုင် ပြောင…",
+     "စိန်ခေါ်မှုများ",
+     "အင်တာနက်က ဆက်သွယ်ရေးနှင့် သတင်းအချက်အလက…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-128",
@@ -5384,7 +6702,17 @@
     "explanationMm": "Title IX က ပညာရေးတွင် လိင်ခွဲခြားမှုကို တားမြစ်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ဒုတိယကမ္ဘာစစ်နောက် အမျိုးသမီးအခွင့်အရေး လှုပ်ရှားမှု",
+    "titleEn": "Women's Rights Movement After World War II",
+    "labels": [
+     "စစ်ကာလ အလုပ်အကိုင်နှင့် နောက်ဆက်တ…",
+     "1960-70 ပြည့်လွန်နှစ်များ လှုပ်ရှ…",
+     "ဆက်လက်ဖြစ်ပေါ်နေသော ကိစ္စများ",
+     "စစ်ကာလ အလုပ်အကိုင်က အမျိုးသမီးများ၏ မျှ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-129",
@@ -5426,7 +6754,17 @@
     "explanationMm": "ADA က မသန်စွမ်းသူများအပေါ် ခွဲခြားမှုကို တားမြစ်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "လူမျိုးစုအမျိုးမျိုးနှင့် မသန်စွမ်းသူများ အခွင့်အရေး လှုပ်ရ…",
+    "titleEn": "Latino, Asian American and Disability Rights Movements",
+    "labels": [
+     "လယ်ယာလုပ်သားများနှင့် Chicano လှု…",
+     "အာရှအမေရိကန်များ၏ ကြိုးပမ်းမှု",
+     "မသန်စွမ်းသူများ အခွင့်အရေး",
+     "လယ်ယာလုပ်သားလှုပ်ရှားမှုက လုပ်ခလစာနှင့်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-130",
@@ -5468,7 +6806,17 @@
     "explanationMm": "စက်တင်ဘာ 11 နောက်တွင် Department of Homeland Security ကို တည်ထောင်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "စက်တင်ဘာ 11 တိုက်ခိုက်မှုနှင့် ပြည်တွင်းလုံခြုံရေး",
+    "titleEn": "September 11 Attacks and Homeland Security",
+    "labels": [
+     "တိုက်ခိုက်မှုဖြစ်ရပ်",
+     "အစိုးရ၏ တုံ့ပြန်မှု",
+     "ရေရှည်အကျိုးသက်ရောက်မှုများ",
+     "2001 စက်တင်ဘာ 11 တိုက်ခိုက်မှုတွင် လူ 3…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-131",
@@ -5510,7 +6858,19 @@
     "explanationMm": "အခွင့်အလမ်းကုန်ကျစရိတ်တွင် စွန့်လွှတ်ရသော ဝင်ငွေ $200 ပါဝင်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အခွင့်အလမ်းကုန်ကျစရိတ်နှင့် အစွန်းဆုံးခွဲခြမ်းစိတ်ဖြာမှု",
+    "titleEn": "Opportunity Cost and Marginal Analysis",
+    "labels": [
+     "Q",
+     "cost",
+     "Opportunity Cost and Marg…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-132",
@@ -5552,7 +6912,16 @@
     "explanationMm": "ဈေးနှုန်းပြောင်းလဲမှုက ဝယ်လိုပမာဏကို ကြီးမားစွာ ပြောင်းလဲစေလျှင် elastic ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ဈေးနှုန်းတုံ့ပြန်မှုအား (Elasticity)",
+    "titleEn": "Price Elasticity of Demand and Supply",
+    "labels": [
+     "Price Elasticity of Demand…",
+     "ဝယ်လိုအား elasticity",
+     "Inelastic ဝယ်လိုအား"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-133",
@@ -5594,7 +6963,16 @@
     "explanationMm": "စက်ရုံညစ်ညမ်းမှုသည် negative externality ၏ ဥပမာ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ပြင်ပသက်ရောက်မှုများနှင့် ဈေးကွက်ပျက်ကွက်မှု",
+    "titleEn": "Externalities and Market Failure",
+    "labels": [
+     "Externalities and Market Fa…",
+     "အနုတ်လက္ခဏာ ပြင်ပသက်ရောက်မှု",
+     "အပြုသဘော ပြင်ပသက်ရောက်မှု"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-134",
@@ -5636,7 +7014,16 @@
     "explanationMm": "အမျိုးသားကာကွယ်ရေးသည် လူအားလုံးကို ကာကွယ်ပြီး တစ်ဦးသုံးစွဲမှုက အခြားသူကို မလျှော့ချပါ။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "အများပြည်သူပစ္စည်းများနှင့် Free Rider ပြဿနာ",
+    "titleEn": "Public Goods and the Free Rider Problem",
+    "labels": [
+     "Public Goods and the Free R…",
+     "အများပြည်သူပစ္စည်း၏ လက္ခဏာများ",
+     "Free rider ပြဿနာ"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-135",
@@ -5678,7 +7065,17 @@
     "explanationMm": "Progressive tax တွင် ဝင်ငွေများသူများက ဝင်ငွေ၏ ရာခိုင်နှုန်း ပိုများစွာ ပေးရသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အခွန်အမျိုးအစားများ — Progressive၊ Regressive နှင့် Proport…",
+    "titleEn": "Progressive, Regressive and Proportional Taxes",
+    "labels": [
+     "Progressive အခွန်",
+     "Regressive နှင့် proportional အခွ…",
+     "အခွန်မူဝါဒ ဆွေးနွေးမှုများ",
+     "Progressive tax တွင် ဝင်ငွေများသူက ရာခိ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-136",
@@ -5720,7 +7117,17 @@
     "explanationMm": "Medicare သည် အသက် 65 နှစ်နှင့်အထက်သူများအတွက် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လူမှုဖူလုံရေး၊ Medicare နှင့် Entitlement အသုံးစရိတ်",
+    "titleEn": "Social Security, Medicare and Entitlements",
+    "labels": [
+     "Social Security",
+     "Medicare နှင့် Medicaid",
+     "ရေရှည်စိန်ခေါ်မှုများ",
+     "Social Security ကို လစာအခွန်ဖြင့် ရန်ပု…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-137",
@@ -5762,7 +7169,17 @@
     "explanationMm": "ဒေါ်လာအားနည်းလျှင် အမေရိကန်ပို့ကုန်များသည် နိုင်ငံခြားဝယ်သူများအတွက် ဈေးသက်သာလာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ငွေလဲနှုန်းများနှင့် ငွေကြေးတန်ဖိုး",
+    "titleEn": "Exchange Rates and Currency Value",
+    "labels": [
+     "ငွေလဲနှုန်း အဓိပ္ပာယ်",
+     "ငွေလဲနှုန်းကို သက်ရောက်သောအချက်မျ…",
+     "ပို့ကုန်နှင့် သွင်းကုန်အပေါ် သက်ရ…",
+     "ဒေါ်လာတက်လျှင် ပို့ကုန်များ ဈေးကြီးလာသည်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-138",
@@ -5804,7 +7221,16 @@
     "explanationMm": "Tariff သည် သွင်းကုန်အပေါ် ကောက်ခံသော အခွန် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ကုန်သွယ်ရေးအတားအဆီးများ — အကောက်ခွန်၊ ခွဲတမ်းနှင့် ပိတ်ဆို့…",
+    "titleEn": "Trade Barriers: Tariffs, Quotas and Embargoes",
+    "labels": [
+     "Trade Barriers: Tariffs, Qu…",
+     "အကောက်ခွန် (Tariff)",
+     "ခွဲတမ်းနှင့် ပိတ်ဆို့မှု"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-139",
@@ -5846,7 +7272,17 @@
     "explanationMm": "နှိုင်းယှဉ်အားသာချက်ဆိုသည်မှာ အခွင့်အလမ်းကုန်ကျစရိတ် ပိုနည်းစွာ ထုတ်လုပ်နိုင်ခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နှိုင်းယှဉ်အားသာချက် လက်တွေ့တွက်ချက်မှု",
+    "titleEn": "Comparative Advantage in Practice",
+    "labels": [
+     "အကြွင်းမဲ့အားသာချက်နှင့် နှိုင်းယ…",
+     "တွက်ချက်နည်း",
+     "အထူးပြုခြင်း၏ အကျိုး",
+     "နှိုင်းယှဉ်အားသာချက်သည် အခွင့်အလမ်းကုန်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-140",
@@ -5888,7 +7324,17 @@
     "explanationMm": "လူသားအရင်းအနှီးဆိုသည်မှာ ပညာရေးနှင့် လေ့ကျင့်မှုမှ ရရှိသော ကျွမ်းကျင်မှုများ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အလုပ်သမားဈေးကွက်၊ လုပ်ခလစာနှင့် လူသားအရင်းအနှီး",
+    "titleEn": "Labor Markets, Wages and Human Capital",
+    "labels": [
+     "လုပ်ခလစာ ဆုံးဖြတ်ပုံ",
+     "လူသားအရင်းအနှီး",
+     "အနည်းဆုံးလုပ်ခလစာနှင့် သမဂ္ဂများ",
+     "လုပ်ခလစာသည် ဝယ်လိုအားနှင့် ရောင်းလိုအား…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-141",
@@ -5930,7 +7376,14 @@
     "explanationMm": "Longitude သည် Prime Meridian မှ အရှေ့ သို့မဟုတ် အနောက် အကွာအဝေးကို တိုင်းတာသည်။"
    },
    "free": false,
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "လတ္တီတွဒ်၊ လောင်ဂျီတွဒ်နှင့် အချိန်ဇုန်များ",
+    "titleEn": "Latitude, Longitude and Time Zones",
+    "labels": [
+     "Latitude, Longitude and Time…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-142",
@@ -5972,7 +7425,17 @@
     "explanationMm": "ရာသီများသည် ကမ္ဘာမြေဝင်ရိုး တိမ်းစောင်းမှုကြောင့် ဖြစ်ပေါ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကမ္ဘာမြေနှင့် နေ ဆက်နွယ်မှု — ရာသီများ",
+    "titleEn": "Earth-Sun Relations and the Seasons",
+    "labels": [
+     "ဝင်ရိုးတိမ်းစောင်းမှု",
+     "Solstice နှင့် equinox",
+     "လတ္တီတွဒ်အလိုက် ကွာခြားမှု",
+     "ရာသီများသည် ဝင်ရိုးတိမ်းစောင်းမှုကြောင့…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-143",
@@ -6014,7 +7477,14 @@
     "explanationMm": "Situation ဆိုသည်မှာ အခြားနေရာများနှင့် ဆက်နွယ်မှုအရ တည်နေရာ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "အခြေချနေထိုင်မှုပုံစံများနှင့် Site/Situation",
+    "titleEn": "Settlement Patterns and Site and Situation",
+    "labels": [
+     "Settlement Patterns and Site…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-144",
@@ -6056,7 +7526,23 @@
     "explanationMm": "Megacity ဆိုသည်မှာ လူဦးရေ 10 သန်းနှင့်အထက် ရှိသော မြို့ပြဒေသ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မီဂါမြို့များနှင့် မြို့ပြစိန်ခေါ်မှုများ",
+    "titleEn": "Megacities and Urban Challenges",
+    "labels": [
+     "မီဂါမြို့ အဓိပ္ပာယ်",
+     "စိန်ခေါ်မှုများ",
+     "ဖြေရှင်းနည်းများ",
+     "Megacities and Urban Ch…"
+    ],
+    "values": [
+     37,
+     46,
+     59,
+     79
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-145",
@@ -6098,7 +7584,17 @@
     "explanationMm": "အထက်ပိုင်းအသုံးပြုမှုက အောက်ပိုင်းရေကို လျှော့ချလျှင် ပဋိပက္ခ ဖြစ်ပေါ်နိုင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သယံဇာတပဋိပက္ခများနှင့် စီမံခန့်ခွဲမှု",
+    "titleEn": "Resource Conflicts and Resource Management",
+    "labels": [
+     "ရှားပါးမှုနှင့် ယှဉ်ပြိုင်မှု",
+     "သယံဇာတနှင့် စီးပွားရေး",
+     "ပူးပေါင်းစီမံခန့်ခွဲမှု",
+     "မျှဝေသယံဇာတများအတွက် ယှဉ်ပြိုင်မှုက ပဋိ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-146",
@@ -6140,7 +7636,17 @@
     "explanationMm": "ရေကြီးကာကွယ်ရေး တည်ဆောက်ခြင်းသည် adaptation ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရာသီဥတုပြောင်းလဲမှု လိုက်လျောညီထွေမှုနှင့် လျှော့ချမှု",
+    "titleEn": "Climate Adaptation and Mitigation",
+    "labels": [
+     "Mitigation နှင့် adaptation ကွာခြ…",
+     "ထိခိုက်လွယ်သော ဒေသများ",
+     "ဒေသအဆင့် လုပ်ဆောင်ချက်များ",
+     "Mitigation က ထုတ်လွှတ်မှုလျှော့ချပြီး a…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-147",
@@ -6182,7 +7688,14 @@
     "explanationMm": "1 စင်တီမီတာသည် 1 ကီလိုမီတာဖြစ်သောကြောင့် 3 စင်တီမီတာသည် 3 ကီလိုမီတာ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "မြေပုံစကေး၊ သံလိုက်အိမ်မြှောင်နှင့် လမ်းကြောင်းရှာဖွေမှု",
+    "titleEn": "Map Scale, Compass and Navigation",
+    "labels": [
+     "Map Scale, Compass and Naviga…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-148",
@@ -6224,7 +7737,17 @@
     "explanationMm": "Himalaya တောင်တန်းများသည် plate နှစ်ခု တိုက်မိခြင်းကြောင့် ဖြစ်ပေါ်လာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကျောက်လွှာရွေ့လျားမှုနှင့် မြေမျက်နှာသွင်ပြင် ဖြစ်ပေါ်ပုံ",
+    "titleEn": "Plate Tectonics and Landform Formation",
+    "labels": [
+     "ကျောက်လွှာများ ရွေ့လျားခြင်း",
+     "နယ်နိမိတ် အမျိုးအစားများ",
+     "တိုက်ကြီးများ ရွေ့လျားမှုသက်သေ",
+     "Plate များ ရွေ့လျားမှုက တောင်တန်းနှင့်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-149",
@@ -6266,7 +7789,17 @@
     "explanationMm": "Gulf Stream က ဥရောပအနောက်ပိုင်းကို ပိုမိုနွေးထွေးစေသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သမုဒ္ဒရာရေစီးကြောင်းများ၊ လေများနှင့် ရာသီဥတုပုံစံများ",
+    "titleEn": "Ocean Currents, Winds and Weather Patterns",
+    "labels": [
+     "ရေစီးကြောင်းများ၏ သက်ရောက်မှု",
+     "ကမ္ဘာလုံးဆိုင်ရာ လေပုံစံများ",
+     "El Niño နှင့် La Niña",
+     "နွေးထွေးသောရေစီးကြောင်းက ကမ်းရိုးတန်းကိ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-150",
@@ -6308,7 +7841,14 @@
     "explanationMm": "Nation-state တွင် နိုင်ငံရေးနယ်နိမိတ်နှင့် ယဉ်ကျေးမှုအုပ်စု အနီးစပ်ဆုံး ကိုက်ညီသည်။"
    },
    "free": false,
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "နိုင်ငံနယ်နိမိတ်များနှင့် နိုင်ငံရေးပထဝီ",
+    "titleEn": "Borders, Nations and Political Geography",
+    "labels": [
+     "Borders, Nations and Politica…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-151",
@@ -6350,7 +7890,20 @@
     "explanationMm": "ဤအချက်က စာရင်းပါအာဏာများကို အကောင်အထည်ဖော်ရန် လိုအပ်သော ဥပဒေများ ပြုလုပ်ခွင့် ပေးသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Necessary and Proper Clause နှင့် သွယ်ဝိုက်အာဏာများ",
+    "titleEn": "The Necessary and Proper Clause and Implied Powers",
+    "labels": [
+     "x",
+     "y",
+     "The Necessary and Proper Cl…",
+     "အခြေခံစာသား"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-152",
@@ -6392,7 +7945,17 @@
     "explanationMm": "ပြည်နယ်ခြားခရီးသွားများကို ဝန်ဆောင်မှုပေးခြင်းသည် ပြည်နယ်အချင်းချင်း ကုန်သွယ်မှုနှင့် ဆက်စပ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Commerce Clause နှင့် ဖက်ဒရယ်ထိန်းချုပ်မှု",
+    "titleEn": "Commerce Clause and Federal Regulation",
+    "labels": [
+     "ပြည်နယ်အချင်းချင်း ကုန်သွယ်မှု",
+     "ကျယ်ပြန့်သော အဓိပ္ပာယ်ဖွင့်ဆိုမှု",
+     "ပြည်နယ်နှင့် မျှဝေမှု",
+     "Commerce Clause က ပြည်နယ်အချင်းချင်း ကု…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-153",
@@ -6434,7 +7997,17 @@
     "explanationMm": "သမ္မတ၏ pardon အာဏာသည် ဖက်ဒရယ်ရာဇဝတ်မှုများအတွက်သာ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အုပ်ချုပ်ရေးအမိန့်၊ လွတ်ငြိမ်းခွင့်နှင့် အုပ်ချုပ်ရေးအထူးအခ…",
+    "titleEn": "Executive Orders, Pardons and Executive Privilege",
+    "labels": [
+     "အုပ်ချုပ်ရေးအမိန့်",
+     "လွတ်ငြိမ်းခွင့် (pardon)",
+     "Executive privilege",
+     "Executive order သည် ရှိပြီးသားအာဏာအတွင်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-154",
@@ -6476,7 +8049,17 @@
     "explanationMm": "ဒုတိယသမ္မတသည် acting president ဖြစ်လာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သမ္မတဆက်ခံမှုနှင့် နှစ်ဆယ့်ငါးခုမြောက် ပြင်ဆင်ချက်",
+    "titleEn": "Presidential Succession and the Twenty-Fifth Amendment",
+    "labels": [
+     "ဒုတိယသမ္မတ ဆက်ခံခြင်း",
+     "မစွမ်းဆောင်နိုင်မှု",
+     "ဆက်ခံမှုအစဉ်",
+     "ဒုတိယသမ္မတသည် သမ္မတနေရာ လစ်လပ်လျှင် ဆက်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-155",
@@ -6518,7 +8101,17 @@
     "explanationMm": "Oversight သည် ဥပဒေနှင့် ရန်ပုံငွေ အကောင်အထည်ဖော်ပုံကို စောင့်ကြည့်ခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Congress ကော်မတီများနှင့် ဥပဒေပြုစောင့်ကြည့်မှု",
+    "titleEn": "Congressional Committees and Legislative Oversight",
+    "labels": [
+     "ကော်မတီအမျိုးအစားများ",
+     "ကြားနာမှုများ",
+     "စောင့်ကြည့်မှု၏ ရည်ရွယ်ချက်",
+     "Standing committee များသည် နယ်ပယ်အလိုက်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-156",
@@ -6560,7 +8153,17 @@
     "explanationMm": "Cloture အတွက် ပုံမှန်အားဖြင့် Senator 60 ဦး လိုအပ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Filibuster၊ Cloture နှင့် Senate လုပ်ထုံး",
+    "titleEn": "Filibuster, Cloture and Senate Procedure",
+    "labels": [
+     "Filibuster ဆိုသည်မှာ",
+     "Cloture",
+     "ထောက်ခံချက်နှင့် ဝေဖန်ချက်",
+     "Filibuster သည် Senate မဲခွဲမှုကို နှောင…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-157",
@@ -6602,7 +8205,17 @@
     "explanationMm": "House နေရာများကို သန်းခေါင်စာရင်း လူဦးရေအပေါ် အခြေခံ၍ ခွဲဝေသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နေရာခွဲဝေမှုနှင့် ကိုယ်စားလှယ်များအဖွဲ့",
+    "titleEn": "Apportionment and the House of Representatives",
+    "labels": [
+     "လူဦးရေအခြေပြု နေရာများ",
+     "ဆယ်နှစ်တစ်ကြိမ် သန်းခေါင်စာရင်း",
+     "ကိုယ်စားပြုမှု အငြင်းပွားမှုများ",
+     "House နေရာ 435 ခုကို လူဦးရေအရ ခွဲဝေသည်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-158",
@@ -6644,7 +8257,17 @@
     "explanationMm": "တစ်သက်တာ သက်တမ်းသည် တရားသူကြီးများကို နိုင်ငံရေးဖိအားမှ ကာကွယ်ရန် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "တရားသူကြီး ခန့်အပ်မှုနှင့် တစ်သက်တာ သက်တမ်း",
+    "titleEn": "Judicial Appointments and Lifetime Tenure",
+    "labels": [
+     "ခန့်အပ်ပုံ",
+     "တစ်သက်တာ သက်တမ်း၏ ရည်ရွယ်ချက်",
+     "ဖယ်ရှားခြင်းနှင့် လစာ",
+     "သမ္မတက အမည်တင်၊ Senate က အတည်ပြုသည်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-159",
@@ -6686,7 +8309,17 @@
     "explanationMm": "District court သည် သက်သေနှင့် အထောက်အထားများကို စတင်ကြားနာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဖက်ဒရယ်တရားရုံး အဆင့်သုံးဆင့်",
+    "titleEn": "Federal Court Structure: District, Circuit and Supreme Cour…",
+    "labels": [
+     "District court",
+     "Circuit court of appeals",
+     "တရားရုံးချုပ်",
+     "District court သည် အမှုစတင်ရာ အဆင့် ဖြစ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-160",
@@ -6728,7 +8361,17 @@
     "explanationMm": "Stare decisis သည် ယခင်စီရင်ထုံးများကို လိုက်နာခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Stare Decisis နှင့် စီရင်ထုံး ပြောင်းလဲပုံ",
+    "titleEn": "Stare Decisis and How Precedent Changes",
+    "labels": [
+     "အဓိပ္ပာယ်",
+     "ခွဲခြားခြင်းနှင့် ပယ်ဖျက်ခြင်း",
+     "တည်ငြိမ်မှုနှင့် ပြောင်းလဲမှု",
+     "Stare decisis သည် စီရင်ထုံးကို လိုက်နာခ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-161",
@@ -6770,7 +8413,17 @@
     "explanationMm": "Incorporation က Bill of Rights အကာအကွယ်များကို ပြည်နယ်များအပေါ် သက်ရောက်စေသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Incorporation Doctrine နှင့် ဆယ့်လေးခုမြောက် ပြင်ဆင်ချက်",
+    "titleEn": "Incorporation Doctrine and the Fourteenth Amendment",
+    "labels": [
+     "မူလကန့်သတ်ချက်",
+     "Due Process မှတစ်ဆင့်",
+     "ယနေ့သက်ရောက်မှု",
+     "Bill of Rights သည် မူလက ဖက်ဒရယ်ကိုသာ ကန…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-162",
@@ -6812,7 +8465,20 @@
     "explanationMm": "Prior restraint သည် ထုတ်ဝေခြင်းမပြုမီ ပိတ်ပင်ခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "စကားပြောလွတ်လပ်ခွင့် ကန့်သတ်ချက်များ",
+    "titleEn": "Freedom of Speech Limits: Incitement, Defamation and Prior…",
+    "labels": [
+     "x",
+     "y",
+     "Freedom of Speech Limits: I…",
+     "ကာကွယ်ထားသော စကား"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-163",
@@ -6854,7 +8520,17 @@
     "explanationMm": "Establishment Clause က တရားဝင်ဘာသာ သတ်မှတ်ခြင်းကို တားမြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Establishment နှင့် Free Exercise Clauses",
+    "titleEn": "Establishment and Free Exercise Clauses",
+    "labels": [
+     "Establishment Clause",
+     "Free Exercise Clause",
+     "နှစ်ချက်အကြား ချိန်ဆမှု",
+     "Establishment Clause က အစိုးရဘာသာသတ်မှတ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-164",
@@ -6896,7 +8572,17 @@
     "explanationMm": "Probable cause သည် ရာဇဝတ်မှု သို့မဟုတ် သက်သေရှိကြောင်း ယုံကြည်ရန် ကျိုးကြောင်းရှိသော အခြေခံ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရှာဖွေခွင့်အမိန့်၊ Probable Cause နှင့် Exclusionary Rule",
+    "titleEn": "Search Warrants, Probable Cause and Exclusionary Rule",
+    "labels": [
+     "စတုတ္ထပြင်ဆင်ချက်",
+     "ခြွင်းချက်များ",
+     "Exclusionary rule",
+     "Warrant အတွက် probable cause လိုသည်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-165",
@@ -6938,7 +8624,17 @@
     "explanationMm": "ထိန်းသိမ်းခံရပြီး မေးမြန်းခံရသောအခါ Miranda warning လိုအပ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Miranda အခွင့်အရေးနှင့် ထိန်းသိမ်းစစ်ဆေးမှု",
+    "titleEn": "Miranda Rights and Custodial Interrogation",
+    "labels": [
+     "Miranda v. Arizona (1966)",
+     "မည်သည့်အခါ လိုအပ်သလဲ",
+     "မလိုက်နာလျှင်",
+     "Miranda warning တွင် တိတ်ဆိတ်ခွင့်နှင့်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-166",
@@ -6980,7 +8676,17 @@
     "explanationMm": "Double jeopardy က တူညီသော မှုအတွက် နှစ်ကြိမ် စီရင်ခြင်းမှ တားသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Double Jeopardy၊ မိမိကိုယ်ကို မစွပ်စွဲခွင့်နှင့် တရားမျှတသေ…",
+    "titleEn": "Double Jeopardy, Self-Incrimination and Fair Trial Protecti…",
+    "labels": [
+     "Double jeopardy",
+     "မိမိကိုယ်ကို မစွပ်စွဲခွင့်",
+     "ဆဋ္ဌမပြင်ဆင်ချက်",
+     "Double jeopardy က တူညီမှုကို နှစ်ကြိမ်စ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-167",
@@ -7022,7 +8728,17 @@
     "explanationMm": "Plurality စနစ်တွင် မဲအများဆုံးရသူ အနိုင်ရသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရွေးကောက်ပွဲ စနစ်များ — Plurality၊ Runoff နှင့် Ranked-Choi…",
+    "titleEn": "Electoral Systems: Plurality, Runoff and Ranked-Choice Voti…",
+    "labels": [
+     "Plurality စနစ်",
+     "Runoff စနစ်",
+     "Ranked-choice voting",
+     "Plurality တွင် မဲအများဆုံးရသူ အနိုင်ရသည်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-168",
@@ -7064,7 +8780,17 @@
     "explanationMm": "Recall သည် သက်တမ်းမကုန်မီ အရာရှိကို ဖယ်ရှားရန် မဲခွဲခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Ballot Initiatives၊ Referendums နှင့် Recalls",
+    "titleEn": "Ballot Initiatives, Referendums and Recalls",
+    "labels": [
+     "Initiative",
+     "Referendum",
+     "Recall",
+     "Initiative ကို ပြည်သူက စတင်သည်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-169",
@@ -7106,7 +8832,17 @@
     "explanationMm": "Super PAC သည် ကိုယ်စားလှယ်လောင်းနှင့် လွတ်လပ်စွာ လုပ်ဆောင်ရသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Lobbying၊ PAC များနှင့် နိုင်ငံရေးလုပ်ဆောင်မှုအဖွဲ့များ",
+    "titleEn": "Lobbying, PACs and Political Action Committees",
+    "labels": [
+     "Lobbying",
+     "PAC များ",
+     "အကျိုးနှင့် စိုးရိမ်မှု",
+     "Lobbying သည် တောင်းဆိုခွင့်နှင့် ဆက်စပ်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-170",
@@ -7148,7 +8884,23 @@
     "explanationMm": "52% ±3 ဆိုသည်မှာ 49% မှ 55% အတွင်း ဖြစ်နိုင်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "လူထုအမြင် စစ်တမ်းများ — နမူနာနှင့် အမှားအယွင်း အတိုင်းအတာ",
+    "titleEn": "Public Opinion Polls: Sampling and Margin of Error",
+    "labels": [
+     "ကိုယ်စားပြု နမူနာ",
+     "Margin of error",
+     "မေးခွန်းစာသား",
+     "Public Opinion Polls: S…"
+    ],
+    "values": [
+     57,
+     80,
+     51,
+     73
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-171",
@@ -7190,7 +8942,23 @@
     "explanationMm": "အစိုးရကျောင်းများကို ပြည်နယ်နှင့် ဒေသအစိုးရများက အဓိက လည်ပတ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ပညာရေး၊ ကျန်းမာရေးနှင့် သယ်ယူပို့ဆောင်ရေးတွင် ဖက်ဒရယ်စနစ်",
+    "titleEn": "Federalism in Education, Health and Transportation Policy",
+    "labels": [
+     "ပညာရေး",
+     "ကျန်းမာရေး",
+     "သယ်ယူပို့ဆောင်ရေး",
+     "Federalism in Education…"
+    ],
+    "values": [
+     49,
+     69,
+     56,
+     78
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-172",
@@ -7232,7 +9000,17 @@
     "explanationMm": "Rulemaking တွင် အဆိုပြုချက်ထုတ်ပြန်ပြီး ပြည်သူ့မှတ်ချက် လက်ခံရသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အုပ်ချုပ်ရေးဥပဒေနှင့် ဖက်ဒရယ်စည်းမျဉ်း ပြုလုပ်ပုံ",
+    "titleEn": "Administrative Law and Federal Rulemaking",
+    "labels": [
+     "ဌာနများ၏ အခန်းကဏ္ဍ",
+     "အများပြည်သူ မှတ်ချက်",
+     "တရားရုံး စစ်ဆေးမှု",
+     "ဌာနများက အသေးစိတ်စည်းမျဉ်းများ ပြုလုပ်သ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-173",
@@ -7274,7 +9052,20 @@
     "explanationMm": "Habeas corpus က ထိန်းသိမ်းမှုကို တရားရုံးတွင် စိန်ခေါ်ခွင့် ပေးသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အရေးပေါ်အာဏာနှင့် စစ်ကာလ လွတ်လပ်ခွင့်များ",
+    "titleEn": "Emergency Powers and Civil Liberties in Wartime",
+    "labels": [
+     "x",
+     "y",
+     "Emergency Powers and Civil…",
+     "အရေးပေါ်အခြေအနေ"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-174",
@@ -7316,7 +9107,23 @@
     "explanationMm": "ဖက်ဒရယ်ရွေးကောက်ပွဲ မဲပေးခွင့်သည် နိုင်ငံသားများအတွက်သာ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "နိုင်ငံသားမဟုတ်သူများ၏ အခွင့်အရေးနှင့် ရွှေ့ပြောင်းမှုဆိုင်…",
+    "titleEn": "Rights of Noncitizens and Immigration Due Process",
+    "labels": [
+     "အခြေခံအကာအကွယ်",
+     "ပြည်နှင်ဒဏ် လုပ်ထုံး",
+     "နိုင်ငံသားဖြစ်ခြင်း",
+     "Rights of Noncitizens a…"
+    ],
+    "values": [
+     56,
+     50,
+     41,
+     92
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-175",
@@ -7358,7 +9165,17 @@
     "explanationMm": "'Shall' သည် လိုအပ်ချက် သို့မဟုတ် တာဝန်ကို ပြသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "စာရွက်စာတမ်း ခွဲခြမ်းစိတ်ဖြာမှု — ဖွဲ့စည်းပုံကို မူရင်းရင်း…",
+    "titleEn": "Document Analysis: Reading the Constitution as a Primary So…",
+    "labels": [
+     "ဖွဲ့စည်းပုံ ခွဲခြမ်းခြင်း",
+     "စကားလုံးများ၏ အရေးပါမှု",
+     "ပြင်ဆင်ချက်နှင့် မူရင်း",
+     "လုပ်ဆောင်သူ၊ အာဏာနှင့် ကန့်သတ်ချက်ကို ရ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-176",
@@ -7400,7 +9217,16 @@
     "explanationMm": "Mayflower Compact သည် ကိုယ်ပိုင်အုပ်ချုပ်မှုအတွက် သဘောတူညီချက် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "Jamestown၊ Plymouth နှင့် အစောပိုင်း အင်္ဂလိပ်ကိုလိုနီများ…",
+    "titleEn": "Jamestown, Plymouth and Early English Colonies Compared",
+    "labels": [
+     "Jamestown",
+     "Plymouth",
+     "Jamestown (1607)"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-177",
@@ -7442,7 +9268,17 @@
     "explanationMm": "Great Awakening က ရိုးရာအာဏာကို မေးခွန်းထုတ်ရန် အားပေးခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "Great Awakening နှင့် ကိုလိုနီအမှတ်အသား",
+    "titleEn": "The Great Awakening and Colonial Identity",
+    "labels": [
+     "ဘာသာရေးနိုးကြားမှု",
+     "အာဏာကို မေးခွန်းထုတ်ခြင်း",
+     "မျှဝေအတွေ့အကြုံ",
+     "Great Awakening သည် 1730–40 များတွင် ဖြ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-178",
@@ -7484,7 +9320,19 @@
     "explanationMm": "ဗြိတိန်သည် စစ်အကြွေးနှင့် ကာကွယ်ရေးကုန်ကျစရိတ်အတွက် အခွန်ကောက်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ပြင်သစ်-အင်ဒီးယန်း စစ်ပွဲနှင့် ၎င်း၏ အကျိုးဆက်များ",
+    "titleEn": "French and Indian War and Its Consequences",
+    "labels": [
+     "n",
+     "term",
+     "French and Indian War and…"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-179",
@@ -7526,7 +9374,17 @@
     "explanationMm": "Tea Party သည် ကိုယ်စားပြုမှုမရှိဘဲ အခွန်ကောက်ခြင်းကို ဆန့်ကျင်ခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "Boston Massacre၊ Tea Party နှင့် တိုးပွားလာသော ဆန့်ကျင်မှု",
+    "titleEn": "Boston Massacre, Tea Party and Escalating Resistance",
+    "labels": [
+     "Boston Massacre (1770)",
+     "Boston Tea Party (1773)",
+     "တိုးပွားလာသော ပဋိပက္ခ",
+     "Boston Massacre တွင် ကိုလိုနီသား ငါးဦး…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-180",
@@ -7568,7 +9426,17 @@
     "explanationMm": "Common Sense က ဗြိတိန်မှ လွတ်လပ်ရေးကို ထောက်ခံခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "Common Sense နှင့် လွတ်လပ်ရေးအတွက် အကြောင်းပြချက်",
+    "titleEn": "Common Sense and the Argument for Independence",
+    "labels": [
+     "Thomas Paine ၏ စာအုပ်",
+     "အဓိကအကြောင်းပြချက်များ",
+     "သက်ရောက်မှု",
+     "Common Sense ကို Thomas Paine က 1776 တွ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-181",
@@ -7610,7 +9478,17 @@
     "explanationMm": "Washington သည် သက်တမ်းနှစ်ကြိမ်သာ ထမ်းဆောင်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Washington ၏ သမ္မတသက်တမ်းနှင့် စံနမူနာများ",
+    "titleEn": "Washington's Presidency and Precedents",
+    "labels": [
+     "ပထမသမ္မတ",
+     "ပြည်တွင်းမူဝါဒ",
+     "နှုတ်ဆက်မိန့်ခွန်း",
+     "Washington က cabinet နှင့် သက်တမ်းနှစ်က…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-182",
@@ -7652,7 +9530,17 @@
     "explanationMm": "Louisiana Purchase က နိုင်ငံနယ်မြေကို နှစ်ဆခန့် ကျယ်ပြန့်စေခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "Jefferson၊ Louisiana Purchase နှင့် Embargo",
+    "titleEn": "Jefferson, the Louisiana Purchase and Embargo",
+    "labels": [
+     "Louisiana Purchase (1803)",
+     "ဖွဲ့စည်းပုံဆိုင်ရာ မေးခွန်း",
+     "Embargo Act (1807)",
+     "Louisiana Purchase က နယ်မြေကို နှစ်ဆခန့…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-183",
@@ -7694,7 +9582,17 @@
     "explanationMm": "ဗြိတိန်၏ သင်္ဘောသားအတင်းခေါ်ယူမှုသည် စစ်အကြောင်းရင်းတစ်ခု ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "1812 စစ်ပွဲနှင့် အမျိုးသားရေးစိတ်ဓာတ်",
+    "titleEn": "War of 1812 and Nationalism",
+    "labels": [
+     "အကြောင်းရင်းများ",
+     "စစ်ပွဲဖြစ်ရပ်များ",
+     "အကျိုးဆက်",
+     "Impressment သည် စစ်အကြောင်းရင်းတစ်ခု ဖြ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-184",
@@ -7736,7 +9634,17 @@
     "explanationMm": "Jackson က ဘဏ်ကို အခွင့်ထူးခံအဖွဲ့အဖြစ် မြင်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "Jacksonian Democracy နှင့် ဘဏ်စစ်ပွဲ",
+    "titleEn": "Jacksonian Democracy and the Bank War",
+    "labels": [
+     "မဲပေးခွင့် ကျယ်ပြန့်ခြင်း",
+     "ဘဏ်စစ်ပွဲ",
+     "Spoils system",
+     "အဖြူရောင်အမျိုးသား မဲပေးခွင့် ကျယ်ပြန့်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-185",
@@ -7778,7 +9686,17 @@
     "explanationMm": "Manifest Destiny သည် တိုက်တစ်ဝန်း ကျယ်ပြန့်ရန် အယူအဆ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "Manifest Destiny၊ Texas သိမ်းပိုက်မှုနှင့် မက္ကဆီကို-အမေရိက…",
+    "titleEn": "Manifest Destiny, Texas Annexation and the Mexican-American…",
+    "labels": [
+     "Manifest Destiny",
+     "Texas နှင့် စစ်ပွဲ",
+     "ကျွန်စနစ် အငြင်းပွားမှု",
+     "Manifest Destiny က အနောက်ကျယ်ပြန့်မှုကိ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-186",
@@ -7820,7 +9738,17 @@
     "explanationMm": "Kansas တွင် ကျွန်စနစ်ကျယ်ပြန့်မှုအပေါ် ပဋိပက္ခ ဖြစ်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "Bleeding Kansas နှင့် ပြည်တွင်းစစ်သို့ လမ်းကြောင်း",
+    "titleEn": "Bleeding Kansas and the Road to Civil War",
+    "labels": [
+     "Kansas-Nebraska Act (1854)",
+     "အကြမ်းဖက်မှု",
+     "ပါတီစနစ် ပြိုကွဲမှု",
+     "Popular sovereignty က Kansas ပဋိပက္ခ ဖြ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-187",
@@ -7862,7 +9790,17 @@
     "explanationMm": "Lincoln က တန်းတူညီမျှမှုနှင့် ဒီမိုကရေစီကို အလေးပေးခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "Gettysburg မိန့်ခွန်းနှင့် ပြည်ထောင်စု၏ အဓိပ္ပာယ်",
+    "titleEn": "Gettysburg Address and the Meaning of the Union",
+    "labels": [
+     "Gettysburg တိုက်ပွဲ",
+     "Lincoln ၏ မိန့်ခွန်း",
+     "အဓိပ္ပာယ်",
+     "Gettysburg သည် 1863 အလှည့်အပြောင်း ဖြစ်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-188",
@@ -7904,7 +9842,17 @@
     "explanationMm": "Bureau က ပညာရေး၊ အစားအစာ၊ ဆေးကုသမှုနှင့် အလုပ်အကိုင် ကူညီခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "Freedmen's Bureau နှင့် လူမည်းနိုင်ငံရေး ပါဝင်မှု",
+    "titleEn": "Freedmen's Bureau and Black Political Participation",
+    "labels": [
+     "Freedmen's Bureau",
+     "နိုင်ငံရေး ပါဝင်မှု",
+     "ဆန့်ကျင်မှုနှင့် အဆုံးသတ်",
+     "Freedmen's Bureau က ပညာရေးနှင့် အကူအညီ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-189",
@@ -7946,7 +9894,17 @@
     "explanationMm": "တိုက်ဖြတ်မီးရထားက အရှေ့နှင့် အနောက်ကို ဆက်သွယ်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အနောက်ပိုင်း မီးရထား၊ သတ္တုတူးဖော်မှုနှင့် မွေးမြူရေးနယ်မြေ…",
+    "titleEn": "Westward Railroads, Mining and Cattle Frontiers",
+    "labels": [
+     "တိုက်ဖြတ်မီးရထား",
+     "သတ္တုနှင့် မွေးမြူရေး",
+     "ဒေသခံလူမျိုးများအပေါ် သက်ရောက်မှု",
+     "တိုက်ဖြတ်မီးရထားသည် 1869 တွင် ပြီးစီးခဲ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-190",
@@ -7988,7 +9946,17 @@
     "explanationMm": "Pendleton Act က အရည်အချင်းအခြေပြု ခန့်အပ်မှုစနစ် ဖန်တီးခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "Gilded Age — နိုင်ငံရေးစက်ယန္တရားများနှင့် အဂတိပြုပြင်မှု",
+    "titleEn": "The Gilded Age: Political Machines and Corruption Reform",
+    "labels": [
+     "နိုင်ငံရေးစက်ယန္တရား",
+     "အဂတိလိုက်စားမှု",
+     "ပြုပြင်ပြောင်းလဲမှုများ",
+     "Political machine များက အကူအညီဖြင့် မဲရ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-191",
@@ -8030,7 +9998,17 @@
     "explanationMm": "The Jungle က အစားအစာနှင့် အသားဘေးကင်းရေး ဥပဒေများ ဖြစ်စေခဲ့သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Muckraker များနှင့် Progressive စုံစမ်းစစ်ဆေးမှုများ",
+    "titleEn": "Muckrakers and Progressive Investigations",
+    "labels": [
+     "Muckraker ဆိုသည်မှာ",
+     "ထင်ရှားသော လုပ်ဆောင်မှုများ",
+     "သတင်းနှင့် ဒီမိုကရေစီ",
+     "Muckraker များက ပြဿနာများကို ဖော်ထုတ်ခဲ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-192",
@@ -8072,7 +10050,17 @@
     "explanationMm": "နှစ်ဆယ့်တစ်ခုမြောက် ပြင်ဆင်ချက်က Prohibition ကို ပယ်ဖျက်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အရက်တားမြစ်လှုပ်ရှားမှု၊ Prohibition နှင့် ဆယ့်ရှစ်ခုမြောက်…",
+    "titleEn": "Temperance, Prohibition and the Eighteenth Amendment",
+    "labels": [
+     "Temperance လှုပ်ရှားမှု",
+     "Prohibition (1920–1933)",
+     "ပယ်ဖျက်ခြင်း",
+     "Temperance လှုပ်ရှားမှုက အရက်တားမြစ်ရန်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-193",
@@ -8114,7 +10102,17 @@
     "explanationMm": "အပ်ငွေရှင်များ အပြိုင်ထုတ်ယူခြင်းက ဘဏ်အကျပ်အတည်း ဖြစ်စေခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "1929 စတော့ဈေးကွက် ပြိုကွဲမှုနှင့် ဘဏ်အကျပ်အတည်း",
+    "titleEn": "Stock Market Crash of 1929 and Banking Panic",
+    "labels": [
+     "ဈေးကွက်ပြိုကွဲမှု",
+     "ဘဏ်အကျပ်အတည်း",
+     "အကြောင်းရင်းများစွာ",
+     "1929 တွင် စတော့ဈေးကွက် ပြိုကွဲခဲ့သည်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-194",
@@ -8156,7 +10154,17 @@
     "explanationMm": "Pearl Harbor တိုက်ခိုက်မှုအပြီးတွင် အမေရိကသည် ဂျပန်ကို စစ်ကြေညာခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "Pearl Harbor နှင့် အမေရိကန် ဒုတိယကမ္ဘာစစ်သို့ ဝင်ရောက်မှု",
+    "titleEn": "Pearl Harbor and United States Entry into World War II",
+    "labels": [
+     "စစ်မတိုင်မီ",
+     "Pearl Harbor တိုက်ခိုက်မှု",
+     "စစ်ပွဲကျယ်ပြန့်မှု",
+     "Lend-Lease က မဟာမိတ်များကို ထောက်ပံ့ခဲ့…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-195",
@@ -8198,7 +10206,17 @@
     "explanationMm": "Marshall Plan က အနောက်ဥရောပ ပြန်လည်တည်ဆောက်ရန် စီးပွားရေးအကူအညီ ပေးခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "Marshall Plan၊ NATO နှင့် Berlin လေကြောင်းပို့ဆောင်မှု",
+    "titleEn": "The Marshall Plan, NATO and the Berlin Airlift",
+    "labels": [
+     "Marshall Plan",
+     "Berlin လေကြောင်းပို့ဆောင်မှု",
+     "NATO",
+     "Marshall Plan က ဥရောပ ပြန်လည်တည်ဆောက်ရန…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-196",
@@ -8240,7 +10258,16 @@
     "explanationMm": "မြစ်များက စိုက်ပျိုးရေးနှင့် သယ်ယူပို့ဆောင်ရေးအတွက် ရေပေးခဲ့သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "ရှေးဟောင်းမြစ်ဝှမ်းယဉ်ကျေးမှုများ နှိုင်းယှဉ်ချက်",
+    "titleEn": "Ancient River Valley Civilizations Compared",
+    "labels": [
+     "Ancient River Valle…",
+     "B",
+     "မြစ်များ၏ အရေးပါမှု"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-197",
@@ -8282,7 +10309,17 @@
     "explanationMm": "Athens သည် နိုင်ငံသားများ တိုက်ရိုက်မဲပေးသော ဒီမိုကရေစီကို ဖော်ဆောင်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ဂရိဒီမိုကရေစီနှင့် ရောမသမ္မတနိုင်ငံ အဖွဲ့အစည်းများ",
+    "titleEn": "Greek Democracy and Roman Republic Institutions",
+    "labels": [
+     "Athens ဒီမိုကရေစီ",
+     "ရောမသမ္မတနိုင်ငံ",
+     "အမွေအနှစ်",
+     "Athens တွင် တိုက်ရိုက်ဒီမိုကရေစီ ရှိခဲ့…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-198",
@@ -8324,7 +10361,17 @@
     "explanationMm": "အနောက်ရောမအင်ပါယာသည် 476 တွင် ကျဆင်းခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ရောမအင်ပါယာ — ကျယ်ပြန့်မှု၊ ဥပဒေနှင့် ကျဆင်းမှု",
+    "titleEn": "Roman Empire: Expansion, Law and Decline",
+    "labels": [
+     "ကျယ်ပြန့်မှု",
+     "ဥပဒေနှင့် အုပ်ချုပ်မှု",
+     "ကျဆင်းမှု",
+     "ရောမသည် မြေထဲပင်လယ်တစ်ဝန်း ကျယ်ပြန့်ခဲ့…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-199",
@@ -8366,7 +10413,17 @@
     "explanationMm": "Silk Road သည် အာရှနှင့် ဥရောပကို ဆက်သွယ်သော လမ်းကြောင်းကွန်ရက် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ပိုးလမ်းမကုန်သွယ်မှုနှင့် ယဉ်ကျေးမှုဖလှယ်မှု",
+    "titleEn": "Silk Road Trade and Cultural Exchange",
+    "labels": [
+     "ကုန်သွယ်လမ်းကြောင်းများ",
+     "အယူအဆများ ပျံ့နှံ့မှု",
+     "ရောဂါနှင့် အန္တရာယ်",
+     "Silk Road သည် လမ်းကြောင်းများစွာ၏ ကွန်ရ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-200",
@@ -8408,7 +10465,17 @@
     "explanationMm": "မြေပေးခြင်းအစား သစ္စာနှင့် စစ်မှုထမ်းခြင်းကို ရယူခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "အလယ်ခေတ် မြေပိုင်ရှင်စနစ်၊ လယ်ယာစနစ်နှင့် Crusade စစ်ပွဲများ",
+    "titleEn": "Medieval Feudalism, Manorialism and the Crusades",
+    "labels": [
+     "Feudalism",
+     "Manorialism",
+     "Crusades",
+     "Feudalism တွင် မြေနှင့် သစ္စာဖလှယ်ခဲ့သည်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-201",
@@ -8450,7 +10517,17 @@
     "explanationMm": "Pax Mongolica သည် မွန်ဂိုအုပ်ချုပ်မှုအောက် ကုန်သွယ်မှုလုံခြုံခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "မွန်ဂိုအင်ပါယာနှင့် ယူရေးရှားကုန်သွယ်မှု",
+    "titleEn": "Mongol Empire and Eurasian Trade",
+    "labels": [
+     "အင်ပါယာတည်ထောင်ခြင်း",
+     "Pax Mongolica",
+     "ခွဲထွက်မှုနှင့် အမွေ",
+     "Genghis Khan က 1206 တွင် စည်းလုံးစေခဲ့သ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-202",
@@ -8492,7 +10569,17 @@
     "explanationMm": "ပုံနှိပ်စက်က စာအုပ်များကို ဈေးသက်သာပြီး ကျယ်ပြန့်စေခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "Renaissance လူသားဝါဒနှင့် ပုံနှိပ်စက်",
+    "titleEn": "Renaissance Humanism and Printing Press",
+    "labels": [
+     "Renaissance",
+     "Humanism",
+     "ပုံနှိပ်စက်",
+     "Renaissance သည် ယဉ်ကျေးမှုနိုးကြားမှု ဖ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-203",
@@ -8534,7 +10621,17 @@
     "explanationMm": "95 Theses က ကက်သလစ်ဘုရားကျောင်း၏ လုပ်ဆောင်မှုများကို ဝေဖန်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ပရိုတက်စတင့် ပြုပြင်ပြောင်းလဲမှုနှင့် ဘာသာရေးစစ်ပွဲများ",
+    "titleEn": "Protestant Reformation and Religious Wars",
+    "labels": [
+     "Luther ၏ စိန်ခေါ်မှု",
+     "ခရစ်ယာန်ဘာသာ ကွဲထွက်မှု",
+     "စစ်ပွဲများနှင့် ငြိမ်းချမ်းမှု",
+     "Luther က 1517 တွင် 95 Theses ထုတ်ပြန်ခဲ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-204",
@@ -8576,7 +10673,17 @@
     "explanationMm": "Columbian Exchange သည် အပင်၊ တိရစ္ဆာန်၊ လူနှင့် ရောဂါများ ဖလှယ်ခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရှာဖွေတွေ့ရှိမှုခေတ် — အကြောင်းရင်းနှင့် ကမ္ဘာလုံးဆိုင်ရာ သ…",
+    "titleEn": "Age of Exploration: Causes and Global Effects",
+    "labels": [
+     "အကြောင်းရင်းများ",
+     "ခရီးစဉ်များ",
+     "ကမ္ဘာလုံးဆိုင်ရာ သက်ရောက်မှု",
+     "ပင်လယ်လမ်းအသစ်နှင့် ကုန်သွယ်မှုအမြတ်ကို…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-205",
@@ -8618,7 +10725,17 @@
     "explanationMm": "Middle Passage သည် ကျွန်ခံရသော အာဖရိကလူမျိုးများ၏ အတ္တလန္တိတ်ဖြတ်ခရီး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "အတ္တလန္တိတ် ကျွန်ကုန်သွယ်မှုနှင့် Middle Passage",
+    "titleEn": "Atlantic Slave Trade and the Middle Passage",
+    "labels": [
+     "ကုန်သွယ်မှုစနစ်",
+     "Middle Passage",
+     "သက်ရောက်မှုနှင့် ဖျက်သိမ်းမှု",
+     "လူသန်းပေါင်းများစွာကို အတင်းအကျပ် သယ်ဆေ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-206",
@@ -8660,7 +10777,17 @@
     "explanationMm": "Haiti တော်လှန်ရေးကို ကျွန်ခံရသူများက အဓိက ဦးဆောင်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ဉာဏ်အလင်းခေတ် တော်လှန်ရေးများ — ပြင်သစ်နှင့် ဟေတီ",
+    "titleEn": "Enlightenment Revolutions: France and Haiti",
+    "labels": [
+     "ပြင်သစ်တော်လှန်ရေး",
+     "ဟေတီတော်လှန်ရေး",
+     "အယူအဆများ ပျံ့နှံ့မှု",
+     "ပြင်သစ်တော်လှန်ရေးသည် 1789 တွင် စတင်ခဲ့…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-207",
@@ -8702,7 +10829,17 @@
     "explanationMm": "စက်မှုတော်လှန်ရေးသည် ဗြိတိန်တွင် စတင်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ဗြိတိန်တွင် စက်မှုတော်လှန်ရေးနှင့် ၎င်း၏ ပျံ့နှံ့မှု",
+    "titleEn": "Industrial Revolution in Britain and Its Spread",
+    "labels": [
+     "ဗြိတိန်တွင် စတင်ခြင်း",
+     "လူ့အဖွဲ့အစည်း ပြောင်းလဲမှု",
+     "ကမ္ဘာသို့ ပျံ့နှံ့မှု",
+     "စက်မှုတော်လှန်ရေးသည် ဗြိတိန်တွင် စတင်ခဲ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-208",
@@ -8744,7 +10881,17 @@
     "explanationMm": "ကုန်ကြမ်းနှင့် ဈေးကွက်လိုအပ်ချက်သည် နယ်ချဲ့စနစ်၏ အကြောင်းရင်းတစ်ခု ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "အာဖရိကနှင့် အာရှတွင် နယ်ချဲ့စနစ်",
+    "titleEn": "Imperialism in Africa and Asia",
+    "labels": [
+     "နယ်ချဲ့စနစ် အကြောင်းရင်း",
+     "အာဖရိက ခွဲဝေမှု",
+     "ဆန့်ကျင်မှုနှင့် သက်ရောက်မှု",
+     "ကုန်ကြမ်းနှင့် ဈေးကွက်သည် နယ်ချဲ့အကြောင…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-209",
@@ -8786,7 +10933,17 @@
     "explanationMm": "စစ်အင်အား၊ မဟာမိတ်၊ နယ်ချဲ့စနစ်နှင့် အမျိုးသားရေးတို့သည် အဓိကအကြောင်းရင်းများ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ပထမကမ္ဘာစစ် အကြောင်းရင်းများ — မဟာမိတ်၊ စစ်အင်အားနှင့် အမျိ…",
+    "titleEn": "World War I Causes: Alliances, Militarism and Nationalism",
+    "labels": [
+     "အကြောင်းရင်းလေးခု",
+     "မဟာမိတ်စနစ်",
+     "အမျိုးသားရေး",
+     "Militarism၊ alliances၊ imperialism၊ nat…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-210",
@@ -8828,7 +10985,17 @@
     "explanationMm": "ကိုလိုနီဖျက်သိမ်းမှုသည် ကိုလိုနီများ လွတ်လပ်ရေးရခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "1945 နောက်ပိုင်း ကိုလိုနီဖျက်သိမ်းမှုနှင့် လွတ်လပ်ရေးလှုပ်ရ…",
+    "titleEn": "Decolonization and Independence Movements After 1945",
+    "labels": [
+     "စစ်အပြီးအခြေအနေ",
+     "လွတ်လပ်ရေးရပုံများ",
+     "စိန်ခေါ်မှုများ",
+     "ဒုတိယကမ္ဘာစစ်အပြီးတွင် ကိုလိုနီအင်ပါယာမ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-211",
@@ -8870,7 +11037,20 @@
     "explanationMm": "ဘတ်ဂျက်ကန့်သတ်ချက်သည် ဝင်ငွေနှင့် ဈေးနှုန်းအရ ဝယ်နိုင်သော ပေါင်းစပ်မှုများကို ပြသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "စားသုံးသူရွေးချယ်မှု၊ အသုံးဝင်မှုနှင့် ဘတ်ဂျက်ကန့်သတ်ချက်",
+    "titleEn": "Consumer Choice, Utility and Budget Constraints",
+    "labels": [
+     "x",
+     "y",
+     "Consumer Choice, Utility an…",
+     "အသုံးဝင်မှု (utility)"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-212",
@@ -8912,7 +11092,17 @@
     "explanationMm": "ပုံသေအရင်းအမြစ်အပေါ် အလုပ်သမားထပ်ထည့်လျှင် ထပ်တိုးထုတ်လုပ်မှု လျော့လာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အနားသတ်ထုတ်လုပ်မှု လျော့နည်းခြင်းနှင့် ထုတ်လုပ်မှုကုန်ကျစရိ…",
+    "titleEn": "Diminishing Marginal Returns and Production Costs",
+    "labels": [
+     "ထုတ်လုပ်မှုအချက်များ",
+     "Diminishing marginal returns",
+     "ကုန်ကျစရိတ်အမျိုးအစားများ",
+     "ရေတိုတွင် အချို့အချက်များ ပုံသေ ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-213",
@@ -8954,7 +11144,16 @@
     "explanationMm": "ဝင်ရောက်မှုကြောင့် ရေရှည်စီးပွားရေးအမြတ်သည် သုညခန့် ဖြစ်လာသည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ရေရှည်တွင် ပြည့်စုံသောပြိုင်ဆိုင်မှု",
+    "titleEn": "Perfect Competition in the Long Run",
+    "labels": [
+     "Perfect Competition in the…",
+     "လက္ခဏာများ",
+     "ရေတိုအမြတ်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-214",
@@ -8996,7 +11195,16 @@
     "explanationMm": "Monopoly သည် ဈေးနှုန်းမြင့်ပြီး ပမာဏနည်းစွာ ရောင်းသည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "လက်ဝါးကြီးအုပ်ဈေးနှုန်းနှင့် Deadweight Loss",
+    "titleEn": "Monopoly Pricing and Deadweight Loss",
+    "labels": [
+     "Monopoly Pricing and Deadwe…",
+     "လက်ဝါးကြီးအုပ်",
+     "ဈေးနှုန်းနှင့် ပမာဏ"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-215",
@@ -9038,7 +11246,16 @@
     "explanationMm": "Oligopoly တွင် လုပ်ငန်းကြီးအနည်းငယ်က လွှမ်းမိုးသည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "Oligopoly၊ Cartel များနှင့် Game Theory အခြေခံ",
+    "titleEn": "Oligopoly, Cartels and Game Theory Basics",
+    "labels": [
+     "Oligopoly, Cartels and Game…",
+     "Oligopoly",
+     "Cartel များ"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-216",
@@ -9080,7 +11297,16 @@
     "explanationMm": "လုပ်ငန်းများစွာသည် အလားတူသော်လည်း ကွဲပြားသောပစ္စည်းများ ရောင်းသည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "Monopolistic Competition နှင့် ပစ္စည်းကွဲပြားမှု",
+    "titleEn": "Monopolistic Competition and Product Differentiation",
+    "labels": [
+     "Monopolistic Competition an…",
+     "လက္ခဏာများ",
+     "ကြော်ငြာနှင့် အမှတ်တံဆိပ်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-217",
@@ -9122,7 +11348,17 @@
     "explanationMm": "စုပေါင်းညှိနှိုင်းမှုသည် သမဂ္ဂနှင့် အလုပ်ရှင်အကြား ညှိနှိုင်းခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အလုပ်သမားသမဂ္ဂများ၊ စုပေါင်းညှိနှိုင်းမှုနှင့် သပိတ်များ",
+    "titleEn": "Labor Unions, Collective Bargaining and Strikes",
+    "labels": [
+     "သမဂ္ဂများ၏ အခန်းကဏ္ဍ",
+     "သပိတ်နှင့် ညှိနှိုင်းမှု",
+     "အကျိုးနှင့် ကုန်ကျစရိတ်",
+     "သမဂ္ဂများက စုပေါင်းညှိနှိုင်းသည်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-218",
@@ -9164,7 +11400,16 @@
     "explanationMm": "အသင့်အတင့်တိုးမြှင့်မှုများ၏ အလုပ်အကိုင်သက်ရောက်မှုသည် ပုံမှန်အားဖြင့် နည်းပါးသည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "အနည်းဆုံးလုပ်ခ — အလုပ်အကိုင် သက်ရောက်မှုနှင့် အထောက်အထား",
+    "titleEn": "Minimum Wage: Employment Effects and Evidence",
+    "labels": [
+     "Minimum Wage: Employment Ef…",
+     "ရည်ရွယ်ချက်",
+     "သီအိုရီခန့်မှန်းချက်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-219",
@@ -9206,7 +11451,16 @@
     "explanationMm": "ဈေးကွက်ဈေးထက် နိမ့်သော ငှားခထိန်းချုပ်မှုက ရှားပါးမှု ဖြစ်စေသည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ငှားရမ်းခထိန်းချုပ်မှုနှင့် အိမ်ရာရှားပါးမှု",
+    "titleEn": "Rent Control and Housing Shortages",
+    "labels": [
+     "Rent Control and Housing Sh…",
+     "ဈေးနှုန်းအမြင့်ဆုံး",
+     "ရှားပါးမှုနှင့် အရည်အသွေး"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-220",
@@ -9248,7 +11502,23 @@
     "explanationMm": "GDP သည် ဝင်ငွေဖြန့်ဝေမှုနှင့် ပတ်ဝန်းကျင်ပျက်စီးမှုကို တိုက်ရိုက်မတိုင်းပါ။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "GDP ကန့်သတ်ချက်များ — လူနေမှုဘဝနှင့် မြေအောက်စီးပွားရေး",
+    "titleEn": "GDP Limitations: Well-Being and the Underground Economy",
+    "labels": [
+     "GDP ဆိုသည်မှာ",
+     "မပါဝင်သောအရာများ",
+     "အခြားညွှန်းကိန်းများ",
+     "GDP Limitations: Well-B…"
+    ],
+    "values": [
+     38,
+     80,
+     44,
+     71
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-221",
@@ -9290,7 +11560,16 @@
     "explanationMm": "တောင်းဆိုမှုတိုးလျှင် ထုတ်လုပ်မှုနှင့် ဈေးနှုန်းများ တိုးလာနိုင်သည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "စုစုပေါင်းတောင်းဆိုမှုနှင့် စုစုပေါင်းထောက်ပံ့မှု ပုံစံ",
+    "titleEn": "Aggregate Demand and Aggregate Supply Model",
+    "labels": [
+     "Aggregate Demand and Aggreg…",
+     "Aggregate demand",
+     "Aggregate supply"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-222",
@@ -9332,7 +11611,20 @@
     "explanationMm": "Stagflation သည် ငွေဖောင်းပွမှုမြင့်၊ အလုပ်လက်မဲ့မြင့်ပြီး ကြီးထွားမှုနှေးခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Phillips Curve နှင့် Stagflation",
+    "titleEn": "The Phillips Curve and Stagflation",
+    "labels": [
+     "x",
+     "y",
+     "The Phillips Curve and Stag…",
+     "မူလဆက်စပ်မှု"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-223",
@@ -9374,7 +11666,17 @@
     "explanationMm": "အလုပ်လက်မဲ့ထောက်ပံ့မှုတိုးခြင်းသည် automatic stabilizer ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အလိုအလျောက်တည်ငြိမ်စေသူများနှင့် ဆုံးဖြတ်ချက်ချ ဘဏ္ဍာရေးမူဝ…",
+    "titleEn": "Automatic Stabilizers and Discretionary Fiscal Policy",
+    "labels": [
+     "Automatic stabilizers",
+     "Discretionary policy",
+     "အချိန်ကိုက်မှု ပြဿနာ",
+     "Automatic stabilizer များသည် ဥပဒေအသစ်မလ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-224",
@@ -9416,7 +11718,17 @@
     "explanationMm": "စာချုပ်ဝယ်ယူခြင်းက ဘဏ်စနစ်ထဲသို့ ငွေထည့်ပြီး အတိုးနှုန်း ကျဆင်းစေနိုင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဖက်ဒရယ်အရန်ဘဏ် ကိရိယာများ — Open Market နှင့် အရန်လိုအပ်ချက်",
+    "titleEn": "Federal Reserve Tools: Open Market Operations and Reserve R…",
+    "labels": [
+     "Open market operations",
+     "Federal funds rate",
+     "အခြားကိရိယာများ",
+     "Open market operations က ငွေကြေးထောက်ပံ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-225",
@@ -9458,7 +11770,16 @@
     "explanationMm": "Velocity သည် ငွေကို ကာလတစ်ခုအတွင်း အသုံးပြုသော အကြိမ်ရေကို တိုင်းတာသည်။"
    },
    "free": false,
-   "diagram": "supply-demand"
+   "diagram": {
+    "type": "supply-demand",
+    "titleMm": "ငွေကြေးထောက်ပံ့မှု တိုင်းတာချက်များနှင့် ငွေကြေးလည်ပတ်နှုန်း",
+    "titleEn": "Money Supply Measures and Velocity of Money",
+    "labels": [
+     "Money Supply Measures and V…",
+     "M1 နှင့် M2",
+     "Velocity"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-226",
@@ -9500,7 +11821,17 @@
     "explanationMm": "အစိုးရချေးယူမှုက အတိုးနှုန်းမြင့်စေပြီး ပုဂ္ဂလိကရင်းနှီးမြှုပ်နှံမှုကို လျှော့နိုင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လိုငွေပြဘဏ္ဍာရေးနှင့် Crowding Out",
+    "titleEn": "Deficit Financing and Crowding Out",
+    "labels": [
+     "လိုငွေနှင့် အကြွေး",
+     "Crowding out",
+     "အကြွေးဝန်ထုပ်",
+     "Deficit သည် အသုံးစရိတ်ဝင်ငွေထက် ပိုများ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-227",
@@ -9542,7 +11873,17 @@
     "explanationMm": "Trade deficit သည် သွင်းကုန်ပို့ကုန်ထက် ပိုများခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကုန်သွယ်မှုလက်ကျန်၊ Current Account နှင့် အရင်းအနှီးစီးဆင်း…",
+    "titleEn": "Balance of Trade, Current Account and Capital Flows",
+    "labels": [
+     "ကုန်သွယ်မှုလက်ကျန်",
+     "Current account",
+     "အရင်းအနှီးစီးဆင်းမှု",
+     "Trade surplus သည် ပို့ကုန်သွင်းကုန်ထက်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-228",
@@ -9584,7 +11925,17 @@
     "explanationMm": "WTO သည် ကုန်သွယ်မှုစည်းမျဉ်းများ သတ်မှတ်ပြီး အငြင်းပွားမှုဖြေရှင်းရန် ကူညီသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လွတ်လပ်သောကုန်သွယ်မှု သဘောတူညီချက်များနှင့် WTO",
+    "titleEn": "Free Trade Agreements and the WTO",
+    "labels": [
+     "ကုန်သွယ်မှုသဘောတူညီချက်",
+     "WTO",
+     "အကျိုးနှင့် စိန်ခေါ်မှု",
+     "FTA က အခွန်နှင့် ကန့်သတ်ချက်များ လျှော့…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-229",
@@ -9626,7 +11977,23 @@
     "explanationMm": "အဖွဲ့အစည်းကောင်းများက ပိုင်ဆိုင်မှုအခွင့်အရေးကို ကာကွယ်ပြီး အဂတိလျှော့ချသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ဖွံ့ဖြိုးမှုစီးပွားရေး — ဆင်းရဲမှု၊ ကြီးထွားမှုနှင့် အဖွဲ့အ…",
+    "titleEn": "Development Economics: Poverty, Growth and Institutions",
+    "labels": [
+     "ဖွံ့ဖြိုးမှုတိုင်းတာချက်",
+     "အဖွဲ့အစည်းများ၏ အခန်းကဏ္ဍ",
+     "ဆင်းရဲမှုလျှော့ချရေး",
+     "Development Economics:…"
+    ],
+    "values": [
+     57,
+     51,
+     53,
+     76
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-230",
@@ -9668,7 +12035,20 @@
     "explanationMm": "5% မှ 6% သို့ တိုးခြင်းသည် တစ်ရာခိုင်နှုန်းအမှတ် တိုးခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "စာရွက်စာတမ်း ခွဲခြမ်းစိတ်ဖြာမှု — စီးပွားရေးဂရပ်နှင့် ဒေတာဇ…",
+    "titleEn": "Document Analysis: Reading Economic Graphs and Data Tables",
+    "labels": [
+     "x",
+     "y",
+     "Document Analysis: Reading…",
+     "ဂရပ်ကို စစ်ဆေးခြင်း"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-231",
@@ -9710,7 +12090,14 @@
     "explanationMm": "Contour line များ နီးကပ်လျှင် တောင်စောင်း မတ်စောက်သည်။"
    },
    "free": false,
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "မြေမျက်နှာသွင်ပြင် မြေပုံများ၊ အမြင့်မျဉ်းများနှင့် အမြင့်ပ…",
+    "titleEn": "Topographic Maps, Contour Lines and Elevation Profiles",
+    "labels": [
+     "Topographic Maps, Contour Lin…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-232",
@@ -9752,7 +12139,16 @@
     "explanationMm": "ဇန်နဝါရီတွင် အပူချိန်မြင့်ခြင်းသည် တောင်ကမ္ဘာခြမ်း၏ နွေရာသီ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "ရာသီဥတုဂရပ်များ — အပူချိန်နှင့် မိုးရေချိန် ပုံစံများ",
+    "titleEn": "Climate Graphs: Temperature and Precipitation Patterns",
+    "labels": [
+     "Climate Graphs: Temperature…",
+     "Climograph ဖတ်ခြင်း",
+     "ရာသီပုံစံများ"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-233",
@@ -9794,7 +12190,17 @@
     "explanationMm": "El Niño သည် ပစိဖိတ်အရှေ့ပိုင်း ရေမျက်နှာပြင် ပူနွေးလာခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "El Niño၊ La Niña နှင့် ကမ္ဘာလုံးဆိုင်ရာ ရာသီဥတုသက်ရောက်မှု",
+    "titleEn": "El Niño, La Niña and Global Weather Impacts",
+    "labels": [
+     "El Niño",
+     "La Niña",
+     "စောင့်ကြည့်မှုနှင့် ပြင်ဆင်မှု",
+     "El Niño သည် ပစိဖိတ်ရေပူနွေးလာခြင်း ဖြစ်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-234",
@@ -9836,7 +12242,16 @@
     "explanationMm": "မုတ်သုံသည် ရာသီအလိုက် လေဦးတည်ချက် ပြောင်းလဲခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "မုတ်သုံလေများနှင့် တောင်/အရှေ့တောင်အာရှ ရာသီမိုး",
+    "titleEn": "Monsoons and Seasonal Rainfall in South and Southeast Asia",
+    "labels": [
+     "Monsoons and Seasonal Rainf…",
+     "မုတ်သုံဖြစ်ပေါ်ပုံ",
+     "စိုက်ပျိုးရေးနှင့် ဘဝ"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-235",
@@ -9878,7 +12293,17 @@
     "explanationMm": "တောင်တစ်ဘက်တွင် မိုးရွာပြီး အခြားဘက်တွင် ခြောက်သွေ့ခြင်းသည် rain shadow ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သဲကန္တာရများ၊ မိုးအရိပ်များနှင့် ခြောက်သွေ့မြေမျက်နှာသွင်ပြ…",
+    "titleEn": "Deserts, Rain Shadows and Arid Landscapes",
+    "labels": [
+     "သဲကန္တာရဖြစ်ပေါ်ပုံ",
+     "Rain shadow",
+     "လိုက်လျောညီထွေမှု",
+     "သဲကန္တာရသည် မိုးနည်းသောဒေသ ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-236",
@@ -9920,7 +12345,17 @@
     "explanationMm": "စိုက်ပျိုးမြေနှင့် မွေးမြူရေးအတွက် မြေရှင်းလင်းမှုသည် အဓိကအကြောင်းရင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အပူပိုင်းမိုးသစ်တောများနှင့် သစ်တောပြုန်းတီးမှု ပုံစံများ",
+    "titleEn": "Tropical Rainforests and Deforestation Patterns",
+    "labels": [
+     "မိုးသစ်တောလက္ခဏာ",
+     "သစ်တောပြုန်းတီးမှု အကြောင်းရင်း",
+     "ကာကွယ်မှု",
+     "မိုးသစ်တောများသည် အီကွေတာအနီးတွင် ရှိသည်"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-237",
@@ -9962,7 +12397,17 @@
     "explanationMm": "ဒီရေတောများသည် လှိုင်းအင်အားနှင့် တိုက်စားမှုကို လျှော့ချပေးသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကမ်းရိုးတန်းမြေမျက်နှာသွင်ပြင်၊ တိုက်စားမှုနှင့် ပင်လယ်ရေမျ…",
+    "titleEn": "Coastal Landforms, Erosion and Sea-Level Rise",
+    "labels": [
+     "ကမ်းရိုးတန်းဖြစ်စဉ်များ",
+     "လူသားလုပ်ဆောင်မှု",
+     "ပင်လယ်ရေမျက်နှာပြင် မြင့်တက်မှု",
+     "လှိုင်းနှင့် မြစ်များက ကမ်းရိုးတန်းကို…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-238",
@@ -10004,7 +12449,17 @@
     "explanationMm": "Ring of Fire သည် ပစိဖိတ်သမုဒ္ဒရာပတ်ဝန်းကျင်တွင် တည်ရှိသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မီးတောင်များ၊ ငလျင်များနှင့် Ring of Fire",
+    "titleEn": "Volcanoes, Earthquakes and the Ring of Fire",
+    "labels": [
+     "ကျောက်လွှာနယ်နိမိတ်များ",
+     "Ring of Fire",
+     "ပြင်ဆင်မှု",
+     "ငလျင်နှင့် မီးတောင်များသည် ကျောက်လွှာနယ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-239",
@@ -10046,7 +12501,23 @@
     "explanationMm": "အဆင့်ဆင့်စိုက်ပျိုးမှုက မြေဆီလွှာတိုက်စားမှု လျှော့ချသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မြေဆီလွှာဖြစ်ပေါ်မှု၊ မြေဩဇာနှင့် တိုက်စားမှု",
+    "titleEn": "Soil Formation, Fertility and Erosion",
+    "labels": [
+     "မြေဆီလွှာဖြစ်ပေါ်ပုံ",
+     "မြေဩဇာ",
+     "တိုက်စားမှု ကာကွယ်ခြင်း",
+     "Soil Formation, Fertili…"
+    ],
+    "values": [
+     48,
+     69,
+     69,
+     94
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-240",
@@ -10088,7 +12559,16 @@
     "explanationMm": "အစက်ချစနစ်သည် ရေကို အပင်အမြစ်သို့ တိုက်ရိုက်ပေးသည်။"
    },
    "free": false,
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "ရေရှားပါးမှု၊ မြေအောက်ရေလွှာများနှင့် ရေသွင်းစိုက်ပျိုးမှု",
+    "titleEn": "Water Scarcity, Aquifers and Irrigation",
+    "labels": [
+     "Water Scarcity, Aquifers an…",
+     "ရေအရင်းအမြစ်များ",
+     "Aquifer အလွန်အကျွံသုံးစွဲမှု"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-241",
@@ -10130,7 +12610,17 @@
     "explanationMm": "မီးတောင်လှုပ်ရှားမှုရှိသော ဒေသများတွင် မြေအပူစွမ်းအင် ရရှိနိုင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "စွမ်းအင်အကူးအပြောင်း — ဒေသအလိုက် ပြန်လည်ပြည့်ဖြိုးမြဲအရင်းအ…",
+    "titleEn": "Energy Transition: Renewable Resources by Region",
+    "labels": [
+     "နေနှင့် လေစွမ်းအင်",
+     "ရေအားနှင့် မြေအပူ",
+     "အကူးအပြောင်း စိန်ခေါ်မှု",
+     "ဒေသအလိုက် ပြန်လည်ပြည့်ဖြိုးမြဲအရင်းအမြစ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-242",
@@ -10172,7 +12662,17 @@
     "explanationMm": "အစားအစာလုံခြုံမှုသည် လုံလောက်ပြီး အာဟာရရှိသော အစားအစာကို ပုံမှန်ရရှိနိုင်ခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အစားအစာလုံခြုံမှုနှင့် ကမ္ဘာ့စိုက်ပျိုးရေးကုန်သွယ်မှု",
+    "titleEn": "Food Security and Global Agricultural Trade",
+    "labels": [
+     "အစားအစာလုံခြုံမှု",
+     "ကုန်သွယ်မှု၏ အခန်းကဏ္ဍ",
+     "ရာသီဥတုနှင့် စိန်ခေါ်မှု",
+     "အစားအစာလုံခြုံမှုတွင် ရရှိနိုင်မှုနှင့်…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-243",
@@ -10214,7 +12714,23 @@
     "explanationMm": "အောက်ခြေကျယ်ခြင်းသည် ကလေးများပြားခြင်းကို ပြသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "လူဦးရေပိရမစ်များနှင့် မှီခိုမှုအချိုးများ",
+    "titleEn": "Population Pyramids and Dependency Ratios",
+    "labels": [
+     "ပိရမစ်ဖတ်ခြင်း",
+     "မှီခိုမှုအချိုး",
+     "မူဝါဒအသုံးပြုမှု",
+     "Population Pyramids and…"
+    ],
+    "values": [
+     55,
+     58,
+     30,
+     68
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-244",
@@ -10256,7 +12772,23 @@
     "explanationMm": "Brain drain သည် ကျွမ်းကျင်ပညာရှင်များ နိုင်ငံမှ ထွက်ခွာခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ပြည်တွင်းရွှေ့ပြောင်းမှု၊ ငွေလွှဲမှုများနှင့် ဦးနှောက်ယိုစီ…",
+    "titleEn": "Internal Migration, Remittances and Brain Drain",
+    "labels": [
+     "ပြည်တွင်းရွှေ့ပြောင်းမှု",
+     "ငွေလွှဲမှုများ",
+     "ဦးနှောက်ယိုစီးမှု",
+     "Internal Migration, Rem…"
+    ],
+    "values": [
+     65,
+     52,
+     59,
+     68
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-245",
@@ -10298,7 +12830,17 @@
     "explanationMm": "Informal settlement များတွင် မြေပိုင်ဆိုင်မှုသေချာမှုနှင့် အခြေခံဝန်ဆောင်မှုများ နည်းပါးသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "တရားဝင်မဟုတ်သော အခြေချမှုများနှင့် မြို့ပြအိမ်ရာ",
+    "titleEn": "Informal Settlements and Urban Housing",
+    "labels": [
+     "ဖြစ်ပေါ်ပုံ",
+     "စိန်ခေါ်မှုများ",
+     "ဖြေရှင်းနည်းများ",
+     "အိမ်ရာမလုံလောက်မှုက informal settlement…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-246",
@@ -10340,7 +12882,17 @@
     "explanationMm": "ယဉ်ကျေးမှုမြေမျက်နှာသွင်ပြင်သည် လူသားယဉ်ကျေးမှုက မြေကို ပုံဖော်ထားခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ယဉ်ကျေးမှုမြေမျက်နှာသွင်ပြင်၊ ဘာသာစကားနှင့် ကိုးကွယ်မှု မြေ…",
+    "titleEn": "Cultural Landscapes, Language and Religion Mapping",
+    "labels": [
+     "ယဉ်ကျေးမှုမြေမျက်နှာသွင်ပြင်",
+     "ဘာသာစကားမြေပုံများ",
+     "ကိုးကွယ်မှုမြေပုံများ",
+     "ယဉ်ကျေးမှုက မြေမျက်နှာသွင်ပြင်ကို ပုံဖေ…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-247",
@@ -10382,7 +12934,14 @@
     "explanationMm": "Chokepoint သည် ကုန်သွယ်သင်္ဘောများစွာ ဖြတ်သန်းရသော ကျဉ်းမြောင်းသော ရေလမ်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "ပထဝီနိုင်ငံရေး — ကျဉ်းမြောင်းသော ရေလမ်းများ၊ တူးမြောင်းများ…",
+    "titleEn": "Geopolitics: Chokepoints, Canals and Strategic Waterways",
+    "labels": [
+     "Geopolitics: Chokepoints, Can…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-248",
@@ -10424,7 +12983,17 @@
     "explanationMm": "Antarctic Treaty က အန္တာတိကကို ငြိမ်းချမ်းသော သိပ္ပံသုတေသနအတွက် သတ်မှတ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အာတိတ်နှင့် အန္တာတိက ပထဝီနှင့် အုပ်ချုပ်မှု",
+    "titleEn": "Arctic and Antarctic Geography and Governance",
+    "labels": [
+     "အာတိတ်",
+     "အန္တာတိက",
+     "အုပ်ချုပ်မှု",
+     "အာတိတ်တွင် နိုင်ငံများနှင့် ဒေသခံလူမျို…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-249",
@@ -10466,7 +13035,14 @@
     "explanationMm": "Remote sensing သည် ဂြိုဟ်တု သို့မဟုတ် လေယာဉ်မှ အချက်အလက် စုဆောင်းခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "ပထဝီအချက်အလက် — အဝေးမှ အာရုံခံခြင်းနှင့် ဂြိုဟ်တုဓာတ်ပုံများ",
+    "titleEn": "Geographic Information: Remote Sensing and Satellite Imagery",
+    "labels": [
+     "Geographic Information: Remot…"
+    ]
+   }
   },
   {
    "id": "ged-ss-lesson-250",
@@ -10508,7 +13084,14 @@
     "explanationMm": "အညွှန်းသည် မြေပုံသင်္ကေတနှင့် အရောင်များကို ရှင်းပြသည်။"
    },
    "free": false,
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "စာရွက်စာတမ်း ခွဲခြမ်းစိတ်ဖြာမှု — မြေပုံ၊ ဂရပ်နှင့် ပထဝီအထေ…",
+    "titleEn": "Document Analysis: Interpreting Maps, Charts and Geographic…",
+    "labels": [
+     "Document Analysis: Interpreti…"
+    ]
+   }
   }
  ]
 }

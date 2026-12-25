@@ -42,7 +42,16 @@
     "explanationMm": "၁) Mitochondria တွင် respiration ဖြစ်ပေါ်သည်။ ၂) ထိုလုပ်ငန်းစဉ်က အစာမှ စွမ်းအင်ထုတ်ပေးသောကြောင့် mitochondria ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "cell"
+   "diagram": {
+    "type": "cell",
+    "titleMm": "ဆဲလ်နှင့် ဆဲလ်အစိတ်အပိုင်းများ",
+    "titleEn": "Cells and Cell Parts",
+    "labels": [
+     "Cells and Cell Parts",
+     "ဆဲလ်ဆိုသည်မှာ အဘယ်နည်း",
+     "အစိတ်အပိုင်းတစ်ခုစီ၏ လုပ်ငန်း"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-02",
@@ -84,7 +93,17 @@
     "explanationMm": "၁) ဖြစ်နိုင်သော genotype များမှာ AA၊ Aa၊ Aa၊ aa ဖြစ်သည်။ ၂) aa သည် လေးခုအနက် တစ်ခုဖြစ်သောကြောင့် 25% ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မျိုးရိုးဗီဇနှင့် အမွေဆက်ခံမှု",
+    "titleEn": "Genes and Inheritance",
+    "labels": [
+     "Gene နှင့် allele",
+     "Dominant နှင့် recessive",
+     "အခွင့်အလမ်းကို တွက်ချက်ခြင်း",
+     "Gene သည် DNA အပိုင်းဖြစ်ပြီး allele မျာ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-03",
@@ -126,7 +145,20 @@
     "explanationMm": "၁) F = ma ပုံသေနည်းကို အသုံးပြုပါ။ ၂) 4 × 2 = 8 ဖြစ်သောကြောင့် net force မှာ 8 N ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အားနှင့် ရွေ့လျားမှု",
+    "titleEn": "Forces and Motion",
+    "labels": [
+     "x",
+     "y",
+     "F = ma ဖြစ်သောကြောင့် mass ကြ…",
+     "Force ဆိုသည်မှာ အဘယ်နည်း"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-04",
@@ -168,7 +200,16 @@
     "explanationMm": "၁) Current = voltage ÷ resistance ဖြစ်သည်။ ၂) 6 ÷ 3 = 2 ဖြစ်သောကြောင့် current မှာ 2 A ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "စွမ်းအင်နှင့် လျှပ်စစ်",
+    "titleEn": "Energy and Electricity",
+    "labels": [
+     "Energy and Electricity",
+     "V = IR နှင့် P = VI ပုံသေနည်း…",
+     "battery"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-05",
@@ -210,7 +251,16 @@
     "explanationMm": "၁) နေရောင်ခြည်က ရေကို အငွေ့ပျံစေသည်။ ၂) ထို့ကြောင့် ရေသံသရာကို အဓိကမောင်းနှင်သည်မှာ နေ၏ စွမ်းအင်ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "ရေသံသရာနှင့် ရာသီဥတု",
+    "titleEn": "The Water Cycle and Weather",
+    "labels": [
+     "The Water Cycle and Weather",
+     "ရေသံသရာ အဆင့်များ",
+     "ရာသီဥတု ဖြစ်ပေါ်ပုံ"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-06",
@@ -252,7 +302,17 @@
     "explanationMm": "၁) Plate များသည် နယ်နိမိတ်များတွင် တိုက်မိ၊ ကွာထွက် သို့မဟုတ် ပွတ်တိုက်ကြသည်။ ၂) ထို့ကြောင့် ငလျင်နှင့် မီးတောင်များသည် plate နယ်နိမိတ်များတွင် အများဆုံး ဖြစ်ပေါ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကမ္ဘာအတွင်းပိုင်းနှင့် plate များ",
+    "titleEn": "Earth’s Interior and Plates",
+    "labels": [
+     "ကမ္ဘာ၏ အလွှာများ",
+     "Tectonic plate များ",
+     "ကျောက်အမျိုးအစားများ",
+     "ကမ္ဘာတွင် crust၊ mantle နှင့် core အလွှ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-07",
@@ -294,7 +354,17 @@
     "explanationMm": "၁) သုတေသီက အပူချိန်ကို တမင်ပြောင်းလဲသည်။ ၂) တမင်ပြောင်းလဲသောအရာကို independent variable ဟု ခေါ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မျှတသော စမ်းသပ်မှုနှင့် variable များ",
+    "titleEn": "Fair Tests and Variables",
+    "labels": [
+     "Variable အမျိုးအစားများ",
+     "Control group (နှိုင်းယှဉ်အုပ်စု)",
+     "ထပ်ခါစမ်းသပ်ခြင်းနှင့် sample",
+     "Independent variable ကို ပြောင်းလဲပြီး…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-08",
@@ -336,7 +406,23 @@
     "explanationMm": "၁) ပေါင်းလဒ်မှာ 10 + 12 + 14 = 36 ဖြစ်သည်။ ၂) 36 ÷ 3 = 12 ဖြစ်သောကြောင့် mean မှာ 12 cm ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ဒေတာဖတ်ခြင်းနှင့် ကောက်ချက်",
+    "titleEn": "Reading Data and Conclusions",
+    "labels": [
+     "Graph ဖတ်ခြင်း",
+     "ပျမ်းမျှတန်ဖိုးများ",
+     "Correlation နှင့် causation",
+     "Reading Data and Conclu…"
+    ],
+    "values": [
+     41,
+     78,
+     68,
+     74
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-09",
@@ -378,7 +464,16 @@
     "explanationMm": "၁) စုစုပေါင်း magnification မှာ နှစ်ခုမြှောက်လဒ်ဖြစ်သည်။ ၂) 10 × 20 = 200 ဖြစ်သောကြောင့် ×200 ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "cell"
+   "diagram": {
+    "type": "cell",
+    "titleMm": "အဏုကြည့်မှန်ပြောင်းနှင့် ဆဲလ်အဆင့်များ",
+    "titleEn": "Microscopes and Levels of Organisation",
+    "labels": [
+     "Microscopes and Levels of O…",
+     "အဏုကြည့်မှန်ပြောင်းဖြင့် ကြည့်ခြင…",
+     "ဆဲလ်မှ ခန္ဓာကိုယ်စနစ်သို့"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-10",
@@ -420,7 +515,17 @@
     "explanationMm": "၁) ဆားရည်ပြင်းဘက်တွင် ရေနည်းသည်။ ၂) ရေသည် osmosis ဖြင့် ဆဲလ်မှ ထွက်သွားသည်။"
    },
    "free": true,
-   "diagram": "cell"
+   "diagram": {
+    "type": "membrane-transport",
+    "titleMm": "Diffusion နှင့် osmosis",
+    "titleEn": "Diffusion and Osmosis",
+    "labels": [
+     "water →",
+     "dilute",
+     "concentrated",
+     "membrane"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-11",
@@ -462,7 +567,16 @@
     "explanationMm": "၁) ရှည်ထွက်နေသောအပိုင်းက မြေနှင့် ထိတွေ့ဧရိယာ တိုးစေသည်။ ၂) ထို့ကြောင့် ရေနှင့် သတ္တုဓာတ်ကို ပိုစုပ်ယူနိုင်သည်။"
    },
    "free": true,
-   "diagram": "cell"
+   "diagram": {
+    "type": "cell",
+    "titleMm": "အထူးပြုဆဲလ်များ",
+    "titleEn": "Specialised Cells",
+    "labels": [
+     "Specialised Cells",
+     "ပုံသဏ္ဍာန်နှင့် လုပ်ငန်း ဆက်နွယ်မ…",
+     "သွေးနီဆဲလ်နှင့် အမြစ်မွေးဆဲလ်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-12",
@@ -504,7 +618,16 @@
     "explanationMm": "၁) အပူလွန်လျှင် active site ပုံပျက်သွားသည်။ ၂) Substrate မကိုက်ညီတော့သောကြောင့် enzyme ရပ်တန့်သွားသည်။"
    },
    "free": true,
-   "diagram": "cell"
+   "diagram": {
+    "type": "cell",
+    "titleMm": "Enzyme များနှင့် အစာခြေခြင်း",
+    "titleEn": "Enzymes and Digestion",
+    "labels": [
+     "Enzymes and Digestion",
+     "Enzyme ဆိုသည်မှာ",
+     "အပူချိန်နှင့် pH ၏ သက်ရောက်မှု"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-13",
@@ -546,7 +669,17 @@
     "explanationMm": "၁) Villi များစွာရှိခြင်းက နံရံဧရိယာကို တိုးစေသည်။ ၂) ထို့ကြောင့် အာဟာရစုပ်ယူမှု ပိုထိရောက်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အစာခြေစနစ် ခရီးစဉ်",
+    "titleEn": "The Digestive System Journey",
+    "labels": [
+     "ပါးစပ်မှ အစာအိမ်သို့",
+     "အူသိမ်တွင် စုပ်ယူခြင်း",
+     "အူမကြီးနှင့် အညစ်အကြေး",
+     "အစာအိမ်အက်ဆစ်က protein ခြေဖျက်မှုနှင့်…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-14",
@@ -588,7 +721,17 @@
     "explanationMm": "၁) Artery များသည် နှလုံးမှ သွေးကို သယ်ဆောင်သည်။ ၂) ဖိအားမြင့်သောကြောင့် နံရံထူထဲ ရှိရသည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နှလုံးနှင့် သွေးလည်ပတ်မှု",
+    "titleEn": "The Heart and Circulation",
+    "labels": [
+     "နှလုံး၏ အခန်းလေးခန်း",
+     "သွေးကြောသုံးမျိုး",
+     "သွေး၏ အစိတ်အပိုင်းများ",
+     "ဘယ်ဘက်နှလုံးက ခန္ဓာကိုယ်သို့၊ ညာဘက်က အဆ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-15",
@@ -630,7 +773,17 @@
     "explanationMm": "၁) နံရံပါးလျှင် diffusion အကွာအဝေး တိုသည်။ ၂) ထို့ကြောင့် ဓာတ်ငွေ့ဖလှယ်မှု မြန်ဆန်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အသက်ရှူစနစ်နှင့် ဓာတ်ငွေ့ဖလှယ်မှု",
+    "titleEn": "Breathing and Gas Exchange",
+    "labels": [
+     "လေဝင်လေထွက်",
+     "Alveoli တွင် ဖလှယ်ခြင်း",
+     "ဆေးလိပ်ငွေ့၏ အန္တရာယ်",
+     "Diaphragm ကျုံ့လျှင် လေဝင်လာသည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-16",
@@ -672,7 +825,17 @@
     "explanationMm": "၁) Reflex အချက်ပြမှုသည် ကျောရိုးကိုသာ ဖြတ်သွားသည်။ ၂) ဦးနှောက်ဆုံးဖြတ်ချက်ကို မစောင့်ရသောကြောင့် မြန်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အာရုံကြောစနစ်နှင့် reflex",
+    "titleEn": "Nerves and Reflex Actions",
+    "labels": [
+     "Neuron များ အချက်ပြပို့နည်း",
+     "Reflex arc အဆင့်ဆင့်",
+     "ဦးနှောက်၏ အခန်းကဏ္ဍ",
+     "Neuron များသည် လျှပ်စစ်အချက်ပြမှု သယ်ဆေ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-17",
@@ -714,7 +877,17 @@
     "explanationMm": "၁) လက်မောင်းကွေးရန် biceps ကျုံ့ရသည်။ ၂) ဆန့်ကျင်ဘက် triceps သည် ပြေလျော့နေသည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အရိုးနှင့် ကြွက်သားစနစ်",
+    "titleEn": "Bones, Joints and Muscles",
+    "labels": [
+     "အရိုးစု၏ လုပ်ငန်းများ",
+     "အဆစ်အမျိုးအစားများ",
+     "ကြွက်သားအတွဲလိုက် လုပ်ဆောင်မှု",
+     "အရိုးစုသည် ထောက်ပံ့၊ ကာကွယ်ပြီး သွေးဆဲလ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-18",
@@ -756,7 +929,17 @@
     "explanationMm": "၁) ကာကွယ်ဆေးက ကိုယ်ခံအားစနစ်ကို ကြိုတင်လေ့ကျင့်ပေးသည်။ ၂) အမှန်ပိုးဝင်လာလျှင် မှတ်ဉာဏ်ဆဲလ်များက မြန်မြန် တုံ့ပြန်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကိုယ်ခံအားစနစ်နှင့် ရောဂါကာကွယ်မှု",
+    "titleEn": "The Immune System and Defence",
+    "labels": [
+     "ပထမအဆင့် ကာကွယ်မှုများ",
+     "သွေးဖြူဆဲလ်၏ တိုက်ခိုက်မှု",
+     "ကာကွယ်ဆေးထိုးခြင်း",
+     "အရေပြား၊ mucus နှင့် အစာအိမ်အက်ဆစ်တို့သ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-19",
@@ -798,7 +981,16 @@
     "explanationMm": "၁) အလင်းများသော်လည်း CO₂ နည်းနေသည်။ ၂) ထို့ကြောင့် CO₂ သည် ကန့်သတ်အချက် ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "cell"
+   "diagram": {
+    "type": "cell",
+    "titleMm": "Photosynthesis အသေးစိတ်",
+    "titleEn": "Photosynthesis in Detail",
+    "labels": [
+     "Photosynthesis in Detail",
+     "ညီမျှခြင်းနှင့် လိုအပ်ချက်များ",
+     "အရှိန်ကန့်သတ်သောအချက်များ"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-20",
@@ -840,7 +1032,17 @@
     "explanationMm": "၁) သကြားများကို phloem က သယ်ဆောင်သည်။ ၂) Xylem သည် ရေနှင့် သတ္တုဓာတ်အတွက်သာ ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အပင်အတွင်း သယ်ယူပို့ဆောင်မှု",
+    "titleEn": "Transport in Plants",
+    "labels": [
+     "Xylem နှင့် phloem",
+     "Transpiration ဆွဲအား",
+     "Stomata ထိန်းချုပ်မှု",
+     "Xylem က ရေ၊ phloem က သကြား သယ်ဆောင်သည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-21",
@@ -882,7 +1084,18 @@
     "explanationMm": "၁) Mitochondria သည် စွမ်းအင်ထုတ်ရာနေရာ ဖြစ်သည်။ ၂) Aerobic respiration အများစုသည် ထိုနေရာတွင် ဖြစ်ပေါ်သည်။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "Aerobic respiration",
+    "titleEn": "Aerobic Respiration",
+    "labels": [
+     "Aerobic Respiration"
+    ],
+    "values": [
+     5,
+     8
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-22",
@@ -924,7 +1137,18 @@
     "explanationMm": "၁) Yeast သည် သကြားကို fermentation လုပ်သည်။ ၂) ထွက်လာသော CO₂ က မုန့်ညက်ကို ပွစေသည်။"
    },
    "free": true,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "Anaerobic respiration နှင့် fermentation",
+    "titleEn": "Anaerobic Respiration and Fermentation",
+    "labels": [
+     "Anaerobic Respiration and F…"
+    ],
+    "values": [
+     2,
+     4
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-23",
@@ -966,7 +1190,17 @@
     "explanationMm": "၁) ဖားသည် နှံကောင်ကို စားသည်။ ၂) အခြားတိရစ္ဆာန်ကို စားသောကြောင့် carnivore ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "food-chain"
+   "diagram": {
+    "type": "food-chain",
+    "titleMm": "Ecosystem နှင့် အစာဆက်နွယ်မှု",
+    "titleEn": "Ecosystems and Feeding Relationships",
+    "labels": [
+     "Producer နှင့် consumer",
+     "Decomposer များ၏ အခန်း",
+     "ပတ်ဝန်းကျင် အချက်များ",
+     "sun"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-24",
@@ -1008,7 +1242,17 @@
     "explanationMm": "၁) စွမ်းအင်၏ ၁၀% ခန့်သာ ကူးပြောင်းသည်။ ၂) 50,000 ၏ ၁၀% မှာ 5,000 kJ ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "food-chain"
+   "diagram": {
+    "type": "food-chain",
+    "titleMm": "အစာကွန်ရက်နှင့် စွမ်းအင်ပိရမစ်",
+    "titleEn": "Food Webs and Energy Pyramids",
+    "labels": [
+     "အစာကွန်ရက်",
+     "စွမ်းအင် ဆုံးရှုံးမှု",
+     "ပိရမစ်ပုံသဏ္ဍာန်",
+     "sun"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-25",
@@ -1050,7 +1294,17 @@
     "explanationMm": "၁) ပျားက အစာရပြီး ပန်းက ဝတ်မှုန်ကူးခြင်း ရသည်။ ၂) နှစ်ဖက်စလုံး အကျိုးရှိသောကြောင့် mutualism ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "food-chain"
+   "diagram": {
+    "type": "food-chain",
+    "titleMm": "ယှဉ်ပြိုင်မှု၊ သားရဲဖမ်းမှုနှင့် အတူယှဉ်တွဲနေထိုင်မှု",
+    "titleEn": "Competition, Predation and Symbiosis",
+    "labels": [
+     "ယှဉ်ပြိုင်မှု",
+     "သားရဲနှင့် သားကောင် အရေအတွက်",
+     "Symbiosis အမျိုးအစားများ",
+     "sun"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-26",
@@ -1092,7 +1346,17 @@
     "explanationMm": "၁) နေရင်းဒေသကို ကာကွယ်လျှင် မျိုးစိတ်များ ရှင်သန်နိုင်သည်။ ၂) ဘေးမဲ့တောသည် ထိရောက်သော နည်းလမ်းဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Biodiversity နှင့် မျိုးသုဉ်းမှု",
+    "titleEn": "Biodiversity and Extinction",
+    "labels": [
+     "Biodiversity ဆိုသည်မှာ",
+     "မျိုးသုဉ်းရသော အကြောင်းများ",
+     "ကာကွယ်ထိန်းသိမ်းမှု",
+     "Biodiversity မြင့်လျှင် ဂေဟစနစ် ပိုတည်င…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-27",
@@ -1134,7 +1398,17 @@
     "explanationMm": "၁) ခံနိုင်ရည်ရှိသူများသာ ရှင်သန်ကျန်ရစ်သည်။ ၂) ၎င်းတို့ မျိုးပွားသောအခါ ခံနိုင်ရည်ရှိသူ အချိုး တိုးလာသည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Natural selection",
+    "titleEn": "Natural Selection",
+    "labels": [
+     "ကွဲပြားမှုနှင့် ရှင်သန်မှု",
+     "လက္ခဏာ ဆက်လက်ပျံ့နှံ့မှု",
+     "ပဋိဇီဝဆေး ခံနိုင်ရည်",
+     "ကွဲပြားမှုရှိသော သက်ရှိများအနက် ကိုက်ညီ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-28",
@@ -1176,7 +1450,17 @@
     "explanationMm": "၁) ဖွဲ့စည်းပုံတူညီခြင်းသည် ဘုံဇစ်မြစ်မှ လာခြင်းကို ပြသည်။ ၂) လုပ်ငန်းမတူသော်လည်း အရိုးအစီအစဉ် တူညီသည်။"
    },
    "free": true,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "Evolution အထောက်အထားများ",
+    "titleEn": "Evidence for Evolution",
+    "labels": [
+     "Fossil မှတ်တမ်း",
+     "ခန္ဓာဗေဒ တူညီမှုများ",
+     "DNA နှိုင်းယှဉ်မှု",
+     "Fossil များသည် အချိန်နှင့်အမျှ ပြောင်းလ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-29",
@@ -1218,7 +1502,17 @@
     "explanationMm": "၁) A နှင့် T၊ T နှင့် A တွဲသည်။ ၂) G နှင့် C၊ C နှင့် G တွဲသောကြောင့် TACG ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "DNA နှင့် protein တည်ဆောက်မှု",
+    "titleEn": "DNA and Protein Synthesis",
+    "labels": [
+     "DNA ဖွဲ့စည်းပုံ",
+     "Gene မှ protein သို့",
+     "Mutation ၏ သက်ရောက်မှု",
+     "A-T နှင့် C-G တွဲဖက်မှုသည် DNA စည်းမျဉ်…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-30",
@@ -1260,7 +1554,16 @@
     "explanationMm": "၁) Mitosis သည် chromosome အရေအတွက်ကို ထိန်းထားသည်။ ၂) ဆဲလ်အသစ်တစ်ခုစီတွင် 46 ခု ရှိသည်။"
    },
    "free": true,
-   "diagram": "cell"
+   "diagram": {
+    "type": "cell",
+    "titleMm": "Mitosis ဆဲလ်ခွဲပွားမှု",
+    "titleEn": "Mitosis and Cell Division",
+    "labels": [
+     "Mitosis and Cell Division",
+     "Mitosis လိုအပ်ရခြင်း",
+     "အဆင့်ဆင့် ဖြစ်ပေါ်ပုံ"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-31",
@@ -1302,7 +1605,17 @@
     "explanationMm": "၁) Gamete နှစ်ခု ပေါင်းသောအခါ အရေအတွက် နှစ်ဆဖြစ်လာသည်။ ၂) ထက်ဝက်စီရှိမှသာ မူလအရေအတွက် ပြန်ရသည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Meiosis နှင့် မျိုးပွားခြင်း",
+    "titleEn": "Meiosis and Sexual Reproduction",
+    "labels": [
+     "Chromosome ထက်ဝက်လျှော့ခြင်း",
+     "ကွဲပြားမှု ဖြစ်ပေါ်ခြင်း",
+     "Asexual နှင့် နှိုင်းယှဉ်ခြင်း",
+     "Gamete တွင် chromosome ထက်ဝက်သာ ရှိသည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-32",
@@ -1344,7 +1657,17 @@
     "explanationMm": "၁) ပေါင်းစပ်မှုများမှာ Tt၊ Tt၊ tt၊ tt ဖြစ်သည်။ ၂) tt သည် လေးခုအနက် နှစ်ခုဖြစ်သောကြောင့် ထက်ဝက် ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Punnett square လက်တွေ့",
+    "titleEn": "Punnett Squares in Practice",
+    "labels": [
+     "Square ဆွဲခြင်း အဆင့်များ",
+     "Phenotype အချိုး",
+     "ခန့်မှန်းချက်နှင့် အမှန်တကယ်",
+     "Gamete allele များကို အကွက်များတွင် ပေါ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-33",
@@ -1386,7 +1709,17 @@
     "explanationMm": "၁) Genotype များမှာ AA၊ Aa၊ Aa၊ aa ဖြစ်သည်။ ၂) aa သည် လေးခုအနက် တစ်ခုဖြစ်သောကြောင့် 25% ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မျိုးရိုးလိုက်ရောဂါများနှင့် pedigree",
+    "titleEn": "Inherited Conditions and Pedigrees",
+    "labels": [
+     "Recessive ရောဂါများ",
+     "Dominant ရောဂါများ",
+     "Pedigree ဖတ်ခြင်း",
+     "Recessive ရောဂါအတွက် allele နှစ်ခုစလုံး…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-34",
@@ -1428,7 +1761,17 @@
     "explanationMm": "၁) Pancreas က insulin ထုတ်လွှတ်သည်။ ၂) Insulin က glucose ကို ဆဲလ်များထဲ ဝင်စေပြီး သွေးတွင်းပမာဏ ကျသွားသည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Homeostasis နှင့် သွေးတွင်းသကြား",
+    "titleEn": "Homeostasis and Blood Sugar",
+    "labels": [
+     "Homeostasis ဆိုသည်မှာ",
+     "Insulin ၏ အခန်း",
+     "ဆီးချိုရောဂါ",
+     "Homeostasis က အတွင်းအခြေအနေကို တည်ငြိမ်…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-35",
@@ -1470,7 +1813,16 @@
     "explanationMm": "၁) Neutron = mass number − atomic number ဖြစ်သည်။ ၂) 16 − 8 = 8 ခု ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "အက်တမ် အစိတ်အပိုင်းများ",
+    "titleEn": "Inside the Atom",
+    "labels": [
+     "Inside the Atom",
+     "Proton၊ neutron၊ electron",
+     "အမှတ်အသားများ ဖတ်ခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-36",
@@ -1512,7 +1864,16 @@
     "explanationMm": "၁) Group တူသော ဒြပ်စင်များတွင် အပြင်ဆုံး electron အရေအတွက် တူညီသည်။ ၂) ထို့ကြောင့် ဓာတုဂုဏ်သတ္တိ တူညီသည်။"
    },
    "free": true,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Periodic table ဖတ်ခြင်း",
+    "titleEn": "Reading the Periodic Table",
+    "labels": [
+     "Reading the Periodic Table",
+     "Group နှင့် period",
+     "သတ္တုနှင့် သတ္တုမဟုတ်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-37",
@@ -1554,7 +1915,17 @@
     "explanationMm": "၁) Carbon dioxide တွင် carbon နှင့် oxygen ဓာတုနည်းဖြင့် ပေါင်းထားသည်။ ၂) ကျန်သည်များမှာ အရောအနှောများ ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဒြပ်စင်၊ ဒြပ်ပေါင်းနှင့် အရောအနှော",
+    "titleEn": "Elements, Compounds and Mixtures",
+    "labels": [
+     "ဒြပ်စင်နှင့် ဒြပ်ပေါင်း",
+     "အရောအနှော၏ လက္ခဏာ",
+     "ခွဲထုတ်နည်းများ ရွေးခြင်း",
+     "ဒြပ်ပေါင်းတွင် အချိုးအစား ပုံသေရှိသည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-38",
@@ -1596,7 +1967,16 @@
     "explanationMm": "၁) Covalent bond တွင် electron များကို မျှဝေသည်။ ၂) လွှဲပြောင်းခြင်းသည် ionic bond ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "ဓာတုနှောင်ကြိုးများ",
+    "titleEn": "Chemical Bonds",
+    "labels": [
+     "Chemical Bonds",
+     "Ionic bond",
+     "Covalent bond"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-39",
@@ -1638,7 +2018,17 @@
     "explanationMm": "၁) ဘယ်ဘက်တွင် H 4 ခု၊ O 2 ခု ရှိသည်။ ၂) ညာဘက်တွင်လည်း H 4 ခု၊ O 2 ခု ရှိသောကြောင့် ညီမျှသည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဓာတုညီမျှခြင်း ညှိခြင်း",
+    "titleEn": "Balancing Chemical Equations",
+    "labels": [
+     "ထုထည် ထိန်းသိမ်းမှု",
+     "ညှိနည်း အဆင့်ဆင့်",
+     "အခြေအနေသင်္ကေတများ",
+     "အက်တမ်အရေအတွက် နှစ်ဖက်စလုံး တူညီရမည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-40",
@@ -1680,7 +2070,17 @@
     "explanationMm": "၁) ပိတ်ထားသောကြောင့် အက်တမ်များ မထွက်သွားပါ။ ၂) စုစုပေါင်းထုထည် မပြောင်းလဲပါ။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဓာတ်ပြုမှု အမျိုးအစားများနှင့် ထုထည်",
+    "titleEn": "Reaction Types and Conservation of Mass",
+    "labels": [
+     "လောင်ကျွမ်းခြင်း",
+     "အပူထုတ်/အပူစုပ် ဓာတ်ပြုမှု",
+     "ထုထည် မပြောင်းလဲခြင်း",
+     "လောင်ကျွမ်းမှုတွင် oxygen လိုအပ်သည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-41",
@@ -1722,7 +2122,17 @@
     "explanationMm": "၁) ခရမ်းရောင်သည် pH မြင့်သည်ကို ပြသည်။ ၂) ထို့ကြောင့် ပြင်း alkali ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "အက်ဆစ်၊ ဘေ့စ်နှင့် pH",
+    "titleEn": "Acids, Bases and pH",
+    "labels": [
+     "Acids, Bases and pH"
+    ],
+    "values": [
+     -2
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-42",
@@ -1764,7 +2174,17 @@
     "explanationMm": "၁) Hydrochloric acid မှ chloride ဆား ဖြစ်ပေါ်သည်။ ၂) Sodium နှင့်ပေါင်းလျှင် sodium chloride ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Neutralisation နှင့် ဆားများ",
+    "titleEn": "Neutralisation and Salts",
+    "labels": [
+     "Neutralisation ဆိုသည်မှာ",
+     "ဆားအမည် ခေါ်ခြင်း",
+     "လက်တွေ့အသုံးချမှု",
+     "အက်ဆစ် + ဘေ့စ် → ဆား + ရေ ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-43",
@@ -1806,7 +2226,17 @@
     "explanationMm": "၁) ဓာတ်ငွေ့အမှုန်များကြား နေရာလွတ် များစွာ ရှိသည်။ ၂) ထို့ကြောင့် ဖိသိပ်ရန် လွယ်ကူသည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ပစ္စည်းအခြေအနေနှင့် အမှုန်ပုံစံ",
+    "titleEn": "States of Matter and Particles",
+    "labels": [
+     "အစိုင်အခဲ၊ အရည်၊ ဓာတ်ငွေ့",
+     "အပူပေးသောအခါ",
+     "ဖိအားနှင့် ဓာတ်ငွေ့",
+     "ဓာတ်ငွေ့အမှုန်များ လွတ်လပ်စွာ ရွေ့လျားသ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-44",
@@ -1848,7 +2278,20 @@
     "explanationMm": "၁) ပြားပိုင်းတွင် အပူချိန် မပြောင်းပါ။ ၂) စွမ်းအင်ကို အခြေအနေပြောင်းရန် သုံးနေသည်။"
    },
    "free": true,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အခြေအနေပြောင်းလဲမှုနှင့် အပူချိန်မျဉ်း",
+    "titleEn": "Changes of State and Heating Curves",
+    "labels": [
+     "x",
+     "y",
+     "Changes of State and Heatin…",
+     "အရည်ပျော်ခြင်းနှင့် အေးခဲခြင်း"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-45",
@@ -1890,7 +2333,17 @@
     "explanationMm": "၁) Density = mass ÷ volume ဖြစ်သည်။ ၂) 40 ÷ 8 = 5 g/cm³ ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သိပ်သည်းဆ (density)",
+    "titleEn": "Density",
+    "labels": [
+     "Density ဆိုသည်မှာ",
+     "တွက်ချက်နည်း",
+     "ပေါ်ခြင်းနှင့် နစ်ခြင်း",
+     "Density = mass ÷ volume ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-46",
@@ -1932,7 +2385,20 @@
     "explanationMm": "၁) Speed = distance ÷ time ဖြစ်သည်။ ၂) 36 ÷ 2 = 18 km/h ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အမြန်နှုန်း တွက်ချက်ခြင်း",
+    "titleEn": "Calculating Speed",
+    "labels": [
+     "x",
+     "y",
+     "Speed = distance ÷ time ဖြစ်သ…",
+     "Speed ပုံသေနည်း"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-47",
@@ -1974,7 +2440,20 @@
     "explanationMm": "၁) အကွာအဝေး မပြောင်းသောကြောင့် မျဉ်းပြားနေသည်။ ၂) ထို့ကြောင့် အရာဝတ္ထု ရပ်နေသည်။"
    },
    "free": true,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Distance-time graph",
+    "titleEn": "Distance-Time Graphs",
+    "labels": [
+     "x",
+     "y",
+     "Distance-Time Graphs",
+     "မျဉ်းစောင်းမှု အဓိပ္ပာယ်"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-48",
@@ -2016,7 +2495,17 @@
     "explanationMm": "၁) Velocity ပြောင်းလဲမှုမှာ 25 − 5 = 20 m/s ဖြစ်သည်။ ၂) 20 ÷ 4 = 5 m/s² ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "velocity-time",
+    "titleMm": "Velocity-time graph နှင့် acceleration",
+    "titleEn": "Velocity-Time Graphs and Acceleration",
+    "labels": [
+     "t (s)",
+     "v (m/s)",
+     "Acceleration = velocity ပြောင…",
+     "area = displacement s"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-49",
@@ -2058,7 +2547,20 @@
     "explanationMm": "၁) တတိယဥပဒေအရ ဆန့်ကျင်ဘက် force တစ်ခု ရှိသည်။ ၂) ဓာတ်ငွေ့က ဒုံးကို အပေါ်သို့ ပြန်တွန်းသည်။"
    },
    "free": true,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Newton ဥပဒေများ အသေးစိတ်",
+    "titleEn": "Newton's Laws in Detail",
+    "labels": [
+     "x",
+     "y",
+     "F = ma သည် ဒုတိယဥပဒေ ဖြစ်သည်",
+     "ပထမဥပဒေ - inertia"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-50",
@@ -2100,7 +2602,20 @@
     "explanationMm": "၁) Weight = mass × g ဖြစ်သည်။ ၂) 5 × 10 = 50 N ဖြစ်သည်။"
    },
    "free": true,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Mass၊ အလေးချိန်နှင့် gravity",
+    "titleEn": "Mass, Weight and Gravity",
+    "labels": [
+     "x",
+     "y",
+     "Weight = mass × 10 N/kg (ကမ္ဘ…",
+     "Mass နှင့် weight ကွာခြားချက်"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-51",
@@ -2142,7 +2657,20 @@
     "explanationMm": "၁) Moment = force × အကွာအဝေး ဖြစ်သည်။ ၂) 30 × 2 = 60 Nm ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ရိုးရှင်းသောစက်များနှင့် lever",
+    "titleEn": "Simple Machines and Levers",
+    "labels": [
+     "x",
+     "y",
+     "Moment = force × အကွာအဝေး ဖြစ…",
+     "Lever ၏ အခြေခံ"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-52",
@@ -2184,7 +2712,20 @@
     "explanationMm": "၁) Power = work ÷ time ဖြစ်သည်။ ၂) 1,000 ÷ 5 = 200 W ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အလုပ်နှင့် power",
+    "titleEn": "Work Done and Power",
+    "labels": [
+     "x",
+     "y",
+     "Work = force × distance ဖြစ်သ…",
+     "Work done ဆိုသည်မှာ"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-53",
@@ -2226,7 +2767,20 @@
     "explanationMm": "၁) GPE = mass × g × height ဖြစ်သည်။ ၂) 4 × 10 × 5 = 200 J ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Kinetic နှင့် potential စွမ်းအင် တွက်ခြင်း",
+    "titleEn": "Kinetic and Potential Energy Calculations",
+    "labels": [
+     "x",
+     "y",
+     "KE = ½mv² ဖြစ်သည်",
+     "Kinetic energy"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-54",
@@ -2268,7 +2822,17 @@
     "explanationMm": "၁) အာကာသတွင် အမှုန်မရှိသောကြောင့် conduction/convection မဖြစ်နိုင်ပါ။ ၂) အပူသည် radiation ဖြင့် ရောက်လာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အပူကူးပြောင်းနည်း သုံးမျိုး",
+    "titleEn": "Conduction, Convection and Radiation",
+    "labels": [
+     "Conduction",
+     "Convection",
+     "Radiation",
+     "Conduction သည် အစိုင်အခဲတွင် ဖြစ်ပေါ်သည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-55",
@@ -2310,7 +2874,20 @@
     "explanationMm": "၁) 100 ÷ 400 = 0.25 ဖြစ်သည်။ ၂) ရာခိုင်နှုန်းအဖြစ် 25% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "စွမ်းအင် ထိရောက်မှု (efficiency)",
+    "titleEn": "Energy Efficiency",
+    "labels": [
+     "x",
+     "y",
+     "Energy Efficiency",
+     "Efficiency ဆိုသည်မှာ"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-56",
@@ -2352,7 +2929,16 @@
     "explanationMm": "၁) Speed = frequency × wavelength ဖြစ်သည်။ ၂) 4 × 3 = 12 m/s ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "လှိုင်းဂုဏ်သတ္တိများ",
+    "titleEn": "Wave Properties",
+    "labels": [
+     "Wave Properties",
+     "Wave speed = f × λ ဖြစ်သည်",
+     "wavelength λ"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-57",
@@ -2394,7 +2980,16 @@
     "explanationMm": "၁) အသံသည် အမှုန်တုန်ခါမှုဖြင့် သွားသည်။ ၂) အာကာသတွင် အမှုန်မရှိသောကြောင့် အသံ မသွားနိုင်ပါ။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "အသံလှိုင်းနှင့် ပဲ့တင်သံ",
+    "titleEn": "Sound Waves and Echoes",
+    "labels": [
+     "Sound Waves and Echoes",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-58",
@@ -2436,7 +3031,16 @@
     "explanationMm": "၁) အလင်းသည် ရေထဲဝင်သောအခါ နှေးသွားသည်။ ၂) ဦးတည်ရာ ကွေးသွားသောကြောင့် တုတ် ကွေးနေသကဲ့သို့ မြင်ရသည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "အလင်း ပြန်ဟပ်မှုနှင့် ကျိုးဝင်မှု",
+    "titleEn": "Reflection and Refraction of Light",
+    "labels": [
+     "Reflection and Refraction o…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-59",
@@ -2478,7 +3082,16 @@
     "explanationMm": "၁) ရောင်စဉ်တွင် gamma ray သည် အစွန်းဆုံး ဖြစ်သည်။ ၂) ၎င်း၏ wavelength အတိုဆုံးနှင့် စွမ်းအင် အများဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Electromagnetic ရောင်စဉ်",
+    "titleEn": "The Electromagnetic Spectrum",
+    "labels": [
+     "The Electromagnetic Spectrum",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-60",
@@ -2520,7 +3133,16 @@
     "explanationMm": "၁) တူညီသောအားများသည် တွန်းကန်သည်။ ၂) နှစ်ခုစလုံး အပေါင်းအားဖြစ်သောကြောင့် ကွာထွက်သွားမည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "တည်ငြိမ်လျှပ်စစ် (static electricity)",
+    "titleEn": "Static Electricity",
+    "labels": [
+     "Static Electricity",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-61",
@@ -2562,7 +3184,16 @@
     "explanationMm": "၁) ခွဲတစ်ခုစီတွင် သီးခြားလမ်းကြောင်း ရှိသည်။ ၂) တစ်ခွဲပြတ်သော်လည်း ကျန်ခွဲများ ဆက်လင်းနေသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Series နှင့် parallel ပတ်လမ်းများ",
+    "titleEn": "Series and Parallel Circuits",
+    "labels": [
+     "Series and Parallel Circuits",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-62",
@@ -2604,7 +3235,16 @@
     "explanationMm": "၁) ခွေအရေအတွက်နှင့် current တိုးလျှင် စက်ကွင်း အားကောင်းလာသည်။ ၂) သံအူတိုင်ကလည်း အားတိုးစေသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "သံလိုက်နှင့် electromagnet",
+    "titleEn": "Magnetism and Electromagnets",
+    "labels": [
+     "Magnetism and Electromagnets",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-63",
@@ -2646,7 +3286,17 @@
     "explanationMm": "၁) ထုံးကျောက်သည် sedimentary ကျောက် ဖြစ်သည်။ ၂) အပူနှင့် ဖိအားကြောင့် စကျင်ကျောက် ဖြစ်လာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကျောက်သံသရာ",
+    "titleEn": "The Rock Cycle",
+    "labels": [
+     "သံသရာ လည်ပတ်ပုံ",
+     "ဖြစ်စဉ်များ၏ အချိန်ကာလ",
+     "ကျောက်အရွယ်အစား",
+     "ကျောက်အမျိုးအစားများ အပြန်အလှန် ပြောင်း…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-64",
@@ -2688,7 +3338,17 @@
     "explanationMm": "၁) အမြန်နှုန်းကျလျှင် အနည်များ ကျဆင်းလာသည်။ ၂) ဤဖြစ်စဉ်ကို deposition ဟု ခေါ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Weathering နှင့် erosion",
+    "titleEn": "Weathering and Erosion",
+    "labels": [
+     "Weathering အမျိုးအစားများ",
+     "Erosion နှင့် သယ်ဆောင်မှု",
+     "Deposition",
+     "Weathering က ကျောက်ကို ကွဲစေသည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-65",
@@ -2730,7 +3390,17 @@
     "explanationMm": "၁) အနည်အလွှာများသည် တစ်ခုပေါ်တစ်ခု စုပုံလာသည်။ ၂) အောက်ဆုံးလွှာသည် ပထမဦးဆုံး ဖြစ်ပေါ်ခဲ့သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "Fossil နှင့် ဘူမိအချိန်ကာလ",
+    "titleEn": "Fossils and Geological Time",
+    "labels": [
+     "Fossil ဖြစ်ပေါ်ပုံ",
+     "ကျောက်လွှာ အသက်ခန့်မှန်းခြင်း",
+     "မျိုးသုဉ်းမှု အကြီးစားများ",
+     "Fossil သည် အနည်ဖုံးအုပ်မှုမှ ဖြစ်ပေါ်သည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-66",
@@ -2772,7 +3442,17 @@
     "explanationMm": "၁) Plate များ ကွာထွက်သောအခါ အရည်ပျော်ကျောက် တက်လာသည်။ ၂) အေးခဲပြီး crust အသစ် ဖြစ်လာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Plate နယ်နိမိတ် အမျိုးအစားများ",
+    "titleEn": "Types of Plate Boundaries",
+    "labels": [
+     "ကွာထွက်သော နယ်နိမိတ်",
+     "တိုက်မိသော နယ်နိမိတ်",
+     "ပွတ်တိုက်ဖြတ်သန်းသော နယ်နိမိတ်",
+     "ကွာထွက်နယ်နိမိတ်တွင် crust အသစ် ဖြစ်ပေါ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-67",
@@ -2814,7 +3494,16 @@
     "explanationMm": "၁) S လှိုင်းသည် အရည်ကို မဖြတ်နိုင်ပါ။ ၂) ထို့ကြောင့် အပြင် core သည် အရည် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "ငလျင်နှင့် seismic လှိုင်းများ",
+    "titleEn": "Earthquakes and Seismic Waves",
+    "labels": [
+     "Earthquakes and Seismic Wav…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-68",
@@ -2856,7 +3545,17 @@
     "explanationMm": "၁) Lava ပြင်းသောကြောင့် ဓာတ်ငွေ့ မထွက်နိုင်ပါ။ ၂) ဖိအားစုပုံလာပြီး ပေါက်ကွဲထွက်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မီးတောင်အမျိုးအစားနှင့် အန္တရာယ်များ",
+    "titleEn": "Volcanoes and Their Hazards",
+    "labels": [
+     "မီးတောင် ဖြစ်ပေါ်ပုံ",
+     "ပေါက်ကွဲမှု ပုံစံများ",
+     "အန္တရာယ်နှင့် အကျိုးများ",
+     "Magma မြေပြင်ရောက်လျှင် lava ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-69",
@@ -2898,7 +3597,16 @@
     "explanationMm": "၁) Gulf Stream သည် နွေးသောရေကို သယ်ဆောင်လာသည်။ ၂) ထိုအပူက ကမ်းရိုးတန်းလေထုကို ပူနွေးစေသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "ပင်လယ်ရေစီးကြောင်းများ",
+    "titleEn": "Ocean Currents",
+    "labels": [
+     "Ocean Currents",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-70",
@@ -2940,7 +3648,16 @@
     "explanationMm": "၁) Nitrogen သည် လေထု၏ 78% ဖြစ်သည်။ ၂) Oxygen သည် 21% သာ ရှိသည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "လေထုနှင့် greenhouse effect",
+    "titleEn": "The Atmosphere and Greenhouse Effect",
+    "labels": [
+     "r",
+     "C = 2πr",
+     "The Atmosphere and Greenhou…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-71",
@@ -2982,7 +3699,17 @@
     "explanationMm": "၁) အေးသောလေက ပူနွေးသောလေကို အမြန်တွန်းတင်သည်။ ၂) မိုးသည်းထန်ရွာပြီး နောက်တွင် အေးသွားသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လေထုမျက်နှာစာနှင့် မုန်တိုင်းများ",
+    "titleEn": "Weather Fronts and Storms",
+    "labels": [
+     "လေထုစု (air mass)",
+     "Cold front နှင့် warm front",
+     "ဆိုင်ကလုန်းမုန်တိုင်း",
+     "Front သည် လေထုစုနှစ်ခု တွေ့ဆုံရာနေရာ ဖြ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-72",
@@ -3024,7 +3751,16 @@
     "explanationMm": "၁) Climate သည် ရေရှည်ပျမ်းမျှကို ဆိုလိုသည်။ ၂) တစ်ရက်တည်းအခြေအနေသည် weather ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "ရာသီဥတုနှင့် climate ကွာခြားချက်",
+    "titleEn": "Weather versus Climate",
+    "labels": [
+     "Weather",
+     "Climate",
+     "အဓိပ္ပာယ် ကွာခြားချက်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-73",
@@ -3066,7 +3802,17 @@
     "explanationMm": "၁) အပင်များသည် photosynthesis တွင် CO₂ စုပ်ယူသည်။ ၂) ကျန်ဖြစ်စဉ်များသည် CO₂ ထုတ်လွှတ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Carbon သံသရာ",
+    "titleEn": "The Carbon Cycle",
+    "labels": [
+     "Carbon ရွေ့လျားပုံ",
+     "လောင်ကျွမ်းမှုနှင့် ဆွေးမြေ့မှု",
+     "ဟန်ချက်ပျက်ခြင်း",
+     "Photosynthesis က CO₂ စုပ်ယူသည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-74",
@@ -3108,7 +3854,17 @@
     "explanationMm": "၁) ပဲပင်အမြစ်ဘက်တီးရီးယားက nitrogen ဖမ်းပေးသည်။ ၂) မြေဆီလွှာ ပိုဩဇာကောင်းလာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Nitrogen သံသရာနှင့် မြေဩဇာ",
+    "titleEn": "The Nitrogen Cycle and Fertilisers",
+    "labels": [
+     "Nitrogen လိုအပ်ချက်",
+     "ဘက်တီးရီးယား၏ အခန်း",
+     "မြေဩဇာ လွန်ကဲမှု",
+     "အပင်သည် nitrate ကိုသာ စုပ်ယူနိုင်သည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-75",
@@ -3150,7 +3906,17 @@
     "explanationMm": "၁) ကျောက်မီးသွေးသည် နှစ်သန်းပေါင်းများစွာ ကြာမှ ဖြစ်ပေါ်သည်။ ၂) သုံးပြီးလျှင် လူ့သက်တမ်းအတွင်း ပြန်မဖြစ်ပေါ်နိုင်ပါ။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သဘာဝအရင်းအမြစ်များ",
+    "titleEn": "Natural Resources",
+    "labels": [
+     "ပြန်လည်ပြည့်ဖြိုးနိုင်သော အရင်းအမ…",
+     "ပြန်မပြည့်ဖြိုးနိုင်သော အရင်းအမြစ်",
+     "ရေအရင်းအမြစ် စီမံမှု",
+     "နေ၊ လေ၊ ရေတို့သည် ပြန်ပြည့်ဖြိုးနိုင်သည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-76",
@@ -3192,7 +3958,17 @@
     "explanationMm": "၁) နေရောင်ခြည်စွမ်းအင်သည် CO₂ မထုတ်ပါ။ ၂) လောင်စာဆီ အစားထိုးသုံးလျှင် ထုတ်လွှတ်မှု လျော့နည်းသွားသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လူသားသက်ရောက်မှုနှင့် ရာသီဥတုပြောင်းလဲမှု",
+    "titleEn": "Human Impact and Climate Change",
+    "labels": [
+     "အထောက်အထားများ",
+     "သက်ရောက်မှုများ",
+     "လျှော့ချရေး နည်းလမ်းများ",
+     "အပူချိန်တိုးခြင်းနှင့် ပင်လယ်ရေတက်ခြင်း…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-77",
@@ -3234,7 +4010,15 @@
     "explanationMm": "၁) Mercury သည် နေနှင့် အနီးဆုံးဂြိုဟ် ဖြစ်သည်။ ၂) ၎င်း၏ တစ်နှစ်မှာ 88 ရက်သာ ကြာသည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "နေအဖွဲ့အစည်း ဂြိုဟ်များ",
+    "titleEn": "Planets of the Solar System",
+    "labels": [
+     "Planets of the Solar Sy…",
+     "orbit"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-78",
@@ -3276,7 +4060,15 @@
     "explanationMm": "၁) လသည် ဘေးတိုက်ရွေ့နေစဉ် ကမ္ဘာ gravity က ဆွဲထားသည်။ ၂) ထို့ကြောင့် ပတ်လမ်းတွင် ဆက်ရှိနေသည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "Gravity နှင့် ပတ်လမ်းများ",
+    "titleEn": "Gravity and Orbits",
+    "labels": [
+     "Gravity and Orbits",
+     "orbit"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-79",
@@ -3318,7 +4110,15 @@
     "explanationMm": "၁) လသည် ကမ္ဘာကို လှည့်ပတ်နေသည်။ ၂) လင်းနေသောတစ်ဝက်ကို မြင်ရသည့်ထောင့် ပြောင်းလဲနေသည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "လအဆင့်များ",
+    "titleEn": "Phases of the Moon",
+    "labels": [
+     "Phases of the Moon",
+     "orbit"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-80",
@@ -3360,7 +4160,16 @@
     "explanationMm": "၁) ကမ္ဘာအရိပ်သည် လပေါ် ကျရမည်။ ၂) ထို့ကြောင့် ကမ္ဘာသည် နေနှင့် လကြားတွင် ရှိသည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "ကြတ်ခြင်းနှင့် ဒီရေများ",
+    "titleEn": "Eclipses and Tides",
+    "labels": [
+     "r",
+     "C = 2πr",
+     "Eclipses and Tides"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-81",
@@ -3402,7 +4211,16 @@
     "explanationMm": "၁) Axis စောင်းနေမှုကြောင့် ကမ္ဘာခြမ်းများသည် နေဘက်သို့ အလှည့်ကျ စောင်းနေသည်။ ၂) အကွာအဝေးပြောင်းလဲမှုသည် အဓိကအကြောင်း မဟုတ်ပါ။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "နေ့တာရှည်မှု ပြောင်းလဲခြင်း",
+    "titleEn": "Solstices, Equinoxes and Day Length",
+    "labels": [
+     "r",
+     "C = 2πr",
+     "Solstices, Equinoxes and Da…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-82",
@@ -3444,7 +4262,16 @@
     "explanationMm": "၁) ကမ္ဘာသည် 24 နာရီတစ်ကြိမ် လည်ပတ်သည်။ ၂) နေဘက်မူသောအခြမ်းတွင် နေ့ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "နေ့နှင့် ည၊ တစ်နှစ်တာ လှည့်ပတ်မှု",
+    "titleEn": "Rotation and Revolution",
+    "labels": [
+     "r",
+     "C = 2πr",
+     "Rotation and Revolution"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-83",
@@ -3486,7 +4313,17 @@
     "explanationMm": "၁) နေ၏အလယ်ဗဟိုတွင် hydrogen ပေါင်းစပ်နေသည်။ ၂) Fusion က စွမ်းအင်များစွာ ထုတ်လွှတ်သည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "နေနှင့် ကြယ်များ၏ ဘဝစက်ဝန်း",
+    "titleEn": "The Sun and Life Cycle of Stars",
+    "labels": [
+     "ကြယ်ဖြစ်ပေါ်ပုံ",
+     "နေ၏ စွမ်းအင်",
+     "ကြယ်သေဆုံးမှု",
+     "ကြယ်များသည် ဓာတ်ငွေ့တိမ်မှ ဖြစ်ပေါ်လာသည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-84",
@@ -3528,7 +4365,16 @@
     "explanationMm": "၁) အလင်းအနီရွေ့ခြင်းသည် အရာများ ဝေးသွားနေကြောင်း ပြသည်။ ၂) ထို့ကြောင့် စကြဝဠာ ကျယ်ပြန့်လာနေသည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "ဂလက်ဆီများနှင့် စကြဝဠာ",
+    "titleEn": "Galaxies and the Universe",
+    "labels": [
+     "r",
+     "C = 2πr",
+     "Galaxies and the Universe"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-85",
@@ -3570,7 +4416,16 @@
     "explanationMm": "၁) လေထုထဲတွင် လောင်ကျွမ်းသောအခါ ကြယ်ကြွေ မြင်ရသည်။ ၂) မြေပြင်ရောက်သောအပိုင်းကို meteorite ဟု ခေါ်သည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "ဥက္ကာခဲ၊ ကြယ်တံခွန်နှင့် ဂြိုဟ်သိမ်များ",
+    "titleEn": "Asteroids, Comets and Meteors",
+    "labels": [
+     "r",
+     "C = 2πr",
+     "Asteroids, Comets and Meteo…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-86",
@@ -3612,7 +4467,18 @@
     "explanationMm": "၁) လေထုသည် အလင်းကို ကွေးစေပြီး ပုံရိပ်မှုန်စေသည်။ ၂) အာကာသတွင် ဤနှောင့်ယှက်မှု မရှိပါ။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အာကာသစူးစမ်းလေ့လာမှု",
+    "titleEn": "Space Exploration and Telescopes",
+    "labels": [
+     "Space Exploration and Teles…"
+    ],
+    "values": [
+     2,
+     4
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-87",
@@ -3654,7 +4520,17 @@
     "explanationMm": "၁) အမြင့်ကို တိုင်းနိုင်ပြီး အချိန်ကာလ သတ်မှတ်ထားသည်။ ၂) ထို့ကြောင့် စမ်းသပ်၍ရသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Hypothesis ဖွဲ့စည်းခြင်း",
+    "titleEn": "Forming a Hypothesis",
+    "labels": [
+     "မေးခွန်းမှ hypothesis သို့",
+     "စမ်းသပ်၍ရခြင်း",
+     "ခန့်မှန်းချက်နှင့် ကောက်ချက်",
+     "Hypothesis သည် စမ်းသပ်၍ရသော ခန့်မှန်းချ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-88",
@@ -3696,7 +4572,23 @@
     "explanationMm": "၁) Variable နှစ်ခု ပြောင်းထားသည်။ ၂) ရလဒ်၏ အကြောင်းကို ခွဲခြား၍ မရနိုင်ပါ။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ထိန်းချုပ်စမ်းသပ်မှု ဒီဇိုင်းဆွဲခြင်း",
+    "titleEn": "Designing a Controlled Experiment",
+    "labels": [
+     "အဆင့်များ စီစဉ်ခြင်း",
+     "တရားမျှတမှု စစ်ဆေးခြင်း",
+     "ဘေးကင်းရေးနှင့် မှတ်တမ်း",
+     "Designing a Controlled…"
+    ],
+    "values": [
+     40,
+     55,
+     60,
+     86
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-89",
@@ -3738,7 +4630,23 @@
     "explanationMm": "၁) ကျပန်းရွေးချယ်မှုက အုပ်စုအားလုံးကို ကိုယ်စားပြုသည်။ ၂) ဘက်လိုက်မှု အနည်းဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Sample နှင့် ဘက်လိုက်မှု",
+    "titleEn": "Sampling and Bias",
+    "labels": [
+     "ကျပန်းရွေးချယ်မှု",
+     "ဘက်လိုက်သော sample",
+     "Sample အရွယ်အစား",
+     "Sampling and Bias"
+    ],
+    "values": [
+     66,
+     50,
+     63,
+     68
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-90",
@@ -3780,7 +4688,23 @@
     "explanationMm": "၁) အချင်းချင်းနီးကပ်သောကြောင့် precise ဖြစ်သည်။ ၂) အမှန်တန်ဖိုးနှင့် ဝေးသောကြောင့် accurate မဟုတ်ပါ။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "တိကျမှု၊ မှန်ကန်မှုနှင့် ယုံကြည်စိတ်ချရမှု",
+    "titleEn": "Accuracy, Precision and Reliability",
+    "labels": [
+     "Accuracy နှင့် precision",
+     "ထပ်ခါတိုင်းတာခြင်း",
+     "စနစ်တကျ အမှား",
+     "Accuracy, Precision and…"
+    ],
+    "values": [
+     42,
+     57,
+     61,
+     69
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-91",
@@ -3822,7 +4746,23 @@
     "explanationMm": "၁) ယူနစ်ကို ကော်လံခေါင်းစဉ်တွင် တစ်ကြိမ်ရေးရသည်။ ၂) ဆဲလ်တိုင်းတွင် ထပ်ရေးရန် မလိုပါ။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ဇယားဖြင့် ဒေတာစီစဉ်ခြင်း",
+    "titleEn": "Organising Data in Tables",
+    "labels": [
+     "ဇယားဖွဲ့စည်းပုံ",
+     "ထပ်ခါရလဒ်များ မှတ်တမ်းတင်ခြင်း",
+     "ဇယားမှ ပုံစံရှာခြင်း",
+     "Organising Data in Tabl…"
+    ],
+    "values": [
+     55,
+     79,
+     50,
+     68
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-92",
@@ -3864,7 +4804,20 @@
     "explanationMm": "၁) အချိန်နှင့်အမျှ ဆက်တိုက်ပြောင်းလဲမှုကို ပြရမည်။ ၂) Line graph သည် အသင့်တော်ဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Graph အမျိုးအစား ရွေးချယ်ခြင်း",
+    "titleEn": "Choosing the Right Graph",
+    "labels": [
+     "x",
+     "y",
+     "Choosing the Right Graph",
+     "Bar chart"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-93",
@@ -3906,7 +4859,23 @@
     "explanationMm": "၁) တိုင်းတာအကွာအဝေးအပြင်ဘက်ကို ခန့်မှန်းခြင်း ဖြစ်သည်။ ၂) ၎င်းကို extrapolation ဟု ခေါ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Line graph မှ ခန့်မှန်းခြင်း",
+    "titleEn": "Trends, Interpolation and Extrapolation",
+    "labels": [
+     "Trend ဖော်ပြခြင်း",
+     "Interpolation",
+     "Extrapolation အန္တရာယ်",
+     "Trends, Interpolation a…"
+    ],
+    "values": [
+     36,
+     54,
+     59,
+     72
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-94",
@@ -3948,7 +4917,23 @@
     "explanationMm": "၁) အစဉ်လိုက်စီထားသော စာရင်း၏ အလယ်တန်ဖိုးကို ရှာပါ။ ၂) တန်ဖိုးငါးခုအနက် တတိယမှာ 4 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Mean၊ median၊ mode၊ range လက်တွေ့",
+    "titleEn": "Mean, Median, Mode and Range in Practice",
+    "labels": [
+     "တွက်ချက်နည်း ပြန်နွှေးခြင်း",
+     "Range နှင့် ပြန့်ကျဲမှု",
+     "မည်သည့်ပျမ်းမျှကို သုံးမလဲ",
+     "Mean, Median, Mode and…"
+    ],
+    "values": [
+     45,
+     62,
+     46,
+     85
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-95",
@@ -3990,7 +4975,20 @@
     "explanationMm": "၁) တစ်ခုတိုးလျှင် အခြားတစ်ခု လျော့နည်းသည်။ ၂) ဤသည်မှာ negative correlation ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Scatter graph နှင့် correlation အားပမာဏ",
+    "titleEn": "Scatter Graphs and Strength of Correlation",
+    "labels": [
+     "x",
+     "y",
+     "Scatter Graphs and Strength…",
+     "Scatter graph ဆွဲခြင်း"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-96",
@@ -4032,7 +5030,17 @@
     "explanationMm": "၁) ပူနွေးသောရာသီဥတုက နှစ်မျိုးလုံးကို တိုးစေသည်။ ၂) ရေခဲမုန့်က နေလောင်ခြင်းကို မဖြစ်စေပါ။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Confounding အချက်များ ခွဲခြားခြင်း",
+    "titleEn": "Identifying Confounding Variables",
+    "labels": [
+     "Confounder ဆိုသည်မှာ",
+     "လေ့လာမှုဒီဇိုင်း ပြင်ဆင်ခြင်း",
+     "သတင်းခေါင်းစဉ်များ အကဲဖြတ်ခြင်း",
+     "Confounder က မှားယွင်းဆက်နွယ်မှု ဖြစ်စေ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-97",
@@ -4074,7 +5082,17 @@
     "explanationMm": "၁) Peer review က နည်းလမ်းကို စစ်ဆေးပေးသည်။ ၂) Sample ကြီးခြင်းက ရလဒ်ကို ပိုယုံကြည်စိတ်ချရစေသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သိပ္ပံအဆိုပြုချက်များ အကဲဖြတ်ခြင်း",
+    "titleEn": "Evaluating Scientific Claims",
+    "labels": [
+     "အထောက်အထား စစ်ဆေးခြင်း",
+     "အရင်းအမြစ် ယုံကြည်စိတ်ချရမှု",
+     "အန္တရာယ်နှင့် အကျိုး ချိန်ဆခြင်း",
+     "Sample ကြီးပြီး ထပ်ခါစမ်းသပ်ထားလျှင် ပိ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-98",
@@ -4116,7 +5134,17 @@
     "explanationMm": "၁) စမ်းသပ်အထောက်အထားအသစ်များ ပေါ်လာသည်။ ၂) ပုံစံဟောင်းသည် မပြည့်စုံကြောင်း သိလာသောအခါ ပြင်ဆင်ရသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သိပ္ပံပုံစံ (model) များနှင့် ကန့်သတ်ချက်များ",
+    "titleEn": "Scientific Models and Their Limitations",
+    "labels": [
+     "Model ဆိုသည်မှာ",
+     "ကန့်သတ်ချက်များ",
+     "Model များ ပြောင်းလဲလာပုံ",
+     "Model သည် ရိုးရှင်းသော ကိုယ်စားပြုမှု ဖ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-99",
@@ -4158,7 +5186,17 @@
     "explanationMm": "၁) Anomaly ၏ အကြောင်းကို စစ်ဆေးရမည်။ ၂) တိုင်းတာမှုကို ထပ်လုပ်ခြင်းက အကောင်းဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကောက်ချက်ချခြင်းနှင့် outlier များ",
+    "titleEn": "Conclusions and Anomalous Results",
+    "labels": [
+     "ကောက်ချက် ရေးသားခြင်း",
+     "Anomaly များ ကိုင်တွယ်ခြင်း",
+     "ပျမ်းမျှတွက်ရာတွင်",
+     "ကောက်ချက်တွင် ကိန်းဂဏန်းအထောက်အထား ပါရမ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-100",
@@ -4200,7 +5238,17 @@
     "explanationMm": "၁) ကျွမ်းကျင်သူများက စာတမ်းကို စစ်ဆေးသည်။ ၂) ထုတ်ဝေမီ အမှားများကို ရှာဖွေပြင်ဆင်စေသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Peer review နှင့် သိပ္ပံသဘောတူညီမှု",
+    "titleEn": "Peer Review and Scientific Consensus",
+    "labels": [
+     "Peer review လုပ်ငန်းစဉ်",
+     "ထပ်ခါစမ်းသပ်အတည်ပြုခြင်း",
+     "သဘောတူညီမှု ဖြစ်ပေါ်လာပုံ",
+     "Peer review က အမှားများကို စစ်ဆေးပေးသည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-101",
@@ -4242,7 +5290,17 @@
     "explanationMm": "၁) Diffusion သည် gradient အတိုင်း စွမ်းအင်မလိုဘဲ ရွေ့သည်။ ၂) Active transport သည် gradient ကို ဆန့်ကျင်၍ စွမ်းအင်သုံး သယ်ယူသည်။"
    },
    "free": false,
-   "diagram": "cell"
+   "diagram": {
+    "type": "membrane-transport",
+    "titleMm": "ဆဲလ်အမြှေးပါးကို စွမ်းအင်သုံး၍ ဖြတ်သန်းခြင်း",
+    "titleEn": "Active Transport Across Cell Membranes",
+    "labels": [
+     "against gradient →",
+     "ATP energy",
+     "carrier protein",
+     "cell membrane"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-102",
@@ -4284,7 +5342,16 @@
     "explanationMm": "၁) Stem cell သည် အထူးမပြုရသေးပါ။ ၂) ၎င်းသည် ခွဲပွားနိုင်ပြီး အခြားဆဲလ်အမျိုးအစားများ ဖြစ်လာနိုင်သည်။"
    },
    "free": false,
-   "diagram": "cell"
+   "diagram": {
+    "type": "cell",
+    "titleMm": "Stem cell နှင့် ဆဲလ်အထူးပြုဖြစ်ပေါ်မှု",
+    "titleEn": "Stem Cells and Differentiation",
+    "labels": [
+     "Stem Cells and Differentiat…",
+     "Stem cell ဆိုသည်မှာ အဘယ်နည်း",
+     "Differentiation ဖြစ်ပေါ်ပုံ"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-103",
@@ -4326,7 +5393,17 @@
     "explanationMm": "၁) Gland များက hormone ကို သွေးထဲသို့ ထုတ်သည်။ ၂) သွေးက ၎င်းတို့ကို target organ များသို့ သယ်ဆောင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Hormone နှင့် endocrine စနစ်",
+    "titleEn": "Hormones and the Endocrine System",
+    "labels": [
+     "Hormone များ၏ သဘောသဘာဝ",
+     "အဓိက gland များနှင့် လုပ်ငန်းများ",
+     "Negative feedback ဖြင့် ထိန်းညှိခ…",
+     "Hormone များသည် သွေးဖြင့် သွားလာသော ဓာတ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-104",
@@ -4368,7 +5445,17 @@
     "explanationMm": "၁) Sperm တွင် ၂၃ ခု၊ သားဥတွင် ၂၃ ခု ပါဝင်သည်။ ၂) ပေါင်းလိုက်လျှင် ၂၃ + ၂၃ = ၄၆ ခု ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လူသားမျိုးပွားမှုနှင့် သန္ဓေတည်ခြင်း",
+    "titleEn": "Human Reproduction and Fertilisation",
+    "labels": [
+     "မျိုးပွားဆဲလ်များ ဖြစ်ပေါ်ပုံ",
+     "သန္ဓေတည်ခြင်းနှင့် ကိုယ်ဝန်ဆောင်ခ…",
+     "ရာသီစက်ဝန်းနှင့် hormone ထိန်းချု…",
+     "Sperm နှင့် သားဥတို့တွင် chromosome ၂၃…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-105",
@@ -4410,7 +5497,17 @@
     "explanationMm": "၁) DNA အစီအစဉ်တွင် အခြေခံတစ်ခု ပြောင်းလဲခြင်း သို့မဟုတ် ပျောက်ဆုံးခြင်းကို mutation ဟု ခေါ်သည်။ ၂) ၎င်းက protein ကို ပြောင်းလဲစေနိုင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Mutation နှင့် မျိုးရိုးဗီဇကွဲပြားမှု",
+    "titleEn": "Mutations and Genetic Variation",
+    "labels": [
+     "Mutation ဆိုသည်မှာ အဘယ်နည်း",
+     "ကွဲပြားမှု၏ အရင်းအမြစ်များ",
+     "အကျိုးရှိသော mutation များ",
+     "Mutation သည် DNA အစီအစဉ် ပြောင်းလဲခြင်း…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-106",
@@ -4452,7 +5549,17 @@
     "explanationMm": "၁) ရွေးချယ်မွေးမြူခြင်းသည် မိဘများကို ရွေးချယ်ခြင်း ဖြစ်သည်။ ၂) မျိုးရိုးဗီဇအင်ဂျင်နီယာကမူ gene ကို တိုက်ရိုက် ရွှေ့ပြောင်းထည့်သွင်းသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မျိုးရိုးဗီဇအင်ဂျင်နီယာနှင့် ရွေးချယ်မွေးမြူခြင်း",
+    "titleEn": "Genetic Engineering and Selective Breeding",
+    "labels": [
+     "ရွေးချယ်မွေးမြူခြင်း",
+     "မျိုးရိုးဗီဇအင်ဂျင်နီယာ အဆင့်များ",
+     "အကျိုးကျေးဇူးနှင့် စိုးရိမ်မှုများ",
+     "ရွေးချယ်မွေးမြူခြင်းသည် မျိုးဆက်များစွာ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-107",
@@ -4494,7 +5601,17 @@
     "explanationMm": "၁) Binomial name ၏ ပထမအပိုင်းသည် genus ဖြစ်သည်။ ၂) ဒုတိယအပိုင်းဖြစ်သော sapiens သည် species ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သက်ရှိများ အမျိုးအစားခွဲခြားခြင်း",
+    "titleEn": "Classification of Living Organisms",
+    "labels": [
+     "အမျိုးအစားခွဲခြားရန် အကြောင်းရင်း",
+     "အဆင့်ဆင့် အုပ်စုများ",
+     "မျိုးစိတ်အမည် ပေးပုံ",
+     "ခွဲခြားမှုသည် တူညီသော လက္ခဏာများနှင့် D…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-108",
@@ -4536,7 +5653,16 @@
     "explanationMm": "၁) Antibiotic က ဘက်တီးရီးယား လုပ်ငန်းများကို တားဆီးသည်။ ၂) Virus တွင် ထိုလုပ်ငန်းများ မရှိသောကြောင့် သက်ရောက်မှု မရှိပါ။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "Virus နှင့် ဘက်တီးရီးယား နှိုင်းယှဉ်ခြင်း",
+    "titleEn": "Viruses and Bacteria Compared",
+    "labels": [
+     "Viruses",
+     "Bacteria Compared",
+     "ဘက်တီးရီးယား၏ ဖွဲ့စည်းပုံ"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-109",
@@ -4578,7 +5704,17 @@
     "explanationMm": "၁) ကာကွယ်ဆေးတွင် အားနည်းသော ပိုးမွှား သို့မဟုတ် အစိတ်အပိုင်း ပါဝင်သည်။ ၂) ကိုယ်ခံအားစနစ်က antibody နှင့် memory cell များ ဖွဲ့စည်းထားသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရောဂါကူးစက်မှုနှင့် ကာကွယ်ဆေးများ",
+    "titleEn": "Disease Transmission and Vaccines",
+    "labels": [
+     "ရောဂါကူးစက်ပုံ နည်းလမ်းများ",
+     "ကာကွယ်ဆေး အလုပ်လုပ်ပုံ",
+     "Herd immunity",
+     "ရောဂါများသည် လေ၊ ရေ၊ ထိတွေ့မှုနှင့် ပို…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-110",
@@ -4620,7 +5756,16 @@
     "explanationMm": "၁) Mutation ကြောင့် ခံနိုင်ရည်ရှိသော ဘက်တီးရီးယား အနည်းငယ် ရှိသည်။ ၂) ၎င်းတို့ အသက်ရှင်၍ မျိုးပွားသောကြောင့် ခံနိုင်ရည်ရှိသူ အချိုး တိုးလာသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Antibiotic ခံနိုင်ရည်ရှိမှု",
+    "titleEn": "Antibiotic Resistance",
+    "labels": [
+     "Antibiotic Resistance",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-111",
@@ -4662,7 +5807,17 @@
     "explanationMm": "၁) Pioneer species များက ကျောက်သားပေါ်တွင် ဦးစွာ နေထိုင်သည်။ ၂) ၎င်းတို့က မြေဆီလွှာ ဖွဲ့စည်းပေးသောကြောင့် အခြားအပင်များ ပေါက်နိုင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဂေဟစနစ် ဆက်တိုက်ပြောင်းလဲမှု",
+    "titleEn": "Ecological Succession",
+    "labels": [
+     "Pioneer species များမှ စတင်ခြင်း",
+     "အဆင့်တိုင်းတွင် ပြောင်းလဲမှုများ",
+     "Climax community နှင့် အနှောင့်အယ…",
+     "Succession သည် pioneer species များမှ စ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-112",
@@ -4704,7 +5859,20 @@
     "explanationMm": "၁) အရင်းအမြစ်များ အကန့်အသတ် ရှိသည်။ ၂) ပတ်ဝန်းကျင်က ရေရှည်ထောက်ပံ့နိုင်သော အများဆုံး လူဦးရေကို carrying capacity ဟု ခေါ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "သယ်ဆောင်နိုင်စွမ်းနှင့် လူဦးရေကြီးထွားမှု",
+    "titleEn": "Carrying Capacity and Population Growth",
+    "labels": [
+     "x",
+     "y",
+     "y = a·bˣ",
+     "growth"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-113",
@@ -4746,7 +5914,17 @@
     "explanationMm": "၁) ဒေသအသစ်တွင် ၎င်းတို့ကို စားသော သားရဲများ မရှိတတ်ပါ။ ၂) ထိန်းချုပ်မှု ကင်းမဲ့သောကြောင့် လျင်မြန်စွာ တိုးပွားသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကျူးကျော်မျိုးစိတ်များ",
+    "titleEn": "Invasive Species",
+    "labels": [
+     "ကျူးကျော်မျိုးစိတ် ဆိုသည်မှာ",
+     "အဘယ်ကြောင့် လျင်မြန်စွာ ပြန့်ပွား…",
+     "ထိခိုက်မှုနှင့် ထိန်းချုပ်ခြင်း",
+     "ကျူးကျော်မျိုးစိတ်များသည် လူသားများကြော…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-114",
@@ -4788,7 +5966,17 @@
     "explanationMm": "၁) Auxin သည် အရိပ်ကျသောဘက်သို့ ရွေ့သည်။ ၂) ထိုဘက်ဆဲလ်များ ပိုရှည်ထွက်သောကြောင့် အညွန့် အလင်းဘက်သို့ ကွေးသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အပင် hormone နှင့် tropism များ",
+    "titleEn": "Plant Hormones and Tropisms",
+    "labels": [
+     "Auxin နှင့် အလင်းဘက်သို့ ကွေးခြင်း",
+     "အမြစ်နှင့် မြေဆွဲအား တုံ့ပြန်မှု",
+     "စိုက်ပျိုးရေးတွင် အသုံးချမှု",
+     "Auxin က အညွန့်ကို အလင်းဘက်သို့ ကွေးစေသည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-115",
@@ -4830,7 +6018,16 @@
     "explanationMm": "၁) နှစ်မျိုးလုံးတွင် proton ၆ ခု ပါဝင်သည်။ ၂) Carbon-14 တွင် neutron ၈ ခု ပါပြီး carbon-12 ထက် ၂ ခု ပိုများသည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "အက်တမ်ပုံစံများ၊ isotope နှင့် ion များ",
+    "titleEn": "Atomic Models, Isotopes and Ions",
+    "labels": [
+     "Atomic Models, Isotopes and…",
+     "အက်တမ်ပုံစံ ဖွံ့ဖြိုးလာပုံ",
+     "Isotope များ"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-116",
@@ -4872,7 +6069,23 @@
     "explanationMm": "၁) Catalyst ကိုယ်တိုင် မကုန်ဆုံးပါ။ ၂) Activation energy နည်းသော လမ်းကြောင်း ပေးသောကြောင့် တိုက်မိမှုများ ပိုမိုအောင်မြင်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ဓာတ်ပြုနှုန်းနှင့် catalyst များ",
+    "titleEn": "Rates of Chemical Reactions and Catalysts",
+    "labels": [
+     "ဓာတ်ပြုနှုန်းကို တိုင်းတာခြင်း",
+     "နှုန်းကို သက်ရောက်သော အချက်များ",
+     "Catalyst များ၏ လုပ်ငန်း",
+     "Rates of Chemical React…"
+    ],
+    "values": [
+     51,
+     85,
+     69,
+     69
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-117",
@@ -4914,7 +6127,16 @@
     "explanationMm": "၁) Endothermic ဓာတ်ပြုမှုက ပတ်ဝန်းကျင်မှ စွမ်းအင် စုပ်ယူသည်။ ၂) ထို့ကြောင့် ပတ်ဝန်းကျင် အပူချိန် ကျဆင်းသည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "အပူထုတ်နှင့် အပူစုပ် ဓာတ်ပြုမှုများ",
+    "titleEn": "Exothermic and Endothermic Reactions",
+    "labels": [
+     "Exothermic",
+     "Endothermic Reactio…",
+     "Exothermic ဓာတ်ပြုမှုများ"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-118",
@@ -4956,7 +6178,18 @@
     "explanationMm": "၁) Concentration = ထုထည် ÷ ထုထည်ပမာဏ ဖြစ်သည်။ ၂) ၁၀ ÷ ၀.၅ = ၂၀ g/dm3 ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "ပျော်ရည်နှင့် concentration",
+    "titleEn": "Solutions and Concentration",
+    "labels": [
+     "Solutions and Concentration"
+    ],
+    "values": [
+     1,
+     3
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-119",
@@ -4998,7 +6231,18 @@
     "explanationMm": "၁) ပျော်ဝင်နေသော အစိုင်အခဲသည် filter ကို ဖြတ်သွားသည်။ ၂) Solvent ကို ငွေ့ပျံစေ၍ အေးစေလျှင် crystal များ ဖြစ်ပေါ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အရောအနှောများ ခွဲထုတ်နည်း",
+    "titleEn": "Separation Techniques for Mixtures",
+    "labels": [
+     "Separation Techniques for M…"
+    ],
+    "values": [
+     5,
+     7
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-120",
@@ -5040,7 +6284,16 @@
     "explanationMm": "၁) အမြန်နှုန်း တိုးလာသည်နှင့်အမျှ လေခုခံအား တိုးလာသည်။ ၂) လေခုခံအားနှင့် အလေးချိန် ညီမျှသောအခါ အရှိန်မရှိတော့ပါ။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "ပွတ်တိုက်မှုနှင့် လေခုခံမှု",
+    "titleEn": "Friction and Air Resistance",
+    "labels": [
+     "Friction and Air Resistance",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-121",
@@ -5082,7 +6335,19 @@
     "explanationMm": "၁) Momentum = ထုထည် × အလျင် ဖြစ်သည်။ ၂) ၃ × ၄ = ၁၂ kg m/s ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Momentum နှင့် တိုက်မိမှုများ",
+    "titleEn": "Momentum and Collisions",
+    "labels": [
+     "time",
+     "rate",
+     "Momentum = ထုထည် × အလျင် ဖြစ်…"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-122",
@@ -5124,7 +6389,17 @@
     "explanationMm": "၁) ဖိအား = အား ÷ ဧရိယာ ဖြစ်သည်။ ၂) ၂၀၀ ÷ ၂ = ၁၀၀ Pa ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အစိုင်အခဲ၊ အရည်နှင့် ဓာတ်ငွေ့များတွင် ဖိအား",
+    "titleEn": "Pressure in Solids, Liquids and Gases",
+    "labels": [
+     "အစိုင်အခဲများတွင် ဖိအား",
+     "အရည်များတွင် ဖိအား",
+     "ဓာတ်ငွေ့များတွင် ဖိအား",
+     "ဖိအား = အား ÷ ဧရိယာ ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-123",
@@ -5166,7 +6441,15 @@
     "explanationMm": "၁) Moment = အား × အကွာအဝေး ဖြစ်သည်။ ၂) ၂၀ × ၀.၃ = ၆ Nm ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "Moment နှင့် လှည့်ပတ်သက်ရောက်မှုများ",
+    "titleEn": "Moments and Turning Effects",
+    "labels": [
+     "Moment = အား × pivot မှ အကွာအ…",
+     "Moments and Turning Effects"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-124",
@@ -5208,7 +6491,16 @@
     "explanationMm": "၁) ကျောက်မီးသွေး၊ ဓာတ်ငွေ့နှင့် ရေနံတို့သည် အကန့်အသတ် ရှိသည်။ ၂) လေသည် ပြန်လည်ပြည့်ဖြိုးနိုင်သော အရင်းအမြစ် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "စွမ်းအင်အရင်းအမြစ်များနှင့် လျှပ်စစ်ထုတ်လုပ်ခြင်း",
+    "titleEn": "Energy Resources and Generating Electricity",
+    "labels": [
+     "Energy Resources and Genera…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-125",
@@ -5250,7 +6542,16 @@
     "explanationMm": "၁) စွမ်းအင် = power × အချိန် ဖြစ်သည်။ ၂) ၂ × ၃ = ၆ kWh ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "လျှပ်စစ် power နှင့် လျှပ်စစ်ကုန်ကျစရိတ်",
+    "titleEn": "Electrical Power and Cost of Electricity",
+    "labels": [
+     "Electrical Power and Cost o…",
+     "Power = voltage × current ဖြစ…",
+     "battery"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-126",
@@ -5292,7 +6593,16 @@
     "explanationMm": "၁) V = IR ဖြစ်သည်။ ၂) ၂ × ၅ = ၁၀ V ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Resistance နှင့် Ohm ဥပဒေ",
+    "titleEn": "Resistance and Ohm's Law",
+    "labels": [
+     "Resistance and Ohm's Law",
+     "V = IR ဖြစ်ပြီး ပြန်စီ၍ တွက်ခ…",
+     "battery"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-127",
@@ -5334,7 +6644,16 @@
     "explanationMm": "၁) ကွိုင်နှင့် သံလိုက်စက်ကွင်း အကြား ရွေ့လျားမှု ရှိရမည်။ ၂) ထိုရွေ့လျားမှုက induction ဖြင့် voltage ဖြစ်ပေါ်စေသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Motor နှင့် generator များ",
+    "titleEn": "Motors and Generators",
+    "labels": [
+     "Motors and Generators",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-128",
@@ -5376,7 +6695,16 @@
     "explanationMm": "၁) အလျင် = frequency × wavelength ဖြစ်သည်။ ၂) ၅ × ၄ = ၂၀ m/s ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "လှိုင်း frequency နှင့် လှိုင်းညီမျှခြင်း",
+    "titleEn": "Wave Frequency and the Wave Equation",
+    "labels": [
+     "Wave Frequency and the Wave…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-129",
@@ -5418,7 +6746,16 @@
     "explanationMm": "၁) အနီးမှုန်သူတွင် ပုံရိပ်သည် retina ရှေ့တွင် ဖြစ်ပေါ်သည်။ ၂) Concave မှန်ဘီလူးက အလင်းကို ပြန့်ကျဲစေပြီး ပုံရိပ်ကို retina ပေါ်သို့ ရွှေ့ပေးသည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "မှန်ဘီလူးများနှင့် မျက်လုံး အလင်းစုပုံပုံ",
+    "titleEn": "Lenses and How the Eye Focuses",
+    "labels": [
+     "Lenses and How the Eye Focu…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-130",
@@ -5460,7 +6797,16 @@
     "explanationMm": "၁) ၁၅ ရက်သည် half-life ၃ ခု ဖြစ်သည်။ ၂) ထက်ဝက်စီ လျော့သွားသောကြောင့် ၁/၂ × ၁/၂ × ၁/၂ = ၁/၈ ကျန်ရစ်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "ဓာတ်ရောင်ခြည် အမျိုးအစားများနှင့် radioactive ခွဲထွက်မှု",
+    "titleEn": "Types of Radiation and Radioactive Decay",
+    "labels": [
+     "Types of Radiation and Radi…",
+     "ဓာတ်ရောင်ခြည် သုံးမျိုး",
+     "Half-life ဆိုသည်မှာ"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-131",
@@ -5502,7 +6848,17 @@
     "explanationMm": "၁) သက်ရှိပစ္စည်းများ ဆွေးမြေ့သောအခါ humus ဖြစ်ပေါ်သည်။ ၂) ၎င်းသည် အပင်များအတွက် အာဟာရဓာတ်များ ပေးသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မြေဆီလွှာ ဖြစ်ပေါ်မှုနှင့် မြေဆီလွှာကျန်းမာရေး",
+    "titleEn": "Soil Formation and Soil Health",
+    "labels": [
+     "မြေဆီလွှာ ဖြစ်ပေါ်လာပုံ",
+     "မြေဆီလွှာ အမျိုးအစားများ",
+     "မြေဆီလွှာ ပျက်စီးမှုနှင့် ထိန်းသိ…",
+     "မြေဆီလွှာသည် ကျောက် weathering နှင့် ဆွ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-132",
@@ -5544,7 +6900,17 @@
     "explanationMm": "၁) စစ်ထုတ်ခြင်းဖြင့် ပိုးမွှားအားလုံးကို မဖယ်ရှားနိုင်ပါ။ ၂) Chlorine က ကျန်ရှိနေသော ပိုးမွှားများကို သတ်ပေးသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရေသန့်စင်ခြင်းနှင့် ဘေးကင်းသော သောက်သုံးရေ",
+    "titleEn": "Water Treatment and Safe Drinking Water",
+    "labels": [
+     "ရေသန့်စင်မှု အဆင့်များ",
+     "ရေညစ်ညမ်းမှု အရင်းအမြစ်များ",
+     "အိမ်တွင် ရေဘေးကင်းရေး",
+     "ရေသန့်စင်မှုတွင် အနည်ထိုင်ခြင်း၊ စစ်ထုတ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-133",
@@ -5586,7 +6952,16 @@
     "explanationMm": "၁) Troposphere သည် မျက်နှာပြင်နှင့် အနီးဆုံး အလွှာ ဖြစ်သည်။ ၂) Ozone အလွှာသည် ၎င်းအထက်ရှိ stratosphere တွင် ရှိသည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "လေထုအလွှာများ",
+    "titleEn": "Layers of the Atmosphere",
+    "labels": [
+     "r",
+     "C = 2πr",
+     "Layers of the Atmosphere"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-134",
@@ -5628,7 +7003,17 @@
     "explanationMm": "၁) Photosynthesis အတွက် အလင်း လိုအပ်သည်။ ၂) အလင်းသည် ပင်လယ်အပေါ်ပိုင်းဇုန်သို့သာ ရောက်ရှိသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ပင်လယ်ဇုန်များနှင့် ပင်လယ်နေထိုင်ရာများ",
+    "titleEn": "Ocean Zones and Marine Habitats",
+    "labels": [
+     "အလင်းရောက်သော အပေါ်ဇုန်",
+     "အလယ်ဇုန်နှင့် နက်ရှိုင်းသောဇုန်",
+     "သန္တာကျောက်တန်းနှင့် ကမ်းရိုးတန်း…",
+     "အပေါ်ဇုန်တွင် photosynthesis ဖြစ်ပေါ်သည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-135",
@@ -5670,7 +7055,16 @@
     "explanationMm": "၁) တစ်နှစ်တည်းသည် ပုံမှန်မဟုတ်နိုင်ပါ။ ၂) နှစ်ပေါင်း ၃၀ ပျမ်းမျှက ရေရှည်ပုံစံကို ပြသသည်။"
    },
    "free": false,
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "ရာသီဥတုဒေတာများ အဓိပ္ပာယ်ဖော်ခြင်း",
+    "titleEn": "Interpreting Climate Data",
+    "labels": [
+     "Interpreting Climate Data",
+     "Climate graph ဖတ်ခြင်း",
+     "ရေရှည်ဒေတာနှင့် ပျမ်းမျှများ"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-136",
@@ -5712,7 +7106,17 @@
     "explanationMm": "၁) မျောနေသော ရေခဲ အရည်ပျော်ခြင်းက ရေမျက်နှာပြင်ကို သိသိသာသာ မပြောင်းလဲပါ။ ၂) ကုန်းမြေရေခဲက ပင်လယ်ထဲသို့ ရေအသစ် ထည့်ပေးသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရေခဲမြစ်များ၊ ရေခဲပြင်များနှင့် ပင်လယ်ရေမျက်နှာပြင်",
+    "titleEn": "Glaciers, Ice Sheets and Sea Level",
+    "labels": [
+     "ရေခဲမြစ် ဖြစ်ပေါ်ပုံ",
+     "ပင်လယ်ရေမျက်နှာပြင် တက်လာပုံ",
+     "ကမ်းရိုးတန်းဒေသများအပေါ် သက်ရောက်…",
+     "ရေခဲမြစ်များသည် ဖိသိပ်ခံရသော နှင်းမှ ဖြ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-137",
@@ -5754,7 +7158,17 @@
     "explanationMm": "၁) လောင်ကျွမ်းမှုမှ ဆာလဖာနှင့် နိုက်ထရိုဂျင် အောက်ဆိုဒ်များ ထွက်ရှိသည်။ ၂) ၎င်းတို့က မိုးရေတွင် ပျော်ဝင်၍ အက်ဆစ်များ ဖြစ်လာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လေထုညစ်ညမ်းမှုနှင့် အက်ဆစ်မိုး",
+    "titleEn": "Air Pollution and Acid Rain",
+    "labels": [
+     "လေထုညစ်ညမ်းစေသော ပစ္စည်းများ",
+     "အက်ဆစ်မိုး ဖြစ်ပေါ်ပုံ",
+     "ညစ်ညမ်းမှု လျှော့ချခြင်း",
+     "လောင်ကျွမ်းမှုမှ ဆာလဖာနှင့် နိုက်ထရိုဂျ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-138",
@@ -5796,7 +7210,16 @@
     "explanationMm": "၁) အမှိုက်မဖြစ်ပေါ်အောင် လျှော့ချခြင်းသည် စွမ်းအင်အနည်းဆုံး လိုအပ်သည်။ ၂) ပြန်သုံးခြင်းနှင့် ပြန်လည်အသုံးပြုခြင်းသည် နောက်အဆင့်များ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "အမှိုက်များ၊ ပြန်လည်အသုံးပြုခြင်းနှင့် စက်ဝန်းစီးပွားရေး",
+    "titleEn": "Waste, Recycling and the Circular Economy",
+    "labels": [
+     "r",
+     "C = 2πr",
+     "Waste, Recycling and the Ci…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-139",
@@ -5838,7 +7261,15 @@
     "explanationMm": "၁) ကမ္ဘာနှင့် အရာဝတ္ထုကြီးတစ်ခု တိုက်မိခဲ့သည်။ ၂) လွင့်ထွက်သော ကျောက်စများက စုပုံလာပြီး လ ဖြစ်လာသည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "လ ဖြစ်ပေါ်လာပုံ",
+    "titleEn": "Formation of the Moon",
+    "labels": [
+     "Formation of the Moon",
+     "orbit"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-140",
@@ -5880,7 +7311,17 @@
     "explanationMm": "၁) ဂြိုဟ်က ကြယ်ရှေ့မှ ဖြတ်သန်းသောအခါ အလင်းအချို့ကို ပိတ်ဆို့သည်။ ၂) ကြယ်အလင်း ပုံမှန်မှိန်သွားမှုကို တိုင်းတာနိုင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Exoplanet များနှင့် သက်ရှိရှာဖွေမှု",
+    "titleEn": "Exoplanets and the Search for Life",
+    "labels": [
+     "Exoplanet ဆိုသည်မှာ",
+     "ရှာဖွေတွေ့ရှိနည်းများ",
+     "သက်ရှိနေထိုင်နိုင်သော ဇုန်",
+     "Exoplanet များသည် အခြားကြယ်များကို ပတ်န…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-141",
@@ -5922,7 +7363,17 @@
     "explanationMm": "၁) ဝေးကွာသော ဂလက်ဆီများ၏ အလင်းသည် အနီဘက်သို့ ရွေ့သည်။ ၂) ၎င်းတို့သည် ဝေးကွာသွားနေသောကြောင့် စကြဝဠာ ပြန့်ကားနေသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Big Bang နှင့် ပြန့်ကားနေသော စကြဝဠာ",
+    "titleEn": "The Big Bang and Expanding Universe",
+    "labels": [
+     "Big Bang သီအိုရီ",
+     "Redshift အထောက်အထား",
+     "Cosmic microwave background",
+     "စကြဝဠာသည် နှစ်ပေါင်း ၁၃.၈ ဘီလီယံခန့်က စ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-142",
@@ -5964,7 +7415,15 @@
     "explanationMm": "၁) ဂြိုဟ်တုသည် ကမ္ဘာလည်ပတ်နှုန်းနှင့် တူညီစွာ ပတ်နေသည်။ ၂) ထို့ကြောင့် မြေပြင်မှ ကြည့်လျှင် နေရာတစ်ခုတည်းအပေါ်တွင် ရှိနေသကဲ့သို့ ထင်ရသည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "ဂြိုဟ်တုများနှင့် ၎င်းတို့၏ အသုံးချမှုများ",
+    "titleEn": "Satellites and Their Uses",
+    "labels": [
+     "Satellites and Their Us…",
+     "orbit"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-143",
@@ -6006,7 +7465,17 @@
     "explanationMm": "၁) အလင်းနှစ်သည် အလင်းက တစ်နှစ်အတွင်း သွားသော အကွာအဝေး ဖြစ်သည်။ ၂) ထို့ကြောင့် ၎င်းသည် အကွာအဝေး ယူနစ် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အလင်းနှစ်နှင့် အာကာသအကွာအဝေး တိုင်းတာခြင်း",
+    "titleEn": "Light Years and Measuring Cosmic Distances",
+    "labels": [
+     "အလင်းနှစ် ဆိုသည်မှာ",
+     "အနီးဆုံးကြယ်များ",
+     "အကွာအဝေး တိုင်းတာနည်းများ",
+     "အလင်းနှစ်သည် အကွာအဝေး ယူနစ် ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-144",
@@ -6048,7 +7517,18 @@
     "explanationMm": "၁) ၁ km = ၁၀၀၀ m ဖြစ်သည်။ ၂) ၂.၅ × ၁၀၀၀ = ၂၅၀၀ m ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "SI ယူနစ်များနှင့် ယူနစ်ပြောင်းလဲခြင်း",
+    "titleEn": "SI Units and Unit Conversions",
+    "labels": [
+     "SI Units and Unit Conversio…"
+    ],
+    "values": [
+     1,
+     6
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-145",
@@ -6090,7 +7570,23 @@
     "explanationMm": "၁) ရှေ့သုညများသည် significant မဟုတ်ပါ။ ၂) ၄၊ ၅ နှင့် နောက်သုညတို့ ပါဝင်သောကြောင့် သုံးလုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Significant figure များနှင့် တိုင်းတာမှု လုံးခြင်း",
+    "titleEn": "Significant Figures and Rounding Measurements",
+    "labels": [
+     "Significant figure ဆိုသည်မှာ",
+     "လုံးခြင်း စည်းမျဉ်းများ",
+     "အဖြေ၏ တိကျမှု",
+     "Significant Figures and…"
+    ],
+    "values": [
+     39,
+     89,
+     37,
+     81
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-146",
@@ -6132,7 +7628,23 @@
     "explanationMm": "၁) အခြားသုတေသီများက တူညီသောရလဒ် ရရှိသည်။ ၂) ထို့ကြောင့် ရလဒ်သည် တစ်ဦးတည်း၏ အမှားမဟုတ်ကြောင်း ခိုင်မာစေသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "စမ်းသပ်မှု ထပ်ခါပြုလုပ်ခြင်းနှင့် ယုံကြည်စိတ်ချရမှု",
+    "titleEn": "Replication and Repeatability in Experiments",
+    "labels": [
+     "Repeat နှင့် replicate ကွာခြားချက်",
+     "ပျမ်းမျှနှင့် ပြန့်ကျဲမှု",
+     "ရလဒ် မကိုက်ညီသောအခါ",
+     "Replication and Repeata…"
+    ],
+    "values": [
+     47,
+     59,
+     43,
+     70
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-147",
@@ -6174,7 +7686,17 @@
     "explanationMm": "၁) Hazard ဆိုသည်မှာ ထိခိုက်မှု ဖြစ်စေနိုင်သော အရာ ဖြစ်သည်။ ၂) Risk ကမူ ဖြစ်နိုင်ခြေနှင့် ပြင်းထန်မှုကို ဆိုလိုသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အန္တရာယ်အကဲဖြတ်ခြင်းနှင့် ဓာတ်ခွဲခန်းဘေးကင်းရေး",
+    "titleEn": "Risk Assessment and Laboratory Safety",
+    "labels": [
+     "အန္တရာယ်နှင့် ဘေးအန္တရာယ် ကွာခြား…",
+     "ကာကွယ်နည်းများ ရွေးချယ်ခြင်း",
+     "မတော်တဆမှု ဖြစ်ပေါ်သောအခါ",
+     "Hazard သည် ထိခိုက်စေနိုင်သောအရာဖြစ်ပြီး…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-148",
@@ -6216,7 +7738,17 @@
     "explanationMm": "၁) Placebo တွင် ဆေးအကျိုးသက်ရောက်မှု မရှိပါ။ ၂) အုပ်စုနှစ်ခုကို နှိုင်းယှဉ်ခြင်းဖြင့် ဆေး၏ တကယ့်သက်ရောက်မှုကို တိုင်းတာနိုင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Control group နှင့် placebo များ",
+    "titleEn": "Control Groups and Placebos",
+    "labels": [
+     "Control group ၏ အရေးပါမှု",
+     "Placebo effect",
+     "Double-blind စမ်းသပ်မှုများ",
+     "Control group နှင့် နှိုင်းယှဉ်ခြင်းဖြင…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-149",
@@ -6258,7 +7790,23 @@
     "explanationMm": "၁) ပြောင်းလဲမှုမှာ ၂၅ − ၂၀ = ၅ cm ဖြစ်သည်။ ၂) (၅ ÷ ၂၀) × ၁၀၀ = ၂၅% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ရာခိုင်နှုန်းနှင့် ရာခိုင်နှုန်းပြောင်းလဲမှု တွက်ချက်ခြင်း",
+    "titleEn": "Percentages and Percentage Change in Science Data",
+    "labels": [
+     "ရာခိုင်နှုန်း တွက်ချက်ခြင်း",
+     "ရာခိုင်နှုန်းပြောင်းလဲမှု",
+     "ဒေတာများကို နှိုင်းယှဉ်ရာတွင်",
+     "Percentages and Percent…"
+    ],
+    "values": [
+     56,
+     59,
+     77,
+     87
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-150",
@@ -6300,7 +7848,23 @@
     "explanationMm": "၁) ရလဒ်များ မျှော်လင့်သကဲ့သို့ မဟုတ်လျှင်ပင် အမှန်အတိုင်း မှတ်တမ်းတင်ရမည်။ ၂) ဒေတာ လုပ်ကြံခြင်းသည် ကျင့်ဝတ်နှင့် မညီညွတ်ပါ။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "သိပ္ပံကျင့်ဝတ်နှင့် ဒေတာရိုးသားမှု",
+    "titleEn": "Scientific Ethics and Data Integrity",
+    "labels": [
+     "ဒေတာကို ရိုးသားစွာ မှတ်တမ်းတင်ခြင…",
+     "လူသားများဖြင့် စမ်းသပ်ရာတွင် ကျင့…",
+     "တိရစ္ဆာန်များနှင့် ပတ်ဝန်းကျင်ဆို…",
+     "Scientific Ethics and D…"
+    ],
+    "values": [
+     39,
+     89,
+     63,
+     78
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-151",
@@ -6342,7 +7906,17 @@
     "explanationMm": "၁) သေးငယ်ပြီး ဓာတ်မပါသော မော်လီကျူးများသည် အလွှာနှစ်ထပ်ကို တိုက်ရိုက် ဖြတ်နိုင်သည်။ ၂) Oxygen သည် ထိုအမျိုးအစားဖြစ်သောကြောင့် အဖြေမှန်သည်။"
    },
    "free": false,
-   "diagram": "cell"
+   "diagram": {
+    "type": "membrane-transport",
+    "titleMm": "ဆဲလ်အမြှေးပါး၏ တည်ဆောက်ပုံနှင့် ရွေးချယ်ဖြတ်သန်းခွင့်",
+    "titleEn": "Cell Membrane Structure and Selective Permeability",
+    "labels": [
+     "diffusion →",
+     "high concentration",
+     "low concentration",
+     "cell membrane"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-152",
@@ -6384,7 +7958,16 @@
     "explanationMm": "၁) Nucleus မရှိခြင်းနှင့် mitochondria မရှိခြင်းသည် prokaryotic ဆဲလ်၏ လက္ခဏာဖြစ်သည်။ ၂) ထို့ကြောင့် ဘက်တီးရီးယားဆဲလ် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "Prokaryotic နှင့် eukaryotic ဆဲလ် နှိုင်းယှဉ်ချက်",
+    "titleEn": "Prokaryotic and Eukaryotic Cells Compared",
+    "labels": [
+     "Prokaryotic",
+     "Eukaryotic Cells Co…",
+     "Prokaryotic ဆဲလ်များ"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-153",
@@ -6426,7 +8009,16 @@
     "explanationMm": "၁) မျှင်များ ကိုယ်တိုင် မတိုပါ။ ၂) Myosin က actin ကို ဆွဲယူ၍ ထပ်မှု ပိုများလာသောကြောင့် ကြွက်သား ကျုံ့သည်။"
    },
    "free": false,
-   "diagram": "cell"
+   "diagram": {
+    "type": "cell",
+    "titleMm": "Cytoskeleton နှင့် ဆဲလ်ရွေ့လျားမှု",
+    "titleEn": "The Cytoskeleton and Cell Movement",
+    "labels": [
+     "The Cytoskeleton and Cell M…",
+     "အတွင်းပိုင်း ထောက်ပံ့မှုကွန်ရက်",
+     "Cilia နှင့် flagella"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-154",
@@ -6468,7 +8060,16 @@
     "explanationMm": "၁) အပူချိန် အလွန်မြင့်လျှင် enzyme ပုံသဏ္ဍာန် ပျက်စီးသည်။ ၂) Active site ပုံပျက်သောကြောင့် substrate မချိတ်ဆက်နိုင်တော့ပါ။"
    },
    "free": false,
-   "diagram": "cell"
+   "diagram": {
+    "type": "cell",
+    "titleMm": "Enzyme တားဆီးမှုနှင့် အပူချိန်-pH မျဉ်းကွေးများ",
+    "titleEn": "Enzyme Inhibition and Temperature-pH Curves",
+    "labels": [
+     "Enzyme Inhibition and Tempe…",
+     "အပူချိန်နှင့် pH ၏ သက်ရောက်မှု",
+     "Competitive တားဆီးမှု"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-155",
@@ -6510,7 +8111,16 @@
     "explanationMm": "၁) Aerobic respiration သည် glucose တစ်ခုမှ ATP ၃၀ ခန့် ထုတ်ပေးသည်။ ၂) အောက်ဆီဂျင်မပါလျှင် ၂ ခုသာ ရသောကြောင့် စွမ်းအင် မလုံလောက်ပါ။"
    },
    "free": false,
-   "diagram": "cell"
+   "diagram": {
+    "type": "cell",
+    "titleMm": "ATP နှင့် ဆဲလ်အတွင်း စွမ်းအင် လွှဲပြောင်းမှု",
+    "titleEn": "ATP and Energy Transfer in Cells",
+    "labels": [
+     "ATP and Energy Transfer in…",
+     "ATP ဆိုသည်မှာ အဘယ်နည်း",
+     "ATP ကို မည်သည့်နေရာတွင် သုံးသနည်း"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-156",
@@ -6552,7 +8162,16 @@
     "explanationMm": "၁) အလင်းတိုးသော်လည်း အမြန်နှုန်း မတက်တော့ပါ။ ၂) ထို့ကြောင့် CO₂ ကဲ့သို့ အခြားအချက်က ကန့်သတ်နေခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "cell"
+   "diagram": {
+    "type": "cell",
+    "titleMm": "Photosynthesis ကို ကန့်သတ်သော အချက်များ",
+    "titleEn": "Limiting Factors of Photosynthesis",
+    "labels": [
+     "Limiting Factors of Photosy…",
+     "ကန့်သတ်အချက် အယူအဆ",
+     "မျဉ်းကွေးများ ဖတ်ခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-157",
@@ -6594,7 +8213,16 @@
     "explanationMm": "၁) အရွက်အောက်ပိုင်းသည် အရိပ်ရပြီး အေးသောကြောင့် ရေငွေ့ထွက်မှု နည်းသည်။ ၂) ထို့ကြောင့် stomata အများစု အောက်ပိုင်းတွင် ရှိသည်။"
    },
    "free": false,
-   "diagram": "cell"
+   "diagram": {
+    "type": "cell",
+    "titleMm": "အရွက်တည်ဆောက်ပုံနှင့် ဓာတ်ငွေ့ လဲလှယ်ခြင်း",
+    "titleEn": "Leaf Structure and Gas Exchange",
+    "labels": [
+     "Leaf Structure and Gas Exch…",
+     "အရွက်အလွှာများ၏ လုပ်ငန်း",
+     "Stomata နှင့် guard cell များ"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-158",
@@ -6636,7 +8264,16 @@
     "explanationMm": "၁) ပူပြင်းလေတိုက်ချိန်တွင် အရွက်မှ ရေဆုံးရှုံးမှု မြန်သည်။ ၂) အမြစ်စုပ်ယူမှုက မလိုက်နိုင်သောကြောင့် ဆဲလ်များ ရေလျော့နည်းပြီး ညှိုးနွမ်းသည်။"
    },
    "free": false,
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "Xylem၊ phloem နှင့် ရေသယ်ယူမှု လမ်းကြောင်း",
+    "titleEn": "Xylem, Phloem and the Transpiration Stream",
+    "labels": [
+     "Xylem, Phloem and the Trans…",
+     "Xylem ဖြင့် ရေသယ်ယူခြင်း",
+     "Phloem ဖြင့် အစာသယ်ယူခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-159",
@@ -6678,7 +8315,16 @@
     "explanationMm": "၁) Vein အတွင်း ဖိအား နည်းသောကြောင့် သွေး ပြန်စီးနိုင်သည်။ ၂) Valve များက တစ်ဦးတည်ချက်တည်း စီးဆင်းစေရန် ပိတ်ဆို့ပေးသည်။"
    },
    "free": false,
-   "diagram": "cell"
+   "diagram": {
+    "type": "cell",
+    "titleMm": "သွေးအစိတ်အပိုင်းများနှင့် သွေးကြောများ အသေးစိတ်",
+    "titleEn": "Blood Components and Blood Vessels in Detail",
+    "labels": [
+     "Blood Components and Blood…",
+     "သွေးဆဲလ်များ",
+     "သွေးကြောအမျိုးအစားများ"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-160",
@@ -6720,7 +8366,17 @@
     "explanationMm": "၁) Systolic ဖိအားသည် ventricle ကျုံ့၍ သွေးတွန်းထုတ်ချိန်တွင် အမြင့်ဆုံး ဖြစ်သည်။ ၂) ထို့ကြောင့် ၁၂၀ သည် ထိုအချိန် ဖိအားဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နှလုံးလည်ပတ်မှုနှင့် သွေးဖိအား",
+    "titleEn": "The Cardiac Cycle and Blood Pressure",
+    "labels": [
+     "နှလုံးခုန်ခြင်း အဆင့်များ",
+     "သွေးဖိအား တိုင်းတာခြင်း",
+     "နှလုံးကျန်းမာရေး",
+     "Atria ပြီးနောက် ventricle ကျုံ့ပြီး val…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-161",
@@ -6762,7 +8418,17 @@
     "explanationMm": "၁) Diaphragm ကျုံ့သောအခါ ရင်ဘတ်ထုထည် ကျယ်လာသည်။ ၂) ဖိအား ကျဆင်းသောကြောင့် ပြင်ပလေ ဝင်ရောက်လာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အဆုတ်ထုထည်နှင့် အသက်ရှူခြင်း စနစ်",
+    "titleEn": "Lung Volumes and Ventilation Mechanics",
+    "labels": [
+     "အသက်ရှူသွင်းခြင်း",
+     "အသက်ရှူထုတ်ခြင်း",
+     "အဆုတ်ထုထည်များ တိုင်းတာခြင်း",
+     "Diaphragm ကျုံ့လျှင် ရင်ဘတ်ကျယ်ပြီး လေ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-162",
@@ -6804,7 +8470,17 @@
     "explanationMm": "၁) ဂလူးကို့စ်သည် စစ်ထွက်သော်လည်း ပြွန်အတွင်း ပြန်စုပ်ယူသည်။ ၂) ထို့ကြောင့် ပုံမှန်ဆီးတွင် ဂလူးကို့စ် မပါပါ။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကျောက်ကပ်တည်ဆောက်ပုံနှင့် ဆီးဖြစ်ပေါ်ပုံ",
+    "titleEn": "Kidney Structure and Urine Formation",
+    "labels": [
+     "စစ်ထုတ်ခြင်း",
+     "ပြန်လည်စုပ်ယူခြင်း",
+     "ADH ဖြင့် ရေထိန်းချုပ်ခြင်း",
+     "Nephron များက သွေးကို စစ်ထုတ်ပြီး prote…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-163",
@@ -6846,7 +8522,20 @@
     "explanationMm": "၁) Bile သည် အဆီအစက်ကြီးများကို အစက်ငယ်များ ဖြစ်အောင် ခွဲပေးသည်။ ၂) ထို့ကြောင့် lipase enzyme က ပိုမိုမြန်ဆန်စွာ အလုပ်လုပ်နိုင်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အသည်းလုပ်ငန်းများနှင့် အဆိပ်ဖြေခြင်း",
+    "titleEn": "Liver Functions and Detoxification",
+    "labels": [
+     "x",
+     "y",
+     "Liver Functions and Detoxif…",
+     "အစာသိုလှောင်မှုနှင့် ပြောင်းလဲမှု"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-164",
@@ -6888,7 +8577,17 @@
     "explanationMm": "၁) Neurotransmitter နှင့် receptor များသည် ဆန့်ကျင်ဘက် တစ်ဖက်စီတွင် ရှိသည်။ ၂) ထို့ကြောင့် အချက်ပြမှုသည် တစ်ဦးတည်ချက်တည်းသာ ကူးပြောင်းနိုင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Synapse များနှင့် neurotransmitter များ",
+    "titleEn": "Synapses and Neurotransmitters",
+    "labels": [
+     "အချက်ပြမှု ကူးပြောင်းပုံ",
+     "တစ်ဦးတည်ချက်တည်း စီးဆင်းခြင်း",
+     "ဆေးဝါးများ၏ သက်ရောက်မှု",
+     "Neurotransmitter များက synapse ကွာဟချက်…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-165",
@@ -6930,7 +8629,17 @@
     "explanationMm": "၁) အနီးမှုန်တွင် အလင်းသည် retina မရောက်မီ စုစည်းသွားသည်။ ၂) Concave lens က အလင်းကို ဖြန့်ပေးပြီး ပုံရိပ်ကို retina ပေါ် ရွှေ့ပေးသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မျက်စိတည်ဆောက်ပုံနှင့် အမြင်ချို့ယွင်းမှုများ",
+    "titleEn": "The Eye: Structure and Vision Defects",
+    "labels": [
+     "မျက်စိ၏ အစိတ်အပိုင်းများ",
+     "အနီးမှုန်နှင့် အဝေးမှုန်",
+     "အရောင်မြင်ခြင်းနှင့် ကန်းခြင်း",
+     "Cornea နှင့် lens က အလင်းကို retina ပေါ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-166",
@@ -6972,7 +8681,17 @@
     "explanationMm": "၁) Cochlea ရှိ ဆံပင်ဆဲလ်များက တုန်ခါမှုကို အာရုံခံသည်။ ၂) ၎င်းတို့က လျှပ်စစ်အချက်ပြများ ထုတ်ပြီး ဦးနှောက်သို့ ပို့သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နားနှင့် အကြားအာရုံ၊ ဟန်ချက်ထိန်းခြင်း",
+    "titleEn": "The Ear, Hearing and Balance",
+    "labels": [
+     "အသံလှိုင်း လက်ခံခြင်း",
+     "အသံကျယ်လောင်မှုနှင့် အန္တရာယ်",
+     "ဟန်ချက်ထိန်းခြင်း",
+     "Eardrum၊ အရိုးငယ်များနှင့် cochlea က အသ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-167",
@@ -7014,7 +8733,17 @@
     "explanationMm": "၁) ချွေးရေငွေ့ပျံရာတွင် အပူစွမ်းအင် လိုအပ်သည်။ ၂) ထိုအပူကို အရေပြားမှ စုပ်ယူသောကြောင့် ခန္ဓာကိုယ် အေးလာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကိုယ်အပူချိန် ထိန်းညှိခြင်းနှင့် ချွေးထွက်ခြင်း",
+    "titleEn": "Thermoregulation and Sweating",
+    "labels": [
+     "အပူချိန် အာရုံခံခြင်း",
+     "အပူလျှော့ချခြင်း",
+     "အပူထိန်းသိမ်းခြင်း",
+     "Hypothalamus က ၃၇°C ခန့် ထိန်းထားရန် စေ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-168",
@@ -7056,7 +8785,17 @@
     "explanationMm": "၁) ဂလူးကို့စ် တက်လာသောအခါ insulin ထုတ်လွှတ်သည်။ ၂) Insulin က ဆဲလ်စုပ်ယူမှုနှင့် glycogen သိုလှောင်မှုကို အားပေးသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Insulin၊ glucagon နှင့် ဆီးချိုရောဂါ ထိန်းချုပ်မှု",
+    "titleEn": "Insulin, Glucagon and Diabetes Management",
+    "labels": [
+     "သွေးဂလူးကို့စ် ထိန်းညှိခြင်း",
+     "ဆီးချိုရောဂါ အမျိုးအစားများ",
+     "ထိန်းချုပ်မှု နည်းလမ်းများ",
+     "Insulin က ဂလူးကို့စ် လျှော့ပြီး glucago…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-169",
@@ -7098,7 +8837,17 @@
     "explanationMm": "၁) LH ပမာဏ ရုတ်တရက် တက်လာခြင်းက မျိုးဥကို ထုတ်လွှတ်စေသည်။ ၂) ထို့ကြောင့် အဖြေမှာ LH ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရာသီစက်ဝန်း ဟော်မုန်းများ",
+    "titleEn": "Menstrual Cycle Hormones",
+    "labels": [
+     "စက်ဝန်း အဆင့်များ",
+     "ဟော်မုန်းလေးမျိုး",
+     "ကိုယ်ဝန်နှင့် တားဆေးများ",
+     "စက်ဝန်းသည် ပျမ်းမျှ ၂၈ ရက်၊ မျိုးဥထွက်ခ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-170",
@@ -7140,7 +8889,16 @@
     "explanationMm": "၁) မျိုးဥ၏ nucleus ကို ဖယ်ရှားထားသည်။ ၂) ထည့်သွင်းသော ခန္ဓာကိုယ်ဆဲလ် nucleus မှ DNA အားလုံး ရရှိသည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "နျူကလီးယား လွှဲပြောင်း၍ clone ပွားခြင်း",
+    "titleEn": "Cloning by Nuclear Transfer",
+    "labels": [
+     "Cloning by Nuclear Transfer",
+     "Clone ပွားနည်း",
+     "အသုံးဝင်ပုံ"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-171",
@@ -7182,7 +8940,17 @@
     "explanationMm": "၁) A သည် T နှင့်၊ T သည် A နှင့် တွဲဖက်သည်။ ၂) C သည် G နှင့်၊ G သည် C နှင့် တွဲဖက်သောကြောင့် T-A-G-C ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "DNA ပွားများခြင်း အဆင့်ဆင့်",
+    "titleEn": "DNA Replication Step by Step",
+    "labels": [
+     "DNA ခွဲထွက်ခြင်း",
+     "Base တွဲဖက်ခြင်း",
+     "တိကျမှုနှင့် စစ်ဆေးခြင်း",
+     "DNA ကြိုးနှစ်ချောင်း ခွဲထွက်ပြီး templa…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-172",
@@ -7224,7 +8992,17 @@
     "explanationMm": "၁) mRNA သည် nucleus မှ ထွက်လာသည်။ ၂) Ribosome တွင် codon များကို ဖတ်၍ protein တည်ဆောက်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Gene ဖော်ပြခြင်း - transcription နှင့် translation အသေးစိတ်",
+    "titleEn": "Gene Expression: Transcription and Translation in Detail",
+    "labels": [
+     "Transcription အဆင့်",
+     "Translation အဆင့်",
+     "Protein ပုံသဏ္ဍာန် ခေါက်ခြင်း",
+     "Transcription တွင် DNA မှ mRNA ကူးယူသည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-173",
@@ -7266,7 +9044,16 @@
     "explanationMm": "၁) Chromosome ၂၃ အတွဲ ရှိသည်။ ၂) ၂၃ × ၂ = ၄၆ ခု ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "cell"
+   "diagram": {
+    "type": "cell",
+    "titleMm": "Chromosome များ၊ karyotype နှင့် လိင်သတ်မှတ်ခြင်း",
+    "titleEn": "Chromosomes, Karyotypes and Sex Determination",
+    "labels": [
+     "Chromosomes, Karyotypes and…",
+     "Chromosome အတွဲများ",
+     "Karyotype ဖတ်ခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-174",
@@ -7308,7 +9095,17 @@
     "explanationMm": "၁) ကလေးသည် IᴬIᴮ၊ Iᴬi၊ Iᴮi သို့မဟုတ် ii ရနိုင်သည်။ ၂) ထို့ကြောင့် သွေးအုပ်စု လေးမျိုးလုံး ဖြစ်နိုင်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Codominance နှင့် သွေးအုပ်စု allele များ",
+    "titleEn": "Codominance and Multiple Alleles",
+    "labels": [
+     "သွေးအုပ်စု allele သုံးမျိုး",
+     "Codominance ဆိုသည်မှာ",
+     "သွေးလှူဒါန်းမှုတွင် အရေးပါမှု",
+     "ABO စနစ်တွင် allele သုံးမျိုး ရှိသည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-175",
@@ -7350,7 +9147,17 @@
     "explanationMm": "၁) သားသည် မိခင်ထံမှ X ကို ရရှိသည်။ ၂) Xʰ ရနိုင်ခြေ ထက်ဝက်ဖြစ်သောကြောင့် ၅၀% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လိင် chromosome နှင့် ဆက်စပ်သော မျိုးရိုးဆက်ခံမှု",
+    "titleEn": "Sex-Linked Inheritance",
+    "labels": [
+     "X chromosome ပေါ်ရှိ gene များ",
+     "သယ်ဆောင်သူများ",
+     "အမျိုးသားများတွင် ပိုအဖြစ်များခြင…",
+     "X-linked gene များသည် X chromosome ပေါ်…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-176",
@@ -7392,7 +9199,16 @@
     "explanationMm": "၁) လူဦးရေ သေးငယ်လျှင် ကျပန်းသေဆုံးမှုအနည်းငယ်ကပင် allele ကြိမ်နှုန်းကို များစွာ ပြောင်းစေသည်။ ၂) ထို့ကြောင့် အဖြေမှာ လူဦးရေ အလွန်သေးငယ်ခြင်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Allele ကြိမ်နှုန်းနှင့် genetic drift",
+    "titleEn": "Allele Frequency and Genetic Drift",
+    "labels": [
+     "Allele Frequency and Geneti…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-177",
@@ -7434,7 +9250,17 @@
     "explanationMm": "၁) အအေးသည် ဆွေးမြေ့စေသူများ၏ enzyme လုပ်ငန်းကို နှေးစေသည်။ ၂) ထို့ကြောင့် အစာ ဆွေးမြေ့မှု နှေးကွေးသည်။"
    },
    "free": false,
-   "diagram": "food-chain"
+   "diagram": {
+    "type": "food-chain",
+    "titleMm": "ဆွေးမြေ့ခြင်းနှင့် အာဟာရဓာတ် ပြန်လည်လည်ပတ်ခြင်း",
+    "titleEn": "Decomposition and Nutrient Recycling",
+    "labels": [
+     "ဆွေးမြေ့စေသူများ",
+     "ဆွေးမြေ့မှုကို မြန်စေသောအချက်များ",
+     "ဂေဟစနစ်တွင် အရေးပါမှု",
+     "sun"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-178",
@@ -7476,7 +9302,17 @@
     "explanationMm": "၁) Bloodworm များသည် အောက်ဆီဂျင်နည်းသော ညစ်ညမ်းရေတွင် ရှင်သန်နိုင်သည်။ ၂) ထိခိုက်လွယ်သော သတ္တဝါများ မရှိခြင်းက ညစ်ညမ်းမှုကို ညွှန်ပြသည်။"
    },
    "free": false,
-   "diagram": "food-chain"
+   "diagram": {
+    "type": "food-chain",
+    "titleMm": "ညွှန်ပြသတ္တဝါများနှင့် ညစ်ညမ်းမှု တိုင်းတာခြင်း",
+    "titleEn": "Indicator Species and Measuring Pollution",
+    "labels": [
+     "ညွှန်ပြသတ္တဝါ ဆိုသည်မှာ",
+     "ရေညစ်ညမ်းမှု ညွှန်ပြချက်များ",
+     "လေညစ်ညမ်းမှု ညွှန်ပြချက်များ",
+     "sun"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-179",
@@ -7518,7 +9354,16 @@
     "explanationMm": "၁) အပြင်ဆုံးအလွှာတွင် electron ၇ လုံး ရှိပြီး ၁ လုံး လိုအပ်သည်။ ၂) ထို့ကြောင့် electron ၁ လုံး ရယူ၍ အလွှာပြည့်စေသည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Electron အလွှာများနှင့် ဓာတ်ပြုလွယ်မှု ပုံစံများ",
+    "titleEn": "Electron Shells and Reactivity Trends",
+    "labels": [
+     "Electron Shells and Reactiv…",
+     "Electron စီစဉ်ပုံ",
+     "တည်ငြိမ်သော အပြည့်အလွှာ"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-180",
@@ -7560,7 +9405,17 @@
     "explanationMm": "၁) အုပ်စုအောက်သို့ ဆင်းလာသည်နှင့်အမျှ ဓာတ်ပြုလွယ်မှု တိုးလာသည်။ ၂) Potassium သည် lithium နှင့် sodium ထက် အောက်တွင် ရှိသောကြောင့် အပြင်းထန်ဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အုပ်စုနှင့် အပိုင်းများ - alkali သတ္တုနှင့် halogen များ",
+    "titleEn": "Groups and Periods: Alkali Metals and Halogens",
+    "labels": [
+     "Group 1 alkali သတ္တုများ",
+     "Group 7 halogen များ",
+     "Displacement တုံ့ပြန်မှုများ",
+     "Group 1 သည် အောက်ဆင်းလေ ဓာတ်ပြုလွယ်လေ ဖ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-181",
@@ -7602,7 +9457,16 @@
     "explanationMm": "၁) အစိုင်အခဲတွင် ion များ lattice အတွင်း ပိတ်မိနေသည်။ ၂) ရွေ့လျားနိုင်သော ဓာတ်ပါအမှုန်များ မရှိသောကြောင့် လျှပ်စစ် မစီးပါ။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Ionic ဒြပ်ပေါင်းများ၏ ဂုဏ်သတ္တိများ",
+    "titleEn": "Ionic Compounds: Properties",
+    "labels": [
+     "Ionic Compounds: Properties",
+     "Ionic နှောင်ကြိုး ဖြစ်ပေါ်ပုံ",
+     "အရည်ပျော်မှတ် မြင့်မားခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-182",
@@ -7644,7 +9508,16 @@
     "explanationMm": "၁) Lead ion များသည် အပေါင်းဓာတ် ပါဝင်သည်။ ၂) Cathode တွင် electron ရရှိ၍ lead သတ္တု ဖြစ်လာသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Electrolysis နှင့် ၎င်း၏ အသုံးဝင်ပုံ",
+    "titleEn": "Electrolysis and Its Uses",
+    "labels": [
+     "Electrolysis and Its Uses",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-183",
@@ -7686,7 +9559,16 @@
     "explanationMm": "၁) Graphite အလွှာများကြား အားများ အားနည်းသည်။ ၂) အလွှာများ လျှောကျပြီး စာရွက်ပေါ်တွင် ကျန်ရစ်သောကြောင့် ခဲတံအဖြစ် သုံးနိုင်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Covalent မော်လီကျူးများနှင့် ကြီးမားသော တည်ဆောက်ပုံများ",
+    "titleEn": "Covalent Molecules and Giant Structures",
+    "labels": [
+     "Covalent Molecules and Gian…",
+     "မော်လီကျူးငယ်များ",
+     "Diamond နှင့် graphite"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-184",
@@ -7728,7 +9610,16 @@
     "explanationMm": "၁) အရွယ်ကွဲပြားသော အက်တမ်များက ပုံမှန်အလွှာစီစဉ်မှုကို ဖျက်ဆီးသည်။ ၂) အလွှာများ လျှောကျရန် ခက်ခဲသောကြောင့် ပိုမိုမာကျောသည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "သတ္တုနှောင်ကြိုးနှင့် သတ္တုများ၏ ဂုဏ်သတ္တိများ",
+    "titleEn": "Metallic Bonding and Properties of Metals",
+    "labels": [
+     "Metallic Bonding and Proper…",
+     "သတ္တုနှောင်ကြိုး",
+     "လျှပ်စစ်နှင့် အပူ စီးဆင်းမှု"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-185",
@@ -7770,7 +9661,19 @@
     "explanationMm": "၁) သံသည် ကြေးနီထက် ဓာတ်ပြုလွယ်သည်။ ၂) ထို့ကြောင့် ကြေးနီကို နေရာဖယ်ရှားပြီး သံပေါ်တွင် အနည်ကျလာသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ဓာတ်ပြုလွယ်မှု အစီအစဉ်နှင့် displacement တုံ့ပြန်မှုများ",
+    "titleEn": "The Reactivity Series and Displacement Reactions",
+    "labels": [
+     "n",
+     "term",
+     "The Reactivity Series and…"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-186",
@@ -7812,7 +9715,17 @@
     "explanationMm": "၁) Aluminium သည် ကာဗွန်ထက် ဓာတ်ပြုလွယ်သည်။ ၂) ကာဗွန်က ၎င်း၏ အောက်ဆီဂျင်ကို မယူနိုင်သောကြောင့် electrolysis လိုအပ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သတ္တုထုတ်ယူခြင်းနှင့် aluminium ပြန်လည်အသုံးပြုခြင်း",
+    "titleEn": "Extraction of Metals and Recycling Aluminium",
+    "labels": [
+     "ထုတ်ယူနည်း ရွေးချယ်ခြင်း",
+     "Blast furnace တွင် သံထုတ်ယူခြင်း",
+     "ပြန်လည်အသုံးပြုခြင်း၏ အကျိုး",
+     "ထုတ်ယူနည်းသည် ဓာတ်ပြုလွယ်မှုပေါ် မူတည်သ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-187",
@@ -7854,7 +9767,16 @@
     "explanationMm": "၁) Zinc သည် Zn²⁺ ဖြစ်လာပြီး electron နှစ်လုံး ဆုံးရှုံးသည်။ ၂) Electron ဆုံးရှုံးခြင်းသည် oxidation ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "Oxidation၊ reduction နှင့် redox ညီမျှခြင်းများ",
+    "titleEn": "Oxidation, Reduction and Redox Equations",
+    "labels": [
+     "Oxidation, Reduction and Re…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-188",
@@ -7896,7 +9818,18 @@
     "explanationMm": "၁) ပထမအကြိမ်တွင် အဆုံးမှတ်ကို ကျော်လွန်သွားတတ်သည်။ ၂) ထို့ကြောင့် ပျမ်းမျှတွင် မထည့်ဘဲ တိကျသော ရလဒ်များသာ သုံးသည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "Titration နှင့် ပျော်ဝင်သော ဆားများ ပြုလုပ်ခြင်း",
+    "titleEn": "Titration and Making Soluble Salts",
+    "labels": [
+     "Titration and Making Solubl…"
+    ],
+    "values": [
+     4,
+     6
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-189",
@@ -7938,7 +9871,17 @@
     "explanationMm": "၁) pH တစ်မှတ်ကွာတိုင်း H+ ၁၀ ဆ ကွာသည်။ ၂) နှစ်မှတ်ကွာသောကြောင့် ၁၀ × ၁၀ = အဆ ၁၀၀ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "အားကောင်းနှင့် အားနည်းသော အက်ဆစ်များ၊ pH တွက်ချက်ခြင်း",
+    "titleEn": "Strong and Weak Acids; pH Calculations",
+    "labels": [
+     "Strong and Weak Acids; pH C…"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-190",
@@ -7980,7 +9923,19 @@
     "explanationMm": "၁) အမှုန့်တွင် မျက်နှာပြင် ဧရိယာ ပိုမိုကြီးမားသည်။ ၂) အက်ဆစ်အမှုန်များနှင့် တိုက်မိမှု ပိုများသောကြောင့် တုံ့ပြန်မှု မြန်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "တိုက်မိမှုသီအိုရီနှင့် မျက်နှာပြင် ဧရိယာ",
+    "titleEn": "Collision Theory and Surface Area",
+    "labels": [
+     "time",
+     "rate",
+     "Collision Theory and Surf…"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-191",
@@ -8022,7 +9977,20 @@
     "explanationMm": "၁) တုံ့ပြန်မှုနှစ်ခုလုံး ဆက်ဖြစ်နေသည်။ ၂) အမြန်နှုန်း တူညီသောကြောင့် ပမာဏများ မပြောင်းလဲတော့ပါ။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ပြန်လှန်နိုင်သော တုံ့ပြန်မှုများနှင့် dynamic equilibrium",
+    "titleEn": "Reversible Reactions and Dynamic Equilibrium",
+    "labels": [
+     "x",
+     "y",
+     "Reversible Reactions and Dy…",
+     "ပြန်လှန်နိုင်သော တုံ့ပြန်မှုများ"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-192",
@@ -8064,7 +10032,17 @@
     "explanationMm": "၁) ကာဗွန် ၁၂ + အောက်ဆီဂျင် ၁၆ × ၂ ဖြစ်သည်။ ၂) ၁၂ + ၃၂ = ၄၄ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Mole များနှင့် relative formula mass",
+    "titleEn": "Moles and Relative Formula Mass",
+    "labels": [
+     "Relative atomic mass",
+     "Mole အယူအဆ",
+     "Mole တွက်ချက်ခြင်း",
+     "Mr သည် အက်တမ်များ၏ Ar ပေါင်းလဒ် ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-193",
@@ -8106,7 +10084,17 @@
     "explanationMm": "၁) Magnesium ၂၄ ဂရမ်သည် တစ်မိုး ဖြစ်သည်။ ၂) ညီမျှခြင်းအရ magnesium တစ်မိုးမှ ဟိုက်ဒရိုဂျင် တစ်မိုး ရရှိသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "တုံ့ပြန်ထုထည်များနှင့် limiting reactant များ",
+    "titleEn": "Reacting Masses and Limiting Reactants",
+    "labels": [
+     "ညီမျှခြင်းမှ ထုထည် တွက်ခြင်း",
+     "Limiting reactant",
+     "စက်မှုလုပ်ငန်းတွင် အရေးပါမှု",
+     "ညီမျှခြင်းမှ mole အချိုးကို ရရှိသည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-194",
@@ -8148,7 +10136,16 @@
     "explanationMm": "၁) Yield = ၄၀ ÷ ၅၀ × ၁၀၀ ဖြစ်သည်။ ၂) ထို့ကြောင့် ၈၀% ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "ရာခိုင်နှုန်း အထွက်နှုန်းနှင့် atom economy",
+    "titleEn": "Percentage Yield and Atom Economy",
+    "labels": [
+     "Percentage Yield and Atom E…",
+     "Percentage yield",
+     "Atom economy"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-195",
@@ -8190,7 +10187,17 @@
     "explanationMm": "၁) ထုံးရေ နို့ရောင်ဖြစ်ခြင်းသည် ကာဗွန်ဒိုင်အောက်ဆိုဒ်၏ စမ်းသပ်ချက် ဖြစ်သည်။ ၂) ထို့ကြောင့် အဖြေမှာ CO₂ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဓာတ်ငွေ့ စမ်းသပ်မှုများနှင့် ion များ ခွဲခြားခြင်း",
+    "titleEn": "Gas Tests and Identifying Ions",
+    "labels": [
+     "ဓာတ်ငွေ့ စမ်းသပ်မှုများ",
+     "Flame test များ",
+     "အနည်ကျ စမ်းသပ်မှုများ",
+     "ဟိုက်ဒရိုဂျင် ပေါက်သံ၊ အောက်ဆီဂျင် မီးပ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-196",
@@ -8232,7 +10239,18 @@
     "explanationMm": "၁) ကော်လံအပေါ်ပိုင်းသည် အအေးဆုံး ဖြစ်သည်။ ၂) ဆူမှတ်နိမ့်သော မော်လီကျူးငယ်များသာ အပေါ်အထိ တက်နိုင်သည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "Hydrocarbon များနှင့် fractional distillation",
+    "titleEn": "Hydrocarbons and Fractional Distillation",
+    "labels": [
+     "Hydrocarbons and Fractional…"
+    ],
+    "values": [
+     1,
+     6
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-197",
@@ -8274,7 +10292,17 @@
     "explanationMm": "၁) ကာဗွန်မိုနောက်ဆိုဒ်သည် haemoglobin နှင့် အားကောင်းစွာ ချိတ်ဆက်သည်။ ၂) ထို့ကြောင့် သွေးသည် အောက်ဆီဂျင် မသယ်ယူနိုင်တော့ပါ။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လောင်ကျွမ်းခြင်းနှင့် လောင်စာများမှ ညစ်ညမ်းပစ္စည်းများ",
+    "titleEn": "Combustion and Pollutants from Fuels",
+    "labels": [
+     "ပြည့်စုံသော လောင်ကျွမ်းခြင်း",
+     "မပြည့်စုံသော လောင်ကျွမ်းခြင်း",
+     "အခြား ညစ်ညမ်းပစ္စည်းများ",
+     "ပြည့်စုံလောင်ကျွမ်းမှုမှ CO₂ နှင့် ရေ ထ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-198",
@@ -8316,7 +10344,17 @@
     "explanationMm": "၁) ဆွေးမြေ့စေသူများသည် ပလတ်စတစ်ကို အလွယ်တကူ မဖြိုခွဲနိုင်ပါ။ ၂) ထို့ကြောင့် နှစ်ရာပေါင်းများစွာ ပတ်ဝန်းကျင်တွင် ကျန်ရစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Polymer များနှင့် ပလတ်စတစ်များ",
+    "titleEn": "Polymers and Plastics",
+    "labels": [
+     "Polymer ဖြစ်ပေါ်ပုံ",
+     "ပလတ်စတစ်များ၏ ဂုဏ်သတ္တိ",
+     "ပြန်လည်အသုံးပြုခြင်းနှင့် အစားထို…",
+     "Monomer များ ဆက်သွယ်၍ polymer ဖြစ်လာသည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-199",
@@ -8358,7 +10396,15 @@
     "explanationMm": "၁) F = ma ဖြစ်သည်။ ၂) ၅ × ၂ = ၁၀ N ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "ရလဒ်အားများနှင့် free-body ပုံများ",
+    "titleEn": "Resultant Forces and Free-Body Diagrams",
+    "labels": [
+     "F = ma ညီမျှခြင်းဖြင့် အားနှင…",
+     "Resultant Forces and Free-B…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-200",
@@ -8400,7 +10446,20 @@
     "explanationMm": "၁) လေခုခံအားသည် အလေးချိန်နှင့် တူညီသည်။ ၂) အားများ ဟန်ချက်ညီသောကြောင့် resultant သုည ဖြစ်ပြီး အမြန်နှုန်း တည်ငြိမ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Terminal velocity နှင့် လေခုခံအား",
+    "titleEn": "Terminal Velocity and Drag Forces",
+    "labels": [
+     "x",
+     "y",
+     "Terminal Velocity and Drag…",
+     "ကျဆင်းသော ပစ္စည်းများ"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-201",
@@ -8442,7 +10501,16 @@
     "explanationMm": "၁) ကြိုးပြတ်သောအခါ centripetal အား ပျောက်သွားသည်။ ၂) ပစ္စည်းသည် ထိုအချိန် ဦးတည်ချက်အတိုင်း ဖြောင့်တန်းစွာ ဆက်သွားသည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "စက်ဝိုင်းရွေ့လျားမှုနှင့် centripetal အား",
+    "titleEn": "Circular Motion and Centripetal Force",
+    "labels": [
+     "r",
+     "C = 2πr",
+     "Circular Motion and Centrip…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-202",
@@ -8484,7 +10552,17 @@
     "explanationMm": "၁) F = kx ဖြစ်သည်။ ၂) ၁၀၀ × ၀.၁ = ၁၀ N ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "force-extension",
+    "titleMm": "Hooke ၏ နိယာမနှင့် elastic potential စွမ်းအင်",
+    "titleEn": "Hooke's Law and Elastic Potential Energy",
+    "labels": [
+     "x (m)",
+     "F (N)",
+     "F = kx",
+     "elastic limit"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-203",
@@ -8526,7 +10604,16 @@
     "explanationMm": "၁) စုစုပေါင်း အကွာအဝေးမှာ ၁၅၀၀ × ၀.၀၂ = ၃၀ m ဖြစ်သည်။ ၂) သွားပြန်ဖြစ်သောကြောင့် နှစ်ဖြင့် စားလျှင် ၁၅ m ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Ultrasound နှင့် ဆေးဘက်ဆိုင်ရာ ပုံရိပ်ဖော်ခြင်း",
+    "titleEn": "Ultrasound and Medical Imaging",
+    "labels": [
+     "Ultrasound and Medical Imag…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-204",
@@ -8568,7 +10655,17 @@
     "explanationMm": "၁) E = mcΔθ ဖြစ်သည်။ ၂) ၂ × ၄၂၀၀ × ၅ = ၄၂,၀၀၀ J ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အပူကြောင့် ပြန့်ကားခြင်းနှင့် specific heat capacity",
+    "titleEn": "Thermal Expansion and Specific Heat Capacity",
+    "labels": [
+     "အပူကြောင့် ပြန့်ကားခြင်း",
+     "Specific heat capacity",
+     "စွမ်းအင် တွက်ချက်ခြင်း",
+     "အပူပေးလျှင် အမှုန်များ ပိုတုန်ခါပြီး ပြ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-205",
@@ -8610,7 +10707,20 @@
     "explanationMm": "၁) အရည်ပျော်ချိန်တွင် အပူချိန် မတက်ပါ။ ၂) စွမ်းအင်သည် အမှုန်များကြား နှောင်ကြိုးများ ဖြိုခွဲရာတွင် အသုံးပြုသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Latent heat နှင့် အအေးခံမျဉ်းကွေးများ",
+    "titleEn": "Latent Heat and Cooling Curves",
+    "labels": [
+     "x",
+     "y",
+     "E = mL ဖြင့် latent heat စွမ်…",
+     "အခြေအနေပြောင်းလဲချိန် အပူချိန်"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-206",
@@ -8652,7 +10762,16 @@
     "explanationMm": "၁) Q = It ဖြစ်သည်။ ၂) ၃ × ၂၀ = ၆၀ C ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "လျှပ်စစ်ဓာတ်၊ current နှင့် potential difference",
+    "titleEn": "Electrical Charge, Current and Potential Difference",
+    "labels": [
+     "Electrical Charge, Current…",
+     "Q = It ဖြစ်ပြီး current သည် ဓ…",
+     "battery"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-207",
@@ -8694,7 +10813,16 @@
     "explanationMm": "၁) ချို့ယွင်းမှုကြောင့် သတ္တုကိုယ်ထည် live ဖြစ်လာလျှင် current သည် earth ဝါယာမှတစ်ဆင့် မြေသို့ စီးသွားသည်။ ၂) ထို့ကြောင့် fuse ပြတ်ပြီး အသုံးပြုသူ ဘေးကင်းသည်။"
    },
    "free": false,
-   "diagram": "circuit"
+   "diagram": {
+    "type": "circuit",
+    "titleMm": "အိမ်သုံးလျှပ်စစ်နှင့် လျှပ်စစ်ဘေးကင်းရေး",
+    "titleEn": "Domestic Electricity and Electrical Safety",
+    "labels": [
+     "Domestic Electricity and El…",
+     "battery",
+     "lamp"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-208",
@@ -8736,7 +10864,16 @@
     "explanationMm": "၁) ရက် ၃၀ သည် half-life သုံးကြိမ် ဖြစ်သည်။ ၂) ၄၀၀ → ၂၀၀ → ၁၀၀ → ၅၀ ဂရမ် ကျန်ရစ်သည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Half-life နှင့် ဓာတ်ရောင်ခြည်ဖြင့် သက်တမ်းခန့်မှန်းခြင်း",
+    "titleEn": "Half-Life and Radioactive Dating",
+    "labels": [
+     "Half-Life and Radioactive D…",
+     "Half-life အယူအဆ",
+     "ဆွေးမြေ့မှု တွက်ချက်ခြင်း"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-209",
@@ -8778,7 +10915,17 @@
     "explanationMm": "၁) ဖန်သည် ၅.၅ ခန့်၊ quartz သည် ၇ ဖြစ်သည်။ ၂) ထို့ကြောင့် သတ္တုဓာတ်၏ မာကျောမှုမှာ ၆ ခန့် ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "သတ္တုဓာတ် ခွဲခြားခြင်းနှင့် Mohs မာကျောမှု စကေး",
+    "titleEn": "Mineral Identification and the Mohs Hardness Scale",
+    "labels": [
+     "Mineral Identification and…"
+    ],
+    "values": [
+     -1
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-210",
@@ -8820,7 +10967,17 @@
     "explanationMm": "၁) မြေအောက်တွင် magma နှေးကွေးစွာ အေးခဲသည်။ ၂) ပုံဆောင်ခဲများ ကြီးထွားရန် အချိန်များစွာ ရရှိသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Igneous ကျောက်များ - intrusive နှင့် extrusive",
+    "titleEn": "Igneous Rocks: Intrusive and Extrusive",
+    "labels": [
+     "Magma အေးခဲခြင်း",
+     "Intrusive ကျောက်များ",
+     "Extrusive ကျောက်များ",
+     "အေးခဲနှုန်းက ပုံဆောင်ခဲ အရွယ်အစား ဆုံးဖ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-211",
@@ -8862,7 +11019,17 @@
     "explanationMm": "၁) အလွှာအသစ်များသည် ဟောင်းသောအလွှာများပေါ်တွင် စုပုံသည်။ ၂) ထို့ကြောင့် အောက်ဆုံးအလွှာသည် အသက်အကြီးဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Sedimentary ကျောက်များနှင့် အလွှာစီစဉ်မှု",
+    "titleEn": "Sedimentary Rocks and Stratigraphy",
+    "labels": [
+     "Sedimentary ကျောက် ဖြစ်ပေါ်ပုံ",
+     "အလွှာများ၏ အသက်အရွယ်",
+     "ကျောက်ဖြစ်ရုပ်ကြွင်းနှင့် ပတ်ဝန်း…",
+     "အလွှာလိုက် စုပုံပြီး ဖိအားကြောင့် sedim…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-212",
@@ -8904,7 +11071,17 @@
     "explanationMm": "၁) Metamorphic ပြောင်းလဲမှုတွင် အပူနှင့် ဖိအား လိုအပ်သည်။ ၂) ကျောက်သည် အရည်မပျော်ဘဲ ပုံဆောင်ခဲများ ပြန်စီစဉ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Metamorphic ကျောက်များနှင့် ထိတွေ့အပူကြောင့် ပြောင်းလဲမှု",
+    "titleEn": "Metamorphic Rocks and Contact Metamorphism",
+    "labels": [
+     "Metamorphic ကျောက် ဖြစ်ပေါ်ပုံ",
+     "ဥပမာများ",
+     "Contact metamorphism",
+     "အပူနှင့် ဖိအားကြောင့် ကျောက်များ ပြောင်…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-213",
@@ -8946,7 +11123,17 @@
     "explanationMm": "၁) ထိုသတ္တဝါများသည် ပင်လယ်ကို မကူးနိုင်ပါ။ ၂) ထို့ကြောင့် တိုက်ကြီးများ တစ်ချိန်က ဆက်စပ်နေခဲ့ရမည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "တိုက်ကြီးများ ရွေ့လျားခြင်း သက်သေအထောက်အထားများ",
+    "titleEn": "Continental Drift Evidence",
+    "labels": [
+     "Wegener ၏ အယူအဆ",
+     "ရုပ်ကြွင်း သက်သေများ",
+     "ကျောက်နှင့် ရာသီဥတု သက်သေများ",
+     "Pangaea သည် ရှေးဟောင်း တိုက်ကြီးအစုအဝေး…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-214",
@@ -8988,7 +11175,23 @@
     "explanationMm": "၁) တစ်မှတ်တိုးတိုင်း စွမ်းအင် ၃၂ ဆ တိုးသည်။ ၂) နှစ်မှတ်ကွာသောကြောင့် ၃၂ × ၃၂ ≈ ၁၀၀၀ ဆ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ငလျင်တိုင်းတာခြင်း - magnitude နှင့် intensity စကေးများ",
+    "titleEn": "Measuring Earthquakes: Magnitude and Intensity Scales",
+    "labels": [
+     "Magnitude တိုင်းတာခြင်း",
+     "Intensity တိုင်းတာခြင်း",
+     "Seismograph များ",
+     "Measuring Earthquakes:…"
+    ],
+    "values": [
+     58,
+     83,
+     75,
+     66
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-215",
@@ -9030,7 +11233,16 @@
     "explanationMm": "၁) ဆူနာမီလှိုင်း၏ ရှေ့ပိုင်းရောက်လာသောအခါ ရေ ဆုတ်ခွာသွားတတ်သည်။ ၂) မြင့်မားသောနေရာသို့ ချက်ချင်း ရွေ့ပြောင်းရမည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "ဆူနာမီ - အကြောင်းရင်းများနှင့် သတိပေးစနစ်များ",
+    "titleEn": "Tsunamis: Causes and Warning Systems",
+    "labels": [
+     "Tsunamis: Causes and Warnin…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-216",
@@ -9072,7 +11284,16 @@
     "explanationMm": "၁) အမြန်နှုန်းကျဆင်းလျှင် သယ်ဆောင်နိုင်စွမ်း လျော့နည်းသည်။ ၂) ထို့ကြောင့် ပစ္စည်းများ အနည်ကျလာသည်။"
    },
    "free": false,
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "မြစ်တိုက်စားခြင်း၊ သယ်ယူခြင်းနှင့် အနည်ကျခြင်း",
+    "titleEn": "River Erosion, Transportation and Deposition",
+    "labels": [
+     "River Erosion, Transportati…",
+     "တိုက်စားခြင်း လုပ်ငန်းစဉ်များ",
+     "သယ်ယူခြင်း နည်းလမ်းများ"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-217",
@@ -9114,7 +11335,17 @@
     "explanationMm": "၁) နူးညံ့သော ကျောက်များ လျင်မြန်စွာ တိုက်စားခံရသည်။ ၂) မာကျောသော ကျောက်များ ထွက်နေပြီး headland ဖြစ်လာသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကမ်းရိုးတန်း တိုက်စားခြင်းနှင့် ပင်လယ်ကာကွယ်ရေးများ",
+    "titleEn": "Coastal Erosion and Sea Defences",
+    "labels": [
+     "လှိုင်းတိုက်စားခြင်း",
+     "ကမ်းခြေ မြေပုံစံများ",
+     "ကာကွယ်ရေး နည်းလမ်းများ",
+     "လှိုင်းအားနှင့် ပွတ်တိုက်မှုက ကမ်းပါး တ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-218",
@@ -9156,7 +11387,15 @@
     "explanationMm": "၁) Loam သည် ရေထိန်းနိုင်မှုနှင့် ရေစီးဆင်းမှု ဟန်ချက်ညီသည်။ ၂) ထို့ကြောင့် သီးနှံများအတွက် အကောင်းဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "triangle"
+   "diagram": {
+    "type": "triangle",
+    "titleMm": "မြေဆီလွှာ အလွှာများနှင့် မြေအမျိုးအစား သုံးထောင့်ပုံ",
+    "titleEn": "Soil Horizons and the Soil Texture Triangle",
+    "labels": [
+     "Soil Horizons and the Soil…",
+     "a² + b² = c²"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-219",
@@ -9198,7 +11437,16 @@
     "explanationMm": "၁) ခြောက်သွေ့ရာသီတွင် water table ကျဆင်းသည်။ ၂) ရေတွင်းအောက်ခြေအောက် ရောက်သွားလျှင် ရေ မရတော့ပါ။"
    },
    "free": false,
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "မြေအောက်ရေ၊ ရေသိုလှောင်လွှာများနှင့် ရေတွင်းများ",
+    "titleEn": "Groundwater, Aquifers and Wells",
+    "labels": [
+     "Groundwater, Aquifers and W…",
+     "ရေစိမ့်ဝင်ခြင်း",
+     "Aquifer များ"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-220",
@@ -9240,7 +11488,17 @@
     "explanationMm": "၁) ရေနွေးများသည် အရှေ့ဘက်သို့ ရွေ့သွားသည်။ ၂) အနောက်ပစိဖိတ်ဒေသတွင် မိုးနည်းပြီး ခြောက်သွေ့မှု ဖြစ်ပေါ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "El Niño နှင့် La Niña ဖြစ်စဉ်များ",
+    "titleEn": "El Niño and La Niña (ENSO)",
+    "labels": [
+     "ပုံမှန် အခြေအနေ",
+     "El Niño",
+     "La Niña",
+     "El Niño တွင် အရှေ့တောင်အာရှ ခြောက်သွေ့သ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-221",
@@ -9282,7 +11540,16 @@
     "explanationMm": "၁) ပင်လယ်မှ စိုစွတ်သော လေများသည် ကုန်းမြေသို့ တိုက်ခတ်လာသည်။ ၂) ထိုလေများ အေးခဲပြီး မိုးရွာသွန်းစေသည်။"
    },
    "free": false,
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "မုတ်သုံစနစ်များနှင့် မြန်မာ့ရာသီများ",
+    "titleEn": "Monsoon Systems and Myanmar Seasons",
+    "labels": [
+     "Monsoon Systems and Myanmar…",
+     "မုတ်သုံလေ ဖြစ်ပေါ်ပုံ",
+     "မြန်မာ့ရာသီသုံးမျိုး"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-222",
@@ -9324,7 +11591,14 @@
     "explanationMm": "၁) Isobar နီးကပ်ခြင်းသည် ဖိအားကွာခြားချက် ကြီးမားကြောင်း ပြသသည်။ ၂) ဖိအားကွာခြားချက် ကြီးလျှင် လေပြင်းထန်စွာ တိုက်ခတ်သည်။"
    },
    "free": false,
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "လေထုအစုအဝေးများနှင့် မိုးလေဝသမြေပုံများ ဖတ်ခြင်း",
+    "titleEn": "Air Masses and Reading Weather Maps",
+    "labels": [
+     "Air Masses and Reading Weathe…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-223",
@@ -9366,7 +11640,17 @@
     "explanationMm": "၁) အမှောင်ရောင် ရေသည် နေရောင်ကို ပိုမိုစုပ်ယူသည်။ ၂) အပူချိန် ပိုတက်ပြီး ရေခဲ ပိုမိုအရည်ပျော်သောကြောင့် လည်ပတ်မှု ဆက်လက်ဖြစ်ပေါ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကာဗွန်သိုလှောင်မှုများ၊ စုပ်ယူမှုများနှင့် feedback လည်ပတ်မ…",
+    "titleEn": "Carbon Stores, Sinks and Feedback Loops",
+    "labels": [
+     "ကာဗွန်သိုလှောင်မှုများ",
+     "Carbon sink များ",
+     "Feedback လည်ပတ်မှုများ",
+     "သမုဒ္ဒရာနှင့် ကျောက်များတွင် ကာဗွန် အမျ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-224",
@@ -9408,7 +11692,16 @@
     "explanationMm": "၁) သစ်ပင်များက မိုးရေကို ဖမ်းယူပြီး မြေထဲစိမ့်ဝင်စေသည်။ ၂) သစ်ပင်မရှိလျှင် ရေများ လျင်မြန်စွာ စီးဆင်းပြီး မြစ်ရေ ရုတ်တရက် တက်လာသည်။"
    },
    "free": false,
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "ရေကြီးမှု အန္တရာယ်နှင့် မြစ်စီမံခန့်ခွဲမှု",
+    "titleEn": "Flood Risk and River Management",
+    "labels": [
+     "Flood Risk and River Manage…",
+     "ရေကြီးမှု အကြောင်းရင်းများ",
+     "အင်ဂျင်နီယာ ဖြေရှင်းနည်းများ"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-225",
@@ -9450,7 +11743,17 @@
     "explanationMm": "၁) အစက်အပြောက်နေရာများသည် ပတ်ဝန်းကျင်ထက် အပူချိန် နိမ့်သည်။ ၂) ထို့ကြောင့် နှိုင်းယှဉ်လျှင် အမှောင်ရောင် ပေါ်နေသည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နေတည်ဆောက်ပုံနှင့် နေလှုပ်ရှားမှုများ",
+    "titleEn": "The Sun's Structure and Solar Activity",
+    "labels": [
+     "နေ၏ အလွှာများ",
+     "နေအစက်အပြောက်များ",
+     "နေမုန်တိုင်းများနှင့် သက်ရောက်မှု",
+     "နေအလယ်တွင် fusion ဖြစ်ပေါ်ပြီး ၁၅ သန်း…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-226",
@@ -9492,7 +11795,17 @@
     "explanationMm": "၁) နေသည် အလယ်အလတ် ထုထည်ရှိသော ကြယ် ဖြစ်သည်။ ၂) Red giant အဆင့်ပြီးနောက် white dwarf ကျန်ရစ်မည်။"
    },
    "free": false,
-   "diagram": "timeline"
+   "diagram": {
+    "type": "timeline",
+    "titleMm": "ကြယ်ဆင့်ကဲဖြစ်စဉ် - main sequence မှ white dwarf အထိ",
+    "titleEn": "Stellar Evolution: Main Sequence to White Dwarf",
+    "labels": [
+     "ကြယ်မွေးဖွားခြင်း",
+     "Red giant အဆင့်",
+     "White dwarf နှင့် နောက်ဆုံးအဆင့်",
+     "ကြယ်များသည် ဓာတ်ငွေ့တိမ်တိုက် ကျုံ့ဝင်ရ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-227",
@@ -9534,7 +11847,20 @@
     "explanationMm": "၁) White dwarf များသည် မျက်နှာပြင် ပူပြင်းသည်။ ၂) သို့သော် သေးငယ်သောကြောင့် တောက်ပမှု နည်းပြီး ဘယ်အောက်ပိုင်းတွင် ရှိသည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Hertzsprung-Russell ပုံ",
+    "titleEn": "The Hertzsprung-Russell Diagram",
+    "labels": [
+     "x",
+     "y",
+     "The Hertzsprung-Russell Dia…",
+     "ပုံ၏ ဝင်ရိုးများ"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-228",
@@ -9576,7 +11902,16 @@
     "explanationMm": "၁) သံထက် လေးလံသော ဒြပ်စင်များ ဖန်တီးရန် စွမ်းအင်များစွာ လိုအပ်သည်။ ၂) Supernova ပေါက်ကွဲမှုများက ထိုစွမ်းအင်ကို ပေးသည်။"
    },
    "free": false,
-   "diagram": "atom"
+   "diagram": {
+    "type": "atom",
+    "titleMm": "Supernova များ၊ neutron ကြယ်များနှင့် black hole များ",
+    "titleEn": "Supernovae, Neutron Stars and Black Holes",
+    "labels": [
+     "Supernovae, Neutron Stars a…",
+     "ကြီးမားသောကြယ်များ၏ အဆုံးသတ်",
+     "Neutron ကြယ်များ"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-229",
@@ -9618,7 +11953,16 @@
     "explanationMm": "၁) Redshift သည် ဂလက်ဆီများ ဝေးကွာသွားနေကြောင်း ပြသသည်။ ၂) ဝေးလေလေ မြန်လေလေ ဖြစ်ခြင်းက ပြန့်ကားနေသော စကြဝဠာကို ညွှန်ပြသည်။"
    },
    "free": false,
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "Doppler သက်ရောက်မှုနှင့် redshift",
+    "titleEn": "The Doppler Effect and Redshift",
+    "labels": [
+     "The Doppler Effect and Reds…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-230",
@@ -9660,7 +12004,17 @@
     "explanationMm": "၁) ဂလက်ဆီများ၏ လှည့်ပတ်နှုန်းသည် မြင်နိုင်သော ထုထည်ထက် ပိုမြန်နေသည်။ ၂) မမြင်နိုင်သော ထုထည်များ ရှိနေရမည်ဟု ကောက်ချက်ချခဲ့သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Dark matter နှင့် dark energy",
+    "titleEn": "Dark Matter and Dark Energy",
+    "labels": [
+     "Dark matter သက်သေများ",
+     "Dark energy",
+     "စကြဝဠာ ဖွဲ့စည်းပုံ",
+     "ဂလက်ဆီလှည့်ပတ်နှုန်းက dark matter ရှိကြ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-231",
@@ -9702,7 +12056,16 @@
     "explanationMm": "၁) Milky Way တွင် ခရုပတ်လက်တံများနှင့် ကြယ်ဘီလီယံပေါင်းများစွာ ပါဝင်သည်။ ၂) ထို့ကြောင့် ခရုပတ်ပုံစံ ဂလက်ဆီ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "Milky Way ဂလက်ဆီ၏ တည်ဆောက်ပုံ",
+    "titleEn": "Structure of the Milky Way",
+    "labels": [
+     "r",
+     "C = 2πr",
+     "Structure of the Milky Way"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-232",
@@ -9744,7 +12107,15 @@
     "explanationMm": "၁) Kepler ၏ ဒုတိယနိယာမအရ နေနှင့်နီးသောအခါ အမြန်နှုန်း အမြင့်ဆုံး ဖြစ်သည်။ ၂) ထို့ကြောင့် အဖြေမှာ နေနှင့် အနီးဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "Kepler ၏ ဂြိုဟ်ရွေ့လျားမှု နိယာမများ",
+    "titleEn": "Kepler's Laws of Planetary Motion",
+    "labels": [
+     "Kepler's Laws of Planet…",
+     "orbit"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-233",
@@ -9786,7 +12157,16 @@
     "explanationMm": "၁) Habitable zone သည် အပူချိန် သင့်တော်သော ဒေသ ဖြစ်သည်။ ၂) ထို့ကြောင့် ရေအရည် တည်ရှိနိုင်သည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "Habitable zone များနှင့် သက်ရှိဖြစ်ပေါ်ရန် အခြေအနေများ",
+    "titleEn": "Habitable Zones and Conditions for Life",
+    "labels": [
+     "r",
+     "C = 2πr",
+     "Habitable Zones and Conditi…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-234",
@@ -9828,7 +12208,20 @@
     "explanationMm": "၁) ဒုံးပျံသည် ဓာတ်ငွေ့များကို နောက်သို့ ထုတ်လွှတ်သည်။ ၂) တုံ့ပြန်အားက ဒုံးပျံကို ရှေ့သို့ တွန်းပို့ပြီး လေမလိုအပ်ပါ။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ဒုံးပျံသိပ္ပံနှင့် အာကာသခရီးတွင် Newton ၏ တတိယနိယာမ",
+    "titleEn": "Rocket Science and Newton's Third Law in Spaceflight",
+    "labels": [
+     "x",
+     "y",
+     "Rocket Science and Newton's…",
+     "တွန်းကန်အား ဖြစ်ပေါ်ပုံ"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-235",
@@ -9870,7 +12263,16 @@
     "explanationMm": "၁) ISS အမြင့်တွင် ဆွဲငင်အား ရှိနေသေးသည်။ ၂) စခန်းနှင့် လူများ အတူတကွ ကျဆင်းနေသောကြောင့် အလေးချိန်မဲ့သကဲ့သို့ ခံစားရသည်။"
    },
    "free": false,
-   "diagram": "circle"
+   "diagram": {
+    "type": "circle",
+    "titleMm": "နိုင်ငံတကာ အာကာသစခန်းနှင့် အာကာသတွင် နေထိုင်ခြင်း",
+    "titleEn": "The International Space Station and Living in Space",
+    "labels": [
+     "r",
+     "C = 2πr",
+     "The International Space Sta…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-236",
@@ -9912,7 +12314,23 @@
     "explanationMm": "၁) Inverse square နိယာမအရ ပြင်းအားသည် အကွာအဝေး နှစ်ထပ်ကိန်းနှင့် ပြောင်းပြန်ကျသည်။ ၂) အကွာအဝေး နှစ်ဆတိုးလျှင် တောက်ပမှု လေးပုံတစ်ပုံ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မြင်သာတောက်ပမှု၊ luminosity နှင့် inverse square နိယာမ",
+    "titleEn": "Apparent Magnitude, Luminosity and the Inverse Square Law",
+    "labels": [
+     "Luminosity နှင့် မြင်သာတောက်ပမှု",
+     "Inverse square နိယာမ",
+     "Magnitude စကေး",
+     "Apparent Magnitude, Lum…"
+    ],
+    "values": [
+     57,
+     81,
+     74,
+     77
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-237",
@@ -9954,7 +12372,18 @@
     "explanationMm": "၁) တိုင်းတာနိုင်သော ပမာဏနှင့် အချိန်ကာလ ပါဝင်ရမည်။ ၂) ပင်စည်အရှည် မီလီမီတာဖြင့် တိုင်းတာခြင်းသည် တိကျရှင်းလင်းသည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "လုပ်ငန်းဆိုင်ရာ အဓိပ္ပာယ်သတ်မှတ်ချက်များနှင့် တိုင်းတာနိုင်…",
+    "titleEn": "Operational Definitions and Measurable Variables",
+    "labels": [
+     "Operational Definitions and…"
+    ],
+    "values": [
+     7,
+     8
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-238",
@@ -9996,7 +12425,17 @@
     "explanationMm": "၁) ပါဝင်သူများလည်း မသိ၊ သုတေသီများလည်း မသိကြပါ။ ၂) ထို့ကြောင့် ဘက်လိုက်မှု အနည်းဆုံး ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကျပန်းခွဲဝေခြင်းနှင့် blind စမ်းသပ်မှုများ",
+    "titleEn": "Randomisation and Blinding in Trials",
+    "labels": [
+     "ကျပန်းခွဲဝေခြင်း",
+     "Single blind နှင့် double blind",
+     "ယုံကြည်စိတ်ချရမှု",
+     "ကျပန်းခွဲဝေခြင်းက အုပ်စုများ ဟန်ချက်ညီစ…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-239",
@@ -10038,7 +12477,23 @@
     "explanationMm": "၁) ၀.၀၃ သည် ၀.၀၅ အောက် နည်းသည်။ ၂) ထို့ကြောင့် စာရင်းအင်းအရ အရေးပါသည်ဟု သတ်မှတ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "နမူနာအရွယ်အစားနှင့် စာရင်းအင်း အရေးပါမှု မိတ်ဆက်",
+    "titleEn": "Sample Size and Statistical Significance",
+    "labels": [
+     "နမူနာအရွယ်အစား အရေးပါပုံ",
+     "စာရင်းအင်း အရေးပါမှု",
+     "သတိထားရမည့် အချက်များ",
+     "Sample Size and Statist…"
+    ],
+    "values": [
+     40,
+     62,
+     47,
+     66
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-240",
@@ -10080,7 +12535,20 @@
     "explanationMm": "၁) Error bar ထပ်နေခြင်းသည် တန်ဖိုးအပိုင်းအခြားများ ဆင်တူကြောင်း ပြသသည်။ ၂) ထို့ကြောင့် ကွာခြားချက် အမှန်ဖြစ်ကြောင်း မသေချာပါ။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Error bar များနှင့် မျဉ်းကွေးများတွင် မသေချာမှု",
+    "titleEn": "Error Bars and Uncertainty in Graphs",
+    "labels": [
+     "x",
+     "y",
+     "Error Bars and Uncertainty…",
+     "Error bar ဆိုသည်မှာ"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-241",
@@ -10122,7 +12590,23 @@
     "explanationMm": "၁) တိုင်းတာမှုအားလုံးသည် တစ်ဦးတည်ချက်တည်း လွဲမှားနေသည်။ ၂) ထို့ကြောင့် systematic အမှား ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Systematic နှင့် random အမှားများ",
+    "titleEn": "Systematic and Random Errors",
+    "labels": [
+     "Random အမှားများ",
+     "Systematic အမှားများ",
+     "အမှားများ လျှော့ချခြင်း",
+     "Systematic and Random E…"
+    ],
+    "values": [
+     52,
+     87,
+     33,
+     88
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-242",
@@ -10164,7 +12648,23 @@
     "explanationMm": "၁) ထိုသည်မှာ zero error ဖြစ်သည်။ ၂) သုညပြန်ချိန်ခြင်း သို့မဟုတ် ၄ ဂရမ် နုတ်ယူခြင်းဖြင့် ပြင်ဆင်ရမည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ကိရိယာ ချိန်ညှိခြင်းနှင့် zero အမှားများ",
+    "titleEn": "Calibration and Zero Errors in Instruments",
+    "labels": [
+     "Zero အမှား ဆိုသည်မှာ",
+     "Calibration ပြုလုပ်ခြင်း",
+     "စမ်းသပ်မှုမတိုင်မီ စစ်ဆေးခြင်း",
+     "Calibration and Zero Er…"
+    ],
+    "values": [
+     61,
+     69,
+     71,
+     71
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-243",
@@ -10206,7 +12706,20 @@
     "explanationMm": "၁) Gradient သည် အကွာအဝေးပြောင်းလဲမှုကို အချိန်ပြောင်းလဲမှုဖြင့် စားထားခြင်း ဖြစ်သည်။ ၂) ထို့ကြောင့် အမြန်နှုန်း ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အကောင်းဆုံးမျဉ်းနှင့် gradient တွက်ချက်ခြင်း",
+    "titleEn": "Line of Best Fit and Gradient Calculations",
+    "labels": [
+     "x",
+     "y",
+     "Gradient = ဒေါင်လိုက်ပြောင်းလ…",
+     "slope m"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-244",
@@ -10248,7 +12761,18 @@
     "explanationMm": "၁) ထုထည်သည် အလျား သုံးထပ်ကိန်းနှင့် အချိုးကျသည်။ ၂) ၂³ = ၈ ဆ တိုးလာသည်။"
    },
    "free": false,
-   "diagram": "fraction-bar"
+   "diagram": {
+    "type": "fraction-bar",
+    "titleMm": "အချိုး၊ အချိုးကျနှင့် သိပ္ပံတွင် အရွယ်အစား ချဲ့ထွင်ခြင်း",
+    "titleEn": "Ratio, Proportion and Scaling in Science",
+    "labels": [
+     "Ratio, Proportion and Scali…"
+    ],
+    "values": [
+     2,
+     4
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-245",
@@ -10290,7 +12814,17 @@
     "explanationMm": "၁) ဒသမမှတ်ကို လေးနေရာ ရွှေ့ရသည်။ ၂) ထို့ကြောင့် ၄.၅ × 10⁻⁴ ဖြစ်သည်။"
    },
    "free": false,
-   "diagram": "number-line"
+   "diagram": {
+    "type": "number-line",
+    "titleMm": "သိပ္ပံတွင် standard form (scientific notation)",
+    "titleEn": "Standard Form (Scientific Notation) in Science",
+    "labels": [
+     "Standard Form (Scientific N…"
+    ],
+    "values": [
+     -1
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-246",
@@ -10332,7 +12866,23 @@
     "explanationMm": "၁) ထပ်ကိန်းများ ကွာခြားချက်မှာ ၆ - ၂ = ၄ ဖြစ်သည်။ ၂) ထို့ကြောင့် order လေးခု ကြီးမားသည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "အရွယ်အစား အဆင့်များနှင့် ခန့်မှန်းခြင်း",
+    "titleEn": "Orders of Magnitude and Estimation",
+    "labels": [
+     "Order of magnitude ဆိုသည်မှာ",
+     "ခန့်မှန်းခြင်း နည်းလမ်း",
+     "အဖြေ၏ သင့်တော်မှု စစ်ဆေးခြင်း",
+     "Orders of Magnitude and…"
+    ],
+    "values": [
+     36,
+     45,
+     69,
+     77
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-247",
@@ -10374,7 +12924,17 @@
     "explanationMm": "၁) Evidence သည် တိုင်းတာထားသော ဒေတာများ ဖြစ်သည်။ ၂) ထင်မြင်ချက်သက်သက်သည် evidence မဟုတ်ပါ။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သိပ္ပံစာများ ဖတ်ခြင်း - claim၊ evidence၊ reasoning",
+    "titleEn": "Reading Scientific Texts: Claims, Evidence, Reasoning",
+    "labels": [
+     "Claim ဆိုသည်မှာ",
+     "Evidence ဆိုသည်မှာ",
+     "Reasoning ဆိုသည်မှာ",
+     "Claim သည် တင်ပြသော အဆိုပြုချက် ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-248",
@@ -10416,7 +12976,23 @@
     "explanationMm": "၁) ကျပန်းချခြင်းဖြင့် နေရာတိုင်းကို ကိုယ်စားပြုနိုင်သည်။ ၂) ထို့ကြောင့် ဘက်လိုက်သော ရလဒ်များ ရှောင်ရှားနိုင်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ကွင်းဆင်းလုပ်ငန်း ဒီဇိုင်း - quadrat များနှင့် transect များ",
+    "titleEn": "Designing Fieldwork: Quadrats and Transects",
+    "labels": [
+     "Quadrat အသုံးပြုခြင်း",
+     "Transect အသုံးပြုခြင်း",
+     "နမူနာ ယူရာတွင် သတိထားရမည့်အချက်မျ…",
+     "Designing Fieldwork: Qu…"
+    ],
+    "values": [
+     67,
+     63,
+     35,
+     78
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-249",
@@ -10458,7 +13034,17 @@
     "explanationMm": "၁) ဖြစ်နိုင်ခြေနည်းသော်လည်း ပြင်းထန်သော ဆိုးကျိုးသည် အရေးကြီးသည်။ ၂) ထို့ကြောင့် နှစ်ခုလုံးကို စဉ်းစားရမည်။"
    },
    "free": false,
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နည်းပညာ၏ ကုန်ကျစရိတ်-အကျိုးနှင့် အန္တရာယ်-အကျိုး ဆန်းစစ်ခြင…",
+    "titleEn": "Cost-Benefit and Risk-Benefit Analysis of Technology",
+    "labels": [
+     "အကျိုးနှင့် ကုန်ကျစရိတ် ချိန်ညှိခ…",
+     "အန္တရာယ် အကဲဖြတ်ခြင်း",
+     "ဆုံးဖြတ်ချက်ချရာတွင် ပါဝင်သူများ",
+     "အကျိုးနှင့် ကုန်ကျစရိတ်ကို နှိုင်းယှဉ်၍…"
+    ]
+   }
   },
   {
    "id": "ged-sci-lesson-250",
@@ -10500,7 +13086,23 @@
     "explanationMm": "၁) လေ့ကျင့်မှုမရှိသော ပါဝင်သူများသည် အမှားများ ပြုလုပ်နိုင်သည်။ ၂) ထို့ကြောင့် လမ်းညွှန်ချက်နှင့် စစ်ဆေးမှုများ လိုအပ်သည်။"
    },
    "free": false,
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Citizen science နှင့် အများပြည်သူ စုဆောင်းသော ဒေတာ အရည်အသွေး",
+    "titleEn": "Citizen Science and Crowdsourced Data Quality",
+    "labels": [
+     "Citizen science ဆိုသည်မှာ",
+     "ဒေတာ အရည်အသွေး ထိန်းသိမ်းခြင်း",
+     "အကျိုးကျေးဇူးများ",
+     "Citizen Science and Cro…"
+    ],
+    "values": [
+     46,
+     62,
+     66,
+     88
+    ]
+   }
   }
  ]
 }
