@@ -41,7 +41,8 @@
     "answer": 1,
     "explanationMm": "၁) Gradient ဆန့်ကျင်ဘက်သို့ ရွေ့ရန် စွမ်းအင် လိုအပ်သည်။ ၂) ထို့ကြောင့် active transport ဖြင့် စုပ်ယူခြင်း ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-02",
@@ -82,7 +83,8 @@
     "answer": 2,
     "explanationMm": "၁) အပူလွန်လျှင် enzyme ပုံသဏ္ဍာန်ကို ထိန်းထားသော bond များ ပျက်စီးသည်။ ၂) Active site ပြောင်းသွားသောကြောင့် substrate မကိုက်ညီတော့ပါ။"
    },
-   "free": true
+   "free": true,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-03",
@@ -123,7 +125,8 @@
     "answer": 0,
     "explanationMm": "၁) DNA base တွဲစပ်မှုမှာ A-T နှင့် C-G ဖြစ်သည်။ ၂) ထို့ကြောင့် adenine သည် thymine နှင့် တွဲစပ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-04",
@@ -164,7 +167,8 @@
     "answer": 3,
     "explanationMm": "၁) Genotype များမှာ AA၊ Aa၊ Aa၊ aa ဖြစ်သည်။ ၂) ပထမသုံးခုမှာ dominant လက္ခဏာ ပြသသောကြောင့် အချိုးမှာ 3:1 ဖြစ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-05",
@@ -205,7 +209,8 @@
     "answer": 2,
     "explanationMm": "၁) Photosynthesis တွင် carbon dioxide ကို စုပ်ယူသည်။ ၂) Oxygen ကို by-product အဖြစ် ထုတ်လွှတ်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-06",
@@ -246,7 +251,8 @@
     "answer": 0,
     "explanationMm": "၁) Xylem vessel များသည် အခေါင်းပေါက်ပြွန်များ ဖြစ်သည်။ ၂) ၎င်းတို့က ရေနှင့် mineral ion များကို အမြစ်မှ အရွက်သို့ သယ်ဆောင်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-07",
@@ -287,7 +293,8 @@
     "answer": 3,
     "explanationMm": "၁) Artery များသည် သွေးကို နှလုံးမှ ထွက်ခွာစေသည်။ ၂) Vein များကသာ သွေးကို နှလုံးဆီသို့ ပြန်သယ်ဆောင်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-08",
@@ -328,7 +335,8 @@
     "answer": 1,
     "explanationMm": "၁) Pancreas က insulin ထုတ်လွှတ်သည်။ ၂) Insulin က ဆဲလ်များကို glucose စုပ်ယူစေသောကြောင့် သွေးသကြား ကျသွားသည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-09",
@@ -369,7 +377,8 @@
     "answer": 0,
     "explanationMm": "၁) သက်ရှိများသည် respiration နှင့် ရွေ့လျားမှုအတွက် စွမ်းအင် သုံးစွဲသည်။ ၂) စွန့်ပစ္စည်းများတွင်လည်း စွမ်းအင် ပါဝင်သောကြောင့် နောက်အဆင့်သို့ နည်းနည်းသာ ရောက်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "food-chain"
   },
   {
    "id": "g12-bio-lesson-10",
@@ -410,7 +419,8 @@
     "answer": 3,
     "explanationMm": "၁) Quadrat အတွင်းရှိ သက်ရှိများကို ရေတွက်သည်။ ၂) ပျမ်းမျှကို အသုံးပြု၍ ဧရိယာတစ်ခုလုံးရှိ အရေအတွက်ကို ခန့်မှန်းနိုင်သည်။"
    },
-   "free": true
+   "free": true,
+   "diagram": "bar-chart"
   },
   {
    "id": "g12-bio-lesson-11",
@@ -451,7 +461,8 @@
     ],
     "answer": 1,
     "explanationMm": "30 mm ÷ 600 = 0.05 mm ဖြစ်ပြီး 0.05 mm = 50 µm ဖြစ်သည်။"
-   }
+   },
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-12",
@@ -492,7 +503,8 @@
     ],
     "answer": 0,
     "explanationMm": "Golgi apparatus သည် protein များကို ပြင်ဆင်ထုပ်ပိုးပြီး vesicle များဖြင့် ပို့ပေးသည်။"
-   }
+   },
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-13",
@@ -533,7 +545,8 @@
     ],
     "answer": 3,
     "explanationMm": "မှိုဆဲလ်တွင် chitin cell wall ရှိပြီး တိရစ္ဆာန်ဆဲလ်တွင် cell wall လုံးဝ မရှိပါ။"
-   }
+   },
+   "diagram": "venn"
   },
   {
    "id": "g12-bio-lesson-14",
@@ -574,7 +587,8 @@
     ],
     "answer": 2,
     "explanationMm": "Prokaryote တွင် nucleus အမြှေးပါး မရှိဘဲ DNA သည် cytoplasm တွင် လွတ်လပ်စွာ ရှိသည်။"
-   }
+   },
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-15",
@@ -615,7 +629,8 @@
     ],
     "answer": 1,
     "explanationMm": "Surface area = 6 × 9 = 54 cm²၊ volume = 27 cm³ ဖြစ်ပြီး အချိုးသည် 54:27 = 2:1 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-16",
@@ -656,7 +671,8 @@
     ],
     "answer": 0,
     "explanationMm": "မျက်နှာပြင်ဧရိယာ ကြီးလေ တစ်ချိန်တည်းတွင် ဖြတ်သန်းနိုင်သော အမှုန်များ များလေ ဖြစ်သည်။"
-   }
+   },
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-17",
@@ -697,7 +713,8 @@
     ],
     "answer": 3,
     "explanationMm": "အပြင် water potential နိမ့်သောကြောင့် ရေထွက်သွားပြီး cytoplasm သည် cell wall မှ ခွာသွားသည်။"
-   }
+   },
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-18",
@@ -738,7 +755,8 @@
     ],
     "answer": 2,
     "explanationMm": "Insulin ကဲ့သို့ protein ကြီးများကို vesicle များ membrane နှင့် ပေါင်းစပ်သော exocytosis ဖြင့် ထုတ်လွှတ်သည်။"
-   }
+   },
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-19",
@@ -779,7 +797,8 @@
     ],
     "answer": 1,
     "explanationMm": "Substrate တစ်ခုတည်း၏ ပုံသဏ္ဍာန်နှင့်သာ ကိုက်ညီသော active site ကြောင့် enzyme သည် specific ဖြစ်သည်။"
-   }
+   },
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-20",
@@ -820,7 +839,8 @@
     ],
     "answer": 0,
     "explanationMm": "Substrate များလာလျှင် active site အတွက် ယှဉ်ပြိုင်မှုတွင် substrate က အနိုင်ရနိုင်သည်။"
-   }
+   },
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-21",
@@ -861,7 +881,8 @@
     ],
     "answer": 3,
     "explanationMm": "Oxygen ရှိလျှင် glucose ကို အပြည့်အဝ ချေဖျက်နိုင်သောကြောင့် စွမ်းအင်ပိုထွက်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-22",
@@ -902,7 +923,8 @@
     ],
     "answer": 2,
     "explanationMm": "Yeast ၏ fermentation တွင် ethanol နှင့် carbon dioxide ထွက်ပေါ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-23",
@@ -943,7 +965,8 @@
     ],
     "answer": 1,
     "explanationMm": "Mitosis တွင် chromosome များ အတိအကျ ကူးယူခွဲဝေသောကြောင့် သမီးဆဲလ်များသည် မူလဆဲလ်နှင့် တူညီသည်။"
-   }
+   },
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-24",
@@ -984,7 +1007,8 @@
     ],
     "answer": 0,
     "explanationMm": "Gene အချို့ကိုသာ ဖွင့်သုံးခြင်းကြောင့် ဆဲလ်သည် သီးခြားလုပ်ငန်းအတွက် အထူးပြုလာသည်။"
-   }
+   },
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-25",
@@ -1025,7 +1049,8 @@
     ],
     "answer": 3,
     "explanationMm": "Allele နှစ်ခု မတူညီလျှင် heterozygous ဟု ခေါ်သည်။"
-   }
+   },
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-26",
@@ -1066,7 +1091,8 @@
     ],
     "answer": 2,
     "explanationMm": "Base pairing အရ A နှင့် T၊ T နှင့် A၊ C နှင့် G တွဲသောကြောင့် T-A-G ဖြစ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-27",
@@ -1107,7 +1133,8 @@
     ],
     "answer": 1,
     "explanationMm": "နေရာသုံးခုစီတွင် base လေးမျိုး ရွေးနိုင်သောကြောင့် 4 × 4 × 4 = 64 မျိုး ဖြစ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-28",
@@ -1148,7 +1175,8 @@
     ],
     "answer": 0,
     "explanationMm": "Codon ပြောင်းသော်လည်း amino acid တူညီနေနိုင်သောကြောင့် protein မပြောင်းလဲပါ။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-29",
@@ -1189,7 +1217,8 @@
     ],
     "answer": 3,
     "explanationMm": "အဖြူသားသမီး bb ရရန် အနက်မိဘထံမှ b allele ရရမည်ဖြစ်သောကြောင့် မိဘသည် Bb ဖြစ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-30",
@@ -1230,7 +1259,8 @@
     ],
     "answer": 2,
     "explanationMm": "Recessive နှစ်မျိုးလုံးပြသော yyrr သည် 16 ကွက်အနက် 1 ကွက်သာ ဖြစ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-31",
@@ -1271,7 +1301,8 @@
     ],
     "answer": 1,
     "explanationMm": "IᴬIᴮ × ii မှ သားသမီးသည် Iᴬi (A) သို့မဟုတ် Iᴮi (B) သာ ဖြစ်နိုင်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-32",
@@ -1312,7 +1343,8 @@
     ],
     "answer": 0,
     "explanationMm": "သားသည် မိခင်ထံမှ Xᴴ သို့မဟုတ် Xʰ ကို ရနိုင်ပြီး Xʰ ရလျှင် ရောဂါပြသောကြောင့် ဖြစ်နိုင်ခြေ ၅၀% ဖြစ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-33",
@@ -1353,7 +1385,8 @@
     ],
     "answer": 3,
     "explanationMm": "မိဘနှစ်ဦးလုံး carrier ဖြစ်ပြီး recessive allele နှစ်ခု သားသမီးတွင် ဆုံသွားခြင်းကြောင့် ဖြစ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-34",
@@ -1394,7 +1427,8 @@
     ],
     "answer": 2,
     "explanationMm": "Gamete တွင် chromosome ထက်ဝက်သာရှိမှ fertilisation တွင် မူလအရေအတွက် ပြန်ရသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-35",
@@ -1435,7 +1469,8 @@
     ],
     "answer": 1,
     "explanationMm": "သွေးအုပ်စုသည် A၊ B၊ AB၊ O ဟူသော သီးခြားအုပ်စုများသာ ရှိသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-36",
@@ -1476,7 +1511,8 @@
     ],
     "answer": 0,
     "explanationMm": "သားသမီးတစ်ဦးစီသည် သီးခြားဖြစ်ရပ်ဖြစ်ပြီး recessive ဖြစ်နိုင်ခြေမှာ အမြဲ ၂၅% ဖြစ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-37",
@@ -1517,7 +1553,8 @@
     ],
     "answer": 3,
     "explanationMm": "အားသာသော allele ရှိသူများ ပိုမိုမျိုးပွားသောကြောင့် ထို allele များ အုပ်စုတွင် တိုးလာသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-38",
@@ -1558,7 +1595,8 @@
     ],
     "answer": 2,
     "explanationMm": "နီးစပ်သော သက်ရှိများကို မိတ်ဆက်ခြင်းကြောင့် recessive ချို့ယွင်းမှုများ ပေါ်လာနိုင်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-39",
@@ -1599,7 +1637,8 @@
     ],
     "answer": 1,
     "explanationMm": "ကျောက်အလွှာများ အပေါ်တွင် အသစ်စုပုံသောကြောင့် နက်သောအလွှာသည် ပိုရှေးကျသည်။"
-   }
+   },
+   "diagram": "timeline"
   },
   {
    "id": "g12-bio-lesson-40",
@@ -1640,7 +1679,8 @@
     ],
     "answer": 0,
     "explanationMm": "လုပ်ငန်းမတူသော်လည်း အခြေခံဖွဲ့စည်းပုံ တူညီခြင်းသည် ဘုံဘိုးဘေးမှ ဆင်းသက်လာသည်ကို ပြသည်။"
-   }
+   },
+   "diagram": "atom"
   },
   {
    "id": "g12-bio-lesson-41",
@@ -1681,7 +1721,8 @@
     ],
     "answer": 3,
     "explanationMm": "မျိုးပွားနိုင်သော သားသမီး မရတော့ခြင်းသည် မျိုးစိတ်သီးခြားဖြစ်သွားခြင်း၏ သတ်မှတ်ချက် ဖြစ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-42",
@@ -1722,7 +1763,8 @@
     ],
     "answer": 2,
     "explanationMm": "ဆေးကို အပြီးသတ်သောက်ခြင်းဖြင့် bacteria အားလုံး သေစေပြီး ခံနိုင်သောများ ကျန်ရစ်ခြင်းကို လျှော့ချသည်။"
-   }
+   },
+   "diagram": "timeline"
   },
   {
    "id": "g12-bio-lesson-43",
@@ -1763,7 +1805,8 @@
     ],
     "answer": 1,
     "explanationMm": "Binomial အမည်တွင် ပထမစကားလုံးသည် genus၊ ဒုတိယစကားလုံးသည် species ဖြစ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-44",
@@ -1804,7 +1847,8 @@
     ],
     "answer": 0,
     "explanationMm": "အရွက်အပေါ်ပိုင်းတွင် အလင်းအများဆုံးရသောကြောင့် ထိုနေရာတွင် chloroplast များစွာ ရှိသည်။"
-   }
+   },
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-45",
@@ -1845,7 +1889,8 @@
     ],
     "answer": 3,
     "explanationMm": "အလင်းစွမ်းအင်ဖြင့် ရေမော်လီကျူးများ ကွဲထွက်သောအခါ oxygen ထွက်ပေါ်သည်။"
-   }
+   },
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-46",
@@ -1886,7 +1931,8 @@
     ],
     "answer": 2,
     "explanationMm": "ရှိပြီးသား starch ကုန်စင်မှ စမ်းသပ်မှုတွင် တွေ့သော starch သည် အသစ်ပြုလုပ်ထားကြောင်း သေချာသည်။"
-   }
+   },
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-47",
@@ -1927,7 +1973,8 @@
     ],
     "answer": 1,
     "explanationMm": "ညဘက်တွင် အလင်းမရှိသောကြောင့် photosynthesis ရပ်ပြီး respiration သာ ဆက်ဖြစ်နေသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-48",
@@ -1968,7 +2015,8 @@
     ],
     "answer": 0,
     "explanationMm": "ပူခြောက်ပြီး လေတိုက်သော အခြေအနေတွင် ရေငွေ့ gradient အမြင့်ဆုံး ဖြစ်သည်။"
-   }
+   },
+   "diagram": "number-line"
   },
   {
    "id": "g12-bio-lesson-49",
@@ -2009,7 +2057,8 @@
     ],
     "answer": 3,
     "explanationMm": "Guard cell များ ရေပြည့်ဖောင်းလာသောအခါ ကွေးသွားပြီး အပေါက် ပွင့်လာသည်။"
-   }
+   },
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-50",
@@ -2050,7 +2099,8 @@
     ],
     "answer": 2,
     "explanationMm": "Phloem သည် သကြားများကို အရွက်မှ အခြားအစိတ်အပိုင်းများသို့ translocation ဖြင့် ပို့သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-51",
@@ -2091,7 +2141,8 @@
     ],
     "answer": 1,
     "explanationMm": "အရိပ်ဘက်ဆဲလ်များ ပိုရှည်ထွက်သောကြောင့် အညွန့်သည် အလင်းဘက်သို့ ကွေးသွားသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-52",
@@ -2132,7 +2183,8 @@
     ],
     "answer": 0,
     "explanationMm": "Ethene သည် အသီးမှည့်ခြင်းကို အားပေးသော ဓာတ်ငွေ့ဟော်မုန်း ဖြစ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-53",
@@ -2173,7 +2225,8 @@
     ],
     "answer": 3,
     "explanationMm": "Magnesium သည် chlorophyll မော်လီကျူး၏ အစိတ်အပိုင်းဖြစ်သောကြောင့် ချို့တဲ့လျှင် အရွက်ဝါသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-54",
@@ -2214,7 +2267,8 @@
     ],
     "answer": 2,
     "explanationMm": "ကွဲပြားမှုမရှိသောကြောင့် ရောဂါတစ်ခု သို့မဟုတ် ပတ်ဝန်းကျင်ပြောင်းလဲမှုက အားလုံးကို ထိခိုက်နိုင်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-55",
@@ -2255,7 +2309,8 @@
     ],
     "answer": 1,
     "explanationMm": "Pollen သည် anther မှ stigma သို့ ရောက်ရှိခြင်းကို pollination ဟု ခေါ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-56",
@@ -2296,7 +2351,8 @@
     ],
     "answer": 0,
     "explanationMm": "Ovary နံရံသည် အသီးဖြစ်လာပြီး ovule များသည် အစေ့များ ဖြစ်လာသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-57",
@@ -2337,7 +2393,8 @@
     ],
     "answer": 3,
     "explanationMm": "Egg နှင့် sperm သည် oviduct အတွင်း တွေ့ဆုံပြီး fertilisation ဖြစ်ပေါ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-58",
@@ -2378,7 +2435,8 @@
     ],
     "answer": 2,
     "explanationMm": "LH ပမာဏ ရုတ်တရက် တက်လာခြင်းက ovary မှ egg ထွက်လာစေသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-59",
@@ -2419,7 +2477,8 @@
     ],
     "answer": 1,
     "explanationMm": "ပစ္စည်းများသည် placenta အမြှေးပါးကို diffusion ဖြင့် ဖြတ်သန်းပြီး သွေးနှစ်မျိုး မရောနှောပါ။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-60",
@@ -2460,7 +2519,8 @@
     ],
     "answer": 0,
     "explanationMm": "Vitamin C ချို့တဲ့မှုသည် scurvy ကို ဖြစ်စေပြီး သွားဖုံးနှင့် ဒဏ်ရာကျက်မှုကို ထိခိုက်စေသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-61",
@@ -2501,7 +2561,8 @@
     ],
     "answer": 3,
     "explanationMm": "ဝါးခြင်းသည် အစာကို အပိုင်းငယ်များ ဖြစ်အောင် ရုပ်ပိုင်းဆိုင်ရာ ချေမှုန်းခြင်း ဖြစ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-62",
@@ -2542,7 +2603,8 @@
     ],
     "answer": 2,
     "explanationMm": "Lipase သည် အဆီမော်လီကျူးများကို fatty acid နှင့် glycerol အဖြစ် ချေဖျက်သည်။"
-   }
+   },
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-63",
@@ -2583,7 +2645,8 @@
     ],
     "answer": 1,
     "explanationMm": "Villi များစွာရှိခြင်းကြောင့် စုပ်ယူနိုင်သော မျက်နှာပြင်ဧရိယာ များစွာ တိုးလာသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-64",
@@ -2624,7 +2687,8 @@
     ],
     "answer": 0,
     "explanationMm": "ဘယ်ဘက် ventricle သည် ခန္ဓာကိုယ်တစ်ခုလုံးသို့ ဖိအားမြင့်မြင့်ဖြင့် သွေးပို့ရသောကြောင့် နံရံပိုထူသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-65",
@@ -2665,7 +2729,8 @@
     ],
     "answer": 3,
     "explanationMm": "Vein များတွင် ဖိအားနိမ့်သောကြောင့် သွေးနောက်ပြန်မစီးရန် valve များ ပါဝင်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-66",
@@ -2706,7 +2771,8 @@
     ],
     "answer": 2,
     "explanationMm": "Platelet များသည် ဒဏ်ရာနေရာတွင် သွေးခဲဖြစ်ပေါ်စေပြီး သွေးဆုံးရှုံးမှုကို ရပ်စေသည်။"
-   }
+   },
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-67",
@@ -2747,7 +2813,8 @@
     ],
     "answer": 1,
     "explanationMm": "ပထမအကြိမ်မှ ကျန်ရစ်သော မှတ်ဉာဏ်ဆဲလ်များက antibody ကို မြန်မြန် ထုတ်လုပ်နိုင်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-68",
@@ -2788,7 +2855,8 @@
     ],
     "answer": 0,
     "explanationMm": "အားနည်းစေထားသော ပိုး သို့မဟုတ် antigen က ရောဂါမဖြစ်စေဘဲ ကိုယ်ခံအားကို လှုံ့ဆော်ပေးသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-69",
@@ -2829,7 +2897,8 @@
     ],
     "answer": 3,
     "explanationMm": "Diaphragm ကျုံ့၍ အောက်သို့ဆင်းသောအခါ ရင်ဘတ်ထုထည် တိုးပြီး လေဝင်လာသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-70",
@@ -2870,7 +2939,8 @@
     ],
     "answer": 2,
     "explanationMm": "Carbon monoxide သည် haemoglobin နှင့် ကပ်ပြီး oxygen သယ်ဆောင်နိုင်သော နေရာများကို ပိတ်ဆို့သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-71",
@@ -2911,7 +2981,8 @@
     ],
     "answer": 1,
     "explanationMm": "Glucose သည် စစ်ထုတ်ခံရသော်လည်း ကျန်းမာသောသူတွင် အားလုံးကို ပြန်စုပ်ယူသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-72",
@@ -2952,7 +3023,8 @@
     ],
     "answer": 0,
     "explanationMm": "ADH တိုးလာခြင်းက ရေပြန်စုပ်ယူမှုကို တိုးစေပြီး ဆီးကို ပျစ်စေသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-73",
@@ -2993,7 +3065,8 @@
     ],
     "answer": 3,
     "explanationMm": "Amino acid ပိုလျှံများကို deamination ပြုလုပ်သောအခါ urea ဖြစ်ပေါ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-bio-lesson-74",
@@ -3034,7 +3107,8 @@
     ],
     "answer": 2,
     "explanationMm": "သွေးကြောများ ကျယ်လာလျှင် အရေပြားမျက်နှာပြင်သို့ သွေးပိုရောက်ပြီး အပူပိုဆုံးရှုံးသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-75",
@@ -3075,7 +3149,8 @@
     ],
     "answer": 1,
     "explanationMm": "လေ့ကျင့်ခန်းအပြီး ဆက်ရှူနေခြင်းသည် lactic acid ချေဖျက်ရန် oxygen အပို လိုအပ်သောကြောင့် ဖြစ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-76",
@@ -3116,7 +3191,8 @@
     ],
     "answer": 0,
     "explanationMm": "အချက်ပြမှုသည် receptor မှ sensory၊ relay၊ motor neurone များကို ဖြတ်၍ effector သို့ ရောက်သည်။"
-   }
+   },
+   "diagram": "circle"
   },
   {
    "id": "g12-bio-lesson-77",
@@ -3157,7 +3233,8 @@
     ],
     "answer": 3,
     "explanationMm": "Neurotransmitter မော်လီကျူးများသည် ကွက်လပ်ကို diffusion ဖြင့် ဖြတ်ပြီး တစ်ဖက် neurone ကို လှုံ့ဆော်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-78",
@@ -3198,7 +3275,8 @@
     ],
     "answer": 2,
     "explanationMm": "Medulla သည် နှလုံးခုန်နှုန်းနှင့် ရှူသွင်းမှုကဲ့သို့ အလိုအလျောက် လုပ်ငန်းများကို ထိန်းချုပ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-79",
@@ -3239,7 +3317,8 @@
     ],
     "answer": 1,
     "explanationMm": "Lens ပိုဖောင်းလာခြင်းက အလင်းကို ပိုကွေးစေပြီး နီးသောပစ္စည်း၏ ပုံရိပ်ကို retina ပေါ် ကျစေသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-80",
@@ -3280,7 +3359,8 @@
     ],
     "answer": 0,
     "explanationMm": "Cochlea အတွင်းရှိ receptor ဆဲလ်များသည် တုန်ခါမှုကို လျှပ်စစ်အချက်ပြမှုအဖြစ် ပြောင်းသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-81",
@@ -3321,7 +3401,8 @@
     ],
     "answer": 3,
     "explanationMm": "Endocrine gland များသည် ဟော်မုန်းများကို သွေးထဲသို့ ထုတ်လွှတ်ပြီး သွေးက သယ်ဆောင်ပေးသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-82",
@@ -3362,7 +3443,8 @@
     ],
     "answer": 2,
     "explanationMm": "Adrenaline သည် နှလုံးခုန်နှုန်းနှင့် သွေးတွင်း glucose ကို တိုးစေပြီး ကြွက်သားများသို့ စွမ်းအင် ပိုပို့ပေးသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-83",
@@ -3403,7 +3485,8 @@
     ],
     "answer": 1,
     "explanationMm": "ဟော်မုန်းများသည် သွေးဖြင့် သယ်ဆောင်ခံရသောကြောင့် နှေးသော်လည်း အကျိုးသက်ရောက်မှု ကြာရှည်ခံသည်။"
-   }
+   },
+   "diagram": "venn"
   },
   {
    "id": "g12-bio-lesson-84",
@@ -3444,7 +3527,8 @@
     ],
     "answer": 0,
     "explanationMm": "1 နာရီတွင် ခွဲထွက်မှု 3 ကြိမ်ဖြစ်ပြီး 2³ = 8 ခု ဖြစ်လာသည်။"
-   }
+   },
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-85",
@@ -3485,7 +3569,8 @@
     ],
     "answer": 3,
     "explanationMm": "Virus တွင် ကိုယ်ပိုင်ဇီဝဖြစ်စဉ် မရှိသောကြောင့် antibiotic ၏ ပစ်မှတ်များ မရှိပါ။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-86",
@@ -3526,7 +3611,8 @@
     ],
     "answer": 2,
     "explanationMm": "ငှက်ဖျားသည် ခြင်မှတစ်ဆင့် ကူးစက်သော Plasmodium protist ကြောင့် ဖြစ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-87",
@@ -3567,7 +3653,8 @@
     ],
     "answer": 1,
     "explanationMm": "ဝမ်းရောဂါပိုးသည် ညစ်ညမ်းသောရေနှင့် အစားအစာမှတစ်ဆင့် ပြန့်ပွားသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-88",
@@ -3608,7 +3695,8 @@
     ],
     "answer": 0,
     "explanationMm": "ဆားသည် osmosis ဖြင့် ပိုးဆဲလ်များမှ ရေကို ဆွဲထုတ်သောကြောင့် ပိုးများ မကြီးထွားနိုင်ပါ။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-89",
@@ -3649,7 +3737,8 @@
     ],
     "answer": 3,
     "explanationMm": "Bacteria များသည် နို့သကြား lactose ကို lactic acid အဖြစ်ပြောင်းပြီး ဒိန်ချဉ် ဖြစ်ပေါ်စေသည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-90",
@@ -3690,7 +3779,8 @@
     ],
     "answer": 2,
     "explanationMm": "မြှားသည် စားခံရသူမှ စားသူသို့ စွမ်းအင် စီးဆင်းရာကို ပြသည်။"
-   }
+   },
+   "diagram": "food-chain"
   },
   {
    "id": "g12-bio-lesson-91",
@@ -3731,7 +3821,8 @@
     ],
     "answer": 1,
     "explanationMm": "(5,000 ÷ 50,000) × 100 = 10% ဖြစ်သည်။"
-   }
+   },
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-bio-lesson-92",
@@ -3772,7 +3863,8 @@
     ],
     "answer": 0,
     "explanationMm": "Photosynthesis တွင် အပင်များသည် လေထုမှ carbon dioxide ကို စုပ်ယူ၍ glucose ပြုလုပ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-93",
@@ -3813,7 +3905,8 @@
     ],
     "answer": 3,
     "explanationMm": "အပင်များသည် မြေဆီလွှာမှ nitrate များကို အမြစ်ဖြင့် စုပ်ယူပြီး protein ပြုလုပ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-94",
@@ -3854,7 +3947,8 @@
     ],
     "answer": 2,
     "explanationMm": "(40 × 30) ÷ 6 = 200 ဖြစ်သည်။"
-   }
+   },
+   "diagram": "bar-chart"
   },
   {
    "id": "g12-bio-lesson-95",
@@ -3895,7 +3989,8 @@
     ],
     "answer": 1,
     "explanationMm": "သားကောင်များလာလျှင် သားရဲများ အစာပိုရပြီး မျိုးပွားကာ အရေအတွက် တိုးလာသည်။"
-   }
+   },
+   "diagram": "food-chain"
   },
   {
    "id": "g12-bio-lesson-96",
@@ -3936,7 +4031,8 @@
     ],
     "answer": 0,
     "explanationMm": "သစ်ပင်နည်းသွားလျှင် CO₂ စုပ်ယူမှု လျော့ပြီး မီးရှို့ခြင်းက CO₂ ထပ်ထုတ်လွှတ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-97",
@@ -3977,7 +4073,8 @@
     ],
     "answer": 3,
     "explanationMm": "Plasmid သည် gene ကို bacteria ဆဲလ်အတွင်းသို့ သယ်ဆောင်ပေးသော vector ဖြစ်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-98",
@@ -4018,7 +4115,8 @@
     ],
     "answer": 2,
     "explanationMm": "ဝတ်မှုန်ကူးခြင်းဖြင့် ပြုပြင်ထားသော gene များသည် တောရိုင်းဆွေမျိုးအပင်များသို့ ပြန့်ပွားနိုင်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-99",
@@ -4059,7 +4157,8 @@
     ],
     "answer": 1,
     "explanationMm": "ထပ်ခါအပိုင်းများ၏ ပုံစံသည် လူတစ်ဦးစီတွင် မတူညီသောကြောင့် ခွဲခြားသတ်မှတ်နိုင်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-100",
@@ -4100,7 +4199,8 @@
     ],
     "answer": 0,
     "explanationMm": "တစ်ရှူးနမူနာတစ်ခုမှ မျိုးဗီဇတူညီပြီး ရောဂါကင်းသော အပင်များစွာကို ပြုလုပ်နိုင်သည်။"
-   }
+   },
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-101",
@@ -4141,7 +4241,8 @@
     "answer": 0,
     "explanationMm": "တိရစ္ဆာန်များတွင် glucose ကို glycogen အဖြစ် အသည်းနှင့် ကြွက်သားတွင် သိုလှောင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-102",
@@ -4182,7 +4283,8 @@
     "answer": 1,
     "explanationMm": "Fatty acid သုံးလုံးစလုံး glycerol နှင့် ester bond တစ်ခုစီ ဖွဲ့သဖြင့် စုစုပေါင်း ၃ ခု ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-103",
@@ -4223,7 +4325,8 @@
     "answer": 2,
     "explanationMm": "Secondary structure ၏ alpha-helix နှင့် beta-sheet ကို hydrogen bond များက ထိန်းထားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-104",
@@ -4264,7 +4367,8 @@
     "answer": 3,
     "explanationMm": "ရေခဲတွင် hydrogen bond များက မော်လီကျူးများကို ခပ်ခွာခွာ စီထားသဖြင့် သိပ်သည်းမှုနည်းပြီး ပေါလောပေါ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-105",
@@ -4305,7 +4409,8 @@
     "answer": 1,
     "explanationMm": "Active site အားလုံး ပြည့်နေသဖြင့် substrate ထပ်တိုးလည်း နှုန်း မတိုးတော့ပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-106",
@@ -4346,7 +4451,8 @@
     "answer": 0,
     "explanationMm": "Pump တစ်ကြိမ်တွင် sodium ၃ လုံး အပြင်ထွက်ပြီး potassium ၂ လုံး အတွင်းဝင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-107",
@@ -4387,7 +4493,8 @@
     "answer": 2,
     "explanationMm": "Second messenger သည် ဆဲလ်အတွင်း enzyme ကွင်းဆက်ကို လှုံ့ဆော်၍ အချက်ပြမှုကို အားဖြည့်ပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-108",
@@ -4428,7 +4535,8 @@
     "answer": 3,
     "explanationMm": "Malignant အကျိတ်သည် တစ်ရှူးများကို ကျူးကျော်ပြီး metastasis ဖြင့် ပြန့်ပွားနိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-109",
@@ -4469,7 +4577,8 @@
     "answer": 0,
     "explanationMm": "Lactose က repressor ပုံပြောင်းစေပြီး operator မှ ကွာကျသဖြင့် transcription စတင်နိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-110",
@@ -4510,7 +4619,8 @@
     "answer": 2,
     "explanationMm": "Promoter methylation များလျှင် transcription factor မချည်နိုင်သဖြင့် gene ပိတ်သွားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-111",
@@ -4551,7 +4661,8 @@
     "answer": 1,
     "explanationMm": "လူ့ genome တွင် base pair ၃ ဘီလီယံခန့် ပါဝင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-bio-lesson-112",
@@ -4592,7 +4703,8 @@
     "answer": 3,
     "explanationMm": "Annealing အဆင့်တွင် အပူချိန် ၅၅°C ခန့်သို့ ကျဆင်းပြီး primer များ ချည်နှောင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-113",
@@ -4633,7 +4745,8 @@
     "answer": 0,
     "explanationMm": "အပိုင်းငယ်များသည် gel အပေါက်ငယ်များကို ပိုလွယ်ကူစွာ ဖြတ်နိုင်သဖြင့် ပိုဝေးရောက်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-114",
@@ -4674,7 +4787,8 @@
     "answer": 1,
     "explanationMm": "Carrier နှစ်ဦးမှ recessive allele နှစ်ခုစလုံး ရနိုင်ခြေမှာ ၄ ပုံ ၁ ပုံ (၂၅%) ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-115",
@@ -4715,7 +4829,8 @@
     "answer": 2,
     "explanationMm": "Chromosome 21 သုံးခု ပါလာခြင်းကို trisomy 21 ဟုခေါ်ပြီး Down syndrome ဖြစ်စေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-116",
@@ -4756,7 +4871,8 @@
     "answer": 3,
     "explanationMm": "Casparian strip က apoplast ရေကို တားပြီး membrane ဖြတ်စေသဖြင့် အပင်က ပစ္စည်းဝင်မှုကို ထိန်းချုပ်နိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "water-cycle"
   },
   {
    "id": "g12-bio-lesson-117",
@@ -4797,7 +4913,8 @@
     "answer": 0,
     "explanationMm": "Sucrose တင်လိုက်သဖြင့် water potential ကျဆင်းပြီး ရေသည် osmosis ဖြင့် ဝင်လာကာ ဖိအားတိုးလာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-118",
@@ -4838,7 +4955,8 @@
     "answer": 0,
     "explanationMm": "နီကိုတင်းထုတ်လုပ်ခြင်းသည် ပိုးမွှားကို အဆိပ်သင့်စေသော ဓာတုကာကွယ်မှု ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-119",
@@ -4879,7 +4997,8 @@
     "answer": 2,
     "explanationMm": "Gibberellin က aleurone အလွှာကို amylase ထုတ်စေပြီး သိုလှောင် starch ကို သကြားအဖြစ် ပြောင်းပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-120",
@@ -4920,7 +5039,8 @@
     "answer": 3,
     "explanationMm": "နေ့တိုပင်များသည် ညရှည်သောအခါ ပန်းပွင့်ပြီး အမှောင်ကြာချိန်ကို တိုင်းတာခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circle"
   },
   {
    "id": "g12-bio-lesson-121",
@@ -4961,7 +5081,8 @@
     "answer": 1,
     "explanationMm": "အရွက်အောက်မျက်နှာပြင်သည် ရေနှင့်ထိနေသဖြင့် gas exchange အတွက် stomata အပေါ်ဘက်တွင် ရှိရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-122",
@@ -5002,7 +5123,8 @@
     "answer": 0,
     "explanationMm": "Condom သည် barrier အဖြစ် သုက်ရည်နှင့် ထိတွေ့မှုကို တားဆီးသဖြင့် ရောဂါကူးစက်မှုကိုပါ ကာကွယ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-123",
@@ -5043,7 +5165,8 @@
     "answer": 2,
     "explanationMm": "FSH က မျိုးဥအိမ်ကို လှုံ့ဆော်၍ မျိုးဥများစွာ တစ်ပြိုင်နက် ရင့်မှည့်စေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "g12-bio-lesson-124",
@@ -5084,7 +5207,8 @@
     "answer": 3,
     "explanationMm": "ရိုးတွင်းခြင်ဆီ (bone marrow) တွင် သွေးနီဆဲလ်အသစ်များ ထုတ်လုပ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-125",
@@ -5125,7 +5249,8 @@
     "answer": 1,
     "explanationMm": "Actin filament များသည် ကိုယ်တိုင်မတိုဘဲ myosin ပေါ်တွင် လျှောဆင်း၍ အလယ်သို့ ရွေ့သွားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-126",
@@ -5166,7 +5291,8 @@
     "answer": 0,
     "explanationMm": "Tendon သည် ကြွက်သားနှင့် အရိုးကို ဆက်သွယ်ပြီး ligament သည် အရိုးချင်း ဆက်သွယ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-127",
@@ -5207,7 +5333,8 @@
     "answer": 2,
     "explanationMm": "Type 2 တွင် ဆဲလ်များက insulin ကို တုံ့ပြန်မှု လျော့နည်းလာခြင်း (insulin resistance) ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "g12-bio-lesson-128",
@@ -5248,7 +5375,8 @@
     "answer": 3,
     "explanationMm": "Concentration တူညီလျှင် gradient မရှိသဖြင့် glucose သည် သွေးမှ မထွက်သွားပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-129",
@@ -5289,7 +5417,8 @@
     "answer": 1,
     "explanationMm": "Memory ဆဲလ်များ ရှိနေသဖြင့် ကိုက်ညီသော plasma ဆဲလ်များကို အမြန်ထုတ်လုပ်နိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-130",
@@ -5330,7 +5459,8 @@
     "answer": 0,
     "explanationMm": "Hybridoma သည် antibody ထုတ်သော B ဆဲလ်နှင့် မရပ်မနားပွားသော ကင်ဆာဆဲလ် ပေါင်းစပ်ထားခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-131",
@@ -5371,7 +5501,8 @@
     "answer": 2,
     "explanationMm": "နှလုံးသွေးကြော ပိတ်ဆို့သွားလျှင် နှလုံးကြွက်သားဆီသို့ အောက်ဆီဂျင် မရောက်တော့ဘဲ heart attack ဖြစ်ပေါ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-132",
@@ -5412,7 +5543,8 @@
     "answer": 1,
     "explanationMm": "Voltage-gated sodium channel များ ပွင့်ပြီး sodium အတွင်းဝင်လာသဖြင့် အတွင်းဘက် အပေါင်းဖြစ်လာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-133",
@@ -5453,7 +5585,8 @@
     "answer": 0,
     "explanationMm": "SSRI များသည် serotonin ပြန်စုပ်ယူမှုကို တားဆီး၍ synaptic cleft တွင် ပမာဏ တိုးစေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-134",
@@ -5494,7 +5627,8 @@
     "answer": 3,
     "explanationMm": "Concave lens က အလင်းကို ဖြန့်ခွဲပြီး ပုံရိပ်ကို retina ပေါ်သို့ နောက်ဆုတ်ပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-135",
@@ -5535,7 +5669,8 @@
     "answer": 0,
     "explanationMm": "မှောင်ချိန်တွင် rod များသာ လုပ်ဆောင်ပြီး အရောင်ခွဲခြားနိုင်စွမ်း မရှိပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "circle"
   },
   {
    "id": "g12-bio-lesson-136",
@@ -5576,7 +5711,8 @@
     "answer": 3,
     "explanationMm": "HIV သည် helper T ဆဲလ်များကို တိုက်ခိုက်သဖြင့် ကိုယ်ခံအားစနစ်တစ်ခုလုံး အားနည်းလာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-137",
@@ -5617,7 +5753,8 @@
     "answer": 2,
     "explanationMm": "ငှက်ဖျားကို Plasmodium protist က ဖြစ်စေပြီး ခြင်က vector အဖြစ် သယ်ဆောင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-138",
@@ -5658,7 +5795,8 @@
     "answer": 0,
     "explanationMm": "ဆေးစောရပ်လျှင် ကျန်ဘက်တီးရီးယားများ ဆေးယဉ်ပါးလာနိုင်သဖြင့် အပြည့်အဝ သောက်ရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-139",
@@ -5699,7 +5837,8 @@
     "answer": 3,
     "explanationMm": "ရေဓာတ်ဆုံးရှုံးမှုက အသက်အန္တရာယ် ဖြစ်သဖြင့် ORS ဖြင့် ရေနှင့် ဆားဓာတ် ပြန်ဖြည့်ရသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "g12-bio-lesson-140",
@@ -5740,7 +5879,8 @@
     "answer": 3,
     "explanationMm": "မျိုးဆက်တစ်ခုစီတွင် နှစ်ဆတိုးသဖြင့် 2^4 = ၁၆ ဦး ဖြစ်လာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "g12-bio-lesson-141",
@@ -5781,7 +5921,8 @@
     "answer": 1,
     "explanationMm": "Lichen နှင့် ရေညှိများသည် ကျောက်သားပေါ်တွင် ဦးစွာနေထိုင်ပြီး မြေဆီလွှာ စတင်ဖြစ်ပေါ်စေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-142",
@@ -5822,7 +5963,8 @@
     "answer": 1,
     "explanationMm": "Decomposer များသည် သေဆုံးရေညှိနှင့် အပင်များကို ချေဖျက်ရာတွင် အောက်ဆီဂျင် ကုန်ဆုံးစေသဖြင့် ငါးများ သေဆုံးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "food-chain"
   },
   {
    "id": "g12-bio-lesson-143",
@@ -5863,7 +6005,8 @@
     "answer": 1,
     "explanationMm": "သားရဲသည် သားကောင်များစွာ စားသုံးပြီး အဆိပ်အားလုံး စုဆောင်းရရှိသဖြင့် concentration အမြင့်ဆုံး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "g12-bio-lesson-144",
@@ -5904,7 +6047,8 @@
     "answer": 1,
     "explanationMm": "ရွှံ့နွံမြေတွင် ချေဖျက်မှုနှေးသဖြင့် အပင်အကြွင်းအကျန်များထဲ ကာဗွန် နှစ်ထောင်ပေါင်းများစွာ သိမ်းဆည်းထားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "food-chain"
   },
   {
    "id": "g12-bio-lesson-145",
@@ -5945,7 +6089,8 @@
     "answer": 2,
     "explanationMm": "Eukarya domain ရှိ သက်ရှိများ၏ ဆဲလ်တွင် nucleus ပါဝင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-146",
@@ -5986,7 +6131,8 @@
     "answer": 0,
     "explanationMm": "Node သည် ခွဲထွက်သွားသော မျိုးစိတ်များ၏ မျှဝေထားသော ဘိုးဘွားကို ကိုယ်စားပြုသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-147",
@@ -6027,7 +6173,8 @@
     "answer": 3,
     "explanationMm": "Australopithecus များသည် ဦးနှောက်သေးငယ်နေသေးချိန်တွင် မတ်တပ်လျှောက်နိုင်ခဲ့ပြီ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "g12-bio-lesson-148",
@@ -6068,7 +6215,8 @@
     "answer": 2,
     "explanationMm": "လေစစ်ထုတ်ခြင်းက အခြားပိုးများ ဝင်ရောက်၍ ထုတ်ကုန် ပျက်စီးမှုကို ကာကွယ်ပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-149",
@@ -6109,7 +6257,8 @@
     "answer": 2,
     "explanationMm": "Enzyme နှင့် glucose တုံ့ပြန်မှုမှ လျှပ်စစ်အချက်ပြ ဖြစ်ပေါ်ပြီး ပမာဏနှင့် အချိုးကျသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "atom"
   },
   {
    "id": "g12-bio-lesson-150",
@@ -6150,7 +6299,8 @@
     "answer": 3,
     "explanationMm": "အန္တရာယ်ကင်းအောင် ပြုပြင်ထားသော virus vector က gene ကို ဆဲလ်အတွင်းသို့ သယ်ဆောင်ပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-151",
@@ -6191,7 +6341,8 @@
     "answer": 0,
     "explanationMm": "ATP ၄ လုံး ထုတ်လုပ်သော်လည်း အစတွင် ၂ လုံး သုံးထားသဖြင့် အသားတင် ၂ လုံး ကျန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-152",
@@ -6232,7 +6383,8 @@
     "answer": 1,
     "explanationMm": "တစ်ပတ်လျှင် CO2 ၂ လုံး ထွက်သဖြင့် နှစ်ပတ်တွင် ၄ လုံး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-153",
@@ -6273,7 +6425,8 @@
     "answer": 2,
     "explanationMm": "အောက်ဆီဂျင်က electron နှင့် H+ ကို လက်ခံ၍ ရေ ဖြစ်လာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-154",
@@ -6314,7 +6467,8 @@
     "answer": 3,
     "explanationMm": "Golgi apparatus က protein များကို ပြုပြင်ပြီး သွားရမည့်နေရာအလိုက် ထုပ်ပိုးပို့ဆောင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-155",
@@ -6355,7 +6509,8 @@
     "answer": 0,
     "explanationMm": "Spindle fibre များသည် microtubule များဖြစ်ပြီး chromosome များကို ဆွဲခွဲပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-156",
@@ -6396,7 +6551,8 @@
     "answer": 1,
     "explanationMm": "Catalase က hydrogen peroxide ကို ရေနှင့် အောက်ဆီဂျင်အဖြစ် ခွဲပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-157",
@@ -6437,7 +6593,8 @@
     "answer": 2,
     "explanationMm": "Km နည်းခြင်းသည် substrate concentration နည်းနည်းဖြင့်ပင် နှုန်းတစ်ဝက် ရသဖြင့် ဆွဲကပ်မှု ပြင်းထန်ကြောင်း ပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-bio-lesson-158",
@@ -6478,7 +6635,8 @@
     "answer": 3,
     "explanationMm": "Pump တစ်ကြိမ်တွင် Na+ ၃ လုံး အပြင်သို့ ထုတ်ပြီး K+ ၂ လုံး အတွင်းသို့ သွင်းသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-159",
@@ -6519,7 +6677,8 @@
     "answer": 0,
     "explanationMm": "၆၀ mm = ၆၀,၀၀၀ μm ဖြစ်ပြီး ၆၀,၀၀၀ ÷ ၃,၀၀၀ = ၂၀ μm ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-160",
@@ -6560,7 +6719,8 @@
     "answer": 1,
     "explanationMm": "Gap junction ပြွန်များမှတဆင့် ion များ ကူးသန်းသဖြင့် နှလုံးဆဲလ်များ တစ်ပြိုင်နက် ကျုံ့နိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-161",
@@ -6601,7 +6761,8 @@
     "answer": 2,
     "explanationMm": "CAM အပင်များသည် ညအချိန်တွင် stomata ဖွင့်သဖြင့် ရေဆုံးရှုံးမှု နည်းသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "g12-bio-lesson-162",
@@ -6642,7 +6803,8 @@
     "answer": 3,
     "explanationMm": "ရေမော်လီကျူးများကို ခွဲရာမှ အောက်ဆီဂျင် ထွက်လာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "atom"
   },
   {
    "id": "g12-bio-lesson-163",
@@ -6683,7 +6845,8 @@
     "answer": 0,
     "explanationMm": "Rubisco enzyme က CO2 နှင့် RuBP ပေါင်းစပ်မှုကို အရှိန်မြှင့်ပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-164",
@@ -6724,7 +6887,8 @@
     "answer": 1,
     "explanationMm": "Mineral ion များကို gradient ဆန့်ကျင်၍ စုပ်ယူရန် ATP လိုအပ်သဖြင့် mitochondria များစွာ ရှိသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-165",
@@ -6765,7 +6929,8 @@
     "answer": 2,
     "explanationMm": "အရွက်မှ ရေငွေ့ပျံမှုကြောင့် ဖြစ်သော tension က ရေတိုင်ကို အပေါ်သို့ ဆွဲတင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-bio-lesson-166",
@@ -6806,7 +6971,8 @@
     "answer": 3,
     "explanationMm": "ကြီးထွားနေသော အသီးသည် သကြားကို လက်ခံသိုလှောင်သဖြင့် sink ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-167",
@@ -6847,7 +7013,8 @@
     "answer": 0,
     "explanationMm": "Auxin အရင်းအမြစ် ပျောက်သွားသဖြင့် ဘေးအညွန့်များကို တားဆီးမှု လျော့နည်းပြီး ကြီးထွားလာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-168",
@@ -6888,7 +7055,8 @@
     "answer": 1,
     "explanationMm": "Abscisic acid က dormancy ကို ထိန်းထားပြီး gibberellin က ၎င်းကို ဆန့်ကျင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-169",
@@ -6929,7 +7097,8 @@
     "answer": 2,
     "explanationMm": "Aerenchyma လေပေါက်များမှတဆင့် အောက်ဆီဂျင် အရွက်မှ အမြစ်သို့ ရောက်ရှိသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-170",
@@ -6970,7 +7139,8 @@
     "answer": 3,
     "explanationMm": "Rhizobium က လေထဲရှိ nitrogen ကို အပင်သုံးနိုင်သော ammonia အဖြစ် ပြောင်းပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "food-chain"
   },
   {
    "id": "g12-bio-lesson-171",
@@ -7011,7 +7181,8 @@
     "answer": 0,
     "explanationMm": "Haem အုပ်စု ၄ ခု ပါဝင်သဖြင့် အောက်ဆီဂျင် ၄ လုံး သယ်ဆောင်နိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-bio-lesson-172",
@@ -7052,7 +7223,8 @@
     "answer": 1,
     "explanationMm": "CO2 ၏ ၇၀% ခန့်ကို hydrogencarbonate ion အဖြစ် သယ်ဆောင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-173",
@@ -7093,7 +7265,8 @@
     "answer": 2,
     "explanationMm": "၈၀ × ၆၀ = ၄,၈၀၀ cm3/min ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-174",
@@ -7134,7 +7307,8 @@
     "answer": 3,
     "explanationMm": "SAN က လျှပ်စစ်အချက်ပြမှုများကို ပုံမှန် ထုတ်လွှတ်၍ နှလုံးခုန်နှုန်းကို သတ်မှတ်ပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-175",
@@ -7175,7 +7349,8 @@
     "answer": 0,
     "explanationMm": "Arterial အဆုံးရှိ hydrostatic pressure မြင့်မှုက အရည်ကို နံရံမှတဆင့် တွန်းထုတ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-176",
@@ -7216,7 +7391,8 @@
     "answer": 1,
     "explanationMm": "Tissue fluid အလွန်အကျွံ စုပုံလာသောအခါ တစ်ရှူးများ ရောင်ရမ်းခြင်းကို oedema ဟုခေါ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-177",
@@ -7257,7 +7433,8 @@
     "answer": 2,
     "explanationMm": "CO2 တိုးလာပြီး pH ကျဆင်းမှုကို chemoreceptor များက ထောက်လှမ်း၍ အသက်ရှူနှုန်း တိုးစေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-178",
@@ -7298,7 +7475,8 @@
     "answer": 3,
     "explanationMm": "အသည်းရှိ ornithine cycle တွင် ammonia ကို urea အဖြစ် ပြောင်းပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-179",
@@ -7339,7 +7517,8 @@
     "answer": 0,
     "explanationMm": "Bile salt များက emulsification ဖြင့် အဆီအစက်ကြီးများကို အစက်ငယ်များအဖြစ် ခွဲပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-180",
@@ -7380,7 +7559,8 @@
     "answer": 1,
     "explanationMm": "Na+ gradient ကို အသုံးချ၍ glucose ကို co-transport ဖြင့် ဆဲလ်အတွင်းသို့ သယ်ဆောင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-181",
@@ -7421,7 +7601,8 @@
     "answer": 2,
     "explanationMm": "အနားယူနေသော axon အတွင်းပိုင်းမှာ အပြင်နှင့် နှိုင်းယှဉ်လျှင် -၇၀ mV ခန့် ရှိသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-182",
@@ -7462,7 +7643,8 @@
     "answer": 3,
     "explanationMm": "Saltatory conduction ဖြင့် အချက်ပြမှုသည် node များကြား ခုန်ကူးသဖြင့် ပိုမြန်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-183",
@@ -7503,7 +7685,8 @@
     "answer": 0,
     "explanationMm": "Ca2+ ion များ ဝင်ရောက်လာမှ vesicle များ ပေါင်းစပ်၍ neurotransmitter ထုတ်လွှတ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-184",
@@ -7544,7 +7727,8 @@
     "answer": 1,
     "explanationMm": "Circular muscle ကျုံ့လျှင် pupil ကျဉ်းသွားပြီး ဝင်ရောက်သော အလင်း လျော့နည်းသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-185",
@@ -7585,7 +7769,8 @@
     "answer": 2,
     "explanationMm": "Cochlea အတွင်းရှိ hair cell များက တုန်ခါမှုကို အာရုံကြောအချက်ပြမှုအဖြစ် ပြောင်းပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-186",
@@ -7626,7 +7811,8 @@
     "answer": 3,
     "explanationMm": "ချို၊ ချဉ်၊ ငန်၊ ခါးနှင့် umami ဟူ၍ အရသာငါးမျိုး ရှိသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-187",
@@ -7667,7 +7853,8 @@
     "answer": 0,
     "explanationMm": "Cerebellum က ကြွက်သားလှုပ်ရှားမှုများကို ညှိနှိုင်းပြီး ဟန်ချက်ကို ထိန်းပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-bio-lesson-188",
@@ -7708,7 +7895,8 @@
     "answer": 1,
     "explanationMm": "အဆင့်မြင့်လာလျှင် ထုတ်လုပ်မှုကို တားဆီးသဖြင့် အဆင့် ပြန်ကျဆင်းလာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-189",
@@ -7749,7 +7937,8 @@
     "answer": 2,
     "explanationMm": "Glucagon က အသည်းတွင် glycogen ကို glucose အဖြစ် ခွဲထုတ်စေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-190",
@@ -7790,7 +7979,8 @@
     "answer": 3,
     "explanationMm": "Adrenal medulla က adrenaline ကို သွေးထဲသို့ ထုတ်လွှတ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-bio-lesson-191",
@@ -7831,7 +8021,8 @@
     "answer": 0,
     "explanationMm": "Meiosis တွင် ဆဲလ်နှစ်ကြိမ် ကွဲသဖြင့် haploid ဆဲလ် ၄ လုံး ရရှိသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-192",
@@ -7872,7 +8063,8 @@
     "answer": 1,
     "explanationMm": "LH ဟော်မုန်း ရုတ်တရက် တိုးလာခြင်းက follicle မှ သားဥထွက်ခြင်း (ovulation) ကို ဖြစ်စေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-193",
@@ -7913,7 +8105,8 @@
     "answer": 2,
     "explanationMm": "သွေးနှစ်မျိုး မရောဘဲ placenta အမြှေးပါးမှတဆင့် ပျံ့နှံ့မှုဖြင့် ကူးသန်းသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-194",
@@ -7954,7 +8147,8 @@
     "answer": 3,
     "explanationMm": "Oxytocin က နို့ဂလင်းပတ်လည်ရှိ ကြွက်သားငယ်များကို ကျုံ့စေပြီး နို့ထွက်လာစေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-195",
@@ -7995,7 +8189,8 @@
     "answer": 0,
     "explanationMm": "မိခင်အပင်နှင့် ဝေးရာတွင် ပေါက်လျှင် အလင်း၊ ရေနှင့် mineral အတွက် ယှဉ်ပြိုင်မှု လျော့နည်းသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-196",
@@ -8036,7 +8231,8 @@
     "answer": 1,
     "explanationMm": "Endosperm သည် ကြီးထွားနေသော သန္ဓေလောင်းအတွက် အာဟာရ သိုလှောင်ပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-197",
@@ -8077,7 +8273,8 @@
     "answer": 2,
     "explanationMm": "မျိုးဗီဇ တူညီသဖြင့် ရောဂါတစ်ခုကို ခံနိုင်ရည် မရှိလျှင် အားလုံး ပျက်စီးနိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-198",
@@ -8118,7 +8315,8 @@
     "answer": 3,
     "explanationMm": "Testosterone က ကြွက်သားဖွံ့ဖြိုးမှု၊ အသံပြောင်းလဲမှုနှင့် sperm ထုတ်လုပ်မှုကို ဖြစ်စေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-199",
@@ -8159,7 +8357,8 @@
     "answer": 0,
     "explanationMm": "Zygote တစ်လုံးသည် အစောပိုင်းတွင် နှစ်ပိုင်းကွဲသွားသဖြင့် မျိုးဗီဇတူညီသော အမွှာများ ဖြစ်လာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-200",
@@ -8200,7 +8399,8 @@
     "answer": 1,
     "explanationMm": "Meiosis နှင့် ကျပန်း မျိုးအောင်မှုကြောင့် သားသမီးတိုင်းတွင် ထူးခြားသော allele ပေါင်းစပ်မှု ရှိသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-201",
@@ -8241,7 +8441,8 @@
     "answer": 2,
     "explanationMm": "၁၀ ÷ ၂၀၀ × ၁၀၀ = ၅% ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-202",
@@ -8282,7 +8483,8 @@
     "answer": 3,
     "explanationMm": "အရပ်အမြင့်ကို gene များစွာနှင့် ပတ်ဝန်းကျင်က ပူးပေါင်းလွှမ်းမိုးသဖြင့် polygenic ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-203",
@@ -8323,7 +8525,8 @@
     "answer": 0,
     "explanationMm": "အချိုးပြောင်းလဲမှုသည် gene တစ်ခုက အခြားတစ်ခုကို ဖုံးကွယ်ထားသော epistasis ကြောင့် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-204",
@@ -8364,7 +8567,8 @@
     "answer": 1,
     "explanationMm": "p = ၀.၈ ဖြစ်သဖြင့် 2pq = ၂ × ၀.၈ × ၀.၂ = ၀.၃၂ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-bio-lesson-205",
@@ -8405,7 +8609,8 @@
     "answer": 2,
     "explanationMm": "တန်ဖိုးကြီးခြင်းသည် ကွာခြားမှုသည် ကျပန်းကြောင့် မဟုတ်ဘဲ အခြားအကြောင်းကြောင့် ဖြစ်နိုင်ကြောင်း ပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-206",
@@ -8446,7 +8651,8 @@
     "answer": 3,
     "explanationMm": "Transcription factor များသည် DNA နှင့် ချည်နှောင်၍ gene transcription ကို ထိန်းချုပ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "number-line"
   },
   {
    "id": "g12-bio-lesson-207",
@@ -8487,7 +8693,8 @@
     "answer": 0,
     "explanationMm": "Intron များကို ဖြတ်ထုတ်ဖယ်ရှားပြီး exon များကိုသာ ဆက်သွယ်ပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-208",
@@ -8528,7 +8735,8 @@
     "answer": 1,
     "explanationMm": "Amino acid မပြောင်းလဲသဖြင့် protein ကို မထိခိုက်သော silent mutation ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-209",
@@ -8569,7 +8777,8 @@
     "answer": 2,
     "explanationMm": "Allele တစ်လုံးတည်း ရှိသူများသည် ငှက်ဖျားခံနိုင်ရည် ပိုရှိသဖြင့် natural selection က allele ကို ထိန်းထားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-210",
@@ -8610,7 +8819,8 @@
     "answer": 3,
     "explanationMm": "ဆွေမျိုးနီးသူများ မျိုးပွားလျှင် အန္တရာယ်ရှိ recessive allele နှစ်လုံးစလုံး ရရှိနိုင်ခြေ တိုးလာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "bar-chart"
   },
   {
    "id": "g12-bio-lesson-211",
@@ -8651,7 +8861,8 @@
     "answer": 0,
     "explanationMm": "ခံနိုင်ရည်ရှိသော ဘက်တီးရီးယားများသာ ရှင်သန်သဖြင့် ပျမ်းမျှလက္ခဏာ တစ်ဖက်သို့ ရွေ့သွားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-212",
@@ -8692,7 +8903,8 @@
     "answer": 1,
     "explanationMm": "ဦးရေသေးငယ်လျှင် ကျပန်းဖြစ်ရပ်များက allele ကြိမ်နှုန်းကို များစွာ ပြောင်းလဲစေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-213",
@@ -8733,7 +8945,8 @@
     "answer": 2,
     "explanationMm": "ပထဝီအတားအဆီးက ဦးရေကို ခွဲခြား၍ gene စီးဆင်းမှုကို တားဆီးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "g12-bio-lesson-214",
@@ -8774,7 +8987,8 @@
     "answer": 3,
     "explanationMm": "လုပ်ငန်းတူသော်လည်း ဖွဲ့စည်းပုံနှင့် ဘိုးဘေး ကွဲပြားသဖြင့် analogous structure များ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "timeline"
   },
   {
    "id": "g12-bio-lesson-215",
@@ -8815,7 +9029,8 @@
     "answer": 0,
     "explanationMm": "မျိုးစိတ်နှစ်ခုသည် အချင်းချင်း၏ ပြောင်းလဲမှုကို တုံ့ပြန်၍ အတူတကွ ဖွံ့ဖြိုးလာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "food-chain"
   },
   {
    "id": "g12-bio-lesson-216",
@@ -8856,7 +9071,8 @@
     "answer": 1,
     "explanationMm": "အမများက အမြီးလှသော အထီးများကို ရွေးချယ်သဖြင့် ဤလက္ခဏာ ပျံ့နှံ့လာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-217",
@@ -8897,7 +9113,8 @@
     "answer": 2,
     "explanationMm": "DNA ဆင်တူမှုများခြင်းသည် ဘိုးဘေးတူညီမှုမှ ကွဲသွားချိန် မကြာသေးကြောင်း ပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-218",
@@ -8938,7 +9155,8 @@
     "answer": 3,
     "explanationMm": "ဥက္ကာခဲကျရောက်မှုကြောင့် ရာသီဥတုပြောင်းလဲပြီး ဒိုင်နိုဆောများ မျိုးသုဉ်းသွားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-219",
@@ -8979,7 +9197,8 @@
     "answer": 0,
     "explanationMm": "နေရာအသစ်တွင် ပြိုင်ဘက်နည်းသောအခါ မျိုးစိတ်တစ်ခုမှ များစွာ ကွဲထွက်လာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-220",
@@ -9020,7 +9239,8 @@
     "answer": 1,
     "explanationMm": "RNA သည် အချက်အလက် သိုလှောင်နိုင်ပြီး တုံ့ပြန်မှုများကိုလည်း အရှိန်မြှင့်နိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-221",
@@ -9061,7 +9281,8 @@
     "answer": 2,
     "explanationMm": "ပတ်ဝန်းကျင်က ရေရှည်ထောက်ပံ့နိုင်သော အများဆုံး ဦးရေကို carrying capacity ဟုခေါ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-bio-lesson-222",
@@ -9102,7 +9323,8 @@
     "answer": 3,
     "explanationMm": "Logistic curve သည် S ပုံစံဖြစ်ပြီး carrying capacity တွင် တည်ငြိမ်သွားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "coordinate-graph"
   },
   {
    "id": "g12-bio-lesson-223",
@@ -9143,7 +9365,8 @@
     "answer": 0,
     "explanationMm": "ဦးရေနည်းသော်လည်း ဂေဟစနစ်အပေါ် သက်ရောက်မှု အလွန်ကြီးမားသော မျိုးစိတ် ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "food-chain"
   },
   {
    "id": "g12-bio-lesson-224",
@@ -9184,7 +9407,8 @@
     "answer": 1,
     "explanationMm": "ပျားက ဝတ်ရည်ရပြီး ပန်းက ဝတ်မှုန်ကူးမှု ရသဖြင့် နှစ်ဖက်စလုံး အကျိုးရှိသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "g12-bio-lesson-225",
@@ -9225,7 +9449,8 @@
     "answer": 2,
     "explanationMm": "နွေးခြင်း၊ စိုစွတ်ခြင်းနှင့် အောက်ဆီဂျင် ရရှိခြင်းတို့က decomposer များ၏ လုပ်ဆောင်မှုကို မြန်စေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "food-chain"
   },
   {
    "id": "g12-bio-lesson-226",
@@ -9266,7 +9491,8 @@
     "answer": 3,
     "explanationMm": "အပင်အရွက်များမှ ရေငွေ့ထွက်ခြင်းကို transpiration ဟုခေါ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "water-cycle"
   },
   {
    "id": "g12-bio-lesson-227",
@@ -9307,7 +9533,8 @@
     "answer": 0,
     "explanationMm": "ကျောက်များ ဆွေးမြေ့ရာမှ phosphate ion များ မြေဆီလွှာထဲသို့ ရောက်ရှိသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-228",
@@ -9348,7 +9575,8 @@
     "answer": 1,
     "explanationMm": "Corridor များက တိရစ္ဆာန်များ ရွေ့လျားနိုင်ပြီး gene စီးဆင်းမှု ဆက်ရှိနေစေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-229",
@@ -9389,7 +9617,8 @@
     "answer": 2,
     "explanationMm": "နေရာအသစ်တွင် သားရဲများ မရှိသဖြင့် ဦးရေ လျင်မြန်စွာ တိုးပွားလာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "food-chain"
   },
   {
    "id": "g12-bio-lesson-230",
@@ -9430,7 +9659,8 @@
     "answer": 3,
     "explanationMm": "D = 1 - [(0.5)2 + (0.5)2] = 1 - 0.5 = 0.5 ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "food-chain"
   },
   {
    "id": "g12-bio-lesson-231",
@@ -9471,7 +9701,8 @@
     "answer": 0,
     "explanationMm": "၂ နာရီတွင် ၆ ကြိမ်ကွဲသဖြင့် 2^6 = ၆၄ လုံး ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-232",
@@ -9512,7 +9743,8 @@
     "answer": 1,
     "explanationMm": "Plasmid DNA မိတ္တူတစ်ခုကို pilus မှတဆင့် လက်ခံသူထဲသို့ လွှဲပြောင်းသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-233",
@@ -9553,7 +9785,8 @@
     "answer": 2,
     "explanationMm": "Virus DNA သည် host chromosome အတွင်းသို့ ထည့်သွင်းခံရပြီး ငုပ်လျှိုးနေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-234",
@@ -9594,7 +9827,8 @@
     "answer": 3,
     "explanationMm": "Virus များတွင် antibiotic ပစ်မှတ်ထားနိုင်သော ဖွဲ့စည်းပုံများ မရှိပါ။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-235",
@@ -9635,7 +9869,8 @@
     "answer": 0,
     "explanationMm": "ပိုးမပေါက်ဧရိယာ ကြီးခြင်းသည် ပိုးသတ်ဆေးက ဘက်တီးရီးယားများကို ပိုမိုထိရောက်စွာ တားဆီးကြောင်း ပြသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "venn"
   },
   {
    "id": "g12-bio-lesson-236",
@@ -9676,7 +9911,8 @@
     "answer": 1,
     "explanationMm": "အူအတွင်းတွင် နေထိုင်သော ပိုးမွှားအစုအဝေးကို microbiome ဟုခေါ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-237",
@@ -9717,7 +9953,8 @@
     "answer": 2,
     "explanationMm": "အချွဲလွှာက ဆေးဝါးနှင့် ကိုယ်ခံအားဆဲလ်များ ဝင်ရောက်မှုကို တားဆီးထားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-238",
@@ -9758,7 +9995,8 @@
     "answer": 3,
     "explanationMm": "Prion သည် nucleic acid မပါဘဲ ပုံပျက်နေသော protein သာ ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-239",
@@ -9799,7 +10037,8 @@
     "answer": 0,
     "explanationMm": "ခန္ဓာကိုယ်အပူချိန် ၃၇°C ခန့်တွင် ဘက်တီးရီးယားအများစု အမြန်ဆုံး ကြီးထွားသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-240",
@@ -9840,7 +10079,8 @@
     "answer": 1,
     "explanationMm": "Chlorine က ကျန်ရှိသော ရောဂါပိုးများကို သတ်ပြီး ရေကို ဘေးကင်းစေသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-241",
@@ -9881,7 +10121,8 @@
     "answer": 2,
     "explanationMm": "Guide RNA က Cas9 enzyme ကို ပြင်ဆင်လိုသော DNA နေရာသို့ လမ်းညွှန်ပို့ဆောင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-242",
@@ -9922,7 +10163,8 @@
     "answer": 3,
     "explanationMm": "တူညီသော enzyme ဖြင့် ဖြတ်ထားသော အစွန်းများ ကိုက်ညီစွာ ဆက်သွယ်နိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-243",
@@ -9963,7 +10205,8 @@
     "answer": 0,
     "explanationMm": "Antibiotic ပါသော plate ပေါ်တွင် plasmid ရရှိသော ဘက်တီးရီးယားများသာ ရှင်သန်နိုင်သဖြင့် ရွေးချယ်နိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-244",
@@ -10004,7 +10247,8 @@
     "answer": 1,
     "explanationMm": "Microarray က gene ထောင်ပေါင်းများစွာ၏ လှုပ်ရှားမှုကို တစ်ပြိုင်နက် တိုင်းတာပေးသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-245",
@@ -10045,7 +10289,8 @@
     "answer": 2,
     "explanationMm": "အရွယ်ရောက်ဆဲလ်များကို ပြန်လည်ပရိုဂရမ်သွင်းခြင်းဖြင့် iPS cell များ ရရှိသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-246",
@@ -10086,7 +10331,8 @@
     "answer": 3,
     "explanationMm": "DNA marker စစ်ဆေးမှုဖြင့် ပျိုးပင်အဆင့်မှာပင် လိုချင်သော gene ပါမပါ သိနိုင်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-247",
@@ -10127,7 +10373,8 @@
     "answer": 0,
     "explanationMm": "ဘက်တီးရီးယားနှင့် အပင်များကဲ့သို့ သက်ရှိများကို သုံး၍ ညစ်ညမ်းမှုကို သန့်ရှင်းခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-248",
@@ -10168,7 +10415,8 @@
     "answer": 1,
     "explanationMm": "Enzyme ကို ခွဲထုတ်ပြီး အကြိမ်များစွာ ပြန်သုံးနိုင်သဖြင့် ကုန်ကျစရိတ် သက်သာသည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "cell"
   },
   {
    "id": "g12-bio-lesson-249",
@@ -10209,7 +10457,8 @@
     "answer": 2,
     "explanationMm": "Gene အစိတ်အပိုင်းများကို ပေါင်းစပ်၍ လုပ်ငန်းအသစ်ရှိသော ဇီဝစနစ်များ တည်ဆောက်ခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   },
   {
    "id": "g12-bio-lesson-250",
@@ -10250,7 +10499,8 @@
     "answer": 3,
     "explanationMm": "မျိုးဗီဇက ဆေးဝါးတုံ့ပြန်မှုကို မည်သို့ လွှမ်းမိုးသည်ကို လေ့လာခြင်း ဖြစ်သည်။"
    },
-   "free": false
+   "free": false,
+   "diagram": "flowchart"
   }
  ]
 }
