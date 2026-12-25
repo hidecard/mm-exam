@@ -6,7 +6,12 @@ on:
       tag:
         description: Release tag
         required: true
-        default: v1.5.0
+        default: v1.5.1
+      include_macos:
+        description: Include macOS build
+        required: false
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -51,6 +56,7 @@ jobs:
           path: mm-exam-${{ inputs.tag }}-windows.zip
 
   build-macos:
+    if: inputs.include_macos
     runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
@@ -73,6 +79,7 @@ jobs:
 
   publish:
     needs: [build-android, build-windows, build-macos]
+    if: always() && needs.build-android.result == 'success' && needs.build-windows.result == 'success' && (inputs.include_macos == false || needs.build-macos.result == 'success')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/download-artifact@v4
@@ -88,9 +95,10 @@ jobs:
             ## Mm Exam ${{ inputs.tag }}
 
             Offline GED + Grade 12 mock exam app with Burmese explanations.
-            No account, no internet needed. Android, Windows, macOS.
+            No account, no internet needed. Android and Windows in this release;
+            macOS asset follows later.
 
-            ### What's new in v1.5.0
+            ### What's new in v1.5.1
             - TI-30XS-style scientific calculator (own design, no TI branding):
               multi-line display, 2nd functions, log/ln, trig + inverses, hyp,
               fractions, data/stat, table f(x), sto/recall, DEG/RAD
@@ -98,7 +106,9 @@ jobs:
             - Extended Response practice (GED RLA): 12 own-written paired-passage
               sets, 45-minute timer, word count, rubric self-check, model outline
               + sample thesis (first 2 sets free, rest Lifetime)
-            - Lesson diagrams: 15 own-drawn diagram types in 928 lessons,
+            - Lesson diagrams: 22 own-drawn diagram types in 3,116 of 3,250
+              lessons (incl. essay structure, sentence tree, paragraph
+              structure, grammar timeline, Venn, flowchart, pie chart),
               light/dark aware, fully offline
             - Part of the AtuThin ecosystem: https://www.atuthin.com/mm-exam/
             - 3,250 in-app lessons: 250 per subject across 13 subjects
