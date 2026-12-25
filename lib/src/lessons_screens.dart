@@ -627,7 +627,14 @@ class _LessonReaderScreenState extends State<LessonReaderScreen> {
             Text(lesson.titleFor(mm), style: theme.textTheme.headlineSmall),
             if (lesson.diagram != null) ...[
               const SizedBox(height: 14),
-              LessonDiagram(type: lesson.diagram!, mm: mm),
+              LessonDiagram(
+                type: lesson.diagram!,
+                mm: mm,
+                labels: lesson.diagramLabels,
+                values: lesson.diagramValues,
+                titleMm: lesson.diagramTitleMm,
+                titleEn: lesson.diagramTitleEn,
+              ),
             ],
             for (final section in lesson.sections) ...[
               if (section.headingFor(mm).isNotEmpty) ...[

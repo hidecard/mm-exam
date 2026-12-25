@@ -117,6 +117,15 @@ class LessonCheck {
   );
 }
 
+String? diagramType(dynamic raw) {
+  if (raw is Map) {
+    final t = raw['type']?.toString().trim() ?? '';
+    return t.isEmpty ? null : t;
+  }
+  final t = raw?.toString().trim() ?? '';
+  return t.isEmpty ? null : t;
+}
+
 class Lesson {
   final String id, chapterId, title, titleMm;
   final int order;
@@ -126,9 +135,15 @@ class Lesson {
   final List<String> keyPoints, keyPointsMm;
   final LessonCheck? check;
 
-  /// Optional own-drawn diagram type (see lesson_diagrams.dart), e.g.
-  /// "triangle". Null/absent = no diagram; unknown types render nothing.
+  /// Optional own-drawn diagram (see lesson_diagrams.dart). JSON is an
+  /// object {type, titleMm, titleEn, labels[], values[]} so each lesson's
+  /// diagram carries its own labels (v1.5.2); a plain string type from
+  /// older packs still parses. Null/absent = no diagram.
   final String? diagram;
+  final List<String> diagramLabels;
+  final List<num> diagramValues;
+  final String? diagramTitleMm;
+  final String? diagramTitleEn;
   const Lesson({
     required this.id,
     this.chapterId = '',
@@ -142,6 +157,10 @@ class Lesson {
     this.keyPointsMm = const [],
     this.check,
     this.diagram,
+    this.diagramLabels = const [],
+    this.diagramValues = const [],
+    this.diagramTitleMm,
+    this.diagramTitleEn,
   });
 
   String titleFor(bool mm) => mm && titleMm.isNotEmpty ? titleMm : title;
@@ -199,8 +218,21 @@ class Lesson {
       check: rawCheck is Map
           ? LessonCheck.fromJson(Map<String, dynamic>.from(rawCheck))
           : null,
-      diagram: (j['diagram']?.toString().trim().isNotEmpty ?? false)
-          ? j['diagram'].toString().trim()
+      diagram: diagramType(j['diagram']),
+      diagramLabels: j['diagram'] is Map
+          ? strings((j['diagram'] as Map)['labels'])
+          : const [],
+      diagramValues: j['diagram'] is Map &&
+              (j['diagram'] as Map)['values'] is List
+          ? ((j['diagram'] as Map)['values'] as List)
+              .whereType<num>()
+              .toList()
+          : const [],
+      diagramTitleMm: j['diagram'] is Map
+          ? (j['diagram'] as Map)['titleMm']?.toString()
+          : null,
+      diagramTitleEn: j['diagram'] is Map
+          ? (j['diagram'] as Map)['titleEn']?.toString()
           : null,
     );
   }
