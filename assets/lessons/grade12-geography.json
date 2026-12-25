@@ -43,7 +43,16 @@
     "answer": 0,
     "explanationMm": "ပထမ ရေစီးနှေးသွားသောအခါ သယ်ဆောင်နိုင်စွမ်း ကျဆင်းသည်။ ထို့ကြောင့် မြစ်ဝတွင် အနည်အများဆုံး ချထားသည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "မြစ်များ — တိုက်စားခြင်း၊ သယ်ဆောင်ခြင်းနှင့် အနည်ချခြင်း",
+    "titleEn": "Rivers: Erosion, Transport and Deposition",
+    "labels": [
+     "Rivers: Erosion, Transport…",
+     "မြစ်တစ်စင်း၏ အပိုင်းသုံးပိုင်း",
+     "တိုက်စားခြင်းနှင့် သယ်ဆောင်ခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-02",
@@ -86,7 +95,14 @@
     "answer": 1,
     "explanationMm": "ပထမ 1 cm သည် 100,000 cm = 1 km ဖြစ်သည်။ ထို့ကြောင့် 3 cm သည် 3 km ဖြစ်သည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "မြေပုံများ — စကေး၊ contour မျဉ်းနှင့် အရပ်မျက်နှာ",
+    "titleEn": "Maps: Scale, Contours and Direction",
+    "labels": [
+     "Maps: Scale, Contours and Dir…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-03",
@@ -129,7 +145,16 @@
     "answer": 2,
     "explanationMm": "ပထမ ချင်းတွင်းမြစ်သည် မြန်မာနိုင်ငံ အနောက်မြောက်ပိုင်းမှ စီးဆင်းလာသည်။ ၎င်းသည် ဧရာဝတီမြစ်ထဲသို့ စီးဝင်သောကြောင့် လက်တက်ကြီး ဖြစ်သည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "မြန်မာနိုင်ငံ၏ မြစ်များနှင့် တောင်တန်းများ",
+    "titleEn": "Myanmar's Rivers and Mountain Ranges",
+    "labels": [
+     "Myanmar's Rivers and Mounta…",
+     "အဓိကမြစ်ကြီးများ",
+     "တောင်တန်းများနှင့် ကုန်းပြင်မြင့်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-04",
@@ -172,7 +197,14 @@
     "answer": 3,
     "explanationMm": "ပထမ မုတ်သုံလေသည် အနောက်ဘက်တောင်တန်းများကို ကျော်ရသည်။ လေဆင်းလာသောအခါ ခြောက်သွေ့လာသောကြောင့် အလယ်ပိုင်းတွင် မိုးနည်းသည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "မြစ်ဝကျွန်းပေါ်နှင့် အလယ်ပိုင်း ခြောက်သွေ့ဒေသ",
+    "titleEn": "The Delta and the Central Dry Zone",
+    "labels": [
+     "The Delta and the Central Dry…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-05",
@@ -215,7 +247,16 @@
     "answer": 0,
     "explanationMm": "ပထမ အနောက်တောင်မုတ်သုံသည် ပင်လယ်မှ စိုစွတ်သောလေကို ယူလာသည်။ ထို့ကြောင့် နှစ်လယ်ပိုင်းတွင် မိုးအများဆုံး ရွာသည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "မုတ်သုံနှင့် မြန်မာနိုင်ငံ၏ ရာသီများ",
+    "titleEn": "The Monsoon and Myanmar's Seasons",
+    "labels": [
+     "The Monsoon and Myanmar's S…",
+     "အနောက်တောင်မုတ်သုံ",
+     "ပူပြင်းသောရာသီနှင့် အေးမြခြောက်သွ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-06",
@@ -258,7 +299,16 @@
     "answer": 1,
     "explanationMm": "ပထမ 1,000 မီတာတွင် အပူချိန် 6.5°C ကျဆင်းသည်။ 28 − 6.5 = 21.5°C ဖြစ်သည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "ရာသီဥတုအချက်အလက် ဖတ်ခြင်းနှင့် အပူချိန်",
+    "titleEn": "Reading Climate Data and Temperature",
+    "labels": [
+     "Reading Climate Data and Te…",
+     "ရာသီဥတုဂရပ်",
+     "အမြင့်နှင့် အပူချိန်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-07",
@@ -301,7 +351,23 @@
     "answer": 2,
     "explanationMm": "ပထမ သိပ်သည်းဆ = 90,000 ÷ 450 ဖြစ်သည်။ အဖြေမှာ 200 ဦး/စတုရန်းကီလိုမီတာ ဖြစ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "လူဦးရေသိပ်သည်းဆနှင့် ပြန့်နှံ့မှု",
+    "titleEn": "Population Density and Distribution",
+    "labels": [
+     "သိပ်သည်းဆ တွက်ချက်ခြင်း",
+     "လူများ စုဝေးနေထိုင်သော နေရာများ",
+     "လူနေကျဲပါးသော နေရာများ",
+     "Population Density and…"
+    ],
+    "values": [
+     68,
+     68,
+     74,
+     69
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-08",
@@ -344,7 +410,23 @@
     "answer": 3,
     "explanationMm": "ပထမ ဆွဲအားသည် လူများကို နေရာသစ်သို့ ဆွဲဆောင်သောအကြောင်းရင်း ဖြစ်သည်။ ဆေးရုံကောင်းနှင့် အလုပ်အကိုင်များသည် မြို့ပြဆွဲအားများ ဖြစ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ရွေ့ပြောင်းနေထိုင်မှု၊ မြို့ပြဖြစ်ထွန်းမှုနှင့် သက်ကြီးရွယ်…",
+    "titleEn": "Migration, Urbanisation and Ageing",
+    "labels": [
+     "တွန်းအားနှင့် ဆွဲအားအကြောင်းရင်းမ…",
+     "မြို့ပြဖြစ်ထွန်းမှု၏ အကျိုးနှင့်…",
+     "သက်ကြီးရွယ်အို အချိုးများလာခြင်း",
+     "Migration, Urbanisation…"
+    ],
+    "values": [
+     72,
+     49,
+     72,
+     72
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-09",
@@ -387,7 +469,17 @@
     "answer": 0,
     "explanationMm": "ပထမ ဒီရေတောအမြစ်များသည် လှိုင်းအားကို လျော့နည်းစေသည်။ ငါးငယ်များလည်း ထိုနေရာတွင် ခိုလှုံကြီးထွားနိုင်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "တောများ၊ ဒီရေတောများနှင့် မြေဆီလွှာ",
+    "titleEn": "Forests, Mangroves and Soil",
+    "labels": [
+     "တောများ၏ အကျိုးကျေးဇူး",
+     "ဒီရေတောများ",
+     "မြေဆီလွှာ ထိန်းသိမ်းခြင်း",
+     "တောက မြေဆီလွှာကို ထိန်းပေးသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-10",
@@ -430,7 +522,17 @@
     "answer": 1,
     "explanationMm": "ပထမ ပိုက်ကွက်ကြီးလျှင် ငါးငယ်များ လွတ်မြောက်နိုင်သည်။ ၎င်းတို့ ကြီးထွားပြီး သားပေါက်နိုင်သောကြောင့် ငါးအရေအတွက် တည်တံ့သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရေ၊ စွမ်းအင်နှင့် ရေရှည်တည်တံ့သော အသုံးပြုမှု",
+    "titleEn": "Water, Energy and Sustainable Use",
+    "labels": [
+     "ရေကို ချွေတာသုံးစွဲခြင်း",
+     "ပြန်လည်ပြည့်ဖြိုးမြဲစွမ်းအင်",
+     "ငါးလုပ်ငန်း ရေရှည်တည်တံ့စေခြင်း",
+     "ရေချွေတာခြင်းက ခြောက်သွေ့ရာသီအတွက် အရေး…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-11",
@@ -467,7 +569,17 @@
     "answer": 0,
     "explanationMm": "Outer core သည် အရည်သတ္တုဖြစ်သည်။ Inner core မှာမူ ဖိအားများလွန်းသောကြောင့် အစိုင်အခဲဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကမ္ဘာမြေအတွင်းပိုင်း အလွှာများ",
+    "titleEn": "Earth's Interior Layers",
+    "labels": [
+     "အလွှာလေးလွှာ",
+     "အရေးပါမှု",
+     "Crust သည် အပါးဆုံးအလွှာဖြစ်သည်",
+     "Outer core သည် အရည်ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-12",
@@ -504,7 +616,17 @@
     "answer": 1,
     "explanationMm": "Plate နှစ်ခု ခွာထွက်သောအခါ mantle မှ ပစ္စည်းတက်လာပြီး အေးခဲကာ မြေခွံအသစ် ဖြစ်ပေါ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကျောက်ချပ်များ ရွေ့လျားခြင်း",
+    "titleEn": "Plate Tectonics",
+    "labels": [
+     "ကျောက်ချပ်နယ်နိမိတ်များ",
+     "သက်သေများ",
+     "Plate များ အမြဲရွေ့နေသည်",
+     "ခွာထွက်ရာတွင် မြေခွံအသစ် ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-13",
@@ -541,7 +663,17 @@
     "answer": 2,
     "explanationMm": "Epicentre သည် မြေအောက် focus ၏ တည့်တည့်အထက် မြေမျက်နှာပြင်နေရာ ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ငလျင်များ ဖြစ်ပေါ်ပုံနှင့် အန္တရာယ်",
+    "titleEn": "Earthquakes and Hazard",
+    "labels": [
+     "စွမ်းအင် ထုတ်လွှတ်ခြင်း",
+     "အန္တရာယ် လျှော့ချခြင်း",
+     "Focus သည် မြေအောက်စတင်နေရာဖြစ်သည်",
+     "Magnitude က စွမ်းအင်ကို တိုင်းသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-14",
@@ -578,7 +710,17 @@
     "answer": 3,
     "explanationMm": "မီးတောင်မှ ထွက်သော ပစ္စည်းများ ဆွေးမြေ့သောအခါ သတ္တုဓာတ်ကြွယ်ဝသော မြေဆီလွှာ ဖြစ်လာသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မီးတောင်များ၏ အကျိုးနှင့် အန္တရာယ်",
+    "titleEn": "Volcanoes: Benefits and Risks",
+    "labels": [
+     "ပေါက်ကွဲပုံ",
+     "လူများ နေထိုင်ရခြင်း",
+     "Magma မြေပေါ်ရောက်လျှင် lava ဖြစ်သည်",
+     "ပြာနှင့် lahar သည် အန္တရာယ်ကြီးသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-15",
@@ -615,7 +757,17 @@
     "answer": 0,
     "explanationMm": "အပူနှင့် ရေများသောအခါ ဓာတုတုံ့ပြန်မှုများ ပိုမြန်လာသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကျောက်များ ဆွေးမြေ့ခြင်း Weathering",
+    "titleEn": "Weathering of Rocks",
+    "labels": [
+     "အမျိုးအစားများ",
+     "အရှိန်ကို ထိခိုက်သောအချက်များ",
+     "Weathering သည် နေရာတွင်ပင် ကွဲအက်ဆွေးမြ…",
+     "ပူစိုရာသီတွင် chemical weathering မြန်သ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-16",
@@ -652,7 +804,20 @@
     "answer": 1,
     "explanationMm": "ရေစိမ့်ဝင်သောအခါ မြေအလေးချိန် တိုးလာပြီး အမှုန်များကြား ပွတ်တိုက်မှု လျော့နည်းသွားသည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "တောင်စောင်းပြိုကျခြင်း Mass Movement",
+    "titleEn": "Mass Movement on Slopes",
+    "labels": [
+     "x",
+     "y",
+     "y = mx + c",
+     "slope m"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-17",
@@ -689,7 +854,17 @@
     "answer": 2,
     "explanationMm": "အပူနှင့် ဖိအားကြောင့် ပြောင်းလဲသော ကျောက်ကို metamorphic rock ဟု ခေါ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကျောက်သံသရာ Rock Cycle",
+    "titleEn": "The Rock Cycle",
+    "labels": [
+     "ကျောက်သုံးမျိုး",
+     "သံသရာ ဆက်လက်လည်ပတ်ပုံ",
+     "Igneous သည် အေးခဲရာမှ ဖြစ်သည်",
+     "Sedimentary သည် အနည်ဖိသိပ်ရာမှ ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-18",
@@ -726,7 +901,17 @@
     "answer": 3,
     "explanationMm": "Humus သည် ဆွေးမြေ့နေသော အပင်ပစ္စည်းဖြစ်ပြီး အာဟာရနှင့် ရေထိန်းနိုင်စွမ်းကို တိုးစေသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မြေဆီလွှာ ဖြစ်ပေါ်ပုံနှင့် အလွှာများ",
+    "titleEn": "Soil Formation and Horizons",
+    "labels": [
+     "ဖြစ်ပေါ်ပုံ",
+     "အလွှာများ",
+     "Humus က မြေကို ဩဇာကောင်းစေသည်",
+     "မိခင်ကျောက်က မြေသတ္တုကို လွှမ်းမိုးသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-19",
@@ -763,7 +948,17 @@
     "answer": 0,
     "explanationMm": "တိမ်နှင့် မိုးဖြစ်စဉ်အများစုသည် မြေမျက်နှာပြင်အနီးရှိ troposphere တွင် ဖြစ်ပေါ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လေထုအလွှာများနှင့် ရာသီဥတု",
+    "titleEn": "Layers of the Atmosphere",
+    "labels": [
+     "Troposphere",
+     "Stratosphere နှင့် ozone",
+     "ရာသီဥတုသည် troposphere တွင် ဖြစ်သည်",
+     "အမြင့်တက်လျှင် အပူချိန် ကျတတ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-20",
@@ -800,7 +995,17 @@
     "answer": 1,
     "explanationMm": "Isobar နီးကပ်ခြင်းသည် ဖိအားကွာခြားမှု ကြီးမားကြောင်း ပြပြီး လေပြင်းတိုက်စေသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လေဖိအားနှင့် လေတိုက်ခြင်း",
+    "titleEn": "Air Pressure and Wind",
+    "labels": [
+     "ဖိအားကွာခြားမှု",
+     "အပူနှင့် ဖိအား",
+     "လေသည် ဖိအားများရာမှ နည်းရာသို့ တိုက်သည်",
+     "Isobar နီးလျှင် လေပြင်းသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-21",
@@ -837,7 +1042,17 @@
     "answer": 2,
     "explanationMm": "ဆင်းသက်သောလေ ပူလာပြီး တိမ်ဖြစ်ရန် ခက်သောကြောင့် မိုးနည်းသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကမ္ဘာ့လေစီးကြောင်း စနစ်",
+    "titleEn": "Global Atmospheric Circulation",
+    "labels": [
+     "Hadley cell",
+     "လေအမည်များ",
+     "အီကွေတာတွင် လေတက်ပြီး မိုးများသည်",
+     "ဆင်းသက်သောလေက သဲကန္တာရ ဖြစ်စေနိုင်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-22",
@@ -874,7 +1089,17 @@
     "answer": 3,
     "explanationMm": "ပူသောရေစီးကြောင်းသည် လေကို ပူနွေးစေပြီး အနောက်မြောက်ဥရောပ ရာသီဥတုကို ပိုနွေးစေသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ပင်လယ်ရေစီးကြောင်းများနှင့် ရာသီဥတု",
+    "titleEn": "Ocean Currents and Climate",
+    "labels": [
+     "ပူနှင့်အေး ရေစီးကြောင်း",
+     "ငါးလုပ်ငန်းနှင့် El Niño",
+     "ပူရေစီးကြောင်းက ကမ်းရိုးတန်းကို ပူစေနို…",
+     "အေးရေစီးကြောင်းက မြူဖြစ်စေနိုင်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-23",
@@ -911,7 +1136,16 @@
     "answer": 0,
     "explanationMm": "စိုစွတ်သောလေ တောင်တစ်ဖက်တွင် မိုးရွာပြီးနောက် အခြားဖက်သို့ ဆင်းသောအခါ ခြောက်သွေ့လာသည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "မိုးရွာသွန်းမှု အမျိုးအစားများ",
+    "titleEn": "Types of Rainfall",
+    "labels": [
+     "Types of Rainfall",
+     "Convectional နှင့် orographic",
+     "Frontal rain"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-24",
@@ -948,7 +1182,17 @@
     "answer": 1,
     "explanationMm": "Mediterranean ရာသီဥတု၏ ထူးခြားချက်မှာ နွေခြောက်သွေ့ပြီး ဆောင်းတွင် မိုးရွာခြင်း ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကမ္ဘာ့ရာသီဥတု အမျိုးအစားများ",
+    "titleEn": "World Climate Types",
+    "labels": [
+     "အပူပိုင်းနှင့် သဲကန္တာရ",
+     "အပူချိန်သင့်နှင့် ဝင်ရိုးစွန်း",
+     "အီကွေတာသည် ပူနွေးစိုစွတ်သည်",
+     "သဲကန္တာရတွင် မိုးနည်းသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-25",
@@ -985,7 +1229,17 @@
     "answer": 2,
     "explanationMm": "ပင်လယ်ရေမျက်နှာပြင် မြင့်တက်ပြီး မြေနိမ့်ဒေသကို ရေလွှမ်းခြင်းသည် အသက်အန္တရာယ် အကြီးမားဆုံး ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အပူပိုင်းဆိုင်ကလုန်း ဖြစ်ပေါ်ပုံ",
+    "titleEn": "Tropical Cyclones",
+    "labels": [
+     "လိုအပ်သောအခြေအနေ",
+     "အန္တရာယ်များ",
+     "ပူသောပင်လယ်ရေက စွမ်းအင်ပေးသည်",
+     "Eye တွင် လေငြိမ်တတ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-26",
@@ -1022,7 +1276,17 @@
     "answer": 3,
     "explanationMm": "ကျောက်မီးသွေး၊ ရေနံနှင့် ဓာတ်ငွေ့ လောင်ကျွမ်းမှုသည် CO2 ထုတ်လွှတ်မှု၏ အကြီးမားဆုံး အရင်းအမြစ် ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရာသီဥတုပြောင်းလဲခြင်း၏ အကြောင်းရင်းများ",
+    "titleEn": "Causes of Climate Change",
+    "labels": [
+     "ဖန်လုံအိမ်ဓာတ်ငွေ့",
+     "သဘာဝအကြောင်းရင်း",
+     "ဖန်လုံအိမ်ဓာတ်ငွေ့က အပူထိန်းသည်",
+     "လောင်စာလောင်ကျွမ်းမှုက CO2 တိုးစေသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-27",
@@ -1059,7 +1323,17 @@
     "answer": 0,
     "explanationMm": "Anticline သည် ကျောက်အလွှာများ အပေါ်သို့ ကွေးတက်နေသော ခေါက်ပုံစံ ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ခေါက်တောင်တန်းများ ဖြစ်ပေါ်ပုံ",
+    "titleEn": "Fold Mountains",
+    "labels": [
+     "ဖိအားကြောင့် ခေါက်ခြင်း",
+     "တောင်တန်းနှင့် လူသား",
+     "တိုက်မိမှုက ကျောက်လွှာကို ခေါက်စေသည်",
+     "Anticline သည် အပေါ်ကွေးဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-28",
@@ -1096,7 +1370,17 @@
     "answer": 1,
     "explanationMm": "ဆွဲအားကြောင့် crust ကွဲပြီး အလယ်အပိုင်း ကျဆင်းသောအခါ rift valley ဖြစ်ပေါ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Fault နှင့် Rift Valley",
+    "titleEn": "Faults and Rift Valleys",
+    "labels": [
+     "ကျောက်လွှာ ပြတ်ရွေ့ခြင်း",
+     "အရေးပါမှု",
+     "ဆွဲအားက crust ကို ကွဲစေနိုင်သည်",
+     "အလယ်ပိုင်းကျဆင်းလျှင် rift valley ဖြစ်သ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-29",
@@ -1133,7 +1417,17 @@
     "answer": 2,
     "explanationMm": "Plateau သည် ပတ်ဝန်းကျင်ထက် မြင့်သော်လည်း အပေါ်မျက်နှာပြင် အတော်အတန် ညီညာသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကုန်းပြင်မြင့်နှင့် လွင်ပြင်",
+    "titleEn": "Plateaus and Plains",
+    "labels": [
+     "ကွာခြားချက်",
+     "ဖြစ်ပေါ်ပုံ",
+     "Plateau သည် မြင့်ပြီး ညီညာသည်",
+     "Plain သည် နိမ့်ပြီး ညီညာသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-30",
@@ -1170,7 +1464,17 @@
     "answer": 3,
     "explanationMm": "အောက်ရှိ ပျော့သောကျောက် တိုက်စားခံရပြီး မာသောအပေါ်အလွှာ ပြိုကျသောကြောင့် ရေတံခွန် ဆုတ်ခွာသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ချိုင့်ဝှမ်းနှင့် ရေတံခွန်",
+    "titleEn": "Valleys and Waterfalls",
+    "labels": [
+     "V ပုံချိုင့်ဝှမ်း",
+     "ရေတံခွန် ဆုတ်ခွာခြင်း",
+     "မြစ်တိုက်စားမှုက V ချိုင့်ဝှမ်း ဖြစ်စေသ…",
+     "မာကျောက်အပေါ်တွင် ရေတံခွန် ဖြစ်နိုင်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-31",
@@ -1207,7 +1511,17 @@
     "answer": 0,
     "explanationMm": "အတွင်းဘက်တွင် ရေစီးနှေးသောကြောင့် သယ်ဆောင်လာသော အနည်များ ချထားသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မြစ်ကွေ့နှင့် ရေလွှမ်းလွင်ပြင်",
+    "titleEn": "Meanders and Floodplains",
+    "labels": [
+     "မြစ်ကွေ့ ဖြစ်ပေါ်ပုံ",
+     "ရေလွှမ်းလွင်ပြင်",
+     "အပြင်ကမ်းတွင် တိုက်စားမှုများသည်",
+     "အတွင်းကမ်းတွင် အနည်ချသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-32",
@@ -1244,7 +1558,17 @@
     "answer": 1,
     "explanationMm": "လှိုင်းများ စောင်းဝင်လာခြင်းကြောင့် သဲသည် ကမ်းရိုးတန်းတစ်လျှောက် ရွေ့လျားသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကမ်းရိုးတန်း တိုက်စားမှုနှင့် သဲသောင်များ",
+    "titleEn": "Coasts: Cliffs and Beaches",
+    "labels": [
+     "လှိုင်းတိုက်စားမှု",
+     "သဲသောင် ဖြစ်ပေါ်ပုံ",
+     "လှိုင်းက cliff ကို တိုက်စားသည်",
+     "Cliff ဆုတ်ခွာလျှင် platform ကျန်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-33",
@@ -1281,7 +1605,17 @@
     "answer": 2,
     "explanationMm": "Stalactite သည် ဂူအမိုးမှ အောက်သို့ တွဲလောင်းကျနေသော သတ္တုစုပုံမှု ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ထုံးကျောက်ဒေသနှင့် ဂူများ",
+    "titleEn": "Karst Limestone Landscapes",
+    "labels": [
+     "ပျော်ဝင်ခြင်း",
+     "Stalactite နှင့် stalagmite",
+     "အက်ဆစ်ရေက ထုံးကျောက်ကို ပျော်စေသည်",
+     "ဂူသည် အက်ကြောင်းတစ်လျှောက် ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-34",
@@ -1318,7 +1652,17 @@
     "answer": 3,
     "explanationMm": "ရွေ့လျားသော ရေခဲထုကြီးသည် ချိုင့်ဝှမ်းဘေးနှင့် ကြမ်းပြင်ကို တိုက်စားပြီး U ပုံဖြစ်စေသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သဲကန္တာရနှင့် ရေခဲမြစ် မြေပုံသဏ္ဍာန်",
+    "titleEn": "Desert and Glacial Landforms",
+    "labels": [
+     "သဲခုံ",
+     "ရေခဲမြစ် တိုက်စားမှု",
+     "လေက သဲခုံ ဖြစ်စေသည်",
+     "သဲခုံ လေကွယ်ဘက် မတ်စောက်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-35",
@@ -1355,7 +1699,16 @@
     "answer": 0,
     "explanationMm": "အပင်အရွက်များမှ ရေငွေ့ ထွက်ခြင်းကို transpiration ဟု ခေါ်သည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "ရေသံသရာ အသေးစိတ်",
+    "titleEn": "The Water Cycle in Detail",
+    "labels": [
+     "The Water Cycle in Detail",
+     "အငွေ့ပျံခြင်းနှင့် တိမ်ဖြစ်ခြင်း",
+     "မိုးနှင့် စိမ့်ဝင်မှု"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-36",
@@ -1392,7 +1745,16 @@
     "answer": 1,
     "explanationMm": "ရေခွဲမျဉ်းသည် မိုးရေကို မြစ်ဝှမ်းနှစ်ခုသို့ ခွဲခြားစီးဆင်းစေသော မြင့်သောမြေ ဖြစ်သည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "မြစ်ဝှမ်းနှင့် ရေခွဲမျဉ်း",
+    "titleEn": "Drainage Basins and Watersheds",
+    "labels": [
+     "Drainage Basins and Watersh…",
+     "မြစ်ဝှမ်း",
+     "စီမံခန့်ခွဲမှု"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-37",
@@ -1429,7 +1791,16 @@
     "answer": 2,
     "explanationMm": "Lag time တိုလျှင် မိုးရွာပြီး မကြာမီ မြစ်ရေအမြင့်ဆုံး ရောက်လာသည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "Hydrograph ဖတ်ခြင်း",
+    "titleEn": "Reading a Hydrograph",
+    "labels": [
+     "Reading a Hydrograph",
+     "အစိတ်အပိုင်းများ",
+     "ရေကြီးအန္တရာယ် ခန့်မှန်းခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-38",
@@ -1466,7 +1837,17 @@
     "answer": 3,
     "explanationMm": "ရေလွှမ်းလွင်ပြင်တွင် အိမ်နှင့် စက်ရုံများ မဆောက်ခြင်းသည် ထိခိုက်မှုကို တိုက်ရိုက် လျော့ချသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရေကြီးခြင်း၏ အကြောင်းရင်းနှင့် ကာကွယ်မှု",
+    "titleEn": "Flood Causes and Protection",
+    "labels": [
+     "အကြောင်းရင်းများ",
+     "ကာကွယ်နည်းများ",
+     "မိုးနှင့် မြေအသုံးချမှုက ရေကြီးမှု ဆုံး…",
+     "တာတမံတစ်ခုတည်း မလုံလောက်နိုင်ပါ"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-39",
@@ -1503,7 +1884,16 @@
     "answer": 0,
     "explanationMm": "မြေအောက်ရေ အလွန်ထုတ်သောအခါ ပင်လယ်ရေငန်သည် aquifer ထဲသို့ စိမ့်ဝင်လာနိုင်သည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "မြေအောက်ရေနှင့် ရေတွင်းများ",
+    "titleEn": "Groundwater and Wells",
+    "labels": [
+     "Groundwater and Wells",
+     "Aquifer",
+     "အလွန်အကျွံ ထုတ်ယူခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-40",
@@ -1540,7 +1930,16 @@
     "answer": 1,
     "explanationMm": "စိမ့်မြေသည် ရေကို ခဏသိုလှောင်ထားပြီး ဖြည်းဖြည်းထုတ်သောကြောင့် ရေအမြင့်ကို လျော့ချသည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "ကန်၊ စိမ့်မြေနှင့် ရေထိန်းသိမ်းမှု",
+    "titleEn": "Lakes and Wetlands",
+    "labels": [
+     "Lakes and Wetlands",
+     "စိမ့်မြေ၏ အခန်းကဏ္ဍ",
+     "ခြိမ်းခြောက်မှုများ"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-41",
@@ -1577,7 +1976,16 @@
     "answer": 2,
     "explanationMm": "မြစ်သယ်လာသော အနည်များ ရေလှောင်ကန်တွင် စုပုံပြီး ရေသိုလှောင်နိုင်စွမ်း လျော့နည်းလာသည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "ဆည်များ၏ အကျိုးနှင့် ဆိုးကျိုး",
+    "titleEn": "Dams: Benefits and Costs",
+    "labels": [
+     "Dams: Benefits and Costs",
+     "အကျိုးကျေးဇူး",
+     "ဆိုးကျိုးများ"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-42",
@@ -1614,7 +2022,17 @@
     "answer": 3,
     "explanationMm": "အစိမ်းရောင်အပင်များသည် နေအလင်းဖြင့် အစာထုတ်သောကြောင့် producer ဖြစ်သည်။"
    },
-   "diagram": "food-chain"
+   "diagram": {
+    "type": "food-chain",
+    "titleMm": "ဂေဟစနစ် အစိတ်အပိုင်းများ",
+    "titleEn": "Components of an Ecosystem",
+    "labels": [
+     "သက်ရှိနှင့် သက်မဲ့",
+     "အပြန်အလှန် မှီခိုမှု",
+     "sun",
+     "plant"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-43",
@@ -1651,7 +2069,17 @@
     "answer": 0,
     "explanationMm": "အဆင့်တိုင်းတွင် စွမ်းအင် အများစု ဆုံးရှုံးသောကြောင့် အပေါ်ဆုံးအသားစားသတ္တဝါများကို ထောက်ပံ့နိုင်သော စွမ်းအင် နည်းသည်။"
    },
-   "diagram": "food-chain"
+   "diagram": {
+    "type": "food-chain",
+    "titleMm": "အစာကွင်းဆက်နှင့် အစာကွန်ရက်",
+    "titleEn": "Food Chains and Food Webs",
+    "labels": [
+     "စွမ်းအင် စီးဆင်းမှု",
+     "Food web",
+     "sun",
+     "plant"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-44",
@@ -1688,7 +2116,17 @@
     "answer": 1,
     "explanationMm": "သစ်ပင်နှင့် မြေဆီလွှာထဲတွင် ကာဗွန်များစွာ သိုလှောင်ထားသောကြောင့် ရာသီဥတုအတွက် အရေးကြီးသည်။"
    },
-   "diagram": "food-chain"
+   "diagram": {
+    "type": "food-chain",
+    "titleMm": "အပူပိုင်းမိုးသစ်တောများ",
+    "titleEn": "Tropical Rainforests",
+    "labels": [
+     "ရာသီဥတုနှင့် အလွှာများ",
+     "မျိုးစုံကွဲပြားမှုနှင့် ခြိမ်းခြေ…",
+     "sun",
+     "plant"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-45",
@@ -1725,7 +2163,17 @@
     "answer": 2,
     "explanationMm": "မြေပေါ်ပိုင်း ခြောက်သွားသော်လည်း အမြစ်များ အသက်ရှင်နေပြီး မိုးရွာသောအခါ ပြန်ပေါက်သည်။"
    },
-   "diagram": "food-chain"
+   "diagram": {
+    "type": "food-chain",
+    "titleMm": "မြက်ခင်းပြင်နှင့် Savanna",
+    "titleEn": "Grasslands and Savanna",
+    "labels": [
+     "ရာသီအလိုက် မိုး",
+     "မီးနှင့် စားကျက်",
+     "sun",
+     "plant"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-46",
@@ -1762,7 +2210,17 @@
     "answer": 3,
     "explanationMm": "ဆူးများသည် အရွက်အစား ဖြစ်ပေါ်လာပြီး ရေဆုံးရှုံးမှုကို လျော့ချကာ တိရစ္ဆာန်များကို ကာကွယ်သည်။"
    },
-   "diagram": "food-chain"
+   "diagram": {
+    "type": "food-chain",
+    "titleMm": "သဲကန္တာရ ဂေဟစနစ်",
+    "titleEn": "Desert Ecosystems",
+    "labels": [
+     "ရေရှားပါးမှု",
+     "တိရစ္ဆာန် လိုက်လျောညီထွေမှု",
+     "sun",
+     "plant"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-47",
@@ -1799,7 +2257,17 @@
     "answer": 0,
     "explanationMm": "အမြင့်တက်လေလေ လေဖိအားနှင့် အပူချိန် ကျဆင်းလေလေ ဖြစ်သည်။"
    },
-   "diagram": "food-chain"
+   "diagram": {
+    "type": "food-chain",
+    "titleMm": "တောင်ပေါ် ဂေဟစနစ်",
+    "titleEn": "Mountain Ecosystems",
+    "labels": [
+     "အမြင့်နှင့် အပူချိန်",
+     "ထိခိုက်လွယ်မှု",
+     "sun",
+     "plant"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-48",
@@ -1836,7 +2304,17 @@
     "answer": 1,
     "explanationMm": "ပင်လယ်ရေအပူချိန် မြင့်လွန်းသောအခါ သန္တာသည် အတွင်းရှိ ရေညှိကို ဆုံးရှုံးပြီး အဖြူရောင် ဖြစ်လာသည်။"
    },
-   "diagram": "food-chain"
+   "diagram": {
+    "type": "food-chain",
+    "titleMm": "သန္တာကျောက်တန်းများ",
+    "titleEn": "Coral Reef Ecosystems",
+    "labels": [
+     "ဖြစ်ပေါ်ပုံ",
+     "ခြိမ်းခြောက်မှုများ",
+     "sun",
+     "plant"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-49",
@@ -1873,7 +2351,23 @@
     "answer": 2,
     "explanationMm": "မွေးဖွားမှုသည် သေဆုံးမှုထက် များသောအခါ သဘာဝတိုးပွားမှု ဖြစ်ပေါ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "လူဦးရေတိုးပွားမှု တိုင်းတာခြင်း",
+    "titleEn": "Measuring Population Growth",
+    "labels": [
+     "မွေးနှုန်းနှင့် သေနှုန်း",
+     "အဆင့်နှစ်ဆကာလ",
+     "Measuring Population Gr…",
+     "A"
+    ],
+    "values": [
+     41,
+     56,
+     53,
+     63
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-50",
@@ -1910,7 +2404,23 @@
     "answer": 3,
     "explanationMm": "အောက်ခြေသည် အငယ်ဆုံးအသက်အုပ်စုကို ပြသောကြောင့် ကျယ်နေလျှင် ကလေးများကြောင်း သိနိုင်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "လူဦးရေအသက်အရွယ် ဖွဲ့စည်းပုံ",
+    "titleEn": "Population Pyramids",
+    "labels": [
+     "ပိရမစ်ဖတ်ခြင်း",
+     "စီမံကိန်းအတွက် အသုံးဝင်မှု",
+     "Population Pyramids",
+     "A"
+    ],
+    "values": [
+     41,
+     82,
+     35,
+     91
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-51",
@@ -1947,7 +2457,23 @@
     "answer": 0,
     "explanationMm": "သေနှုန်း ကျဆင်းသော်လည်း မွေးနှုန်း မြင့်နေသေးသောအခါ လူဦးရေ မြန်မြန်တိုးပွားသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "လူဦးရေ ပြောင်းလဲမှု အဆင့်များ",
+    "titleEn": "Demographic Transition",
+    "labels": [
+     "အဆင့်များ",
+     "နောက်ဆုံးအဆင့်",
+     "Demographic Transition",
+     "A"
+    ],
+    "values": [
+     72,
+     86,
+     79,
+     79
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-52",
@@ -1984,7 +2510,23 @@
     "answer": 1,
     "explanationMm": "အလုပ်လုပ်နိုင်သူနှင့် နှိုင်းယှဉ်လျှင် ကလေးနှင့် သက်ကြီးရွယ်အို များနေခြင်းကို ဆိုလိုသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မှီခိုမှုအချိုးနှင့် အလုပ်သမားအင်အား",
+    "titleEn": "Dependency Ratio and Workforce",
+    "labels": [
+     "အဓိပ္ပာယ်",
+     "စီးပွားရေး သက်ရောက်မှု",
+     "Dependency Ratio and Wo…",
+     "A"
+    ],
+    "values": [
+     37,
+     86,
+     30,
+     67
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-53",
@@ -2021,7 +2563,23 @@
     "answer": 2,
     "explanationMm": "လူတစ်ဦးချင်း သုံးစွဲသော စွမ်းအင်နှင့် ပစ္စည်းပမာဏသည်လည်း ပတ်ဝန်းကျင်ဖိအားကို ဆုံးဖြတ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "လူဦးရေနှင့် အရင်းအမြစ် ဖိအား",
+    "titleEn": "Population and Resource Pressure",
+    "labels": [
+     "သယ်ဆောင်နိုင်စွမ်း",
+     "စားသုံးမှုပုံစံ",
+     "Population and Resource…",
+     "A"
+    ],
+    "values": [
+     43,
+     71,
+     52,
+     87
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-54",
@@ -2058,7 +2616,23 @@
     "answer": 3,
     "explanationMm": "မိန်းကလေးပညာရေးနှင့် မိသားစုစီမံကိန်းဝန်ဆောင်မှုတို့သည် လူများကို မိသားစုအရွယ်အစား ရွေးချယ်နိုင်စေသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "လူဦးရေဆိုင်ရာ မူဝါဒများ",
+    "titleEn": "Population Policies",
+    "labels": [
+     "မွေးနှုန်း လျှော့ချရေး",
+     "လူဦးရေ ကျဆင်းသောနိုင်ငံများ",
+     "Population Policies",
+     "A"
+    ],
+    "values": [
+     39,
+     87,
+     35,
+     55
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-55",
@@ -2095,7 +2669,23 @@
     "answer": 0,
     "explanationMm": "လူဦးရေနှင့် အိမ်ရာအချက်အလက်များသည် ကျောင်း၊ ဆေးရုံနှင့် လမ်းစီမံကိန်းများအတွက် လိုအပ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "သန်းခေါင်စာရင်းနှင့် လူဦးရေအချက်အလက်",
+    "titleEn": "Census and Population Data",
+    "labels": [
+     "သန်းခေါင်စာရင်း ကောက်ယူခြင်း",
+     "အချက်အလက် အရည်အသွေး",
+     "Census and Population D…",
+     "A"
+    ],
+    "values": [
+     42,
+     56,
+     45,
+     92
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-56",
@@ -2132,7 +2722,14 @@
     "answer": 1,
     "explanationMm": "အိမ်များသည် လမ်း သို့မဟုတ် မြစ်တစ်လျှောက် တန်းစီတည်ဆောက်ထားခြင်း ဖြစ်သည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "ကျေးလက်အခြေချမှု ပုံစံများ",
+    "titleEn": "Rural Settlement Patterns",
+    "labels": [
+     "Rural Settlement Patterns"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-57",
@@ -2169,7 +2766,17 @@
     "answer": 2,
     "explanationMm": "မြို့လယ်သည် ရောက်ရှိရန်လွယ်ပြီး စီးပွားရေးလုပ်ငန်းများ ပြိုင်ဆိုင်သောကြောင့် မြေဈေး မြင့်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မြို့ပြမြေအသုံးချမှု ပုံစံ",
+    "titleEn": "Urban Land-Use Patterns",
+    "labels": [
+     "မြို့လယ်နှင့် အပြင်ဘက်",
+     "စက်ရုံနှင့် အိမ်ရာ",
+     "CBD တွင် မြေဈေး မြင့်သည်",
+     "မြို့ပြင်တွင် အိမ်ရာကျယ်နိုင်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-58",
@@ -2206,7 +2813,17 @@
     "answer": 3,
     "explanationMm": "တရားဝင်အိမ်ရာ မလုံလောက်ပြီး ဈေးကြီးသောအခါ လူများသည် ကိုယ်တိုင်အိမ်ဆောက်နေထိုင်ရသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မြို့ပြအိမ်ရာနှင့် ကျူးကျော်ရပ်ကွက်များ",
+    "titleEn": "Urban Housing and Informal Settlements",
+    "labels": [
+     "ဖြစ်ပေါ်ရခြင်း",
+     "ဖြေရှင်းနည်းများ",
+     "အိမ်ရာဈေးကြီးမှုက ကျူးကျော်မှု ဖြစ်စေနိ…",
+     "ဝန်ဆောင်မှုနည်းခြင်းက ကျန်းမာရေး ထိခိုက…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-59",
@@ -2243,7 +2860,17 @@
     "answer": 0,
     "explanationMm": "သီးသန့်လမ်းကြောင်းကြောင့် ဘတ်စ်ကားများ မြန်ဆန်ပြီး လူအများအပြား သယ်ဆောင်နိုင်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မြို့ပြသယ်ယူပို့ဆောင်ရေးနှင့် ယာဉ်ကြောပိတ်ဆို့မှု",
+    "titleEn": "Urban Transport and Congestion",
+    "labels": [
+     "ပိတ်ဆို့မှု အကြောင်းရင်း",
+     "ဖြေရှင်းနည်းများ",
+     "ကားများလျှင် ပိတ်ဆို့မှု တိုးသည်",
+     "အများပြည်သူပို့ဆောင်ရေးက လျော့ချနိုင်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-60",
@@ -2280,7 +2907,17 @@
     "answer": 1,
     "explanationMm": "မြို့၏ ဆိုင်၊ ဆေးရုံနှင့် ကျောင်းများကို အသုံးပြုသော ပတ်ဝန်းကျင်ဧရိယာကို ဆိုလိုသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မြို့ကြီးများ၏ ဝန်ဆောင်မှုနှင့် အဆင့်အတန်း",
+    "titleEn": "Urban Services and Hierarchy",
+    "labels": [
+     "ဝန်ဆောင်မှုအဆင့်",
+     "Sphere of influence",
+     "မြို့ကြီးတွင် အထူးဝန်ဆောင်မှု များသည်",
+     "ရွာတွင် အခြေခံဝန်ဆောင်မှု ရှိသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-61",
@@ -2317,7 +2954,17 @@
     "answer": 2,
     "explanationMm": "ရွေ့ပြောင်းအလုပ်လုပ်သူများ မိသားစုထံသို့ ပြန်ပို့သော ငွေကို remittance ဟု ခေါ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကျေးလက်နှင့် မြို့ပြ ဆက်နွယ်မှု",
+    "titleEn": "Rural-Urban Linkages",
+    "labels": [
+     "အပြန်အလှန် မှီခိုမှု",
+     "ငွေလွှဲမှုနှင့် ရွေ့ပြောင်းမှု",
+     "ကျေးလက်က အစားအစာ ပေးသည်",
+     "မြို့က ဈေးကွက်နှင့် ဝန်ဆောင်မှု ပေးသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-62",
@@ -2354,7 +3001,17 @@
     "answer": 3,
     "explanationMm": "အများပြည်သူသယ်ယူပို့ဆောင်ရေးနှင့် စိမ်းလန်းသောနေရာများသည် ညစ်ညမ်းမှုနှင့် အပူကို လျော့ချသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရေရှည်တည်တံ့သော မြို့များ",
+    "titleEn": "Sustainable Cities",
+    "labels": [
+     "စိမ်းလန်းသောစီမံကိန်း",
+     "အမှိုက်နှင့် ရေ",
+     "သယ်ယူပို့ဆောင်ရေးကောင်းလျှင် ညစ်ညမ်းမှု…",
+     "သစ်ပင်က မြို့အပူ လျော့စေသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-63",
@@ -2391,7 +3048,17 @@
     "answer": 0,
     "explanationMm": "မြစ်နှင့် ပင်လယ်ဆက်သွယ်မှုကောင်းသော ဆိပ်ကမ်းတည်နေရာသည် ကုန်သွယ်မှုနှင့် အလုပ်အကိုင်ကို ဆွဲဆောင်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရန်ကုန်မြို့ ကြီးထွားမှု",
+    "titleEn": "Growth of Yangon",
+    "labels": [
+     "ဆိပ်ကမ်းမြို့မှ မြို့ကြီးသို့",
+     "စိန်ခေါ်မှုများ",
+     "ဆိပ်ကမ်းက ကြီးထွားမှု အားပေးသည်",
+     "စက်မှုဇုန်က အလုပ်ပေးသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-64",
@@ -2428,7 +3095,17 @@
     "answer": 1,
     "explanationMm": "Subsistence farming တွင် ထုတ်လုပ်မှုအများစုကို မိသားစုကိုယ်တိုင် စားသုံးသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "စိုက်ပျိုးရေးစနစ် အမျိုးအစားများ",
+    "titleEn": "Types of Farming Systems",
+    "labels": [
+     "ကိုယ်ပိုင်စားသုံးနှင့် စီးပွားဖြစ်",
+     "အထူးပြုစိုက်ပျိုးမှု",
+     "Subsistence သည် မိသားစုစားသုံးရန် ဖြစ်သ…",
+     "Commercial သည် ဈေးကွက်အတွက် ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-65",
@@ -2465,7 +3142,17 @@
     "answer": 2,
     "explanationMm": "မြေကို အနားပေးချိန် တိုလွန်းလျှင် မြေဆီဩဇာ ပြန်မကောင်းနိုင်ဘဲ တိုက်စားမှု တိုးလာသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရွှေ့ပြောင်းတောင်ယာ စိုက်ပျိုးမှု",
+    "titleEn": "Shifting Cultivation",
+    "labels": [
+     "လုပ်ဆောင်ပုံ",
+     "ဖိအားများ",
+     "ပြာက ခဏတာ ဩဇာပေးသည်",
+     "အနားပေးကာလက မြေပြန်ကောင်းစေသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-66",
@@ -2502,7 +3189,16 @@
     "answer": 3,
     "explanationMm": "ကန်သင်းများသည် လယ်ကွင်းအတွင်း ရေကို ထိန်းထားပြီး စပါးကြီးထွားမှုကို ကူညီသည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "စပါးစိုက်ပျိုးမှုနှင့် ရေစီမံမှု",
+    "titleEn": "Rice Cultivation and Water",
+    "labels": [
+     "Rice Cultivation and Water",
+     "လိုအပ်သောအခြေအနေ",
+     "စိန်ခေါ်မှုများ"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-67",
@@ -2539,7 +3235,17 @@
     "answer": 0,
     "explanationMm": "ရေကို အပင်အမြစ်အနီးသို့ ဖြည်းဖြည်းပေးသောကြောင့် အငွေ့ပျံဆုံးရှုံးမှု နည်းသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ခြောက်သွေ့ဒေသ သီးနှံများ",
+    "titleEn": "Dry Zone Crops",
+    "labels": [
+     "မိုးနည်းဒေသ စိုက်ပျိုးမှု",
+     "ရေချွေတာနည်းများ",
+     "နှမ်းနှင့် ပဲသည် ခြောက်သွေ့ဒေသသီးနှံဖြစ…",
+     "အလှည့်ကျစိုက်မှုက မြေထိန်းပေးသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-68",
@@ -2576,7 +3282,17 @@
     "answer": 1,
     "explanationMm": "မြက်အဖုံးပျက်စီးသောအခါ မြေမျက်နှာပြင်သည် လေနှင့် မိုးတိုက်စားမှုကို ခံရလွယ်လာသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မွေးမြူရေးနှင့် စားကျက်စီမံမှု",
+    "titleEn": "Livestock and Grazing",
+    "labels": [
+     "မွေးမြူရေး အခန်းကဏ္ဍ",
+     "အလွန်စားကျက်ချမှု",
+     "မွေးမြူရေးက အစာနှင့် ဝင်ငွေ ပေးသည်",
+     "ချေးက မြေဩဇာ ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-69",
@@ -2613,7 +3329,17 @@
     "answer": 2,
     "explanationMm": "Cash crop ကို မိသားစုစားသုံးရန်ထက် ဈေးကွက်တွင် ရောင်းချရန် အဓိကစိုက်ပျိုးသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "စိုက်ခင်းကြီးများနှင့် ကုန်ကြမ်းသီးနှံ",
+    "titleEn": "Plantations and Cash Crops",
+    "labels": [
+     "စိုက်ခင်းစနစ်",
+     "အကျိုးနှင့် ပြဿနာ",
+     "Cash crop သည် ရောင်းချရန် ဖြစ်သည်",
+     "စိုက်ခင်းက အလုပ်ပေးနိုင်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-70",
@@ -2650,7 +3376,17 @@
     "answer": 3,
     "explanationMm": "အစားအစာ ရှိနေရုံသာမက လူများ ဝယ်ယူနိုင်ပြီး ရရှိနိုင်ရန်လည်း လိုအပ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အစားအစာလုံခြုံရေးနှင့် ထောက်ပံ့မှုကွင်းဆက်",
+    "titleEn": "Food Security and Supply Chains",
+    "labels": [
+     "အစားအစာလုံခြုံမှု",
+     "ဆုံးရှုံးမှု လျှော့ချခြင်း",
+     "Food security တွင် ရရှိနိုင်မှုနှင့် ဝယ…",
+     "သိုလှောင်မှုက ပျက်စီးမှု လျော့စေသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-71",
@@ -2687,7 +3423,14 @@
     "answer": 0,
     "explanationMm": "ထုံးကျောက်သည် လေးလံသောကြောင့် အနီးတွင်ရှိလျှင် သယ်ယူပို့ဆောင်ရေးကုန်ကျစရိတ် လျော့နည်းသည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "စက်မှုလုပ်ငန်း တည်နေရာ ရွေးချယ်မှု",
+    "titleEn": "Industrial Location Factors",
+    "labels": [
+     "Industrial Location Factors"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-72",
@@ -2724,7 +3467,17 @@
     "answer": 1,
     "explanationMm": "အဝတ်ချုပ်လုပ်ငန်းသည် လုပ်သားများစွာ လိုအပ်သောကြောင့် လုပ်သားရရှိနိုင်မှုနှင့် ကုန်ကျစရိတ်သည် အရေးကြီးသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အထည်ချုပ်နှင့် ထုတ်လုပ်မှုလုပ်ငန်း",
+    "titleEn": "Textile and Manufacturing Industry",
+    "labels": [
+     "ထုတ်လုပ်မှု အဆင့်များ",
+     "စိန်ခေါ်မှုများ",
+     "အဝတ်ချုပ်က လုပ်သားများစွာ လိုသည်",
+     "လျှပ်စစ်မီးက ထုတ်လုပ်မှု လွှမ်းမိုးသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-73",
@@ -2761,7 +3514,17 @@
     "answer": 2,
     "explanationMm": "သတ္တုသိုက် မြေမျက်နှာပြင်အနီးတွင် ရှိသောအခါ အပေါ်မြေကို ဖယ်ရှား၍ တူးဖော်နိုင်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သတ္တုတူးဖော်မှုနှင့် ပတ်ဝန်းကျင်",
+    "titleEn": "Mining and the Environment",
+    "labels": [
+     "တူးဖော်နည်းများ",
+     "သက်ရောက်မှုနှင့် ပြန်လည်ပြုပြင်မှု",
+     "Open-pit သည် မျက်နှာပြင်တူးဖော်မှုဖြစ်သ…",
+     "တူးဖော်မှုက ရေကို ညစ်ညမ်းစေနိုင်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-74",
@@ -2798,7 +3561,17 @@
     "answer": 3,
     "explanationMm": "အရင်းအမြစ်မျိုးစုံ သုံးစွဲခြင်းသည် တစ်ခုပြတ်တောက်လျှင် အခြားတစ်ခုဖြင့် အစားထိုးနိုင်စေသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရေနံ၊ သဘာဝဓာတ်ငွေ့နှင့် စွမ်းအင်လုံခြုံရေး",
+    "titleEn": "Oil, Gas and Energy Security",
+    "labels": [
+     "လောင်စာအရင်းအမြစ်",
+     "စွမ်းအင်လုံခြုံရေး",
+     "လောင်စာက CO2 ထုတ်သည်",
+     "ဈေးနှုန်းအတက်အကျက အန္တရာယ်ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-75",
@@ -2835,7 +3608,17 @@
     "answer": 0,
     "explanationMm": "နေမရှိသောအချိန်တွင် သုံးနိုင်ရန် လျှပ်စစ်ကို ဘက်ထရီတွင် သိုလှောင်ထားရသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နေရောင်နှင့် လေစွမ်းအင်",
+    "titleEn": "Solar and Wind Energy",
+    "labels": [
+     "နေရောင်စွမ်းအင်",
+     "လေစွမ်းအင်",
+     "Solar panel က အလင်းကို လျှပ်စစ်ပြောင်းသ…",
+     "ဘက်ထရီက ညအတွက် သိုလှောင်ပေးသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-76",
@@ -2872,7 +3655,23 @@
     "answer": 1,
     "explanationMm": "မိုးနည်းသောအခါ မြစ်ရေစီးနှင့် ရေလှောင်ကန်ရေပမာဏ လျော့နည်းသွားသည်။"
    },
-   "diagram": "pie-chart"
+   "diagram": {
+    "type": "pie-chart",
+    "titleMm": "ရေအားလျှပ်စစ်နှင့် စွမ်းအင်ရောနှောမှု",
+    "titleEn": "Hydropower and Energy Mix",
+    "labels": [
+     "ရေအားလျှပ်စစ်",
+     "ရောနှောသုံးစွဲခြင်း",
+     "Hydropower and Energy M…",
+     "A"
+    ],
+    "values": [
+     41,
+     54,
+     72,
+     80
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-77",
@@ -2909,7 +3708,17 @@
     "answer": 2,
     "explanationMm": "အဓိကဓာတ်အားလိုင်းနှင့် ဝေးသောရွာအတွက် ဒေသတွင်းထုတ်လုပ်ဖြန့်ဝေစနစ်သည် သင့်တော်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လျှပ်စစ်ဓာတ်အားလိုင်းနှင့် ကျေးလက်လျှပ်စစ်",
+    "titleEn": "Electricity Grids and Rural Access",
+    "labels": [
+     "ဓာတ်အားပို့ဆောင်မှု",
+     "ကျေးလက်အတွက် ဖြေရှင်းနည်း",
+     "ဗို့အားမြင့်လိုင်းက အဝေးပို့ပေးသည်",
+     "Mini-grid က ဝေးလံရွာကို ကူညီနိုင်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-78",
@@ -2946,7 +3755,16 @@
     "answer": 3,
     "explanationMm": "သင်္ဘောသည် ကုန်အများအပြားကို တစ်ယူနစ်ကုန်ကျစရိတ် သက်သာစွာ သယ်ဆောင်နိုင်သည်။"
    },
-   "diagram": "venn"
+   "diagram": {
+    "type": "venn",
+    "titleMm": "သယ်ယူပို့ဆောင်ရေးနည်းလမ်းများ နှိုင်းယှဉ်ခြင်း",
+    "titleEn": "Comparing Transport Modes",
+    "labels": [
+     "Comparing Transport…",
+     "B",
+     "ကုန်ကျစရိတ်နှင့် အမြန်နှုန်း"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-79",
@@ -2983,7 +3801,17 @@
     "answer": 0,
     "explanationMm": "Hinterland သည် ဆိပ်ကမ်းမှတစ်ဆင့် ကုန်သွယ်သော အတွင်းပိုင်းဒေသကို ဆိုလိုသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဆိပ်ကမ်းများနှင့် ကုန်သွယ်မှု",
+    "titleEn": "Ports and Trade",
+    "labels": [
+     "ဆိပ်ကမ်း အခန်းကဏ္ဍ",
+     "နောက်ခံဒေသ",
+     "ဆိပ်ကမ်းက ပို့ဆောင်ရေးနည်းလမ်း ဆက်သွယ်ပ…",
+     "နက်သောရေက သင်္ဘောကြီး လက်ခံနိုင်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-80",
@@ -3020,7 +3848,23 @@
     "answer": 1,
     "explanationMm": "လမ်းကောင်းပြီး အကောက်ခွန်လုပ်ငန်း မြန်ဆန်လျှင် ကုန်များ ပိုမိုလွယ်ကူစွာ ဖြတ်သန်းနိုင်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "နယ်စပ်ကုန်သွယ်ရေးနှင့် လမ်းကြောင်းများ",
+    "titleEn": "Border Trade and Corridors",
+    "labels": [
+     "နယ်စပ်မြို့များ",
+     "အခွင့်အလမ်းနှင့် အန္တရာယ်",
+     "Border Trade and Corrid…",
+     "A"
+    ],
+    "values": [
+     74,
+     79,
+     46,
+     56
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-81",
@@ -3057,7 +3901,23 @@
     "answer": 2,
     "explanationMm": "သွင်းကုန်တန်ဖိုးသည် ပို့ကုန်တန်ဖိုးထက် များသောအခါ ကုန်သွယ်မှုလိုငွေ ဖြစ်ပေါ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ပို့ကုန်နှင့် သွင်းကုန် ဟန်ချက်ညီမှု",
+    "titleEn": "Exports, Imports and Trade Balance",
+    "labels": [
+     "ကုန်သွယ်မှုဟန်ချက်",
+     "တန်ဖိုးမြှင့်ထုတ်လုပ်မှု",
+     "Exports, Imports and Tr…",
+     "A"
+    ],
+    "values": [
+     64,
+     61,
+     76,
+     84
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-82",
@@ -3094,7 +3954,23 @@
     "answer": 3,
     "explanationMm": "ခရီးသွားငွေအများစုသည် ပြင်ပပိုင်ရှင်များထံသို့ ရောက်သွားပြီး ဒေသခံများ အကျိုးနည်းခြင်းကို ဆိုလိုသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ခရီးသွားလုပ်ငန်းနှင့် ဒေသစီးပွားရေး",
+    "titleEn": "Tourism and Local Economies",
+    "labels": [
+     "ဆွဲဆောင်မှုများ",
+     "အကျိုးနှင့် ထိခိုက်မှု",
+     "Tourism and Local Econo…",
+     "A"
+    ],
+    "values": [
+     44,
+     59,
+     79,
+     71
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-83",
@@ -3131,7 +4007,14 @@
     "answer": 0,
     "explanationMm": "မြန်မာနိုင်ငံတွင် ပြည်နယ် ၇ ခုနှင့် တိုင်းဒေသကြီး ၇ ခု ရှိသည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "မြန်မာနိုင်ငံ၏ ဒေသကြီးနှင့် ပြည်နယ်များ",
+    "titleEn": "Regions and States of Myanmar",
+    "labels": [
+     "Regions and States of Myanmar"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-84",
@@ -3168,7 +4051,17 @@
     "answer": 1,
     "explanationMm": "မြစ်သည် မြောက်ပိုင်းမှ မြစ်ဝကျွန်းပေါ်နှင့် ပင်လယ်အထိ ဆက်သွယ်ပေးသောကြောင့် ကုန်နှင့် လူများ သယ်ဆောင်နိုင်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဧရာဝတီမြစ်ဝှမ်း၏ အရေးပါမှု",
+    "titleEn": "Importance of the Ayeyarwady Basin",
+    "labels": [
+     "သယ်ယူပို့ဆောင်ရေးနှင့် စိုက်ပျိုး…",
+     "စိန်ခေါ်မှုများ",
+     "မြစ်က သယ်ယူပို့ဆောင်ရေး ပေးသည်",
+     "ကမ်းဘေးမြေက စိုက်ပျိုးရန် ကောင်းသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-85",
@@ -3205,7 +4098,16 @@
     "answer": 2,
     "explanationMm": "မဲခေါင်မြစ်သည် နိုင်ငံအများအပြားကို ဖြတ်သန်းစီးဆင်းသောကြောင့် နိုင်ငံအချင်းချင်း ပူးပေါင်းစီမံရန် လိုအပ်သည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "သံလွင်နှင့် မဲခေါင်မြစ်များ",
+    "titleEn": "Thanlwin and Mekong Rivers",
+    "labels": [
+     "Thanlwin and Mekong Rivers",
+     "သံလွင်မြစ်",
+     "မဲခေါင်မြစ်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-86",
@@ -3242,7 +4144,17 @@
     "answer": 3,
     "explanationMm": "အင်းလေးကန်သည် ရှမ်းပြည်နယ်တောင်ပိုင်း တောင်များအကြားတွင် တည်ရှိသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရှမ်းကုန်းပြင်မြင့်၏ ပထဝီဝင်",
+    "titleEn": "Geography of the Shan Plateau",
+    "labels": [
+     "မြေမျက်နှာသွင်ပြင်",
+     "စီးပွားရေးလုပ်ငန်းများ",
+     "ကုန်းပြင်မြင့်သည် အေးမြသည်",
+     "ထုံးကျောက်မြေပုံသဏ္ဍာန် များသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-87",
@@ -3279,7 +4191,14 @@
     "answer": 0,
     "explanationMm": "ရခိုင်ကမ်းရိုးတန်းသည် ဘင်္ဂလားပင်လယ်အော်၏ အရှေ့ဘက်ကမ်းတွင် တည်ရှိသည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "ရခိုင်ကမ်းရိုးတန်း ပထဝီဝင်",
+    "titleEn": "Geography of the Rakhine Coast",
+    "labels": [
+     "Geography of the Rakhine Coast"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-88",
@@ -3316,7 +4235,14 @@
     "answer": 1,
     "explanationMm": "မေခနှင့် မလိခမြစ်များ ဆုံရာနေရာမှ ဧရာဝတီမြစ်ဟု စတင်ခေါ်ဆိုသည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "မြန်မာနိုင်ငံ မြောက်ပိုင်းတောင်တန်းများ",
+    "titleEn": "Northern Mountains of Myanmar",
+    "labels": [
+     "Northern Mountains of Myanmar"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-89",
@@ -3353,7 +4279,14 @@
     "answer": 2,
     "explanationMm": "လောင်ဂျီတွဒ်မျဉ်းများသည် အဓိကလောင်ဂျီတွဒ်မျဉ်းမှ အရှေ့ သို့မဟုတ် အနောက် အကွာအဝေးကို တိုင်းတာသည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "လတ္တီတွဒ်နှင့် လောင်ဂျီတွဒ်",
+    "titleEn": "Latitude and Longitude",
+    "labels": [
+     "Latitude and Longitude"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-90",
@@ -3390,7 +4323,14 @@
     "answer": 3,
     "explanationMm": "၁ စင်တီမီတာသည် ၅၀၀ မီတာဖြစ်သောကြောင့် ၂ စင်တီမီတာသည် ၁ ကီလိုမီတာ ဖြစ်သည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "မြေပုံစကေးဖြင့် အကွာအဝေး တိုင်းခြင်း",
+    "titleEn": "Measuring Distance with Map Scale",
+    "labels": [
+     "Measuring Distance with Map S…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-91",
@@ -3427,7 +4367,14 @@
     "answer": 0,
     "explanationMm": "အမြင့်ပြောင်းလဲမှုသည် အကွာအဝေးတိုအတွင်း ဖြစ်ပေါ်သောကြောင့် တောင်စောင်း မတ်စောက်သည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "Contour မျဉ်းဖြင့် မြေမျက်နှာသွင်ပြင် ဖတ်ခြင်း",
+    "titleEn": "Reading Relief from Contours",
+    "labels": [
+     "Reading Relief from Contours"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-92",
@@ -3464,7 +4411,14 @@
     "answer": 1,
     "explanationMm": "Grid reference တွင် အရှေ့ဘက်အကွာအဝေး easting ကို အရင်ဖတ်ရသည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "Grid Reference ဖတ်ခြင်း",
+    "titleEn": "Grid References",
+    "labels": [
+     "Grid References"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-93",
@@ -3501,7 +4455,14 @@
     "answer": 2,
     "explanationMm": "ဂြိုဟ်တုနှင့် လေကြောင်းပုံများကို အချိန်အလိုက် နှိုင်းယှဉ်ခြင်းဖြင့် မြေအသုံးချမှုပြောင်းလဲမှုကို သိနိုင်သည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "မြေပုံသင်္ကေတနှင့် ဓာတ်ပုံမြေပုံ",
+    "titleEn": "Map Symbols and Aerial Photographs",
+    "labels": [
+     "Map Symbols and Aerial Photog…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-94",
@@ -3538,7 +4499,14 @@
     "answer": 3,
     "explanationMm": "Climate graph တွင် တိုင်များသည် လအလိုက် မိုးရေချိန်ကို ပြသပြီး မျဉ်းသည် အပူချိန်ကို ပြသတတ်သည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "ရာသီဥတုမြေပုံနှင့် ဒေတာဂရပ်ဖတ်ခြင်း",
+    "titleEn": "Weather Maps and Data Graphs",
+    "labels": [
+     "Weather Maps and Data Graphs"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-95",
@@ -3575,7 +4543,17 @@
     "answer": 0,
     "explanationMm": "PM2.5 အမှုန်များသည် အလွန်သေးငယ်သောကြောင့် အဆုတ်အတွင်းပိုင်းအထိ ဝင်ရောက်နိုင်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လေထုညစ်ညမ်းမှုနှင့် ကျန်းမာရေး",
+    "titleEn": "Air Pollution and Health",
+    "labels": [
+     "အရင်းအမြစ်များ",
+     "လျှော့ချနည်းများ",
+     "PM2.5 က အဆုတ်ကို ထိခိုက်စေနိုင်သည်",
+     "ယာဉ်နှင့် စက်ရုံက အဓိကအရင်းအမြစ်ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-96",
@@ -3612,7 +4590,17 @@
     "answer": 1,
     "explanationMm": "မြေဩဇာမှ အာဟာရများ ရေထဲဝင်ရောက်သောအခါ ရေညှိများ အလွန်ပွားများလာသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရေညစ်ညမ်းမှုနှင့် သန့်ရှင်းသောရေ",
+    "titleEn": "Water Pollution and Clean Water",
+    "labels": [
+     "ညစ်ညမ်းမှု အရင်းအမြစ်",
+     "ကာကွယ်နည်းများ",
+     "မိလ္လာနှင့် စက်ရုံရေဆိုးက ညစ်ညမ်းစေသည်",
+     "အာဟာရလွန်လျှင် ရေညှိပွားသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-97",
@@ -3649,7 +4637,17 @@
     "answer": 2,
     "explanationMm": "လှေကားထစ်များသည် ရေစီးဆင်းမှုကို နှေးကွေးစေပြီး မြေဆီလွှာ စီးမျောမှုကို လျော့ချသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မြေတိုက်စားမှုနှင့် မြေပျက်စီးမှု",
+    "titleEn": "Soil Erosion and Land Degradation",
+    "labels": [
+     "အကြောင်းရင်းများ",
+     "ကာကွယ်နည်းများ",
+     "အပင်အဖုံးပျက်လျှင် တိုက်စားမှုတိုးသည်",
+     "Contour ထွန်ခြင်းက ရေစီးနှေးစေသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-98",
@@ -3686,7 +4684,17 @@
     "answer": 3,
     "explanationMm": "မျိုးစိတ်များစွာရှိလျှင် တစ်ခုထိခိုက်သော်လည်း အခြားမျိုးစိတ်များက ဂေဟစနစ် လုပ်ဆောင်မှုကို ဆက်လက်ထိန်းနိုင်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဇီဝမျိုးစုံကွဲပြားမှု ထိန်းသိမ်းခြင်း",
+    "titleEn": "Biodiversity Conservation",
+    "labels": [
+     "အရေးပါမှု",
+     "ကာကွယ်နည်းများ",
+     "မျိုးစုံမှုက ခံနိုင်ရည် တိုးစေသည်",
+     "ဝတ်မှုန်ကူးမှုက အစားအစာ ထောက်ပံ့သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-99",
@@ -3723,7 +4731,17 @@
     "answer": 0,
     "explanationMm": "တစ်ခါသုံးပလတ်စတစ် အသုံးပြုမှုကို လျှော့ချခြင်းသည် အမှိုက်မဖြစ်မီ ကာကွယ်ခြင်းဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ပလတ်စတစ်အမှိုက်နှင့် ပြန်လည်အသုံးပြုမှု",
+    "titleEn": "Plastic Waste and Recycling",
+    "labels": [
+     "ပြဿနာ",
+     "ဖြေရှင်းနည်းများ",
+     "ပလတ်စတစ်ဆွေးမြေ့ရန် ကြာရှည်သည်",
+     "Microplastic က အစားအစာကွင်းဆက် ဝင်နိုင်…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-100",
@@ -3760,7 +4778,17 @@
     "answer": 1,
     "explanationMm": "ဒီရေတောများသည် လှိုင်းစွမ်းအင်ကို လျော့ချပြီး ကမ်းရိုးတန်းလူထုကို storm surge မှ ကာကွယ်ပေးသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရာသီဥတုပြောင်းလဲမှုနှင့် လိုက်လျောညီထွေဖြစ်မှု",
+    "titleEn": "Climate Adaptation and Mitigation",
+    "labels": [
+     "Mitigation",
+     "Adaptation",
+     "Mitigation က ထုတ်လွှတ်မှု လျှော့ချသည်",
+     "Adaptation က ထိခိုက်မှု လျော့ချသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-101",
@@ -3797,7 +4825,14 @@
     "answer": 2,
     "explanationMm": "ထိုင်းနိုင်ငံသည် မြန်မာထက် နာရီဝက် ရှေ့ရောက်နေသောကြောင့် ရန်ကုန်တွင် ၁၂ နာရီဆိုလျှင် ဘန်ကောက်တွင် ၁၂:၃၀ ဖြစ်သည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "အချိန်ဇုန်များနှင့် ရက်စွဲပြောင်းမျဉ်း",
+    "titleEn": "Time Zones and the Date Line",
+    "labels": [
+     "Time Zones and the Date Line"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-102",
@@ -3834,7 +4869,14 @@
     "answer": 3,
     "explanationMm": "Mercator projection သည် ဝင်ရိုးစွန်းများအနီးရှိ ဧရိယာများကို အလွန်ချဲ့ပြသောကြောင့် Greenland ကြီးမားသကဲ့သို့ ထင်ရသည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "မြေပုံအရိပ်ချပုံစံများ Map Projections",
+    "titleEn": "Map Projections",
+    "labels": [
+     "Map Projections"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-103",
@@ -3871,7 +4913,17 @@
     "answer": 0,
     "explanationMm": "အလွှာနှစ်ခုထပ်ကြည့်ခြင်းဖြင့် ရေကြီးနိုင်သောဧရိယာအတွင်းရှိ ကျောင်းများကို တိုက်ရိုက်ခွဲခြားနိုင်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "GIS ပထဝီဝင်သတင်းစနစ်",
+    "titleEn": "Geographic Information Systems",
+    "labels": [
+     "အလွှာလိုက်ဒေတာ",
+     "အသုံးချမှုများ",
+     "GIS သည် ဒေတာကို အလွှာများဖြင့် သိုလှောင…",
+     "အလွှာထပ်ခြင်းက ပုံစံများကို ဖော်ပြသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-104",
@@ -3908,7 +4960,14 @@
     "answer": 1,
     "explanationMm": "Radar လှိုင်းများသည် တိမ်များကို ဖြတ်သန်းနိုင်သောကြောင့် မိုးရာသီတွင်လည်း မြေမျက်နှာပြင်ကို ပုံဖော်နိုင်သည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "အဝေးမှအာရုံခံခြင်းနှင့် ဂြိုဟ်တုဓာတ်ပုံ",
+    "titleEn": "Remote Sensing and Satellite Imagery",
+    "labels": [
+     "Remote Sensing and Satellite…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-105",
@@ -3945,7 +5004,17 @@
     "answer": 2,
     "explanationMm": "နေရာအများအပြားတွင် ထပ်မံတိုင်းတာခြင်းဖြင့် တစ်နေရာတည်း၏ ထူးခြားချက်ကြောင့် ကောက်ချက်လွဲခြင်းကို လျှော့ချနိုင်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကွင်းဆင်းလေ့လာမှု နည်းလမ်းများ",
+    "titleEn": "Fieldwork Methods",
+    "labels": [
+     "မေးခွန်းမှ အချက်အလက်သို့",
+     "တိုင်းတာမှုနှင့် မှတ်တမ်း",
+     "ယူဆချက်မှ စတင်ပါ",
+     "နည်းလမ်းကို ကြိုတင်စီစဉ်ပြီး မှတ်တမ်းတင…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-106",
@@ -3982,7 +5051,23 @@
     "answer": 3,
     "explanationMm": "အဆင်ပြေသောနေရာများကိုသာ ရွေးခြင်းသည် ဘက်လိုက်မှုဖြစ်စေပြီး တစ်မြို့လုံးကို ကိုယ်စားမပြုနိုင်ပါ။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "နမူနာရွေးချယ်ခြင်း Sampling",
+    "titleEn": "Sampling Methods",
+    "labels": [
+     "နမူနာအမျိုးအစားများ",
+     "ဘက်လိုက်မှုရှောင်ခြင်း",
+     "Sampling Methods",
+     "A"
+    ],
+    "values": [
+     74,
+     70,
+     71,
+     78
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-107",
@@ -4019,7 +5104,14 @@
     "answer": 1,
     "explanationMm": "မိုးရေချိန်တူသောနေရာများကို ဆက်သောမျဉ်းကို isohyet ဟု ခေါ်သည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "Choropleth၊ Isoline နှင့် Dot မြေပုံများ",
+    "titleEn": "Thematic Maps",
+    "labels": [
+     "Thematic Maps"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-108",
@@ -4056,7 +5148,20 @@
     "answer": 1,
     "explanationMm": "ထောင့်တစ်ခုနှင့် နီးကပ်သောအမှတ်သည် ထိုအစိတ်အပိုင်း၏ ရာခိုင်နှုန်း အများဆုံးဖြစ်ကြောင်း ပြသည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "တြိဂံဂရပ် Triangular Graph ဖတ်ခြင်း",
+    "titleEn": "Triangular Graphs",
+    "labels": [
+     "x",
+     "y",
+     "Triangular Graphs",
+     "အစိတ်အပိုင်းသုံးခု"
+    ],
+    "values": [
+     1
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-109",
@@ -4093,7 +5198,23 @@
     "answer": 2,
     "explanationMm": "Physiological density သည် စိုက်ပျိုးနိုင်သောမြေဧရိယာဖြင့် စားခြင်းဖြစ်ပြီး မြေဖိအားကို ပြသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "လူဦးရေသိပ်သည်းဆ အမျိုးအစားများ",
+    "titleEn": "Types of Population Density",
+    "labels": [
+     "Arithmetic နှင့် Physiological",
+     "Agricultural Density",
+     "Types of Population Den…",
+     "A"
+    ],
+    "values": [
+     36,
+     76,
+     73,
+     92
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-110",
@@ -4130,7 +5251,23 @@
     "answer": 3,
     "explanationMm": "TFR ၂.၁ ခန့်တွင် မျိုးဆက်တစ်ခုသည် နောက်မျိုးဆက်ဖြင့် အစားထိုးနိုင်ပြီး ရေရှည်တွင် လူဦးရေ တည်ငြိမ်နိုင်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မွေးဖွားနှုန်းနှင့် သေဆုံးနှုန်း",
+    "titleEn": "Fertility and Mortality Rates",
+    "labels": [
+     "နှုန်းထားများ တိုင်းတာခြင်း",
+     "သက်ရောက်သောအချက်များ",
+     "Fertility and Mortality…",
+     "A"
+    ],
+    "values": [
+     51,
+     80,
+     51,
+     90
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-111",
@@ -4167,7 +5304,23 @@
     "answer": 0,
     "explanationMm": "Infant mortality rate သည် မွေးဖွားမှု ၁,၀၀၀ လျှင် အသက်တစ်နှစ်မပြည့်မီ သေဆုံးသော ကလေးအရေအတွက်ဖြစ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "သက်တမ်းမျှော်မှန်းချက်နှင့် ကလေးသေဆုံးနှုန်း",
+    "titleEn": "Life Expectancy and Infant Mortality",
+    "labels": [
+     "အဓိပ္ပာယ်များ",
+     "ကွာခြားမှုအကြောင်းရင်း",
+     "Life Expectancy and Inf…",
+     "A"
+    ],
+    "values": [
+     66,
+     62,
+     53,
+     75
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-112",
@@ -4204,7 +5357,23 @@
     "answer": 2,
     "explanationMm": "အလုပ်အကိုင်ကောင်းများသည် လူများကို မြို့သို့ ဆွဲဆောင်သော pull factor ဖြစ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ရွေ့ပြောင်းမှုကို တွန်းအားနှင့် ဆွဲအား",
+    "titleEn": "Migration Push and Pull Factors",
+    "labels": [
+     "Push နှင့် Pull",
+     "ရွေ့ပြောင်းမှုအမျိုးအစားများ",
+     "Migration Push and Pull…",
+     "A"
+    ],
+    "values": [
+     45,
+     80,
+     50,
+     73
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-113",
@@ -4241,7 +5410,23 @@
     "answer": 2,
     "explanationMm": "နိုင်ငံတွင်း၌ပင် နေရပ်စွန့်ခွာရသူများကို internally displaced people (IDP) ဟု ခေါ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ဒုက္ခသည်များနှင့် အတင်းအကျပ်ရွေ့ပြောင်းမှု",
+    "titleEn": "Refugees and Forced Displacement",
+    "labels": [
+     "အဓိပ္ပာယ်နှင့် အကြောင်းရင်း",
+     "စိန်ခေါ်မှုများနှင့် တုံ့ပြန်မှု",
+     "Refugees and Forced Dis…",
+     "A"
+    ],
+    "values": [
+     51,
+     65,
+     56,
+     84
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-114",
@@ -4278,7 +5463,23 @@
     "answer": 3,
     "explanationMm": "ပြောဆိုသူနည်းပြီး လူငယ်များက မသင်ယူတော့လျှင် ဘာသာစကားသည် ပျောက်ကွယ်သွားနိုင်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ယဉ်ကျေးမှု၊ ဘာသာစကားနှင့် ကိုးကွယ်မှု ပြန့်နှံ့မှု",
+    "titleEn": "Language and Religion Distribution",
+    "labels": [
+     "ပြန့်နှံ့မှုပုံစံများ",
+     "ပြောင်းလဲမှုနှင့် ထိန်းသိမ်းမှု",
+     "Language and Religion D…",
+     "A"
+    ],
+    "values": [
+     41,
+     83,
+     35,
+     60
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-115",
@@ -4315,7 +5516,23 @@
     "answer": 0,
     "explanationMm": "လူငယ်များ ထွက်ခွာသွားသောအခါ ကျန်ရစ်သူများတွင် သက်ကြီးရွယ်အိုအချိုး မြင့်မားလာသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ကျေးလက်လူဦးရေ လျော့နည်းလာခြင်း",
+    "titleEn": "Rural Depopulation",
+    "labels": [
+     "အကြောင်းရင်းများ",
+     "အကျိုးဆက်နှင့် ဖြေရှင်းနည်း",
+     "Rural Depopulation",
+     "A"
+    ],
+    "values": [
+     58,
+     88,
+     57,
+     66
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-116",
@@ -4352,7 +5569,23 @@
     "answer": 1,
     "explanationMm": "Counter-urbanisation သည် မြို့ကြီးများမှ မြို့ငယ်နှင့် ကျေးလက်ဒေသများသို့ ရွေ့ပြောင်းခြင်းဖြစ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Counter-urbanisation မြို့ပြင်သို့ ပြန်ရွေ့ခြင်း",
+    "titleEn": "Counter-urbanisation",
+    "labels": [
+     "ဖြစ်စဉ်",
+     "အကျိုးသက်ရောက်မှု",
+     "Counter-urbanisation",
+     "A"
+    ],
+    "values": [
+     35,
+     86,
+     60,
+     70
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-117",
@@ -4389,7 +5622,23 @@
     "answer": 3,
     "explanationMm": "လူဦးရေ ၁၀ သန်းကျော်ရှိသောမြို့ကို megacity ဟု သတ်မှတ်လေ့ရှိသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Megacity မြို့ကြီးများနှင့် စိန်ခေါ်မှုများ",
+    "titleEn": "Megacities",
+    "labels": [
+     "Megacity ဆိုသည်မှာ",
+     "စိန်ခေါ်မှုများ",
+     "Megacities",
+     "A"
+    ],
+    "values": [
+     74,
+     82,
+     46,
+     93
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-118",
@@ -4426,7 +5675,17 @@
     "answer": 2,
     "explanationMm": "အဆောက်အအုံနှင့် လမ်းများသည် အပူကို စုပ်ယူသိုလှောင်ပြီး ပြန်ထုတ်လွှတ်သောကြောင့် မြို့ပိုပူသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မြို့ပြအပူချိန်ကျွန်း Urban Heat Island",
+    "titleEn": "Urban Heat Island",
+    "labels": [
+     "အကြောင်းရင်း",
+     "လျှော့ချနည်း",
+     "ကွန်ကရစ်နှင့် ကတ္တရာက အပူသိုလှောင်သည်",
+     "မြို့သည် ကျေးလက်ထက် ပိုပူသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-119",
@@ -4463,7 +5722,16 @@
     "answer": 0,
     "explanationMm": "စိမ့်မြေပြန်လည်ဖော်ထုတ်ခြင်းသည် သဘာဝဖြစ်စဉ်ကို အသုံးချသော soft engineering ဖြစ်သည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "ရေလွှမ်းလွင်ပြင် စီမံခန့်ခွဲမှု",
+    "titleEn": "Floodplain Management",
+    "labels": [
+     "Floodplain Management",
+     "Hard Engineering",
+     "Soft Engineering"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-120",
@@ -4500,7 +5768,17 @@
     "answer": 1,
     "explanationMm": "Managed retreat သည် အချို့မြေနေရာကို စီမံချက်ဖြင့် ပင်လယ်ရေဝင်ခွင့်ပေးခြင်းဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကမ်းရိုးတန်းတိုက်စားမှု စီမံခန့်ခွဲခြင်း",
+    "titleEn": "Coastal Erosion Management",
+    "labels": [
+     "ကာကွယ်ရေးနည်းလမ်းများ",
+     "ရွေးချယ်မှုချိန်ဆခြင်း",
+     "Hard defence သည် လှိုင်းကို တိုက်ရိုက်ခ…",
+     "Beach nourishment သည် soft defence ဖြစ်…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-121",
@@ -4537,7 +5815,17 @@
     "answer": 2,
     "explanationMm": "မြစ်ခွဲများက အနည်များချရင်း ပင်လယ်ထဲသို့ တိုးဝင်နေသောအခါ bird's-foot delta ဖြစ်ပေါ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မြစ်ဝကျွန်းပေါ် အမျိုးအစားများ",
+    "titleEn": "Types of Deltas",
+    "labels": [
+     "Delta ဖြစ်ပေါ်ပုံ",
+     "ပုံသဏ္ဍာန်အမျိုးအစားများ",
+     "အနည်ချခြင်းက delta ကို ဖန်တီးသည်",
+     "Arcuate သည် ပန်ကာပုံဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-122",
@@ -4574,7 +5862,17 @@
     "answer": 3,
     "explanationMm": "Estuary သည် မြစ်ရေချိုနှင့် ပင်လယ်ရေငန် ရောနှောသော မြစ်ဝဒေသဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မြစ်ဝ Estuary များ",
+    "titleEn": "Estuaries",
+    "labels": [
+     "Estuary ဆိုသည်မှာ",
+     "အရေးပါမှုနှင့် အန္တရာယ်",
+     "ရေချိုနှင့် ရေငန် ရောနှောရာနေရာဖြစ်သည်",
+     "ငါးနှင့် ငှက်များအတွက် အရေးကြီးသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-123",
@@ -4611,7 +5909,17 @@
     "answer": 0,
     "explanationMm": "ပင်လယ်ရေပူလာသောအခါ သန္တာသည် အရောင်ပေးသောရေညှိများကို စွန့်ထုတ်ပြီး ဖြူဖွေးသွားသည်။"
    },
-   "diagram": "food-chain"
+   "diagram": {
+    "type": "food-chain",
+    "titleMm": "သန္တာဖြူဖွေးခြင်း Coral Bleaching",
+    "titleEn": "Coral Bleaching",
+    "labels": [
+     "အကြောင်းရင်း",
+     "အကျိုးဆက်နှင့် ကာကွယ်မှု",
+     "sun",
+     "plant"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-124",
@@ -4648,7 +5956,17 @@
     "answer": 0,
     "explanationMm": "စိမ့်မြေများသည် ရေကို သိုလှောင်ပြီး ဖြည်းဖြည်းချင်း ထုတ်လွှတ်သောကြောင့် ရေကြီးအမြင့်ဆုံးအဆင့်ကို လျှော့ချပေးသည်။"
    },
-   "diagram": "food-chain"
+   "diagram": {
+    "type": "food-chain",
+    "titleMm": "စိမ့်မြေများ၏ ဝန်ဆောင်မှုများ",
+    "titleEn": "Wetland Ecosystem Services",
+    "labels": [
+     "ရေစီမံမှုဝန်ဆောင်မှု",
+     "ဇီဝမျိုးစုံနှင့် လူနေမှုဘဝ",
+     "sun",
+     "plant"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-125",
@@ -4685,7 +6003,17 @@
     "answer": 2,
     "explanationMm": "မိုးရေများစွာက အာဟာရဓာတ်များကို ဆေးကြောသွားသောကြောင့် laterite မြေဆီသည် အာဟာရနည်းပြီး သံဓာတ်ကြောင့် အနီရောင်ရှိသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မြန်မာနိုင်ငံ မြေဆီလွှာများ — Laterite နှင့် Alluvial",
+    "titleEn": "Myanmar Soils",
+    "labels": [
+     "Alluvial မြေဆီ",
+     "Laterite မြေဆီ",
+     "Alluvial သည် မြစ်အနည်မြေဆီဖြစ်သည်",
+     "Laterite သည် အနီရောင်နှင့် အာဟာရနည်းသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-126",
@@ -4722,7 +6050,16 @@
     "answer": 3,
     "explanationMm": "Drip irrigation သည် အပင်အမြစ်အနီးသို့ ရေကို ဖြည်းဖြည်းချင်း တိုက်ရိုက်ပို့ပေးသောကြောင့် ရေဆုံးရှုံးမှုနည်းသည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "ဆည်မြောင်းနှင့် ရေသွင်းနည်းများ",
+    "titleEn": "Irrigation Types",
+    "labels": [
+     "Irrigation Types",
+     "ရေလွှမ်းနှင့် ရေဖျန်းနည်း",
+     "Drip Irrigation"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-127",
@@ -4759,7 +6096,17 @@
     "answer": 0,
     "explanationMm": "လယ်ကွင်းများမှ အာဟာရဓာတ်များ စီးဝင်လာခြင်းက ရေညှိပွားများစေပြီး အောက်ဆီဂျင်လျော့နည်းစေသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မြေဩဇာနှင့် ပိုးသတ်ဆေးများ၏ သက်ရောက်မှု",
+    "titleEn": "Fertiliser and Pesticide Impacts",
+    "labels": [
+     "အထွက်တိုးစေသော်လည်း",
+     "ပိုးသတ်ဆေးအန္တရာယ်",
+     "မြေဩဇာလွန်ကဲလျှင် eutrophication ဖြစ်နိ…",
+     "ပိုးသတ်ဆေးက အကျိုးပြုသက်ရှိများကို ထိခိ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-128",
@@ -4796,7 +6143,17 @@
     "answer": 1,
     "explanationMm": "မျိုးစေ့များကို ကုမ္ပဏီအနည်းငယ်မှ ထိန်းချုပ်ထားလျှင် လယ်သမားများ မှီခိုရမှုအပေါ် စိုးရိမ်မှုရှိသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မျိုးဗီဇပြုပြင်သီးနှံများ GM Crops",
+    "titleEn": "GM Crops",
+    "labels": [
+     "GM သီးနှံဆိုသည်မှာ",
+     "စိုးရိမ်မှုများ",
+     "မျိုးဗီဇပြုပြင်ထားသော သီးနှံဖြစ်သည်",
+     "အထွက်နှင့် ပိုးဒဏ်ခံမှု တိုးနိုင်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-129",
@@ -4833,7 +6190,17 @@
     "answer": 2,
     "explanationMm": "ငါးများ ပြန်လည်ပွားများနိုင်သည်ထက် မြန်ဆန်စွာ ဖမ်းဆီးလျှင် ငါးအုပ်စုများ လျော့နည်းကုန်ခမ်းလာသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရေထွက်ပစ္စည်းမွေးမြူရေးနှင့် ငါးဖမ်းလုပ်ငန်း",
+    "titleEn": "Aquaculture and Fisheries",
+    "labels": [
+     "ငါးဖမ်းလုပ်ငန်း",
+     "Aquaculture",
+     "အလွန်အကျွံဖမ်းခြင်းက ငါးအုပ်စုကုန်ခမ်းစ…",
+     "Aquaculture သည် မွေးမြူရေးဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-130",
@@ -4870,7 +6237,17 @@
     "answer": 2,
     "explanationMm": "သစ်ပင်အမြစ်များ မရှိတော့လျှင် တောင်စောင်းမြေသည် မိုးရေဖြင့် တိုက်စားခံရပြီး မြေပြိုနိုင်ခြေ တိုးလာသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သစ်တောလုပ်ငန်းနှင့် သစ်တောပြုန်းတီးမှု",
+    "titleEn": "Forestry and Deforestation",
+    "labels": [
+     "ပြုန်းတီးရခြင်း",
+     "ရေရှည်တည်တံ့သော သစ်တောစီမံမှု",
+     "မြေချဲ့ထွင်မှုက အဓိကအကြောင်းရင်းဖြစ်သည်",
+     "ပြုန်းတီးမှုက ရေကြီးမှုနှင့် ကာဗွန် တို…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-131",
@@ -4907,7 +6284,17 @@
     "answer": 0,
     "explanationMm": "တူးဖော်မှုမစတင်မီ ပြန်လည်ပြုပြင်ရေးအစီအစဉ်ချခြင်းက ပျက်စီးမှုကို လျှော့ချပြီး ကုန်ကျစရိတ်တာဝန်ကို ရှင်းလင်းစေသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သတ္တုတူးဖော်ပြီး မြေပြန်လည်ပြုပြင်ခြင်း",
+    "titleEn": "Mining Rehabilitation",
+    "labels": [
+     "ပျက်စီးမှုများ",
+     "ပြန်လည်ပြုပြင်ခြင်း",
+     "တူးဖော်မှုက မြေနှင့် ရေကို ပျက်စီးစေသည်",
+     "ပြန်စိုက်ခြင်းနှင့် စောင့်ကြည့်ခြင်း လိ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-132",
@@ -4944,7 +6331,17 @@
     "answer": 0,
     "explanationMm": "မြေအောက်အပူ မြေမျက်နှာပြင်နှင့် နီးသောမီးတောင်ဒေသများတွင် ဘူမိအပူစွမ်းအင် အသင့်တော်ဆုံးဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဘူမိအပူနှင့် ဇီဝလောင်စာစွမ်းအင်",
+    "titleEn": "Geothermal and Biomass Energy",
+    "labels": [
+     "Geothermal စွမ်းအင်",
+     "Biomass စွမ်းအင်",
+     "Geothermal သည် မြေအောက်အပူကို သုံးသည်",
+     "Biomass သည် အော်ဂဲနစ်ပစ္စည်းကို သုံးသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-133",
@@ -4981,7 +6378,17 @@
     "answer": 2,
     "explanationMm": "နေရောင်နှင့် လေစွမ်းအင်သည် အချိန်နှင့်ရာသီဥတုအလိုက် ပြောင်းလဲသောကြောင့် သိုလှောင်မှုလိုအပ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "စွမ်းအင်ကူးပြောင်းမှု Energy Transition",
+    "titleEn": "Energy Transition",
+    "labels": [
+     "ကူးပြောင်းမှုဆိုသည်မှာ",
+     "စိန်ခေါ်မှုများ",
+     "ရုပ်ကြွင်းလောင်စာမှ ကာဗွန်နည်းသို့ ပြော…",
+     "သိုလှောင်မှုနှင့် ကွန်ရက် လိုအပ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-134",
@@ -5018,7 +6425,14 @@
     "answer": 3,
     "explanationMm": "Node ဆိုသည်မှာ လမ်းကြောင်းများ ဆုံစည်းရာနေရာ ဥပမာ မြို့၊ ဆိပ်ကမ်း သို့မဟုတ် ဘူတာဖြစ်သည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "သယ်ယူပို့ဆောင်ရေး ကွန်ရက်များနှင့် Node များ",
+    "titleEn": "Transport Networks and Nodes",
+    "labels": [
+     "Transport Networks and Nodes"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-135",
@@ -5055,7 +6469,14 @@
     "answer": 0,
     "explanationMm": "သင်္ဘောကြီးများ ဘေးကင်းစွာ ကပ်နိုင်ရန် ဆိပ်ကမ်းတွင် ရေနက်မှု လိုအပ်သည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "လေဆိပ်နှင့် ဆိပ်ကမ်း တည်နေရာရွေးချယ်မှု",
+    "titleEn": "Airport and Seaport Location",
+    "labels": [
+     "Airport and Seaport Location"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-136",
@@ -5092,7 +6513,17 @@
     "answer": 1,
     "explanationMm": "ASEAN သည် အရှေ့တောင်အာရှနိုင်ငံများ၏ ဒေသဆိုင်ရာ ကုန်သွယ်ရေးအဖွဲ့ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကုန်သွယ်ရေးအဖွဲ့များနှင့် Globalisation",
+    "titleEn": "Trade Blocs and Globalisation",
+    "labels": [
+     "ကုန်သွယ်ရေးအဖွဲ့များ",
+     "Globalisation ၏ ပထဝီဝင်",
+     "Trade bloc က အဖွဲ့ဝင်အကြား အခွန်လျှော့ခ…",
+     "ထုတ်လုပ်မှုကွင်းဆက်သည် ကမ္ဘာလုံးဆိုင်ရာ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-137",
@@ -5129,7 +6560,23 @@
     "answer": 2,
     "explanationMm": "Ecotourism သည် သဘာဝထိန်းသိမ်းမှုနှင့် ဒေသခံလူထုအကျိုးကို တွဲဖက်ရည်ရွယ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ခရီးသွားလုပ်ငန်း သက်ရောက်မှုနှင့် Ecotourism",
+    "titleEn": "Tourism Impacts and Ecotourism",
+    "labels": [
+     "အကျိုးနှင့် ဆိုးကျိုး",
+     "Ecotourism",
+     "Tourism Impacts and Eco…",
+     "A"
+    ],
+    "values": [
+     51,
+     65,
+     65,
+     85
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-138",
@@ -5166,7 +6613,17 @@
     "answer": 3,
     "explanationMm": "အဆောက်အအုံအားနည်းခြင်းသည် vulnerability မြင့်မားခြင်းဖြစ်ပြီး တူညီသော hazard တွင် ထိခိုက်မှု ပိုကြီးစေသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဘေးအန္တရာယ် Risk ညီမျှခြင်း",
+    "titleEn": "The Hazard Risk Equation",
+    "labels": [
+     "Hazard၊ Exposure၊ Vulnerability",
+     "Risk လျှော့ချခြင်း",
+     "Risk = hazard၊ exposure၊ vulnerability…",
+     "လူနေထိုင်မှုက risk ကို ဖန်တီးသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-139",
@@ -5203,7 +6660,16 @@
     "answer": 0,
     "explanationMm": "ပင်လယ်ရေ ရုတ်တရက်ဆုတ်ခွာခြင်းသည် ဆူနာမီလာနိုင်သော လက္ခဏာဖြစ်ပြီး ကုန်းမြင့်သို့ ချက်ချင်းရွှေ့ရမည်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "ငလျင်နှင့် ဆူနာမီ ကြိုတင်ပြင်ဆင်မှု",
+    "titleEn": "Earthquake and Tsunami Preparedness",
+    "labels": [
+     "Earthquake and Tsunami Prep…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-140",
@@ -5240,7 +6706,17 @@
     "answer": 0,
     "explanationMm": "မြေနိမ့်ဒေသတွင် storm surge ရေကြီးမှုသည် အသေအပျောက်အများဆုံး ဖြစ်စေတတ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မြန်မာနိုင်ငံသို့ ဆိုင်ကလုန်းဝင်ရောက်မှု",
+    "titleEn": "Cyclone Landfall in Myanmar",
+    "labels": [
+     "အန္တရာယ်အရှိဆုံးအပိုင်း",
+     "ကာကွယ်မှုနှင့် သင်ခန်းစာ",
+     "Storm surge သည် အန္တရာယ်အကြီးဆုံးဖြစ်သည်",
+     "မြေနိမ့်မြစ်ဝကျွန်းပေါ် အထိခိုက်ဆုံးဖြစ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-141",
@@ -5277,7 +6753,17 @@
     "answer": 2,
     "explanationMm": "မြေအစိုဓာတ်နည်းပါး၍ သီးနှံများ ထိခိုက်ခြင်းကို agricultural drought ဟု ခေါ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မိုးခေါင်ခြင်း Drought",
+    "titleEn": "Drought",
+    "labels": [
+     "မိုးခေါင်မှုအမျိုးအစားများ",
+     "သက်ရောက်မှုနှင့် တုံ့ပြန်မှု",
+     "မိုးခေါင်မှုသည် အဆင့်သုံးမျိုးရှိသည်",
+     "သီးနှံနှင့် သောက်ရေကို ထိခိုက်စေသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-142",
@@ -5314,7 +6800,17 @@
     "answer": 3,
     "explanationMm": "ခြောက်သွေ့ပူပြင်းပြီး လေတိုက်သောအခြေအနေတွင် တောမီး အမြန်ဆုံး ပျံ့နှံ့သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အပူလှိုင်းနှင့် တောမီးလောင်ကျွမ်းမှု",
+    "titleEn": "Heatwaves and Wildfire",
+    "labels": [
+     "အပူလှိုင်း",
+     "တောမီး",
+     "အပူလှိုင်းသည် အားနည်းသူများကို အထိခိုက်…",
+     "ခြောက်သွေ့မှုနှင့် လေက တောမီးကို ပျံ့နှ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-143",
@@ -5351,7 +6847,16 @@
     "answer": 0,
     "explanationMm": "ကမ်းရိုးတန်းတောင်တန်းများက စိုစွတ်လေမှ မိုးကို ချထားသောကြောင့် အလယ်ပိုင်းသည် rain shadow တွင် ရှိနေသည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "မုတ်သုံဖြစ်ပေါ်ပုံ အသေးစိတ်",
+    "titleEn": "Monsoon Mechanisms",
+    "labels": [
+     "Monsoon Mechanisms",
+     "ကုန်းမြေနှင့် ပင်လယ် အပူချိန်ကွာခ…",
+     "တောင်တန်းများ၏ အခန်းကဏ္ဍ"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-144",
@@ -5388,7 +6893,17 @@
     "answer": 1,
     "explanationMm": "El Niño ကာလတွင် အရှေ့တောင်အာရှသည် ပုံမှန်ထက် ပူပြင်းခြောက်သွေ့တတ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "El Niño နှင့် La Niña",
+    "titleEn": "El Niño and La Niña",
+    "labels": [
+     "El Niño",
+     "La Niña",
+     "El Niño တွင် ပစိဖိတ်ရေ ပူလာသည်",
+     "La Niña တွင် ပစိဖိတ်ရေ အေးလာသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-145",
@@ -5425,7 +6940,17 @@
     "answer": 1,
     "explanationMm": "လမင်းနှင့် နေတို့ တတန်းတည်းကျသောအခါ ဆွဲငင်အားပေါင်းစပ်ပြီး spring tide ဖြစ်ပေါ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သမုဒ္ဒရာဆားငန်အဆင့်နှင့် ဒီရေများ",
+    "titleEn": "Ocean Salinity and Tides",
+    "labels": [
+     "ဆားငန်အဆင့်",
+     "ဒီရေဖြစ်ပေါ်ပုံ",
+     "အငွေ့ပျံမှုများလျှင် ဆားငန်အဆင့် မြင့်သ…",
+     "လမင်းဆွဲငင်အားက ဒီရေကို ဖြစ်စေသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-146",
@@ -5462,7 +6987,14 @@
     "answer": 3,
     "explanationMm": "စစ်ကိုင်းနှင့် မကွေးတိုင်းဒေသကြီးနှစ်ခုစလုံးကို ဧရာဝတီမြစ် ဖြတ်သန်းစီးဆင်းသည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "စစ်ကိုင်းနှင့် မကွေးတိုင်းဒေသကြီး ပထဝီဝင်",
+    "titleEn": "Sagaing and Magway Regions",
+    "labels": [
+     "Sagaing and Magway Regions"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-147",
@@ -5499,7 +7031,14 @@
     "answer": 0,
     "explanationMm": "မြေနိမ့်သော မြစ်ဝကျွန်းပေါ်ဖြစ်သောကြောင့် ဆိုင်ကလုန်းနှင့် storm surge ဒဏ် ခံရလွယ်သည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "ဧရာဝတီနှင့် ပဲခူးတိုင်းဒေသကြီး ပထဝီဝင်",
+    "titleEn": "Ayeyarwady and Bago Regions",
+    "labels": [
+     "Ayeyarwady and Bago Regions"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-148",
@@ -5536,7 +7075,14 @@
     "answer": 1,
     "explanationMm": "နေပြည်တော်သည် မြန်မာနိုင်ငံ၏ အုပ်ချုပ်ရေးမြို့တော်ဖြစ်သည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "ရန်ကုန်၊ မန္တလေးနှင့် နေပြည်တော်",
+    "titleEn": "Yangon, Mandalay and Naypyidaw",
+    "labels": [
+     "Yangon, Mandalay and Naypyidaw"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-149",
@@ -5573,7 +7119,14 @@
     "answer": 2,
     "explanationMm": "ကျွန်းများစွာပါဝင်သော မြိတ်ကျွန်းစုသည် တနင်္သာရီတိုင်းဒေသကြီးတွင် တည်ရှိသည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "ကရင်၊ မွန်နှင့် တနင်္သာရီ ကမ်းရိုးတန်း",
+    "titleEn": "Kayin, Mon and Tanintharyi Coast",
+    "labels": [
+     "Kayin, Mon and Tanintharyi Co…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-150",
@@ -5610,7 +7163,14 @@
     "answer": 3,
     "explanationMm": "ခါကာဘိုရာဇီတောင်သည် ကချင်ပြည်နယ်မြောက်ပိုင်းတွင် တည်ရှိသည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "ကချင်နှင့် ချင်းပြည်နယ် တောင်တန်းဒေသများ",
+    "titleEn": "Kachin and Chin Highlands",
+    "labels": [
+     "Kachin and Chin Highlands"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-151",
@@ -5647,7 +7207,17 @@
     "answer": 0,
     "explanationMm": "သမုဒ္ဒရာကျောက်ချပ်သည် ကုန်းမြေကျောက်ချပ်ထက် သိပ်သည်းဆများသောကြောင့် အောက်သို့ ငုပ်လျှိုးသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ပေါင်းဆုံကျောက်ချပ်နယ်နိမိတ်နှင့် Subduction အသေးစိတ်",
+    "titleEn": "Convergent Boundaries and Subduction in Detail",
+    "labels": [
+     "Subduction ဖြစ်စဉ်",
+     "ကုန်းချပ်နှစ်ခု တိုက်မိခြင်း",
+     "သမုဒ္ဒရာချပ်သည် သိပ်သည်းဆကြောင့် ငုပ်လျ…",
+     "ငုပ်လျှိုးမှုက magma နှင့် မီးတောင်ဖြစ်…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-152",
@@ -5684,7 +7254,17 @@
     "answer": 1,
     "explanationMm": "Transform နယ်နိမိတ်တွင် ကျောက်ချပ်နှစ်ခု ဘေးတိုက်ပွတ်တိုက် ရွေ့လျားကြသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကွဲထွက်နှင့် ဘေးတိုက်ရွေ့ ကျောက်ချပ်နယ်နိမိတ်များ",
+    "titleEn": "Divergent and Transform Boundaries",
+    "labels": [
+     "ကွဲထွက်နယ်နိမိတ်",
+     "ဘေးတိုက်ရွေ့နယ်နိမိတ်",
+     "ကွဲထွက်ရာတွင် ကျောက်ချပ်အသစ် ဖြစ်ပေါ်သည်",
+     "Transform တွင် ဘေးတိုက်ပွတ်တိုက်ရွေ့သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-153",
@@ -5721,7 +7301,16 @@
     "answer": 2,
     "explanationMm": "မြေမျက်နှာပြင်လှိုင်းများသည် လှုပ်ခါမှုကြီးမားသောကြောင့် အဆောက်အအုံပျက်စီးမှု အများဆုံး ဖြစ်စေတတ်သည်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "ငလျင်လှိုင်းများနှင့် ပြင်းအားတိုင်းတာခြင်း",
+    "titleEn": "Seismic Waves and Measuring Earthquakes",
+    "labels": [
+     "Seismic Waves and Measuring…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-154",
@@ -5758,7 +7347,17 @@
     "answer": 3,
     "explanationMm": "အရည်ကျဲ lava ကျယ်ကျယ်ပြန့်ပြန့် စီးဆင်းသောကြောင့် shield မီးတောင်သည် စောင်းပြေပြီး ကျယ်ပြန့်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မီးတောင်ပုံသဏ္ဍာန်နှင့် ပေါက်ကွဲမှုအမျိုးအစားများ",
+    "titleEn": "Volcano Shapes and Eruption Types",
+    "labels": [
+     "Shield နှင့် Composite",
+     "ပေါက်ကွဲမှုကို ထိန်းချုပ်သောအချက်",
+     "Shield မီးတောင် စောင်းပြေပြီး lava ကျဲသ…",
+     "Composite မီးတောင် မတ်စောက်ပြီး အလွှာမျ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-155",
@@ -5795,7 +7394,17 @@
     "answer": 0,
     "explanationMm": "စိုစွတ်အပူပိုင်းတွင် ပြင်းထန်ဓာတုဆွေးမြေ့မှုကြောင့် ပျော်ဝင်လွယ်သောဓာတ်များ ထွက်သွားပြီး laterite ဖြစ်ပေါ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "စိုစွတ်အပူပိုင်းဒေသတွင် ကျောက်ဆွေးမြေ့မှု",
+    "titleEn": "Weathering in Humid Tropical Climates",
+    "labels": [
+     "ဓာတုဆွေးမြေ့မှု အားကောင်းခြင်း",
+     "Laterite ဖြစ်ပေါ်ခြင်း",
+     "အပူနှင့် မိုးက ဓာတုဆွေးမြေ့မှုကို မြန်စ…",
+     "Hydrolysis က သတ္တုများကို clay ဖြစ်စေသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-156",
@@ -5832,7 +7441,23 @@
     "answer": 2,
     "explanationMm": "သဲအမှုန်များ ကြီးပြီး ကြားနေရာများသောကြောင့် သဲမြေသည် ရေအမြန်ဆုံး စီးထွက်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မြေဆီလွှာဂုဏ်သတ္တိများ — Texture၊ pH နှင့် အာဟာရ",
+    "titleEn": "Soil Properties: Texture, pH and Fertility",
+    "labels": [
+     "Texture နှင့် ရေထိန်းမှု",
+     "pH နှင့် အာဟာရ",
+     "Soil Properties: Textur…",
+     "A"
+    ],
+    "values": [
+     38,
+     89,
+     56,
+     55
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-157",
@@ -5869,7 +7494,17 @@
     "answer": 2,
     "explanationMm": "ကျောက်ချပ်တစ်ခု အခြားတစ်ခုအောက် ငုပ်လျှိုးသောနေရာတွင် နက်ရှိုင်းသော trench ဖြစ်ပေါ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သမုဒ္ဒရာကြမ်းပြင် မြေမျက်နှာသွင်ပြင်",
+    "titleEn": "Ocean Floor Features",
+    "labels": [
+     "ကမ်းခြေမှ နက်ရှိုင်းရာသို့",
+     "Ridge နှင့် Trench",
+     "Shelf သည် ရေတိမ်ပြီး ငါးပေါကြွယ်ဝသည်",
+     "Ridge သည် ကွဲထွက်နယ်နိမိတ်တွင် ဖြစ်ပေါ်…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-158",
@@ -5906,7 +7541,16 @@
     "answer": 3,
     "explanationMm": "ရေတိမ်လာသောအခါ ဆူနာမီအလျင် နှေးသွားပြီး လှိုင်းအမြင့် တိုးလာသည်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "ဆူနာမီ ဖြစ်ပေါ်ပုံနှင့် ပျံ့နှံ့ပုံ",
+    "titleEn": "How Tsunamis Form and Travel",
+    "labels": [
+     "How Tsunamis Form and Travel",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-159",
@@ -5943,7 +7587,17 @@
     "answer": 0,
     "explanationMm": "ကမ္ဘာ့ဝင်ရိုး စောင်းနေမှုကြောင့် နေရောင်ခြည်ကျရောက်ပုံ ပြောင်းလဲပြီး ရာသီများ ဖြစ်ပေါ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နေရောင်ခြည်စွမ်းအင်နှင့် ရာသီများ ဖြစ်ပေါ်ပုံ",
+    "titleEn": "Insolation and the Seasons",
+    "labels": [
+     "ဝင်ရိုးစောင်းခြင်း",
+     "နေ့အရှည်နှင့် အပူချိန်",
+     "ဝင်ရိုးစောင်းမှုက ရာသီများ ဖြစ်စေသည်",
+     "ကမ္ဘာခြမ်းနှစ်ခုတွင် ရာသီပြောင်းပြန်ဖြစ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-160",
@@ -5980,7 +7634,17 @@
     "answer": 1,
     "explanationMm": "လေသည် နှင်းရည်အမှတ်အထိ အေးလာသောအခါ ရေငွေ့ငွေ့ရည်ဖွဲ့ပြီး မြူဖြစ်ပေါ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "စိုထိုင်းဆ၊ နှင်းရည်အမှတ်နှင့် မြူ",
+    "titleEn": "Humidity, Dew Point and Fog",
+    "labels": [
+     "စိုထိုင်းဆ တိုင်းတာခြင်း",
+     "နှင်းရည်အမှတ်နှင့် မြူ",
+     "ပူသောလေသည် ရေငွေ့ပိုထိန်းနိုင်သည်",
+     "နှင်းရည်အမှတ်ရောက်လျှင် ငွေ့ရည်ဖွဲ့သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-161",
@@ -6017,7 +7681,17 @@
     "answer": 3,
     "explanationMm": "Cumulonimbus တိမ်သည် မြင့်မားစွာ ကြီးထွားပြီး မိုးကြိုး၊ လေပြင်းနှင့် မိုးသည်းထန်မှု ဖြစ်စေသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "တိမ်အမျိုးအစားများနှင့် မိုးဖြစ်ပေါ်ပုံ",
+    "titleEn": "Cloud Types and How Rain Forms",
+    "labels": [
+     "တိမ်အမျိုးအစားများ",
+     "မိုးစက် ကြီးထွားခြင်း",
+     "Cumulonimbus က မိုးကြိုးမုန်တိုင်း ဖြစ်…",
+     "Stratus သည် အလွှာလိုက်တိမ်ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-162",
@@ -6054,7 +7728,17 @@
     "answer": 3,
     "explanationMm": "အေးသောလေသည် ပူသောလေအောက် တွန်းဝင်ပြီး ပူသောလေကို အလျင်အမြန် တက်စေသောအခါ cold front ဖြစ်ပေါ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လေထုအစုများနှင့် Front များ",
+    "titleEn": "Air Masses and Weather Fronts",
+    "labels": [
+     "လေထုအစုများ",
+     "Front ဖြစ်ပေါ်ခြင်း",
+     "လေထုအစုသည် အပူနှင့် စိုထိုင်းဆ တူညီသောလ…",
+     "Front သည် လေထုအစုနှစ်ခု နယ်နိမိတ်ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-163",
@@ -6091,7 +7775,17 @@
     "answer": 0,
     "explanationMm": "Anticyclone တွင် လေအောက်သို့ဆင်းသောကြောင့် တိမ်နည်းပြီး ရာသီဥတု တည်ငြိမ်တတ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လေဖိအားနည်းရပ်ဝန်းနှင့် လေဖိအားများရပ်ဝန်း",
+    "titleEn": "Depressions and Anticyclones",
+    "labels": [
+     "Depression",
+     "Anticyclone",
+     "Depression တွင် လေတက်ပြီး မိုးရွာတတ်သည်",
+     "Anticyclone တွင် လေဆင်းပြီး ကြည်လင်တတ်သ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-164",
@@ -6128,7 +7822,17 @@
     "answer": 1,
     "explanationMm": "ကုန်းမြေမြန်မြန်ပူလာပြီး လေတက်သွားသောအခါ ပင်လယ်မှ အေးသောလေ ဝင်ရောက်လာသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဒေသခံလေများ — ပင်လယ်လေ၊ တောင်လေနှင့် Foehn",
+    "titleEn": "Local Winds: Sea Breezes, Katabatic and Foehn Winds",
+    "labels": [
+     "ပင်လယ်လေနှင့် ကုန်းလေ",
+     "တောင်လေများ",
+     "နေ့ဘက် ပင်လယ်လေ၊ ညဘက် ကုန်းလေ တိုက်သည်",
+     "Katabatic လေသည် တောင်စောင်းဆင်းသောအေးလေ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-165",
@@ -6165,7 +7869,17 @@
     "answer": 2,
     "explanationMm": "သစ်ပင်အရိပ်အောက်တွင် နေရောင်တိုက်ရိုက်မကျသောကြောင့် အပူချိန် ပိုနိမ့်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အသေးစားရာသီဥတု Microclimate",
+    "titleEn": "Microclimates",
+    "labels": [
+     "Microclimate ဆိုသည်မှာ",
+     "အသုံးချမှုနှင့် တိုင်းတာမှု",
+     "Microclimate သည် နေရာငယ်၏ ရာသီဥတုဖြစ်သည်",
+     "အရိပ်နှင့် လေကွယ်မှုက သက်ရောက်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-166",
@@ -6202,7 +7916,23 @@
     "answer": 3,
     "explanationMm": "တောင်ကမ္ဘာခြမ်းတွင် ဒီဇင်ဘာနှင့် ဇန်နဝါရီလများသည် နွေရာသီဖြစ်ပြီး အပူဆုံးဖြစ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Köppen ရာသီဥတုခွဲခြားမှုနှင့် ဒေတာဖတ်ခြင်း",
+    "titleEn": "Köppen Climate Classification and Data Skills",
+    "labels": [
+     "ခွဲခြားမှုအခြေခံ",
+     "Climate graph ခွဲခြမ်းခြင်း",
+     "Köppen Climate Classifi…",
+     "A"
+    ],
+    "values": [
+     36,
+     58,
+     58,
+     63
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-167",
@@ -6239,7 +7969,17 @@
     "answer": 0,
     "explanationMm": "လမ်းကြောင်းတစ်ခုပျက်စီးလျှင်ပင် အခြားလမ်းကြောင်းများဖြင့် သတိပေးချက် ရောက်ရှိနိုင်ရန် ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရာသီဥတုခန့်မှန်းချက်နှင့် ကြိုတင်သတိပေးစနစ်",
+    "titleEn": "Weather Forecasting and Early Warning",
+    "labels": [
+     "ခန့်မှန်းချက်ပြုလုပ်ပုံ",
+     "ကြိုတင်သတိပေးမှု အရေးပါပုံ",
+     "ဒေတာများစွာနှင့် ကွန်ပျူတာပုံစံသုံးသည်",
+     "ကာလရှည်လျှင် မသေချာမှု များလာသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-168",
@@ -6276,7 +8016,16 @@
     "answer": 1,
     "explanationMm": "Knickpoint သည် မြစ်အရှည်ဖြတ်ပိုင်းတွင် ရုတ်တရက် မတ်စောက်သွားသောနေရာဖြစ်ပြီး ရေတံခွန် ဖြစ်ပေါ်တတ်သည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "မြစ်အရှည်ဖြတ်ပိုင်းနှင့် ပြန်လည်နုပျိုခြင်း",
+    "titleEn": "River Long Profiles and Rejuvenation",
+    "labels": [
+     "River Long Profiles and Rej…",
+     "Long profile ပုံသဏ္ဍာန်",
+     "Rejuvenation"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-169",
@@ -6313,7 +8062,17 @@
     "answer": 2,
     "explanationMm": "မြင့်သောနေရာတစ်ခုမှ အရပ်မျက်နှာအနှံ့ စီးထွက်သောမြစ်ကွန်ရက်ကို radial ပုံစံဟု ခေါ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မြစ်ကွန်ရက်ပုံစံများ Drainage Patterns",
+    "titleEn": "Drainage Patterns",
+    "labels": [
+     "အဓိကပုံစံများ",
+     "မြေပုံမှ ကောက်ချက်ချခြင်း",
+     "Dendritic သည် သစ်ကိုင်းပုံစံဖြစ်သည်",
+     "Trellis သည် ထောင့်မှန်နီးပါး ဆုံသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-170",
@@ -6350,7 +8109,17 @@
     "answer": 3,
     "explanationMm": "လှိုင်းဝင်ပုံနှင့် ရေပြန်ဆင်းပုံကွာခြားမှုကြောင့် သဲသည် ကမ်းခြေတစ်လျှောက် zigzag ရွေ့လျားသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကမ်းခြေတစ်လျှောက် အနည်ရွေ့လျားမှုနှင့် သဲတန်း",
+    "titleEn": "Longshore Drift, Spits and Bars",
+    "labels": [
+     "Longshore drift ဖြစ်စဉ်",
+     "Spit နှင့် Bar",
+     "လှိုင်းထောင့်ဝင်မှုက သဲကို တစ်လျှောက်ရွ…",
+     "Spit သည် သဲတန်းရှည်ဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-171",
@@ -6387,7 +8156,16 @@
     "answer": 0,
     "explanationMm": "လှိုင်းမျက်နှာပြင်ကွေးမှုကြောင့် စွမ်းအင်သည် headland ပေါ်တွင် စုစည်းပြီး တိုက်စားမှုပြင်းထန်သည်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "လှိုင်းအလင်းယိုင်မှုနှင့် Headland တိုက်စားမှု",
+    "titleEn": "Wave Refraction and Headland Erosion",
+    "labels": [
+     "Wave Refraction and Headlan…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-172",
@@ -6424,7 +8202,17 @@
     "answer": 0,
     "explanationMm": "Cirque နှစ်ခုကြားတွင် ကျန်ရစ်သော ချွန်ထက်မတ်စောက်သည့် တောင်ရိုးကို arête ဟု ခေါ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရေခဲမြစ် တိုက်စားမှုမြေပုံသဏ္ဍာန်များ အသေးစိတ်",
+    "titleEn": "Glacial Erosion Landforms in Detail",
+    "labels": [
+     "Cirque နှင့် Arête",
+     "U ပုံချိုင့်ဝှမ်း",
+     "Cirque သည် လက်ခုံပုံချိုင့်ဖြစ်သည်",
+     "Arête သည် ဓားသွားကဲ့သို့ တောင်ရိုးဖြစ်သ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-173",
@@ -6461,7 +8249,17 @@
     "answer": 1,
     "explanationMm": "ရေခဲမြစ်သယ်ဆောင်လာပြီး မူရင်းနေရာနှင့်ဝေးရာတွင် ကျန်ရစ်သောကျောက်တုံးကို erratic ဟု ခေါ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရေခဲမြစ် အနည်ချမှုပုံသဏ္ဍာန်များ",
+    "titleEn": "Glacial Deposition Landforms",
+    "labels": [
+     "Moraine အမျိုးအစားများ",
+     "Drumlin နှင့် Erratic",
+     "Till သည် ရေခဲမြစ်သယ်ဆောင်လာသောပစ္စည်းဖြ…",
+     "Terminal moraine သည် ရေခဲအဆုံးတွင် ဖြစ်…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-174",
@@ -6498,7 +8296,17 @@
     "answer": 2,
     "explanationMm": "လခြမ်းပုံသဲခုံကို barchan ဟု ခေါ်ပြီး လေတိုက်ရာဘက်သို့ ရွေ့လျားတတ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လေတိုက်စားမှုနှင့် သဲခုံအမျိုးအစားများ",
+    "titleEn": "Wind Erosion, Dunes and Loess",
+    "labels": [
+     "သဲခုံ ဖြစ်ပေါ်ပုံ",
+     "Loess မြေ",
+     "လေအလျင်ကျလျှင် သဲချထားသည်",
+     "Barchan သည် လခြမ်းပုံသဲခုံဖြစ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-175",
@@ -6535,7 +8343,16 @@
     "answer": 3,
     "explanationMm": "ရေဖမ်းယူခံရပြီးနောက် ကျယ်ပြန့်သောချိုင့်ဝှမ်းအတွင်း ကျန်ရစ်သောမြစ်ငယ်ကို misfit stream ဟု ခေါ်သည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "မြစ်ဖမ်းယူခြင်းနှင့် မြစ်ကွန်ရက်ပြောင်းလဲမှု",
+    "titleEn": "River Capture and Drainage Evolution",
+    "labels": [
+     "River Capture and Drainage…",
+     "River capture ဖြစ်စဉ်",
+     "သက်သေလက္ခဏာများ"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-176",
@@ -6572,7 +8389,17 @@
     "answer": 2,
     "explanationMm": "မြေမျက်နှာပြင်ပေါ်မှ စီးဆင်းသော overland flow သည် မြစ်သို့ အမြန်ဆုံး ရောက်ရှိသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရေစိမ့်ဝင်မှုနှင့် မြေအတွင်း ရေစီးလမ်းကြောင်းများ",
+    "titleEn": "Infiltration and Subsurface Flow Paths",
+    "labels": [
+     "ရေဝင်ရောက်ပုံများ",
+     "ရေစီးနှုန်းအပေါ် သက်ရောက်မှု",
+     "Infiltration သည် မြေအတွင်းစိမ့်ဝင်ခြင်း…",
+     "Overland flow က ရေကြီးမှုမြန်စေသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-177",
@@ -6609,7 +8436,16 @@
     "answer": 2,
     "explanationMm": "Lag time တိုခြင်းသည် မိုးရေမြစ်သို့ အမြန်ရောက်ပြီး ရေကြီးနိုင်ခြေ မြင့်ကြောင်း ပြသည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "Hydrograph ခွဲခြမ်းစိတ်ဖြာမှုနှင့် Lag Time",
+    "titleEn": "Hydrograph Analysis and Lag Time",
+    "labels": [
+     "Hydrograph Analysis and Lag…",
+     "Lag time ဆိုသည်မှာ",
+     "သက်ရောက်သောအချက်များ"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-178",
@@ -6646,7 +8482,16 @@
     "answer": 2,
     "explanationMm": "Discharge သည် ဧရိယာနှင့် အလျင်မြှောက်လဒ်ဖြစ်သောကြောင့် ၂၀ × ၀.၅ = ၁၀ ကုဗမီတာ/စက္ကန့် ဖြစ်သည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "မြစ်ရေစီးပမာဏ တိုင်းတာခြင်းနှင့် Rating Curve",
+    "titleEn": "Measuring River Discharge and Rating Curves",
+    "labels": [
+     "Measuring River Discharge a…",
+     "Discharge တွက်ချက်ခြင်း",
+     "Rating curve အသုံးပြုမှု"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-179",
@@ -6683,7 +8528,16 @@
     "answer": 0,
     "explanationMm": "နှစ် ၁၀၀ တွင် တစ်ကြိမ်ဆိုသည်မှာ နှစ်စဉ်ဖြစ်နိုင်ခြေ ၁% ရှိခြင်းကို ဆိုလိုသည်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "ရေကြီးမှုအကြိမ်ရေနှင့် ပြန်လည်ဖြစ်ပေါ်ကာလ",
+    "titleEn": "Flood Frequency and Return Periods",
+    "labels": [
+     "Flood Frequency and Return…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-180",
@@ -6720,7 +8574,17 @@
     "answer": 1,
     "explanationMm": "ရေငွေ့ပျံလိုအပ်ချက်သည် ရရှိနိုင်သောရေထက် များသောအခါ ရေလိုငွေ ဖြစ်ပေါ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရေဟန်ချက်နှင့် မြေအစိုဓာတ်ဘတ်ဂျက်",
+    "titleEn": "Water Balance and Soil Moisture Budgets",
+    "labels": [
+     "ရေဟန်ချက် ညီမျှခြင်း",
+     "စိုက်ပျိုးရေးအသုံးချမှု",
+     "မိုးရေချိန် = ရေငွေ့ပျံ + စီးထွက် + သို…",
+     "မုတ်သုံတွင် ရေပို၊ ခြောက်ရာသီတွင် ရေလို…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-181",
@@ -6757,7 +8621,16 @@
     "answer": 2,
     "explanationMm": "Confined aquifer သည် ဖိအားအောက်တွင်ရှိသောကြောင့် ရေသည် ပန့်မလိုဘဲ တက်လာသည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "ရေသိုလှောင်ကျောက်လွှာနှင့် Artesian ရေတွင်းများ",
+    "titleEn": "Aquifers and Artesian Wells",
+    "labels": [
+     "Aquifers and Artesian Wells",
+     "Aquifer အမျိုးအစားများ",
+     "Artesian ဖြစ်စဉ်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-182",
@@ -6794,7 +8667,16 @@
     "answer": 3,
     "explanationMm": "ရေချိုအလွန်အကျွံထုတ်ယူသောအခါ ပင်လယ်ရေငန်သည် aquifer အတွင်းသို့ ဝင်ရောက်လာသည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "မြေအောက်ရေ အလွန်အကျွံထုတ်ယူမှုနှင့် ဆားဝင်ရောက်မှု",
+    "titleEn": "Groundwater Over-abstraction and Saline Intrusion",
+    "labels": [
+     "Groundwater Over-abstractio…",
+     "Water table ကျဆင်းခြင်း",
+     "ကမ်းရိုးတန်းဆားဝင်မှု"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-183",
@@ -6831,7 +8713,16 @@
     "answer": 0,
     "explanationMm": "အထက်ပိုင်းဆည်များသည် ရေစီးအချိန်၊ အနည်ပမာဏနှင့် ငါးရွှေ့ပြောင်းမှုတို့ကို ပြောင်းလဲစေနိုင်သည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "နယ်စပ်ဖြတ်မြစ်ဝှမ်း စီမံခန့်ခွဲမှု — မဲခေါင်မြစ်",
+    "titleEn": "Transboundary River Basin Management: The Mekong",
+    "labels": [
+     "Transboundary River Basin M…",
+     "မျှဝေသုံးစွဲရသော မြစ်ဝှမ်း",
+     "ပူးပေါင်းစီမံမှု စိန်ခေါ်ချက်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-184",
@@ -6868,7 +8759,17 @@
     "answer": 1,
     "explanationMm": "အဆင့်တိုင်းတွင် စွမ်းအင်ဆုံးရှုံးမှုများသောကြောင့် အထက်အဆင့်များအတွက် စွမ်းအင်နည်းသွားသည်။"
    },
-   "diagram": "food-chain"
+   "diagram": {
+    "type": "food-chain",
+    "titleMm": "စွမ်းအင်စီးဆင်းမှုနှင့် Trophic အဆင့်များ",
+    "titleEn": "Energy Flow and Trophic Levels",
+    "labels": [
+     "စွမ်းအင်ဆုံးရှုံးမှု",
+     "Pyramid များ",
+     "sun",
+     "plant"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-185",
@@ -6905,7 +8806,17 @@
     "answer": 1,
     "explanationMm": "အာဟာရအများစုသည် အပင်များအတွင်းတွင် ရှိသောကြောင့် တောရှင်းလိုက်လျှင် အာဟာရလည်း ပါသွားသည်။"
    },
-   "diagram": "food-chain"
+   "diagram": {
+    "type": "food-chain",
+    "titleMm": "အာဟာရသံသရာ — မိုးသစ်တောနှင့် သမပိုင်းတောနှိုင်းယှဉ်ချက်",
+    "titleEn": "Nutrient Cycling: Rainforest and Temperate Forest",
+    "labels": [
+     "မိုးသစ်တောသံသရာ",
+     "သမပိုင်းတောသံသရာ",
+     "sun",
+     "plant"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-186",
@@ -6942,7 +8853,17 @@
     "answer": 2,
     "explanationMm": "မြေနှင့် မျိုးစေ့များ ကျန်ရစ်နေသောကြောင့် secondary succession သည် ပိုမိုမြန်ဆန်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ဂေဟစနစ် ဆက်ခံပြောင်းလဲမှု Succession",
+    "titleEn": "Ecological Succession",
+    "labels": [
+     "Primary နှင့် Secondary",
+     "Climax အဆင့်",
+     "Primary သည် မြေမရှိသောနေရာမှ စတင်သည်",
+     "Secondary သည် ပိုမိုမြန်ဆန်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-187",
@@ -6979,7 +8900,17 @@
     "answer": 0,
     "explanationMm": "လေရှူမြစ်များသည် ရေဝပ်ရွှံ့မြေတွင် အပင်အသက်ရှူနိုင်ရန် ကူညီပေးသည်။"
    },
-   "diagram": "food-chain"
+   "diagram": {
+    "type": "food-chain",
+    "titleMm": "ဒီရေတောဂေဟစနစ် အသေးစိတ်",
+    "titleEn": "Mangrove Ecosystems in Detail",
+    "labels": [
+     "အပင်လိုက်လျောညီထွေမှု",
+     "ဂေဟစနစ်အကျိုးကျေးဇူး",
+     "sun",
+     "plant"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-188",
@@ -7016,7 +8947,17 @@
     "answer": 1,
     "explanationMm": "Endemic မျိုးစိတ်သည် သဘာဝအတိုင်း ဒေသတစ်ခုတည်းတွင်သာ တွေ့ရသည်။"
    },
-   "diagram": "food-chain"
+   "diagram": {
+    "type": "food-chain",
+    "titleMm": "ဇီဝမျိုးစုံအချက်အချာဒေသနှင့် ဒေသခံမျိုးစိတ်များ",
+    "titleEn": "Biodiversity Hotspots and Endemism",
+    "labels": [
+     "Hotspot ဆိုသည်မှာ",
+     "Endemism အကြောင်းရင်း",
+     "sun",
+     "plant"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-189",
@@ -7053,7 +8994,17 @@
     "answer": 2,
     "explanationMm": "ဒေသအသစ်တွင် သဘာဝရန်သူမရှိသောကြောင့် ကျူးကျော်မျိုးစိတ်များ လျင်မြန်စွာ ပွားများသည်။"
    },
-   "diagram": "food-chain"
+   "diagram": {
+    "type": "food-chain",
+    "titleMm": "ကျူးကျော်မျိုးစိတ်များနှင့် ဂေဟစနစ်ထိခိုက်မှု",
+    "titleEn": "Invasive Species and Ecosystem Damage",
+    "labels": [
+     "ကျူးကျော်မျိုးစိတ် ဖြစ်ပေါ်ပုံ",
+     "ထိန်းချုပ်မှုနည်းလမ်းများ",
+     "sun",
+     "plant"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-190",
@@ -7090,7 +9041,17 @@
     "answer": 3,
     "explanationMm": "အောက်ဆီဂျင်နည်းသောကြောင့် အပင်အကြွင်းအကျန်များ ဖြည်းဖြည်းသာ ဆွေးမြေ့ပြီး peat ဖြစ်ပေါ်သည်။"
    },
-   "diagram": "food-chain"
+   "diagram": {
+    "type": "food-chain",
+    "titleMm": "မြေဆွေးစိမ့်မြေနှင့် Blue Carbon သိုလှောင်မှု",
+    "titleEn": "Peatlands and Blue Carbon Storage",
+    "labels": [
+     "Peat ဖြစ်ပေါ်ပုံ",
+     "ဖျက်ဆီးမှု၏အန္တရာယ်",
+     "sun",
+     "plant"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-191",
@@ -7127,7 +9088,20 @@
     "answer": 0,
     "explanationMm": "လူငယ်အုပ်စုကြီးများ မိဘအရွယ်ရောက်လာသောအခါ မွေးဖွားမှုများပြားနေသေးသောကြောင့် လူဦးရေဆက်တိုးသည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "လူဦးရေအရှိန်နှင့် အနာဂတ်ကြီးထွားမှု",
+    "titleEn": "Population Momentum and Future Growth",
+    "labels": [
+     "x",
+     "y",
+     "y = a·bˣ",
+     "growth"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-192",
@@ -7164,7 +9138,23 @@
     "answer": 1,
     "explanationMm": "အမျိုးသမီးများသည် ပျမ်းမျှသက်တမ်း ပိုရှည်သောကြောင့် သက်ကြီးအုပ်စုတွင် အရေအတွက်ပိုများသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ကျား-မ အချိုးနှင့် လူမှုသက်ရောက်မှုများ",
+    "titleEn": "Sex Ratios and Social Effects",
+    "labels": [
+     "Sex ratio တိုင်းတာခြင်း",
+     "မညီမျှမှု၏အကျိုးဆက်",
+     "Sex Ratios and Social E…",
+     "A"
+    ],
+    "values": [
+     74,
+     78,
+     74,
+     86
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-193",
@@ -7201,7 +9191,23 @@
     "answer": 2,
     "explanationMm": "ရာသီရွေ့ပြောင်းမှုသည် အလုပ်အကိုင်ရာသီအလိုက် ယာယီရွေ့ပြောင်းလုပ်ကိုင်ခြင်းဖြစ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ရာသီအလိုက် ရွေ့ပြောင်းလုပ်သားများ",
+    "titleEn": "Seasonal and Circular Migration",
+    "labels": [
+     "ရာသီရွေ့ပြောင်းမှု",
+     "အကျိုးနှင့် စိန်ခေါ်မှု",
+     "Seasonal and Circular M…",
+     "A"
+    ],
+    "values": [
+     41,
+     74,
+     53,
+     62
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-194",
@@ -7238,7 +9244,23 @@
     "answer": 3,
     "explanationMm": "ငွေလွှဲပို့မှုဆိုသည်မှာ ပြည်ပလုပ်သားများ နေရပ်မိသားစုများသို့ ပို့သောငွေဖြစ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "နိုင်ငံတကာလုပ်သားရွေ့ပြောင်းမှုနှင့် ငွေလွှဲပို့မှု",
+    "titleEn": "International Labour Migration and Remittances",
+    "labels": [
+     "ငွေလွှဲပို့မှု၏ အခန်းကဏ္ဍ",
+     "အန္တရာယ်နှင့် ကုန်ကျစရိတ်",
+     "International Labour Mi…",
+     "A"
+    ],
+    "values": [
+     61,
+     45,
+     60,
+     87
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-195",
@@ -7275,7 +9297,23 @@
     "answer": 0,
     "explanationMm": "မွေးဖွားနှုန်းကျဆင်းပြီး သက်တမ်းရှည်လာသောအခါ သက်ကြီးရွယ်အိုအချိုး မြင့်မားလာသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "သက်ကြီးလူဦးရေနှင့် စောင့်ရှောက်မှုစီးပွားရေး",
+    "titleEn": "Ageing Populations and the Care Economy",
+    "labels": [
+     "သက်ကြီးလာခြင်း အကြောင်းရင်း",
+     "စိန်ခေါ်မှုနှင့် တုံ့ပြန်မှု",
+     "Ageing Populations and…",
+     "A"
+    ],
+    "values": [
+     42,
+     59,
+     54,
+     55
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-196",
@@ -7312,7 +9350,23 @@
     "answer": 1,
     "explanationMm": "ပညာရေးနှင့် အလုပ်အကိုင်ရရှိသောလူငယ်များသည် စီးပွားရေးတိုးတက်မှုကို မောင်းနှင်နိုင်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "လူငယ်များပြားမှုနှင့် အလုပ်အကိုင်ဖန်တီးရေး",
+    "titleEn": "Youth Bulge and Employment",
+    "labels": [
+     "Youth bulge ဆိုသည်မှာ",
+     "အလုပ်မရှိလျှင် အန္တရာယ်",
+     "Youth Bulge and Employm…",
+     "A"
+    ],
+    "values": [
+     39,
+     48,
+     66,
+     60
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-197",
@@ -7349,7 +9403,20 @@
     "answer": 2,
     "explanationMm": "Boserup အရ လူဦးရေဖိအားသည် နည်းပညာအသစ်တီထွင်မှုကို တွန်းအားပေးနိုင်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "သယ်ဆောင်နိုင်စွမ်းနှင့် လူဦးရေအမြင်များ",
+    "titleEn": "Carrying Capacity: Malthus and Boserup",
+    "labels": [
+     "x",
+     "y",
+     "Carrying Capacity: Malthus…",
+     "Malthus ၏အမြင်"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-198",
@@ -7386,7 +9453,23 @@
     "answer": 2,
     "explanationMm": "HDI သည် ဝင်ငွေအပြင် သက်တမ်းနှင့် ပညာရေးကိုပါ ပေါင်းစပ်တိုင်းတာသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "လူ့ဖွံ့ဖြိုးမှုညွှန်းကိန်း HDI နှင့် ဆင်းရဲမှုတိုင်းတာခြင်း",
+    "titleEn": "HDI and Measuring Poverty",
+    "labels": [
+     "HDI အစိတ်အပိုင်းများ",
+     "ဆင်းရဲမှုပုံစံများ",
+     "HDI and Measuring Pover…",
+     "A"
+    ],
+    "values": [
+     60,
+     84,
+     31,
+     68
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-199",
@@ -7423,7 +9506,20 @@
     "answer": 0,
     "explanationMm": "Situation ဆိုသည်မှာ လမ်းကြောင်းများနှင့် အခြားနေရာများနှင့် ဆက်နွယ်သောအနေအထားဖြစ်သည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "အခြေချနေရာရွေးချယ်မှုနှင့် လုပ်ဆောင်ချက်",
+    "titleEn": "Settlement Site, Situation and Function",
+    "labels": [
+     "x",
+     "y",
+     "Settlement Site, Situation…",
+     "Site နှင့် Situation"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-200",
@@ -7460,7 +9556,14 @@
     "answer": 1,
     "explanationMm": "အထူးကုဝန်ဆောင်မှုအတွက် လူများသည် ဝေးဝေးသွားရောက်ကြသောကြောင့် နယ်ပယ်ကျယ်ပြန့်သည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "ဗဟိုနေရာသီအိုရီနှင့် ဝန်ဆောင်မှုနယ်ပယ်",
+    "titleEn": "Central Place Theory and Sphere of Influence",
+    "labels": [
+     "Central Place Theory and Sphe…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-201",
@@ -7497,7 +9600,16 @@
     "answer": 2,
     "explanationMm": "မြို့ပြပြန့်နှံ့မှုကြောင့် စိုက်မြေဆုံးရှုံးပြီး နေ့စဉ်ခရီးအကွာအဝေးများ ရှည်လာသည်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "မြို့ပြပြန့်နှံ့မှုနှင့် မြို့ပတ်လည်ဒေသ",
+    "titleEn": "Urban Sprawl and the Rural-Urban Fringe",
+    "labels": [
+     "Urban Sprawl and the Rural-…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-202",
@@ -7534,7 +9646,17 @@
     "answer": 2,
     "explanationMm": "အိမ်ရာဈေးနှုန်းတက်လာသောအခါ ဝင်ငွေနည်းဒေသခံများ နေရာရွှေ့ပြောင်းရနိုင်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မြို့ပြပြန်လည်ဖွံ့ဖြိုးမှုနှင့် Gentrification",
+    "titleEn": "Urban Regeneration and Gentrification",
+    "labels": [
+     "Regeneration ဆိုသည်မှာ",
+     "Gentrification စိန်ခေါ်မှု",
+     "Regeneration က ဟောင်းနွမ်းဒေသကို ပြန်လည…",
+     "Gentrification က ဒေသခံများကို ရွှေ့ပြော…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-203",
@@ -7571,7 +9693,17 @@
     "answer": 0,
     "explanationMm": "သတ်မှတ်နေရာနှင့် အခြေခံဝန်ဆောင်မှုများပေးခြင်းက ဈေးသည်ဝင်ငွေနှင့် မြို့သန့်ရှင်းမှုနှစ်ခုစလုံးကို ထောက်ပံ့သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အလွတ်သဘောစီးပွားရေးနှင့် လမ်းဘေးဈေးသည်များ",
+    "titleEn": "The Informal Economy and Street Vendors",
+    "labels": [
+     "အလွတ်သဘောစီးပွားရေး",
+     "စီမံခန့်ခွဲမှုစိန်ခေါ်ချက်",
+     "အလွတ်သဘောလုပ်ငန်းသည် ဝင်ငွေအရေးကြီးသည်",
+     "အတင်းဖယ်ရှားခြင်းက ဆင်းရဲသားများကို ထိခ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-204",
@@ -7608,7 +9740,17 @@
     "answer": 1,
     "explanationMm": "ကိုယ်ရေးအချက်အလက်လုံခြုံရေးနှင့် ဒစ်ဂျစ်တယ်လက်လှမ်းမီမှုကွာဟချက်တို့သည် အဓိကစိုးရိမ်စရာများဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Smart City နည်းပညာနှင့် အကဲဖြတ်ချက်",
+    "titleEn": "Smart Cities: Technology and Evaluation",
+    "labels": [
+     "Smart city ဆိုသည်မှာ",
+     "အကဲဖြတ်ချက်",
+     "ဒေတာနှင့် အာရုံခံကိရိယာဖြင့် ထိရောက်မှု…",
+     "ကိုယ်ရေးလုံခြုံရေးနှင့် ကွာဟချက်ကို စဉ်…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-205",
@@ -7645,7 +9787,17 @@
     "answer": 2,
     "explanationMm": "ပန်းခြံ၊ စိမ့်မြေနှင့် ရေစိမ့်နိုင်သောမျက်နှာပြင်များက မိုးရေကို စုပ်ယူသိုလှောင်ပြီး ရေကြီးမှုလျှော့ချသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မြို့ပြရေကြီးမှုနှင့် Sponge City ဒီဇိုင်း",
+    "titleEn": "Urban Flooding and Sponge City Design",
+    "labels": [
+     "မြို့ပြရေကြီးမှု အကြောင်းရင်း",
+     "Sponge city နည်းလမ်းများ",
+     "ရေမစိမ့်နိုင်သောမျက်နှာပြင်က ရေကြီးမှုတ…",
+     "Sponge city က မိုးရေစုပ်ယူသိုလှောင်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-206",
@@ -7682,7 +9834,17 @@
     "answer": 3,
     "explanationMm": "Primate city သည် ဒုတိယမြို့ထက် အလွန်ကြီးမားပြီး နိုင်ငံကို လွှမ်းမိုးသောမြို့ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "Primate City နှင့် မြို့ပြအဓိကကျမှု",
+    "titleEn": "Primate Cities and Urban Primacy",
+    "labels": [
+     "Primate city ဆိုသည်မှာ",
+     "အကျိုးနှင့် ပြဿနာ",
+     "အကြီးဆုံးမြို့က အလွန်လွှမ်းမိုးနေခြင်းဖ…",
+     "ရင်းနှီးမြှုပ်နှံမှုဆွဲဆောင်သော်လည်း ဖိ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-207",
@@ -7719,7 +9881,23 @@
     "answer": 0,
     "explanationMm": "ပဲပင်အမြစ်ရှိ ဘက်တီးရီးယားများသည် လေထဲမှ နိုက်ထရိုဂျင်ကို မြေအတွင်း ဖြည့်တင်းပေးသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မြေဆီဩဇာစီမံမှုနှင့် သီးနှံအလှည့်ကျစိုက်ပျိုးခြင်း",
+    "titleEn": "Soil Fertility Management and Crop Rotation",
+    "labels": [
+     "သီးနှံအလှည့်ကျစိုက်ပျိုးခြင်း",
+     "အော်ဂဲနစ်ပစ္စည်းထည့်သွင်းခြင်း",
+     "Soil Fertility Manageme…",
+     "A"
+    ],
+    "values": [
+     53,
+     45,
+     58,
+     79
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-208",
@@ -7756,7 +9934,17 @@
     "answer": 1,
     "explanationMm": "လိုအပ်သောနေရာတွင်သာ တိကျစွာပေးခြင်းဖြင့် အလဟဿဖြစ်မှုကို လျှော့ချသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "တိကျစိုက်ပျိုးရေး Precision Agriculture",
+    "titleEn": "Precision Agriculture",
+    "labels": [
+     "နည်းပညာအသုံးပြုမှု",
+     "အကျိုးနှင့် အတားအဆီး",
+     "GPS နှင့် အာရုံခံကိရိယာဖြင့် တိကျစွာ စီ…",
+     "ရေနှင့် မြေဩဇာ အလဟဿလျော့နည်းသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-209",
@@ -7793,7 +9981,17 @@
     "answer": 2,
     "explanationMm": "ဝင်ငွေရင်းမြစ်များစွာနှင့် မြေကာကွယ်မှုကြောင့် စိုက်ပျိုးရေးခံနိုင်ရည် တိုးတက်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သစ်တောနှင့် စိုက်ပျိုးရေး ရောနှောစနစ် Agroforestry",
+    "titleEn": "Agroforestry and Mixed Farming Resilience",
+    "labels": [
+     "Agroforestry ဆိုသည်မှာ",
+     "ခံနိုင်ရည်တိုးတက်မှု",
+     "သစ်ပင်နှင့် သီးနှံ/မွေးမြူရေး ပေါင်းစပ်…",
+     "ဝင်ငွေရင်းမြစ်များစွာက ခံနိုင်ရည်တိုးစေ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-210",
@@ -7830,7 +10028,17 @@
     "answer": 3,
     "explanationMm": "အနားပေးကာလတိုလာလျှင် မြေအာဟာရမပြည့်မီသောကြောင့် အထွက်နှုန်းကျဆင်းပြီး တိုက်စားမှုတိုးလာသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရွှေ့ပြောင်းတောင်ယာ အနားပေးကာလနှင့် ရေရှည်တည်တံ့မှု",
+    "titleEn": "Shifting Cultivation, Fallow Periods and Sustainability",
+    "labels": [
+     "အနားပေးကာလ အရေးပါမှု",
+     "ရေရှည်တည်တံ့သော ပြောင်းလဲမှု",
+     "အနားပေးကာလရှည်လျှင် မြေပြန်လည်ကောင်းမွန…",
+     "ကာလတိုလာလျှင် အထွက်ကျပြီး တိုက်စားမှုတိ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-211",
@@ -7867,7 +10075,16 @@
     "answer": 0,
     "explanationMm": "လယ်မြေကို အချိန်အခါအလိုက် ရေထုတ်ခြင်းက မီသိန်းထုတ်လွှတ်မှုနှင့် ရေသုံးစွဲမှုကို လျှော့ချသည်။"
    },
-   "diagram": "wave"
+   "diagram": {
+    "type": "wave",
+    "titleMm": "စပါးစိုက်ပျိုးမှုနှင့် မီသိန်းထုတ်လွှတ်မှု",
+    "titleEn": "Rice Cultivation and Methane Emissions",
+    "labels": [
+     "Rice Cultivation and Methan…",
+     "wavelength λ",
+     "amplitude"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-212",
@@ -7904,7 +10121,17 @@
     "answer": 1,
     "explanationMm": "သိုလှောင်မှု၊ သယ်ယူပို့ဆောင်မှုနှင့် ညှိနှိုင်းနိုင်စွမ်းမရှိလျှင် လယ်သမားရရှိသောအချိုး နည်းတတ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "စာချုပ်စိုက်ပျိုးရေးနှင့် တန်ဖိုးကွင်းဆက်",
+    "titleEn": "Contract Farming and Agricultural Value Chains",
+    "labels": [
+     "စာချုပ်စိုက်ပျိုးရေး",
+     "တန်ဖိုးကွင်းဆက်",
+     "စာချုပ်က ဈေးကွက်သေချာမှုပေးသည်",
+     "မမျှတသောစာချုပ်သည် အန္တရာယ်ရှိသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-213",
@@ -7941,7 +10168,17 @@
     "answer": 2,
     "explanationMm": "အထွက်နှုန်းတိုးစေခြင်းနှင့်အတူ ခံနိုင်ရည်ရှိခြင်းနှင့် ထုတ်လွှတ်မှုလျှော့ချခြင်းတို့ကို ရည်မှန်းသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ရာသီဥတုနှင့် လိုက်လျောညီထွေစိုက်ပျိုးရေး",
+    "titleEn": "Climate-Smart Agriculture",
+    "labels": [
+     "အဓိကရည်မှန်းချက်များ",
+     "လက်တွေ့နည်းလမ်းများ",
+     "အထွက်၊ ခံနိုင်ရည်နှင့် ထုတ်လွှတ်မှုလျှေ…",
+     "သီးနှံစုံလင်မှုက အန္တရာယ်လျှော့ချသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-214",
@@ -7978,7 +10215,17 @@
     "answer": 3,
     "explanationMm": "မြေပိုင်ဆိုင်မှုသေချာလျှင် လယ်သမားများသည် ရေရှည်ရင်းနှီးမြှုပ်နှံမှုများ ပြုလုပ်လိုစိတ်ရှိသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မြေပိုင်ဆိုင်မှုနှင့် လယ်မြေအစိတ်အပိုင်းကွဲခြင်း",
+    "titleEn": "Land Tenure and Farm Fragmentation",
+    "labels": [
+     "မြေပိုင်ဆိုင်မှုလုံခြုံရေး",
+     "လယ်မြေကွဲပြားခြင်း",
+     "ပိုင်ဆိုင်မှုလုံခြုံလျှင် ရင်းနှီးမြှုပ…",
+     "မြေကွဲပြားမှုက ထိရောက်မှုလျှော့ချသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-215",
@@ -8015,7 +10262,23 @@
     "answer": 0,
     "explanationMm": "ကျွမ်းကျင်လုပ်သား၊ ပေးသွင်းသူများနှင့် အခြေခံအဆောက်အအုံမျှဝေနိုင်ခြင်းကြောင့် လုပ်ငန်းများ စုစည်းကြသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "စက်မှုစုစည်းမှုနှင့် အထူးစီးပွားရေးဇုန်များ",
+    "titleEn": "Industrial Clusters and Special Economic Zones",
+    "labels": [
+     "Agglomeration အကျိုး",
+     "အထူးစီးပွားရေးဇုန်",
+     "Industrial Clusters and…",
+     "A"
+    ],
+    "values": [
+     35,
+     70,
+     53,
+     72
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-216",
@@ -8052,7 +10315,14 @@
     "answer": 1,
     "explanationMm": "ICT လုပ်ငန်းများသည် ကျွမ်းကျင်လုပ်သားနှင့် အင်တာနက်ကောင်းမွန်မှုအပေါ် အဓိကမှီခိုသည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "နေရာရွေးချယ်မှုလွတ်လပ်သော လုပ်ငန်းများနှင့် ICT",
+    "titleEn": "Footloose Industries and ICT Location",
+    "labels": [
+     "Footloose Industries and ICT…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-217",
@@ -8089,7 +10359,17 @@
     "answer": 2,
     "explanationMm": "အရင်းအမြစ်ဝင်ငွေများပြားသော်လည်း မတည်ငြိမ်မှုနှင့် အခြားကဏ္ဍအားနည်းခြင်းတို့ ဖြစ်ပေါ်နိုင်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သဘာဝအရင်းအမြစ်ကျိန်စာနှင့် တန်ဖိုးကွင်းဆက်",
+    "titleEn": "The Resource Curse and Extractive Value Chains",
+    "labels": [
+     "Resource curse ဆိုသည်မှာ",
+     "ရှောင်ရှားနည်းများ",
+     "အရင်းအမြစ်ကြွယ်ဝမှုက အမြဲတမ်းကောင်းကျို…",
+     "ပွင့်လင်းမှုနှင့် ကဏ္ဍစုံလင်မှု လိုအပ်သ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-218",
@@ -8126,7 +10406,17 @@
     "answer": 3,
     "explanationMm": "လျှပ်စစ်ပိုလျှံသောအချိန်တွင် ရေကိုအမြင့်သို့စုပ်တင်ပြီး လိုအပ်သောအချိန်တွင် ပြန်လည်လွှတ်ချ၍ လျှပ်စစ်ထုတ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ပြန်လည်ပြည့်ဖြိုးမြဲစွမ်းအင် သိုလှောင်မှုနှင့် Grid တည်ငြိမ…",
+    "titleEn": "Renewable Intermittency and Energy Storage",
+    "labels": [
+     "Intermittency ပြဿနာ",
+     "သိုလှောင်မှုနည်းလမ်းများ",
+     "နေနှင့် လေစွမ်းအင် အတက်အကျရှိသည်",
+     "ဘက်ထရီနှင့် pumped hydro က သိုလှောင်ပေး…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-219",
@@ -8163,7 +10453,17 @@
     "answer": 0,
     "explanationMm": "ရေဒီယိုသတ္တိကြွအမှိုက်များကို နှစ်ထောင်ပေါင်းများစွာ ဘေးကင်းစွာ သိုလှောင်ရခြင်းသည် အဓိကပြဿနာဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နျူကလီးယားစွမ်းအင် အကဲဖြတ်ချက်",
+    "titleEn": "Evaluating Nuclear Energy",
+    "labels": [
+     "အကျိုးကျေးဇူး",
+     "အန္တရာယ်နှင့် ကုန်ကျစရိတ်",
+     "ကာဗွန်ထုတ်လွှတ်မှုနည်းပြီး တည်ငြိမ်သည်",
+     "တည်ဆောက်မှုကုန်ကျစရိတ်မြင့်မားသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-220",
@@ -8200,7 +10500,17 @@
     "answer": 1,
     "explanationMm": "မီးဖိုအနီးတွင် အချိန်ကြာကြာနေရသော အမျိုးသမီးများနှင့် ကလေးများ ပိုမိုထိခိုက်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "သန့်ရှင်းသောချက်ပြုတ်မှုနှင့် အိမ်တွင်းလေထုညစ်ညမ်းမှု",
+    "titleEn": "Clean Cooking and Indoor Air Pollution",
+    "labels": [
+     "ပြဿနာ",
+     "ဖြေရှင်းနည်းများ",
+     "ထင်းမီးခိုးက အဆုတ်ရောဂါဖြစ်စေနိုင်သည်",
+     "အမျိုးသမီးနှင့် ကလေးများ ပိုထိခိုက်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-221",
@@ -8237,7 +10547,17 @@
     "answer": 2,
     "explanationMm": "စက်ရုံတစ်ရုံ၏ စွန့်ပစ်ပစ္စည်းကို အခြားစက်ရုံတစ်ရုံက ကုန်ကြမ်းအဖြစ် သုံးခြင်းဖြစ်သည်။"
    },
-   "diagram": "food-chain"
+   "diagram": {
+    "type": "food-chain",
+    "titleMm": "စက်ဝိုင်းစီးပွားရေးနှင့် စက်မှုလုပ်ငန်းပေါင်းစပ်မှု",
+    "titleEn": "Circular Economy and Industrial Symbiosis",
+    "labels": [
+     "စက်ဝိုင်းစီးပွားရေး",
+     "Industrial symbiosis",
+     "sun",
+     "plant"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-222",
@@ -8274,7 +10594,23 @@
     "answer": 3,
     "explanationMm": "အကွာအဝေးတိုးလာသည်နှင့်အမျှ ကုန်သွယ်မှုနှင့် သွားလာမှုတို့ လျော့နည်းလာသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "သယ်ယူပို့ဆောင်ရေးကုန်ကျစရိတ်နှင့် Distance Decay",
+    "titleEn": "Transport Costs and Distance Decay",
+    "labels": [
+     "Distance decay ဆိုသည်မှာ",
+     "ကုန်ကျစရိတ်ပြောင်းလဲမှု",
+     "Transport Costs and Dis…",
+     "A"
+    ],
+    "values": [
+     50,
+     62,
+     48,
+     63
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-223",
@@ -8311,7 +10647,17 @@
     "answer": 0,
     "explanationMm": "စံအရွယ်အစားကွန်တိန်နာများကို သယ်ယူပို့ဆောင်ရေးနည်းလမ်းများအကြား အလွယ်တကူ လွှဲပြောင်းနိုင်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကွန်တိန်နာစနစ်နှင့် ကမ္ဘာ့ထောက်ပံ့မှုကွင်းဆက်",
+    "titleEn": "Containerisation and Global Supply Chains",
+    "labels": [
+     "ကွန်တိန်နာစနစ်",
+     "ထောက်ပံ့မှုကွင်းဆက် အန္တရာယ်",
+     "ကွန်တိန်နာက ကုန်တင်ချကုန်ကျစရိတ်လျှော့ခ…",
+     "ဆိပ်ကမ်းတွင် ကရိန်းနှင့် သိုလှောင်ကွင်း…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-224",
@@ -8348,7 +10694,17 @@
     "answer": 1,
     "explanationMm": "ညစ်ညမ်းမှုနှင့် မတော်တဆမှုကဲ့သို့သော ကုန်ကျစရိတ်များကို လူ့အဖွဲ့အစည်းတစ်ခုလုံးက ခံရသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "လမ်းအန္တရာယ်ကင်းရှင်းရေးနှင့် သယ်ယူပို့ဆောင်ရေး ပြင်ပသက်ရော…",
+    "titleEn": "Road Safety and Transport Externalities",
+    "labels": [
+     "ပြင်ပသက်ရောက်မှုများ",
+     "လျှော့ချနည်းများ",
+     "မတော်တဆမှုနှင့် ညစ်ညမ်းမှုသည် ပြင်ပသက်ရ…",
+     "လူ့အဖွဲ့အစည်းတစ်ခုလုံး ကုန်ကျစရိတ်ခံရသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-225",
@@ -8385,7 +10741,17 @@
     "answer": 2,
     "explanationMm": "မူဆယ်သည် မြန်မာနှင့် တရုတ်နိုင်ငံကြား အဓိကနယ်စပ်ကုန်သွယ်ရေးဂိတ်ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "နယ်စပ်ဖြတ်လမ်းကြောင်းများ — မြန်မာ၏ အိမ်နီးချင်းဆက်သွယ်မှု",
+    "titleEn": "Cross-Border Corridors: Myanmar and Its Neighbours",
+    "labels": [
+     "အဓိကလမ်းကြောင်းများ",
+     "စိန်ခေါ်မှုများ",
+     "မူဆယ်၊ မြဝတီ၊ တမူးတို့သည် အဓိကဂိတ်များဖ…",
+     "တောင်တန်းနှင့် မိုးရာသီက သယ်ယူပို့ဆောင်…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-226",
@@ -8422,7 +10788,17 @@
     "answer": 3,
     "explanationMm": "ပို့ကုန်တစ်ခုတည်း၏ ဈေးနှုန်းကျဆင်းလျှင် နိုင်ငံဝင်ငွေ များစွာလျော့နည်းသွားနိုင်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကုန်စည်ဈေးနှုန်းမတည်ငြိမ်မှုနှင့် ကုန်သွယ်ရေးမှီခိုမှု",
+    "titleEn": "Commodity Price Volatility and Trade Dependence",
+    "labels": [
+     "ဈေးနှုန်းမတည်ငြိမ်မှု",
+     "မှီခိုမှုလျှော့ချခြင်း",
+     "ကုန်စည်ဈေးနှုန်း အတက်အကျများသည်",
+     "ပို့ကုန်နည်းနည်းအပေါ် မှီခိုမှုက အန္တရာ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-227",
@@ -8459,7 +10835,23 @@
     "answer": 0,
     "explanationMm": "နောက်ဆုံးအဆင့်ပို့ဆောင်မှုဆိုသည်မှာ ဖောက်သည်အိမ်အရောက် ပို့ဆောင်ရသောအဆင့်ဖြစ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "အီလက်ထရွန်နစ်ကုန်သွယ်ရေးနှင့် နောက်ဆုံးအဆင့်ပို့ဆောင်မှု",
+    "titleEn": "E-commerce and Last-Mile Delivery Geography",
+    "labels": [
+     "E-commerce ကြီးထွားမှု",
+     "နောက်ဆုံးအဆင့်စိန်ခေါ်မှု",
+     "E-commerce and Last-Mil…",
+     "A"
+    ],
+    "values": [
+     68,
+     79,
+     66,
+     68
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-228",
@@ -8496,7 +10888,16 @@
     "answer": 0,
     "explanationMm": "နွေရာသီတွင် မြစ်ရေစီးနည်းသောကြောင့် ပင်လယ်ရေငန်သည် ကုန်းတွင်းသို့ ပိုမိုဝင်ရောက်လာသည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "ဧရာဝတီမြစ်ဝကျွန်းပေါ် မြေနိမ့်ကျမှုနှင့် ဆားဝင်ရောက်မှု",
+    "titleEn": "Ayeyarwady Delta Subsidence and Salinity Intrusion",
+    "labels": [
+     "Ayeyarwady Delta Subsidence…",
+     "မြေနိမ့်ကျခြင်း",
+     "ဆားဝင်ရောက်မှုနှင့် ကာကွယ်ရေး"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-229",
@@ -8533,7 +10934,16 @@
     "answer": 2,
     "explanationMm": "တောင်တန်းများအကြား မိုးရိပ်ဒေသတွင် တည်ရှိသောကြောင့် မိုးရေချိန်နည်းပါးသည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "အလယ်ပိုင်းခြောက်သွေ့ဒေသ ရေရှားပါးမှုနှင့် ကန်ရေသွင်းစနစ်",
+    "titleEn": "Central Dry Zone Water Scarcity and Tank Irrigation",
+    "labels": [
+     "Central Dry Zone Water Scar…",
+     "ရေရှားပါးမှု အကြောင်းရင်း",
+     "ကန်နှင့် ရေသိုလှောင်မှု"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-230",
@@ -8570,7 +10980,16 @@
     "answer": 3,
     "explanationMm": "ချင်းတွင်းမြစ်သည် ပခုက္ကူအနီးတွင် ဧရာဝတီမြစ်နှင့် ပေါင်းဆုံသည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "ချင်းတွင်းမြစ်ဝှမ်း ပထဝီဝင်",
+    "titleEn": "Geography of the Chindwin River Basin",
+    "labels": [
+     "Geography of the Chindwin R…",
+     "မြစ်ဝှမ်းလက္ခဏာ",
+     "အသုံးချမှုနှင့် စိန်ခေါ်မှု"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-231",
@@ -8607,7 +11026,14 @@
     "answer": 0,
     "explanationMm": "ဒီရေချောင်းများသည် လှေသွားလာရေး၊ ငါးဖမ်းလုပ်ငန်းနှင့် ဒီရေတောနေထိုင်ရာအတွက် အရေးပါသည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "မြန်မာကမ်းရိုးတန်းလွင်ပြင်နှင့် ဒီရေချောင်းများ",
+    "titleEn": "Myanmar's Coastal Plains and Tidal Creeks",
+    "labels": [
+     "Myanmar's Coastal Plains and…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-232",
@@ -8644,7 +11070,17 @@
     "answer": 1,
     "explanationMm": "တောင်စောင်းမြေတိုက်စားမှုကြောင့် အနည်များစုပုံလာခြင်းသည် အင်းလေးကန်အတွက် အဓိကအန္တရာယ်ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အင်းလေးကန်ဝှမ်းနှင့် ရှမ်းကုန်းပြင်မြင့် ထုံးကျောက်ဒေသ",
+    "titleEn": "Inle Lake Basin and Shan Plateau Karst",
+    "labels": [
+     "အင်းလေးကန်",
+     "စိန်ခေါ်မှုများ",
+     "အင်းလေးသည် ကုန်းပြင်မြင့်ပေါ်ရှိ ရေတိမ်…",
+     "ရေပေါ်ဥယျာဉ်စိုက်ပျိုးမှု ထင်ရှားသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-233",
@@ -8681,7 +11117,17 @@
     "answer": 2,
     "explanationMm": "စစ်ကိုင်းပြတ်ရွေ့သည် မြန်မာနိုင်ငံအလယ်ပိုင်းကို မြောက်-တောင်ဖြတ်သန်းသွားသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "စစ်ကိုင်းပြတ်ရွေ့နှင့် မြန်မာနိုင်ငံ ငလျင်အန္တရာယ်",
+    "titleEn": "The Sagaing Fault and Earthquake Risk in Myanmar",
+    "labels": [
+     "စစ်ကိုင်းပြတ်ရွေ့",
+     "အန္တရာယ်လျှော့ချခြင်း",
+     "စစ်ကိုင်းပြတ်ရွေ့သည် မြောက်-တောင်ဖြတ်သန…",
+     "မြို့ကြီးများစွာ ပြတ်ရွေ့နှင့် နီးကပ်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-234",
@@ -8718,7 +11164,16 @@
     "answer": 3,
     "explanationMm": "အလယ်ပိုင်းခြောက်သွေ့ဒေသသည် မြန်မာနိုင်ငံတွင် မိုးရေချိန်အနည်းဆုံးရရှိသောဒေသဖြစ်သည်။"
    },
-   "diagram": "water-cycle"
+   "diagram": {
+    "type": "water-cycle",
+    "titleMm": "မြန်မာနိုင်ငံ မိုးရေချိန်ပြန့်နှံ့မှု ဒေတာဖတ်ခြင်း",
+    "titleEn": "Reading Myanmar's Rainfall Distribution",
+    "labels": [
+     "Reading Myanmar's Rainfall…",
+     "ဒေသအလိုက် ကွာခြားမှု",
+     "မြေပုံဖတ်ခြင်း"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-235",
@@ -8755,7 +11210,17 @@
     "answer": 0,
     "explanationMm": "ကျွန်းသစ်သည် မြန်မာနိုင်ငံ၏ တန်ဖိုးမြင့်ထင်ရှားသောသစ်ဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မြန်မာသစ်တောဖုံးလွှမ်းမှုပြောင်းလဲခြင်းနှင့် ကျွန်းသစ်",
+    "titleEn": "Forest Cover Change and Teak in Myanmar",
+    "labels": [
+     "သစ်တောအမျိုးအစားများ",
+     "ဖုံးလွှမ်းမှုလျော့နည်းခြင်း",
+     "သစ်တောအမျိုးအစား စုံလင်ပြီး ကျွန်းသစ်ထင…",
+     "ခုတ်လှဲမှုနှင့် မြေချဲ့ထွင်မှုက ဖုံးလွှ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-236",
@@ -8792,7 +11257,23 @@
     "answer": 1,
     "explanationMm": "မိုးကုတ်ဒေသသည် ပတ္တမြားထွက်ရှိမှုအတွက် ကမ္ဘာကျော်ထင်ရှားသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "မြန်မာသတ္တုအရင်းအမြစ်များ၏ ပထဝီဝင်",
+    "titleEn": "Geography of Myanmar's Mineral Resources",
+    "labels": [
+     "အဓိကအရင်းအမြစ်များ",
+     "စီမံခန့်ခွဲမှုစိန်ခေါ်ချက်",
+     "Geography of Myanmar's…",
+     "A"
+    ],
+    "values": [
+     46,
+     60,
+     38,
+     76
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-237",
@@ -8829,7 +11310,20 @@
     "answer": 2,
     "explanationMm": "အမြင့်ကွာခြားချက် ၄၀ မီတာကို အကွာအဝေး ၄၀၀ မီတာဖြင့် စားလျှင် gradient ၁:၁၀ ရရှိသည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "ဖြတ်ပိုင်းပုံဆွဲခြင်းနှင့် တောင်စောင်းမတ်စောက်မှု တွက်ချက်ခ…",
+    "titleEn": "Drawing Cross-Sections and Calculating Gradient",
+    "labels": [
+     "x",
+     "y",
+     "Gradient = အမြင့်ကွာခြားချက်…",
+     "slope m"
+    ],
+    "values": [
+     0
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-238",
@@ -8866,7 +11360,14 @@
     "answer": 0,
     "explanationMm": "မူရင်း bearing ၀၇၀ ဒီဂရီတွင် ၁၈၀ ဒီဂရီပေါင်းလျှင် back bearing ၂၅၀ ဒီဂရီ ရရှိသည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "အရပ်မျက်နှာထောင့်နှင့် Back Bearing",
+    "titleEn": "Bearings and Back Bearings",
+    "labels": [
+     "Bearings and Back Bearings"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-239",
@@ -8903,7 +11404,14 @@
     "answer": 0,
     "explanationMm": "မှတ်ချက်ပါပုံဆွဲတွင် မြေမျက်နှာသွင်ပြင်လက္ခဏာများကို အမည်တပ်ရှင်းပြရသည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "ပုံကြမ်းမြေပုံနှင့် မှတ်ချက်ပါပုံဆွဲခြင်း",
+    "titleEn": "Sketch Maps and Annotated Field Sketches",
+    "labels": [
+     "Sketch Maps and Annotated Fie…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-240",
@@ -8940,7 +11448,20 @@
     "answer": 1,
     "explanationMm": "အမှတ်များ ညာဘက်အပေါ်သို့ တက်သွားခြင်းသည် positive correlation ကို ပြသသည်။"
    },
-   "diagram": "coordinate-graph"
+   "diagram": {
+    "type": "coordinate-graph",
+    "titleMm": "Scatter Graph နှင့် ဆက်နွယ်မှုခွဲခြမ်းခြင်း",
+    "titleEn": "Scatter Graphs and Correlation",
+    "labels": [
+     "x",
+     "y",
+     "Scatter Graphs and Correlat…",
+     "Scatter graph ဖတ်ခြင်း"
+    ],
+    "values": [
+     2
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-241",
@@ -8977,7 +11498,23 @@
     "answer": 1,
     "explanationMm": "ဧရိယာကြီးသောဒေသများသည် သိပ်သည်းဆနည်းသော်လည်း အမြင်တွင် လွှမ်းမိုးသွားနိုင်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "Choropleth အဆင့်ခွဲခြားမှုနှင့် ဒေတာလှည့်စားနိုင်မှု",
+    "titleEn": "Choropleth Class Intervals and Data Pitfalls",
+    "labels": [
+     "အဆင့်ခွဲခြားမှု",
+     "သတိပြုရန် အချက်များ",
+     "Choropleth Class Interv…",
+     "A"
+    ],
+    "values": [
+     68,
+     61,
+     33,
+     74
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-242",
@@ -9014,7 +11551,14 @@
     "answer": 3,
     "explanationMm": "အဆောက်အအုံမြင့်များသည် ဂြိုဟ်တုအချက်ပြမှုများကို ပိတ်ဆို့ပြီး တိကျမှုလျော့နည်းစေသည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "GPS နည်းပညာနှင့် တည်နေရာတိကျမှု",
+    "titleEn": "GPS Technology and Location Accuracy",
+    "labels": [
+     "GPS Technology and Location A…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-243",
@@ -9051,7 +11595,14 @@
     "answer": 0,
     "explanationMm": "နှစ်အမျိုးမျိုးမြေပုံများကို နှိုင်းယှဉ်ခြင်းဖြင့် အခြေချမှုနှင့် မြေအသုံးချမှုပြောင်းလဲခြင်းကို သိရှိနိုင်သည်။"
    },
-   "diagram": "compass"
+   "diagram": {
+    "type": "compass",
+    "titleMm": "မြေမျက်နှာသွင်ပြင်မြေပုံမှ အခြေချမှုနှင့် မြေအသုံးချမှု ဖတ်…",
+    "titleEn": "Interpreting Settlement and Land Use from Topographic Maps",
+    "labels": [
+     "Interpreting Settlement and L…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-244",
@@ -9088,7 +11639,23 @@
     "answer": 1,
     "explanationMm": "ပါဝင်သူသဘောတူညီချက်ရယူခြင်းနှင့် အဖြေများကို လုံခြုံစွာထားခြင်းသည် ကျင့်ဝတ်နှင့်ညီညွတ်သော အလေ့အထဖြစ်သည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ကွင်းဆင်းသုတေသန ဒီဇိုင်းဆွဲခြင်း — ယူဆချက်၊ ကိန်းရှင်နှင့်…",
+    "titleEn": "Designing a Fieldwork Enquiry: Hypotheses, Variables and Et…",
+    "labels": [
+     "သုတေသနဒီဇိုင်း",
+     "ဘေးကင်းရေးနှင့် ကျင့်ဝတ်",
+     "Designing a Fieldwork E…",
+     "A"
+    ],
+    "values": [
+     37,
+     51,
+     72,
+     93
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-245",
@@ -9125,7 +11692,17 @@
     "answer": 2,
     "explanationMm": "EIA သည် စီမံကိန်းမစတင်မီ ပတ်ဝန်းကျင်နှင့် လူမှုရေးထိခိုက်မှုများကို ကြိုတင်အကဲဖြတ်ခြင်းဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ပတ်ဝန်းကျင်ထိခိုက်မှုအကဲဖြတ်ခြင်း EIA လုပ်ငန်းစဉ်",
+    "titleEn": "Environmental Impact Assessment Process",
+    "labels": [
+     "EIA ဆိုသည်မှာ",
+     "လုပ်ငန်းစဉ်အဆင့်များ",
+     "စီမံကိန်းမစမီ ထိခိုက်မှုကြိုတင်အကဲဖြတ်သ…",
+     "ပြည်သူတိုင်ပင်ဆွေးနွေးမှု ပါဝင်သည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-246",
@@ -9162,7 +11739,17 @@
     "answer": 3,
     "explanationMm": "Buffer zone သည် အဓိကကာကွယ်ဒေသအပေါ် ဖိအားလျှော့ချပြီး ဒေသခံအသက်မွေးဝမ်းကျောင်းကို ထောက်ပံ့သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "ကာကွယ်ထိန်းသိမ်းဒေသနှင့် Buffer Zone စီမံမှု",
+    "titleEn": "Protected Areas and Buffer Zone Management",
+    "labels": [
+     "ကာကွယ်ဒေသအမျိုးအစား",
+     "Buffer zone အခန်းကဏ္ဍ",
+     "ကာကွယ်မှုအဆင့်အမျိုးမျိုး ရှိသည်",
+     "Buffer zone က ဖိအားလျှော့ချပေးသည်"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-247",
@@ -9199,7 +11786,23 @@
     "answer": 0,
     "explanationMm": "PM2.5 အမှုန်သေးငယ်များသည် အဆုတ်အတွင်းသို့ နက်ရှိုင်းစွာ ဝင်ရောက်နိုင်သောကြောင့် အန္တရာယ်ကြီးသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "လေထုအရည်အသွေးတိုင်းတာမှုနှင့် AQI ညွှန်းကိန်း",
+    "titleEn": "Air Quality Monitoring and the AQI",
+    "labels": [
+     "AQI ဆိုသည်မှာ",
+     "တိုင်းတာမှုနှင့် အသုံးချမှု",
+     "Air Quality Monitoring…",
+     "A"
+    ],
+    "values": [
+     49,
+     82,
+     36,
+     89
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-248",
@@ -9236,7 +11839,17 @@
     "answer": 2,
     "explanationMm": "အမှိုက်ကို အရင်းအမြစ်တွင် လျှော့ချခြင်းသည် အကောင်းဆုံးနည်းလမ်းဖြစ်သည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "အမှိုက်စီမံမှုအဆင့်ဆင့်နှင့် အမှိုက်စွန့်ပစ်နေရာရွေးချယ်မှု",
+    "titleEn": "Waste Hierarchy and Landfill Siting",
+    "labels": [
+     "အမှိုက်အဆင့်ဆင့်",
+     "Landfill နေရာရွေးချယ်မှု",
+     "လျှော့ချခြင်းသည် အကောင်းဆုံးအဆင့်ဖြစ်သည်",
+     "မြေမြှုပ်ခြင်းသည် နောက်ဆုံးရွေးချယ်မှုဖ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-249",
@@ -9273,7 +11886,17 @@
     "answer": 2,
     "explanationMm": "ဒီရေတောနှင့် စိမ့်မြေပြန်လည်ထိန်းသိမ်းခြင်းသည် ရေကြီးမှုကို သဘာဝအတိုင်း လျှော့ချပေးသည်။"
    },
-   "diagram": "flowchart"
+   "diagram": {
+    "type": "flowchart",
+    "titleMm": "မြစ်ဝကျွန်းပေါ်မြို့များ လိုက်လျောညီထွေမှုနှင့် သဘာဝအခြေပြု…",
+    "titleEn": "Delta City Adaptation and Nature-Based Solutions",
+    "labels": [
+     "စိန်ခေါ်မှုများ",
+     "သဘာဝအခြေပြုဖြေရှင်းနည်း",
+     "မြစ်ဝကျွန်းပေါ်မြို့များ ရေကြီးအန္တရာယ်…",
+     "ဒီရေတောနှင့် စိမ့်မြေက သဘာဝအတိုင်း ကာကွ…"
+    ]
+   }
   },
   {
    "id": "g12-geo-lesson-250",
@@ -9310,7 +11933,23 @@
     "answer": 3,
     "explanationMm": "ပထဝီဝင်ပညာရှင်များသည် ပန်းတိုင်တိုးတက်မှုကို နေရာအလိုက် မြေပုံဆွဲတိုင်းတာကြသည်။"
    },
-   "diagram": "bar-chart"
+   "diagram": {
+    "type": "bar-chart",
+    "titleMm": "ရေရှည်တည်တံ့ဖွံ့ဖြိုးမှုပန်းတိုင်များနှင့် ပထဝီဝင်ညွှန်းကိန…",
+    "titleEn": "Sustainable Development Goals and Geographical Indicators",
+    "labels": [
+     "SDG ပန်းတိုင်များ",
+     "ညွှန်းကိန်းအသုံးပြုမှု သတိပြုရန်",
+     "Sustainable Development…",
+     "A"
+    ],
+    "values": [
+     67,
+     47,
+     67,
+     80
+    ]
+   }
   }
  ]
 }
