@@ -166,13 +166,20 @@ class _ReadinessVerdictScreenState extends State<ReadinessVerdictScreen> {
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
                           Text(track == 'ged' ? '100' : '0'),
-                          Text(
-                            '${s.passLine} ${track == 'ged' ? 145 : 40}',
-                            style: theme.textTheme.bodySmall,
+                          Flexible(
+                            child: Text(
+                              '${s.passLine} ${track == 'ged' ? 145 : 40}',
+                              style: theme.textTheme.bodySmall,
+                              overflow: TextOverflow.ellipsis,
+                            ),
                           ),
-                          Text(
-                            '${attempts.length} ${s.attempts}',
-                            style: theme.textTheme.bodySmall,
+                          Flexible(
+                            child: Text(
+                              '${attempts.length} ${s.attempts}',
+                              style: theme.textTheme.bodySmall,
+                              overflow: TextOverflow.ellipsis,
+                              textAlign: TextAlign.end,
+                            ),
                           ),
                         ],
                       ),
