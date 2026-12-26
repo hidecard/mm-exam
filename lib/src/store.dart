@@ -23,14 +23,21 @@ class Attempt {
   final String packId, subject, track, mockId;
   final double fraction;
   final DateTime at;
+
+  /// Per-topic marks for this mock: topic -> [earned, total], same shape
+  /// as ScoreResult.byTopic (marks-weighted, written partial credit kept).
+  /// Empty for attempts saved before this field existed (old JSON has no
+  /// 'byTopic' key) — readers must fall back to question stats/wrong book.
+  final Map<String, List<double>> byTopic;
   const Attempt(
     this.packId,
     this.subject,
     this.track,
     this.mockId,
     this.fraction,
-    this.at,
-  );
+    this.at, {
+    this.byTopic = const {},
+  });
   Map<String, dynamic> toJson() => {
     'packId': packId,
     'subject': subject,
@@ -38,6 +45,9 @@ class Attempt {
     'mockId': mockId,
     'fraction': fraction,
     'at': at.toIso8601String(),
+    // Omitted when empty so pre-byTopic saves stay byte-similar and old
+    // app versions simply ignore the key when present.
+    if (byTopic.isNotEmpty) 'byTopic': byTopic,
   };
   factory Attempt.fromJson(Map<String, dynamic> j) => Attempt(
     j['packId'] as String,
@@ -46,7 +56,25 @@ class Attempt {
     j['mockId'] as String,
     (j['fraction'] as num).toDouble(),
     DateTime.parse(j['at'] as String),
+    byTopic: _byTopicFromJson(j['byTopic']),
   );
+
+  /// Defensive parse: missing/malformed byTopic (old saves, hand-edited
+  /// state) yields an empty map instead of failing the whole state load.
+  static Map<String, List<double>> _byTopicFromJson(dynamic raw) {
+    if (raw is! Map) return const {};
+    final out = <String, List<double>>{};
+    for (final entry in raw.entries) {
+      final v = entry.value;
+      if (v is List && v.length >= 2 && v[0] is num && v[1] is num) {
+        final total = (v[1] as num).toDouble();
+        if (total <= 0) continue;
+        final earned = (v[0] as num).toDouble().clamp(0, total).toDouble();
+        out[entry.key.toString()] = [earned, total];
+      }
+    }
+    return out;
+  }
 }
 
 class AppState extends ChangeNotifier {
@@ -390,6 +418,11 @@ class AppState extends ChangeNotifier {
         mock.id,
         result.fraction,
         DateTime.now(),
+        // Deep copy: ScoreResult.byTopic lists must not alias saved state.
+        byTopic: {
+          for (final e in result.byTopic.entries)
+            e.key: List<double>.of(e.value),
+        },
       ),
     );
     for (final q in questions) {

@@ -1,10 +1,12 @@
 /// Pro (Lifetime) feature logic — pure functions, unit-tested.
 ///
-/// Free core stays: 1 mock/subject + 10 practice/subject + basic wrong book.
-/// Pro adds, per unlocked track: weak-topic drill, custom mock builder,
-/// mock history + score trend, readiness estimate, bookmark review and an
-/// exportable progress report. Gating is by licence scope per track; the UI
-/// shows a locked upsell card instead of a broken screen for free users.
+/// Free core stays: 1 mock/subject + 10 practice/subject + basic wrong book,
+/// plus the readiness verdict band + weak-topic list (Smith 2026-12-26:
+/// verdict band free, weak drill Pro). Pro adds, per unlocked track:
+/// weak-topic drill, custom mock builder, mock history + score trend,
+/// bookmark review and an exportable progress report. Gating is by licence
+/// scope per track; the UI shows a locked upsell card instead of a broken
+/// screen for free users.
 library;
 
 import 'dart:math' as math;
@@ -169,13 +171,88 @@ class Readiness {
   const Readiness(this.fraction, this.attempts, this.trend);
 
   /// Coarse band for UI: 0 not ready, 1 building, 2 near pass, 3 ready-ish.
-  int get band => fraction < 0.35
-      ? 0
-      : fraction < 0.45
-      ? 1
-      : fraction < 0.6
-      ? 2
-      : 3;
+  int get band => readinessBandForFraction(fraction);
+}
+
+/// Band thresholds on a readiness fraction (single source of truth):
+/// <0.35 not ready, <0.45 building, <0.60 near pass, >=0.60 ready-ish.
+/// Note GED pass (145/200) sits at fraction 0.45, Grade 12 pass (40/100)
+/// at 0.40 — band 2 therefore starts below the GED pass line on purpose:
+/// "near" must not read as "passed".
+int readinessBandForFraction(double fraction) => fraction < 0.35
+    ? 0
+    : fraction < 0.45
+    ? 1
+    : fraction < 0.6
+    ? 2
+    : 3;
+
+/// Pass line as a fraction, for bar markers: GED 145 = 0.45 of the
+/// 100..200 estimate scale, Grade 12 40/100 = 0.40.
+double passFractionForTrack(String track) => track == 'ged' ? 0.45 : 0.40;
+
+/// Weakest topics from mock history: aggregates Attempt.byTopic maps
+/// (chronological, topic -> [earned, total] marks) with the same recency
+/// weighting as [readinessEstimate] (newest attempt weighs most), so a
+/// topic the student has since fixed stops topping the list. Returns
+/// topic -> weighted accuracy, weakest first, perfect topics excluded.
+/// Empty when no attempt carries byTopic (pre-migration history).
+List<MapEntry<String, double>> historyWeakTopics(
+  List<Map<String, List<double>>> attemptByTopics, {
+  int count = 3,
+}) {
+  final earned = <String, double>{};
+  final total = <String, double>{};
+  for (var i = 0; i < attemptByTopics.length; i++) {
+    final weight = math.pow(1.5, i).toDouble();
+    for (final e in attemptByTopics[i].entries) {
+      if (e.value.length < 2 || e.value[1] <= 0) continue;
+      earned[e.key] = (earned[e.key] ?? 0) + e.value[0] * weight;
+      total[e.key] = (total[e.key] ?? 0) + e.value[1] * weight;
+    }
+  }
+  final entries =
+      total.entries
+          .map((e) => MapEntry(e.key, (earned[e.key] ?? 0) / e.value))
+          .where((e) => e.value < 1.0)
+          .toList()
+        ..sort((a, b) {
+          final byAccuracy = a.value.compareTo(b.value);
+          // More evidence first on ties (same rule as weakestTopics intent).
+          return byAccuracy != 0
+              ? byAccuracy
+              : (total[b.key] ?? 0).compareTo(total[a.key] ?? 0);
+        });
+  return entries.take(count).toList();
+}
+
+/// Weak-topic list for the verdict screen, best evidence first:
+/// 1. mock-history byTopic ([historyWeakTopics]) once attempts carry it;
+/// 2. per-question stats ([weakestTopics]) — covers pre-migration
+///    attempts, since stats were always recorded;
+/// 3. wrong-book topics (accuracy shown as 0 evidence of mastery: the
+///    question is in the book because it was answered wrong).
+/// [wrongQuestionIds] are question ids of this pack in the wrong book.
+List<MapEntry<String, double>> verdictWeakTopics(
+  ContentPack pack,
+  List<Map<String, List<double>>> attemptByTopics,
+  Map<String, QuestionStat> stats, {
+  Set<String> wrongQuestionIds = const {},
+  int count = 3,
+}) {
+  final fromHistory = historyWeakTopics(attemptByTopics, count: count);
+  if (fromHistory.isNotEmpty) return fromHistory;
+  final fromStats = weakestTopics(pack, stats, count: count)
+      .where((e) => e.value < 1.0)
+      .toList();
+  if (fromStats.isNotEmpty) return fromStats;
+  final wrongTopics = <String>{};
+  for (final q in pack.questions) {
+    if (wrongQuestionIds.contains(q.id)) {
+      wrongTopics.add(q.topic.isEmpty ? q.chapterId : q.topic);
+    }
+  }
+  return wrongTopics.take(count).map((t) => MapEntry(t, 0.0)).toList();
 }
 
 Readiness? readinessEstimate(List<double> attemptFractions) {

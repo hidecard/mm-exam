@@ -1,6 +1,8 @@
 /// Pro (Lifetime) screens: hub with locked upsell, weak-topic drill entry,
-/// custom mock builder, mock history + trend chart, readiness, bookmark
-/// review, progress report. Gated per track by licence scope.
+/// custom mock builder, mock history + trend chart, bookmark review,
+/// progress report. Gated per track by licence scope — except the
+/// readiness verdict band, which is free (Smith 2026-12-26: verdict band
+/// free, weak drill Pro); its screen lives in readiness_screen.dart.
 library;
 
 import 'package:flutter/material.dart';
@@ -11,6 +13,7 @@ import 'extended_response.dart';
 import 'logic.dart';
 import 'models.dart';
 import 'pro.dart';
+import 'readiness_screen.dart';
 import 'screens.dart' show LicenceScreen, page;
 import 'store.dart';
 
@@ -80,9 +83,15 @@ class ProHubScreen extends StatelessWidget {
               if (!unlocked) proLockedCard(context, state, s.proTitle),
               const SizedBox(height: 8),
               Text(s.readiness, style: Theme.of(context).textTheme.titleMedium),
+              if (!unlocked) ...[
+                const SizedBox(height: 4),
+                Text(
+                  s.verdictFreeNote,
+                  style: Theme.of(context).textTheme.bodySmall,
+                ),
+              ],
               const SizedBox(height: 8),
-              for (final subject in subjects)
-                _readinessTile(context, subject, unlocked),
+              for (final subject in subjects) _readinessTile(context, subject),
               const SizedBox(height: 16),
               Text(s.proTitle, style: Theme.of(context).textTheme.titleMedium),
               const SizedBox(height: 8),
@@ -206,22 +215,10 @@ class ProHubScreen extends StatelessWidget {
     );
   }
 
-  Widget _readinessTile(
-    BuildContext context,
-    SubjectInfo subject,
-    bool unlocked,
-  ) {
+  /// Free for everyone (verdict band free, drill Pro): shows the band and
+  /// opens the verdict screen; gating happens on the drill button there.
+  Widget _readinessTile(BuildContext context, SubjectInfo subject) {
     final s = state.s;
-    if (!unlocked) {
-      return Card(
-        child: ListTile(
-          leading: const Icon(Icons.lock_outline),
-          title: Text(subject.name(state.langMm)),
-          subtitle: Text(s.locked),
-          onTap: () => _goLicence(context),
-        ),
-      );
-    }
     final fractions = state.attempts
         .where((a) => a.subject == subject.id)
         .map((a) => a.fraction)
@@ -231,9 +228,13 @@ class ProHubScreen extends StatelessWidget {
       child: ListTile(
         leading: const Icon(Icons.speed),
         title: Text(subject.name(state.langMm)),
-        onTap: state.packForSubject(subject.id) == null
-            ? null
-            : () => _startDrill(context, subject),
+        onTap: () => Navigator.push(
+          context,
+          MaterialPageRoute(
+            builder: (_) =>
+                ReadinessVerdictScreen(state: state, subject: subject),
+          ),
+        ),
         subtitle: readiness == null
             ? Text(s.noAttemptsYet)
             : Column(

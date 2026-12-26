@@ -504,7 +504,9 @@ class HomeScreen extends StatelessWidget {
                     ),
                     const SizedBox(height: 2),
                     Text(
-                      unlocked ? s.proDesc : s.locked,
+                      // Verdict band is free, so free users get a reason
+                      // to open the hub instead of a bare lock message.
+                      unlocked ? s.proDesc : s.verdictFreeNote,
                       style: Theme.of(context).textTheme.bodySmall,
                     ),
                   ],

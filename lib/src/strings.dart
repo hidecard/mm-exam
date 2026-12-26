@@ -266,4 +266,73 @@ class S {
     2 => t('အောင်မှတ်နား ရောက်နေပြီ', 'Near the pass line'),
     _ => t('အဆင်သင့် ဖြစ်နေပြီ (ခန့်မှန်း)', 'Looking ready (estimate)'),
   };
+
+  // --- Readiness verdict (band free, weak drill Pro — Smith 2026-12-26) ---
+  String get verdictTitle => t('အဆင်သင့် ခန့်မှန်းချက်', 'Readiness verdict');
+  String get verdictFreeNote => t(
+    'Verdict ကို အခမဲ့ ကြည့်နိုင်ပါတယ် — အားနည်းချက် Drill က Pro ပါ။',
+    'The verdict is free — the weak-topic drill is Pro.',
+  );
+
+  /// Verdict wording per band (preview-approved copy; readinessBand above
+  /// stays for history/report so those screens do not change wording).
+  String verdictBand(int band) => switch (band) {
+    0 => t('အဆင်သင့် မဖြစ်သေးပါ', 'Not ready yet'),
+    1 => t('တည်ဆောက်နေဆဲ', 'Still building'),
+    2 => t('အောင်မှတ်နဲ့ နီးနေပြီ', 'Close to the pass line'),
+    _ => t('အဆင်သင့် ဖြစ်နေပြီ (ခန့်မှန်း)', 'Looking ready (estimate)'),
+  };
+  String get verdictNoMock => t('Mock အရင် ဖြေပါ', 'Sit a mock first');
+  String get verdictNoMockDesc => t(
+    'Mock ၁ ခု ဖြေပြီးမှ ခန့်မှန်းချက် ပြမယ်။',
+    'Finish one mock and your verdict will appear here.',
+  );
+  String get verdictNoWeakYet => t(
+    'Data မရှိသေးလို့ အားနည်းတဲ့ topic မပြနိုင်သေးပါ။',
+    'No data yet, so weak topics cannot be shown.',
+  );
+  String get verdictWeakTitle => t(
+    'အားနည်းတဲ့ Topic ၃ ခု — ဒါတွေ အရင် လေ့ကျင့်ပါ',
+    'Your 3 weakest topics — practise these first',
+  );
+  String verdictAccuracy(int percent) =>
+      t('မှန်နှုန်း $percent%', 'Accuracy $percent%');
+  String get verdictDrill => t('Drill လုပ်ရန်', 'Drill');
+  String get verdictTrendUp => t('တိုးတက်နေတယ်', 'Improving');
+  String get verdictTrendDown => t('ကျနေတယ်', 'Slipping');
+  String get verdictTrendFlat => t('တည်ငြိမ်နေတယ်', 'Steady');
+  String get verdictNextStep => t('နောက်တစ်ဆင့်', 'Next step');
+  String verdictNext(int band) => switch (band) {
+    0 => t(
+      'အခြေခံ သင်ခန်းစာတွေ ပြန်ဖတ်ပြီး အားနည်းတဲ့ topic drill လုပ်ပါ။ ပြီးရင် mock နောက်တစ်ခု ပြန်ဖြေပါ။',
+      'Re-read the basic lessons, drill the weak topics, then sit another mock.',
+    ),
+    1 => t(
+      'အားနည်းတဲ့ topic drill ၃ ခု လုပ်ပြီး mock နောက်တစ်ခု ပြန်ဖြေပါ။ Verdict က နောက်ဆုံး mock ကို ပိုအလေးပေးပြီး ပြန်တွက်မယ်။',
+      'Drill the 3 weak topics, then sit another mock. The verdict weighs your newest mock most.',
+    ),
+    2 => t(
+      'အောင်မှတ်နဲ့ နီးနေပြီ — အားနည်းတဲ့ topic တွေ ပိတ်ပြီး timed mock တစ်ခု အချိန်မှတ် ဖြေကြည့်ပါ။',
+      'Close to the pass line — close out the weak topics and sit one timed mock.',
+    ),
+    _ => t(
+      'အဆင်သင့် ဖြစ်နေပြီ (ခန့်မှန်း) — timed mock တွေ ဆက်ဖြေပြီး အမှားစာအုပ်က due တွေ ရှင်းထားပါ။',
+      'Looking ready (estimate) — keep sitting timed mocks and clear your wrong-book dues.',
+    ),
+  };
+  String get verdictNextNoMock => t(
+    'Timed mock ၁ ခု အရင် ဖြေပါ။ ပြီးရင် ဒီနေရာမှာ verdict + အားနည်းတဲ့ topic တွေ ပေါ်လာမယ်။',
+    'Sit one timed mock first. Your verdict and weak topics will appear here.',
+  );
+  String get verdictStartMock => t('Mock စဖြေရန်', 'Start a mock');
+
+  /// Honest label — shown on the verdict screen in every state, always.
+  String get verdictHonestLabel => t(
+    'ဒါက app mock ရလဒ်အပေါ် အခြေခံတဲ့ ကိုယ်ပိုင် ခန့်မှန်းချက်သာ ဖြစ်သည်။ '
+        'Official GED / Grade 12 score prediction မဟုတ်ပါ (official prediction မဟုတ်)၊ '
+        'အောင်မည်ဟု အာမ မခံပါ။',
+    'This is only an estimate from your app mock results. It is not an '
+        'official GED / Grade 12 score prediction (official prediction မဟုတ်) '
+        'and does not guarantee passing.',
+  );
 }
